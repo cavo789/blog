@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-11-29T09:02:01.454Z",
+  "source": "Dockerfile",
+  "sourceHash": "9d97a952b17ce0801041ca4d433de45bf2e0152b",
+  "lang": "docker",
+  "textLang": "fr",
+  "summary": "Ce Dockerfile crée une image Docker pour tester le fonctionnement d'act, un outil qui exécute localement les workflows GitHub Actions. L'image installe act, configure un petit projet Node.js avec des fichiers de configuration et un workflow GitHub Actions volontairement défectueux (il référence une variable non déclarée) pour permettre de valider que les outils de qualité du code détectent bien l'erreur.",
+  "explanations": {
+    "1": "Cette ligne spécifie la syntaxe Docker à utiliser ; ici la version 1 du format Dockerfile, ce qui active les fonctionnalités modernes comme les heredocs (<<'...').",
+    "7": "On définit une variable build ACT_VERSION avec la valeur par défaut 0.2.99 ; elle peut être modifiée lors de la construction avec --build-arg ACT_VERSION=x.y.z.",
+    "8": "TARGETARCH est une variable build prédéfinie par Docker qui contient l'architecture cible (amd64, arm64, etc.), automatiquement définie lors de la construction.",
+    "9": "apk add --no-cache installe des paquets avec l'outil Alpine Linux, et --no-cache évite de stocker le cache des paquets dans l'image pour garder celle-ci plus petite.",
+    "10": "Cette ligne détecte l'architecture cible et l'associe à la notation utilisée par act : amd64 correspond à x86_64, et tout autre architecture correspond à arm64.",
+    "11": "wget télécharge le fichier tar.gz de la release d'act depuis GitHub, en le filtrant à travers tar qui le décompresse directement dans /usr/local/bin.",
+    "16": "COPY <<'YML' ... YML est un heredoc Docker qui permet d'insérer un fichier multi-lignes directement dans le Dockerfile sans fichier source externe.",
+    "34": "Comme pour YML, ce heredoc JS place le contenu du fichier app.js directement dans le Dockerfile ; app.js contient intentionnellement unknownVariable non déclarée pour que eslint la détecte comme erreur.",
+    "40": "Ce heredoc crée un fichier eslint.config.mjs qui configure eslint pour reconnaître console comme une variable globale et signaler les autres variables non déclarées comme erreurs.",
+    "50": "Ce heredoc crée un fichier .actrc qui configure act pour utiliser l'image node:24-bookworm-slim comme environnement de simulation pour le runner ubuntu-latest de GitHub Actions.",
+    "54": "git init initialise un dépôt Git, git add . ajoute tous les fichiers, et git commit crée un commit initial ; c'est nécessaire car act exécute les workflows comme s'il y avait un dépôt Git réel."
+  }
+}

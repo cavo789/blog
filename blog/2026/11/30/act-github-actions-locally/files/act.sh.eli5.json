@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-11-29T08:58:15.610Z",
+  "source": "act.sh",
+  "sourceHash": "e5f73bda0132d75850f41741594dd5b93f982427",
+  "lang": "bash",
+  "textLang": "en",
+  "summary": "This function wraps the GitHub Actions test runner 'act' inside a Docker container for security and isolation. It first checks that Docker is installed and that the required image exists, giving helpful instructions if the image needs to be built. Then it launches the container with carefully configured security settings and volume mounts so the act tool can access your project files and run workflows.",
+  "explanations": {
+    "11": "This creates a local variable storing the name of the Docker image we'll use—it's just a label to identify which image to run.",
+    "13": "This stores the full path where the Dockerfile lives, so we can build the image from there if needed.",
+    "16": "This is the same path but shown with the literal string '${HOME}' instead of expanded, so when we print instructions, users can copy-paste the command for their own machine.",
+    "18": "This checks if the 'docker' command exists and is runnable; the redirects >/dev/null 2>&1 silence any output, we just care about the exit code.",
+    "23": "This checks if a Docker image with our name already exists locally on the machine.",
+    "26": "This checks if the Dockerfile file already exists at the expected location, so we can give different instructions depending on whether the user just needs to rebuild or needs to fetch the file first.",
+    "39": "This sets a default flag for Docker run; '-i' keeps stdin open even if not attached, which prevents the container from exiting immediately.",
+    "40": "This upgrades the flags to '-it' (interactive + terminal) only when both stdin and stdout are connected to a real terminal, so piping still works without errors.",
+    "48": "This launches a Docker container that will be automatically deleted when it finishes ('--rm'), using the flags we set up and all the security settings below.",
+    "49": "This allows the container to access the network of the host machine, so the GitHub Actions jobs inside can reach external services.",
+    "50": "This gives the container access to Docker's control socket so it can launch other containers if needed by the workflows.",
+    "51": "This mounts your current working directory into the container at /workspace so the act tool can see your project.",
+    "52": "This sets /workspace as the working directory inside the container, so commands run there by default.",
+    "53": "This creates a persistent volume that survives between container runs, storing cached downloaded actions to speed up subsequent runs.",
+    "54": "This makes the entire filesystem read-only except where explicitly allowed, reducing the attack surface if something goes wrong.",
+    "55": "This creates a temporary writable filesystem just for /tmp, so the container can write temporary files without touching your real disk.",
+    "56": "This removes all Linux capabilities from the container, stripping away extra permissions it doesn't need.",
+    "57": "This adds back only the DAC_READ_SEARCH capability, which lets the container read files it normally couldn't due to permissions (like chmod 600 secrets).",
+    "58": "This prevents the container from gaining new privileges, so even if something inside tries to escalate, it can't.",
+    "59": "This passes any arguments given to the 'act' function straight to the act tool inside the container, so 'act -l' or 'act -j lint' works as expected."
+  }
+}

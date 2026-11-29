@@ -1,0 +1,8 @@
+/demo # act -l
+INFO[0000] Using docker host 'unix:///var/run/docker.sock', and daemon socket 'unix:///var/run/docker.sock'
+Stage  Job ID      Job name    Workflow name  Workflow file  Events
+0      lint        lint        Code quality   quality.yml    push
+0      formatting  formatting  Code quality   quality.yml    push
+
+/demo # act -j formatting
+/demo # act

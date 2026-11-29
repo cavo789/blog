@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-11-29T09:02:16.650Z",
+  "source": "Dockerfile",
+  "sourceHash": "efefc37c45424b9d42cbd879a69fa5e7e5bf34c2",
+  "lang": "docker",
+  "textLang": "fr",
+  "summary": "Ce Dockerfile crée une image Docker pour exécuter les workflows GitHub Actions localement sur n'importe quel projet. Il part d'une image Docker CLI de base, installe l'outil act avec git, puis configure un fichier de configuration par défaut qui spécifie l'image runner à utiliser.",
+  "explanations": {
+    "1": "La directive syntax indique à Docker d'utiliser la syntaxe Dockerfile améliorée (BuildKit) pour activer des fonctionnalités modernes comme COPY <<'EOF'.",
+    "8": "ARG déclare une variable de build que tu peux surcharger au moment de la compilation avec --build-arg ACT_VERSION=x.y.z.",
+    "9": "TARGETARCH est une variable automatique fournie par Docker BuildKit qui représente l'architecture de la plateforme cible (amd64, arm64, etc.).",
+    "11": "Le case établit une correspondance entre l'architecture cible et le nom du fichier binaire que act utilise : x86_64 pour amd64 et arm64 pour tout autre.",
+    "17": "COPY <<'RC' est une syntaxe Dockerfile (BuildKit) qui permet d'écrire un contenu littéral multi-ligne directement dans le Dockerfile sans fichier externe.",
+    "18": "Cette ligne configure act pour utiliser l'image runner node:24-bookworm-slim par défaut quand tu lances act sans fichier .actrc dans le projet.",
+    "22": "ENTRYPOINT fait en sorte que quand tu lances docker run, le conteneur exécute automatiquement la commande act plutôt que bash."
+  }
+}

@@ -4,7 +4,7 @@
 # Bump ACT_VERSION during a /freshness pass.
 FROM docker:29-cli
 
-ARG ACT_VERSION=0.2.97
+ARG ACT_VERSION=0.2.99
 ARG TARGETARCH=amd64
 RUN apk add --no-cache git && \
     case "${TARGETARCH}" in amd64) arch=x86_64 ;; *) arch=arm64 ;; esac && \
@@ -21,13 +21,13 @@ jobs:
   formatting:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: npx --yes prettier@3 --check .
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - run: npm install --no-save eslint@9
+      - uses: actions/checkout@v7
+      - run: npm install --no-save eslint@10
       - run: npx eslint .
 YML
 

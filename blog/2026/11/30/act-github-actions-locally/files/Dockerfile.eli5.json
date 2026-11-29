@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-11-29T08:58:00.567Z",
+  "source": "Dockerfile",
+  "sourceHash": "9d97a952b17ce0801041ca4d433de45bf2e0152b",
+  "lang": "docker",
+  "textLang": "en",
+  "summary": "This Dockerfile creates a container for testing GitHub Actions workflows locally using the 'act' tool. It sets up a demo project with intentional code quality issues (formatting problems and an undefined variable reference) and GitHub Actions workflow files that will catch these issues when run.",
+  "explanations": {
+    "1": "This special comment tells Docker to use a specific version of the Dockerfile syntax parser, enabling newer features.",
+    "5": "We're starting from the official Docker image that includes the Docker CLI, which act needs to run containers.",
+    "7": "ACT_VERSION is a build argument that specifies which version of the 'act' tool to download; you can override it when building.",
+    "8": "TARGETARCH is automatically set by Docker to tell us the CPU architecture (like amd64 or arm64) so we download the right binary.",
+    "9": "We're installing git first because we'll need it later to initialize a repository in this container.",
+    "10": "This line converts the TARGETARCH name (like 'amd64') into the filename format that the act releases use (like 'x86_64').",
+    "11": "We're downloading the act binary from GitHub's releases page, using the architecture we just determined.",
+    "12": "The tar command extracts the downloaded file and places the 'act' executable into the system PATH so it can be run from anywhere.",
+    "16": "The '<<YML' syntax is a heredoc that lets us embed a multi-line file content directly in the Dockerfile; everything until 'YML' becomes the file.",
+    "34": "Similar heredoc syntax—this embeds JavaScript code with intentional errors that the linter will detect.",
+    "40": "This heredoc creates an ESLint configuration file that tells ESLint to treat 'console' as a known global and flag undefined variables as errors.",
+    "50": "This heredoc creates a configuration file for act that tells it to use a Node.js image instead of the default GitHub runner image.",
+    "54": "We initialize a Git repository and commit the demo files so act has a proper Git context to work with, since GitHub Actions typically runs inside a Git repo.",
+    "57": "ENTRYPOINT [] clears any default entry point from the base image, letting CMD define what actually runs.",
+    "58": "When you run this container, it starts a shell, allowing you to manually run the 'act' command to test the workflow."
+  }
+}

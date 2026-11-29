@@ -1,0 +1,3 @@
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS]   | $ node scripts/check-snippet-sources.mjs
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS]   | <ref *1> Error: spawnSync git ENOENT
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS]   ❌  Failure - Main Run lint (ESLint + stylelint) [8.369179434s]

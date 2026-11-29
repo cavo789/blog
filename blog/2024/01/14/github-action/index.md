@@ -97,4 +97,4 @@ only the files whose content actually changed cross the wire.
 
 What disappeared here isn't a technology, it's a habit: the little WinSCP script I had to remember to run, from the one computer where it was installed. Publishing is now a side effect of pushing, which is something I do anyway.
 
-Deployment is not the only thing worth automating on GitHub; <Link to="/blog/github-profile-last-blogposts">Automate your GitHub README with your latest blog posts</Link> uses the same mechanism to keep my profile page up to date.
+Before pushing a change to the workflow itself, <Link to="/blog/act-github-actions-locally">run it locally with act</Link> to check it without a single commit. Deployment is not the only thing worth automating on GitHub; <Link to="/blog/github-profile-last-blogposts">Automate your GitHub README with your latest blog posts</Link> uses the same mechanism to keep my profile page up to date.

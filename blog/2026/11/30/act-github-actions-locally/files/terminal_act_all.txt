@@ -1,0 +1,11 @@
+$ act
+[Deploy blog on avonture.be/Deploy blog on avonture.be                               ] ⭐ Run Set up job
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS                               ] ⭐ Run Set up job
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS                               ] 🚀  Start image=node:24-bookworm
+[Code quality (ESLint + stylelint)/Lint the code files articles ship (blog/**/files/)] ⭐ Run Set up job
+[Code quality (ESLint + stylelint)/Lint the code files articles ship (blog/**/files/)] 🚀  Start image=node:24-bookworm
+[Deploy blog on avonture.be/Deploy blog on avonture.be                               ] 🚀  Start image=node:24-bookworm
+[Code quality (ESLint + stylelint)/Internal links on new/changed articles            ] ⭐ Run Set up job
+[Code quality (ESLint + stylelint)/Internal links on new/changed articles            ] 🚀  Start image=node:24-bookworm
+[Code quality (ESLint + stylelint)/Playwright smoke/hydration (build)                ] ⭐ Run Set up job
+[Code quality (ESLint + stylelint)/Playwright smoke/hydration (build)                ] 🚀  Start image=node:24-bookworm

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-11-29T09:02:11.844Z",
+  "source": "act.sh",
+  "sourceHash": "e5f73bda0132d75850f41741594dd5b93f982427",
+  "lang": "bash",
+  "textLang": "fr",
+  "summary": "Cette fonction lance les workflows GitHub Actions du projet courant en utilisant Docker et l'outil act. Elle vérifie d'abord que docker est installé et que l'image Docker act-cli existe, puis lance un conteneur avec des montages et des restrictions de sécurité appropriés pour exécuter les jobs spécifiés en arguments.",
+  "explanations": {
+    "11": "image est une variable locale qui stocke le nom de l'image Docker qu'on va utiliser ; c'est simplement act-cli.",
+    "13": "build_dir contient le chemin absolu où le Dockerfile est stocké de manière permanente, pour que n'importe quel utilisateur puisse reconstruire l'image.",
+    "16": "build_dir_shown utilise une chaîne littérale avec ${HOME} au lieu du chemin expansé, pour que les messages affichés puissent être copiés directement par d'autres utilisateurs.",
+    "18": "On teste si la commande docker existe dans le PATH ; >/dev/null 2>&1 supprime tous les messages de sortie pour ne garder que le code de retour.",
+    "23": "docker image inspect vérifie si l'image existe dans la cache locale de Docker ; c'est une façon standard de tester l'existence d'une image.",
+    "26": "On teste si le fichier Dockerfile existe physiquement pour savoir quelles instructions afficher à l'utilisateur.",
+    "39": "tty_flags commence par -i (mode interactif seul) pour permettre la redirection de sortie sans toujours allouer un terminal.",
+    "40": "[[ -t 0 && -t 1 ]] teste si les deux entrée/sortie standard sont connectées à un terminal ; si oui, on ajoute t pour créer un vrai terminal interactif.",
+    "48": "docker run --rm lance un conteneur temporaire qui sera automatiquement supprimé à la fin ; tty_flags contient soit -i soit -it selon le contexte.",
+    "49": "--network host permet au conteneur d'accéder directement au réseau de la machine hôte, nécessaire pour que act puisse communiquer avec ses serveurs internes.",
+    "50": "/var/run/docker.sock est montée pour permettre au conteneur d'accéder au daemon Docker de l'hôte, ce qui permet à act de lancer des conteneurs imbriqués.",
+    "51": "Le répertoire courant (PWD) est monté en lecture-écriture à /workspace dans le conteneur, donnant accès aux fichiers du projet.",
+    "52": "-w /workspace définit le répertoire de travail du conteneur, le point de départ pour toutes les commandes exécutées.",
+    "53": "act-cache est un volume Docker persistant qui stocke les actions téléchargées entre deux exécutions, pour accélérer les runs suivants.",
+    "54": "--read-only rend le système de fichiers du conteneur en lecture seule, sauf pour les zones explicitement montées comme tmpfs.",
+    "55": "--tmpfs /tmp alloue un espace temporaire en mémoire pour /tmp, ce qui satisfait les besoins d'espace temporaire sans toucher au disque.",
+    "56": "--cap-drop ALL supprime toutes les capabilities Linux du conteneur root, puis on réajoute seulement DAC_READ_SEARCH pour limiter les privilèges.",
+    "57": "DAC_READ_SEARCH est la seule capability gardée, permettant au conteneur de lire les fichiers du projet sans avoir de privilèges supplémentaires.",
+    "58": "--security-opt no-new-privileges:true empêche le conteneur de gagner de nouveaux privilèges, même si un binaire setuid était exécuté.",
+    "59": "\"$@\" transmet tous les arguments passés à la fonction act (comme -l ou -j lint) directement à la commande act dans le conteneur."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-11-29T08:59:28.070Z",
+  "durationMs": 29602,
+  "source": "index.md",
+  "sourceHash": "c4a01c036c2c5fd03c880c705830b6a5b978a37e",
+  "questions": [
+    {
+      "question": "stop pushing fix ci commits test workflow locally",
+      "anchor": ""
+    },
+    {
+      "question": "try act in a disposable docker container without installing anything",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "does act read my workflow yaml directly or do I need to convert the steps",
+      "anchor": "why-it-feels-like-the-real-ci"
+    },
+    {
+      "question": "how to point act at my own repo workflow files",
+      "anchor": "use-it-on-your-own-repository"
+    },
+    {
+      "question": "build a permanent docker image for act so I can rebuild it on a new machine",
+      "anchor": "give-act-a-permanent-home"
+    },
+    {
+      "question": "act zsh function bash shell alias modular rc file",
+      "anchor": "optional-make-it-an-act-command"
+    },
+    {
+      "question": "act flags list jobs run single job cache artifacts",
+      "anchor": "the-options-you-need"
+    },
+    {
+      "question": "run prettier and eslint locally in docker without a github account",
+      "anchor": "example-this-blogs-quality-checks"
+    },
+    {
+      "question": "test a deploy workflow locally with act before pushing",
+      "anchor": "example-a-deploy-workflow"
+    },
+    {
+      "question": "act reusable workflow github actions compose",
+      "anchor": "a-workflow-you-can-reuse"
+    }
+  ]
+}

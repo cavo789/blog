@@ -1,0 +1,5 @@
+$ act -j lint -P ubuntu-latest=node:24-bookworm
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS] ⭐ Run Main Run lint (ESLint + stylelint)
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS]   | $ yarn lint:js && yarn lint:css && yarn lint:types && yarn lint:snippets
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS]   ✅  Success - Main Run lint (ESLint + stylelint) [8.282250914s]
+[Code quality (ESLint + stylelint)/Lint JS/JSX and CSS] 🏁  Job succeeded

@@ -1,0 +1,3 @@
+$ act -l
+Stage  Job ID  Job name     Workflow name               Workflow file  Events
+0      deploy  Deploy site  Deploy site on example.com  deploy.yml     push,workflow_dispatch

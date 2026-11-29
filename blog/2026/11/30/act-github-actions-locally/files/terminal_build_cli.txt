@@ -1,0 +1,1 @@
+$ docker build -t act-cli ~/tools/act

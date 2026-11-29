@@ -1,0 +1,4 @@
+/demo # printf 'const answer = 42;\nconsole.log("Hello", answer);\n' > app.js
+/demo # act --quiet 2>&1 | grep 'Job '
+[Code quality/formatting] 🏁  Job succeeded
+[Code quality/lint      ] 🏁  Job succeeded

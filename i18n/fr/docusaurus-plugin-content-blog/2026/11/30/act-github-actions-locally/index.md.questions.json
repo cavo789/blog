@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-11-29T09:03:16.022Z",
+  "durationMs": 28164,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "e2b260e60fe59b8d7b6b86dae6b4d73caec959b0",
+  "questions": [
+    {
+      "question": "act github actions local sans push",
+      "anchor": ""
+    },
+    {
+      "question": "tester workflow prettier eslint dans un container docker jetable avec act",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "act simule le runner github actions ou c'est la vraie CI",
+      "anchor": "why-it-feels-like-the-real-ci"
+    },
+    {
+      "question": "lancer act sur mon propre repository github",
+      "anchor": "use-it-on-your-own-repository"
+    },
+    {
+      "question": "Dockerfile act github actions image reconstruisible",
+      "anchor": "give-act-a-permanent-home"
+    },
+    {
+      "question": "fonction shell act github actions .bashrc",
+      "anchor": "optional-make-it-an-act-command"
+    },
+    {
+      "question": "act options -j -l docker.sock",
+      "anchor": "the-options-you-need"
+    },
+    {
+      "question": "workflow github actions lint prettier eslint local act",
+      "anchor": "example-this-blogs-quality-checks"
+    },
+    {
+      "question": "act workflow déploiement docker local",
+      "anchor": "example-a-deploy-workflow"
+    },
+    {
+      "question": "act reusable workflow github actions local",
+      "anchor": "a-workflow-you-can-reuse"
+    },
+    {
+      "question": "arrêter les commits fix ci avant de pousser github actions",
+      "anchor": "conclusion"
+    }
+  ]
+}
