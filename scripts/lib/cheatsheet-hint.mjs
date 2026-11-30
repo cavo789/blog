@@ -86,6 +86,8 @@ const EQUIVALENTS = new Map([
     "snippets:judge",
     { fn: "snippets", args: (a) => (a.length === 0 ? ["judge"] : ["judge", ...a]) },
   ],
+  // `library` forwards every argument untouched to library-sort.mjs.
+  ["library:sort", { fn: "library" }],
   ["build", { fn: "build" }],
   ["format", { fn: "format" }],
 ]);

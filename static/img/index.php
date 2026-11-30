@@ -10,6 +10,35 @@ define('GALLERY_URL',  '/img');              // public URL prefix, no trailing s
 
 const IMAGE_EXT = ['avif', 'gif', 'ico', 'jpg', 'jpeg', 'png', 'svg', 'webp'];
 
+// ── Public page: read-only by construction ───────────────────────────────────
+// This gallery is reachable by anyone. It never writes, never accepts a body and never
+// uploads: anything other than GET/HEAD is refused before a single line of logic runs.
+// The only inputs are two query parameters — `dir`, collapsed by realpath() below, and
+// `q`, reduced to a whitelist by sanitizeQuery(). Every value printed goes through h().
+$method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+if ($method !== 'GET' && $method !== 'HEAD') {
+    http_response_code(405);
+    header('Allow: GET, HEAD');
+    exit;
+}
+header('X-Content-Type-Options: nosniff');
+header('Referrer-Policy: same-origin');
+header('X-Frame-Options: DENY');
+
+// Search terms: letters (any script, so "lémurien" works), digits, spaces and dashes —
+// nothing that can open a tag, a quote, a path or a pattern. 30 characters fit two real
+// keywords ("programmation docker" is already 20) and nothing longer is ever needed.
+const QUERY_MAX = 30;
+
+function sanitizeQuery(mixed $raw): string {
+    if (!is_string($raw)) {
+        return '';
+    }
+    $clean = preg_replace('/[^\p{L}\p{N} \-]+/u', '', $raw) ?? '';
+    $clean = trim(preg_replace('/\s+/u', ' ', $clean) ?? '');
+    return mb_substr($clean, 0, QUERY_MAX, 'UTF-8');
+}
+
 function resolveDir(string $param): string {
     if ($param === '') {
         return GALLERY_ROOT;
@@ -52,7 +81,8 @@ $subdirs = [];
 $files   = [];
 
 foreach (scandir($currentDir, SCANDIR_SORT_ASCENDING) ?: [] as $entry) {
-    if ($entry === '.' || $entry === '..') {
+    // Dot entries (`.htaccess`, work folders) are never listed.
+    if ($entry[0] === '.') {
         continue;
     }
     $full = $currentDir . DIRECTORY_SEPARATOR . $entry;
@@ -62,6 +92,61 @@ foreach (scandir($currentDir, SCANDIR_SORT_ASCENDING) ?: [] as $entry) {
         $files[] = $entry;
     }
 }
+
+// ── Search index (written by `library`) ─────────────────────────────────────
+// The nearest index.json at or above the current folder, never above GALLERY_ROOT. Its
+// entries are checked one by one — a path must be plain, stay inside the index's folder and
+// point at a real image — then only the ones under the current folder are handed to the page,
+// which filters them in the browser. The server never searches anything itself.
+
+function findIndex(string $dir): ?string {
+    for ($d = $dir; str_starts_with($d, GALLERY_ROOT); $d = dirname($d)) {
+        if (is_file($d . DIRECTORY_SEPARATOR . 'index.json')) {
+            return $d;
+        }
+        if ($d === GALLERY_ROOT) {
+            break;
+        }
+    }
+    return null;
+}
+
+function loadSearchEntries(string $indexDir, string $scopeDir): array {
+    $raw = file_get_contents($indexDir . DIRECTORY_SEPARATOR . 'index.json', false, null, 0, 4 * 1024 * 1024);
+    $data = is_string($raw) ? json_decode($raw, true) : null;
+    if (!is_array($data) || !is_array($data['items'] ?? null)) {
+        return [];
+    }
+    $str  = static fn($v): string => is_string($v) ? mb_substr($v, 0, 500, 'UTF-8') : '';
+    $list = static fn($v): array => is_array($v) ? array_values(array_map($str, array_slice(array_filter($v, 'is_string'), 0, 40))) : [];
+    $out  = [];
+    foreach ($data['items'] as $item) {
+        $file = $item['file'] ?? '';
+        if (!is_string($file) || !preg_match('#^[a-z0-9][a-z0-9/_-]*\.(png|jpe?g|webp|gif|avif)$#', $file) || str_contains($file, '..')) {
+            continue;
+        }
+        $abs = realpath($indexDir . DIRECTORY_SEPARATOR . $file);
+        if ($abs === false || !str_starts_with($abs, $scopeDir . DIRECTORY_SEPARATOR) || !is_file($abs)) {
+            continue;
+        }
+        $out[] = [
+            'url'  => publicUrl($abs),
+            'name' => basename($abs),
+            'title' => $str($item['title_fr'] ?? '') ?: $str($item['title_en'] ?? ''),
+            'text' => implode(' ', array_merge(
+                [$str($item['title_en'] ?? ''), $str($item['title_fr'] ?? ''),
+                 $str($item['description_en'] ?? ''), $str($item['description_fr'] ?? ''),
+                 $str($item['category'] ?? ''), $str($item['kind'] ?? ''), $file],
+                $list($item['keywords_en'] ?? null), $list($item['keywords_fr'] ?? null)
+            )),
+        ];
+    }
+    return $out;
+}
+
+$indexDir      = findIndex($currentDir);
+$searchEntries = $indexDir !== null ? loadSearchEntries($indexDir, $currentDir) : [];
+$query         = sanitizeQuery($_GET['q'] ?? '');
 
 // ── Breadcrumb ────────────────────────────────────────────────────────────────
 
@@ -572,10 +657,12 @@ $pageTitle = $currentRel !== '' ? basename($currentDir) . ' — Galerie' : 'Gale
     class="toolbar__search"
     id="search"
     type="search"
-    placeholder="Filtrer…"
+    placeholder="<?= $searchEntries ? 'Rechercher (anniversaire, lama…)' : 'Filtrer…' ?>"
+    value="<?= h($query) ?>"
+    maxlength="<?= QUERY_MAX ?>"
     autocomplete="off"
     spellcheck="false"
-    aria-label="Filtrer les images"
+    aria-label="<?= $searchEntries ? 'Rechercher par mot-clé' : 'Filtrer les images' ?>"
   >
   <button class="toolbar__btn" id="theme-toggle" title="Basculer thème clair/sombre" aria-label="Basculer le thème">
     <!-- sun -->
@@ -627,7 +714,7 @@ $pageTitle = $currentRel !== '' ? basename($currentDir) . ' — Galerie' : 'Gale
   <?php endif; ?>
 
   <!-- Images -->
-  <?php if (!empty($files)): ?>
+  <?php if (!empty($files) || $searchEntries): ?>
   <div class="section-hd" aria-hidden="true">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
       <path d="M21 3H3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM5 17l3.5-4.5 2.5 3 3.5-4.5L19 17H5Z"/>
@@ -718,6 +805,9 @@ $pageTitle = $currentRel !== '' ? basename($currentDir) . ' — Galerie' : 'Gale
 <!-- ── Toasts ── -->
 <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
 
+<?php if ($searchEntries): ?>
+<script type="application/json" id="search-index"><?= json_encode($searchEntries, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
+<?php endif; ?>
 <script>
 (function () {
   'use strict';
@@ -749,29 +839,104 @@ $pageTitle = $currentRel !== '' ? basename($currentDir) . ' — Galerie' : 'Gale
   var searchInput  = document.getElementById('search');
   var imageCount   = document.getElementById('image-count');
   var folderCards  = document.querySelectorAll('.folder-card');
+  var imageGrid    = document.getElementById('image-grid');
+  var QUERY_MAX    = <?= QUERY_MAX ?>;
+
+  // Same whitelist as sanitizeQuery() in PHP: the browser enforces it as you type, the server
+  // enforces it again on ?q=. Nothing typed here is ever sent anywhere but the address bar.
+  function sanitize(value) {
+    return value.replace(/[^\p{L}\p{N} -]+/gu, '').replace(/\s+/g, ' ').slice(0, QUERY_MAX);
+  }
+
+  // Accents and case folded away, so "lemurien" finds "lémurien" and "Lama" finds "lama".
+  function fold(value) {
+    return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
+
+  var indexEl = document.getElementById('search-index');
+  var entries = indexEl ? JSON.parse(indexEl.textContent) : null;
+  if (entries) {
+    entries.forEach(function (e) { e.haystack = fold(e.text); });
+  }
+  var originalCards = imageGrid ? Array.from(imageGrid.children) : [];
+  var originalCount = imageCount ? imageCount.textContent : '';
+
+  // Result cards are built with createElement/textContent only: the index is data, and data
+  // never reaches innerHTML.
+  function resultCard(entry, idx) {
+    var card = document.createElement('div');
+    card.className = 'image-card';
+    card.dataset.url = entry.url;
+    card.dataset.name = entry.name.toLowerCase();
+    card.dataset.idx = String(idx);
+    card.tabIndex = 0;
+    card.setAttribute('role', 'button');
+    card.setAttribute('aria-label', 'Aperçu de ' + entry.name);
+    card.title = entry.title;
+    var thumb = document.createElement('div');
+    thumb.className = 'image-card__thumb';
+    var img = document.createElement('img');
+    img.src = entry.url;
+    img.alt = entry.title || entry.name;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    thumb.appendChild(img);
+    var name = document.createElement('div');
+    name.className = 'image-card__name';
+    name.textContent = entry.name;
+    card.appendChild(thumb);
+    card.appendChild(name);
+    return card;
+  }
+
+  function runSearch(raw) {
+    var q = fold(raw).trim();
+
+    if (entries && imageGrid) {
+      // Indexed library: search the whole index below this folder, not just this page.
+      folderCards.forEach(function (card) { card.classList.toggle('hidden', q !== ''); });
+      imageGrid.replaceChildren();
+      if (q === '') {
+        originalCards.forEach(function (c) { imageGrid.appendChild(c); });
+        imageCount.textContent = originalCount;
+        return;
+      }
+      var terms = q.split(' ').filter(Boolean);
+      var hits = entries.filter(function (e) {
+        return terms.every(function (t) { return e.haystack.includes(t); });
+      });
+      hits.forEach(function (e, i) { imageGrid.appendChild(resultCard(e, i)); });
+      imageCount.textContent = String(hits.length);
+      return;
+    }
+
+    // Plain folder: filter what is on the page by file name, as before.
+    var visible = 0;
+    document.querySelectorAll('#image-grid .image-card').forEach(function (card) {
+      var match = q === '' || fold(card.dataset.name).includes(q);
+      card.classList.toggle('hidden', !match);
+      if (match) visible++;
+    });
+    folderCards.forEach(function (card) {
+      var match = q === '' || fold(card.dataset.name).includes(q);
+      card.classList.toggle('hidden', !match);
+    });
+    if (imageCount) {
+      imageCount.textContent = q === '' ? originalCount : String(visible);
+    }
+  }
 
   if (searchInput) {
     searchInput.addEventListener('input', function () {
-      var q = this.value.toLowerCase().trim();
-      var visible = 0;
-
-      // Filter image cards
-      document.querySelectorAll('#image-grid .image-card').forEach(function (card) {
-        var match = q === '' || card.dataset.name.includes(q);
-        card.classList.toggle('hidden', !match);
-        if (match) visible++;
-      });
-
-      // Filter folder cards
-      folderCards.forEach(function (card) {
-        var match = q === '' || card.dataset.name.toLowerCase().includes(q);
-        card.classList.toggle('hidden', !match);
-      });
-
-      if (imageCount) {
-        imageCount.textContent = q === '' ? '<?= count($files) ?>' : String(visible);
-      }
+      var clean = sanitize(this.value);
+      if (clean !== this.value) this.value = clean;
+      runSearch(clean);
+      // Keep the address bar shareable (?dir=…&q=…) without reloading or adding history.
+      var url = new URL(location.href);
+      if (clean.trim()) url.searchParams.set('q', clean.trim()); else url.searchParams.delete('q');
+      history.replaceState(null, '', url);
     });
+    if (searchInput.value) runSearch(searchInput.value);
   }
 
   // ── Modal ────────────────────────────────────────────────────────────────

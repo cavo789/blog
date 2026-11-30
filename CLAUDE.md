@@ -229,6 +229,16 @@ Governance rules in `AGENTS.md` — treat as binding.
   The part that must not be re-hand-rolled is `blankOutCodeSpans`: several articles **document**
   the component inside backticks, and a scan that counts those reports 15 dangling references on
   a corpus that has zero.
+- `library-sort.mjs` + `lib/library-{index,vision}.mjs` — the `library` command. Sorts the image
+  library with **local AI only**: Ollama vision (`code-quality`, ~8 s/image) names, tags (EN+FR)
+  and files each image under `static/img/library/<category>/`, rembg (container, stdin) cuts
+  `sticker`s out to transparent PNG. Sources: `.library/inbox/`, unindexed `library/` files, and
+  the unreferenced subfolders of `static/img/meerkat/` — whose **root and `emojis/` stay put**
+  (`/map` reads `emojis/` whole). Duplicates = dHash pre-selection **and** a local pixel-diff
+  test, because a variant (same scene, other score) is not a duplicate. Moves from `meerkat/`
+  get 301s in `static/img/meerkat/.htaccess`. The search lives in `static/img/index.php`
+  (client-side over `index.json`; GET/HEAD only, `q` whitelisted to 30 chars); test it with
+  `gallery`, since the dev server never runs PHP.
 - `generate-icon-bundle.mjs` — icon bundle.
 - `lib/anythingllm.mjs` — vector search against the local AnythingLLM workspaces (`blog`,
   `blog-fr`), **no chat model involved**. Three optional consumers: the specificity marks of
@@ -251,7 +261,7 @@ Governance rules in `AGENTS.md` — treat as binding.
 
 ### Devcontainer shell commands (`interactive.sh`)
 
-The 21 shell commands of the startup cheatsheet (`start`, `translate`, `run_ci`, …) are **not** in
+The 23 shell commands of the startup cheatsheet (`start`, `translate`, `run_ci`, …) are **not** in
 `interactive.sh` itself — that file is only a launcher. One module per cheatsheet category:
 
 ```text
@@ -266,6 +276,7 @@ The 21 shell commands of the startup cheatsheet (`start`, `translate`, `run_ci`,
     anythingllm.sh        # ai-index, ai-search, ai-related, ai-index-fr, ai-search-fr
     ci.sh                 # run_ci, _run_ci_links
     translation.sh        # translate
+    library.sh            # library, gallery
 ```
 
 A function that duplicates a yarn script should also be declared in `scripts/lib/cheatsheet-hint.mjs`,
@@ -284,7 +295,7 @@ bind-mounted `.devcontainer/scripts/interactive.sh`, sourced from `.bashrc` by `
 - `.dockerignore` excludes `.devcontainer/`, so `helpers/` needs its own `!` re-inclusion line.
 
 Get either wrong and the image ships a launcher with no modules — every shell in it starts on an
-empty cheatsheet. `welcome` listing 21 commands in 7 categories is the fastest check.
+empty cheatsheet. `welcome` listing 23 commands in 8 categories is the fastest check.
 
 ### TODO backlog
 

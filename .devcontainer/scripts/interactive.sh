@@ -48,6 +48,8 @@ export -f check
 export -f format
 export -f install_php
 export -f snippets
+export -f library
+export -f gallery
 # Private helper of snippets — not a cheatsheet command (no @cmd).
 export -f _snippets_help
 export -f tags

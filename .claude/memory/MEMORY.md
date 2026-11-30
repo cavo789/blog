@@ -55,3 +55,4 @@
 - [Minimal Host Tools](feedback_minimal_host_tools.md) — pas de npm/Node sur l hôte ; proposer d abord la commande VS Code / un container
 - [n8n Series](project_n8n_series.md) — article n8n réécrit 2026-11-21 (n°1 de la série), draft:true, reste : translate, eli5, commit ; libellés UI n8n 2.46.6 vérifiés
 - [Terminal From Files](feedback_terminal_from_files.md) — jamais de `<Terminal>` inline ; toujours `files/terminal_*.txt` + `source=`
+- [Image Library](project_image_library.md) — `library` (Ollama vision + rembg, 100 % local) trie meerkat/ → static/img/library ; `gallery` teste le PHP ; racine meerkat/ + emojis/ intouchables

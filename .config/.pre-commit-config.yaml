@@ -25,6 +25,10 @@ repos:
       - id: check-merge-conflict
       - id: check-added-large-files
         args: [--maxkb=1000]
+        # The untouched sources kept by `library` (scripts/library-sort.mjs): a Gemini image is
+        # routinely 1-2 MB, and an original that gets recompressed is no longer an original.
+        # What is PUBLISHED from them (static/img/library/) is still held to the limit.
+        exclude: '^\.library/originals/'
       - id: mixed-line-ending
         args: [--fix=lf]
         exclude: '\.(jpg|jpeg|png|webp|gif|svg|ico|bmp|woff2?|ttf|eot|pdf)$'
