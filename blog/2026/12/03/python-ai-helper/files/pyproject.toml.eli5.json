@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:57:51.778Z",
+  "source": "pyproject.toml",
+  "sourceHash": "896aa1f88c76e09a8dc3f1aab16b0330e57f5cc4",
+  "lang": "toml",
+  "textLang": "en",
+  "summary": "This is a project configuration file that defines a Python package called 'ai-maintenance-agent' and specifies how to build, test, and lint it. It declares that the package needs Python 3.13 or later, lists three required dependencies (libcst, requests, and pyyaml), and then configures three development tools: Ruff for code formatting and linting, mypy for type checking, and pytest for running tests.",
+  "explanations": {
+    "5": "This line requires anyone using this package to have Python version 3.13 or newer installed.",
+    "6": "This starts a list of packages that must be installed for this project to work.",
+    "12": "This section defines optional dependencies — packages only needed if you're developing the project, not if you just want to use it.",
+    "23": "This tells Ruff to store its cache files in a temporary directory that gets cleaned up by the system, rather than cluttering the project folder.",
+    "26": "This selects which code quality rules Ruff should enforce; for example 'E' means PEP 8 errors, 'F' means undefined names, 'I' means import sorting issues.",
+    "30": "This tells mypy to enforce strict type-checking rules, meaning it will catch more potential type-related bugs.",
+    "31": "This tells mypy not to complain when it can't find type information for external libraries, since not all packages provide type hints."
+  }
+}

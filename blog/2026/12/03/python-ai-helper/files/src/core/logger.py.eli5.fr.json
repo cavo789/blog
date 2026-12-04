@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:06:18.233Z",
+  "source": "logger.py",
+  "sourceHash": "a1a0b2d43f45c6edcb3e72e34ce7c27cf5c851dd",
+  "lang": "python",
+  "textLang": "fr",
+  "summary": "Cette classe AgentLogger fournit une méthode statique pour configurer le système de logging Python avec un format structuré et cohérent. Elle envoie les logs à la fois vers la sortie standard et vers un fichier, en ajustant le niveau de détail selon un paramètre verbose.",
+  "explanations": {
+    "3": "Final est un type hint qui indique que FORMAT ne peut pas être réassigné après sa déclaration initiale, garantissant une constante immuable.",
+    "7": "Cette chaîne FORMAT définit le modèle pour afficher chaque log : elle inclut l'horodatage, le niveau de sévérité (sur 8 caractères), le nom du logger et le message.",
+    "11": "Si verbose est True, on utilise DEBUG (très détaillé) ; sinon INFO (moins de messages). Cela contrôle la quantité de logs affichés.",
+    "12": "basicConfig configure le système de logging global de Python une seule fois avant tout usage.",
+    "16": "StreamHandler(sys.stdout) envoie les logs à la console (l'écran).",
+    "17": "FileHandler crée un gestionnaire qui écrit tous les logs dans le fichier /tmp/agent.log sur le disque.",
+    "20": "getLogger retourne l'instance du logger nommé 'AI-Agent' ; tous les appels avec ce même nom partageront cette instance."
+  }
+}

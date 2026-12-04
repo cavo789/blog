@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:57:31.115Z",
+  "source": "helper.py",
+  "sourceHash": "71bd027fa15f5f4baceab7744ea13f4d8b89c513",
+  "lang": "python",
+  "textLang": "en",
+  "summary": "This module provides a toolkit for common file operations like reading, writing, and deleting files using Python's Path class. Each function includes error handling and logging so that when something goes wrong, you get helpful messages rather than silent failures.",
+  "explanations": {
+    "7": "Final is a type hint that tells Python this variable won't be reassigned after initialization — it's used here to promise that logger will never point to a different object.",
+    "9": "We're storing the logger once at module load time so we can use it in all our functions; using __name__ makes the log messages show which module they came from.",
+    "14": "read_text() is a Path method that reads the entire file as a string in one go; encoding='utf-8' ensures we handle international characters correctly.",
+    "25": "mkdir with parents=True creates all missing parent directories if needed, and exist_ok=True means 'don't complain if they already exist'.",
+    "26": "We're storing the file mode ('a' for append or 'w' for write) in a variable so we can use it later; this is clearer than putting the conditional directly in the open() call.",
+    "38": "stat() gives us detailed information about the file like size and modification time; st_size and st_mtime are specific attributes for bytes and timestamp.",
+    "46": "This normalizes the extension format so whether someone passes 'txt' or '.txt', we always work with '.txt' internally.",
+    "47": "This builds a list by iterating through the directory, checking each item is a file and has the matching extension; suffix is the file extension part like '.txt'.",
+    "52": "We check exists() first to avoid raising an error if the file is already gone — this way safe_delete returns False instead of crashing."
+  }
+}

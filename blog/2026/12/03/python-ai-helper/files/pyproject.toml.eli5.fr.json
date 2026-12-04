@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:05:59.043Z",
+  "source": "pyproject.toml",
+  "sourceHash": "896aa1f88c76e09a8dc3f1aab16b0330e57f5cc4",
+  "lang": "toml",
+  "textLang": "fr",
+  "summary": "Ce fichier configure un projet Python appelé ai-maintenance-agent. Il spécifie les dépendances requises (libcst, requests, pyyaml), les dépendances optionnelles de développement (ruff, mypy, pytest), et configure les outils de qualité de code comme Ruff, mypy et pytest avec des paramètres stricts.",
+  "explanations": {
+    "5": "requires-python = \">=3.13\" signifie que ce projet a besoin de Python version 3.13 ou plus récente pour fonctionner.",
+    "21": "target-version = \"py313\" configure Ruff pour générer du code compatible avec Python 3.13.",
+    "23": "cache-dir = \"/tmp/.ruff_cache\" redirige le cache temporaire de Ruff vers le répertoire /tmp, qui est généralement un espace de stockage éphémère (temporaire) du système.",
+    "26": "select = [...] indique à Ruff quelles catégories d'erreurs vérifier : E (erreurs de style PEP 8), F (erreurs de logique), I (import), N (nommage), UP (modernisation), B (bugs), C4 (optimisations).",
+    "30": "strict = true active le mode strict de mypy, qui force à ajouter des annotations de type explicites partout et refuse les types imprécis.",
+    "31": "ignore_missing_imports = true dit à mypy de ne pas se plaindre si une bibliothèque n'a pas de fichier de types disponible."
+  }
+}

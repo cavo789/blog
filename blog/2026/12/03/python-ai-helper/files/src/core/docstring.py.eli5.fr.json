@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:06:07.746Z",
+  "source": "docstring.py",
+  "sourceHash": "a9f7c9d4c4ba43511aabec845a792476dba08225",
+  "lang": "python",
+  "textLang": "fr",
+  "summary": "Cette classe génère automatiquement des docstrings de module en utilisant un modèle de langage. Elle parse le code Python avec LibCST, détecte si une docstring existe déjà, appelle le LLM pour générer une description, nettoie la réponse, puis applique un transformateur CST pour insérer la docstring avant de formater le code avec ruff.",
+  "explanations": {
+    "19": "On retire les caractères de délimitation (backticks, guillemets, retours à la ligne) autour de la docstring pour obtenir juste le texte brut.",
+    "23": "On crée une ligne de statement CST contenant une expression string — c'est la syntaxe CST pour représenter une docstring Python avec les triples guillemets.",
+    "25": "On convertit body (qui est un tuple immuable dans CST) en liste pour pouvoir la modifier.",
+    "27": "Si on doit remplacer une docstring existante et qu'il y a du contenu, on retire le premier élément (l'ancienne docstring).",
+    "30": "On retourne le nœud Module modifié en changeant son body : on place la nouvelle docstring au début, puis on ajoute le reste du code après.",
+    "36": "On vérifie que le premier statement du module est bien une SimpleStatementLine — c'est le type de nœud CST qui contient une docstring.",
+    "37": "On accède au premier body du premier statement : dans CST, une SimpleStatementLine contient une liste d'expressions.",
+    "38": "On vérifie que ce premier statement est une expression (Expr) contenant une string simple — c'est la structure CST d'une docstring.",
+    "50": "On appelle le client LLM avec un prompt qui génère la docstring et un system message pour constrainer le modèle à répondre en tant que rédacteur technique.",
+    "55": "On itère ligne par ligne sur la réponse du LLM pour filtrer manuellement les contenus non désirés.",
+    "56": "On arrête de collecter les lignes dès qu'on rencontre une ligne qui commence par import, def, class ou logger — ces lignes indiquent que le LLM a devié du prompt.",
+    "61": "On crée un aperçu tronqué à 100 caractères en remplaçant les retours à la ligne par des espaces, suivi de '...' si la docstring est plus longue.",
+    "64": "On applique le transformateur CST au tree parsé, ce qui insère la nouvelle docstring au bon endroit dans l'AST.",
+    "67": "On pipe le code modifié dans ruff via stdin pour le reformater selon les conventions de style.",
+    "70": "text=True indique que subprocess doit traiter l'input et output comme des strings plutôt que comme des bytes."
+  }
+}

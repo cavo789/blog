@@ -28,13 +28,13 @@ endif
 	@# Calculate Mount Source and Target Name for single-file support
 	$(eval MOUNT_SRC=$(shell [ -f $(PROJECT_PATH) ] && realpath $$(dirname $(PROJECT_PATH)) || realpath $(PROJECT_PATH)))
 	$(eval TARGET_NAME=$(shell [ -f $(PROJECT_PATH) ] && basename $(PROJECT_PATH) || echo "."))
-	docker run --rm \
+	@docker run --rm \
 		-v "$(MOUNT_SRC):/app/project" \
 		--user $(UID):$(GID) \
 		--read-only \
 		--tmpfs /tmp:mode=1777 \
 		--add-host=host.docker.internal:host-gateway \
-		cavo789/ai-agent:latest --path /app/project/$(TARGET_NAME) --docstring --tests --run-tests --model $(MODEL) --verbose
+		cavo789/ai-agent:latest --path /app/project/$(TARGET_NAME) --docstring --tests --run-tests --model $(MODEL)
 
 compose-run:
 ifndef PROJECT_PATH

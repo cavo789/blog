@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:58:30.458Z",
+  "source": "unit_test.py",
+  "sourceHash": "deb9e8d34f8bd7b4a96d1d8d0d39d279f7d93e27",
+  "lang": "python",
+  "textLang": "en",
+  "summary": "This class generates unit tests for Python code using an AI language model, optionally formats them with a linter, and can run them with pytest. It skips regeneration if a test file already exists unless forced to overwrite, and handles test execution in a temporary directory to avoid permission issues.",
+  "explanations": {
+    "20": "file_path.parent gets the directory containing the source file, then we append a 'tests' subdirectory to it.",
+    "21": "mkdir with exist_ok=True creates the tests directory if it doesn't exist, but won't fail if it's already there.",
+    "22": "We're creating a test filename by prefixing 'test_' to the original filename — pytest looks for files matching this pattern.",
+    "25": "If the test file exists and force isn't True, we skip generation to avoid overwriting work someone may have done.",
+    "31": "file_path.stem extracts just the filename without the extension, so 'mycode.py' becomes 'mycode'.",
+    "34": "We call the AI model with a prompt asking for pytest code, and add an instruction to output only raw Python.",
+    "40": "ruff format automatically reformats the generated code to follow style rules.",
+    "41": "ruff check with --fix finds and automatically fixes linting issues.",
+    "47": "We add the source file's parent directory to PYTHONPATH so pytest can find and import the module being tested.",
+    "48": "Setting PYTHONDONTWRITEBYTECODE prevents Python from creating .pyc cache files during test execution.",
+    "53": "tempfile.TemporaryDirectory creates a throwaway folder that automatically deletes itself when we're done, letting tests write files safely.",
+    "55": "The 'no:cacheprovider' flag tells pytest not to use its caching plugin, which helps in read-only container environments.",
+    "59": "cwd changes pytest's working directory to the temporary folder, so any files tests create go there instead of the read-only app directory.",
+    "64": "pytest's last output line contains the summary like '5 passed in 0.02s'; we strip the leading and trailing '=' characters for a clean message."
+  }
+}

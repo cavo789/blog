@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-04T08:12:13.711Z",
+  "durationMs": 27161,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "adcb31730a1b31dbce377124f43c0511f269349d",
+  "questions": [
+    {
+      "question": "générer docstring + tests pytest automatiquement ollama local docker",
+      "anchor": ""
+    },
+    {
+      "question": "un outil qui lit mes scripts python et écrit les docstrings et les tests tout seul",
+      "anchor": "what-ai-agent-does-for-you"
+    },
+    {
+      "question": "comment garantir que le code ne sort jamais de la machine avec un modèle LLM local",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "build image docker ai-agent depuis les fichiers sources sans docker hub",
+      "anchor": "build-the-image"
+    },
+    {
+      "question": "lancer l'agent sur un dossier entier de scripts python sans docstring",
+      "anchor": "run-it-on-your-own-project"
+    },
+    {
+      "question": "relancer la commande sans régénérer les fichiers déjà traités",
+      "anchor": "running-it-again"
+    },
+    {
+      "question": "génération de tests pytest pour un script avec des imports pip",
+      "anchor": "scripts-with-third-party-imports"
+    },
+    {
+      "question": "docker run ai-agent sans makefile",
+      "anchor": "without-make"
+    },
+    {
+      "question": "insertion docstring en première instruction AST python sans réécrire les fonctions",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "pipeline docstring → fichier pytest → exécution en moins de 4 secondes",
+      "anchor": "the-pipeline"
+    },
+    {
+      "question": "flags docker run --read-only --user pour un agent de génération",
+      "anchor": "the-docker-run-flags"
+    },
+    {
+      "question": "agent.yaml configuration ai-agent docker compose",
+      "anchor": "agentyaml-and-make-compose-run"
+    }
+  ]
+}

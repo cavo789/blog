@@ -1,0 +1,8 @@
+$ cd %%project=/home/me/dev/my-project%%
+$ docker run --rm \
+    -v "$PWD:/app/project" \
+    --user "$(id -u):$(id -g)" \
+    --read-only \
+    --tmpfs /tmp:mode=1777 \
+    --add-host=host.docker.internal:host-gateway \
+    cavo789/ai-agent:latest --path /app/project --docstring --tests --run-tests --model qwen2.5-coder:7b

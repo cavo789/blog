@@ -1,0 +1,1 @@
+$ docker exec -it ollama ollama pull qwen2.5-coder:7b

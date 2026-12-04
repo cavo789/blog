@@ -1,5 +1,5 @@
 """
-This module provides functions for reading and writing text files, retrieving file information, listing files by extension, and safely deleting files. It includes error handling to log issues and raise exceptions when necessary.
+This module provides functions for reading, writing, and managing files, including reading and writing text content, getting file information, listing files by extension, and safely deleting files. It includes error handling and logging to provide feedback on operations.
 """
 
 import logging

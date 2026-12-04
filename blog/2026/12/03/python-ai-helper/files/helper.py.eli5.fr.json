@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:05:47.053Z",
+  "source": "helper.py",
+  "sourceHash": "71bd027fa15f5f4baceab7744ea13f4d8b89c513",
+  "lang": "python",
+  "textLang": "fr",
+  "summary": "Ce module fournit des utilitaires pour manipuler des fichiers : lire et écrire du contenu texte, récupérer des métadonnées de fichiers, lister les fichiers par extension, et supprimer des fichiers de manière sécurisée. Chaque fonction inclut la gestion des erreurs et enregistre les problèmes rencontrés dans les logs.",
+  "explanations": {
+    "7": "Final est un annotation de type indiquant que cette variable ne sera pas réassignée après son initialisation.",
+    "9": "On crée un logger spécifique au module courant, utilisé pour enregistrer les événements et erreurs tout au long du fichier.",
+    "14": "read_text() est une méthode de Path qui charge le contenu entier du fichier en mémoire en tant que chaîne.",
+    "25": "mkdir() crée tous les répertoires parents nécessaires s'ils n'existent pas déjà, grâce aux flags parents=True et exist_ok=True.",
+    "26": "La variable mode stocke soit \"a\" (append, ajouter à la fin du fichier) soit \"w\" (write, remplacer le fichier) selon le paramètre append.",
+    "38": "stat() récupère les métadonnées du fichier comme sa taille et la date de dernière modification.",
+    "46": "On ajoute un point au début de l'extension si l'utilisateur l'a oublié, pour normaliser le format.",
+    "47": "Cette liste en compréhension itère sur les fichiers du répertoire et ne garde que ceux dont le suffixe (l'extension) correspond exactement.",
+    "52": "On vérifie que le fichier existe avant de le supprimer pour éviter une exception si quelqu'un l'a déjà supprimé.",
+    "53": "unlink() supprime le fichier de manière permanente."
+  }
+}

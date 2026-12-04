@@ -3,6 +3,7 @@
 import logging
 import os
 import subprocess
+import tempfile
 from pathlib import Path
 
 from core.llm import OllamaClient
@@ -27,7 +28,8 @@ class UnitTestTask:
 
         prompt = (
             f"Generate a pytest file for the following code. "
-            f"Import using 'from {file_path.stem} import *'.\n\n{code}"
+            f"Import using 'from {file_path.stem} import *'. "
+            f"Prefer real objects and pytest fixtures (tmp_path, monkeypatch) over unittest.mock.\n\n{code}"
         )
         test_code = self.llm.call(prompt, "Output ONLY raw Python code.")
 
@@ -45,15 +47,22 @@ class UnitTestTask:
                 env["PYTHONPATH"] = f"{file_path.parent}:{env.get('PYTHONPATH', '')}"
                 env["PYTHONDONTWRITEBYTECODE"] = "1"
 
-                res = subprocess.run(
-                    ["pytest", "-v", "-p", "no:cacheprovider", str(test_path)],
-                    capture_output=True,
-                    text=True,
-                    env=env,
-                )
+                # Generated tests often write files relative to the current directory.
+                # The container is read-only (/app included), so run pytest from a
+                # throw-away folder on the /tmp tmpfs instead.
+                with tempfile.TemporaryDirectory() as work_dir:
+                    res = subprocess.run(
+                        ["pytest", "-v", "--tb=short", "-p", "no:cacheprovider", str(test_path)],
+                        capture_output=True,
+                        text=True,
+                        env=env,
+                        cwd=work_dir,
+                    )
 
                 if res.returncode == 0:
-                    self.log.info(f"✓ Tests PASSED for {file_path.name}")
+                    # Last line of pytest's output, e.g. "5 passed in 0.02s".
+                    summary = res.stdout.strip().splitlines()[-1].strip("= ")
+                    self.log.info(f"✓ Tests PASSED for {file_path.name} ({summary})")
                     self.log.debug(f"Pytest Output:\n{res.stdout.strip()}")
                 else:
                     self.log.error(f"✗ Tests FAILED for {file_path.name}")

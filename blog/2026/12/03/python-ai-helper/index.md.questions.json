@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-04T08:07:14.338Z",
+  "durationMs": 39167,
+  "source": "index.md",
+  "sourceHash": "d4695f18c170756107aa2892ab0cc45cae6c0543",
+  "questions": [
+    {
+      "question": "local ollama auto docstring pytest python docker",
+      "anchor": ""
+    },
+    {
+      "question": "auto-generate a docstring and a pytest file from a single python script",
+      "anchor": "what-ai-agent-does-for-you"
+    },
+    {
+      "question": "why does the agent insert the docstring via AST instead of letting the model rewrite the file",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "build ai-agent docker image locally pull ollama model make build",
+      "anchor": "build-the-image"
+    },
+    {
+      "question": "run docstring test agent on one python file absolute path docker",
+      "anchor": "run-it-on-your-own-project"
+    },
+    {
+      "question": "re-run python docstring generator skip files that already have tests",
+      "anchor": "running-it-again"
+    },
+    {
+      "question": "python script with third-party pip imports docstring generation container",
+      "anchor": "scripts-with-third-party-imports"
+    },
+    {
+      "question": "run ai-agent docker without makefile",
+      "anchor": "without-make"
+    },
+    {
+      "question": "how the docstring and test generation pipeline works step by step",
+      "anchor": "the-pipeline"
+    },
+    {
+      "question": "docker run flags mount project folder ollama python agent",
+      "anchor": "the-docker-run-flags"
+    },
+    {
+      "question": "agent.yaml make compose-run docker configuration",
+      "anchor": "agentyaml-and-make-compose-run"
+    }
+  ]
+}

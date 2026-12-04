@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:58:24.078Z",
+  "source": "logger.py",
+  "sourceHash": "a1a0b2d43f45c6edcb3e72e34ce7c27cf5c851dd",
+  "lang": "python",
+  "textLang": "en",
+  "summary": "This code creates a helper class for setting up consistent logging across an application. When you call the setup method, it configures Python's logging system to output messages in a standard format to both the console and a file, with the detail level depending on whether verbose mode is enabled.",
+  "explanations": {
+    "3": "Final is a type hint that tells Python this variable should never be reassigned after its initial value is set.",
+    "7": "FORMAT is a string that defines how each log message should look—it includes the timestamp, severity level, logger name, and the actual message.",
+    "11": "This checks the verbose flag to decide whether to show DEBUG-level messages (very detailed) or just INFO-level and above (less chatty).",
+    "15": "Handlers are the destinations where log messages go; we're setting up two of them here.",
+    "16": "StreamHandler sends log messages to stdout, which means they'll appear in the console/terminal.",
+    "17": "FileHandler automatically creates and writes log messages to the specified file path on disk."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:06:30.976Z",
+  "source": "unit_test.py",
+  "sourceHash": "deb9e8d34f8bd7b4a96d1d8d0d39d279f7d93e27",
+  "lang": "python",
+  "textLang": "fr",
+  "summary": "Cette classe génère des fichiers de tests unitaires pour du code Python en utilisant un client LLM, puis les formate avec ruff et optionnellement les exécute avec pytest. Elle vérifie d'abord si le fichier de test existe déjà pour éviter les régénérations inutiles, sauf si le flag force est activé.",
+  "explanations": {
+    "20": "file_path.parent récupère le répertoire contenant le fichier source, puis on crée un sous-dossier 'tests' à cet endroit.",
+    "22": "On construit le chemin du fichier test en préfixant le nom du fichier source par 'test_', ce qui suit la convention de pytest pour découvrir les tests.",
+    "31": "file_path.stem extrait juste le nom du fichier sans l'extension (par exemple 'module' de 'module.py'), utilisé dans l'import généré.",
+    "34": "On appelle le client LLM avec un prompt qui demande de générer du code pytest, et on force une réponse en code Python brut.",
+    "40": "subprocess.run exécute ruff format pour reformater le code généré selon les standards de style du projet.",
+    "47": "On ajoute le répertoire parent du fichier source à PYTHONPATH pour que les imports relatifs dans les tests puissent trouver le module à tester.",
+    "48": "PYTHONDONTWRITEBYTECODE empêche Python de créer des fichiers .pyc, ce qui est utile dans les conteneurs en lecture seule.",
+    "53": "tempfile.TemporaryDirectory crée un dossier temporaire qui sera automatiquement supprimé après le bloc, servant d'espace de travail sécurisé pour pytest.",
+    "59": "cwd=work_dir change le répertoire courant de pytest pour qu'il s'exécute dans le dossier temporaire au lieu du conteneur en lecture seule.",
+    "64": "On extrait la dernière ligne de la sortie pytest (le résumé comme '5 passed in 0.02s'), puis on enlève les caractères '=' pour nettoyer l'affichage."
+  }
+}

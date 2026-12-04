@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:57:34.079Z",
+  "source": "test_helper.py",
+  "sourceHash": "1c8cdef23aa7232093588896f11623ac37937b37",
+  "lang": "python",
+  "textLang": "en",
+  "summary": "This file contains unit tests for file handling functions like reading, writing, and listing files. It uses pytest fixtures to create temporary files and directories for testing, then verifies that each function behaves correctly.",
+  "explanations": {
+    "6": "A pytest.fixture decorator marks this function as a reusable test setup that pytest will automatically call before tests that request it.",
+    "7": "tmp_path is a built-in pytest fixture that provides a temporary directory unique to each test, automatically cleaned up afterward.",
+    "8": "The / operator creates a path by joining the directory with a filename, treating tmp_path as a Path object rather than a string.",
+    "31": "The .touch() method creates an empty file at that path, similar to the touch command in Unix.",
+    "36": "This checks that every file in the returned list ends with .txt by using a generator expression inside all(), which returns True only if all items match."
+  }
+}

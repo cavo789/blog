@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:57:42.237Z",
+  "source": "makefile",
+  "sourceHash": "233a444246137c600847029855e50b545b237f28",
+  "lang": "makefile",
+  "textLang": "en",
+  "summary": "This Makefile provides commands to build and run a Docker-based AI agent tool that analyzes code projects. It has three main targets: `build` creates a Docker image with the current user's ID, `run` executes the agent on a specified project or file, and `compose-run` runs it via Docker Compose with hot-reload. The script intelligently handles both directory and single-file inputs, mounting the appropriate source and calculating the target path.",
+  "explanations": {
+    "2": "The `?=` operator sets MODEL to a default value only if it hasn't been set already from the command line or environment, allowing users to override it with `make run MODEL=different-model`.",
+    "5": "This captures the current user's numeric ID using the `id -u` shell command and stores it in the UID variable so the Docker container runs with the same user permissions.",
+    "6": "Same as UID but for the group ID, ensuring the container process has matching group permissions to avoid file permission issues.",
+    "8": "`.PHONY` tells Make that these target names are commands, not files, so Make won't skip them if a file with that name happens to exist.",
+    "21": "`ifndef` checks if a variable is undefined; if PROJECT_PATH wasn't provided, the error message stops execution immediately.",
+    "24": "This shell condition checks if the path provided actually exists; if not, it prints an error and exits rather than trying to run with an invalid path.",
+    "29": "This evaluates whether PROJECT_PATH is a file or directory—if it's a file, it gets the directory containing it; otherwise, it uses the path as-is. This determines what folder to mount into Docker.",
+    "30": "If PROJECT_PATH is a file, extract just the filename; if it's a directory, use `.` to represent the current directory. This target path is later used in the Docker run command.",
+    "32": "The `-v` flag mounts the source directory into the container at `/app/project`, making it available inside Docker.",
+    "33": "Runs the container process with the same user and group IDs as your host machine, so files created in the container have the correct ownership.",
+    "34": "Makes the filesystem read-only inside the container for security, preventing accidental modifications to source code.",
+    "35": "`--tmpfs` creates a temporary writable filesystem in `/tmp` for the container (mode=1777 gives full permissions), allowing temporary files without violating the read-only constraint.",
+    "36": "Allows the container to reach services on your host machine via the special hostname `host.docker.internal`.",
+    "44": "Same logic as line 29—determine whether to mount a file's parent directory or the directory itself.",
+    "47": "Passes environment variables to the `docker compose` command, which the compose configuration will use to populate the service definition."
+  }
+}

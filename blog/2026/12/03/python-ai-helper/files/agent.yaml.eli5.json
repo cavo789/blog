@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:58:01.909Z",
+  "source": "agent.yaml",
+  "sourceHash": "e436c3c19abd1278dbbd28a0cb59ef58cb6ef338",
+  "lang": "yaml",
+  "textLang": "en",
+  "summary": "This is a configuration file for an AI maintenance agent that automatically generates documentation and tests for code. It specifies which language model to use, toggles for different maintenance tasks, connection details for the local Ollama LLM service, and behavioral settings like logging verbosity and output creativity.",
+  "explanations": {
+    "7": "This specifies the exact model name and size that the agent will request from Ollama — it needs to match a model you've already downloaded locally.",
+    "11": "When true, this makes the agent print out detailed debugging information like the exact questions it asks the LLM and what answers it gets back.",
+    "15": "When false, the agent skips processing files that already have documentation or tests to save time; when true, it regenerates them anyway.",
+    "38": "Instead of localhost, this special hostname allows a Docker container running the agent to reach the Ollama service on your computer's host machine.",
+    "42": "This is a timeout in seconds — if the LLM takes longer than 300 seconds to respond, the agent will give up and stop waiting.",
+    "46": "Temperature controls how much the LLM can be creative or random in its output; 0.0 means strictly follow patterns with no randomness, which is important for generating reliable code."
+  }
+}

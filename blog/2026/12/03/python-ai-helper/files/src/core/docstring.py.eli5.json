@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:58:20.727Z",
+  "source": "docstring.py",
+  "sourceHash": "a9f7c9d4c4ba43511aabec845a792476dba08225",
+  "lang": "python",
+  "textLang": "en",
+  "summary": "This class automatically generates and inserts docstrings into Python files using an AI language model. It parses the code with LibCST, checks if a docstring already exists, calls an LLM to generate one if needed, cleans up the response, and then uses the ruff formatter to write the modified code back to the file.",
+  "explanations": {
+    "5": "LibCST is a library for parsing and transforming Python code while preserving exact formatting and comments—unlike the built-in ast module which loses that detail.",
+    "17": "This inner class extends LibCST's tree visitor to modify the parsed code structure; it will be used later to inject the generated docstring.",
+    "19": "We strip backticks and quotes from the LLM's response because it might wrap the docstring in markdown formatting, which we need to remove.",
+    "23": "We're creating a docstring node using LibCST's syntax objects—SimpleString holds the actual text, Expr wraps it, and SimpleStatementLine makes it a valid statement.",
+    "25": "We convert the tuple of statements into a list so we can manipulate it—tuples are immutable in Python.",
+    "27": "If we're replacing an existing docstring and the file isn't empty, we skip the first statement (which is the old docstring).",
+    "36": "We check if the first item in the code body is a simple statement line, which is where module-level docstrings always appear.",
+    "37": "We drill down into the statement to get the actual expression inside it—body[0] is the statement, body[0].body[0] is the content.",
+    "38": "We verify the expression contains a string literal, which confirms this is an actual docstring and not just any string.",
+    "53": "We scan the LLM response for Python keywords that shouldn't be in a docstring; if found, we know the model didn't follow instructions properly.",
+    "56": "We stop processing lines once we hit a Python definition keyword—anything before that point is text we want to keep.",
+    "61": "We create a preview by truncating to 100 characters and replacing newlines with spaces so it fits nicely in a log message.",
+    "64": "We apply the transformer to the parsed code tree, which injects our docstring at the top and removes the old one if needed.",
+    "67": "We pipe the modified code through ruff (a code formatter) via subprocess to ensure consistent formatting before writing.",
+    "69": "The input parameter passes our modified code as a string to ruff's stdin, and text=True tells subprocess to treat it as text not bytes."
+  }
+}

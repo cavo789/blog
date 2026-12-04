@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:05:41.841Z",
+  "source": "compose.yaml",
+  "sourceHash": "70394017e094fb987484b2acd3d3e4d949f42bd2",
+  "lang": "yaml",
+  "textLang": "fr",
+  "summary": "Ce fichier Docker Compose définit un service nommé ai-agent qui construit une image Docker sécurisée avec un système de fichiers racine en lecture seule, monte des volumes pour le développement en direct et la configuration, et configure les variables d'environnement nécessaires pour que l'agent se connecte à un service Ollama local.",
+  "explanations": {
+    "5": "La section args passe des arguments de build au Dockerfile; les valeurs ${UID:-1000} et ${GID:-1000} utilisent les variables d'environnement UID et GID du système hôte, avec 1000 comme valeur par défaut si elles ne sont pas définies.",
+    "10": "read_only: true rend le système de fichiers racine du conteneur immuable pour des raisons de sécurité, empêchant toute modification accidentelle des fichiers système.",
+    "12": "no-new-privileges:true empêche le processus du conteneur de gagner des permissions supplémentaires, même s'il escalade les privilèges.",
+    "15": "tmpfs crée un système de fichiers temporaire en mémoire pour le répertoire /tmp avec les permissions 1777, utilisé pour les fichiers volatiles et les logs sans persister sur le disque.",
+    "21": "${MOUNT_SRC} est une variable d'environnement qui sera remplacée au moment de l'exécution pour monter le répertoire du projet à analyser dans le conteneur.",
+    "23": "OLLAMA_URL pointe vers host.docker.internal:11434, ce qui permet au conteneur d'accéder au service Ollama tournant sur la machine hôte.",
+    "26": "extra_hosts ajoute une entrée DNS dans le conteneur qui associe host.docker.internal à la passerelle réseau de l'hôte, facilitant la communication avec les services s'exécutant sur le système hôte."
+  }
+}

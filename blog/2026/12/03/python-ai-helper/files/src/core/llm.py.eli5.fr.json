@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:06:14.036Z",
+  "source": "llm.py",
+  "sourceHash": "76bb486231f419e2881a10f36a46211009c9c98a",
+  "lang": "python",
+  "textLang": "fr",
+  "summary": "Cette classe fournit un client pour communiquer avec l'API Ollama, un service d'exécution de modèles de langage. Elle envoie des prompts à Ollama, récupère les réponses et extrait le code présent dans les réponses — soit en parsant les blocs markdown, soit en filtrant les réponses conversationnelles bavards.",
+  "explanations": {
+    "14": "On construit l'URL complète vers l'endpoint /api/generate d'Ollama en combinant l'URL de base fournie avec le chemin API spécifique.",
+    "17": "On obtient un logger nommé 'AI-Agent' pour enregistrer les erreurs et les informations de diagnostic concernant les appels Ollama.",
+    "26": "On passe la température — un paramètre contrôlant la créativité du modèle — dans une sous-clé 'options' du payload.",
+    "29": "On effectue une requête POST synchrone avec un timeout de 300 secondes pour éviter que le client ne reste bloqué indéfiniment.",
+    "30": "Cette ligne lève une exception si le serveur retourne un code d'erreur HTTP (4xx ou 5xx).",
+    "31": "On extrait le champ 'response' de la réponse JSON, puis on supprime les espaces blancs superflus.",
+    "38": "On vérifie que e.response existe avant d'y accéder, car certaines exceptions requests n'ont pas toujours une réponse associée.",
+    "40": "On essaie de parser la réponse comme JSON pour récupérer le message d'erreur détaillé qu'Ollama fournit.",
+    "41": "Si la réponse n'est pas du JSON valide, ValueError est levée et on bascule sur le texte brut de la réponse.",
+    "48": "On utilise une regex avec le flag DOTALL pour capturer tout contenu entre des délimiteurs de bloc de code (incluant les sauts de ligne).",
+    "50": "On retourne le contenu du bloc de code capturé (group(1)) après suppression des espaces blanks en début/fin.",
+    "54": "On filtre les lignes qui contiennent des phrases conversationnelles courantes que les LLMs rajoutent avant leur réponse technique."
+  }
+}

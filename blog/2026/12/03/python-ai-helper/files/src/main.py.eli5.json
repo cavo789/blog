@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:58:07.808Z",
+  "source": "main.py",
+  "sourceHash": "e540561aedf4f0bdc26d1c5c85bc2ad264764b31",
+  "lang": "python",
+  "textLang": "en",
+  "summary": "This is the main entry point for an AI maintenance agent that reads Python files and uses a large language model to automatically generate or update docstrings and unit tests. The orchestrator coordinates the work: it parses command-line arguments and a YAML configuration file, finds all target Python files in a directory (or processes a single file), and then runs requested maintenance tasks on each one while tracking how long everything takes.",
+  "explanations": {
+    "20": "This constructor takes two things: a dictionary of configuration settings and the parsed command-line arguments, storing both so the orchestrator can reference them later.",
+    "23": "This sets up logging, using the verbose flag from either the command line (args.verbose) or the config file, with a fallback to False if neither is specified.",
+    "25": "The model name comes from the command line if provided (args.model), otherwise falls back to the config file, and if that's missing too, defaults to a specific Qwen model.",
+    "26": "This gets the URL for the AI model service from an environment variable first; if that's not set, it checks the config file; if that's not there either, it uses a Docker-specific default URL.",
+    "32": "This method takes a file or directory path and returns a list of Python files to process, handling both single files and directory recursion.",
+    "41": "The rglob method recursively searches for all files matching the pattern (all .py files), and the if condition filters out test files and main.py since we don't want to modify those.",
+    "58": "This determines whether to overwrite existing files, checking the command-line flag first, then falling back to the config file setting.",
+    "61": "If we're processing a single file, show just the filename; if it's a directory, show the relative path so users can see where nested files are located.",
+    "81": "This converts the elapsed time in seconds into minutes and seconds, so 125 seconds becomes '2m 5.00s' instead of staying as a large decimal number."
+  }
+}

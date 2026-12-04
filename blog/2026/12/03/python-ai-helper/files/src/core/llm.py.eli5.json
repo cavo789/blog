@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:58:12.648Z",
+  "source": "llm.py",
+  "sourceHash": "76bb486231f419e2881a10f36a46211009c9c98a",
+  "lang": "python",
+  "textLang": "en",
+  "summary": "This is an Ollama LLM client that sends prompts to a local language model API and extracts useful code or text from the response. It handles errors gracefully by extracting detailed error messages from the API, and it cleans up the model's output by either extracting code blocks or filtering out common conversational filler.",
+  "explanations": {
+    "5": "Final is a type hint that tells Python this variable won't be reassigned after initialization — it's a way to mark constants.",
+    "14": "The f-string builds the full API endpoint URL by appending '/api/generate' to whatever base URL was provided.",
+    "29": "The timeout=300 means if the Ollama server doesn't respond within 300 seconds, the request will fail rather than hang forever.",
+    "30": "raise_for_status() is a shortcut that automatically throws an exception if the HTTP status code indicates an error (like 404 or 500).",
+    "38": "We check if e.response exists because some request exceptions don't have a response object — for example, if the server is completely unreachable.",
+    "41": "We catch ValueError because if the error response body isn't valid JSON, calling .json() will throw that exception.",
+    "48": "This regex looks for code blocks wrapped in triple backticks, optionally labeled as python, and captures everything inside using (.*?) — the ? makes it non-greedy so it stops at the first closing backticks.",
+    "54": "This line filters out lines that contain any of the common filler phrases, keeping only the actual content the model generated."
+  }
+}

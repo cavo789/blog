@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:05:55.243Z",
+  "source": "makefile",
+  "sourceHash": "233a444246137c600847029855e50b545b237f28",
+  "lang": "makefile",
+  "textLang": "fr",
+  "summary": "Ce Makefile configure et exécute un conteneur Docker pour un agent IA qui analyse du code. Il définit un modèle par défaut, capture les IDs utilisateur et groupe du système, puis fournit des cibles pour construire l'image Docker et lancer l'agent sur un projet ou un fichier spécifique, soit directement avec Docker soit via Docker Compose.",
+  "explanations": {
+    "2": "Le symbole ?= signifie que MODEL reçoit la valeur qwen2.5-coder:7b seulement si elle n'est pas déjà définie ailleurs (par exemple en ligne de commande).",
+    "5": "$(shell id -u) exécute la commande shell id -u qui retourne l'ID numérique de l'utilisateur courant, puis l'assigne à la variable UID.",
+    "6": "De même, $(shell id -g) récupère l'ID du groupe courant pour le stocker dans GID.",
+    "8": ".PHONY déclare que build, run et help sont des cibles fictives (pas des fichiers réels) pour que make les exécute toujours.",
+    "21": "ifndef PROJECT_PATH vérifie si la variable PROJECT_PATH n'est pas définie ; si c'est le cas, l'exécution s'arrête avec un message d'erreur.",
+    "29": "$(eval ...) évalue une expression et la stocke dans une variable Makefile ; ici on teste si PROJECT_PATH est un fichier, puis on récupère soit le répertoire parent soit le répertoire lui-même avec realpath.",
+    "30": "De la même manière, on définit TARGET_NAME en extrayant le nom du fichier si c'est un fichier, ou en utilisant \".\" si c'est un répertoire.",
+    "31": "@docker run lance un conteneur Docker en supprimant le symbole @, ce qui affiche la commande exécutée.",
+    "32": "-v monte le répertoire ou fichier source de l'hôte dans le conteneur à /app/project.",
+    "33": "--user $(UID):$(GID) exécute le conteneur avec les mêmes IDs utilisateur et groupe que l'utilisateur hôte pour éviter les problèmes de permissions.",
+    "34": "--read-only rend le système de fichiers du conteneur en lecture seule pour plus de sécurité.",
+    "35": "--tmpfs /tmp:mode=1777 crée un répertoire temporaire en mémoire avec les permissions appropriées pour que n'importe quel utilisateur puisse y écrire.",
+    "36": "--add-host=host.docker.internal:host-gateway permet au conteneur de communiquer avec la machine hôte via ce nom d'hôte spécial.",
+    "47": "On exporte les variables UID, GID, MOUNT_SRC et TARGET_NAME comme variables d'environnement pour que docker compose y accède.",
+    "50": "docker compose run exécute le service ai-agent défini dans le fichier docker-compose.yml avec les arguments supplémentaires passés à l'agent."
+  }
+}

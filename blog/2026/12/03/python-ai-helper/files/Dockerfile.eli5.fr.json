@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:05:31.812Z",
+  "source": "Dockerfile",
+  "sourceHash": "72756d6cd9610353e04ea51f3463b2569afb459a",
+  "lang": "docker",
+  "textLang": "fr",
+  "summary": "Ce Dockerfile construit une image Python en deux étapes : d'abord on compile les dépendances du projet dans un stage builder, puis on crée une image runtime épurée qui copie seulement ce qui est nécessaire, en configurant un utilisateur non-root pour des raisons de sécurité et en définissant le point d'entrée pour exécuter l'application.",
+  "explanations": {
+    "1": "Cette directive indique à Docker d'utiliser la syntaxe Dockerfile améliorée version 1, qui permet d'accéder à des fonctionnalités modernes comme les cache mount.",
+    "3": "Le mot-clé AS builder nomme ce premier stage de build, ce qui permet de le référencer plus tard pour copier uniquement les artefacts compilés.",
+    "10": "On crée une structure de répertoires minimale avec un fichier __init__.py vide pour que pip puisse installer le package correctement avec pip install .",
+    "12": "Le mount de type cache /root/.cache/pip persiste le cache pip entre les builds, ce qui accélère les installations de dépendances lors des builds suivants.",
+    "13": "L'option --prefix=/install fait installer pip les packages dans /install au lieu du répertoire système, facilitant leur copie sélective à l'étape suivante.",
+    "17": "Ces arguments permettent de passer en paramètres les identifiants numériques de l'utilisateur lors du build (par exemple docker build --build-arg USER_ID=1001).",
+    "20": "On crée un groupe et un utilisateur non-root nommés agentgroup et agentuser, par sécurité, plutôt que d'exécuter l'application en tant que root.",
+    "24": "On copie les dépendances compilées du stage builder directement dans /usr/local du runtime, sans avoir besoin du code source de compilation.",
+    "32": "HOME=/tmp configure le répertoire home de l'utilisateur, PYTHONPATH ajoute /app/src au chemin de recherche des modules Python, et PYTHONDONTWRITEBYTECODE=1 empêche Python de générer des fichiers .pyc.",
+    "36": "ENTRYPOINT définit que le conteneur lancera toujours python src/main.py par défaut, ce qui est le point d'entrée principal de l'application."
+  }
+}

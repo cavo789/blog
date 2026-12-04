@@ -22,9 +22,6 @@ tasks:
   # Generates missing module-level docstrings based on the code's behavior.
   docstring: true
 
-  # Formats the codebase using Ruff to enforce strict style guidelines.
-  format: true
-
   # Automatically generates a dedicated pytest file for the target module.
   tests: true
 

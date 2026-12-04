@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:57:57.910Z",
+  "source": "compose.yaml",
+  "sourceHash": "70394017e094fb987484b2acd3d3e4d949f42bd2",
+  "lang": "yaml",
+  "textLang": "en",
+  "summary": "This Docker Compose configuration defines an AI agent service that runs in a highly restricted container for security. The service builds from the current directory, mounts source code and a project to analyze as read-only volumes, and connects to an Ollama AI model running on the host machine. It's designed for development with live code reloading while keeping the container's root filesystem immutable.",
+  "explanations": {
+    "5": "The 'args' section passes build-time variables to the Dockerfile. These will be used during the image build process, not at runtime.",
+    "6": "${UID:-1000} means 'use the UID environment variable if it exists, otherwise default to 1000' — this ensures the container runs with the same user ID as your host machine.",
+    "10": "Setting read_only to true makes the entire filesystem immutable except for explicitly mounted volumes, preventing the container from modifying system files even if compromised.",
+    "12": "no-new-privileges prevents the container from gaining additional permissions even if it runs a setuid binary, an extra security hardening measure.",
+    "14": "tmpfs creates a temporary filesystem in RAM at /tmp, which is perfect for logs and temporary files that shouldn't persist or be written to disk.",
+    "15": "mode=1777 sets permissions so any user can write to /tmp but can only delete their own files, following Unix conventions.",
+    "18": "The ':ro' suffix means 'read-only', so the container can read the source code but cannot modify it even if the application tries.",
+    "21": "${MOUNT_SRC} is a variable you must define (like 'export MOUNT_SRC=/path/to/project') before running docker-compose, telling it which project directory to analyze.",
+    "23": "This tells the application where to find the Ollama AI service; 'host.docker.internal' is Docker's special hostname for reaching services on your host machine."
+  }
+}

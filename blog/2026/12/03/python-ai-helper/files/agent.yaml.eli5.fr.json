@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T08:05:36.686Z",
+  "source": "agent.yaml",
+  "sourceHash": "e436c3c19abd1278dbbd28a0cb59ef58cb6ef338",
+  "lang": "yaml",
+  "textLang": "fr",
+  "summary": "Ce fichier configure un agent d'maintenance IA qui utilise un modèle de langage local (Ollama) pour générer automatiquement des docstrings et des tests pour du code. Il définit le modèle spécifique à utiliser, active les opérations de maintenance souhaitées, et paramètre la connexion au serveur Ollama avec des options comme le timeout et la température pour contrôler le comportement du modèle.",
+  "explanations": {
+    "7": "Le modèle qwen2.5-coder:7b est le modèle spécifique d'IA qu'on utilise pour toutes les tâches de génération et d'analyse de code — il doit déjà être téléchargé sur ton instance Ollama locale.",
+    "11": "Quand verbose est true, l'agent affiche tous les détails internes comme les prompts envoyés, les réponses reçues et les résultats des tests, ce qui aide au débogage et à la compréhension.",
+    "15": "Si force est false, l'agent ignore les fichiers qui ont déjà des docstrings ou des tests existants pour gagner du temps ; si true, il les réécrit.",
+    "38": "host.docker.internal est une adresse spéciale qui permet au conteneur Docker de communiquer avec l'instance Ollama qui tourne sur ta machine hôte.",
+    "42": "Le timeout de 300 secondes est le délai maximum qu'on attend avant d'abandonner si l'IA n'a pas terminé sa génération — à augmenter si tu utilises des modèles plus gros ou du matériel lent.",
+    "46": "La temperature de 0.0 rend le modèle complètement déterministe et prévisible, ce qui est essentiel pour générer du code fiable et reproductible."
+  }
+}

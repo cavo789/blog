@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-04T07:57:47.377Z",
+  "source": "Dockerfile",
+  "sourceHash": "72756d6cd9610353e04ea51f3463b2569afb459a",
+  "lang": "docker",
+  "textLang": "en",
+  "summary": "This Dockerfile builds a Python application in two stages to keep the final image small. The builder stage installs dependencies from pyproject.toml, then the runtime stage copies only what's needed, sets up a non-root user for security, and runs the application.",
+  "explanations": {
+    "3": "AS builder names this first stage so we can reference it later; we're using python:3.13-slim because it's a smaller base image than the full Python distribution.",
+    "10": "We create a dummy src directory with an __init__.py file so pip can install the local package successfully, even though the real source code hasn't been copied yet.",
+    "12": "The --mount=type=cache flag tells Docker to reuse the pip cache between builds, making rebuilds much faster by not re-downloading packages.",
+    "13": "pip install --prefix=/install puts all packages in a specific directory so we can easily copy just the installed dependencies to the runtime stage without copying the build tools.",
+    "15": "We start a fresh FROM statement to begin the runtime stage, which will be leaner since it doesn't include build tools or intermediate files from the builder stage.",
+    "20": "We're creating a system group and user named agentgroup and agentuser so the application can run without root privileges, which is a security best practice.",
+    "24": "We copy the installed Python packages from the builder stage into the runtime stage's Python path, so they're available when the app runs.",
+    "32": "We set PYTHONPATH to /app/src so Python knows where to find our application code, and PYTHONDONTWRITEBYTECODE=1 prevents Python from creating .pyc cache files in the container."
+  }
+}

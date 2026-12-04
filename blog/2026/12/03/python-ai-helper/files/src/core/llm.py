@@ -31,7 +31,16 @@ class OllamaClient:
             text = response.json().get("response", "").strip()
             return self._extract_code(text)
         except requests.RequestException as e:
-            self.log.error(f"Ollama API Connection Error: {e}")
+            # Ollama explains its errors in the body, e.g. a 404 carries
+            # {"error": "model 'qwen2.5-coder:7b' not found"} when the model was never
+            # pulled: show that message rather than the bare HTTP status line.
+            detail = ""
+            if e.response is not None:
+                try:
+                    detail = e.response.json().get("error", "")
+                except ValueError:
+                    detail = e.response.text.strip()
+            self.log.error(f"Ollama API Error: {detail or e}")
             return ""
 
     def _extract_code(self, text: str) -> str:
