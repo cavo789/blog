@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T07:59:41.799Z",
+  "source": "Dockerfile.history",
+  "sourceHash": "6ed433071325c2edf750f2a8807489c9c7ab00fd",
+  "lang": "history",
+  "textLang": "fr",
+  "summary": "Ce snippet configure la persistance de l'historique bash dans un volume monté en créant un répertoire dédié, en l'attribuant à l'utilisateur spécifié, et en configurant bash pour y enregistrer chaque commande exécutée au lieu du fichier historique par défaut.",
+  "explanations": {
+    "2": "ARG USERNAME=node définit une variable de build Docker avec la valeur par défaut 'node' — c'est le nom d'utilisateur qui sera utilisé dans les commandes suivantes.",
+    "3": "mkdir /commandhistory crée un nouveau répertoire à la racine du conteneur où sera stocké l'historique.",
+    "4": "touch /commandhistory/.bash_history crée un fichier vide nommé .bash_history dans ce répertoire — bash y écrira l'historique des commandes.",
+    "5": "chown -R \"${USERNAME}\" /commandhistory transfère la propriété du répertoire et de tout son contenu à l'utilisateur défini dans USERNAME, sinon cet utilisateur ne pourrait pas écrire dans le fichier historique.",
+    "6": "echo '...' >> ajoute deux configurations à la fin du fichier .bashrc : PROMPT_COMMAND=\"history -a\" demande à bash d'enregistrer chaque commande dans l'historique immédiatement après son exécution (plutôt que seulement à la fermeture de la session), et HISTFILE=/commandhistory/.bash_history redirige l'emplacement où bash stocke cet historique."
+  }
+}

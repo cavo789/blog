@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-05T07:55:15.330Z",
+  "durationMs": 27796,
+  "source": "index.md",
+  "sourceHash": "cda7e217835d8010852e51df883fbca693c14529",
+  "questions": [
+    {
+      "question": "devcontainer workflow tips improve daily",
+      "anchor": ""
+    },
+    {
+      "question": "how to give devcontainer a stable name based on folder",
+      "anchor": "1-give-your-container-a-stable-name"
+    },
+    {
+      "question": "devcontainer named volume collision two users same project remote ssh",
+      "anchor": "2-name-volumes-after-the-project-and-the-user"
+    },
+    {
+      "question": "vs code extensions disappear after devcontainer rebuild how to persist",
+      "anchor": "4-cache-the-vs-code-extensions"
+    },
+    {
+      "question": "devcontainer files owned by root not my user uid",
+      "anchor": "5-match-your-uid-with-the-host"
+    },
+    {
+      "question": "mount ssh keys into devcontainer without copying private key",
+      "anchor": "6-use-your-ssh-keys-without-copying-them"
+    },
+    {
+      "question": "keep personal vs code settings separate from team devcontainer",
+      "anchor": "9-keep-your-personal-taste-in-a-vs-code-profile"
+    },
+    {
+      "question": "which devcontainer lifecycle hook for one-time setup vs every open",
+      "anchor": "12-use-the-right-lifecycle-hook"
+    },
+    {
+      "question": "devcontainer prebuilt image build once pull everywhere ci",
+      "anchor": "18-build-the-image-once-pull-it-everywhere"
+    },
+    {
+      "question": "docker-outside-of-docker devcontainer host path project folder",
+      "anchor": "20-give-docker-the-host-path-of-the-project"
+    },
+    {
+      "question": "devcontainer features replace run apt-get install",
+      "anchor": "16-use-features-instead-of-run-apt-get"
+    },
+    {
+      "question": "devcontainer auto open browser on port 3000",
+      "anchor": "13-name-your-ports-and-open-the-browser-automatically"
+    }
+  ]
+}

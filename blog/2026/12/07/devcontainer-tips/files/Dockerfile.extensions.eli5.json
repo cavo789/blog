@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T07:52:56.903Z",
+  "source": "Dockerfile.extensions",
+  "sourceHash": "2caa117ccf5957f0205a458bdc91b9419cfa72b0",
+  "lang": "extensions",
+  "textLang": "en",
+  "summary": "This Dockerfile snippet creates two directories for a non-root user (node) before anything gets mounted on them, then sets proper permissions and ownership. This prevents Docker from accidentally creating these folders as root, which would cause permission problems later when the container runs as the node user.",
+  "explanations": {
+    "3": "ARG creates a build-time variable that defaults to 'node' — this lets you override the username when building the image if needed.",
+    "4": "mkdir -p creates the directories (the -p flag means create parent folders too if they don't exist), and ${USERNAME} substitutes in the value from line 3.",
+    "5": "chmod 700 sets permissions so only the owner can read, write, or enter the .ssh directory — this is a security best practice for SSH keys.",
+    "6": "chown -R changes ownership of these directories and everything inside them (-R means recursive) so the node user owns them instead of root."
+  }
+}

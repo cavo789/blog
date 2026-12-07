@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T07:52:55.648Z",
+  "source": "Dockerfile.history",
+  "sourceHash": "6ed433071325c2edf750f2a8807489c9c7ab00fd",
+  "lang": "history",
+  "textLang": "en",
+  "summary": "This Dockerfile snippet sets up bash history persistence for a container user by creating a dedicated directory, initializing a history file, and configuring the shell to save commands to that location instead of the default one. This way, when the container restarts or when you mount that volume elsewhere, the command history is preserved rather than lost.",
+  "explanations": {
+    "2": "ARG creates a build-time variable that defaults to 'node' but can be overridden when building the image — here it's the username we'll give permission to access the history file.",
+    "3": "mkdir /commandhistory creates a new directory in the container's filesystem where we'll store the history file.",
+    "4": "touch creates an empty .bash_history file in that directory; bash needs this file to exist before it can write to it.",
+    "5": "chown -R changes ownership of the directory and everything in it to the specified user, so they have permission to read and write the history file.",
+    "6": "This line appends configuration to the user's .bashrc (which runs every time they open a shell) — it tells bash to save history immediately after each command and to use our mounted volume's history file instead of the default location."
+  }
+}

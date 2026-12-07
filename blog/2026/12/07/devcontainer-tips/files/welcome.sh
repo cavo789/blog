@@ -22,6 +22,12 @@ welcome() {
   local script="${BASH_SOURCE[0]}"
 
   printf '\n\e[1;36m👋 Welcome to the %s project\e[0m\n\n' "${PROJECT_NAME:-blog}"
+  # Tip 9 - which copy of the project is this? (host path, home shortened to ~)
+  local path="${HOST_PROJECT_DIR:-}"
+  [[ -n "${HOST_HOME:-}" && ( "${path}" == "${HOST_HOME}" || "${path}" == "${HOST_HOME}/"* ) ]] \
+    && path="~${path#"${HOST_HOME}"}"
+  [[ -n "${path}" ]] && printf 'Host: %s\n\n' "${path}"
+
   printf 'Available commands:\n\n'
 
   # Every "# @cmd name  description" line above becomes one cheatsheet row

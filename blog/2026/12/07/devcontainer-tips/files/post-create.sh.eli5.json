@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T07:52:51.385Z",
+  "source": "post-create.sh",
+  "sourceHash": "eb15e0add92ddbaf502be33621d76f6a7051c84d",
+  "lang": "bash",
+  "textLang": "en",
+  "summary": "This script runs once when a development container starts up. It sets up the container environment by configuring Git with the host's identity, registering the workspace as a trusted directory, installing project dependencies, and ensuring a welcome message displays in every new terminal.",
+  "explanations": {
+    "4": "These flags make the script exit immediately if any command fails, treat undefined variables as errors, and fail if any command in a pipe fails—this prevents silent errors from going unnoticed.",
+    "6": "This creates a read-only variable that must be provided as the first argument when running the script; if it's missing, the script stops and shows the usage message.",
+    "9": "This appends a line to the user's bashrc file so that every time a new terminal opens in the container, it automatically runs the welcome script.",
+    "12": "This checks if the HOST_GIT_NAME environment variable is set (the :- means use an empty string as default if it doesn't exist); only if it has a value does the script configure Git.",
+    "20": "This tells Git to trust the workspace directory even if the user IDs don't match between the container and host, using --replace-all to ensure there are no duplicate entries."
+  }
+}

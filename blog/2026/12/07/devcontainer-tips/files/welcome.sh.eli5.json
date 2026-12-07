@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T07:53:03.193Z",
+  "source": "welcome.sh",
+  "sourceHash": "95afc5fc3325970961daa48bd1be358ca57a371c",
+  "lang": "bash",
+  "textLang": "en",
+  "summary": "This script defines helper commands and a welcome message for developers working in a project container. When sourced into a new terminal, it sets up shortcuts like 'serve' to start a dev server and 'check' to run quality checks, then displays a friendly cheatsheet of available commands extracted from the comments in this same file.",
+  "explanations": {
+    "4": "The comment explains why this script doesn't use 'set -e' (which would exit on any error) — since it's sourced rather than executed, exiting would close your terminal, which would be bad.",
+    "22": "BASH_SOURCE[0] is a special variable that holds the path to the currently running script, so this captures the filename of this welcome.sh file itself.",
+    "24": "The \\e sequences are escape codes for terminal colors: \\e[1;36m makes text bold cyan, and \\e[0m resets it back to normal. The %s gets replaced with the project name.",
+    "27": "This checks whether the host project path is either equal to the home directory or starts with it, using the special ${variable#pattern} syntax to remove the prefix if it matches.",
+    "28": "If the path matched the home directory, this replaces the home directory part with a tilde (~), which is the shell shorthand for home — so '/home/user/blog' becomes '~/blog'.",
+    "34": "sed with -n 's/pattern/replacement/p' finds every comment line matching '# @cmd name  description' and replaces it with just 'name\\tdescription' (tab-separated), then prints only the matches.",
+    "35": "This reads the sed output line by line, splitting each line at the tab character into two variables: name (the command) and description (what it does).",
+    "36": "printf formats and prints each command with the name in bold yellow (\\e[1;33m) padded to 8 characters, followed by the description."
+  }
+}

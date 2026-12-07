@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T08:00:06.605Z",
+  "source": "welcome.sh",
+  "sourceHash": "95afc5fc3325970961daa48bd1be358ca57a371c",
+  "lang": "bash",
+  "textLang": "fr",
+  "summary": "Ce script définit des commandes raccourcies pour un projet de développement (serve, check, db) et affiche un message de bienvenue avec un pense-bête des commandes disponibles. Il est sourcé au démarrage de chaque terminal pour mettre ces fonctions à disposition sans avoir besoin de les relancer.",
+  "explanations": {
+    "4": "Le commentaire explique qu'on ne met pas `set -e` ici parce que ce script est sourcé (exécuté dans le shell courant) plutôt que lancé dans un sous-shell, donc un code d'erreur n'arrêterait pas le shell de l'utilisateur.",
+    "9": "Cette fonction exécute yarn start avec des options pour écouter sur toutes les interfaces réseau (0.0.0.0) et le port 3000, ce qui permet d'accéder au serveur de développement.",
+    "12": "Cette fonction exécute trois vérifications consécutives avec && pour s'arrêter si l'une d'elles échoue : vérification du linting, vérification du formatage, et compilation.",
+    "15": "Cette fonction utilise docker exec -it pour lancer une commande dans le conteneur blog-db en mode interactif (-it), ouvrant ainsi une session psql connectée à la base de données.",
+    "22": "BASH_SOURCE[0] contient le chemin du script en cours d'exécution, utilisé plus tard pour en extraire les lignes de commandes.",
+    "27": "Cette condition vérifie si le chemin du projet commence par le répertoire home de l'utilisateur hôte, pour pouvoir le remplacer par ~ dans l'affichage.",
+    "28": "Cette ligne remplace la partie du chemin correspondant à HOST_HOME par rien, puis réajoute ~ au début, transformant par exemple /home/user/projects/blog en ~/projects/blog.",
+    "34": "sed cherche les lignes commentées qui commencent par # @cmd, en extrait le nom et la description, et les sort dans un format tabulé pour la boucle read suivante.",
+    "35": "while IFS=$'\t' read -r name description lit chaque ligne en séparant par une tabulation, stockant la première partie dans name et le reste dans description."
+  }
+}

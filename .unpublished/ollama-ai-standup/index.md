@@ -2,7 +2,7 @@
 slug: ollama-ai-standup
 title: "ai-standup: Turn Yesterday's Commits Into a Daily Standup Update"
 authors: [christophe, claude]
-image: /img/v2/git_branches_status.webp
+image: /img/v2/ollama-ai-standup.webp
 mainTag: ai
 tags: [git, zsh, ai, ollama]
 date: 2026-12-31
@@ -13,7 +13,7 @@ draft: true
 series: "Ollama daily use"
 ---
 
-![ai-standup: Turn Yesterday's Commits Into a Daily Standup Update](/img/v2/git_branches_status.webp)
+![ai-standup: Turn Yesterday's Commits Into a Daily Standup Update](/img/v2/ollama-ai-standup.webp)
 
 <!-- cspell:ignoreCase ai-test ai-commit ai-standup qwen ollama zshrc standup -->
 

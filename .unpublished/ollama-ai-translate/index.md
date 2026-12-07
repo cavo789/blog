@@ -2,7 +2,7 @@
 slug: ollama-ai-translate
 title: "ai-translate: Translate Any Text Locally — String, Pipe, or File"
 authors: [christophe, claude]
-image: /img/v2/typewriter_terminal.webp
+image: /img/v2/ollama-ai-translate.webp
 mainTag: ai
 tags: [ai, ollama, zsh, linux]
 date: 2026-12-31
@@ -13,7 +13,7 @@ draft: true
 series: "Ollama daily use"
 ---
 
-![ai-translate: Translate Any Text Locally — String, Pipe, or File](/img/v2/typewriter_terminal.webp)
+![ai-translate: Translate Any Text Locally — String, Pipe, or File](/img/v2/ollama-ai-translate.webp)
 
 <!-- cspell:ignoreCase ai-translate ai-summarize ai-docs ollama zshrc qwen docling deploymentpijplijn gepland onderhoud OLLAMA_TRANSLATE_LANG -->
 

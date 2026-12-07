@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T07:59:37.189Z",
+  "source": "Dockerfile.extensions",
+  "sourceHash": "2caa117ccf5957f0205a458bdc91b9419cfa72b0",
+  "lang": "extensions",
+  "textLang": "fr",
+  "summary": "Ce snippet crée les répertoires pour les extensions VS Code et les clés SSH avant de monter des volumes Docker, afin que Docker les crée avec le propriétaire correct (node) au lieu de root. Les permissions sont ensuite configurées : le dossier .ssh reçoit les droits 700 (accès uniquement au propriétaire) et la propriété de tous ces répertoires est transférée à l'utilisateur node.",
+  "explanations": {
+    "3": "ARG définit une variable de build Docker disponible pendant la construction de l'image ; ici USERNAME=node fixe la valeur par défaut.",
+    "4": "mkdir -p crée les répertoires avec les parents nécessaires ; ${USERNAME} remplace la variable par sa valeur (node) ; les chemins sont créés avant tout montage pour éviter que Docker ne les initialise avec le mauvais propriétaire.",
+    "5": "chmod 700 restreint les permissions à 7 (rwx pour propriétaire) pour .ssh, ce qui empêche les autres utilisateurs d'accéder aux clés ou fichiers sensibles.",
+    "6": "chown -R transfère la propriété récursive de ces répertoires et leurs contenus à l'utilisateur node au lieu de root, ce qui est nécessaire pour que l'utilisateur node puisse les utiliser."
+  }
+}

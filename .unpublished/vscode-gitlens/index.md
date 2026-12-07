@@ -2,7 +2,7 @@
 slug: vscode-gitlens
 title: "GitLens: Git Blame and History Without Leaving the Editor"
 authors: [christophe, claude]
-image: /img/v2/git_branches_status.webp
+image: /img/v2/vscode-gitlens.webp
 mainTag: git
 tags: [git, vscode]
 date: 2026-12-31
@@ -12,7 +12,7 @@ ai_assisted: true
 draft: true
 ---
 
-![GitLens: Git Blame and History Without Leaving the Editor](/img/v2/git_branches_status.webp)
+![GitLens: Git Blame and History Without Leaving the Editor](/img/v2/vscode-gitlens.webp)
 
 <!-- cspell:ignoreCase gitlens codelens -->
 

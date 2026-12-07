@@ -2,7 +2,7 @@
 slug: ollama-ai-fix
 title: "ai-fix: A Local thefuck — Explain and Fix Your Last Failed Command"
 authors: [christophe, claude]
-image: /img/v2/zsh.webp
+image: /img/v2/ai-fix.webp
 mainTag: ai
 tags: [zsh, ai, ollama, linux]
 date: 2026-12-31
@@ -13,7 +13,7 @@ draft: true
 series: "Ollama daily use"
 ---
 
-![ai-fix: A Local thefuck — Explain and Fix Your Last Failed Command](/img/v2/zsh.webp)
+![ai-fix: A Local thefuck — Explain and Fix Your Last Failed Command](/img/v2/ai-fix.webp)
 
 <!-- cspell:ignoreCase ai-test ai-commit ai-fix qwen ollama zshrc psuh thefuck -->
 

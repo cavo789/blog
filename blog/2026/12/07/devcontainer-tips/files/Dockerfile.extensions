@@ -1,0 +1,6 @@
+# Tip 4 and 6 - create the folders BEFORE anything is mounted on them,
+# so Docker copies their owner (node) instead of creating them as root
+ARG USERNAME=node
+RUN mkdir -p "/home/${USERNAME}/.vscode-server/extensions" "/home/${USERNAME}/.ssh" \
+    && chmod 700 "/home/${USERNAME}/.ssh" \
+    && chown -R "${USERNAME}" "/home/${USERNAME}/.vscode-server" "/home/${USERNAME}/.ssh"

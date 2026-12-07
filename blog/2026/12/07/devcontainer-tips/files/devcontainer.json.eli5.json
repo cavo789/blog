@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T07:52:47.398Z",
+  "source": "devcontainer.json",
+  "sourceHash": "78fd927c9e4245489b46c86f623e359abfbc888c",
+  "lang": "json",
+  "textLang": "en",
+  "summary": "This is a VS Code Dev Container configuration that sets up a standardized development environment for a blog project. It configures Docker to run with specific tools (Docker CLI and GitHub CLI), persists user settings like shell history and VS Code extensions across rebuilds, mounts SSH credentials and Git identity, and auto-forwards the application port while applying consistent editor settings for the whole team.",
+  "explanations": {
+    "7": "The localWorkspaceFolderBasename variable gets replaced with the folder name (like 'blog'), so the container gets a readable name instead of a random ID.",
+    "8": "This labels the container with the same project name so Docker Desktop groups related containers together visually.",
+    "13": "These 'features' are pre-built packages that install Docker and GitHub CLI into the container automatically, replacing the need to write manual install commands.",
+    "19": "This ensures the files you create inside the container have your actual user ID, so they aren't owned by root and cause permission headaches later.",
+    "24": "This creates a named volume that stores your shell command history; because it's a volume (not tied to the container), your history survives when you rebuild the whole container.",
+    "26": "Similarly, VS Code extensions you install in the container are stored in a volume, so they come back when you rebuild instead of having to reinstall them.",
+    "28": "This mounts your SSH config file from your computer into the container read-only, so the container can use your SSH keys (which stay safely in the SSH agent on your host machine).",
+    "33": "These environment variables inside the container store the actual paths from your host machine, so scripts inside the container can reference files outside it.",
+    "39": "This passes your Git author name and email from your host computer into the container so commits have the right identity without duplicating credentials.",
+    "44": "This runs on your host machine before the container even starts; it copies a template .env file if one doesn't exist yet.",
+    "45": "This runs inside the container after it's created; it executes a setup script that installs dependencies or other one-time setup.",
+    "48": "Setting init to true makes the container use tini as the main process (PID 1), which properly handles signals and prevents zombie processes.",
+    "49": "Instead of stopping the container when you close VS Code, it stays running so you don't lose state.",
+    "57": "This ensures the forwarded port number stays the same on your computer, so you can reliably access http://localhost:3000."
+  }
+}

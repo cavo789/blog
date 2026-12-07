@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-05T07:59:59.385Z",
+  "source": "post-create.sh",
+  "sourceHash": "eb15e0add92ddbaf502be33621d76f6a7051c84d",
+  "lang": "bash",
+  "textLang": "fr",
+  "summary": "Ce script s'exécute une seule fois lors de la création du conteneur de développement. Il configure git avec l'identité de l'hôte si elle est fournie, marque le répertoire de travail comme de confiance pour git, ajoute un script de bienvenue au bashrc, et installe les dépendances du projet via yarn.",
+  "explanations": {
+    "4": "set -o errexit arrête le script à la première erreur, -o nounset refuse les variables non définies, et -o pipefail propage les erreurs dans les pipes — c'est l'équivalent de set -euo pipefail pour être strictement défensif.",
+    "6": "readonly WORKSPACE=\"${1:?Usage: post-create.sh <workspace folder>}\" crée une variable immuable qui prend le premier argument du script, et ${...?message} affiche le message d'erreur si l'argument manque.",
+    "12": "if [[ -n \"${HOST_GIT_NAME:-}\" ]]; teste si la variable HOST_GIT_NAME existe et n'est pas vide, avec ${...:-} qui retourne une chaîne vide par défaut si elle n'existe pas.",
+    "20": "git config --global --replace-all safe.directory \"${WORKSPACE}\" \"^${WORKSPACE}$\" ajoute le répertoire à la liste de confiance de git en remplaçant toutes les entrées existantes, avec une regex pour éviter les doublons."
+  }
+}

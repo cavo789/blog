@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:43:25.644Z",
-  "durationMs": 35038,
+  "generated": "2026-12-05T07:54:47.447Z",
+  "durationMs": 34793,
   "source": "index.md",
-  "sourceHash": "bd9e55ca89c358e0b924f1fa5c0b3ba9c9dafa55",
+  "sourceHash": "d216901086081740fac85416df2952dffefe6ff8",
   "questions": [
     {
-      "question": "vscode devcontainer random name how to fix",
+      "question": "vscode devcontainer random name like serene_ganguly fix",
       "anchor": ""
     },
     {
-      "question": "stop devcontainer from getting random names in docker desktop",
+      "question": "why is my devcontainer alone in docker desktop with no group",
       "anchor": ""
     },
     {
-      "question": "devcontainer.json runArgs what flags can I pass",
+      "question": "devcontainer.json runArgs pass docker create flags",
       "anchor": "the-two-lines"
     },
     {
-      "question": "pass docker create arguments to vscode devcontainer",
-      "anchor": "the-two-lines"
-    },
-    {
-      "question": "devcontainer name conflict already in use",
+      "question": "devcontainer name conflict already in use second clone",
       "anchor": "--name-a-stable-container-name"
     },
     {
-      "question": "force stable container name vscode devcontainer rebuild",
+      "question": "set fixed container name in devcontainer.json",
       "anchor": "--name-a-stable-container-name"
     },
     {
-      "question": "how to make devcontainer appear in docker desktop group",
+      "question": "group devcontainer in docker desktop compose project label",
       "anchor": "--label-grouping-in-docker-desktop"
     },
     {
-      "question": "set com.docker.compose.project label on devcontainer",
+      "question": "docker ps filter by compose project label",
       "anchor": "--label-grouping-in-docker-desktop"
     },
     {
-      "question": "devcontainer with compose.yaml do I still need runArgs",
+      "question": "devcontainer -devcontainer suffix convention separate from services",
+      "anchor": "--label-grouping-in-docker-desktop"
+    },
+    {
+      "question": "devcontainer uses compose.yaml set name and group",
       "anchor": "and-if-my-devcontainer-uses-composeyaml"
     },
     {
-      "question": "devcontainer best practice name and group docker desktop",
+      "question": "devcontainer best practices name and label every new project",
       "anchor": "conclusion"
     }
   ]

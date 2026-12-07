@@ -3,24 +3,20 @@ slug: devcontainer-tips
 title: "Devcontainer - 20 Tips to Improve Your Daily Workflow"
 description: "Twenty devcontainer tips I use every day: stable names, per-user volumes, cached extensions, your own Git identity and VS Code profile, the right lifecycle hook, prebuilt images, the devcontainer CLI and host paths for Docker-outside-of-Docker."
 authors: [christophe]
-image: /img/v2/devcontainer.webp
+image: /img/v2/devcontainer-tips.webp
 mainTag: devcontainer
-draft: true
 tags: [devcontainer, docker, vscode]
-date: 2026-11-12
+date: 2026-12-07
 ai_assisted: true
 ---
 
-![Devcontainer - 20 Tips to Improve Your Daily Workflow](/img/v2/devcontainer.webp)
-
-<!-- AUTHOR-CHECK(run): aucune des 20 astuces n'a été rejouée. Faire un « Rebuild Container » avec files/devcontainer.json + files/post-create.sh et vérifier chaque point, en priorité : 4 (owner du volume), 7 (remoteEnv visible dans postCreateCommand, y compris sous Remote SSH), 9 (profil réappliqué après rebuild, dev.containers.defaultExtensions lu depuis un profil non-Default), 14 (init + shutdownAction), 17 (commande qui génère devcontainer-lock.json), 18 (build --push puis "image:"), 19 (la commande « Dev Containers: Install devcontainer CLI » existe sous WSL, et où elle pose le binaire). files/terminal_cli.txt est illustratif : le remplacer par une vraie sortie. -->
-<!-- AUTHOR-CHECK(decision): date de publication à choisir (2026-11-12 est un placeholder). -->
+![Devcontainer - 20 Tips to Improve Your Daily Workflow](/img/v2/devcontainer-tips.webp)
 
 <TLDR>
 A devcontainer is a workstation described in a file, and most people only use a fraction of that file. Twenty tips, grouped by what they give you: containers and volumes you can find, state that survives a rebuild, your identity and taste without imposing them on the team, hooks that don't slow down every reopening, and an environment built once and shared by everyone — CI included.
 </TLDR>
 
-I work in devcontainers every single day, and yet I only discovered a few days ago that two lines of `runArgs` give my container a real name instead of `serene_ganguly` — see <Link to="/blog/devcontainer-container-name">Devcontainer - Name Your Container and Group It in Docker Desktop</Link>. If I missed that one for years, I surely missed others.
+I work in devcontainers every single day, and yet I only discovered a month ago that two lines of `runArgs` give my container a real name instead of, f.i., `serene_ganguly` — see <Link to="/blog/devcontainer-container-name">Devcontainer - Name Your Container and Group It in Docker Desktop</Link>. If I missed that one for years, I surely missed others.
 
 So here they are: the tips that make the biggest difference in my daily workflow.
 
@@ -32,7 +28,7 @@ Here is a `devcontainer.json` using most of the tips at once. Each comment refer
 
 <Snippet filename=".devcontainer/devcontainer.json" source="./files/devcontainer.json" />
 
-Rebuild the container (**Dev Containers: Rebuild Container**) and you get: a container named `blog-devcontainer` with its own group in Docker Desktop, Docker and `gh` available without a single `apt-get` line, files owned by you on the host, a shell history and extensions that survive the rebuild, commits under your own name, `node_modules` installed and the browser opening on port 3000.
+Rebuild the container (**Dev Containers: Rebuild Container**) and you get: a container named `blog-devcontainer` with its own group in Docker Desktop, Docker and `gh` available without a single `apt-get` line, files owned by you on the host, a shell history and extensions that survive the rebuild, commits under your own name, the host path of the project in the window title and in every new terminal, `node_modules` installed and the browser opening on port 3000.
 
 The one-time setup lives in a small script, called by `postCreateCommand`:
 
@@ -111,21 +107,23 @@ Run the container as root and every file it creates on a bind-mounted folder bel
 
 VS Code forwards your SSH agent into the container when one is running on the host: `ssh` and `git push` use your keys, and the private keys themselves never enter the container.
 
-Keep it that way. Mounting the whole `~/.ssh` folder makes your private keys readable by every extension and every script running inside — and on a shared server, `${localEnv:HOME}/.ssh` is the server's folder, not yours. What the agent does not carry is your `~/.ssh/config` (aliases, `ProxyJump` hosts): mount that single file, read-only.
+Keep it that way. Mounting the whole `~/.ssh` folder makes your private keys readable by every extension and every script running inside — and on a shared server, `${localEnv:HOME}/.ssh` is the server's folder, not yours. What the agent does not carry is your `~/.ssh/config` (<Link to="/blog/ssh-config-tips">aliases, `ProxyJump` hosts</Link>): mount that single file, read-only.
 
 ```json title=".devcontainer/devcontainer.json"
 "mounts": [
-  "source=${localEnv:HOME}/.ssh/config,target=/home/node/.ssh/config,type=bind,readonly"
+  "source=${localEnv:HOME}${localEnv:USERPROFILE}/.ssh/config,target=/home/node/.ssh/config,type=bind,readonly"
 ]
 ```
 
+Same trick as the `USER`/`USERNAME` of tip 2: `HOME` exists on Linux and macOS, `USERPROFILE` on Windows, and the empty one disappears. Like the extensions folder of tip 4, create `~/.ssh` in the image (it is in the Dockerfile snippet of tip 4): otherwise Docker creates it as `root` to hold the mounted file, and `ssh` can no longer save a new host in `~/.ssh/known_hosts`.
+
 <AlertBox variant="caution" title="The file must exist on the host">
-When the source of a bind mount does not exist, Docker creates an empty **folder** with that name, and SSH then fails on a `config` that is a directory. Run `touch ~/.ssh/config` on the host once. And use `${localEnv:HOME}`, not `~`: the tilde is not expanded in `mounts`.
+When the source of a bind mount does not exist, Docker creates an empty **folder** with that name, and SSH then fails on a `config` that is a directory. Run `touch ~/.ssh/config` on the host once. And use `${localEnv:...}`, not `~`: the tilde is not expanded in `mounts`.
 </AlertBox>
 
 ### 7. Commit as yourself
 
-`git commit` in a fresh container answers *Please tell me who you are*, unless the container knows your name and email. VS Code usually takes care of it: when it creates the container, it copies your host `~/.gitconfig` into it (the `dev.containers.copyGitConfig` setting, enabled by default) and forwards your Git credential helper.
+`git commit` in a fresh container answers *Please tell me who you are*, unless the container knows your name and email. VS Code usually takes care of it: when it creates the container, it copies your host <Link to="/blog/git-config">`~/.gitconfig`</Link> into it (the `dev.containers.copyGitConfig` setting, enabled by default) and forwards your Git credential helper.
 
 Two situations escape that copy: the `devcontainer` CLI (tip 19), and a Docker host that is not your machine (tip 2) — the copied `~/.gitconfig` is then the server's one. For those, export your identity once in the host's `~/.bashrc`:
 
@@ -168,9 +166,7 @@ One marker, though, helps everybody and imposes no taste: the window title. Put 
 }
 ```
 
-With several copies of the same repository (tip 1), the title must also say **which** one you are looking at: inside the container, the open folder is `/workspace` in every copy. Put the host path in it:
-
-<!-- TODO auteur : confirmer que ${localWorkspaceFolder} est bien remplacé dans window.title -->
+With several copies of the same repository (tip 1), the title must also say **which** one you are looking at: inside the container, the open folder is `/workspaces/<folder>`, which says nothing about where that copy lives on the host (`~/repositories` or `~/tmp`). Put the host path in it:
 
 ```json title=".devcontainer/devcontainer.json"
 "customizations": {
@@ -184,11 +180,11 @@ With several copies of the same repository (tip 1), the title must also say **wh
 
 Two mechanisms run one after the other. When the container starts, the devcontainer replaces `${localWorkspaceFolder}` with the real path on the host. `${separator}`, `${dirty}` and `${activeEditorShort}` are left as they are, and VS Code fills them in afterwards.
 
-The terminal can show the same path, through an environment variable:
+The terminal can show the same path, through an environment variable — the very one Docker needs in tip 20:
 
 ```json title=".devcontainer/devcontainer.json"
 "containerEnv": {
-  "HOST_WORKSPACE": "${localWorkspaceFolder}",
+  "HOST_PROJECT_DIR": "${localWorkspaceFolder}",
   "HOST_HOME": "${localEnv:HOME}"
 }
 ```
@@ -196,7 +192,7 @@ The terminal can show the same path, through an environment variable:
 A welcome message (in `.bashrc` or a welcome script, see tip 15) prints it once, with the host's home shortened to `~`:
 
 ```bash
-path="${HOST_WORKSPACE}"
+path="${HOST_PROJECT_DIR}"
 [[ -n "${HOST_HOME}" && ( "${path}" == "${HOST_HOME}" || "${path}" == "${HOST_HOME}/"* ) ]] \
     && path="~${path#"${HOST_HOME}"}"
 printf 'Host: %s\n' "${path}"
@@ -243,7 +239,7 @@ Now **Terminal: Create New Terminal** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>`</
 
 ### 12. Use the right lifecycle hook
 
-Four hooks, four moments — putting a command in the wrong one is the usual reason a devcontainer is slow to open:
+Six hooks exist, and four of them cover daily needs — putting a command in the wrong one is the usual reason a devcontainer is slow to open:
 
 | Hook | Runs | Use it for |
 | --- | --- | --- |
@@ -252,9 +248,11 @@ Four hooks, four moments — putting a command in the wrong one is the usual rea
 | `postStartCommand` | every time the container starts | start a background service |
 | `postAttachCommand` | every time VS Code attaches | a notification, a check that VS Code must show |
 
+The two others, `onCreateCommand` and `updateContentCommand`, run just before `postCreateCommand` and mostly matter for prebuilt environments such as GitHub Codespaces.
+
 A `yarn install` in `postStartCommand` costs you seconds at every reopening; in `postCreateCommand`, only after a rebuild. As soon as a hook needs more than one command, move it to a script under `.devcontainer/scripts/`, like `post-create.sh` above: readable, versioned, and testable on its own.
 
-`initializeCommand` runs in the host's shell: on a Windows host without WSL, that is `cmd.exe`, where `test -f` does not exist. Keep it to commands available everywhere, such as `docker`.
+`initializeCommand` runs in the host's shell: `sh` on Linux, macOS and WSL, but `cmd.exe` on a Windows host without WSL, where the `test -f` of the file above does not exist. If such hosts are in your team, keep it to commands available everywhere, such as `docker`.
 
 ### 13. Name your ports and open the browser automatically
 
@@ -279,13 +277,12 @@ Two more attributes are worth adding to the port you open every day:
 
 Two keys, two everyday annoyances.
 
-**`"init": true`** puts a tiny init process as PID 1 of the container. VS Code's default PID 1 does nothing but wait, so nobody collects the processes your tools leave behind. That is what you see when:
+**`"init": true`** puts a tiny init process (`tini`) as PID 1 of the container. Its job is to collect the processes your tools leave behind and to pass the stop signal on. With an `image` or a `build`, VS Code replaces the image's command with a small shell loop that already does both. As soon as your image's own command runs as PID 1 instead — `"overrideCommand": false`, or the classic `command: sleep infinity` of a Docker Compose devcontainer — nobody does:
 
-- you stop `yarn start` (or `php artisan serve`, `npm run watch`) with <kbd>Ctrl</kbd>+<kbd>C</kbd>, start it again and get *port 3000 is already in use*: a child process of the first run is still alive;
-- `ps aux` in a container that has been running for a week lists dozens of `<defunct>` lines;
-- **Rebuild Container** hangs ten seconds before doing anything: PID 1 ignores the stop signal, so Docker waits, then kills.
+- `ps aux` in a container that has been running for a week lists `<defunct>` lines: finished processes that nobody collected;
+- stopping or rebuilding the container takes seconds instead of a fraction of one: `sleep` ignores the stop signal, so Docker waits, then kills.
 
-With `init`, orphans are reaped, signals are forwarded, and the container stops immediately.
+With `init`, both disappear. Where VS Code's loop already did the job, it costs nothing, which is why it stays in the file above: the day someone switches the project to Docker Compose, the container still behaves.
 
 **`"shutdownAction": "none"`** keeps the container running when you close the VS Code window (by default, closing the window stops it). Concretely:
 
@@ -314,7 +311,7 @@ To make sure the newcomer actually sees it, open a terminal as soon as the windo
 
 ### 16. Use features instead of `RUN apt-get`
 
-A *feature* is a packaged, versioned installer: one line in `features` and the tool is there, already configured for the container user. The catalog at [containers.dev/features](https://containers.dev/features) covers Docker-outside-of-Docker, the GitHub CLI, Node, Python, PHP, AWS/Azure CLIs and much more. Your `Dockerfile` stays short and focused on what is truly specific to your project.
+A *feature* is a packaged, versioned installer: one line in `features` and the tool is there, already configured for the container user. The catalog at [containers.dev/features](https://containers.dev/features) covers <Link to="/blog/docker-out-of-docker-dood">Docker-outside-of-Docker</Link>, the GitHub CLI, Node, Python, PHP, AWS/Azure CLIs and much more. Your `Dockerfile` stays short and focused on what is truly specific to your project.
 
 ### 17. Pin your features with a lockfile
 
@@ -345,7 +342,7 @@ devcontainer build --workspace-folder . \
   --push
 ```
 
-The image goes to the registry named in `--image-name`: `ghcr.io/…` for GitHub, `registry.gitlab.com/…` for GitLab, or your company registry. The features are baked in, along with their metadata, so colleagues replace the whole `build` block with a single line:
+The image goes to the registry named in `--image-name`: `ghcr.io/…` for GitHub, `registry.gitlab.com/…` for GitLab, or your company registry. The features are baked in, along with their metadata, so colleagues replace the whole `build` block — and the `features` one, which would install them a second time — with a single line:
 
 ```json title=".devcontainer/devcontainer.json"
 "image": "ghcr.io/cavo789/blog-devcontainer:latest"
@@ -387,7 +384,7 @@ and to build the path from it:
 docker run --rm -v "${HOST_PROJECT_DIR}/files:/data" alpine ls /data
 ```
 
-Every script of the project that starts a container with a bind mount — a linter, a test database seeded from a file, a documentation build — then works the same way inside the devcontainer and on the host, where you simply set `HOST_PROJECT_DIR="$PWD"`.
+Every script of the project that starts a container with a bind mount — a linter, a test database seeded from a file, a documentation build — then works the same way inside the devcontainer and on the host, as long as it writes `"${HOST_PROJECT_DIR:-$PWD}"`: the variable in the container, the current folder everywhere else.
 
 ## Conclusion
 

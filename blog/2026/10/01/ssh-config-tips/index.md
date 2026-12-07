@@ -140,7 +140,7 @@ The <Link to="/blog/zsh-plugin-ssh-config-suggestions">zsh-ssh-config-suggestion
 
 <AlertBox variant="warning" title="Devcontainers: declare exceptions before Host *">
 
-When the SSH config is bind-mounted into a devcontainer, the bastion hostname may not resolve inside the container network. Any SSH connection from the container — `git push`, `scp`, `rsync` — hits `Host *`, attempts a `ProxyJump` through the bastion, fails to resolve it, and exits with:
+When the SSH config is <Link to="/blog/devcontainer-tips">bind-mounted into a devcontainer</Link>, the bastion hostname may not resolve inside the container network. Any SSH connection from the container — `git push`, `scp`, `rsync` — hits `Host *`, attempts a `ProxyJump` through the bastion, fails to resolve it, and exits with:
 
 ```text
 ssh: Could not resolve hostname your-bastion: Name or service not known
