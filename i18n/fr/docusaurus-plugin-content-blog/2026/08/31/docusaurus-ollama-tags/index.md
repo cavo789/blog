@@ -5,7 +5,7 @@ description: "Un devcontainer Dockerisé avec deux scripts Python : le premier e
 authors: [christophe, claude]
 image: /img/v2/ollama_docusaurus_tags.webp
 mainTag: ai
-tags: [ai, docusaurus, ollama]
+tags: [ai, devcontainer, markdown, ollama, python]
 date: 2026-08-31
 ai_assisted: true
 blueskyRecordKey: 3mubxxg7g7s2t

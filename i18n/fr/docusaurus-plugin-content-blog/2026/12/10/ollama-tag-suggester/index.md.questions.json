@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-10T07:28:45.520Z",
+  "durationMs": 25789,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "04883186b332eb0c5b58247dec13a3aae743a257",
+  "questions": [
+    {
+      "question": "ollama suggérer tags article blog",
+      "anchor": ""
+    },
+    {
+      "question": "comment vérifier si les tags d'un article sont pertinents avec un modèle local",
+      "anchor": "what-tagssuggest-does-for-you"
+    },
+    {
+      "question": "pourquoi plafonner à cinq suggestions de tags plutôt que d'en donner plus",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "s'appuyer sur la description du tag du catalogue au lieu d'une explication libre du modèle",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "tâche vscode lancer script ollama sur l'article actuellement ouvert",
+      "anchor": "add-it-to-your-own-blog"
+    },
+    {
+      "question": "script nodejs envoyer frontmatter et catalogue tags à ollama local",
+      "anchor": "add-it-to-your-own-blog"
+    },
+    {
+      "question": "détecter un tag posé par habitude qui ne correspond plus à l'article",
+      "anchor": "more-demos"
+    },
+    {
+      "question": "ollama répond aucun tag à ajouter quand les tags sont déjà corrects",
+      "anchor": "more-demos"
+    },
+    {
+      "question": "format de réponse ollama prompt tags json",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "suggestion tags sans modifier le frontmatter automatiquement",
+      "anchor": "conclusion"
+    }
+  ]
+}

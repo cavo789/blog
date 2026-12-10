@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-10T07:24:34.600Z",
+  "durationMs": 30899,
+  "source": "index.md",
+  "sourceHash": "5397bc5942191703a88b3b953067fccf303ccf74",
+  "questions": [
+    {
+      "question": "ollama suggest missing tags for docusaurus blog post",
+      "anchor": ""
+    },
+    {
+      "question": "node.js script send article frontmatter and tag catalogue to local model",
+      "anchor": ""
+    },
+    {
+      "question": "how to confirm existing tags and get up to 5 suggestions from a local model",
+      "anchor": "what-tagssuggest-does-for-you"
+    },
+    {
+      "question": "why use tag catalogue descriptions as justification instead of model-generated reasons",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "cap LLM tag suggestions at 5 to avoid false positives",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "wire up ollama tag script as package.json script and vscode task",
+      "anchor": "add-it-to-your-own-blog"
+    },
+    {
+      "question": "catch stale tags that no longer match article content with LLM",
+      "anchor": "more-demos"
+    },
+    {
+      "question": "ollama small model returns empty array with structured json prompt",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "small ollama model anchors on existing frontmatter tags instead of scanning full catalogue",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "local AI second opinion for blog frontmatter without auto-writing",
+      "anchor": "conclusion"
+    }
+  ]
+}

@@ -1,50 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:37:50.168Z",
-  "durationMs": 36504,
+  "generated": "2026-12-10T07:21:00.873Z",
+  "durationMs": 35062,
   "source": "index.md",
-  "sourceHash": "21c508b7e33d3aea44d49555c87325f2f565a953",
+  "sourceHash": "bc077dcdfb2e810e07fa6d3e9e9dbbb7bd7237c8",
   "questions": [
     {
-      "question": "docusaurus blog tag chaos hundreds of posts cleanup",
+      "question": "docusaurus blog 200 posts tag mess fix automate",
       "anchor": ""
     },
     {
-      "question": "how to list all tags by frequency in docusaurus blog",
+      "question": "list all docusaurus tags frequency count terminal",
       "anchor": "seeing-the-suggestions"
     },
     {
-      "question": "python script rename delete tags across markdown frontmatter",
+      "question": "batch rename delete tags yaml frontmatter python script",
       "anchor": "the-solution-a-smart-tag-manager"
     },
     {
-      "question": "detect case variations and singular/plural duplicates in blog tags",
+      "question": "find tag duplicates case variation plural docusaurus blog",
       "anchor": "smart-suggestions"
     },
     {
-      "question": "run python script in docker without installing dependencies locally",
+      "question": "docker run python script docusaurus tags makefile no host deps",
       "anchor": "how-to-run-it-docker-first"
     },
     {
-      "question": "python-frontmatter oyaml parse docusaurus posts",
+      "question": "python-frontmatter oyaml parse markdown tags argparse",
       "anchor": "the-script"
     },
     {
-      "question": "docusaurus allowedTags enforce tag policy configuration",
+      "question": "merge two similar docusaurus tags rename command",
       "anchor": "more-examples"
     },
     {
-      "question": "adapt tag cleanup script to other static site generators",
+      "question": "docusaurus tags.json tagOptions restrict allowed tags",
+      "anchor": "more-examples"
+    },
+    {
+      "question": "docusaurus blog tag hygiene ongoing maintenance",
       "anchor": "conclusion"
     },
     {
-      "question": "flag likely duplicate tags in docusaurus markdown files",
+      "question": "flag likely duplicate tags docusaurus one command",
       "anchor": "seeing-the-suggestions"
-    },
-    {
-      "question": "merge two similar tags docusaurus rename all occurrences",
-      "anchor": "more-examples"
     }
   ]
 }

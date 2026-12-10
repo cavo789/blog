@@ -5,7 +5,7 @@ description: "A Dockerized devcontainer with two Python scripts: the first sends
 authors: [christophe, claude]
 image: /img/v2/ollama_docusaurus_tags.webp
 mainTag: ai
-tags: [ai, docusaurus, ollama]
+tags: [ai, devcontainer, markdown, ollama, python]
 date: 2026-08-31
 ai_assisted: true
 blueskyRecordKey: 3mubxxg7g7s2t
@@ -190,3 +190,5 @@ On my machine with 64GB of RAM, I can run the `70b` model, but it does consume a
 Two small Python scripts and a local model turned a folder of Markdown posts into a tag index and a set of interlink suggestions — no cloud API, no manual tagging, and nothing about the pipeline is specific to Docusaurus. Point `data/posts` at any folder of Markdown files and the same two scripts do the same job.
 
 Turning a suggestion like "articles 002 and 004 are related" into an actual `<Link>` in the prose is still a manual step here — the natural next iteration is having the second script propose the exact sentence and anchor text, not just the pair of files.
+
+The same local model can also check the tags of a single article before it ships: <Link to="/blog/ollama-tag-suggester">Let Ollama double-check your blog post tags</Link> compares a post against the blog's own tag catalogue and flags what is missing or no longer earned.

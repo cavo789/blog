@@ -35,13 +35,13 @@ const OLLAMA_MODEL = process.env.OLLAMA_MODEL || "qwen3-coder:30b";
 
 const MAX_SUGGESTIONS = 5;
 // Bounding the prose keeps the prompt small and fast — title/description/existing tags
-// already carry most of the signal a 3B model needs to classify against a fixed tag list.
+// already carry most of the signal the model needs to classify against a fixed tag list.
 const MAX_PROSE_CHARS = 4000;
 
 // Kept deliberately simple: a nested {slug, reason} schema and a bulleted "slug: label —
-// description" catalogue made the local 3B model return an empty array more often than not
+// description" catalogue made the small local models return an empty array more often than not
 // (verified manually against Ollama). A flat string array plus a plain "slug: description"
-// catalogue is what actually gets reliable, non-empty results out of task-tiny.
+// catalogue is what actually gets reliable, non-empty results out of a local model.
 const SYSTEM_PROMPT = `You are tagging a technical blog article for a static site.`;
 
 const RESPONSE_SCHEMA = {
@@ -205,7 +205,7 @@ Suggestion only — never writes to the article. Prints:
 Environment:
   OLLAMA_URL    Ollama endpoint (default: http://172.17.0.1:11434 — the devcontainer's
                 bridge to the host)
-  OLLAMA_MODEL  Model name (default: task-tiny:latest)
+  OLLAMA_MODEL  Model name (default: qwen3-coder:30b)
 `);
     process.exit(0);
   }

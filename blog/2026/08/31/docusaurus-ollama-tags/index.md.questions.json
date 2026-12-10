@@ -1,68 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T22:13:53.746Z",
+  "generated": "2026-12-10T07:21:30.372Z",
+  "durationMs": 29422,
   "source": "index.md",
-  "sourceHash": "fdbd201bdb753c39564b11f1ddc5d8d4dba1ab9b",
-  "durationMs": 27121,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T09:06:03.502Z",
-    "articleHash": "171138a3c7b955804eb12b891311fa64232735fd",
-    "questionsHash": "5b6799737ae50c0b",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 6
-  },
+  "sourceHash": "13bab18dfb07c19d20e39b5ff10e5576310b178c",
   "questions": [
     {
-      "question": "auto tag markdown blog posts local LLM no cloud API",
+      "question": "auto tag markdown blog posts local LLM no API",
       "anchor": ""
     },
     {
-      "question": "how to automatically find which blog articles should link to each other",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "why split LLM tag generation and cross-post linking into separate scripts",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "docker devcontainer ollama python blog analyzer setup",
-      "anchor": "installation"
-    },
-    {
-      "question": "devcontainer two containers ollama python docker compose",
-      "anchor": "installation"
-    },
-    {
-      "question": "docker exec ollama pull llama3:8b",
-      "anchor": "download-the-llm-model"
-    },
-    {
-      "question": "curl localhost 11444 api tags test ollama",
-      "anchor": "test-the-ollama-service"
-    },
-    {
-      "question": "run tag generation and link analysis scripts in vscode devcontainer",
-      "anchor": "run-the-tag-generation-script"
-    },
-    {
-      "question": "python script read markdown folder send to ollama save tags json",
-      "anchor": "copy-the-directory-structure-and-files"
-    },
-    {
-      "question": "compare generated tags across posts suggest related articles",
+      "question": "how do I see which of my blog articles should link to each other",
       "anchor": "the-result"
     },
     {
-      "question": "docker compose network host port 11444 vs container port 11434",
+      "question": "why use tags as the only signal for linking blog posts",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "devcontainer Ollama Docker Compose two containers setup",
+      "anchor": "installation"
+    },
+    {
+      "question": "VS Code devcontainer Ollama project copy directory structure",
+      "anchor": "copy-the-directory-structure-and-files"
+    },
+    {
+      "question": "ollama pull llama3:8b docker exec container",
+      "anchor": "download-the-llm-model"
+    },
+    {
+      "question": "curl localhost 11444 api/tags verify Ollama running",
+      "anchor": "test-the-ollama-service"
+    },
+    {
+      "question": "python script read markdown send Ollama generate tags JSON",
       "anchor": "run-the-tag-generation-script"
     },
     {
-      "question": "best ollama model size for generating tags from blog articles",
+      "question": "python compare tags across blog posts suggest interlinks",
+      "anchor": "run-the-analyze-and-link-script"
+    },
+    {
+      "question": "Ollama port 11444 vs 11434 Docker Compose internal network",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "best Ollama model for tagging blog post content",
       "anchor": "choosing-the-right-model"
+    },
+    {
+      "question": "local LLM blog analyzer project no cloud dependency",
+      "anchor": "conclusion"
     }
   ]
 }

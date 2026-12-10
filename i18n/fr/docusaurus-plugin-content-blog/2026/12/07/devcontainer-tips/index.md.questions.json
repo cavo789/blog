@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-10T07:22:44.597Z",
+  "durationMs": 23700,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "d1b45dce2a884a7d1fb52b0d5d5c23241ca6539b",
+  "questions": [
+    {
+      "question": "astuces devcontainer workflow quotidien productivité",
+      "anchor": ""
+    },
+    {
+      "question": "devcontainer name stable container docker desktop group",
+      "anchor": "1-give-your-container-a-stable-name"
+    },
+    {
+      "question": "volume devcontainer partagé entre collègues remote ssh",
+      "anchor": "2-name-volumes-after-the-project-and-the-user"
+    },
+    {
+      "question": "extensions vscode devcontainer perdues après rebuild",
+      "anchor": "4-cache-the-vs-code-extensions"
+    },
+    {
+      "question": "utiliser ses clés SSH dans un devcontainer sans les copier",
+      "anchor": "6-use-your-ssh-keys-without-copying-them"
+    },
+    {
+      "question": "git commit devcontainer auteur identité",
+      "anchor": "7-commit-as-yourself"
+    },
+    {
+      "question": "garder ses préférences vscode sans les imposer à l'équipe devcontainer",
+      "anchor": "9-keep-your-personal-taste-in-a-vs-code-profile"
+    },
+    {
+      "question": "devcontainer onCreate ou onStart hook lifecycle",
+      "anchor": "12-use-the-right-lifecycle-hook"
+    },
+    {
+      "question": "devcontainer features remplacer RUN apt-get install",
+      "anchor": "16-use-features-instead-of-run-apt-get"
+    },
+    {
+      "question": "lancer devcontainer CLI sans ouvrir VS Code",
+      "anchor": "19-run-the-same-container-outside-vs-code"
+    },
+    {
+      "question": "docker-outside-of-docker devcontainer path host projet",
+      "anchor": "20-give-docker-the-host-path-of-the-project"
+    }
+  ]
+}

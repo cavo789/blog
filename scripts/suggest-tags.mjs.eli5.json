@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-10T07:20:22.077Z",
+  "source": "suggest-tags.mjs",
+  "sourceHash": "b10275f688cbbc6e4f4889d1d321fda514a70f3b",
+  "lang": "javascript",
+  "textLang": "en",
+  "summary": "This script reads a blog article's metadata and content, sends them to a local AI model (Ollama) to analyze which tags from a predefined catalogue are relevant, and prints a report showing which tags are confirmed, suggested as missing, or questionably set by the author. It's a suggestion tool only—it never modifies the article itself.",
+  "explanations": {
+    "23": "This extracts the directory containing this script file itself, using special ES module variables that wouldn't be available otherwise.",
+    "27": "The script tries to use an Ollama URL from an environment variable, but falls back to a Docker bridge address (172.17.0.1) which lets the devcontainer reach the host machine's Ollama service.",
+    "34": "Uses a large, capable model (30 billion parameters) instead of a tiny one, because deciding which tags apply to an article requires real reasoning, not just simple text extraction.",
+    "64": "Converts the tag catalogue (a dictionary of tags with metadata) into a plain text list, because the AI model responds better to simple, readable formats than complex nested structures.",
+    "69": "Truncates the article text if it's too long, adding '[…]' to show it was cut off—this keeps the AI prompt small and fast while keeping enough information for good suggestions.",
+    "96": "Sets the model's randomness to a very low value (0.2 out of 1.0) so it gives consistent, predictable answers rather than creative ones.",
+    "116": "Extracts the actual text response from the JSON object returned by Ollama; the `??` operator means 'use an empty string if the path doesn't exist'.",
+    "131": "Creates a Set to track which tag slugs we've already processed, so if the model suggests the same tag twice, we only include it once.",
+    "139": "Skips any tag the model invented (not in the real catalogue) or duplicates—we only trust tags that actually exist in our system.",
+    "143": "Uses the official catalogue's description rather than trusting whatever the model might have said, ensuring the user sees accurate, human-approved explanations.",
+    "164": "Safely converts the tags field to an array; if it's missing or not an array, defaults to an empty array instead of crashing.",
+    "178": "Splits the results into three buckets: tags the model confirmed (already set and relevant), new tags to suggest (relevant but missing), and questionable tags (set but not relevant).",
+    "181": "Limits suggestions to at most 5 items, even if the model found more, to avoid overwhelming the user.",
+    "191": "Checks if this script is being run directly (not imported as a module) by comparing the script path with the actual entry point."
+  }
+}

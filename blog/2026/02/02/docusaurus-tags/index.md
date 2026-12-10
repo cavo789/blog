@@ -113,6 +113,6 @@ Need more info, read the [Tags File](https://docusaurus.io/docs/api/plugins/@doc
 
 ## Conclusion
 
-Keeping a blog organized is a continuous process. With this script, I can quickly audit my tags and ensure that `Docusaurus` doesn't become `docusaurus` or `DocuSaurus` over time.
+Keeping a blog organized is a continuous process. With this script, I can quickly audit my tags and ensure that `Docusaurus` doesn't become `docusaurus` or `DocuSaurus` over time. Keeping the catalogue clean is half the job; picking the right entries for each post is the other half, which is what <Link to="/blog/ollama-tag-suggester">a local Ollama model double-checks</Link> for me now.
 
 Feel free to grab the script and adapt it to your own static site generator!

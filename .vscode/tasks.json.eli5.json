@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-10T07:20:25.733Z",
+  "source": "tasks.json",
+  "sourceHash": "65885a5b2090cbb629636c99bcc4dba17e1e92d6",
+  "lang": "json",
+  "textLang": "en",
+  "summary": "This is a VS Code tasks configuration file that defines a single automation task. When triggered, it runs a yarn command to suggest tags for the currently open file using an AI tool called Ollama. The task is configured to always show its output in a dedicated panel that clears before each run.",
+  "explanations": {
+    "2": "The version number indicates this uses the VS Code tasks format version 2.0.0, which is the current standard.",
+    "8": "The ${file} is a placeholder that gets replaced with the path of whatever file you currently have open in VS Code when you run the task.",
+    "10": "Setting reveal to 'always' ensures the output panel pops up immediately when the task runs, so you can see what's happening.",
+    "11": "Using 'dedicated' means this task gets its own permanent output panel that doesn't get reused by other tasks.",
+    "12": "The 'clear' setting makes sure any previous output is wiped away before the new task runs, so you're not confused by old results."
+  }
+}

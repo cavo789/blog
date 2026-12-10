@@ -2,18 +2,17 @@
 slug: ollama-tag-suggester
 title: Let Ollama Double-Check Your Blog Post Tags
 authors: [christophe, claude]
-image: /img/v2/workflows.webp
+image: /img/v2/ollama-tag-suggester.webp
 mainTag: ai
 tags: [ai, docusaurus, nodejs, ollama, vscode]
-date: 2026-12-31
+date: 2026-12-10
 description: "A Node.js script and a VS Code task that send an article's frontmatter and this blog's tag catalogue to a local Ollama model — confirming the tags already set and suggesting up to five relevant ones that are missing. Suggestion only: nothing is written back automatically."
 language: en
 ai_assisted: true
-draft: true
 series: "Ollama daily use"
 ---
 
-![Let Ollama Double-Check Your Blog Post Tags](/img/v2/workflows.webp)
+![Let Ollama Double-Check Your Blog Post Tags](/img/v2/ollama-tag-suggester.webp)
 
 <!-- cspell:ignoreCase qwen mjs yaml -->
 
@@ -21,7 +20,7 @@ series: "Ollama daily use"
 Picking tags by hand from memory stops working once a tag catalogue passes a few dozen entries — you either forget a relevant one or, worse, keep one a rewritten article no longer supports. A small Node.js script sends the article and this blog's tag catalogue to a local Ollama model, which confirms the tags already set and suggests up to five it thinks are missing. Nothing is written to the article automatically — it is a second opinion, not an autopilot.
 </TLDR>
 
-I tag every post from memory, picking whatever feels right out of the several dozen tags this blog has accumulated. Most of the time that works fine. Then, while drafting the very article about using a local model to tag Markdown posts, I typed `docusaurus` into its own tag list out of habit — even though the article itself says, twice, that the pipeline it describes has nothing Docusaurus-specific about it. Nobody caught it before I did, and I only caught it because I happened to run the tool this post is about against my own draft.
+I tag every post from memory, picking whatever feels right out of the several dozen tags this blog has accumulated. Most of the time that works fine — until a relevant tag is forgotten, or a tag set by habit stays on a post that never earned it. Neither mistake breaks `yarn build`, and neither stands out on a quick skim before hitting publish.
 
 <!-- truncate -->
 
@@ -31,7 +30,7 @@ Point it at any article, and it reads the frontmatter plus <Link to="/blog/docus
 
 <Terminal source="./files/demo-undertagged.txt" typewriter />
 
-Two tags on a post whose own description names Docker in its first sentence. Five real gaps came back, capped exactly where the prompt tells the model to stop — not because there was nothing else to say, but because precision beats recall here.
+Two tags on a post whose own description names Docker in its first sentence. Five real gaps came back, capped exactly where the prompt tells the model to stop — not because there was nothing else to say, but because precision beats recall here. All five are on that post now.
 
 ## Why It Works
 
@@ -64,11 +63,11 @@ With the task in place, open an article and run it from the Command Palette — 
 
 ## More Demos
 
-It catches the opposite mistake too — a tag that is set but no longer earned. Running it against the draft of the very article about tagging blog posts with a local model turned up exactly the habit it was built to catch:
+It catches the opposite mistake too — a tag that is set but no longer earned. Here it is against my own article about tagging blog posts with a local model:
 
 <Terminal source="./files/demo-suggestion.txt" typewriter />
 
-I had typed `docusaurus` from muscle memory, even though that article says twice that its pipeline is nothing Docusaurus-specific. Caught by the tool the article is about, on the draft that introduced it.
+I had typed `docusaurus` out of habit, even though that article says twice that its pipeline has nothing Docusaurus-specific about it. The tags on that post have been fixed since.
 
 And on a post that is already tagged correctly, it says so instead of inventing something to add:
 
@@ -84,4 +83,4 @@ The model choice mattered more. `task-tiny`, the small extraction model this ser
 
 ## Conclusion
 
-The tag I almost shipped by habit is exactly the kind of mistake this tool exists to catch: not a typo, not a broken build, just a small inconsistency between what an article says and what its frontmatter claims — invisible to `yarn build`, invisible to a skim before hitting publish. A Node.js script, a VS Code task, and a model that already runs on this machine for other things now read every draft back to me before it ships. The same idea also scales past one article at a time: <Link to="/blog/docusaurus-ollama-tags">a blog post analyzer</Link> compares those tags across the whole corpus and uses the tags a post ends up with to suggest which older posts it should link to.
+A tag set by habit is exactly the kind of mistake this tool exists to catch: not a typo, not a broken build, just a small inconsistency between what an article says and what its frontmatter claims. A Node.js script, a VS Code task, and a model that already runs on this machine for other things now read every draft back to me before it ships. The same idea also scales past one article at a time: <Link to="/blog/docusaurus-ollama-tags">a blog post analyzer</Link> compares those tags across the whole corpus and uses the tags a post ends up with to suggest which older posts it should link to.
