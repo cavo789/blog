@@ -23,7 +23,7 @@
 - [TODO Folder Convention](project_todos_convention.md) — .todos/ est privé : écrire en français, format NNN-slug.md, sections Problème/Risque/Solution
 - [TODO Triage Feedback](feedback_todo_triage.md) — rejects reader-engagement TODOs (polls/Q&A/share/bookmarks/counters, page « Profil » + localStorage global) as WONT_DO, low traffic ; chiffres des refus 2026-09-23 et 2026-09-25 (0136/0122/0134) ; **workflow clé : écrire → traduire → ne plus modifier** ; ne pas outiller la défiance envers le traducteur Claude
 - [Unpublished Plan Maintenance](feedback_unpublished_plan.md) — always keep .unpublished/plan.md in sync with drafts, written in French, never published
-- [Internal Linking Rule (new posts)](feedback_internal_linking.md) — tout nouveau post embarque 2-4 `<Link>` inline + lien réciproque ; jamais d'orphelin
+- [Internal Linking Rule (new posts)](feedback_internal_linking.md) — tout nouveau post embarque 2-4 `<Link>` inline + lien réciproque ; jamais d'orphelin ; **jamais vers un draft**
 - [Internal Links Audit](project_internal_links.md) — run `internal-link-opportunities.mjs --stats`; verified baseline + the 4 traps that break naive greps
 - [DooD Bind-Mount Trap](project_dood_bind_mount_trap.md) — `docker run -v` résout les chemins sur l'HÔTE ; tester une image via un volume nommé alimenté par stdin
 - [i18n Architecture](project_i18n_architecture.md) — locale fr, les 5 plugins maison qui la portent, et l'invariant posts.ts qui lit blog/ et pas i18n/
@@ -56,3 +56,5 @@
 - [n8n Series](project_n8n_series.md) — article n8n réécrit 2026-11-21 (n°1 de la série), draft:true, reste : translate, eli5, commit ; libellés UI n8n 2.46.6 vérifiés
 - [Terminal From Files](feedback_terminal_from_files.md) — jamais de `<Terminal>` inline ; toujours `files/terminal_*.txt` + `source=`
 - [Image Library](project_image_library.md) — `library` (Ollama vision + rembg, 100 % local) trie meerkat/ → static/img/library ; `gallery` teste le PHP ; racine meerkat/ + emojis/ intouchables
+- [ProjectSetup Preferred](feedback_project_setup.md) — fichiers à créer chez le lecteur → `<ProjectSetup>` + `<Guideline>`, pas de Snippet + mkdir
+- [Article Review Workflow](feedback_article_review_workflow.md) — « relis l'article » = /review:reader + fraîcheur + maillage interne vers articles publiés uniquement

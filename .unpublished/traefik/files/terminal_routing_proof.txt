@@ -1,23 +1,34 @@
-$ curl -H "Host: whoami.home.arpa" http://traefik.home.arpa/
+$ curl -H "Host: whoami.localhost" http://localhost/
 
-Hostname: 4246b05af6a3
-IP: 172.21.0.2
+Hostname: 82123500a6cd
 GET / HTTP/1.1
-Host: whoami.home.arpa
-X-Forwarded-For: 172.21.0.4
-X-Forwarded-Host: whoami.home.arpa
+Host: whoami.localhost
+User-Agent: curl/7.88.1
+X-Forwarded-For: 172.24.0.1
+X-Forwarded-Host: whoami.localhost
 X-Forwarded-Port: 80
 X-Forwarded-Proto: http
-X-Forwarded-Server: b3b0325c82c1
+X-Forwarded-Server: beae616dbafe
 
-$ curl http://traefik.home.arpa:8080/api/http/routers
+$ curl --user admin https://traefik.localhost/api/http/routers | jq '[.[] | {name, rule, status, provider}]'
 
 [
   {
-    "rule": "Host(`whoami.home.arpa`)",
-    "service": "whoami",
+    "name": "dashboard@docker",
+    "rule": "Host(`traefik.localhost`)",
     "status": "enabled",
+    "provider": "docker"
+  },
+  {
+    "name": "portainer@docker",
+    "rule": "Host(`portainer.localhost`)",
+    "status": "enabled",
+    "provider": "docker"
+  },
+  {
     "name": "whoami@docker",
+    "rule": "Host(`whoami.localhost`)",
+    "status": "enabled",
     "provider": "docker"
   }
 ]

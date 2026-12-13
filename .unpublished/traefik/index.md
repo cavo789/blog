@@ -5,7 +5,7 @@ authors: [christophe, claude]
 image: /img/v2/traefik.webp
 mainTag: docker
 tags: [docker, self-hosted, security]
-date: 2026-12-31
+date: 2026-12-13
 description: "Traefik is a reverse proxy that watches the Docker socket and routes by hostname instead of port, reacting to container labels with no config file to reload. This article breaks it down to the four concepts that actually matter — entrypoints, providers, routers, services — then wires it up in front of Portainer and Open WebUI on a real home network."
 language: en
 ai_assisted: true
@@ -14,13 +14,13 @@ draft: true
 
 ![Traefik, Finally Understood: One Name Per Docker Service Instead of One Port](/img/v2/traefik.webp)
 
-<!-- cspell:ignoreCase traefik htpasswd mkcert websecure entrypoints middlewares serversTransport loadbalancer arpa openwebui -->
+<!-- cspell:ignoreCase serverstransport traefik htpasswd mkcert websecure entrypoints middlewares serversTransport loadbalancer arpa openwebui -->
 
 <TLDR>
-Traefik is a reverse proxy that watches the Docker socket the same way lazydocker and Portainer do, but instead of showing you containers, it routes HTTP requests to them — by hostname, not by port — reacting live to labels on each container with nothing to reload. This article skips straight past "here's a YAML file, copy it" and builds the four-concept mental model that actually explains *why* those labels work, then applies it to two real services already running on my LAN: <Link to="/blog/portainer">Portainer</Link> and Open WebUI from <Link to="/blog/ollama-installation">my Ollama article</Link>.
+Traefik is a reverse proxy that watches the Docker socket the same way lazydocker and Portainer do, but instead of showing you containers, it routes HTTP requests to them — by hostname, not by port — reacting live to labels on each container with nothing to reload. This article skips straight past "here's a YAML file, copy it" and builds the four-concept mental model that actually explains *why* those labels work, then applies it to two real services already running on my machine: <Link to="/blog/portainer">Portainer</Link> and Open WebUI from <Link to="/blog/ollama-installation">my Ollama article</Link>.
 </TLDR>
 
-I've set Traefik up three separate times over the years. Each time, I copied a working example, changed a few values, watched it work, and moved on — without ever quite understanding *why* the labels did what they did. Each time, a month later, I'd forgotten everything and started from a fresh copy-paste. If that sounds familiar, this article is the one I wish I'd written the first time: not another recipe to copy, but the small set of ideas that makes every recipe make sense afterward.
+Over the past year, I tried to understand Traefik two or three times, each time by reading a tutorial, and each time I closed the tab with an example I could copy but not explain. What finally made me sit down and do it for real was the Windows hosts file: I work in WSL, and every new service meant one more line in `C:\Windows\System32\drivers\etc\hosts`, a file you cannot even save unless you are a local administrator of the PC. This article is the one I wish I'd read the first time: not another recipe to copy, but the small set of ideas that makes every recipe make sense afterward.
 
 <!-- truncate -->
 
@@ -30,17 +30,21 @@ A container with two labels (`Host()` rule, target port) and nothing else — no
 
 <Terminal source="./files/terminal_routing_proof.txt" typewriter />
 
-The request went in with `Host: whoami.home.arpa`, came back with `X-Forwarded-Host`/`X-Forwarded-Server` headers proving it was actually proxied, not served directly — and the router list from Traefik's own API shows exactly one router, discovered from the container's labels, nothing hand-configured.
+The request went in with `Host: whoami.localhost`, came back with `X-Forwarded-Host`/`X-Forwarded-Server` headers proving it was actually proxied, not served directly — and the router list from Traefik's own API shows one router per container, each discovered from that container's labels, nothing hand-configured.
 
 <AlertBox variant="note" title="API output shown here, not a browser screenshot">
-This is `curl` against Traefik's own API rather than a screenshot of the dashboard — the dashboard at `https://traefik.home.arpa` (covered further down) shows the identical router, service and rule, rendered as a table instead of JSON.
+This is `curl` against Traefik's own API rather than a screenshot of the dashboard — the dashboard at `https://traefik.localhost` (covered further down) shows the identical router, service and rule, rendered as a table instead of JSON.
 </AlertBox>
 
 ## The Problem It Actually Solves
 
-Right now, on my LAN, every Docker service I run lives at its own IP:port combination: Ollama's API on `11434`, Open WebUI on `4000`, <Link to="/blog/portainer">Portainer</Link> on `9443`, this Docusaurus dev server on `3000`. Each one is a fact I have to remember, or look up, or bookmark. Add a new service, and it's one more port competing for a number I haven't used yet.
+Right now, on my machine, every Docker service I run lives at its own IP:port combination: Ollama's API on `11434`, Open WebUI on `4000`, <Link to="/blog/portainer">Portainer</Link> on `9443`, this Docusaurus dev server on `3000`. Each one is a fact I have to remember, or look up, or bookmark. Add a new service, and it's one more port competing for a number I haven't used yet.
 
-Traefik's job is to sit in front of all of them, be the *only* thing listening on the standard web ports (`80`/`443`), and decide where each incoming request actually goes based on the hostname the browser asked for — `portainer.home.arpa` goes one place, `ollama.home.arpa` goes another, all through the exact same door.
+Traefik's job is to sit in front of all of them, be the *only* thing listening on the standard web ports (`80`/`443`), and decide where each incoming request actually goes based on the hostname the browser asked for — `portainer.localhost` goes one place, `ollama.localhost` goes another, all through the exact same door.
+
+<AlertBox variant="tip" title="*.localhost: no hosts file, no admin rights">
+Every name ending in `.localhost` already points to your own machine (`127.0.0.1`) — the name is reserved for exactly that (RFC 6761), and Chrome, Edge and Firefox resolve it themselves, without asking DNS and without reading the hosts file. So `portainer.localhost`, `ollama.localhost` or `anything-you-like.localhost` work the moment Traefik routes them: **there is nothing to add to `C:\Windows\System32\drivers\etc\hosts`**, and therefore no local administrator rights needed. Under WSL2, the ports Docker publishes on `80`/`443` are forwarded to Windows' `localhost`, so the Windows browser reaches them directly.
+</AlertBox>
 
 ## Four Concepts, Not a Config File
 
@@ -67,7 +71,7 @@ As always, a dedicated folder: `mkdir -p ~/tools/traefik/dynamic ~/tools/traefik
 
 First, a shared Docker network — this is what lets Traefik reach containers defined in *other* compose projects (Portainer's, Open WebUI's) without them all living in one giant file:
 
-<Terminal title="user@docker-host: ~/tools/traefik">
+<Terminal title="user@wsl: ~/tools/traefik">
 $ docker network create proxy
 </Terminal>
 
@@ -87,7 +91,7 @@ The command args above enable `--api.dashboard=true`, but notice there's no `--a
 
 Generate the password hash (needs `htpasswd`, from the `apache2-utils` package):
 
-<Terminal title="user@docker-host: ~/tools/traefik" wrap={true}>
+<Terminal title="user@wsl: ~/tools/traefik" wrap={true}>
 $ htpasswd -nB admin
 New password:
 Re-type new password:
@@ -102,12 +106,16 @@ Compose files treat `$` as the start of a variable substitution. Paste the hash 
 
 Browsers don't trust self-signed certificates, and Traefik generates one for itself by default — fine for testing, an ignorable-but-annoying warning for daily use. [mkcert](https://github.com/FiloSottile/mkcert) fixes that cheaply: it creates a local Certificate Authority, adds it to your system's trust store once, and issues certificates your browser accepts without complaint.
 
-<Terminal title="user@docker-host: ~/tools/traefik" wrap={true}>
+<Terminal title="user@wsl: ~/tools/traefik" wrap={true}>
 $ mkcert -install
-$ mkcert -cert-file certs/home-arpa.pem -key-file certs/home-arpa-key.pem "*.home.arpa"
+$ mkcert -cert-file certs/localhost.pem -key-file certs/localhost-key.pem traefik.localhost ollama.localhost portainer.localhost
 </Terminal>
 
-This is exactly what the `providers.file` block in the command args is for — a *second* provider, running alongside the Docker one, for the one piece of config (the certificate) that isn't tied to any single container's labels:
+Each hostname is listed by name: browsers refuse a wildcard sitting directly on top of a reserved name like `*.localhost`. Routing a new service later means adding its name to that list and running the command again.
+
+{/* AUTHOR-CHECK: the browser runs on Windows, so the mkcert CA must be trusted on the Windows side (mkcert.exe -install, then share the CAROOT with WSL, or generate the .pem on Windows and copy them into certs/). Verify the exact steps on your setup before publishing. */}
+
+This is exactly what the `providers.file` block in the command args is for — a *second* provider, running alongside the Docker one, for the config that isn't tied to any single container's labels. The certificate is the first piece:
 
 <Snippet filename="dynamic/tls.yaml" source="./files/dynamic/tls.yaml" />
 
@@ -115,11 +123,11 @@ Bring Traefik up: `docker compose up --detach`.
 
 ## Routing a Real Service: Open WebUI
 
-Back in `~/tools/ollama` — the folder from <Link to="/blog/ollama-installation">my Ollama article</Link> — the `open-webui` service needs two additions: join the `proxy` network, and carry the labels that describe its router and service.
+Back in `~/tools/ollama` — the folder from <Link to="/blog/ollama-installation">my Ollama article</Link> — the `open-webui` service needs two additions: join the `proxy` network, and carry the labels that describe its router and service. (Once it answers at a clean hostname, <Link to="/blog/open-webui-advanced">the advanced Open WebUI tour</Link> is a natural next stop.)
 
 <Snippet filename="compose_webui.yaml (excerpt)" source="./files/labels-openwebui.yaml" />
 
-`docker compose up --detach` again in that folder, add `ollama.home.arpa` to your hosts file pointing at the Docker host's LAN IP (the same `192.168.0.218` from <Link to="/blog/accessing-ollama-across-your-local-network">that network article</Link>), and `https://ollama.home.arpa` now reaches Open WebUI — no port number, no security warning, over TLS.
+`docker compose up --detach` again in that folder, and `https://ollama.localhost` now reaches Open WebUI — no port number, no hosts file, no security warning, over TLS.
 
 ## Routing a Trickier One: Portainer
 
@@ -127,27 +135,29 @@ Open WebUI was the easy case: Traefik terminates TLS, and talks to the backend o
 
 <Snippet filename="compose.yaml (excerpt)" source="./files/labels-portainer.yaml" />
 
+The label only *references* a servers transport; it cannot declare one. Traefik v3 accepts that declaration from the file provider only, so it goes next to `tls.yaml` — a label-only version fails with `servers transport not found` and the router stays disabled:
+
+<Snippet filename="dynamic/transports.yaml" source="./files/dynamic/transports.yaml" />
+
 <AlertBox variant="important" title="Why loadbalancer.server.scheme and serversTransport show up here">
-This is the **Services** concept from earlier, just with one more knob: telling Traefik the backend itself is HTTPS (`scheme=https`), and that its certificate won't validate against any public authority, so skip that check for *this one backend* (`serversTransport` + `insecureskipverify`). It's not a new idea — it's the same "which container, which port" service definition, extended to say "and by the way, speak HTTPS to it, and don't worry about its cert."
+This is the **Services** concept from earlier, just with one more knob: telling Traefik the backend itself is HTTPS (`scheme=https`), and that its certificate won't validate against any public authority, so skip that check for *this one backend* (`serversTransport` + `insecureSkipVerify`). It's not a new idea — it's the same "which container, which port" service definition, extended to say "and by the way, speak HTTPS to it, and don't worry about its cert."
 </AlertBox>
 
-Same pattern: bring the stack back up, add `portainer.home.arpa` to your hosts file, and `https://portainer.home.arpa` replaces the raw `https://<host>:9443` you'd been typing (or bookmarking) since the previous article.
+Same pattern: bring the stack back up, and `https://portainer.localhost` replaces the raw `https://<host>:9443` you'd been typing (or bookmarking) since the previous article.
 
-## Making the Hostnames Resolve
+## Reaching the Services From Another Device
 
-None of this works until something resolves `ollama.home.arpa` and `portainer.home.arpa` to your Docker host's LAN IP. The direct fix is one line in `/etc/hosts` (or, from WSL, the Windows hosts file) covering every hostname you've routed:
+`.localhost` has one limit: it always means *this* machine — the "one machine versus the whole network" question <Link to="/blog/accessing-ollama-across-your-local-network">my Ollama network article</Link> answers for Ollama. Your phone, or a colleague's laptop, asking for `portainer.localhost` lands on itself, not on your PC. For that, the services need a name other devices can resolve, and that is what `home.arpa` is for.
 
-```text title="/etc/hosts"
-192.168.0.218  traefik.home.arpa ollama.home.arpa portainer.home.arpa
-```
+`home.arpa` is a domain reserved for home and small-office networks (RFC 8375): it will never exist on the public Internet, so a name like `portainer.home.arpa` cannot collide with a real website. Unlike `.localhost`, nothing resolves it on its own, so every device needs to be told where it points — through a local DNS server such as Pi-hole (once, for the whole network), or through the hosts file of each device (which brings back the admin-rights problem).
 
-That's the whole trick — one IP, several names, and Traefik itself sorts out which container each name actually belongs to based on the `Host()` rule in its labels. A router-per-device solution like Pi-hole's local DNS would do this automatically for every device on the network instead of one `/etc/hosts` file at a time, but that's a separate rabbit hole for a separate article.
+On the Traefik side, the change is one more rule per router — ``Host(`portainer.localhost`) || Host(`portainer.home.arpa`)`` — plus the new name in the `mkcert` command. That is a separate article.
 
 ## Under the Hood (skip this if you just want to use it)
 
 ### The Dashboard, as the Debugging Tool
 
-Browse to `https://traefik.home.arpa` (basic-auth prompt, then the dashboard) to see exactly what Traefik discovered: every router, which rule it matched, which service it points to, and whether that service is currently reporting healthy. When a label typo means a route silently doesn't work, this page — not guessing, not re-reading YAML — is where the answer actually is.
+Browse to `https://traefik.localhost` (basic-auth prompt, then the dashboard) to see exactly what Traefik discovered: every router, which rule it matched, which service it points to, and whether that service is currently reporting healthy. When a label typo means a route silently doesn't work, this page — not guessing, not re-reading YAML — is where the answer actually is.
 
 ### Three Tools, One Socket
 
@@ -165,7 +175,8 @@ All three tools in this mini-series read from the same Docker socket, and none o
     { content: "**`exposedbydefault=false`** — nothing gets routed unless a container explicitly opts in with `traefik.enable=true`" },
     { content: "**Two entrypoints cover almost everything** — `web` (:80) and `websecure` (:443); everything else is a router rule choosing between backends" },
     { content: "**Two providers can run together** — Docker for container-driven routes, file for the one static piece (the TLS certificate) that isn't tied to any container" },
-    { content: "**A self-signed backend needs `serversTransport`** — one extra line on the service definition, not a new concept" }
+    { content: "**`.localhost` names need no hosts file** — the browser resolves them to your own machine, no admin rights required" },
+    { content: "**A self-signed backend needs a `serversTransport`** — declared in the file provider, referenced from the label with `@file`" }
   ]}
 />
 

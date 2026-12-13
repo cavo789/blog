@@ -1,0 +1,3 @@
+$ docker logs portainer 2>&1 | grep setup_token
+
+setup_token=631cf3c0ad7ec1b3afc3398a1d7080d2c963668906202ea83113da0ca90c619e

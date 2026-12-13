@@ -27,6 +27,8 @@ extend-ignore-re = [
 ]
 
 [default.extend-words]
+# Azure Container Instances, an environment type in Portainer (not a typo of "ACPI")
+ACI = "ACI"
 # VBA/Access built-in function (not a typo of "If")
 Iif = "Iif"
 # Oracle HR sample schema constraint abbreviation (external sample code)

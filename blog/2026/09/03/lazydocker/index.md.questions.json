@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:40:38.489Z",
-  "durationMs": 31846,
+  "generated": "2026-12-13T09:13:42.855Z",
+  "durationMs": 35560,
   "source": "index.md",
-  "sourceHash": "90ac95942db875d9d7e5ba49b1a36dd1b6e03e6c",
+  "sourceHash": "9f6b94d3691ea316556c24eb1f5349dba60f081e",
   "questions": [
     {
-      "question": "lazydocker containerized shell function no host install",
+      "question": "docker terminal dashboard no install containerized",
       "anchor": ""
     },
     {
-      "question": "docker terminal dashboard live CPU memory stats streaming logs without typing docker logs",
+      "question": "lazydocker live log streaming pane without docker logs command",
       "anchor": "the-dashboard-running"
     },
     {
-      "question": "lazydocker group containers by compose service name instead of flat list",
+      "question": "lazydocker group containers by compose service vim keybindings",
       "anchor": "what-lazydocker-actually-shows"
     },
     {
-      "question": "dockerfile lazydocker mount /var/run/docker.sock TTY INTERACTIVE pin version ARG",
+      "question": "lazydocker dockerfile mount docker.sock TTY interactive terminal",
       "anchor": "containerizing-it"
     },
     {
-      "question": "zsh function lazydocker mount current working directory so it picks up project compose.yaml",
+      "question": "zsh function lazydocker mount current folder compose.yaml",
       "anchor": "the-global-wrapper"
     },
     {
-      "question": "lazydocker customize keybindings configuration",
+      "question": "lazydocker customize keybindings config",
       "anchor": "customize"
     },
     {
-      "question": "lazydocker vs docker exec shell functions which to use for quick one-off tasks",
+      "question": "lazydocker vs docker exec shell function quick container tasks",
       "anchor": "my-dex-function-vs-lazydocker"
     },
     {
-      "question": "docker desktop still needed on linux if you have terminal docker tools",
+      "question": "do I still need Docker Desktop with lazydocker",
       "anchor": "does-docker-desktop-still-earn-its-place"
     },
     {
-      "question": "lazydocker docker-out-of-docker technique key points",
+      "question": "lazydocker containerized docker-out-of-docker dockercli inside image",
       "anchor": "key-takeaways"
     },
     {
-      "question": "terminal UI show docker containers images volumes networks at a glance",
+      "question": "lazydocker terminal dashboard docker compose workflow",
       "anchor": "conclusion"
     }
   ]

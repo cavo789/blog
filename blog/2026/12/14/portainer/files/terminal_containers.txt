@@ -1,4 +1,4 @@
-$ curl -s https://localhost:9443/api/endpoints/1/docker/containers/json?all=true \
+$ curl -sk https://localhost:9443/api/endpoints/1/docker/containers/json?all=true \
     -H "Authorization: Bearer $JWT" | jq -r '.[] | "\(.Names[0])\t\(.Image)\t\(.State)"'
 
 /portainer              portainer/portainer-ce:lts          running

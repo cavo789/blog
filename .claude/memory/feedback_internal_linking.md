@@ -49,3 +49,7 @@ time, not in a future cleanup campaign.
 **How to apply:** when creating or reviewing any post, add the links before declaring the
 post done, and report in the summary which internal links were added. Related:
 [[feedback-post-creation]], [[project-blog-conventions]], [[writing-style]].
+
+**Never link to a draft** (`draft: true`, or anything under `.unpublished/`): only to already
+published articles. Check the target's front matter before adding a link — on 2026-12-13 the
+Traefik draft linked 4 times to a Portainer article that was still unpublished.

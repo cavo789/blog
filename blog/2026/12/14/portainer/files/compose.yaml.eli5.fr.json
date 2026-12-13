@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-13T09:16:53.486Z",
+  "source": "compose.yaml",
+  "sourceHash": "6b1befaf6613ceb8f91a6b878f49aa84eee0af48",
+  "lang": "yaml",
+  "textLang": "fr",
+  "summary": "Ce fichier Docker Compose définit un service Portainer, une interface graphique pour gérer Docker. Il configure le conteneur avec l'image LTS, le redémarrage automatique, expose les ports HTTPS et pour les agents distants, et monte le socket Docker ainsi qu'un volume de données persistant.",
+  "explanations": {
+    "5": "unless-stopped signifie que le conteneur redémarrera automatiquement s'il crash, sauf si tu l'arrêtes manuellement.",
+    "7": "Le format left:right signifie que le port 9443 du conteneur est exposé sur le port 9443 de la machine hôte pour accéder à l'interface web.",
+    "8": "Le port 8000 permet aux agents Portainer distants de se connecter à ce nœud central — tu peux le supprimer si tu ne gères jamais de conteneurs sur d'autres machines.",
+    "10": "Monter /var/run/docker.sock permet à Portainer d'accéder à l'API Docker de ton hôte pour gérer les conteneurs.",
+    "11": "portainer-data est un volume Docker nommé qui persiste les données de configuration et l'historique de Portainer entre les redémarrages du conteneur."
+  }
+}

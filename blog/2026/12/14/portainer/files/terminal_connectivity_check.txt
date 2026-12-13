@@ -1,0 +1,9 @@
+$ docker run --rm --add-host=host.docker.internal:host-gateway \
+    -e EDGE_CONNECTIVITY_CHECK=1 \
+    -e EDGE_CONNECTIVITY_CHECK_URL=https://host.docker.internal:9443 \
+    -e EDGE_INSECURE_POLL=1 \
+    portainer/agent:2.45.5
+
+CHECK (1/1): trying to reach the Portainer API server at https://host.docker.internal:9443, waiting up to 15s...
+PASS: Portainer API server is reachable at https://host.docker.internal:9443
+RESULT: all 1 connectivity checks passed

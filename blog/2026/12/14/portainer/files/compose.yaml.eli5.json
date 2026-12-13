@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-13T09:13:02.064Z",
+  "source": "compose.yaml",
+  "sourceHash": "6b1befaf6613ceb8f91a6b878f49aa84eee0af48",
+  "lang": "yaml",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up Portainer, a web-based container management tool. It defines a service called 'portainer' that runs the official Portainer image, exposes it on two ports for web access and remote agent communication, and persists its data in a Docker volume so settings aren't lost when the container restarts.",
+  "explanations": {
+    "5": "The 'unless-stopped' policy means Docker will automatically restart this container if it crashes, but won't restart it if you explicitly stopped it yourself.",
+    "10": "This line gives the Portainer container access to Docker's control socket, which is essentially the key that lets Portainer see and manage all your Docker containers.",
+    "11": "This creates a named volume (a managed storage area) where Portainer saves its database and configuration files so they persist even if the container is removed and recreated.",
+    "14": "This bottom section formally declares the 'portainer-data' volume that was referenced above, which tells Docker to actually create and manage this storage space."
+  }
+}

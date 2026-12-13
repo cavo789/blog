@@ -8,7 +8,7 @@
       - proxy      # joins Traefik's shared network too
     labels:
       - traefik.enable=true
-      - traefik.http.routers.openwebui.rule=Host(`ollama.home.arpa`)
+      - traefik.http.routers.openwebui.rule=Host(`ollama.localhost`)
       - traefik.http.routers.openwebui.entrypoints=websecure
       - traefik.http.routers.openwebui.tls=true
       - traefik.http.services.openwebui.loadbalancer.server.port=8080

@@ -49,7 +49,60 @@ function check() {
             xargs -0 git add --intent-to-add -- || return 1
     fi
     printf "🔍 Running pre-commit hooks...\n"
-    pre-commit run --all-files --config .config/.pre-commit-config.yaml
+    local log rc
+    log=$(mktemp) || return 1
+    # --color=always: tee makes stdout a pipe, which would otherwise turn the colors off.
+    pre-commit run --all-files --color=always --config .config/.pre-commit-config.yaml 2>&1 |
+        tee "${log}"
+    rc=${PIPESTATUS[0]}
+    _check_please_run "${log}"
+    rm -f "${log}"
+    return "${rc}"
+}
+
+# `for f in "a" "b"; do questions --force "$f"; done` → one line per file, so a loop and the
+# per-file "Fix with:" hint naming the same file collapse into a single command.
+function _check_expand_loops() {
+    awk '
+        /^for f in .+; do .+; done$/ {
+            list = $0; sub(/^for f in /, "", list); sub(/; do .*/, "", list)
+            body = $0; sub(/^.*; do /, "", body); sub(/; done$/, "", body)
+            n = split(list, files, " ")
+            for (i = 1; i <= n; i++) {
+                f = files[i]; gsub(/"/, "", f)
+                line = body; gsub(/"\$f"/, f, line); gsub(/\$f/, f, line)
+                print line
+            }
+            next
+        }
+        { print }
+    '
+}
+
+# The hooks print their "fix it with…" commands scattered through a long log, each in its own
+# wording ("run: translate …", "Fix with: questions --force …", "  - questions …", a `for f in`
+# loop). Gather them into one block at the end, so the author copies and pastes once.
+#
+# A line counts as a command only when its first word is a cheatsheet function (read from the
+# helpers' own `# @cmd` annotations, like `welcome` does), `yarn`, or a `for f in` loop:
+# prose that merely mentions a command never starts with one. Bare lines must be indented, as
+# every hint is: a sentence at column 0 that happens to begin with `questions` is not a command.
+function _check_please_run() {
+    local log="$1" names commands
+    names=$(grep -h '^# @cmd ' "$(git rev-parse --show-toplevel)"/.devcontainer/scripts/helpers/*.sh | awk '{print $3}' | paste -sd'|')
+    [[ -z "${names}" ]] && return 0
+    commands=$(sed -E 's/\x1b\[[0-9;]*[mK]//g' "${log}" |
+        sed -nE \
+            -e 's/.*(run|Fix with|Continue with): +(.+)$/\2/p' \
+            -e 's/^[[:space:]]+(- )?(.+)$/\2/p' |
+        sed -E 's/[[:space:]]+$//' |
+        grep -E "^((${names}|yarn) |for f in .+; do .+; done$)" |
+        _check_expand_loops |
+        awk '!seen[$0]++')
+    [[ -z "${commands}" ]] && return 0
+    printf "\n📋 Please run:\n\n"
+    printf '%s\n' "${commands}" | sed 's/^/  /'
+    printf "\n"
 }
 
 # @cat Maintenance

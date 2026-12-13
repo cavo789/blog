@@ -1,0 +1,8 @@
+# A serversTransport cannot be declared with Docker labels — only referenced.
+# It lives here, in the file provider, and the Portainer labels point to it
+# with the @file suffix.
+http:
+  serversTransports:
+    portainer-insecure:
+      # Portainer's own cert is self-signed — don't validate it
+      insecureSkipVerify: true

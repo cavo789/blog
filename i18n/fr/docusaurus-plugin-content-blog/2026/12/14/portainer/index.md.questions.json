@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-13T09:17:38.109Z",
+  "durationMs": 16501,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "ee8113b08b9e935bcbe158d6d4dfd17ea1317d2e",
+  "questions": [
+    {
+      "question": "Portainer dashboard web Docker auto-hébergé",
+      "anchor": ""
+    },
+    {
+      "question": "Portainer API REST données containers socket Docker",
+      "anchor": "seeing-what-portainer-sees"
+    },
+    {
+      "question": "installer Portainer CE image officielle docker compose",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "Portainer setup token compte admin premier lancement",
+      "anchor": "first-run"
+    },
+    {
+      "question": "Portainer logs container temps réel stats shell",
+      "anchor": "containers-logs-stats-and-a-shell"
+    },
+    {
+      "question": "déployer un compose.yaml depuis le navigateur sans taper docker compose",
+      "anchor": "stacks-deploy-a-composeyaml-from-the-browser"
+    },
+    {
+      "question": "Docker Desktop lazydocker Portainer qui fait quoi",
+      "anchor": "docker-desktop-lazydocker-portainer-who-does-what"
+    },
+    {
+      "question": "Portainer exposition réseau local certificat auto-signé",
+      "anchor": "a-word-on-exposure"
+    },
+    {
+      "question": "Portainer gérer Docker sur une autre machine distante",
+      "anchor": "managing-another-machine"
+    },
+    {
+      "question": "Portainer vs lazydocker différence dashboard terminal",
+      "anchor": ""
+    }
+  ]
+}

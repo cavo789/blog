@@ -8,14 +8,12 @@
       - proxy
     labels:
       - traefik.enable=true
-      - traefik.http.routers.portainer.rule=Host(`portainer.home.arpa`)
+      - traefik.http.routers.portainer.rule=Host(`portainer.localhost`)
       - traefik.http.routers.portainer.entrypoints=websecure
       - traefik.http.routers.portainer.tls=true
       - traefik.http.services.portainer.loadbalancer.server.port=9443
       - traefik.http.services.portainer.loadbalancer.server.scheme=https
-      # Portainer's own cert is self-signed — tell Traefik not to validate it
-      - traefik.http.services.portainer.loadbalancer.serverstransport=portainer-insecure@docker
-      - traefik.http.serverstransports.portainer-insecure.insecureskipverify=true
+      - traefik.http.services.portainer.loadbalancer.serverstransport=portainer-insecure@file   # defined in dynamic/transports.yaml
 
 networks:
   proxy:

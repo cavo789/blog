@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-13T09:13:57.326Z",
+  "durationMs": 14394,
+  "source": "index.md",
+  "sourceHash": "80b503199a0d7b03a9d641d1218da8bf4d28a8f7",
+  "questions": [
+    {
+      "question": "web dashboard for docker containers from phone",
+      "anchor": ""
+    },
+    {
+      "question": "portainer REST API list containers without logging into UI",
+      "anchor": "seeing-what-portainer-sees"
+    },
+    {
+      "question": "what does portainer community edition actually do vs lazydocker",
+      "anchor": "what-portainer-actually-is"
+    },
+    {
+      "question": "portainer docker-compose mount /var/run/docker.sock",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "portainer setup token expired what do I do",
+      "anchor": "first-run"
+    },
+    {
+      "question": "portainer environments page multiple docker hosts",
+      "anchor": "home-your-environments"
+    },
+    {
+      "question": "view container logs and exec shell in web UI",
+      "anchor": "containers-logs-stats-and-a-shell"
+    },
+    {
+      "question": "deploy compose file from browser without docker CLI",
+      "anchor": "stacks-deploy-a-composeyaml-from-the-browser"
+    },
+    {
+      "question": "portainer vs lazydocker vs docker desktop",
+      "anchor": "docker-desktop-lazydocker-portainer-who-does-what"
+    },
+    {
+      "question": "how does portainer talk to docker daemon under the hood",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "is it safe to expose portainer 9443 on LAN",
+      "anchor": "a-word-on-exposure"
+    },
+    {
+      "question": "manage docker on another machine from portainer web UI",
+      "anchor": "managing-another-machine"
+    }
+  ]
+}

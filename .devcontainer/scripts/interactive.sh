@@ -45,6 +45,8 @@ export -f static
 export -f build
 export -f upgrade
 export -f check
+export -f _check_please_run
+export -f _check_expand_loops
 export -f format
 export -f install_php
 export -f snippets
