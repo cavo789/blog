@@ -81,6 +81,18 @@ repos:
         pass_filenames: false
         files: '\.(js|jsx|mjs|cjs|css|json)$'
 
+  # ── Published snippets (same command as the quality.yml job, blocking) ───
+  - repo: local
+    hooks:
+      - id: snippet-lint
+        name: Published snippets lint (blog/**/files/)
+        # `--ci` = published articles only, and never writes scripts/.snippet-lint.json: a hook
+        # that modifies a tracked file is reported as failed by pre-commit.
+        entry: node scripts/lint-snippets.mjs --ci --quiet
+        language: system
+        pass_filenames: false
+        always_run: true
+
   # ── ELI5 annotation freshness (report-only for now, see TODO 045/036) ────
   - repo: local
     hooks:

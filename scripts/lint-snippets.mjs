@@ -113,7 +113,7 @@
  *   node scripts/lint-snippets.mjs                  # incremental run over blog/ + .unpublished/
  *   node scripts/lint-snippets.mjs --force          # re-lint everything, ignore stored hashes
  *   node scripts/lint-snippets.mjs --only <path>    # one file or one path prefix
- *   node scripts/lint-snippets.mjs --ci             # published articles only; exit 1 on error
+ *   node scripts/lint-snippets.mjs --ci             # published articles only, state not written
  *   node scripts/lint-snippets.mjs --stats          # coverage table, no linting
  *   node scripts/lint-snippets.mjs --judge          # + pass 2, the obsolescence judge (slow)
  *   node scripts/lint-snippets.mjs --judge-only     # pass 2 alone, skip the containers
@@ -210,7 +210,7 @@ Pass 1 — linters (fast, blocking on \`error\`):
   (no option)          incremental run over blog/ + .unpublished/
   --only <path>        one file or one path prefix
   --force              re-lint everything, ignore stored hashes
-  --ci                 published articles only; exit 1 on error
+  --ci                 published articles only, never writes the state file; exit 1 on error
   --stats              coverage table per file type, lints nothing
 
 Pass 2 — the obsolescence judge (slow, advisory, never blocking):
@@ -225,7 +225,7 @@ Triage:
 
 Other:
   --json               machine-readable findings
-  --quiet              no progress output
+  --quiet              errors and the summary only — no warnings, no progress output
   --help, -h           this screen
 
 State lives in scripts/.snippet-lint.json: one key per referenced file, a separate \`judge\` key per
@@ -306,6 +306,26 @@ function saveState(state) {
   const tmp = `${STATE_PATH}.tmp`;
   fs.writeFileSync(tmp, `${JSON.stringify(ordered, null, 2)}\n`);
   fs.renameSync(tmp, STATE_PATH);
+}
+
+/**
+ * Publishing an article moves `.unpublished/<slug>/` to `blog/YYYY/MM/DD/<slug>/`. An exclusion
+ * is keyed by path, so without this the move orphans it and the excluded file comes back as an
+ * error (CI run of 2026-12-17, traefik). Re-key it when its draft is gone and exactly one
+ * published snippet carries the same `<slug>/files/…` tail.
+ */
+function followPublishedExclusions(state, corpus) {
+  for (const [from, reason] of Object.entries(state.excluded)) {
+    if (!from.startsWith(".unpublished/")) continue;
+    if (fs.existsSync(path.join(projectRoot, from))) continue;
+    const tail = from.slice(".unpublished/".length);
+    const matches = corpus.filter(
+      (rel) => rel.replace(/^blog\/\d{4}\/\d{2}\/\d{2}\//, "") === tail,
+    );
+    if (matches.length !== 1) continue;
+    state.excluded[matches[0]] ??= reason;
+    delete state.excluded[from];
+  }
 }
 
 // ---------------------------------------------------------------------------- docker
@@ -624,6 +644,7 @@ async function main() {
   }
 
   let corpus = collectCorpus();
+  followPublishedExclusions(state, corpus);
   if (options.only) {
     const needle = options.only.replace(/^\.\//, "");
     corpus = corpus.filter((p) => p === needle || p.startsWith(needle));
@@ -696,12 +717,14 @@ async function main() {
   }
   // Drop entries for files that no article references any more.
   const live = new Set(classified.map((c) => c.rel));
-  if (!options.only) {
+  if (!options.only && !options.ci) {
     for (const key of Object.keys(state.files))
       if (!live.has(key)) delete state.files[key];
   }
 
-  saveState(state);
+  // `--ci` is read-only: the pre-commit hook runs it, and pre-commit fails any hook that modifies
+  // a tracked file. Its corpus also leaves the drafts out, so saving would drop their entries.
+  if (!options.ci) saveState(state);
 
   const judgeRun = await runJudge({ state, lintable });
   if (judgeRun.analysed > 0) saveState(state);
@@ -851,6 +874,7 @@ function reportFindings({ findings, lintable, stale, unsupported, excluded, elap
 
   const TAGS = { error: "ERROR  ", warning: "warning", suggestion: "suggest" };
   for (const f of findings) {
+    if (options.quiet && f.severity !== "error") continue;
     console.log(`${TAGS[f.severity]}  ${f.rel}:${f.line}  [${f.code}] ${f.message}`);
   }
 

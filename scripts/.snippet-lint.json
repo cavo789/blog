@@ -1,9 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T07:36:03.066Z",
+  "generatedAt": "2026-12-17T08:02:09.976Z",
   "excluded": {
-    ".unpublished/traefik/files/labels-openwebui.yaml": "compose fragment: an indented service block meant to be merged into an existing file",
-    ".unpublished/traefik/files/labels-portainer.yaml": "compose fragment: an indented service block meant to be merged into an existing file",
     "blog/2024/03/02/vscode-tabnine/files/customer.php": "deliberately unfinished: the article's subject is what Tabnine predicts next",
     "blog/2024/07/28/linux-compare-two-versions-of-the-same-script/files/console_v2.part2.sh": "outline: empty function bodies, the article shows the structure not the implementation",
     "blog/2024/07/28/linux-compare-two-versions-of-the-same-script/files/console_v2.sh": "outline: empty function bodies, the article shows the structure not the implementation",
@@ -15,7 +13,9 @@
     "blog/2026/03/30/ollama-installation/files/calculate_autocompleted.sh": "raw LLM output: the article's claim is that this script was produced entirely by accepting Ollama's autocompletions, so its warnings are the evidence — correcting them would falsify the demonstration (same case as vscode-tabnine/customer.php)",
     "blog/2026/09/24/docker-dive/files/Dockerfile.bad": "deliberate anti-example: the docker-dive article demonstrates the apt-lists waste with dive (1.19 GB start point); fixing it would break the article",
     "blog/2026/12/07/devcontainer-tips/files/Dockerfile.extensions": "Dockerfile fragment: RUN lines meant to be pasted into an existing devcontainer Dockerfile, after its FROM",
-    "blog/2026/12/07/devcontainer-tips/files/Dockerfile.history": "Dockerfile fragment: RUN lines meant to be pasted into an existing devcontainer Dockerfile, after its FROM"
+    "blog/2026/12/07/devcontainer-tips/files/Dockerfile.history": "Dockerfile fragment: RUN lines meant to be pasted into an existing devcontainer Dockerfile, after its FROM",
+    "blog/2026/12/17/traefik/files/labels-openwebui.yaml": "compose fragment: an indented service block meant to be merged into an existing file",
+    "blog/2026/12/17/traefik/files/labels-portainer.yaml": "compose fragment: an indented service block meant to be merged into an existing file"
   },
   "files": {
     ".unpublished/ai-agent-in-devcontainer/files/terminal-firewall-check.txt": {
@@ -858,19 +858,6 @@
         }
       ]
     },
-    ".unpublished/portainer/files/compose.yaml": {
-      "hash": "6b1befaf6613ceb8f91a6b878f49aa84eee0af48",
-      "language": "yaml",
-      "linter": "yamllint",
-      "diagnostics": []
-    },
-    ".unpublished/portainer/files/terminal_containers.txt": {
-      "hash": "e3990fae750202c740d9f840d6a9568717774455",
-      "language": null,
-      "linter": null,
-      "unsupportedReason": ".txt — no linter wired",
-      "diagnostics": []
-    },
     ".unpublished/python-http-server/files/compose.yaml": {
       "hash": "ed7571f65255caf19a709653fc8ff7cb6ef5782f",
       "language": "yaml",
@@ -1068,25 +1055,6 @@
           "message": "Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
         }
       ]
-    },
-    ".unpublished/traefik/files/compose.yaml": {
-      "hash": "d5911adcfcd2ec0d614a0e129f6fc9df12825bad",
-      "language": "yaml",
-      "linter": "yamllint",
-      "diagnostics": []
-    },
-    ".unpublished/traefik/files/dynamic/tls.yaml": {
-      "hash": "e3bb6020cf253dc614eb5b5083735c47dcc2c52c",
-      "language": "yaml",
-      "linter": "yamllint",
-      "diagnostics": []
-    },
-    ".unpublished/traefik/files/terminal_routing_proof.txt": {
-      "hash": "e8cc2997d1cd21c6ded8e5564319d466108bc6d4",
-      "language": null,
-      "linter": null,
-      "unsupportedReason": ".txt — no linter wired",
-      "diagnostics": []
     },
     ".unpublished/trivy-docker-image-scan/files/Dockerfile": {
       "hash": "78b9c88313c5204ceb246bb882368405c3eebf82",
@@ -10574,6 +10542,79 @@
     },
     "blog/2026/12/10/ollama-tag-suggester/files/demo-undertagged.txt": {
       "hash": "a92f0011bafed163ef2a32bcaefc2d6df768c8bd",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/14/portainer/files/compose.yaml": {
+      "hash": "6b1befaf6613ceb8f91a6b878f49aa84eee0af48",
+      "language": "yaml",
+      "linter": "yamllint",
+      "diagnostics": []
+    },
+    "blog/2026/12/14/portainer/files/terminal_connectivity_check.txt": {
+      "hash": "fd5a101478135c78ea817c5d7515051ebeca9d73",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/14/portainer/files/terminal_containers.txt": {
+      "hash": "9ee0b4af41ede604c4056570211bacb0f40b5be8",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/14/portainer/files/terminal_setup_token.txt": {
+      "hash": "3a319719413ba170747d0ef68f6447e52c9f51f1",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/17/traefik/files/compose.yaml": {
+      "hash": "b1764f16e4f7f9025142751a20f14afd0ff2b661",
+      "language": "yaml",
+      "linter": "yamllint",
+      "diagnostics": []
+    },
+    "blog/2026/12/17/traefik/files/dynamic/tls.yaml": {
+      "hash": "2528dd7a79da7d9a3f85505a8e25dfa77c124b42",
+      "language": "yaml",
+      "linter": "yamllint",
+      "diagnostics": []
+    },
+    "blog/2026/12/17/traefik/files/dynamic/transports.yaml": {
+      "hash": "ca8d849810d61a6db30c99e4c01e74c783ded8ef",
+      "language": "yaml",
+      "linter": "yamllint",
+      "diagnostics": []
+    },
+    "blog/2026/12/17/traefik/files/terminal_htpasswd.txt": {
+      "hash": "25092a01c5ebde2a54149e605b20c3a078d4eeaa",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/17/traefik/files/terminal_mkcert.txt": {
+      "hash": "5307c1406e70c792c968f24de606edc567eecb05",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/17/traefik/files/terminal_network.txt": {
+      "hash": "0fab713ea3da5b81750755a368b8d91a89e7213b",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/17/traefik/files/terminal_routing_proof.txt": {
+      "hash": "67724f69b35f8bd4ac3d3ce046d1831570936d01",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",

@@ -21,7 +21,7 @@ function run_ci() {
         "deploy.yml — production build (yarn clear && yarn build)"
         "quality.yml — Playwright smoke/hydration test against build/ (needs 'build' first)"
         "local-only — yarn format:check (Prettier)"
-        "pre-commit — trailing-whitespace, typos, markdownlint, eslint, prettier, freshness"
+        "pre-commit — trailing-whitespace, typos, markdownlint, eslint, prettier, snippets, freshness"
         "quality.yml — internal links on changed/new articles"
         "quality.yml — yarn lint (ESLint + stylelint + tsc + snippets)"
     )
