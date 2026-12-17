@@ -60,7 +60,7 @@ Then bring it up from that folder: `docker compose up --detach`.
 
 ## First Run
 
-Browse to `https://localhost:9443`. From another device on your network (your phone, a colleague's laptop), replace `localhost` with the IP address of the machine running Docker; <Link to="/blog/accessing-ollama-across-your-local-network">my Ollama-over-the-network article</Link> shows how to find it. The browser will complain about a self-signed certificate; that's expected, since Portainer generates its own on first boot. Accept the warning and continue.
+Browse to `https://localhost:9443`. From another device on your network (your phone, a colleague's laptop), replace `localhost` with the IP address of the machine running Docker; <Link to="/blog/accessing-ollama-across-your-local-network">my Ollama-over-the-network article</Link> shows how to find it. The browser will complain about a self-signed certificate; that's expected, since Portainer generates its own on first boot. Accept the warning and continue (<Link to="/blog/traefik">putting Traefik in front of Portainer</Link> gets rid of it, later).
 
 The setup screen asks for three things: an admin username, its password, and a **setup token**. That token proves you are the one who started the container, and Portainer prints it in its own logs on first boot:
 
@@ -193,4 +193,4 @@ On a real remote machine, use the LAN IP of the PC running Portainer instead, bo
 
 ## Conclusion
 
-Between <Link to="/blog/lazydocker">lazydocker</Link> and Portainer, I now have the same Docker visibility from two different rooms — a terminal pane when it's just me, a browser tab when it isn't. What's still missing is a name for either of them: right now both sit behind a raw port on a raw IP I have to remember or look up. That's the piece the next article closes.
+Between <Link to="/blog/lazydocker">lazydocker</Link> and Portainer, I now have the same Docker visibility from two different rooms — a terminal pane when it's just me, a browser tab when it isn't. What's still missing is a name for either of them: right now both sit behind a raw port on a raw IP I have to remember or look up. That's the piece the next article closes: <Link to="/blog/traefik">Traefik</Link> gives each service its own hostname, such as `https://portainer.localhost`.

@@ -1,57 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-13T09:13:57.326Z",
-  "durationMs": 14394,
+  "generated": "2026-12-17T07:53:35.350Z",
+  "durationMs": 19471,
   "source": "index.md",
-  "sourceHash": "80b503199a0d7b03a9d641d1218da8bf4d28a8f7",
+  "sourceHash": "9c4911f4ccc51be41ccc06c2de5111f0297ab33f",
   "questions": [
     {
-      "question": "web dashboard for docker containers from phone",
+      "question": "browser-based docker dashboard for LAN access",
       "anchor": ""
     },
     {
-      "question": "portainer REST API list containers without logging into UI",
+      "question": "Portainer REST API endpoint for listing containers",
       "anchor": "seeing-what-portainer-sees"
     },
     {
-      "question": "what does portainer community edition actually do vs lazydocker",
+      "question": "Portainer CE vs lazydocker what's the actual difference",
       "anchor": "what-portainer-actually-is"
     },
     {
-      "question": "portainer docker-compose mount /var/run/docker.sock",
+      "question": "docker-compose.yml for Portainer CE mount /var/run/docker.sock",
       "anchor": "setting-it-up"
     },
     {
-      "question": "portainer setup token expired what do I do",
+      "question": "Portainer setup token window missed how to recover",
       "anchor": "first-run"
     },
     {
-      "question": "portainer environments page multiple docker hosts",
-      "anchor": "home-your-environments"
-    },
-    {
-      "question": "view container logs and exec shell in web UI",
+      "question": "Portainer container logs stats exec shell",
       "anchor": "containers-logs-stats-and-a-shell"
     },
     {
-      "question": "deploy compose file from browser without docker CLI",
+      "question": "paste compose file into Portainer stacks deploy",
       "anchor": "stacks-deploy-a-composeyaml-from-the-browser"
     },
     {
-      "question": "portainer vs lazydocker vs docker desktop",
+      "question": "Docker Desktop lazydocker Portainer comparison",
       "anchor": "docker-desktop-lazydocker-portainer-who-does-what"
     },
     {
-      "question": "how does portainer talk to docker daemon under the hood",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "is it safe to expose portainer 9443 on LAN",
+      "question": "Portainer exposed on LAN security risk self-signed cert",
       "anchor": "a-word-on-exposure"
     },
     {
-      "question": "manage docker on another machine from portainer web UI",
+      "question": "point Portainer at another machine's docker daemon",
       "anchor": "managing-another-machine"
     }
   ]

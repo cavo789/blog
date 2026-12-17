@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-17T07:52:45.096Z",
+  "source": "labels-openwebui.yaml",
+  "sourceHash": "35fc29a877d49a69561f4948cf26b9154379ff65",
+  "lang": "yaml",
+  "textLang": "fr",
+  "summary": "Ce snippet configure le service open-webui pour fonctionner avec Traefik en tant que reverse proxy. Le service se connecte à deux réseaux : le réseau par défaut du projet pour communiquer avec ollama, et le réseau proxy partagé de Traefik. Les labels Traefik déclarent que le service doit être accessible via le domaine ollama.localhost en HTTPS sur le port 8080.",
+  "explanations": {
+    "6": "La clé networks liste les réseaux auxquels ce conteneur se connecte — il peut ainsi communiquer avec les services sur chacun de ces réseaux.",
+    "7": "default est le réseau implicite du projet Docker Compose, permettant au conteneur open-webui de parler au service ollama sans configuration supplémentaire.",
+    "8": "proxy est un réseau externe créé séparément (probablement par la stack Traefik) ; en le rejoignant, open-webui devient accessible aux règles de routage de Traefik.",
+    "10": "traefik.enable=true active la détection automatique de ce service par Traefik — sans cela, Traefik ignorerait ce conteneur.",
+    "11": "Cette règle indique à Traefik de router les requêtes HTTP/HTTPS vers ollama.localhost jusqu'à ce service open-webui.",
+    "12": "entrypoints=websecure limite ce routeur à l'entrypoint websecure de Traefik, qui gère HTTPS.",
+    "13": "tls=true force Traefik à utiliser TLS (HTTPS) pour ce routeur.",
+    "14": "Cette label indique à Traefik que le conteneur écoute sur le port 8080 en interne — c'est où Traefik envoie le trafic.",
+    "17": "proxy est déclaré comme un réseau external existant, ce qui signifie qu'il doit déjà exister (créé ailleurs, typiquement par la configuration Traefik) plutôt que d'être créé par ce fichier compose."
+  }
+}

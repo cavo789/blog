@@ -5,11 +5,10 @@ authors: [christophe, claude]
 image: /img/v2/traefik.webp
 mainTag: docker
 tags: [docker, self-hosted, security]
-date: 2026-12-13
+date: 2026-12-17
 description: "Traefik is a reverse proxy that watches the Docker socket and routes by hostname instead of port, reacting to container labels with no config file to reload. This article breaks it down to the four concepts that actually matter — entrypoints, providers, routers, services — then wires it up in front of Portainer and Open WebUI on a real home network."
 language: en
 ai_assisted: true
-draft: true
 ---
 
 ![Traefik, Finally Understood: One Name Per Docker Service Instead of One Port](/img/v2/traefik.webp)
@@ -26,7 +25,7 @@ Over the past year, I tried to understand Traefik two or three times, each time 
 
 ## Seeing It Route
 
-A container with two labels (`Host()` rule, target port) and nothing else — no config file, no restart — and Traefik already routes to it by name:
+A container with two labels (`traefik.enable=true` and a `Host()` rule) and nothing else — no config file, no restart — and Traefik already routes to it by name:
 
 <Terminal source="./files/terminal_routing_proof.txt" typewriter />
 
@@ -67,36 +66,36 @@ A label on a container isn't configuration *for* Traefik — it *is* a router-pl
 
 ## Setting Traefik Up
 
-As always, a dedicated folder: `mkdir -p ~/tools/traefik/dynamic ~/tools/traefik/certs && cd ~/tools/traefik`.
-
 First, a shared Docker network — this is what lets Traefik reach containers defined in *other* compose projects (Portainer's, Open WebUI's) without them all living in one giant file:
 
-<Terminal title="user@wsl: ~/tools/traefik">
-$ docker network create proxy
-</Terminal>
+<Terminal source="./files/terminal_network.txt" />
 
-<Snippet filename="compose.yaml" source="./files/compose.yaml" defaultOpen={true} />
+Then Traefik itself, in its own folder, `~/tools/traefik/`:
 
-<AlertBox variant="highlyImportant" title="Same socket-sharing principle, read-only this time">
-`/var/run/docker.sock` is mounted for the same Docker-out-of-Docker reason as in <Link to="/blog/docker-out-of-docker-dood">my DooD article</Link> and every other tool in this mini-series — but here it's mounted `:ro`. Traefik only needs to *read* container labels, never to start, stop or remove anything, so read-only is the correct level of access, not just an extra-cautious one.
+<ProjectSetup folderName="~/tools/traefik">
+  <EmptyFolder name="certs" />
+  <Guideline>
+    Before starting Traefik, put your own password hash in compose.yaml and generate the certificate in certs/ (the next two sections), then run `docker compose up --detach`.
+  </Guideline>
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" defaultOpen={true} />
+  <Snippet filename="dynamic/tls.yaml" source="./files/dynamic/tls.yaml" />
+</ProjectSetup>
+
+<AlertBox variant="highlyImportant" title="The Docker socket is powerful, even mounted :ro">
+`/var/run/docker.sock` is mounted for the same Docker-out-of-Docker reason as in <Link to="/blog/docker-out-of-docker-dood">my DooD article</Link> and every other tool in this mini-series. Don't read too much into the `:ro` suffix: it protects the socket *file*, not the Docker API behind it. Traefik only *reads* container labels, but a process that took control of its container could still start, stop or remove anything through that socket. That is fine on your own machine; before exposing Traefik to the Internet, put a filtering socket proxy between the two.
 </AlertBox>
 
 <AlertBox variant="note" title="exposedbydefault=false matters">
-Without this flag, Traefik would auto-create a router for *every* container on the `proxy` network the moment it joins, whether you labeled it or not. Setting it to `false` flips that around: nothing is routed unless it explicitly opts in with `traefik.enable=true`. Small flag, big difference in what "the aha" from earlier actually protects you from.
+Without this flag, Traefik would auto-create a router for *every* container running on your machine, whether you labeled it or not. Setting it to `false` flips that around: nothing is routed unless it explicitly opts in with `traefik.enable=true`. Small flag, big difference in what "the aha" from earlier actually protects you from.
 </AlertBox>
 
 ### The Dashboard, Behind Real Auth
 
-The command args above enable `--api.dashboard=true`, but notice there's no `--api.insecure=true` anywhere — that flag exposes the dashboard with zero authentication, which is fine for a five-minute test and a bad idea for anything left running. Instead, the dashboard gets its own router (`dashboard@internal`) with a basic-auth middleware attached, same as any other proxied service.
+The command args above enable `--api.dashboard=true`, but notice there's no `--api.insecure=true` anywhere — that flag exposes the dashboard with zero authentication, which is fine for a five-minute test and a bad idea for anything left running. Instead, the dashboard gets its own router, pointing to Traefik's built-in `api@internal` service, with a basic-auth middleware attached, same as any other proxied service.
 
 Generate the password hash (needs `htpasswd`, from the `apache2-utils` package):
 
-<Terminal title="user@wsl: ~/tools/traefik" wrap={true}>
-$ htpasswd -nB admin
-New password:
-Re-type new password:
-admin:$2y$05$K3nJk9x...
-</Terminal>
+<Terminal source="./files/terminal_htpasswd.txt" wrap={true} />
 
 <AlertBox variant="caution" title="Escape every dollar sign">
 Compose files treat `$` as the start of a variable substitution. Paste the hash straight from `htpasswd` into `compose.yaml` and every `$` needs to become `$$`, or Compose silently mangles the hash into something that will never match your password. The placeholder in the snippet above already shows the doubled form — replace it with your own hash, doubled the same way.
@@ -106,18 +105,15 @@ Compose files treat `$` as the start of a variable substitution. Paste the hash 
 
 Browsers don't trust self-signed certificates, and Traefik generates one for itself by default — fine for testing, an ignorable-but-annoying warning for daily use. [mkcert](https://github.com/FiloSottile/mkcert) fixes that cheaply: it creates a local Certificate Authority, adds it to your system's trust store once, and issues certificates your browser accepts without complaint.
 
-<Terminal title="user@wsl: ~/tools/traefik" wrap={true}>
-$ mkcert -install
-$ mkcert -cert-file certs/localhost.pem -key-file certs/localhost-key.pem traefik.localhost ollama.localhost portainer.localhost
-</Terminal>
+<Terminal source="./files/terminal_mkcert.txt" wrap={true} />
 
 Each hostname is listed by name: browsers refuse a wildcard sitting directly on top of a reserved name like `*.localhost`. Routing a new service later means adding its name to that list and running the command again.
 
-{/* AUTHOR-CHECK: the browser runs on Windows, so the mkcert CA must be trusted on the Windows side (mkcert.exe -install, then share the CAROOT with WSL, or generate the .pem on Windows and copy them into certs/). Verify the exact steps on your setup before publishing. */}
+<AlertBox variant="important" title="On WSL2, Windows must trust the certificate too">
+`mkcert -install` run in WSL only registers the authority on the Linux side, while your browser runs on Windows. Import the root CA there once: <Link to="/blog/docker-localhost-ssl#bonus---install-the-mkcert-root-ca-in-your-browser">my article about SSL on localhost</Link> gives the command.
+</AlertBox>
 
-This is exactly what the `providers.file` block in the command args is for — a *second* provider, running alongside the Docker one, for the config that isn't tied to any single container's labels. The certificate is the first piece:
-
-<Snippet filename="dynamic/tls.yaml" source="./files/dynamic/tls.yaml" />
+This is exactly what the `providers.file` block in the command args is for — a *second* provider, running alongside the Docker one, for the config that isn't tied to any single container's labels. The certificate is the first piece: the `dynamic/tls.yaml` file created above tells Traefik where to find it.
 
 Bring Traefik up: `docker compose up --detach`.
 
@@ -131,11 +127,13 @@ Back in `~/tools/ollama` — the folder from <Link to="/blog/ollama-installation
 
 ## Routing a Trickier One: Portainer
 
-Open WebUI was the easy case: Traefik terminates TLS, and talks to the backend over plain HTTP on port `8080` internally. <Link to="/blog/portainer">Portainer</Link> is one wrinkle harder — its backend only speaks HTTPS, with its own self-signed certificate, on `9443`.
+Open WebUI was the easy case: Traefik terminates TLS, and talks to the backend over plain HTTP on port `8080` internally. <Link to="/blog/portainer">Portainer</Link> is one wrinkle harder — the port we have been using, `9443`, speaks HTTPS, with Portainer's own self-signed certificate. (Portainer also listens in plain HTTP on `9000` inside its container, but many backends leave you no such choice, so let's do it the way that works everywhere.)
+
+In `~/tools/portainer/compose.yaml`, the file from that article, add this to the `portainer` service:
 
 <Snippet filename="compose.yaml (excerpt)" source="./files/labels-portainer.yaml" />
 
-The label only *references* a servers transport; it cannot declare one. Traefik v3 accepts that declaration from the file provider only, so it goes next to `tls.yaml` — a label-only version fails with `servers transport not found` and the router stays disabled:
+The label only *references* a servers transport; it cannot declare one. Traefik v3 accepts that declaration from the file provider only, so it goes next to `tls.yaml`, in `~/tools/traefik/dynamic/` — a label-only version fails with `servers transport not found` and the router stays disabled:
 
 <Snippet filename="dynamic/transports.yaml" source="./files/dynamic/transports.yaml" />
 
@@ -143,7 +141,7 @@ The label only *references* a servers transport; it cannot declare one. Traefik 
 This is the **Services** concept from earlier, just with one more knob: telling Traefik the backend itself is HTTPS (`scheme=https`), and that its certificate won't validate against any public authority, so skip that check for *this one backend* (`serversTransport` + `insecureSkipVerify`). It's not a new idea — it's the same "which container, which port" service definition, extended to say "and by the way, speak HTTPS to it, and don't worry about its cert."
 </AlertBox>
 
-Same pattern: bring the stack back up, and `https://portainer.localhost` replaces the raw `https://<host>:9443` you'd been typing (or bookmarking) since the previous article.
+Same pattern: `docker compose up --detach` in `~/tools/portainer`, and `https://portainer.localhost` replaces the raw `https://<host>:9443` you'd been typing (or bookmarking) since the previous article.
 
 ## Reaching the Services From Another Device
 

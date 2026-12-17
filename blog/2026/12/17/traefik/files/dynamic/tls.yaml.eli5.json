@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-17T07:50:48.235Z",
+  "source": "tls.yaml",
+  "sourceHash": "2528dd7a79da7d9a3f85505a8e25dfa77c124b42",
+  "lang": "yaml",
+  "textLang": "en",
+  "summary": "This YAML snippet configures TLS (Transport Layer Security) certificates for Traefik, a reverse proxy and load balancer. It specifies the file paths where Traefik can find the SSL certificate and its corresponding private key that it will use to encrypt incoming HTTPS connections.",
+  "explanations": {
+    "1": "The 'tls' key starts a section where all TLS/SSL security settings will be defined.",
+    "2": "The 'certificates' key holds a list of one or more certificate entries that Traefik should use.",
+    "3": "certFile points to the public certificate file — this is the file that gets sent to clients to prove Traefik's identity.",
+    "4": "keyFile points to the private key file — this is a secret key that must stay secure and matches the public certificate."
+  }
+}

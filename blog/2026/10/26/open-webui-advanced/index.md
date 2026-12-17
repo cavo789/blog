@@ -219,7 +219,7 @@ A few features that make daily use more comfortable:
 
 If Ollama is running on your main workstation and Open WebUI is on port 4000, other devices on your LAN can reach it at `http://your-ip:4000`. The <Link to="/blog/accessing-ollama-across-your-local-network">Accessing Ollama across your local network</Link> article covers the network setup — Open WebUI sits in front of Ollama, so the same approach applies.
 
-For HTTPS on the local network (useful if you want to use the camera or microphone APIs in the browser), put a reverse proxy such as Caddy in front of Open WebUI.
+For HTTPS on the local network (useful if you want to use the camera or microphone APIs in the browser), put a reverse proxy such as <Link to="/blog/traefik">Traefik</Link> or Caddy in front of Open WebUI.
 
 ## Conclusion
 

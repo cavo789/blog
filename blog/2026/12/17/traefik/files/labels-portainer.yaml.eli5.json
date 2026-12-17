@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-17T07:50:56.958Z",
+  "source": "labels-portainer.yaml",
+  "sourceHash": "bdfd5ff4b3c164431fb51dcc62550b823b10bd89",
+  "lang": "yaml",
+  "textLang": "en",
+  "summary": "This YAML snippet configures a Portainer service to work with Traefik, a reverse proxy. It connects Portainer to a shared network called 'proxy' and adds labels that tell Traefik how to route incoming requests to Portainer—specifically routing requests to portainer.localhost over HTTPS to port 9443 on the container.",
+  "explanations": {
+    "7": "The service needs to be on the 'proxy' network so that Traefik can discover and communicate with it.",
+    "10": "This label tells Traefik that this service should be exposed through the proxy; without it, Traefik would ignore the service.",
+    "11": "This rule means Traefik will only send requests with the hostname 'portainer.localhost' to this service.",
+    "12": "The 'websecure' entrypoint means this service only handles HTTPS traffic, not plain HTTP.",
+    "14": "This tells Traefik that when it forwards requests to Portainer, it should send them to port 9443 inside the container.",
+    "15": "This tells Traefik to use HTTPS when connecting to Portainer internally, not plain HTTP.",
+    "16": "This references a custom transport configuration (defined elsewhere) that handles HTTPS connections with custom certificate validation settings.",
+    "19": "The 'proxy' network is marked as 'external' because it's shared by multiple services and defined outside this compose file, not created fresh here."
+  }
+}

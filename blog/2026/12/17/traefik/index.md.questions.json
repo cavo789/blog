@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-17T07:53:51.636Z",
+  "durationMs": 16205,
+  "source": "index.md",
+  "sourceHash": "f2d9103c6a696d5131c875b9d9bc1dae7ab0b087",
+  "questions": [
+    {
+      "question": "traefik docker hostname routing instead of ports",
+      "anchor": ""
+    },
+    {
+      "question": "how does traefik discover containers from docker labels without restart",
+      "anchor": "seeing-it-route"
+    },
+    {
+      "question": "replace docker ip:port with .localhost hostname traefik",
+      "anchor": "the-problem-it-actually-solves"
+    },
+    {
+      "question": "traefik entrypoints providers routers services explained simply",
+      "anchor": "four-concepts-not-a-config-file"
+    },
+    {
+      "question": "traefik compose.yaml shared docker network multiple compose projects",
+      "anchor": "setting-traefik-up"
+    },
+    {
+      "question": "secure traefik dashboard password hash compose",
+      "anchor": "the-dashboard-behind-real-auth"
+    },
+    {
+      "question": "self-signed certificate traefik local https browser trust",
+      "anchor": "a-locally-trusted-certificate"
+    },
+    {
+      "question": "route open webui through traefik docker labels",
+      "anchor": "routing-a-real-service-open-webui"
+    },
+    {
+      "question": "traefik routing portainer behind itself docker socket",
+      "anchor": "routing-a-trickier-one-portainer"
+    },
+    {
+      "question": "access traefik routed services from phone on same wifi",
+      "anchor": "reaching-the-services-from-another-device"
+    },
+    {
+      "question": "traefik dashboard debug why router not showing up",
+      "anchor": "the-dashboard-as-the-debugging-tool"
+    },
+    {
+      "question": "traefik portainer lazydocker all watch docker socket difference",
+      "anchor": "three-tools-one-socket"
+    }
+  ]
+}

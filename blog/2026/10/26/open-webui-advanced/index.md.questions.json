@@ -1,54 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-26T10:03:52.456Z",
-  "durationMs": 27428,
+  "generated": "2026-12-17T07:53:15.803Z",
+  "durationMs": 25048,
   "source": "index.md",
-  "sourceHash": "ed67cb96b7a4e2ed35ea11df9e832d1f8e0bebc5",
+  "sourceHash": "ca73a0caea3706a114effd3dafb251fe9d125a1a",
   "questions": [
     {
-      "question": "Open WebUI features beyond Ollama chat",
+      "question": "open webui ollama features beyond chat interface",
       "anchor": ""
     },
     {
-      "question": "same Ollama model different persona system prompt temperature preset",
+      "question": "open webui same ollama model different persona system prompt temperature",
       "anchor": "model-presets--same-ollama-model-different-persona"
     },
     {
-      "question": "how to do RAG with local PDFs in Open WebUI",
+      "question": "local RAG ollama pdf markdown self-hosted",
       "anchor": "knowledge--rag-on-your-local-documents"
     },
     {
-      "question": "what file types can I upload to Open WebUI knowledge base",
-      "anchor": "what-you-can-upload"
+      "question": "open webui enable web search per message",
+      "anchor": "web-search-integration"
     },
     {
-      "question": "Open WebUI web search enable admin settings",
-      "anchor": "admin-panel--settings--web-search"
-    },
-    {
-      "question": "Python tools plugin Open WebUI extend",
+      "question": "open webui python tools functions extend",
       "anchor": "tools-and-functions"
     },
     {
-      "question": "call Open WebUI from script OpenAI compatible endpoint API key",
+      "question": "open webui api key curl openai compatible endpoint",
       "anchor": "api-keys"
     },
     {
-      "question": "docker compose Open WebUI data volume persistence",
+      "question": "docker compose open webui volume data persistence",
       "anchor": "setup-reminder"
     },
     {
-      "question": "create new model preset Open WebUI workspace",
-      "anchor": "workspace--models---new-model"
-    },
-    {
-      "question": "Open WebUI API model name endpoint",
+      "question": "open webui api which model name ollama id to use",
       "anchor": "4-pick-a-model-name-the-api-knows"
     },
     {
-      "question": "access Open WebUI from another machine on network",
+      "question": "open webui knowledge base supported file formats upload",
+      "anchor": "what-you-can-upload"
+    },
+    {
+      "question": "open webui access from phone other device network",
       "anchor": "accessing-open-webui-from-other-devices"
+    },
+    {
+      "question": "open webui admin panel turn on api keys setting",
+      "anchor": "1-turn-the-feature-on-admin"
+    },
+    {
+      "question": "open webui model presets knowledge tools independent features",
+      "anchor": "why-it-works"
     }
   ]
 }

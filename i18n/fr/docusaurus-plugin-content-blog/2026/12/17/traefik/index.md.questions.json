@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-17T07:56:29.017Z",
+  "durationMs": 26947,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "e2d2cafac53b7f255b3446b7c6a16184259e7829",
+  "questions": [
+    {
+      "question": "traefik docker labels sans config enfin compris",
+      "anchor": ""
+    },
+    {
+      "question": "arrêter de retenir des ports docker .local WSL2",
+      "anchor": "the-problem-it-actually-solves"
+    },
+    {
+      "question": "traefik entrypoints providers routers services explication",
+      "anchor": "four-concepts-not-a-config-file"
+    },
+    {
+      "question": "traefik docker network partagé entre projets compose",
+      "anchor": "setting-traefik-up"
+    },
+    {
+      "question": "traefik dashboard derrière authentification",
+      "anchor": "the-dashboard-behind-real-auth"
+    },
+    {
+      "question": "traefik certificat reconnu localement .local",
+      "anchor": "a-locally-trusted-certificate"
+    },
+    {
+      "question": "router open webui traefik docker labels",
+      "anchor": "routing-a-real-service-open-webui"
+    },
+    {
+      "question": "traefik portainer reverse proxy cas complexe",
+      "anchor": "routing-a-trickier-one-portainer"
+    },
+    {
+      "question": "traefik accéder service docker depuis autre appareil LAN",
+      "anchor": "reaching-the-services-from-another-device"
+    },
+    {
+      "question": "traefik dashboard déboguer un router",
+      "anchor": "the-dashboard-as-the-debugging-tool"
+    },
+    {
+      "question": "traefik lazydocker portainer même socket docker",
+      "anchor": "three-tools-one-socket"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-17T07:51:00.407Z",
+  "source": "transports.yaml",
+  "sourceHash": "ca8d849810d61a6db30c99e4c01e74c783ded8ef",
+  "lang": "yaml",
+  "textLang": "en",
+  "summary": "This YAML configuration defines a custom server transport for HTTP connections that tells the system to skip certificate validation when connecting to Portainer. Since Portainer uses a self-signed certificate (one it created itself rather than from a trusted authority), we need to explicitly allow insecure connections to it.",
+  "explanations": {
+    "5": "serversTransports is a section where you define reusable connection settings that can be referenced by multiple services, rather than repeating the same settings everywhere.",
+    "6": "portainer-insecure is the name of this particular transport configuration — services will refer to it by this name when they need to connect to Portainer.",
+    "8": "insecureSkipVerify: true means 'don't check if the certificate is valid or trusted' — normally this is risky, but it's necessary here because Portainer's certificate isn't signed by a trusted authority."
+  }
+}

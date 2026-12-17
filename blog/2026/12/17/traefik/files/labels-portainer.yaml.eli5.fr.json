@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-17T07:52:50.712Z",
+  "source": "labels-portainer.yaml",
+  "sourceHash": "bdfd5ff4b3c164431fb51dcc62550b823b10bd89",
+  "lang": "yaml",
+  "textLang": "fr",
+  "summary": "On ajoute le service Portainer à un fichier de composition Docker pour qu'il fonctionne avec Traefik, un proxy inverse. On configure Portainer pour s'attacher au réseau proxy existant et on ajoute des étiquettes Traefik qui indiquent comment router les requêtes vers ce service, en utilisant HTTPS et en pointant vers le port 9443 de Portainer.",
+  "explanations": {
+    "7": "On rattache ce conteneur au réseau nommé proxy, ce qui lui permet de communiquer avec Traefik et les autres services sur ce même réseau.",
+    "11": "Cette règle indique à Traefik que toute requête destinée à portainer.localhost doit être routée vers ce service.",
+    "12": "On spécifie que ce routeur accepte uniquement les connexions sur le point d'entrée websecure, qui est généralement le port HTTPS (443) configuré dans Traefik.",
+    "14": "On dit à Traefik que le service Portainer écoute sur le port 9443 à l'intérieur du conteneur.",
+    "15": "On configure le schéma HTTPS pour que Traefik communique avec Portainer en utilisant HTTPS plutôt que HTTP.",
+    "16": "On désigne le transport serverstransport nommé portainer-insecure, défini ailleurs, pour gérer les certificats SSL/TLS lors de la communication avec Portainer.",
+    "20": "On marque le réseau proxy comme externe, ce qui signifie qu'il est créé en dehors de ce fichier de composition et ne doit pas être créé automatiquement."
+  }
+}

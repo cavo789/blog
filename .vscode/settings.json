@@ -62,7 +62,65 @@
     "statusBar.debuggingForeground": "#15202b",
     "activityBar.activeBorder": "#15202b",
     "activityBarTop.activeBorder": "#15202b",
-    "statusBar.inactiveBackground": "#6ce32c"
+    "statusBar.inactiveBackground": "#6ce32c",
+
+    // Readability layer, light themes only (the devcontainer). Wins over the
+    // keys above; delete this block to get the previous look back.
+    "[*Light*]": {
+      // Text
+      "editor.background": "#ffffff",
+      "editor.foreground": "#1f1f1f",
+      "editorLineNumber.foreground": "#6e7681",
+      "editorLineNumber.activeForeground": "#1f1f1f",
+      "editorGhostText.foreground": "#6b7280",
+
+      // Background noise: whitespace dots, rulers, indent guides
+      "editorWhitespace.foreground": "#d5d9de",
+      "editorRuler.foreground": "#e8eaed",
+      "editorIndentGuide.background1": "#e8eaed",
+      "editorIndentGuide.activeBackground1": "#9aa4b0",
+
+      // Where am I?
+      "editor.lineHighlightBackground": "#f3f6fa",
+      "editor.lineHighlightBorder": "#00000000",
+      "editor.selectionBackground": "#add6ff",
+      "tab.activeBorderTop": "#2f7d0b",
+      "tab.inactiveBackground": "#f3f4f6",
+      "tab.inactiveForeground": "#57606a",
+
+      // Diffs: pale line tint, stronger tint on the changed characters
+      "diffEditor.insertedLineBackground": "#2da44e1a",
+      "diffEditor.removedLineBackground": "#cf222e14",
+      "diffEditor.insertedTextBackground": "#2da44e40",
+      "diffEditor.removedTextBackground": "#cf222e33",
+
+      // Inline messages: the extensions' defaults are too pale on white
+      "errorLens.errorForeground": "#b42318",
+      "errorLens.errorForegroundLight": "#b42318",
+      "errorLens.warningForeground": "#8a4b00",
+      "errorLens.warningForegroundLight": "#8a4b00",
+      "errorLens.infoForeground": "#0b5c8a",
+      "errorLens.infoForegroundLight": "#0b5c8a",
+      "errorLens.hintForeground": "#1a6b3c",
+      "errorLens.hintForegroundLight": "#1a6b3c",
+      "gitlens.trailingLineForegroundColor": "#6b7280",
+
+      // Frame: neutral, the green stays as an accent and on the status bar
+      "titleBar.activeBackground": "#f3f4f6",
+      "titleBar.activeForeground": "#1f1f1f",
+      "titleBar.inactiveBackground": "#f3f4f6",
+      "titleBar.inactiveForeground": "#57606a",
+      "activityBar.background": "#f3f4f6",
+      "activityBar.activeBackground": "#dff5d1",
+      "activityBar.foreground": "#1f1f1f",
+      "activityBar.inactiveForeground": "#57606a",
+      "activityBar.activeBorder": "#2f7d0b",
+      "activityBarTop.background": "#f3f4f6",
+      "activityBarTop.activeBackground": "#dff5d1",
+      "activityBarTop.foreground": "#1f1f1f",
+      "activityBarTop.inactiveForeground": "#57606a",
+      "activityBarTop.activeBorder": "#2f7d0b"
+    }
   },
   "peacock.remoteColor": "#6ce32c"
 }

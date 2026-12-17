@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-17T07:52:38.252Z",
+  "source": "transports.yaml",
+  "sourceHash": "ca8d849810d61a6db30c99e4c01e74c783ded8ef",
+  "lang": "yaml",
+  "textLang": "fr",
+  "summary": "Ce fichier de configuration définit un transport de serveur HTTP nommé portainer-insecure qui désactive la vérification des certificats SSL/TLS. Cela permet à Traefik de communiquer avec Portainer même si son certificat est auto-signé, sans erreur de validation. Les labels Docker peuvent référencer cette configuration avec le suffixe @file.",
+  "explanations": {
+    "5": "serversTransports est une section Traefik qui définit comment communiquer avec les serveurs backend — ici on crée un nommé portainer-insecure.",
+    "8": "insecureSkipVerify: true dit à Traefik de ne pas vérifier que le certificat SSL du serveur est valide ou émis par une autorité de confiance, utile pour les certificats auto-signés en développement."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-17T07:50:53.975Z",
+  "source": "labels-openwebui.yaml",
+  "sourceHash": "35fc29a877d49a69561f4948cf26b9154379ff65",
+  "lang": "yaml",
+  "textLang": "en",
+  "summary": "This YAML snippet adds networking and routing configuration to an existing open-webui Docker service. It connects the service to both its original project network and an external Traefik proxy network, then tells Traefik how to route HTTPS traffic to it using the hostname ollama.localhost.",
+  "explanations": {
+    "6": "The 'networks' section lists which Docker networks this container joins — it needs to stay on 'default' to talk to the ollama service, and also join 'proxy' to be visible to Traefik.",
+    "10": "This tells Traefik 'this service is for me to manage' — without this label, Traefik would ignore the container entirely.",
+    "11": "This is Traefik's routing rule: it means 'send me HTTP requests where the Host header says ollama.localhost, and route them to this service'.",
+    "12": "The 'entrypoints' label specifies which network port Traefik should listen on — 'websecure' is Traefik's name for its HTTPS port.",
+    "14": "This tells Traefik that once it receives a request, it should forward it to port 8080 inside the container, where open-webui is actually listening.",
+    "17": "The 'proxy' network is defined as 'external: true' because Traefik created and manages it separately — this service just joins an already-existing network rather than creating a new one."
+  }
+}

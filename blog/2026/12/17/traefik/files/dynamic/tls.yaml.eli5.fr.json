@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-17T07:52:35.153Z",
+  "source": "tls.yaml",
+  "sourceHash": "2528dd7a79da7d9a3f85505a8e25dfa77c124b42",
+  "lang": "yaml",
+  "textLang": "fr",
+  "summary": "Ce bloc de configuration YAML définit les certificats TLS (Transport Layer Security) que Traefik utilisera pour sécuriser les connexions HTTPS. Il spécifie le chemin vers le fichier de certificat et sa clé privée correspondante pour le domaine localhost.",
+  "explanations": {
+    "1": "tls est la section de configuration pour tous les paramètres relatifs à la sécurité TLS/SSL dans Traefik.",
+    "2": "certificates est un tableau qui peut contenir plusieurs paires de certificat et clé, permettant à Traefik de gérer différents certificats pour différents domaines ou cas d'usage.",
+    "3": "certFile spécifie le chemin absolu vers le fichier de certificat au format PEM que Traefik doit charger et utiliser.",
+    "4": "keyFile spécifie le chemin absolu vers la clé privée correspondant au certificat, aussi au format PEM."
+  }
+}

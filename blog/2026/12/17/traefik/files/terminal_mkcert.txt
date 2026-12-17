@@ -1,0 +1,2 @@
+$ mkcert -install
+$ mkcert -cert-file certs/localhost.pem -key-file certs/localhost-key.pem traefik.localhost ollama.localhost portainer.localhost
