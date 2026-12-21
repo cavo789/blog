@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-21T07:42:55.882Z",
+  "durationMs": 17971,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "1e2d330776b7b7554073c925d51523a49c05a838",
+  "questions": [
+    {
+      "question": "recherche docusaurus ne trouve pas les blocs de code",
+      "anchor": ""
+    },
+    {
+      "question": "pagefind docusaurus résultats dans les blocs de code",
+      "anchor": "the-fix-proven"
+    },
+    {
+      "question": "pagefind indexation au build docusaurus",
+      "anchor": "enter-pagefind"
+    },
+    {
+      "question": "algolia docsearch crawler ignore les éléments pre",
+      "anchor": "why-algolia-docsearch-fails-on-technical-blogs"
+    },
+    {
+      "question": "migrer docusaurus de algolia à pagefind",
+      "anchor": "migration-what-changed"
+    },
+    {
+      "question": "pagefind docusaurus package.json dépendances",
+      "anchor": "1-packagejson"
+    },
+    {
+      "question": "docusaurus.config.js plugins ajouter pagefind",
+      "anchor": "2-docusaurusconfigjs--plugins-array"
+    },
+    {
+      "question": "supprimer algolia themeConfig docusaurus.config.js",
+      "anchor": "3-docusaurusconfigjs--themeconfig"
+    },
+    {
+      "question": "docusaurus custom.css supprimer styles docsearch",
+      "anchor": "4-srccsscustomcss"
+    },
+    {
+      "question": "pagefind webassembly indexation statique",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "pagefind docusaurus ne fonctionne pas en mode dev",
+      "anchor": "one-caveat-search-does-not-work-in-dev-mode"
+    },
+    {
+      "question": "pagefind content security policy webassembly bloqué",
+      "anchor": "another-caveat-content-security-policy-blocks-webassembly"
+    }
+  ]
+}

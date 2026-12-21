@@ -6,8 +6,7 @@ authors: [christophe]
 image: /img/v2/adios_algolia.webp
 mainTag: docusaurus
 tags: [docusaurus]
-date: 2026-12-31
-draft: true
+date: 2026-12-21
 tried_it: false
 ai_assisted: true
 blueskyRecordKey:
@@ -21,7 +20,7 @@ blueskyRecordKey:
 Algolia DocSearch — the default search for Docusaurus — silently skips code blocks, making it nearly useless for a technical blog where the most valuable content lives inside `code` fences. Switching to Pagefind, a static search library that indexes the built HTML at compile time, took under five minutes, costs nothing, requires zero external account, and immediately solved the problem.
 </TLDR>
 
-I noticed the issue once again when I tried to find the tool `caesiumclt` — a CLI image compressor I had mentioned in an article — using the search bar on my own blog. Zero results. I tried a few more specific terms: tool names, CLI flags, Docker image names, command examples. Nothing useful came back. The search bar was decorating my navbar while silently ignoring half my content.
+I noticed the issue once again when I tried to find the tool `caesiumclt` — a CLI image compressor I had mentioned in an article — using the search bar on my own blog, then still powered by Algolia DocSearch. Zero results. I tried a few more specific terms: tool names, CLI flags, Docker image names, command examples. Nothing useful came back. The search bar was decorating my navbar while silently ignoring half my content.
 
 The problem turned out to be structural, not accidental.
 
@@ -41,7 +40,7 @@ Same search bar, same word, after the migration:
 
 <StepsCard
   variant="info"
-  title="Navigation keys"
+  title="Why Pagefind"
   steps={[
     { content: "**Always complete.** Built from your actual HTML output, not a scheduled crawl" },
     { content: "**Always current.** Regenerated on every build alongside your content" },
@@ -55,8 +54,6 @@ For Docusaurus, the `docusaurus-plugin-pagefind` package wraps everything nicely
 ## Why Algolia DocSearch Fails on Technical Blogs
 
 Algolia DocSearch works by sending a cloud crawler to your **deployed** production site. That crawler runs on a schedule — typically once every few days — and targets specific HTML selectors: headings, paragraphs, and list items. Code blocks (`<pre>`, `<code>`) are intentionally excluded from the default configuration because Algolia's general-purpose search model treats code as noise, not signal.
-
-But it's not only that since my article <Link to="blog/reduce-image-size">CaesiumCLT – Effortlessly compress your images right on your device</Link> use the work `caesium` in his title so ... what's happens here?
 
 On top of that:
 
@@ -79,7 +76,7 @@ Removed `@docusaurus/theme-search-algolia`, added `docusaurus-plugin-pagefind`:
 "@docusaurus/theme-search-algolia": "^3.10.2"
 
 // After
-"docusaurus-plugin-pagefind": "^0.1.1",
+"docusaurus-plugin-pagefind": "^0.2.2",
 "pagefind": "^1.5.2"
 ```
 
@@ -120,15 +117,11 @@ Running `yarn start` (or the equivalent `docusaurus start` in a devcontainer pre
 
 To test search locally, you need a full build followed by the static server:
 
-<Terminal>
-```bash
-$ yarn build && yarn serve
-```
-</Terminal>
+<Terminal source="./files/terminal_build_serve.txt" />
 
 This produces the complete static output, runs Pagefind's indexer over it, and starts a local server at `http://localhost:3000` where search works exactly as it does in production — this is, in fact, exactly how the screenshot at the top of this article was produced.
 
-In practice, I don't run `yarn build` to write articles — I only need working search when I want to verify that a specific term is actually indexed. The production site is always built before deployment, so the index is always complete there.
+In practice, I don't run `yarn build` to write articles — I only need working search when I want to verify that a specific term is actually indexed. The production site is always built before deployment — <Link to="/blog/docker-docusaurus-prod">inside a multi-stage Docker image</Link>, in my case — so the index is always complete there.
 
 ### Another Caveat: Content Security Policy Blocks WebAssembly
 
@@ -157,5 +150,7 @@ While you're editing the CSP, this is also a good time to clean up any leftover 
 ## Conclusion
 
 The switch from Algolia to Pagefind was the right call for a blog like this one — heavy on CLI tools, Docker commands, configuration snippets, and all the kind of content that lives inside code blocks. Algolia's crawler looks right past all of that; Pagefind indexes every single character of it.
+
+Pagefind finds the words I wrote. For readers who describe a problem in their own words instead, I later added a second layer on top of it: <Link to="/blog/docusaurus-ask-my-blog">a build-time index of the questions each article answers</Link>.
 
 The migration took less time than it took me to write this article. And now, when someone searches for `caesiumclt` — or any other obscure tool name I've written about — they actually find it, as the screenshot at the top of this article shows.

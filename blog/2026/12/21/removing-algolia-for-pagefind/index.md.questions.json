@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-21T07:41:33.803Z",
+  "durationMs": 27891,
+  "source": "index.md",
+  "sourceHash": "e77e88266dd4918d744b860be18ea8ca0206aed2",
+  "questions": [
+    {
+      "question": "docusaurus search bar ignores code blocks",
+      "anchor": ""
+    },
+    {
+      "question": "why does my docusaurus search return no results for CLI commands and docker image names",
+      "anchor": "the-fix-proven"
+    },
+    {
+      "question": "pagefind docusaurus build time static index",
+      "anchor": "enter-pagefind"
+    },
+    {
+      "question": "algolia docsearch crawler skips pre code selectors",
+      "anchor": "why-algolia-docsearch-fails-on-technical-blogs"
+    },
+    {
+      "question": "migrate docusaurus search from algolia to pagefind",
+      "anchor": "migration-what-changed"
+    },
+    {
+      "question": "which npm packages do I need for pagefind docusaurus",
+      "anchor": "1-packagejson"
+    },
+    {
+      "question": "docusaurus.config.js plugins array add pagefind plugin",
+      "anchor": "2-docusaurusconfigjs--plugins-array"
+    },
+    {
+      "question": "remove algolia docsearch themeConfig block docusaurus",
+      "anchor": "3-docusaurusconfigjs--themeconfig"
+    },
+    {
+      "question": "docusaurus custom.css remove docsearch modal color variables",
+      "anchor": "4-srccsscustomcss"
+    },
+    {
+      "question": "how does pagefind index the static html output of docusaurus",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "pagefind docusaurus search broken in dev mode no results",
+      "anchor": "one-caveat-search-does-not-work-in-dev-mode"
+    },
+    {
+      "question": "pagefind webassembly blocked by content security policy CSP",
+      "anchor": "another-caveat-content-security-policy-blocks-webassembly"
+    }
+  ]
+}

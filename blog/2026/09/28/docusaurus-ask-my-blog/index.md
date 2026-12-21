@@ -19,7 +19,7 @@ ai_assisted: true
 A site search only finds the words *you* wrote. A reader whose Docker image is too big types "my docker image is huge", not "optimizing layer caching" — and finds nothing. So I had a local Ollama model read all 259 of my articles and write, for each one, the 8 to 12 questions a developer would really type, each mapped to the heading that answers it. That produced 2,160 questions, served as a build-time index and searched in the browser with plain BM25. No embeddings, no vector database, no API key.
 </TLDR>
 
-Search on a personal blog is almost always a disappointment, and it took me a while to understand why. It is not the search engine's fault — mine indexes every word of every page perfectly well. The problem is that it can only find the words *I* wrote.
+Search on a personal blog is almost always a disappointment, and it took me a while to understand why. It is not the search engine's fault — mine, <Link to="/blog/removing-algolia-for-pagefind">Pagefind since I dropped Algolia</Link>, indexes every word of every page perfectly well. The problem is that it can only find the words *I* wrote.
 
 I write "reducing the final image size through multi-stage builds". The reader in trouble types "my docker image is huge". Zero results. The article they needed is sitting right there, indexed, matched against a vocabulary they never used.
 
