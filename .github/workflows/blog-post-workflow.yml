@@ -28,7 +28,7 @@ jobs:
 
       - name: Fetch and Update README
         # v1 is an annotated tag; this is the commit it dereferences to.
-        uses: gautamkrishnar/blog-post-workflow@f177491c77670f150ab4e9b9890254d8eba4164b # v1
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1
         with:
           feed_list: "https://www.avonture.be/blog/rss.xml"
           max_post_count: 10
