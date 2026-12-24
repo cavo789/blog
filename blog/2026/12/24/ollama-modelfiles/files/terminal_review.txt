@@ -1,0 +1,67 @@
+$ git diff | docker exec -i ollama ollama run --hidethinking code-quality "Review this diff"
+### 1. Critical — Unquoted `rm -rf` and `$(find)` word-splitting
+
+Filenames/paths with spaces, globs, or newlines are split into multiple arguments. `rm -rf` then deletes unintended paths. Quoting alone does not fix the loop.
+
+Use NUL-delimited output:
+
+```bash
+find -- "$backup_dir" -type f -name '*.tar.gz' -mtime +"$keep_days" -print0 |
+while IFS= read -r -d '' archive; do
+  printf 'Removing: %s\n' "$archive"
+  rm -f -- "$archive"
+done
+```
+
+### 2. Critical — Find failures exit `0`
+
+A failing `find` inside `$(...)` in a `for` loop does not trigger `set -e`. A bad path prints an error, iterates zero times, and the script succeeds — dangerous for cron/monitoring. The pipeline above preserves failure via `pipefail`.
+
+### 3. High — `-rf` without `-type f`
+
+`find` also matches directories named `*.tar.gz`, and `-rf` deletes their entire tree. Restrict to regular files and use `rm -f`, as shown above.
+
+### 4. High — Unvalidated inputs
+
+Unquoted `$keep_days` allows splitting/option injection, e.g. `30 -delete`. Validate before use:
+
+```bash
+[[ -d "$backup_dir" ]] || { printf 'Not a directory: %s\n' "$backup_dir" >&2; exit 1; }
+[[ "$keep_days" =~ ^[0-9]+$ ]] || { printf 'keep_days must be a non-negative integer: %s\n' "$keep_days" >&2; exit 1; }
+```
+
+### 5. Medium — Dry-run removed
+
+The previous `-print` behavior is gone with no safe preview for an irreversible deletion. Restore it as an opt-out:
+
+```bash
+if [[ "${DRY_RUN:-0}" == 1 ]]; then
+  printf 'Would remove: %s\n' "$archive"
+else
+  printf 'Removing: %s\n' "$archive"
+  rm -f -- "$archive"
+fi
+```
+
+### Fixed script
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+
+backup_dir="${1:?Usage: cleanup.sh <backup_dir> [keep_days]}"
+keep_days="${2:-30}"
+
+[[ -d "$backup_dir" ]] || { printf 'Not a directory: %s\n' "$backup_dir" >&2; exit 1; }
+[[ "$keep_days" =~ ^[0-9]+$ ]] || { printf 'keep_days must be a non-negative integer: %s\n' "$keep_days" >&2; exit 1; }
+
+find -- "$backup_dir" -type f -name '*.tar.gz' -mtime +"$keep_days" -print0 |
+while IFS= read -r -d '' archive; do
+  if [[ "${DRY_RUN:-0}" == 1 ]]; then
+    printf 'Would remove: %s\n' "$archive"
+  else
+    printf 'Removing: %s\n' "$archive"
+    rm -f -- "$archive"
+  fi
+done
+```

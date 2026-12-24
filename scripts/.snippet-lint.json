@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T08:02:09.976Z",
+  "generatedAt": "2026-12-23T21:53:11.937Z",
   "excluded": {
     "blog/2024/03/02/vscode-tabnine/files/customer.php": "deliberately unfinished: the article's subject is what Tabnine predicts next",
     "blog/2024/07/28/linux-compare-two-versions-of-the-same-script/files/console_v2.part2.sh": "outline: empty function bodies, the article shows the structure not the implementation",
@@ -584,7 +584,7 @@
       ]
     },
     ".unpublished/ollama-ai-ask/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -598,14 +598,14 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-ask/files/terminal_ask.txt": {
-      "hash": "99e924151fd38a7b528c294ba2b7dd12c1a1633a",
+      "hash": "246e8bc569427a4bfcebaa6e739457274427be94",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-ci/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -619,7 +619,7 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-ci/files/terminal_ci.txt": {
-      "hash": "604b0e7840501abcec5fe5d74bd43cba6df77932",
+      "hash": "0998c53c7f2df48cf214470b4b9b902469355938",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -633,7 +633,7 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-diff/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -659,21 +659,21 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-diff/files/terminal_diff_docs.txt": {
-      "hash": "e13317b628fc5826118d3c70555117dff7d904fc",
+      "hash": "08d066a26e57a445b8b04f9f5f8bcc1552026fc3",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-diff/files/terminal_diff_git.txt": {
-      "hash": "9f23520fb9c3b0289a9245d04afaadd62321ecb9",
+      "hash": "a3ff7af90d282f08cb028c6b4e2256865cd697f3",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-fix/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -687,14 +687,14 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-fix/files/terminal_fix.txt": {
-      "hash": "18b3b867bfb2e3ac77764817c9f5c9dcb8f5135c",
+      "hash": "ee789788c97184b63055b97d36c650244baa81fd",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-standup/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -708,14 +708,14 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-standup/files/terminal_standup.txt": {
-      "hash": "488add4f8b737c27cc2b592f1e7e682a3e01e53b",
+      "hash": "97f5094ebafa7dc32369e64e05a3726a63a5a188",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-translate/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -729,21 +729,21 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-translate/files/terminal_lang.txt": {
-      "hash": "625f1ef8701ccc769efa988ba66c6c72d8b9938e",
+      "hash": "7267f9b2ef9ca68fd2739dadda181423a6e9cf9c",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-translate/files/terminal_pipe.txt": {
-      "hash": "70c9999a2333631c7ef66060f847978c9cdfd34f",
+      "hash": "8e12b964711e124200ef5491e2a93240d5e38c85",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-translate/files/terminal_text.txt": {
-      "hash": "5d68f6924e702978cad0692dccaf197120b931a3",
+      "hash": "fee1beddd724fc8d425ddb82360e16db1cde744d",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -8767,7 +8767,7 @@
       "diagnostics": []
     },
     "blog/2026/08/03/ollama-test-generator/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -8805,14 +8805,14 @@
       "diagnostics": []
     },
     "blog/2026/08/03/ollama-test-generator/files/terminal_backup_run1.txt": {
-      "hash": "37925a3fae4e86cb42c1cbc013f53be3ae2c3b7b",
+      "hash": "fa0a86ce400047ffb988fe30d084ea6ac92f667b",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/08/03/ollama-test-generator/files/terminal_backup_run2.txt": {
-      "hash": "233308864c0b0f58fb887ab3d66a15674ceb86bc",
+      "hash": "f6a7ba29b0d2caabdfb0cc3ec0877ae6bc4691db",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -8826,14 +8826,14 @@
       "diagnostics": []
     },
     "blog/2026/08/03/ollama-test-generator/files/terminal_greet.txt": {
-      "hash": "983eb7f7f8730c760d7ce5a69c617e9f86593b7f",
+      "hash": "408c8a3395e73bebe7d7de6124983bbdfee9030b",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/08/10/ollama-git-precommit/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -8882,21 +8882,21 @@
       "diagnostics": []
     },
     "blog/2026/08/10/ollama-git-precommit/files/terminal_commit.txt": {
-      "hash": "398985413f865238c6004bb02911941735365dd0",
+      "hash": "214a9693dfbfb425124229f9b747bd34f6347d8a",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/08/10/ollama-git-precommit/files/terminal_review.txt": {
-      "hash": "3f86d92314e16580c40e0be8ac44a733b6a5f8c9",
+      "hash": "88104516cf28888047a7db3ef84a6d8b336b475b",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/08/10/ollama-git-precommit/files/terminal_secrets.txt": {
-      "hash": "7cbe95bc952d297ebd614ab8f04ad60ba5813986",
+      "hash": "4fbe5cb32a261a9aeb91fa5ad6efa09008176021",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9297,42 +9297,42 @@
       "diagnostics": []
     },
     "blog/2026/09/21/ollama-ai-docs/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
       "diagnostics": []
     },
     "blog/2026/09/21/ollama-ai-docs/files/ai-summarize.zsh": {
-      "hash": "c073bd9bbfbc07d0dee75527439209c386e3945c",
+      "hash": "8e8ede8d268fe44269555bf522443b06df777e99",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
       "diagnostics": []
     },
     "blog/2026/09/21/ollama-ai-docs/files/ai-translate.zsh": {
-      "hash": "02827796742233f16b41a6cecd8b09989eaee0b8",
+      "hash": "2bc3ab09ca65fe116a652edd6787d32ac707ea78",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
       "diagnostics": []
     },
     "blog/2026/09/21/ollama-ai-docs/files/terminal_summarize.txt": {
-      "hash": "2f6a799a47985b978b778e768d218818d2dee8e0",
+      "hash": "4d450db4409ace6b8829d83813fd633592745963",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/09/21/ollama-ai-docs/files/terminal_translate_dutch.txt": {
-      "hash": "ef81fc6c912c36a7886babc1e0269190c0cf5514",
+      "hash": "4409c911154d5f849515ffa737a97b9070b13f42",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/09/21/ollama-ai-docs/files/terminal_translate_french.txt": {
-      "hash": "11186472c4f2f227c733c085c70b9df0aef3922c",
+      "hash": "9244ea830bcd772b72d9d44682ca283a4df890cc",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9576,7 +9576,7 @@
       "diagnostics": []
     },
     "blog/2026/10/15/ollama-ai-diagram/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -9596,14 +9596,14 @@
       "diagnostics": []
     },
     "blog/2026/10/15/ollama-ai-diagram/files/terminal_diagram_file.txt": {
-      "hash": "9252833cc67be7d46e0cf47924a48df4dc31b767",
+      "hash": "6faac6c3a95ccc9e5a7cd6fe51b50836883ddcf9",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/10/15/ollama-ai-diagram/files/terminal_diagram_text.txt": {
-      "hash": "1f3cfda4244b613e3b34b26959245bed0c8e3ccb",
+      "hash": "62ca5df184028128ef3c78a3abf40ee0e1e4f2d8",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9653,7 +9653,7 @@
       "diagnostics": []
     },
     "blog/2026/10/22/ollama-ai-data/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -9667,14 +9667,14 @@
       "diagnostics": []
     },
     "blog/2026/10/22/ollama-ai-data/files/terminal_csv.txt": {
-      "hash": "13f55712920e66af19672df8d57aec734965f0f6",
+      "hash": "d2c2b5aaee05fa67a75bf3dba591fbe87ea611ec",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/10/22/ollama-ai-data/files/terminal_json.txt": {
-      "hash": "a46fc4e5226cb39b6141c4b83e87f82057b8ff40",
+      "hash": "532cb90a104af907562ea26328dd6f98aeaf1e4e",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9914,7 +9914,7 @@
       "diagnostics": []
     },
     "blog/2026/11/12/ai-explain/files/_ollama.zsh": {
-      "hash": "5d2f5c8b6041d2943fb52817f7b2fff829ff8768",
+      "hash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -9941,7 +9941,7 @@
       "diagnostics": []
     },
     "blog/2026/11/12/ai-explain/files/terminal_explain_error.txt": {
-      "hash": "abbe2a2d220a80f539136d3bcf03296bff7b1f47",
+      "hash": "b588e80fd493378fe12e0b59196fa387ecde34cb",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9955,7 +9955,7 @@
       "diagnostics": []
     },
     "blog/2026/11/12/ai-explain/files/terminal_explain_script.txt": {
-      "hash": "05fdf6b22b74c52cdda9e7333b7cc786aaef0510",
+      "hash": "493ae1372f1db5ac116c1e07850d6975547aa92c",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -10615,6 +10615,62 @@
     },
     "blog/2026/12/17/traefik/files/terminal_routing_proof.txt": {
       "hash": "67724f69b35f8bd4ac3d3ce046d1831570936d01",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/21/removing-algolia-for-pagefind/files/terminal_build_serve.txt": {
+      "hash": "96cb5bd0c2917b4aa6448997b223905c782d3bf3",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/24/ollama-modelfiles/files/fast.Modelfile": {
+      "hash": "f7c03981bed2fbb42c8375a4df6adf78b0d50f6e",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".modelfile — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/24/ollama-modelfiles/files/quality.Modelfile": {
+      "hash": "8baa24b9fdffb43f2a2604db585db139eb882e4b",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".modelfile — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/24/ollama-modelfiles/files/task.Modelfile": {
+      "hash": "a8cc2d1bc2fe9e011cdbe8b1eda65897b55c1afa",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".modelfile — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/24/ollama-modelfiles/files/terminal_create.txt": {
+      "hash": "a48cd03b9bead2029025558e887eed1f5c067459",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/24/ollama-modelfiles/files/terminal_docker_create.txt": {
+      "hash": "bfa9c0766d27bc99bfbd2e2637f072a1b6e128ec",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/24/ollama-modelfiles/files/terminal_update.txt": {
+      "hash": "ac41495f386e17fbd9c28a7ccd59728607b5880c",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/24/ollama-modelfiles/files/terminal_use.txt": {
+      "hash": "2ebe0cfdeb01644af3415e550a3a84ce1b33a8ab",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",

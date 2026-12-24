@@ -1,68 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T22:07:44.084Z",
+  "generated": "2026-12-24T08:16:52.342Z",
+  "durationMs": 53489,
   "source": "index.md",
-  "sourceHash": "bda6a4e69ee5467618f18aaa9fb89de4b6e363af",
-  "durationMs": 35875,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T09:00:18.968Z",
-    "articleHash": "1739ed684c3a56f292afffee830c79205496378c",
-    "questionsHash": "1beb8ec586df493a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "5dfe7c3266e313a36032fa0af8261cbeb3588734",
   "questions": [
     {
-      "question": "ollama generate missing unit tests from terminal",
+      "question": "local Ollama unit test generator in zsh for Bash, PHP and Python — terminal only, nothing leaves the machine",
       "anchor": ""
     },
     {
-      "question": "one command bats test suite from a shell script local llm",
+      "question": "What does ai-test return for a simple Bash script that asks for a name and a language, and how many confirmations are there before it saves and runs the suite?",
       "anchor": "what-ai-test-does-for-you"
     },
     {
-      "question": "how does ai-test detect which test cases are already covered",
-      "anchor": "a-real-script-and-the-gaps-it-fills"
+      "question": "How does ai-test know whether to write Bats, Pest or Pytest tests, and what naming convention to use, just from the file extension you point it at?",
+      "anchor": "why-it-works"
     },
     {
-      "question": "ai-test zsh function install jq ollama docker dependencies",
+      "question": "Why does ai-test probe both `bat` and `batcat` on Debian/Ubuntu, and what happens to the output if neither is installed?",
       "anchor": "installing-it"
     },
     {
-      "question": "ai command picker list all registered zsh functions",
+      "question": "How do you switch ai-test to a reasoning Ollama model without editing the function itself, by changing a Modelfile role instead?",
+      "anchor": "model-and-reasoning"
+    },
+    {
+      "question": "What is the single `ai` entry point, and how does it reach the ai-test function through the command registry?",
       "anchor": "one-entry-point-ai"
     },
     {
-      "question": "append only the missing pest test cases to an existing test file",
+      "question": "When a test file already exists for a script, how does ai-test avoid duplicating tests and only append the missing cases?",
       "anchor": "a-real-script-and-the-gaps-it-fills"
     },
     {
-      "question": "same ai-test command generate pytest and pest tests locally",
+      "question": "ai-test same command PHP Python — Pest vs Pytest",
       "anchor": "the-same-command-in-php-and-in-python"
     },
     {
-      "question": "prompt instruction make local llm output only uncovered test cases",
-      "anchor": "the-logic-step-by-step"
-    },
-    {
-      "question": "where does ai-test save the generated test file for bats pest pytest",
+      "question": "Where does ai-test save the generated suite so the framework expects to find it, and when is that destination decided?",
       "anchor": "where-the-file-gets-saved"
     },
     {
-      "question": "run bats tests in docker without installing bats",
+      "question": "How can ai-test run the generated suite without installing Bats, Pest or Pytest locally?",
       "anchor": "running-the-suite-without-installing-a-test-runner"
-    },
-    {
-      "question": "write bash script first then generate tests with local llm",
-      "anchor": "write-for-the-test-you-havent-written-yet"
-    },
-    {
-      "question": "which ollama model best for generating unit tests",
-      "anchor": "choosing-your-model"
     }
   ]
 }

@@ -2,6 +2,12 @@ $ ai-translate contract.docx Dutch
 
 → Converting 'contract.docx' with docling-convert...
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-translate   (no effect with code-fast)
+
 ## Kwartaal Leveringsnota
 
 *Reikwijdte, mijlpalen en beëindiging — uitsluitend voor intern gebruik*

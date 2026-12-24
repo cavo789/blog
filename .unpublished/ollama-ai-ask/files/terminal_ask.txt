@@ -1,9 +1,21 @@
 $ ai-ask "what command do I use to find all files containing the pattern 'xyz' in the current folder and subfolders, excluding files ignored by .gitignore"
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-ask   (no effect with code-fast)
+
 rg -l 'xyz'
 # rg (ripgrep) respects .gitignore automatically — no --exclude flags needed
 
 $ ai-ask "how do I list docker containers using more than 500MB of memory"
+
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-ask   (no effect with code-fast)
 
 docker stats --no-stream --format '{{.Name}}\t{{.MemUsage}}' | awk -F'\t' '$2+0 > 500'
 # --no-stream takes a single snapshot instead of continuously refreshing

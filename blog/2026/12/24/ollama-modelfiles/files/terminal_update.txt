@@ -1,0 +1,2 @@
+$ docker exec -it ollama ollama pull qwen3-coder:30b
+$ docker exec -it ollama ollama create code-fast -f /modelfiles/fast.Modelfile

@@ -13,7 +13,8 @@
   "mounts": [
     "source=../.devcontainer/history/.bash_history,target=/home/node/.bash_history,type=bind",
     "source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind",
-    "source=${localEnv:HOME}/.ssh,target=/home/node/.ssh,type=bind,readonly"
+    "source=${localEnv:HOME}/.ssh,target=/home/node/.ssh,type=bind,readonly",
+    "source=${localEnv:HOME}/.zsh/fns,target=/home/node/.zsh/fns,type=bind"
   ],
   "postStartCommand": "bash -c 'until curl -sk https://localhost:3000/ -o /dev/null 2>&1; do sleep 2; done'",
   "portsAttributes": {
@@ -35,12 +36,13 @@
   },
   "forwardPorts": [3000, 3001, 8010],
   "containerEnv": {
+    "CLAUDE_CONFIG_DIR": "/home/node/.claude",
     "GIT_SSH_COMMAND": "ssh -i /home/node/.ssh/id_ed25519_yahoo",
     "YARN_CACHE_FOLDER": "/home/node/.cache/yarn/v6",
     "RUMDL_CACHE_DIR": "/tmp/rumdl_cache",
     "HOST_PROJECT_DIR": "${localWorkspaceFolder}"
   },
-  "initializeCommand": "mkdir -p .docusaurus .docusaurus-dev .devcontainer/history && touch .devcontainer/history/.bash_history && echo '.bash_history' > .devcontainer/history/.gitignore",
+  "initializeCommand": "mkdir -p .docusaurus .docusaurus-dev .devcontainer/history \"$HOME/.zsh/fns\" && touch .devcontainer/history/.bash_history && echo '.bash_history' > .devcontainer/history/.gitignore",
   "postCreateCommand": "yarn install && mkdir -p /home/node/.claude/projects/-opt-docusaurus && ln -sfn /opt/docusaurus/.claude/memory /home/node/.claude/projects/-opt-docusaurus/memory && pre-commit install --config .config/.pre-commit-config.yaml && echo 'source /opt/docusaurus/.devcontainer/scripts/interactive.sh' >> /home/node/.bashrc",
   "remoteUser": "node",
   "updateRemoteUserUID": true,

@@ -1,0 +1,6 @@
+$ docker exec -it ollama ollama run code-fast "Write a regex for a YYYY-MM-DD date"
+`^\d{4}-\d{2}-\d{2}$`
+
+This regex matches exactly four digits for the year, followed by a hyphen, two digits for the month, another hyphen, and two digits for the day. It does not validate that the date is
+actually valid (e.g., February 30th would match but not be a real date). For strict validation including leap years and month/day ranges, you'd need a more complex regex or
+additional validation logic.

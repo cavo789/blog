@@ -8,5 +8,12 @@ The most similar command is
 $ ai-fix
 
 → Re-running to capture the error: git psuh origin main
+
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-fix   (no effect with code-fast)
+
 The command 'psuh' is not a valid git subcommand — it's a typo for 'push'.
 Fix: git push origin main

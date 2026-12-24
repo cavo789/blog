@@ -103,6 +103,15 @@ Like every function in this series, `ai-explain` registers itself with the `AI_C
 
 Select `ai-explain` and the dispatcher opens its fzf file picker first: `AI_PARAMS[explain]="file"` tells it to ask for a file rather than a line of text.
 
+### Model and reasoning effort
+
+`ai-explain` uses the model in `OLLAMA_MODEL` — `code-fast` when unset, a name you <Link to="/blog/ollama-modelfiles">create yourself with a Modelfile</Link> or replace with any model from `ollama list`. `OLLAMA_THINK` buys more reasoning, at the cost of speed, for the error that deserves it, and works through the menu as well. Each answer starts with a short reminder of both. The details are in <Link to="/blog/ollama-test-generator#model-and-reasoning">which model answers, and how hard it thinks</Link>.
+
+```bash
+OLLAMA_THINK=xhigh ai-explain example-error.txt
+OLLAMA_THINK=xhigh ai
+```
+
 ## Under the Hood (skip this if you just want to use it)
 
 ### When ai-explain is most useful

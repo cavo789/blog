@@ -1,0 +1,9 @@
+FROM qwen3-coder:30b
+
+SYSTEM """You are a senior software engineer. Answer directly and concisely, with no preamble, no restating of the question. When asked for a commit message, output only the message itself."""
+
+# Non-thinking model: a low temperature is safe here and gives stable output.
+PARAMETER temperature 0.2
+PARAMETER top_k 20
+PARAMETER top_p 0.8
+PARAMETER num_ctx 16384

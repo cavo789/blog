@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-26T09:54:15.427Z",
-  "durationMs": 35174,
+  "generated": "2026-12-24T08:18:21.871Z",
+  "durationMs": 36388,
   "source": "index.md",
-  "sourceHash": "e2af55a62fb425263d616848aa144521c7b99c43",
+  "sourceHash": "eeb88afe18fb9c6ef27bf379e2595498cb1e35ed",
   "questions": [
     {
-      "question": "chat with my own scattered docs markdown pdf excel without uploading to cloud",
+      "question": "how to chat with a pile of PDFs, Excel sheets and Markdown files on my own machine using Ollama?",
       "anchor": ""
     },
     {
-      "question": "natural language query over indexed local articles and get back the exact source file name",
+      "question": "find a document I wrote two years ago when I don't remember its filename or any keywords from it",
       "anchor": "seeing-it-work"
     },
     {
-      "question": "anythingllm vs open webui can both talk to the same ollama instance",
+      "question": "does AnythingLLM show which file and chunk each answer came from?",
       "anchor": "why-it-works"
     },
     {
-      "question": "anythingllm docker compose single machine ollama setup",
-      "anchor": "install"
+      "question": "AnythingLLM docker compose.yaml with Ollama",
+      "anchor": "the-composeyaml-file"
     },
     {
-      "question": "how do I verify the ollama embedder in anythingllm isn't silently returning garbage",
+      "question": "how do I check my embedding model actually discriminates instead of silently returning noise?",
       "anchor": "check-that-your-embedder-actually-discriminates"
     },
     {
-      "question": "why does anythingllm not have an index-this-folder button",
+      "question": "why can't I just give AnythingLLM a folder path to index?",
       "anchor": "you-dont-give-it-a-path--and-that-surprises-everyone"
     },
     {
-      "question": "script to bulk-index an entire folder tree of markdown quarto pdf docx into one anythingllm workspace",
+      "question": "index an entire folder tree of mixed docs in AnythingLLM with a single command",
       "anchor": "indexing-a-whole-folder-tree-with-one-command"
     },
     {
-      "question": "reindex updated documents in an existing anythingllm workspace",
-      "anchor": "keeping-the-index-up-to-date"
+      "question": "what do I have to set manually in the workspace system prompt after creating a workspace?",
+      "anchor": "one-manual-step-the-workspace-system-prompt"
     },
     {
-      "question": "query anythingllm workspace from terminal curl without opening the web UI",
-      "anchor": "search"
-    },
-    {
-      "question": "portable shell script anythingllm search api clickable results",
+      "question": "how to query an AnythingLLM workspace from the terminal with the ai-blog-search script?",
       "anchor": "ai-blog-search-the-portable-script"
     },
     {
-      "question": "anythingllm documents on work pc gpu inference on home machine split setup",
-      "anchor": "two-machines"
+      "question": "zsh function to search AnythingLLM from the terminal with clickable results",
+      "anchor": "the-same-thing-as-a-zsh-function"
     },
     {
-      "question": "anythingllm compose.yaml point ollama to a different host than the app container",
+      "question": "how to change the compose file so documents stay on my work PC but Ollama runs on the GPU at home?",
       "anchor": "what-actually-changes-in-the-compose-file"
     }
   ]

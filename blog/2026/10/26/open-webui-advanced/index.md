@@ -81,7 +81,7 @@ Give it a name ("Code Reviewer"), select the base model from Ollama, and configu
 - **Temperature**: lower (0.1–0.3) for deterministic, structured output; higher (0.7–0.9) for creative tasks. The default is usually 0.8.
 - **Context length**: how many tokens from the conversation history to include. Raising this lets the model remember more of a long conversation, at the cost of more VRAM.
 
-Save the preset. It now appears in the model selector at the top of every chat. You can switch between "Code Reviewer", "Brainstorm Partner", and "Explain Like I'm Five" as easily as switching chat tabs.
+Save the preset. It now appears in the model selector at the top of every chat. You can switch between "Code Reviewer", "Brainstorm Partner", and "Explain Like I'm Five" as easily as switching chat tabs. A preset lives only in Open WebUI; to give the same persona to your scripts and to the API too, define it in Ollama itself with a <Link to="/blog/ollama-modelfiles">Modelfile</Link>.
 
 <AlertBox variant="tip" title="Emoji in model names">
 Open WebUI displays model names in the selector list. Using an emoji prefix (`🔍 Code Reviewer`, `🧠 Brainstorm`, `🐣 ELI5`) makes it easy to scan the list at a glance.

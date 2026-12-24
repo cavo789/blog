@@ -34,7 +34,7 @@ Cinq suggestions, listées par ce à quoi elles répondent — chacune construit
 
 <Terminal source="./files/terminal_csv.txt" typewriter />
 
-Le modèle a remarqué tout seul que `region` est la colonne intéressante pour un regroupement, et a répondu avec le classique pipeline `awk | sort | uniq -c` — le genre de ligne que je reconnais quand je la vois mais que je n'écris jamais de mémoire. L'avoir lue une fois sur mon propre prompt, je la comprends mieux que si j'avais juste vu la sortie.
+Le modèle a remarqué tout seul que `region` est la colonne intéressante pour un regroupement, et a répondu avec le classique pipeline `awk | sort | uniq -c` — le genre de ligne que je reconnais quand je la vois mais que je n'écris jamais de mémoire. L'avoir lue une fois sur mon propre prompt, je la comprends mieux que si j'avais juste vu la sortie. Et quand la question devient une jointure ou une fonction de fenêtrage, c'est là que <Link to="/blog/duckdb-json-csv">DuckDB</Link> prend le relais — une ligne de SQL, exécutée directement sur les mêmes fichiers.
 
 ## L'idée — des suggestions, pas des réponses {#the-idea--suggestions-not-answers}
 
@@ -68,6 +68,12 @@ Sans `fzf` installé, `ai-data` affiche simplement les cinq suggestions en texte
 Une ligne — `AI_COMMANDS[data]=...` — accessible via `ai data <file>` ou directement avec `ai-data`, aux côtés de toutes les autres fonctions de la série.
 
 `_ollama_query` et le registre `AI_COMMANDS` vivent dans la fondation partagée `_ollama.zsh` introduite dans <Link to="/blog/ollama-test-generator">ai-test</Link>. Si vous avez déjà suivi un article précédent de cette série, elle est déjà dans `~/.zsh/fns/` et sourcée par votre autoloader — rien de plus à faire. Vous commencez ici ? C'est un des fichiers créés dans [L'installer](#installing-it) plus bas.
+
+Le modèle et son effort de réflexion se configurent une fois pour toute la série. `OLLAMA_MODEL` choisit le modèle — `code-fast` par défaut, un nom que vous <Link to="/blog/ollama-modelfiles">créez vous-même avec un Modelfile</Link> ou que vous remplacez par n'importe quel modèle de `ollama list` — et `OLLAMA_THINK` achète plus de réflexion, au prix de la vitesse, quand une question le mérite. Chaque réponse commence par un bref rappel des deux. Les détails sont dans <Link to="/blog/ollama-test-generator#model-and-reasoning">quel modèle répond, et avec quel effort de réflexion</Link>.
+
+```bash
+OLLAMA_THINK=xhigh ai-data orders.csv
+```
 
 <AlertBox variant="caution" title="L'échantillonnage veut dire que le modèle peut se tromper sur les cas limites">
 Cinq lignes ne révéleront pas un champ `null` rare, un format de date incohérent trois lignes plus loin ou une colonne supplémentaire égarée. Les commandes proposées sont un bon point de départ, pas une garantie — exécutez-les, vérifiez que le nombre de lignes semble cohérent, et ajustez si les données réservent des surprises que l'échantillon ne montrait pas.

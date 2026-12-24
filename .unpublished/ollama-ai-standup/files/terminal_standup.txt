@@ -1,5 +1,11 @@
 $ ai-standup
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-standup   (no effect with code-fast)
+
 Yesterday, I:
 - Added the ai-test and ai-commit zsh functions to query a local Ollama model from the terminal
 - Fixed the reactions API to reject an empty slug parameter with a proper 400 response

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-24T08:14:49.471Z",
+  "source": "fast.Modelfile",
+  "sourceHash": "f7c03981bed2fbb42c8375a4df6adf78b0d50f6e",
+  "lang": "modelfile",
+  "textLang": "en",
+  "summary": "This Modelfile configures a large language model based on qwen3-coder for use as a code-focused assistant. It sets up the model with a specific system prompt that instructs it to answer concisely and directly, then tunes various temperature and sampling parameters to produce stable, focused outputs rather than creative or verbose ones.",
+  "explanations": {
+    "1": "FROM works like a Docker base image — we're starting with the qwen3-coder:30b model as our foundation to customize from there.",
+    "3": "SYSTEM sets the initial instructions that guide how the model behaves for all conversations — think of it like telling the AI its job title and communication style upfront.",
+    "6": "temperature controls how predictable the model is; 0.2 is very low, meaning it picks the most likely next words instead of taking creative risks, which makes it reliable but less imaginative.",
+    "7": "top_k limits the model to only considering the 20 most probable words at each step, further narrowing down options to avoid weird tangents.",
+    "8": "top_p is another safety rail that only lets the model pick from words that together make up the top 80% of probability, filtering out unlikely alternatives.",
+    "9": "num_ctx sets the context window to 16384 tokens — that's how much of the conversation history the model can 'see' and remember when generating its response."
+  }
+}

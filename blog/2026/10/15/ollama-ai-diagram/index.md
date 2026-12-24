@@ -118,6 +118,12 @@ Two lines — `AI_COMMANDS[diagram]=...` and `AI_PARAMS[diagram]="text"` — mak
 
 `_ollama_query`, `_ai_strip_fences` and the `AI_COMMANDS` registry all live in the shared `_ollama.zsh` foundation introduced in <Link to="/blog/ollama-test-generator">ai-test</Link>. If you already followed an earlier article in this series, it's already sitting in `~/.zsh/fns/` and sourced by your autoloader — nothing more to do. Starting here instead? It is one of the files created in [Installing It](#installing-it) below.
 
+The model and its reasoning effort are set once for the whole series. `OLLAMA_MODEL` picks the model — `code-fast` when unset, a name you <Link to="/blog/ollama-modelfiles">create yourself with a Modelfile</Link> or replace with any model from `ollama list` — and `OLLAMA_THINK` buys more reasoning, at the cost of speed, when a question deserves it. Each answer starts with a short reminder of both. The details are in <Link to="/blog/ollama-test-generator#model-and-reasoning">which model answers, and how hard it thinks</Link>.
+
+```bash
+OLLAMA_THINK=xhigh ai-diagram compose.yaml
+```
+
 ## Key Takeaways
 
 <StepsCard

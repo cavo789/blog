@@ -1,5 +1,11 @@
 $ ai-explain example-error.txt
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-explain   (no effect with code-fast)
+
 The error happens because the code tries to call `.map()` on a variable that is `undefined` in the ProductList component. This occurs at line 42 of ProductList.jsx where it expects an array but gets nothing.
 
 To fix this, add a check to ensure the data exists before mapping:

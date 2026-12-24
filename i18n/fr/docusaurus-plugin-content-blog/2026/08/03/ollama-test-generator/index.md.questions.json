@@ -1,61 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T02:32:54.907Z",
+  "generated": "2026-12-24T08:24:40.554Z",
+  "durationMs": 65007,
   "source": "index.md",
-  "sourceHash": "cc166d97aa6f15dc87d9797f9884d4f81694680f",
-  "durationMs": 135209,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:33:36.782Z",
-    "articleHash": "616c92b3e19645f9b72a03f3c0e8644d70845065",
-    "questionsHash": "117066a14caf7fa9",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "6f69e3edb5eb91939b7e7d10616897bcbcb229d2",
   "questions": [
     {
-      "question": "ai-test terminal generateur tests unitaires ollama local",
+      "question": "générateur de tests Bats, Pest et Pytest avec Ollama local, sans quitter zsh",
       "anchor": ""
     },
     {
-      "question": "comment ai-test détecte les cas Bats, Pest ou Pytest manquants depuis un seul fichier",
-      "anchor": "the-logic-step-by-step"
+      "question": "Que se passe-t-il après la génération : ai-test demande-t-il ta validation avant d'enregistrer puis d'exécuter la suite ?",
+      "anchor": "what-ai-test-does-for-you"
     },
     {
-      "question": "pourquoi l'outil ne propose que les tests manquants et valide dans un container jetable",
+      "question": "Pourquoi ai-test lit-il d'abord tes tests existants pour ne générer que les cas manquants ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "installation ai-test dépendances jq bat docker compose et configuration zshrc",
+      "question": "Pour installer ai-test, Docker est-il indispensable dès la génération des tests ou seulement pour l'étape d'exécution ?",
       "anchor": "installing-it"
     },
     {
-      "question": "commande ai menu de sélection des fonctions de test",
+      "question": "Comment ai-test décide-t-il quel modèle Ollama répond, et à quel point ce modèle doit réfléchir ?",
+      "anchor": "model-and-reasoning"
+    },
+    {
+      "question": "invoquer ai-test via le point d'entrée unique ai",
       "anchor": "one-entry-point-ai"
     },
     {
-      "question": "générer des tests Pytest pour Python ou Pest pour PHP avec la même commande",
+      "question": "ai-test PHP Pest / Python Pytest, même commande que pour Bash",
       "anchor": "the-same-command-in-php-and-in-python"
     },
     {
-      "question": "logique étape par étape de la génération des tests par le LLM",
-      "anchor": "the-logic-step-by-step"
+      "question": "Sous le capot, comment ai-test prépare-t-il le payload envoyé à Ollama avant de générer les tests ?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "où le script enregistre automatiquement les fichiers de tests selon les conventions du framework",
+      "question": "Où ai-test enregistre-t-il le fichier de test, et l'extension du fichier source décide-t-elle de cet emplacement ?",
       "anchor": "where-the-file-gets-saved"
     },
     {
-      "question": "lancer la suite de tests dans un container Docker sans installer de test runner",
+      "question": "exécuter la suite générée dans un container Docker jetable sans installer le test runner",
       "anchor": "running-the-suite-without-installing-a-test-runner"
-    },
-    {
-      "question": "choisir et configurer le modèle Ollama pour ai-test",
-      "anchor": "choosing-your-model"
     }
   ]
 }

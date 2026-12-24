@@ -1,50 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T15:37:45.451Z",
-  "durationMs": 21205,
+  "generated": "2026-12-24T08:19:09.216Z",
+  "durationMs": 47266,
   "source": "index.md",
-  "sourceHash": "a16d18c8ff02436feb08fb391f9e1a12011f48d7",
+  "sourceHash": "ddb22faa205cf0141f6d2db881e084daabc84487",
   "questions": [
     {
-      "question": "translate PDF locally without uploading to cloud",
+      "question": "locally translate or summarize Word, PDF, PowerPoint and Excel with Ollama and Docling — no cloud upload",
       "anchor": ""
     },
     {
-      "question": "zsh function translate docx to French keeping bold terms and headings intact",
+      "question": "Does the ai-translate demo keep every heading and bold term intact when the fictional service agreement is translated into French and then Dutch?",
       "anchor": "demo--ai-translate"
     },
     {
-      "question": "summarize PowerPoint into bullet points offline",
+      "question": "ai-summarize demo contract condensed to four bullet points: deadlines, payment terms, termination clause",
       "anchor": "demo--ai-summarize"
     },
     {
-      "question": "Docling extract text from office files to markdown locally docker",
+      "question": "Why does the shared Docling extraction helper run from the document's own folder in a subshell instead of accepting an absolute path?",
       "anchor": "reusing-docling-for-extraction"
     },
     {
-      "question": "ollama translate document preserve markdown structure headings tables lists",
+      "question": "Do plain .txt and .md files skip the Docling conversion step in ai-translate and ai-summarize?",
+      "anchor": "reusing-docling-for-extraction"
+    },
+    {
+      "question": "ai-translate default French, second argument language, preserve Markdown headings lists tables",
       "anchor": "ai-translate"
     },
     {
-      "question": "local AI summarize contract to 5 key points prioritize deadlines and action items",
+      "question": "How many bullet points does ai-summarize produce by default, what does it prioritize over generic description, and does it answer in the source document's language?",
       "anchor": "ai-summarize"
     },
     {
-      "question": "register zsh function in ai menu",
+      "question": "How do ai-translate and ai-summarize get registered in the ai menu alongside the other functions in the Ollama daily use series?",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "translate and summarize documents 100% locally no cloud API",
-      "anchor": "key-takeaways"
+      "question": "Can the Ollama model and reasoning effort be set once for the whole series instead of separately for each function?",
+      "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "install ai-translate ai-summarize zsh ollama setup",
+      "question": "How do I install ai-translate and ai-summarize so every required file is created for me instead of copying them manually?",
       "anchor": "installing-it"
-    },
-    {
-      "question": "confidential HR document translation without third party servers",
-      "anchor": "conclusion"
     }
   ]
 }

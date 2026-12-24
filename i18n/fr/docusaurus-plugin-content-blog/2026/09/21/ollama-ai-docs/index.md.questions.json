@@ -1,51 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T16:06:28.192Z",
-  "durationMs": 23741,
+  "generated": "2026-12-24T08:28:31.008Z",
+  "durationMs": 55211,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "75360d1bf001daa548e78665fbc3d816cc22f985",
+  "sourceHash": "da9c8ff1679b86c3c0a9800f56ca2cce9a377494",
   "questions": [
     {
-      "question": "traduire document Word PDF en local sans cloud ollama zsh",
+      "question": "Comment traduire ou résumer un document Word, PDF, PowerPoint ou Excel en local, sans qu'un octet ne quitte la machine ?",
       "anchor": ""
     },
     {
-      "question": "traduire un .docx vers le français avec ollama sans envoyer le fichier nulle part",
+      "question": "ai-translate démo : contrat traduit en français et en néerlandais, titres et termes en gras conservés ?",
       "anchor": "demo--ai-translate"
     },
     {
-      "question": "résumer un contrat PDF en 4 points clés localement",
+      "question": "ai-summarize : comment condenser un contrat en quelques points clés (délais, paiement, résiliation) sans le lire en entier ?",
       "anchor": "demo--ai-summarize"
     },
     {
-      "question": "Docling extraire texte Word PowerPoint Excel en markdown local",
+      "question": "Comment les deux fonctions partagent-elles l'extraction Docling en Markdown en local, avec Docker ?",
       "anchor": "reusing-docling-for-extraction"
     },
     {
-      "question": "zsh function traduire document préserver titres listes tableaux markdown ollama",
+      "question": "Un fichier .md ou .txt passé en entrée contourne-t-il Docling ?",
+      "anchor": "reusing-docling-for-extraction"
+    },
+    {
+      "question": "Comment ai-translate choisit-il la langue de traduction, le français étant la valeur par défaut ?",
       "anchor": "ai-translate"
     },
     {
-      "question": "résumer document privilégier décisions chiffres échéances langue source ollama",
+      "question": "ai-translate préserve-t-il titres, listes et tableaux Markdown au lieu de produire un pavé de texte ?",
+      "anchor": "ai-translate"
+    },
+    {
+      "question": "ai-summarize répond-il dans la langue du document source plutôt qu'en anglais ?",
       "anchor": "ai-summarize"
     },
     {
-      "question": "ajouter fonction au menu ai zsh completion",
+      "question": "ai-summarize privilégie-t-il décisions, chiffres, échéances et actions, avec 5 points clés par défaut ?",
+      "anchor": "ai-summarize"
+    },
+    {
+      "question": "Comment lancer ai-translate et ai-summarize depuis le menu ai en zsh ?",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "pipeline local Docling + Ollama traduction résumé document",
-      "anchor": "key-takeaways"
-    },
-    {
-      "question": "installer ai-translate ai-summarize zsh ollama docker compose",
+      "question": "Comment installer ai-translate et ai-summarize pour que tous les fichiers soient créés automatiquement ?",
       "anchor": "installing-it"
-    },
-    {
-      "question": "ne pas envoyer contrat client dans Google Translate alternative locale",
-      "anchor": "conclusion"
     }
   ]
 }

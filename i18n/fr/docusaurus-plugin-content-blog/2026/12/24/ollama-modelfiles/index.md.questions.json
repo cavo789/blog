@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-24T08:36:19.786Z",
+  "durationMs": 52684,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "b0e3ee6c06fbd11194ae15b609e33223e28f1498",
+  "questions": [
+    {
+      "question": "Comment donner un nom stable à un rôle Ollama pour appeler code-fast dans tes scripts au lieu d'un nom de LLM précis ?",
+      "anchor": ""
+    },
+    {
+      "question": "code-fast, code-quality, task-tiny : à quoi sert chaque nom au quotidien ?",
+      "anchor": "three-names-three-roles"
+    },
+    {
+      "question": "Un Modelfile, c'est quoi : un entraînement, une copie du modèle, ou juste des instructions et des réglages ?",
+      "anchor": "what-a-modelfile-is"
+    },
+    {
+      "question": "Pourquoi utiliser trois modèles Ollama différents plutôt qu'un seul modèle pour tout ?",
+      "anchor": "why-three-models"
+    },
+    {
+      "question": "code-fast : comment avoir des réponses courtes et stables, sans préambule, pour un message de commit ?",
+      "anchor": "code-fast-stable-short-answers"
+    },
+    {
+      "question": "code-quality : comment faire une revue de code classée par gravité, sans résumé ni reformulation du code ?",
+      "anchor": "code-quality-the-reviewer"
+    },
+    {
+      "question": "task-tiny : pourquoi choisir un petit modèle exprès pour les titres et les tags Open WebUI ?",
+      "anchor": "task-tiny-small-on-purpose"
+    },
+    {
+      "question": "Comment créer les trois modèles avec ollama create depuis leurs Modelfiles quand Ollama tourne dans Docker ?",
+      "anchor": "creating-them"
+    },
+    {
+      "question": "Comment passer un diff en pipe à ollama run code-quality dans Docker sans que Docker refuse l'appel ?",
+      "anchor": "using-them"
+    },
+    {
+      "question": "Un Modelfile peut-il désactiver le raisonnement d'un modèle, ou faut-il s'attendre à ce piège ?",
+      "anchor": "two-traps"
+    },
+    {
+      "question": "Pourquoi revoir ses Modelfiles chaque trimestre au lieu de les laisser figés ?",
+      "anchor": "why-review-them-every-quarter"
+    },
+    {
+      "question": "Comment changer de LLM derrière code-fast en ne modifiant que la ligne FROM et en recréant le modèle ?",
+      "anchor": "how-to-update-them"
+    }
+  ]
+}

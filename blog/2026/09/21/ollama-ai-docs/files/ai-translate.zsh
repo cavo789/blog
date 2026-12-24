@@ -3,6 +3,7 @@
 # .xlsx/.html (via docling-convert) or plain .md/.txt files directly.
 
 AI_COMMANDS[translate]="ai-translate <file> [language]  — translate a document locally (default: French)"
+AI_PARAMS[translate]="file language"
 
 ai-translate() {
   local file="$1"

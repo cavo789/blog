@@ -7,6 +7,12 @@ f0d2a18 docs: documenter les variables d'env OLLAMA_*
 
 % git log --oneline -5 | ai-translate
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-translate   (no effect with code-fast)
+
 a4f2b31 (HEAD -> main) fix: do not re-run conversion if .md file already exists
 7c9e1d8 feat: add source language detection
 2d8a0f5 chore: update docling dependencies

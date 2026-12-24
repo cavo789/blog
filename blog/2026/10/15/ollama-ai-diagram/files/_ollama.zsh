@@ -5,6 +5,7 @@
 #
 # Provides:
 #   - _ollama_check       reachability guard for Ollama
+#   - _ollama_think_tip   stderr reminder of the model and reasoning effort in use
 #   - _ollama_query       shared HTTP client (curl + jq)
 #   - _ai_strip_fences    removes the Markdown fences models add anyway
 #   - _ai_bat             resolves "bat" vs Debian's "batcat"
@@ -32,14 +33,37 @@ _ollama_check() {
   fi
 }
 
+# _ollama_think_tip <model> <think> — remind that the reasoning effort is adjustable.
+# Printed on stderr, and only to a terminal: "ai-explain x > file" stays clean.
+_ollama_think_tip() {
+  [[ -t 2 ]] || return 0
+  local caller="${funcstack[(r)ai-*]:-ai}"
+  {
+    printf '\e[2m💡 Reasoning: \e[0;1m%s\e[0;2m (model: %s). Set it with OLLAMA_THINK:\n' "$2" "$1"
+    printf '     false, low   fast, for everyday use (default: false)\n'
+    printf '     medium       more thinking\n'
+    printf '     high, xhigh  deepest and slowest: hard bugs, design, big reviews\n'
+    printf '   e.g. OLLAMA_THINK=xhigh %s   (no effect with code-fast)\e[0m\n\n' "$caller"
+  } >&2
+}
+
 # _ollama_query <prompt> — send a prompt to the local model and print the response.
 # Assumes Ollama is reachable; call _ollama_check first if you need an early guard.
+#
+# OLLAMA_MODEL  the model to use, preferably a role name built from a Modelfile
+#               (code-fast, code-quality): it stays the same when the LLM behind
+#               it changes. Falls back to code-fast.
+# OLLAMA_THINK  reasoning effort: false (default), low, medium, high or xhigh.
+#               Models that can't reason, such as code-fast, ignore it.
+#               Example: OLLAMA_THINK=xhigh ai-review
 _ollama_query() {
   local prompt="$1"
-  local model="${OLLAMA_MODEL:-qwen3-coder:30b}"
+  local model="${OLLAMA_MODEL:-code-fast}"
+  local think="${OLLAMA_THINK:-false}"
   local host="${OLLAMA_HOST:-http://localhost:11434}"
 
   _ollama_check || return 1
+  _ollama_think_tip "$model" "$think"
 
   # The prompt is piped into jq rather than passed with "--arg": Linux caps a
   # single argv entry at 128 KB (MAX_ARG_STRLEN), and a large staged diff or a
@@ -47,9 +71,10 @@ _ollama_query() {
   # "argument list too long". "-R -s" slurps stdin as one raw string, which jq
   # escapes exactly like --arg would.
   print -r -- "$prompt" \
-    | jq -Rs --arg model "$model" '{model: $model, prompt: ., stream: false}' \
+    | jq -Rs --arg model "$model" --arg think "$think" \
+        '{model: $model, prompt: ., stream: false, think: (if $think == "false" then false else $think end)}' \
     | curl --silent "${host}/api/generate" --data-binary @- \
-    | jq -r '.response // empty'
+    | jq -r 'if .error then "ollama: \(.error)\n" | halt_error(1) else .response // empty end'
 }
 
 # ---------------------------------------------------------------------------
@@ -189,7 +214,7 @@ _ai_prompt_language() {
 # lets the caller fall back to its own default). Returns 1 only on invalid input.
 _ai_prompt_number() {
   local label="${1:-Number (Enter for default):}"
-  print -n "${label} "
+  print -n "${label} " >&2   # stdout is captured by ai()
   local n
   read n
   if [[ -z "$n" ]]; then
@@ -205,7 +230,7 @@ _ai_prompt_number() {
 # _ai_prompt_text [label] — read a free-form string; print it. Returns 1 if empty.
 _ai_prompt_text() {
   local label="${1:-Input:}"
-  print -n "${label} "
+  print -n "${label} " >&2   # stdout is captured by ai()
   local t
   read t
   if [[ -z "$t" ]]; then

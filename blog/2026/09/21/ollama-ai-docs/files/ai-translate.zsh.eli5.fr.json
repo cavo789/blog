@@ -1,16 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-20T16:35:15.182Z",
+  "generated": "2026-12-23T21:48:23.288Z",
   "source": "ai-translate.zsh",
-  "sourceHash": "02827796742233f16b41a6cecd8b09989eaee0b8",
+  "sourceHash": "2bc3ab09ca65fe116a652edd6787d32ac707ea78",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Cette fonction traduit un document dans une langue donnée (français par défaut) en utilisant un modèle local. Elle extrait d'abord le texte du fichier fourni (qui peut être un PDF, DOCX, PPTX, XLSX, HTML ou fichier texte brut), puis envoie ce texte à un modèle avec des instructions pour préserver la structure Markdown lors de la traduction.",
+  "summary": "Cette fonction traduit un document dans une langue spécifiée (français par défaut) en utilisant un modèle IA local. Elle extrait d'abord le texte du fichier (supportant PDF, DOCX, PPTX, XLSX, HTML ou fichiers texte brut), puis envoie ce contenu à Ollama avec une invite structurée pour préserver la mise en forme Markdown.",
   "explanations": {
-    "9": "La syntaxe ${2:-French} signifie : utilise le deuxième argument passé à la fonction, mais si aucun n'est fourni, utilise \"French\" comme valeur par défaut.",
-    "11": "[[ -z \"$file\" ]] vérifie si la variable file est vide (chaîne de longueur zéro), et ! -f vérifie que le chemin fourni n'est pas un fichier existant — si l'un ou l'autre est vrai, la fonction s'arrête avec une erreur.",
-    "17": "text=$(_ai_extract_text \"$file\") || return 1 exécute la fonction _ai_extract_text et stocke son résultat dans text; si la fonction échoue (retourne un code non-zéro), le || return 1 arrête immédiatement la fonction actuelle avec une erreur.",
-    "19": "Cette variable prompt construit un message multi-ligne (on peut étendre une chaîne sur plusieurs lignes en bash en la laissant ouverte) qui sera envoyé au modèle pour lui donner les instructions de traduction."
+    "10": "La syntaxe ${2:-French} signifie : utilise le deuxième argument si fourni, sinon utilise \"French\" comme valeur par défaut.",
+    "12": "Cette condition vérifie que le fichier a bien été passé en argument et qu'il existe réellement sur le système.",
+    "18": "La fonction _ai_extract_text convertit le document dans son format original (PDF, DOCX, etc.) en texte brut qu'on peut envoyer au modèle IA.",
+    "24": "_ollama_query envoie le texte d'invite au modèle IA local installé sur la machine et retourne la traduction."
   }
 }

@@ -1,54 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-12T07:11:49.569Z",
-  "durationMs": 30573,
+  "generated": "2026-12-24T08:22:16.888Z",
+  "durationMs": 41579,
   "source": "index.md",
-  "sourceHash": "5a69b5b124a0c34a403de3d6651f686633b3c462",
+  "sourceHash": "a2fa0af1aed5c94c77a22f18dc704ef6d7a19f54",
   "questions": [
     {
-      "question": "ollama explain script error terminal local no cloud",
+      "question": "ai-explain Ollama pipe script error stack trace plain English local no cloud",
       "anchor": ""
     },
     {
-      "question": "explain 300 line bash script from cloned repo CI pipeline no comments",
+      "question": "How do I understand what an uncommented 300-line Bash CI script does before I modify it?",
       "anchor": "explain-a-script-you-didnt-write"
     },
     {
-      "question": "ai-explain input priority piped beats file beats inline",
+      "question": "When I pipe input and pass a filename to ai-explain at the same time, which one wins?",
       "anchor": "why-it-works"
     },
     {
-      "question": "install ai-explain zsh function ollama jq curl .zshrc source",
+      "question": "Why does ai-explain limit answers to at most 15 lines of plain text and pass platform info to the model?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "What do I need installed for ai-explain to work — zsh, jq, and an Ollama server I can reach?",
       "anchor": "installing-it"
     },
     {
-      "question": "ollama terminal explain docker build RUN step failure",
-      "anchor": "more-demos"
+      "question": "ai-explain: command not found after installing — is the .zshrc sourcing step missing?",
+      "anchor": "installing-it"
     },
     {
-      "question": "explain minified react production stack trace six frames in terminal",
+      "question": "How can I explain a minified React production stack trace in the terminal?",
       "anchor": "explain-a-stack-trace"
     },
     {
-      "question": "pipe npm install stderr to AI explanation zsh 2>&1",
+      "question": "docker build . 2>&1 | ai-explain — why do I need 2>&1 to see the build errors?",
       "anchor": "pipe-any-command-output"
     },
     {
-      "question": "ai dispatcher fzf file picker zsh registered functions",
+      "question": "How do I pipe only the last 50 lines of a long ./run-tests.sh run to ai-explain?",
+      "anchor": "pipe-any-command-output"
+    },
+    {
+      "question": "How do I run ai-explain from the ai dispatcher and get the fzf file picker?",
       "anchor": "use-from-the-ai-dispatcher"
     },
     {
-      "question": "ai-explain prompt fifteen lines plain text OS passed to ollama",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "understand cryptic makefile one-liner command I found in repo",
-      "anchor": "when-ai-explain-is-most-useful"
-    },
-    {
-      "question": "local AI shell helper series zsh functions no cloud",
-      "anchor": "conclusion"
+      "question": "How do I change the Ollama model ai-explain uses, or make it reason harder on a tough error?",
+      "anchor": "model-and-reasoning-effort"
     }
   ]
 }

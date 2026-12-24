@@ -1,50 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T15:36:53.399Z",
-  "durationMs": 40388,
+  "generated": "2026-12-24T08:17:45.409Z",
+  "durationMs": 52994,
   "source": "index.md",
-  "sourceHash": "77bbe0217c278813738ee09641350b6385ff394e",
+  "sourceHash": "f6766dbe3a82f9abfafd6a682f03315e90fcc5ed",
   "questions": [
     {
-      "question": "local AI pre-commit quality gate zsh no cloud",
+      "question": "local offline Ollama pre-commit checks before git commit, no cloud subscription",
       "anchor": ""
     },
     {
-      "question": "catch SOLID violations and magic numbers in staged diff locally",
+      "question": "How does ai-review flag SOLID violations, magic numbers, and lazy parameter names in the staged diff?",
       "anchor": "what-ai-review-catches-before-you-even-write-a-commit-message"
     },
     {
-      "question": "why run cheap regex before calling LLM for secret detection",
+      "question": "ai-review review only — does it change the diff or block the commit?",
+      "anchor": "what-ai-review-catches-before-you-even-write-a-commit-message"
+    },
+    {
+      "question": "Why does ai-secrets run a cheap regex first instead of calling the model on every diff?",
       "anchor": "why-its-built-this-way"
     },
     {
-      "question": "install ai-review ai-secrets ai-commit zsh functions",
+      "question": "How do I install ai-review, ai-secrets, and ai-commit as zsh functions and load them from .zshrc?",
       "anchor": "installing-the-three-functions"
     },
     {
-      "question": "distinguish real hardcoded password from env var pattern in diff",
+      "question": "`type ai-review` says not found after installing — what does that mean for my .zshrc sourcing loop?",
+      "anchor": "installing-the-three-functions"
+    },
+    {
+      "question": "How does ai-secrets tell a real hardcoded password apart from a getenv() false positive?",
       "anchor": "ai-secrets-catching-real-credentials"
     },
     {
-      "question": "AI draft conventional commit message from cleaned staged diff",
+      "question": "What secrets will ai-secrets miss in a text diff, like secrets split across commits or baked into binaries?",
+      "anchor": "ai-secrets-catching-real-credentials"
+    },
+    {
+      "question": "How does ai-commit draft a Conventional Commits message from the cleaned-up diff and ask me to accept or edit it?",
       "anchor": "ai-commit-writing-the-message-for-the-diff-youve-just-cleaned-up"
     },
     {
-      "question": "shared git staged diff helper zsh guard clauses",
+      "question": "What repo, empty-diff, and size checks does the shared _git_staged_diff helper do for all three functions?",
       "anchor": "under-the-hood-_git_staged_diff-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "run ai-review then ai-secrets then ai-commit in order",
+      "question": "How do I choose the Ollama model and reasoning effort for these three functions?",
+      "anchor": "model-and-reasoning-effort"
+    },
+    {
+      "question": "In what order should I run ai-review, ai-secrets, and ai-commit before committing?",
       "anchor": "running-them-together"
-    },
-    {
-      "question": "review staged diff while it's still small before committing",
-      "anchor": ""
-    },
-    {
-      "question": "second pair of eyes before git commit local AI",
-      "anchor": "conclusion"
     }
   ]
 }

@@ -1,7 +1,19 @@
 % ai-translate "The deployment pipeline has been paused for scheduled maintenance. Expected downtime: 30 minutes." Dutch
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-translate   (no effect with code-fast)
+
 De deploymentpijplijn is gepauzeerd voor gepland onderhoud. Verwachte downtime: 30 minuten.
 
 % ai-translate "The deployment pipeline has been paused for scheduled maintenance. Expected downtime: 30 minutes." French
+
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-translate   (no effect with code-fast)
 
 Le pipeline de déploiement a été mis en pause pour une maintenance planifiée. Durée d'interruption prévue : 30 minutes.

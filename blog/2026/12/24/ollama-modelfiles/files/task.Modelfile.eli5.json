@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-24T08:14:55.258Z",
+  "source": "task.Modelfile",
+  "sourceHash": "a8cc2d1bc2fe9e011cdbe8b1eda65897b55c1afa",
+  "lang": "modelfile",
+  "textLang": "en",
+  "summary": "This Modelfile creates a customized version of the Qwen2.5-coder model by starting from the base 3-billion-parameter version and then reducing the context window size to 4096 tokens instead of the default. The comment explains this is a performance optimization because chat metadata doesn't need a huge context, so a smaller window saves memory without hurting functionality.",
+  "explanations": {
+    "1": "FROM works like in Docker — it specifies which base model to start customizing; qwen2.5-coder:3b means the 3-billion-parameter version of Qwen's coding model.",
+    "4": "PARAMETER num_ctx sets how many tokens the model can consider at once; 4096 is much smaller than typical defaults, trading some flexibility for lower memory usage."
+  }
+}

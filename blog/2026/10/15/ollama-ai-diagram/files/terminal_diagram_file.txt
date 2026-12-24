@@ -1,5 +1,11 @@
 $ ai-diagram compose.yaml
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-diagram   (no effect with code-fast)
+
 ```mermaid
 graph TD
   app["app · build · :8080"]

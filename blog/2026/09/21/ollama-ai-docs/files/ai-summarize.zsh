@@ -3,6 +3,7 @@
 # docling-convert) or plain .md/.txt files directly.
 
 AI_COMMANDS[summarize]="ai-summarize <file> [points]  — summarize a document locally (default: 5 points)"
+AI_PARAMS[summarize]="file number"
 
 ai-summarize() {
   local file="$1"

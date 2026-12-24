@@ -2,6 +2,12 @@ $ ai-data orders.csv
 
 → Analyzing orders.csv (csv)...
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-data   (no effect with code-fast)
+
 ai-data >
   5/5 ────────────────────────────────
   Show order IDs and amounts for EMEA region only

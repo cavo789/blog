@@ -1,5 +1,11 @@
 $ ai-diff massupload.sh
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-diff   (no effect with code-fast)
+
 - Uploads now run in parallel (backgrounded with & and wait) instead of one file at a time, which should meaningfully speed up large batches.
 - Added automatic retry: each upload gets up to 3 attempts before being reported as failed, instead of failing silently on the first network hiccup.
 - .tmp files are now skipped entirely — previously every file in the source folder was uploaded, including temporary ones.

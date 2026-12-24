@@ -1,47 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-22T07:16:32.322Z",
-  "durationMs": 25475,
+  "generated": "2026-12-24T08:31:03.175Z",
+  "durationMs": 55615,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "c339a4a72799541d4382e5cdb30a0c842a04cdc0",
+  "sourceHash": "286bec98b36fad0dba30450b232176d6d7ea9b78",
   "questions": [
     {
-      "question": "ollama local générer one-liner jq awk adapté à mes vrais champs",
+      "question": "ai-data Ollama local : 5 commandes jq/awk adaptées à un fichier JSON ou CSV, choisies dans fzf",
       "anchor": ""
     },
     {
-      "question": "jq filtre exact vrais noms de champs json fzf",
+      "question": "Dans la démo JSON, comment ai-data construit-elle ses 5 suggestions à partir des vrais noms de champs du fichier ?",
       "anchor": "demo--json"
     },
     {
-      "question": "awk regrouper colonne csv suggestion LLM local",
+      "question": "Comment ai-data repère-t-elle toute seule la colonne intéressante pour un regroupement dans un CSV ?",
       "anchor": "demo--csv"
     },
     {
-      "question": "zsh print -z insérer commande dans prompt sans exécuter",
+      "question": "Pour une jointure ou une fonction de fenêtrage sur un CSV, ai-data propose-t-elle une ligne SQL DuckDB exécutée directement sur le fichier ?",
+      "anchor": "demo--csv"
+    },
+    {
+      "question": "Pourquoi ai-data dépose-t-elle la commande choisie sur ton prompt zsh au lieu de l'exécuter directement ?",
       "anchor": "the-idea--suggestions-not-answers"
     },
     {
-      "question": "ai-data fonction zsh échantillon 3 éléments json 5 lignes csv prompt",
+      "question": "Combien d'exemples ai-data envoie-t-elle au modèle local pour un tableau JSON et pour un CSV ?",
       "anchor": "the-ai-data-function"
     },
     {
-      "question": "enregistrer ai-data dans menu ai zsh",
+      "question": "Quand Miller est installé, comment ai-data adapte-t-elle ses propositions d'agrégation pour un CSV ?",
+      "anchor": "the-ai-data-function"
+    },
+    {
+      "question": "Pourquoi ai-data demande-t-elle exactement 5 commandes, une par ligne avec un triple pipe, plutôt qu'une réponse JSON ?",
+      "anchor": "the-ai-data-function"
+    },
+    {
+      "question": "Comment lancer ai-data depuis le menu ai une fois qu'elle y est enregistrée ?",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "ai-data sans fzf affichage texte brut copier manuellement",
-      "anchor": "key-takeaways"
-    },
-    {
-      "question": "installer ai-data zsh ollama fzf",
+      "question": "Comment installer ai-data pour qu'elle crée les fichiers nécessaires ?",
       "anchor": "installing-it"
-    },
-    {
-      "question": "série Ollama daily use jq awk zsh",
-      "anchor": "conclusion"
     }
   ]
 }

@@ -160,6 +160,14 @@ The size ceiling deserves a word, because I learned it the hard way: staging a f
 In `_ollama_query` you'll see `print -r -- "$prompt" | jq -Rs …` rather than the more obvious `jq -n --arg prompt "$prompt"`. That's deliberate: Linux caps a **single** command-line argument at 128 KB (`MAX_ARG_STRLEN`), regardless of the much larger total `ARG_MAX`. Pass a big diff or a long source file as `--arg` and `jq` dies before it starts, with `argument list too long`. A pipe has no such limit, and `jq -R -s` slurps stdin as one raw string — escaping quotes, backslashes and newlines exactly like `--arg` would.
 </AlertBox>
 
+### Model and reasoning effort
+
+The three functions use the model in `OLLAMA_MODEL` — `code-fast` when unset, a name you <Link to="/blog/ollama-modelfiles">create yourself with a Modelfile</Link> or replace with any model from `ollama list`. A commit message needs no deep thinking, a tricky review might: `OLLAMA_THINK` buys more reasoning, at the cost of speed, for that one call. Each answer starts with a short reminder of both; `ai-secrets` only prints it when it finds a suspicious line, since otherwise it never calls the model. The details are in <Link to="/blog/ollama-test-generator#model-and-reasoning">which model answers, and how hard it thinks</Link>.
+
+```bash
+OLLAMA_THINK=xhigh ai-review
+```
+
 ## Running Them Together
 
 These three aren't a pipeline — you don't have to run all three, and you don't have to run them in order. But the order makes sense when you do:

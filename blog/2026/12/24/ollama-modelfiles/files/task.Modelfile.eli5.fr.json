@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-24T08:15:58.816Z",
+  "source": "task.Modelfile",
+  "sourceHash": "a8cc2d1bc2fe9e011cdbe8b1eda65897b55c1afa",
+  "lang": "modelfile",
+  "textLang": "fr",
+  "summary": "Ce Modelfile crée un modèle Ollama basé sur qwen2.5-coder:3b en réduisant la taille du contexte à 4096 tokens pour économiser la mémoire vidéo lors du traitement des titres et tags de conversation.",
+  "explanations": {
+    "1": "FROM charge l'image de base qwen2.5-coder:3b, qui est un modèle de langage spécialisé dans la génération de code.",
+    "4": "PARAMETER num_ctx définit la taille maximale du contexte à 4096 tokens, ce qui limite la quantité de texte que le modèle peut traiter à la fois."
+  }
+}

@@ -1,16 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-20T16:31:22.241Z",
+  "generated": "2026-12-23T21:48:19.334Z",
   "source": "ai-translate.zsh",
-  "sourceHash": "02827796742233f16b41a6cecd8b09989eaee0b8",
+  "sourceHash": "2bc3ab09ca65fe116a652edd6787d32ac707ea78",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This script defines a function that translates documents into a specified language (French by default) using a local AI model. It extracts text from various file formats, constructs a prompt that asks the AI to preserve formatting while translating, and sends that to the AI for processing.",
+  "summary": "This function translates documents into a specified language (French by default) by extracting the text content and sending it to a local AI model with instructions to preserve formatting. It supports multiple file formats like PDFs and Word documents through a helper function, and handles errors if the file doesn't exist.",
   "explanations": {
-    "9": "The syntax ${2:-French} means 'use the second argument if provided, otherwise default to French'. It's a way to set a default value.",
-    "11": "This checks two conditions: -z tests if the file argument is empty, and ! -f tests if it's not a regular file. If either is true, the function exits with an error.",
-    "17": "The function calls a helper function _ai_extract_text to get the text content from the file, and the || return 1 means 'if that fails, stop here and report failure'.",
-    "19": "This starts a multi-line string (the prompt). In bash, you can continue a string across multiple lines as long as the opening quote hasn't closed yet."
+    "10": "The ${2:-French} syntax means 'use the second argument if provided, otherwise default to French'.",
+    "12": "This checks two conditions: -z tests if the file argument is empty, and ! -f tests if the file doesn't actually exist on disk.",
+    "18": "This calls a helper function to extract plain text from the file (whether it's a PDF, Word doc, or plain text), and returns early if extraction fails.",
+    "20": "This builds the instruction string that will be sent to the AI model; it includes the target language and specific directions to keep formatting intact.",
+    "24": "_ollama_query sends the prompt to the local AI model and prints the translated result."
   }
 }

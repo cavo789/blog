@@ -102,7 +102,7 @@ Now the two files. `_ollama.zsh` holds everything the series shares — the quer
 If you already set up the `~/.zsh/fns/` autoloader from <Link to="/blog/ripgrep">my ripgrep article</Link>, you're done: open a new shell. If not, here's what to add to your existing `~/.zshrc`:
 
 ```bash title="~/.zshrc"
-export OLLAMA_MODEL="qwen3-coder:30b"       # optional, this is already the default
+export OLLAMA_MODEL="code-fast"             # optional, this is already the default — see below
 export AI_TEST_PHP_IMAGE="php:8.4-cli"      # optional, override to match your project's PHP
 export AI_TEST_PY_IMAGE="python:3.14-slim"  # optional, same idea for Python
 
@@ -112,6 +112,71 @@ done
 ```
 
 The exports go *above* the loop on purpose: the `AI_TEST_*` defaults are applied at source time, so anything you set afterwards would arrive too late.
+
+### Which Model Answers, and How Hard It Thinks {#model-and-reasoning}
+
+Every `ai-*` function of the series goes through `_ollama_query`, so two variables decide what happens for all of them at once.
+
+**`OLLAMA_MODEL` names a role, not an LLM.** When it isn't set, the functions use `code-fast`. That isn't a model you can pull: it's a name I created from a Modelfile, whose `FROM` line points at the real LLM. The day a better model comes out, I change that one line and run `ollama create` again — none of the functions change. I keep two roles: `code-fast`, quick and without reasoning, and `code-quality`, which reasons. My `~/.zshrc` exports `OLLAMA_MODEL="code-quality"`. My three Modelfiles, and how I keep them up to date, are in <Link to="/blog/ollama-modelfiles">my Modelfiles article</Link>.
+
+You don't have `code-fast` yet, so pick one of these two options:
+
+1. **Create it.** Write a two-line Modelfile pointing at a model that fits your graphics card, then register it under that name:
+
+   ```text title="code-fast.Modelfile"
+   FROM qwen2.5-coder:7b
+   ```
+
+   ```bash
+   ollama create code-fast -f code-fast.Modelfile
+   ```
+
+   If Ollama runs in Docker, as in my <Link to="/blog/ollama-installation">installation article</Link>, prefix the command with `docker exec -it ollama` and make the file reachable from inside the container.
+
+2. **Use a model you already have.** Copy a name from `ollama list` into your `~/.zshrc`, above the loader:
+
+   ```bash
+   export OLLAMA_MODEL="qwen2.5-coder:7b"
+   ```
+
+<AlertBox variant="caution" title="model 'code-fast' not found">
+If `OLLAMA_MODEL` names a model Ollama doesn't know, the function prints Ollama's error on stderr and stops with exit code 1:
+
+```text
+ollama: model 'code-fast' not found
+```
+
+That's the message you get before creating `code-fast`. Either create it (option 1), or set `OLLAMA_MODEL` to a name shown by `ollama list` (option 2).
+</AlertBox>
+
+**`OLLAMA_THINK` sets the reasoning effort.** Some models think before they answer: useful on a hard problem, slow on everything else. Left alone, my `code-quality` thinks at its highest level, even to write a commit message. The functions therefore send `think` to the Ollama API, with `false` by default:
+
+| Value | Use it for |
+| --- | --- |
+| `false` (default), `low` | fast, everyday use |
+| `medium` | a bit more thinking |
+| `high`, `xhigh` | deepest and slowest: hard bugs, design, big reviews |
+
+The levels a model accepts depend on the model: `ollama show <model>` lists them. `code-fast` ignores the setting. To raise it for one call only, prefix the command — it works through the menu too:
+
+```bash
+OLLAMA_THINK=xhigh ai-test backup.sh
+OLLAMA_THINK=xhigh ai
+```
+
+On my 24 GB card with `code-quality`, the same simple question took 1.7 s with `false` and 10.5 s with `xhigh`.
+
+So you never have to remember any of this, each function prints a reminder before the answer, with the level and the model in use:
+
+```text
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-test   (no effect with code-fast)
+```
+
+It goes to stderr, and only when stderr is a terminal: `ai-test greet.sh > greet.bats` saves the answer and nothing else.
 
 ### One Entry Point: `ai`
 
@@ -246,7 +311,7 @@ Which gives the two habits that make any script testable: put the logic in funct
 
 ### Choosing Your Model
 
-This isn't a one-model-fits-all situation. On a 24GB card, `qwen3-coder:30b` gives noticeably better test coverage reasoning than the smaller `1.5b`/`7b` variants I compared in my <Link to="/blog/accessing-ollama-across-your-local-network">network access article</Link> — it's slower, but for a task you run a handful of times a day, not thousands, the extra ten seconds don't matter. If you're VRAM-constrained, drop to `qwen2.5-coder:7b` and expect a good happy-path suite with weaker edge-case coverage; you'll do more of the thinking yourself.
+This isn't a one-model-fits-all situation. On a 24GB card, `qwen3-coder:30b` gives noticeably better test coverage reasoning than the smaller `1.5b`/`7b` variants I compared in my <Link to="/blog/accessing-ollama-across-your-local-network">network access article</Link> — it's slower, but for a task you run a handful of times a day, not thousands, the extra ten seconds don't matter. If you're VRAM-constrained, drop to `qwen2.5-coder:7b` and expect a good happy-path suite with weaker edge-case coverage; you'll do more of the thinking yourself. Whichever you pick, put it on the `FROM` line of your `code-fast` Modelfile, or in `OLLAMA_MODEL` — see <Link to="#model-and-reasoning">which model answers</Link>.
 
 ## Conclusion
 

@@ -84,6 +84,12 @@ Deux lignes — `AI_COMMANDS[translate]=...` et `AI_COMMANDS[summarize]=...` —
 
 Les deux fonctions appellent `_ollama_query` et s'enregistrent dans `AI_COMMANDS`, qui vivent dans la base partagée `_ollama.zsh` introduite dans <Link to="/blog/ollama-test-generator">ai-test</Link>. Si vous avez déjà suivi un article précédent de cette série, elle est déjà dans `~/.zsh/fns/` et sourcée par votre autoloader — rien de plus à faire. Vous commencez ici ? C'est l'un des fichiers créés dans [L'installer](#installing-it) ci-dessous.
 
+Le modèle et son effort de raisonnement se règlent une fois pour toute la série. `OLLAMA_MODEL` choisit le modèle — `code-fast` s'il n'est pas défini, un nom que vous <Link to="/blog/ollama-modelfiles">créez vous-même avec un Modelfile</Link> ou que vous remplacez par n'importe quel modèle de `ollama list` — et `OLLAMA_THINK` achète plus de raisonnement, au prix de la vitesse, quand une question le mérite. Chaque réponse commence par un bref rappel des deux. Les détails sont dans <Link to="/blog/ollama-test-generator#model-and-reasoning">quel modèle répond, et à quel point il réfléchit</Link>.
+
+```bash
+OLLAMA_THINK=xhigh ai-summarize contract.docx
+```
+
 <AlertBox variant="tip" title="Docling et Ollama ne doivent pas être sur la même machine">
 
 `docling-convert` tourne toujours en local, sans GPU requis — convertir un document en Markdown fonctionne sur n'importe quel portable. Traduire ou résumer nécessite par contre un serveur Ollama joignable quelque part : les deux fonctions se connectent à `OLLAMA_HOST`, même configuration que dans <Link to="/blog/accessing-ollama-across-your-local-network">accéder à Ollama depuis votre réseau local</Link> — un LAN partagé, ou un VPN/tunnel entre deux réseaux distincts.

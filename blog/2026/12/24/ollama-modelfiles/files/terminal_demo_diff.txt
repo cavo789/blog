@@ -1,0 +1,16 @@
+$ git diff
+diff --git a/cleanup.sh b/cleanup.sh
+index 9e55294..dae0038 100644
+--- a/cleanup.sh
++++ b/cleanup.sh
+@@ -2,5 +2,9 @@
+ set -euo pipefail
+
+ backup_dir="${1:?Usage: cleanup.sh <backup_dir>}"
++keep_days=${2:-30}
+
+-find "$backup_dir" -name '*.tar.gz' -mtime +30 -print
++for archive in $(find $backup_dir -name '*.tar.gz' -mtime +$keep_days); do
++  echo "Removing $archive"
++  rm -rf $archive
++done

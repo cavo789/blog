@@ -103,6 +103,15 @@ Comme toutes les fonctions de cette série, `ai-explain` s'enregistre dans le re
 
 Sélectionnez `ai-explain` et le dispatcher ouvre d'abord son sélecteur de fichiers fzf : `AI_PARAMS[explain]="file"` lui indique de demander un fichier plutôt qu'une ligne de texte.
 
+### Modèle et effort de raisonnement {#model-and-reasoning-effort}
+
+`ai-explain` utilise le modèle défini dans `OLLAMA_MODEL` — `code-fast` s'il n'est pas défini, un nom que vous <Link to="/blog/ollama-modelfiles">créez vous-même avec un Modelfile</Link> ou que vous remplacez par n'importe quel modèle de `ollama list`. `OLLAMA_THINK` achète plus de raisonnement, au prix de la vitesse, pour l'erreur qui le mérite, et fonctionne aussi depuis le menu. Chaque réponse commence par un bref rappel des deux. Les détails sont dans <Link to="/blog/ollama-test-generator#model-and-reasoning">quel modèle répond, et avec quel effort de réflexion</Link>.
+
+```bash
+OLLAMA_THINK=xhigh ai-explain example-error.txt
+OLLAMA_THINK=xhigh ai
+```
+
 ## Sous le capot (passez votre chemin si vous voulez juste l'utiliser) {#under-the-hood-skip-this-if-you-just-want-to-use-it}
 
 ### Quand ai-explain est le plus utile {#when-ai-explain-is-most-useful}

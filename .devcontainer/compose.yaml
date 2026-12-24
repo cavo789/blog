@@ -19,6 +19,7 @@ services:
       - vscode-server:/home/node/.vscode-server
       - vscode-extensions:/home/node/.vscode-server/extensions
       - yarn-cache:/home/node/.cache/yarn/v6
+      - claude-config:/home/node/.claude
     ports:
       - "3000:3000"
     depends_on:
@@ -48,3 +49,4 @@ volumes:
   vscode-server:
   vscode-extensions:
   yarn-cache:
+  claude-config:

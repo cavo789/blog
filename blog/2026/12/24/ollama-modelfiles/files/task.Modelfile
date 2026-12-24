@@ -1,0 +1,4 @@
+FROM qwen2.5-coder:3b
+
+# Chat titles and tags are ~50 tokens: a large context would only waste VRAM.
+PARAMETER num_ctx 4096

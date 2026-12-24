@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-24T08:15:56.594Z",
+  "source": "quality.Modelfile",
+  "sourceHash": "8baa24b9fdffb43f2a2604db585db139eb882e4b",
+  "lang": "modelfile",
+  "textLang": "fr",
+  "summary": "Ce fichier Modelfile configure un modèle d'IA basé sur muse-glimmer-1.5:30b-q4_K pour faire des revues de code strictes en suivant les principes SOLID et DRY, et augmente la taille du contexte à 32768 tokens pour traiter des fichiers plus volumineux.",
+  "explanations": {
+    "1": "FROM charge un modèle de base existant (muse-glimmer-1.5 avec 30 milliards de paramètres en quantification q4_K) qui servira de fondation.",
+    "3": "SYSTEM définit les instructions système que le modèle reçoit à chaque interaction — ici on lui demande de se comporter comme un vérificateur de code strict et pragmatique.",
+    "8": "PARAMETER num_ctx augmente la fenêtre de contexte (mémoire à court terme du modèle) à 32768 tokens, permettant d'analyser des fichiers de code plus longs sans les tronquer."
+  }
+}

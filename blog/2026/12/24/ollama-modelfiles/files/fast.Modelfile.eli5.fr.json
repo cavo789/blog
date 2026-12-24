@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-24T08:15:53.448Z",
+  "source": "fast.Modelfile",
+  "sourceHash": "f7c03981bed2fbb42c8375a4df6adf78b0d50f6e",
+  "lang": "modelfile",
+  "textLang": "fr",
+  "summary": "Ce fichier Modelfile configure un modèle Ollama basé sur qwen3-coder:30b en définissant son comportement système et ses paramètres de génération. Le prompt système impose des réponses directes et concises sans préambule, tandis que les paramètres ajustent la température basse pour une stabilité prévisible et contrôlent la diversité et la longueur du contexte.",
+  "explanations": {
+    "1": "FROM charge le modèle de base qwen3-coder version 30 milliards de paramètres comme point de départ.",
+    "3": "SYSTEM définit les instructions système que le modèle reçoit à chaque interaction, façonnant son ton et son comportement.",
+    "6": "PARAMETER temperature 0.2 fixe la température très basse, ce qui rend le modèle déterministe et prévisible plutôt que créatif et aléatoire.",
+    "7": "PARAMETER top_k 20 limite les prochaines générations de tokens aux 20 meilleurs candidats selon leur probabilité.",
+    "8": "PARAMETER top_p 0.8 utilise l'échantillonnage nucleus, gardant seulement les tokens les plus probables jusqu'à atteindre 80% de la probabilité totale.",
+    "9": "PARAMETER num_ctx 16384 fixe la taille du contexte à 16384 tokens, déterminant combien de texte antérieur le modèle peut référencer."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-24T08:14:52.465Z",
+  "source": "quality.Modelfile",
+  "sourceHash": "8baa24b9fdffb43f2a2604db585db139eb882e4b",
+  "lang": "modelfile",
+  "textLang": "en",
+  "summary": "This Modelfile sets up a code review assistant by starting with a base AI model, configuring it with a detailed system prompt that tells it to act as a strict code reviewer focused on practical issues, and then adjusting its context window size to handle larger code submissions.",
+  "explanations": {
+    "1": "The FROM line specifies which base AI model to use as the starting point—think of it like choosing which version of a tool you want to customize.",
+    "3": "The SYSTEM block sets the personality and rules for how the AI should behave—it's like writing a job description that tells the AI exactly what role to play.",
+    "8": "PARAMETER num_ctx sets how many tokens (roughly words or small chunks) the model can consider at once; 32768 is a large window so it can review substantial code files without forgetting the beginning."
+  }
+}

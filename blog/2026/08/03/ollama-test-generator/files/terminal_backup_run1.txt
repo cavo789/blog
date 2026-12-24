@@ -2,6 +2,12 @@
 
 → No test file found for 'backup' — generating a full Bats suite.
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-test   (no effect with code-fast)
+
 setup() {
   source "$BATS_TEST_DIRNAME/../backup.sh"
 }

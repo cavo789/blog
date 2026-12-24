@@ -3,7 +3,7 @@ slug: python-ai-helper
 title: Auto-documenting and testing python scripts
 description: "A Dockerized agent that reads a Python file, writes a real docstring for it, generates a pytest file, and runs that test file immediately — all through a local Ollama model, no code leaving the machine."
 authors: [christophe]
-mainTag: Python
+mainTag: python
 tags: [ai, python, ollama, docker, tests]
 image: /img/v2/python-ai-helper.webp
 date: 2026-12-03

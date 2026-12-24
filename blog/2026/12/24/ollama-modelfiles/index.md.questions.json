@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-24T08:34:41.646Z",
+  "durationMs": 47778,
+  "source": "index.md",
+  "sourceHash": "b227bc3b22dc3376bfcb314b674ffdac8d7feb64",
+  "questions": [
+    {
+      "question": "How do I stop hunting down a specific model name in my zsh functions, VS Code extensions, and Open WebUI every time a better LLM comes out?",
+      "anchor": ""
+    },
+    {
+      "question": "code-fast vs code-quality vs task-tiny: which one for commit messages, hard code reviews, and background conversation titles?",
+      "anchor": "three-names-three-roles"
+    },
+    {
+      "question": "Does creating a model from a Modelfile train the LLM or duplicate its weights on disk?",
+      "anchor": "what-a-modelfile-is"
+    },
+    {
+      "question": "Why does Ollama swap models instead of keeping all three roles loaded on a 24 GB GPU?",
+      "anchor": "why-three-models"
+    },
+    {
+      "question": "ollama code-fast low temperature, no preamble, commit message only",
+      "anchor": "code-fast-stable-short-answers"
+    },
+    {
+      "question": "How do I control code-quality's reasoning level per API call instead of putting it in the Modelfile?",
+      "anchor": "code-quality-the-reviewer"
+    },
+    {
+      "question": "task-tiny 4096 context instead of 32768 to save memory for background jobs",
+      "anchor": "task-tiny-small-on-purpose"
+    },
+    {
+      "question": "How do I create Ollama Modelfiles with Docker, pulling each FROM model before registering the names?",
+      "anchor": "creating-them"
+    },
+    {
+      "question": "How do I pipe a git diff into code-quality through Docker without Docker refusing on stdin?",
+      "anchor": "using-them"
+    },
+    {
+      "question": "Can a Modelfile turn off reasoning for a model that reasons by default?",
+      "anchor": "two-traps"
+    },
+    {
+      "question": "Why review Modelfiles every quarter if my scripts only ever call the stable role names?",
+      "anchor": "why-review-them-every-quarter"
+    },
+    {
+      "question": "How do I switch a role to a newer LLM by changing only its FROM line and re-creating it?",
+      "anchor": "how-to-update-them"
+    }
+  ]
+}

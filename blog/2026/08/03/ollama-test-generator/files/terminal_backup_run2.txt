@@ -2,6 +2,12 @@ $ ai-test backup.sh
 
 → Found existing tests: tests/backup.bats — asking only for the coverage gaps.
 
+💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+     false, low   fast, for everyday use (default: false)
+     medium       more thinking
+     high, xhigh  deepest and slowest: hard bugs, design, big reviews
+   e.g. OLLAMA_THINK=xhigh ai-test   (no effect with code-fast)
+
 @test "error condition: tar fails when source directory is empty" {
   local test_dir="$BATS_TEST_DIRNAME/empty_dir"
   local archive_name

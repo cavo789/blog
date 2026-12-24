@@ -69,6 +69,12 @@ One line — `AI_COMMANDS[diff]=...` — reachable as `ai diff <file> [other-fil
 
 `_ollama_query` and the `AI_COMMANDS` registry live in the shared `_ollama.zsh` foundation introduced in <Link to="/blog/ollama-test-generator">ai-test</Link>. If you already followed an earlier article in this series, it's already sitting in `~/.zsh/fns/` and sourced by your autoloader — nothing more to do. Starting here instead? It is one of the files created in [Installing It](#installing-it) below.
 
+The model and its reasoning effort are set once for the whole series. `OLLAMA_MODEL` picks the model — `code-fast` when unset, a name you <Link to="/blog/ollama-modelfiles">create yourself with a Modelfile</Link> or replace with any model from `ollama list` — and `OLLAMA_THINK` buys more reasoning, at the cost of speed, when a question deserves it. Each answer starts with a short reminder of both. The details are in <Link to="/blog/ollama-test-generator#model-and-reasoning">which model answers, and how hard it thinks</Link>.
+
+```bash
+OLLAMA_THINK=xhigh ai-diff project_v1.docx project_v2.docx
+```
+
 <AlertBox variant="caution" title="Functional isn't the same as complete">
 A four-bullet summary will, by design, drop details a line-by-line diff wouldn't. For code you're about to merge, this is a first read, not a replacement for `git diff` or <Link to="/blog/git-delta">`delta`</Link> — use `ai-diff` to orient yourself, then look at the real diff for anything you're about to approve.
 </AlertBox>
