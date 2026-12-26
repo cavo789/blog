@@ -59,3 +59,4 @@
 - [ProjectSetup Preferred](feedback_project_setup.md) — fichiers à créer chez le lecteur → `<ProjectSetup>` + `<Guideline>`, pas de Snippet + mkdir
 - [Article Review Workflow](feedback_article_review_workflow.md) — « relis l'article » = /review:reader + fraîcheur + maillage interne vers articles publiés uniquement
 - [Host Folders Mounted](project_host_folders_mounted.md) — `~/tools` et `~/.zsh/fns` de l'hôte = `/home/node/tools` et `/home/node/.zsh/fns` ; lire les vrais fichiers cités dans les articles
+- [Shell Help](feedback_shell_help.md) — fonctions ai-* : `--help` pédagogique + aide courte à nu ; synchroniser article ET ~/.zsh/fns

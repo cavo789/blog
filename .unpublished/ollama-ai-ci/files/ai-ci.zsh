@@ -34,7 +34,59 @@ _ai_ci_gitlab_info() {
   print -- "${host} ${project_path}"
 }
 
+# _ai_ci_help [short] — what the command does, for people who have never used it.
+# "short" stops after the usage; the full text is what --help prints.
+_ai_ci_help() {
+  cat <<'EOT'
+ai-ci - explain why your last GitLab pipeline failed, and how to fix it
+
+Usage: ai-ci [branch-or-tag]
+
+Example: ai-ci main
+EOT
+
+  if [[ "$1" == short ]]; then
+    print -- "\nMore help: ai-ci --help"
+    return 0
+  fi
+
+  cat <<'EOT'
+
+What it does:
+  1. Finds the GitLab project from the "origin" remote of the current repository.
+  2. Takes the latest pipeline of the branch (default: the current branch).
+  3. Downloads the end of the log of every failed job.
+  4. Asks your local AI model (Ollama) what broke and how to fix it, job by job.
+  It only reads: nothing is restarted or changed on GitLab.
+
+Examples:
+  ai-ci              latest pipeline of the current branch
+  ai-ci v1.4.0       latest pipeline of that tag
+
+Before the first use:
+  Create a GitLab personal access token with the "read_api" scope, then:
+    export GITLAB_TOKEN=your-token
+
+Settings (environment variables, all optional):
+  OLLAMA_MODEL   model to use (default: code-fast)
+  OLLAMA_THINK   reasoning effort: false, low, medium, high, xhigh (default: false)
+                 higher = slower but deeper; ignored by models that can't reason
+  OLLAMA_HOST    where Ollama answers (default: http://localhost:11434)
+
+Article: https://www.avonture.be/blog/ollama-ai-ci
+EOT
+}
+
 ai-ci() {
+  if [[ "$1" == (-h|--help) ]]; then
+    _ai_ci_help
+    return 0
+  fi
+
+  # Without arguments the command does its job; say which one, on stderr and only
+  # to a terminal, so that redirected output stays clean.
+  (( $# == 0 )) && [[ -t 2 ]] && print -u2 -- "ai-ci: explains the failed jobs of the latest GitLab pipeline (more: ai-ci --help)\n"
+
   if [[ -z "$GITLAB_TOKEN" ]]; then
     echo "ai-ci: \$GITLAB_TOKEN is not set (needs a personal access token with 'read_api' scope)" >&2
     return 1

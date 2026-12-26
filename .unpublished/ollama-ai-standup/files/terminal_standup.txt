@@ -1,5 +1,7 @@
 $ ai-standup
 
+ai-standup: summarizes your recent git commits for your daily meeting (more: ai-standup --help)
+
 💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
      false, low   fast, for everyday use (default: false)
      medium       more thinking

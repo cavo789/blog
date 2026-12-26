@@ -3,15 +3,14 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-23T21:48:13.488Z",
   "source": "ai-summarize.zsh",
-  "sourceHash": "8e8ede8d268fe44269555bf522443b06df777e99",
+  "sourceHash": "cc631e71c10e8976547a4869c71c27d6dc340d70",
   "lang": "bash",
   "textLang": "en",
   "summary": "This bash function summarizes documents by extracting their text content and sending it to a local AI model with a prompt asking for a specific number of bullet points. It supports multiple file formats through a text extraction helper, validates that the input file exists, and defaults to 5 bullet points if none are specified.",
   "explanations": {
-    "10": "The ${2:-5} syntax means 'use the second argument if provided, otherwise default to 5'. This lets users run the command with or without specifying how many points they want.",
-    "12": "[[ -z \"$file\" || ! -f \"$file\" ]] checks if the file variable is empty OR if the file doesn't exist as a regular file. If either is true, we show an error and exit.",
-    "18": "The function calls a helper named _ai_extract_text that presumably converts PDFs, Word docs, and other formats into plain text. The || return 1 means if extraction fails, this whole function stops and returns an error code.",
-    "20": "This is a multi-line string being assigned to the prompt variable. It includes the instruction text plus a placeholder for $points that gets replaced with the actual number.",
-    "24": "_ollama_query sends the constructed prompt to a local AI engine (Ollama) and returns the results to the user."
+    "57": "The ${2:-5} syntax means 'use the second argument if provided, otherwise default to 5'. This lets users run the command with or without specifying how many points they want.",
+    "70": "The function calls a helper named _ai_extract_text that presumably converts PDFs, Word docs, and other formats into plain text. The || return 1 means if extraction fails, this whole function stops and returns an error code.",
+    "72": "This is a multi-line string being assigned to the prompt variable. It includes the instruction text plus a placeholder for $points that gets replaced with the actual number.",
+    "76": "_ollama_query sends the constructed prompt to a local AI engine (Ollama) and returns the results to the user."
   }
 }

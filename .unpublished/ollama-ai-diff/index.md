@@ -121,6 +121,8 @@ type ai-diff
 
 `ai-diff is a shell function from …/ai-diff.zsh` means you're ready. `ai-diff not found` means step 2 is missing.
 
+From then on, bare `ai-diff` reminds you how to call it, and `ai-diff --help` adds examples, the accepted file formats and the settings.
+
 ## Conclusion
 
 `git diff` will always tell me *what* changed, character by character, and I'm not giving that up — <Link to="/blog/git-delta">`delta`</Link> makes it genuinely pleasant to read. `ai-diff` answers a different question, the one I actually ask out loud more often: not "what are the exact changes" but "what does this change *mean*." Between a two-month-old shell script and a client's project charter that grew a Risks section overnight, that's turned out to be the more common question by far.

@@ -6,9 +6,57 @@
 AI_COMMANDS[diagram]="ai-diagram <description>|<file>  — turn a description or a config file into a Mermaid diagram"
 AI_PARAMS[diagram]="text"
 
+# _ai_diagram_help [short] — what the command does, for people who have never used it.
+# "short" stops after the usage; the full text is what --help prints.
+_ai_diagram_help() {
+  cat <<'EOT'
+ai-diagram - draw a Mermaid diagram from a description or a file
+
+Usage: ai-diagram "<description>"
+       ai-diagram <file>
+
+Example: ai-diagram "a user logs in, then sees the dashboard or an error"
+EOT
+
+  if [[ "$1" == short ]]; then
+    print -- "\nMore help: ai-diagram --help"
+    return 0
+  fi
+
+  cat <<'EOT'
+
+What it does:
+  Sends your description, or the content of the file, to your local AI model
+  (Ollama), which picks a type of diagram and writes it in Mermaid, a text format
+  that GitHub, GitLab and many Markdown tools display as a drawing.
+  The result is a ```mermaid block to paste into a Markdown file.
+
+Examples:
+  ai-diagram compose.yaml                draw the services and their links
+  ai-diagram compose.yaml > diagram.md   save the block to a file
+
+Good to know:
+  The "Preview" link opens the drawing on the mermaid.live website. The diagram is
+  part of the link itself, so don't share it if the diagram is confidential.
+
+Settings (environment variables, all optional):
+  OLLAMA_MODEL   model to use (default: code-fast)
+  OLLAMA_THINK   reasoning effort: false, low, medium, high, xhigh (default: false)
+                 higher = slower but deeper; ignored by models that can't reason
+  OLLAMA_HOST    where Ollama answers (default: http://localhost:11434)
+
+Article: https://www.avonture.be/blog/ollama-ai-diagram
+EOT
+}
+
 ai-diagram() {
+  if [[ "$1" == (-h|--help) ]]; then
+    _ai_diagram_help
+    return 0
+  fi
+
   if [[ -z "$1" ]]; then
-    echo 'Usage: ai-diagram "plain-English description"   or   ai-diagram <file>' >&2
+    _ai_diagram_help short >&2
     return 1
   fi
 

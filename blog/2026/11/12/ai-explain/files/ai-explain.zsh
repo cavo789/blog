@@ -7,7 +7,55 @@
 AI_COMMANDS[explain]="ai-explain [file|text]  — explain a script, an error or piped output in plain English"
 AI_PARAMS[explain]="file"
 
+# _ai_explain_help [short] — what the command does, for people who have never used it.
+# "short" stops after the usage; the full text is what --help prints.
+_ai_explain_help() {
+  cat <<'EOT'
+ai-explain - explain a script, an error message or a command output in plain English
+
+Usage: ai-explain <file>
+       ai-explain "<error message>"
+       command 2>&1 | ai-explain
+
+Example: ai-explain deploy.sh
+EOT
+
+  if [[ "$1" == short ]]; then
+    print -- "\nMore help: ai-explain --help"
+    return 0
+  fi
+
+  cat <<'EOT'
+
+What it does:
+  Sends the content to your local AI model (Ollama). For a script, you get what it
+  does, step by step, and its risks. For an error, you get the cause and the fix.
+  The content is only read: a script given to ai-explain is never run.
+
+Examples:
+  ai-explain "permission denied: ./deploy.sh"
+  docker compose up 2>&1 | ai-explain
+
+Good to know:
+  "2>&1" matters: errors travel on a separate channel, and without it the pipe
+  would only pass the normal output to ai-explain.
+
+Settings (environment variables, all optional):
+  OLLAMA_MODEL   model to use (default: code-fast)
+  OLLAMA_THINK   reasoning effort: false, low, medium, high, xhigh (default: false)
+                 higher = slower but deeper; ignored by models that can't reason
+  OLLAMA_HOST    where Ollama answers (default: http://localhost:11434)
+
+Article: https://www.avonture.be/blog/ollama-ai-explain
+EOT
+}
+
 ai-explain() {
+  if [[ "$1" == (-h|--help) ]]; then
+    _ai_explain_help
+    return 0
+  fi
+
   local input
 
   if [[ ! -t 0 ]]; then
@@ -17,7 +65,7 @@ ai-explain() {
   elif (( $# > 0 )); then
     input="$*"
   else
-    echo 'Usage: ai-explain <file>   or   command 2>&1 | ai-explain   or   ai-explain "error message"' >&2
+    _ai_explain_help short >&2
     return 1
   fi
 

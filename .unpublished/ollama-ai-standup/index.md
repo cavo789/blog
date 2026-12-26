@@ -133,6 +133,8 @@ type ai-standup
 
 `ai-standup is a shell function from …/ai-standup.zsh` means you're ready. `ai-standup not found` means step 2 is missing.
 
+From then on, `ai-standup --help` tells you what the function does, how to list your repositories, and which settings you can change.
+
 ## Conclusion
 
 The five-minute tax of reconstructing "what did I actually do yesterday" across three repositories is gone — `ai-standup` reads the same commit history I already wrote, just once, and turns it into the sentence I'm about to say out loud anyway. It's the smallest function in this series so far, and maybe the one I'll end up running the most, precisely because it fires every single morning without me having to think about it.

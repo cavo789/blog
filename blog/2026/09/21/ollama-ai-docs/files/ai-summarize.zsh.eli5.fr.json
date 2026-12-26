@@ -3,14 +3,13 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-23T21:48:18.263Z",
   "source": "ai-summarize.zsh",
-  "sourceHash": "8e8ede8d268fe44269555bf522443b06df777e99",
+  "sourceHash": "cc631e71c10e8976547a4869c71c27d6dc340d70",
   "lang": "bash",
   "textLang": "fr",
   "summary": "Cette fonction bash résume un document en un nombre spécifié de points (5 par défaut) en utilisant un modèle local. Elle extrait d'abord le texte du fichier (supportant PDF, DOCX, PPTX, XLSX, HTML, Markdown et texte brut), puis envoie ce texte à un modèle d'IA local avec des instructions pour produire uniquement les points clés dans la langue du document.",
   "explanations": {
-    "10": "points=\"${2:-5}\" utilise la syntaxe d'expansion de paramètre bash : prend le deuxième argument de la fonction, ou 5 s'il n'existe pas.",
-    "12": "-z teste si la chaîne est vide, et ! -f vérifie que le fichier n'existe pas ou n'est pas un fichier régulier.",
-    "18": "text=$(...) || return 1 exécute la commande, stocke le résultat dans text, et quitte la fonction avec un code d'erreur si la commande échoue.",
-    "20": "Le prompt contient une chaîne multi-ligne (délimitée par les guillemets) qui sera ensuite concaténée avec le contenu du texte à la ligne 22."
+    "57": "points=\"${2:-5}\" utilise la syntaxe d'expansion de paramètre bash : prend le deuxième argument de la fonction, ou 5 s'il n'existe pas.",
+    "70": "text=$(...) || return 1 exécute la commande, stocke le résultat dans text, et quitte la fonction avec un code d'erreur si la commande échoue.",
+    "72": "Le prompt contient une chaîne multi-ligne (délimitée par les guillemets) qui sera ensuite concaténée avec le contenu du texte à la ligne 22."
   }
 }

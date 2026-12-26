@@ -7,11 +7,60 @@
 AI_COMMANDS[data]="ai-data <file.json|file.csv>  — suggest jq/awk commands tailored to this file"
 AI_PARAMS[data]="file"
 
+# _ai_data_help [short] — what the command does, for people who have never used it.
+# "short" stops after the usage; the full text is what --help prints.
+_ai_data_help() {
+  cat <<'EOT'
+ai-data - suggest ready-to-run commands to explore a JSON or CSV file
+
+Usage: ai-data <file.json|file.csv>
+
+Example: ai-data orders.csv
+EOT
+
+  if [[ "$1" == short ]]; then
+    print -- "\nMore help: ai-data --help"
+    return 0
+  fi
+
+  cat <<'EOT'
+
+What it does:
+  1. Reads the first rows of the file to learn its real field names.
+  2. Asks your local AI model (Ollama) for 5 useful commands on that file:
+     filter, extract, count, group. JSON uses jq; CSV uses awk, or mlr if installed.
+  3. Lets you pick one in a menu, then types it on your command line.
+  The command is not run: read it, change it if you like, then press Enter.
+
+Good to know:
+  The menu needs fzf. Without it, the 5 suggestions are simply printed.
+  Only a sample is sent to the model; the file itself is never modified.
+
+Settings (environment variables, all optional):
+  OLLAMA_MODEL   model to use (default: code-fast)
+  OLLAMA_THINK   reasoning effort: false, low, medium, high, xhigh (default: false)
+                 higher = slower but deeper; ignored by models that can't reason
+  OLLAMA_HOST    where Ollama answers (default: http://localhost:11434)
+
+Article: https://www.avonture.be/blog/ollama-ai-data
+EOT
+}
+
 ai-data() {
+  if [[ "$1" == (-h|--help) ]]; then
+    _ai_data_help
+    return 0
+  fi
+
   local file="$1"
 
-  if [[ -z "$file" || ! -f "$file" ]]; then
-    echo "Usage: ai-data <file.json|file.csv>" >&2
+  if [[ -z "$file" ]]; then
+    _ai_data_help short >&2
+    return 1
+  fi
+
+  if [[ ! -f "$file" ]]; then
+    echo "ai-data: file not found: $file" >&2
     return 1
   fi
 

@@ -203,11 +203,68 @@ _ai_test_run() {
   esac
 }
 
+# _ai_test_help [short] — what the command does, for people who have never used it.
+# "short" stops after the usage; the full text is what --help prints.
+_ai_test_help() {
+  cat <<'EOT'
+ai-test - write the unit tests of a Bash, PHP or Python script
+
+Usage: ai-test <file.sh|file.php|file.py>
+
+Example: ai-test backup.sh
+EOT
+
+  if [[ "$1" == short ]]; then
+    print -- "\nMore help: ai-test --help"
+    return 0
+  fi
+
+  cat <<'EOT'
+
+What it does:
+  1. Looks for existing tests for this file.
+  2. Asks your local AI model (Ollama) for a full test suite or, when tests
+     already exist, only for the missing cases.
+  3. Prints the tests, then asks whether to save them.
+  4. Asks whether to run them in a temporary Docker container.
+  Your script isn't modified, and nothing is saved or run without your yes.
+
+Where the tests are saved, from the root of the project:
+  Bash     tests/<name>.bats           (Bats)
+  PHP      tests/Unit/<Name>Test.php   (Pest)
+  Python   tests/test_<name>.py        (Pytest)
+
+Good to know:
+  Read the tests before you run them: they execute your script, and your project
+  folder is accessible from the container.
+
+Settings (environment variables, all optional):
+  OLLAMA_MODEL   model to use (default: code-fast)
+  OLLAMA_THINK   reasoning effort: false, low, medium, high, xhigh (default: false)
+                 higher = slower but deeper; ignored by models that can't reason
+  OLLAMA_HOST    where Ollama answers (default: http://localhost:11434)
+  AI_TEST_BATS_IMAGE, AI_TEST_PHP_IMAGE, AI_TEST_PY_IMAGE
+                 Docker images used to run the tests
+
+Article: https://www.avonture.be/blog/ollama-test-generator
+EOT
+}
+
 ai-test() {
+  if [[ "$1" == (-h|--help) ]]; then
+    _ai_test_help
+    return 0
+  fi
+
   local file="$1"
 
-  if [[ -z "$file" || ! -f "$file" ]]; then
-    echo "Usage: ai-test <file.sh|file.php|file.py>" >&2
+  if [[ -z "$file" ]]; then
+    _ai_test_help short >&2
+    return 1
+  fi
+
+  if [[ ! -f "$file" ]]; then
+    echo "ai-test: file not found: $file" >&2
     return 1
   fi
 

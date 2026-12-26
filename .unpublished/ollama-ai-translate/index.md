@@ -132,6 +132,8 @@ type ai-translate
 
 `ai-translate is a shell function from …/ai-translate.zsh` means you're ready. `ai-translate not found` means step 2 is missing.
 
+From then on, bare `ai-translate` reminds you how to call it, and `ai-translate --help` adds examples, the accepted file formats and the settings.
+
 ## Conclusion
 
 `ai-translate` doesn't eliminate the need to work across languages — it just removes the browser tab from the equation. A French error log, a Dutch Slack message, a commit history that needs to go into an English release note: one command, same terminal, no context switch. The function is deliberately small — three cases, one prompt, one `_ollama_query` call — because translation doesn't need to be complicated. It just needs to be there.

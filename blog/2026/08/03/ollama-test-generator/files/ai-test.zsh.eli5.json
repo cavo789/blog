@@ -3,7 +3,7 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-09-01T19:18:11.543Z",
   "source": "ai-test.zsh",
-  "sourceHash": "4a9a45d7a0fc604dc663a9df37b71bac81bcdcc0",
+  "sourceHash": "8e853b765d9e4b4026c00372d20908eab0a71159",
   "lang": "bash",
   "summary": "This script generates or completes unit test suites for Bash, PHP, and Python files using a local LLM. It detects the language from file extension, finds any existing test file, and asks the model to either write a full test suite or fill coverage gaps. The generated tests are displayed, optionally saved to the project's conventional test directory, and can be run in a disposable Docker container without installing test runners on the host.",
   "explanations": {
@@ -17,16 +17,16 @@
     "103": "$BATS_TEST_DIRNAME is an environment variable Bats sets automatically to the directory containing the current test file.",
     "116": "${file:t:r} extracts just the filename without any directory (:t) and without the extension (:r), so 'src/backup.py' becomes 'backup'.",
     "120": "This grabs the namespace declaration from the PHP file if it exists, using grep to find the line and sed to extract just the namespace name.",
-    "214": ":e extracts just the file extension, so 'test.sh' becomes 'sh'.",
-    "226": "${file:h} gets the directory portion of the file path.",
-    "227": "${file:t:r} gets the filename without its path or extension.",
-    "257": "This builds a prompt string that tells the LLM to act as a test engineer and only generate the missing test cases by comparing the source against existing tests.",
-    "278": "_ollama_query is a helper that sends the prompt to the local LLM and returns its response, or exits with an error code if it fails.",
-    "282": "_ai_strip_fences removes markdown code fences (triple backticks) that LLMs often add despite being asked not to.",
-    "290": "_ai_bat returns the path to the 'bat' syntax highlighter if available, which we use to pretty-print the generated code with colors.",
-    "304": "print -r -- means print the raw string without interpreting backslashes or special characters, then >> appends to the file.",
-    "315": "mkdir -p creates the directory and any missing parent directories silently, so the file can be saved even if 'tests/' doesn't exist yet.",
-    "321": "${target:A} converts the target path to absolute form, then the parameter expansion removes the project root prefix to get a relative test path.",
-    "322": "We pass the relative path to _ai_test_run so it knows where the test file is within the container's /code mount."
+    "271": ":e extracts just the file extension, so 'test.sh' becomes 'sh'.",
+    "283": "${file:h} gets the directory portion of the file path.",
+    "284": "${file:t:r} gets the filename without its path or extension.",
+    "314": "This builds a prompt string that tells the LLM to act as a test engineer and only generate the missing test cases by comparing the source against existing tests.",
+    "335": "_ollama_query is a helper that sends the prompt to the local LLM and returns its response, or exits with an error code if it fails.",
+    "339": "_ai_strip_fences removes markdown code fences (triple backticks) that LLMs often add despite being asked not to.",
+    "347": "_ai_bat returns the path to the 'bat' syntax highlighter if available, which we use to pretty-print the generated code with colors.",
+    "361": "print -r -- means print the raw string without interpreting backslashes or special characters, then >> appends to the file.",
+    "372": "mkdir -p creates the directory and any missing parent directories silently, so the file can be saved even if 'tests/' doesn't exist yet.",
+    "378": "${target:A} converts the target path to absolute form, then the parameter expansion removes the project root prefix to get a relative test path.",
+    "379": "We pass the relative path to _ai_test_run so it knows where the test file is within the container's /code mount."
   }
 }

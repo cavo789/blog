@@ -3,15 +3,14 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-23T21:48:19.334Z",
   "source": "ai-translate.zsh",
-  "sourceHash": "2bc3ab09ca65fe116a652edd6787d32ac707ea78",
+  "sourceHash": "992d44d10b58da0de755d0d0cf1ed72b6b60d371",
   "lang": "bash",
   "textLang": "en",
   "summary": "This function translates documents into a specified language (French by default) by extracting the text content and sending it to a local AI model with instructions to preserve formatting. It supports multiple file formats like PDFs and Word documents through a helper function, and handles errors if the file doesn't exist.",
   "explanations": {
-    "10": "The ${2:-French} syntax means 'use the second argument if provided, otherwise default to French'.",
-    "12": "This checks two conditions: -z tests if the file argument is empty, and ! -f tests if the file doesn't actually exist on disk.",
-    "18": "This calls a helper function to extract plain text from the file (whether it's a PDF, Word doc, or plain text), and returns early if extraction fails.",
-    "20": "This builds the instruction string that will be sent to the AI model; it includes the target language and specific directions to keep formatting intact.",
-    "24": "_ollama_query sends the prompt to the local AI model and prints the translated result."
+    "58": "The ${2:-French} syntax means 'use the second argument if provided, otherwise default to French'.",
+    "71": "This calls a helper function to extract plain text from the file (whether it's a PDF, Word doc, or plain text), and returns early if extraction fails.",
+    "73": "This builds the instruction string that will be sent to the AI model; it includes the target language and specific directions to keep formatting intact.",
+    "77": "_ollama_query sends the prompt to the local AI model and prints the translated result."
   }
 }

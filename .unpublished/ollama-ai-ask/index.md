@@ -105,6 +105,8 @@ type ai-ask
 
 `ai-ask is a shell function from …/ai-ask.zsh` means you're ready. `ai-ask not found` means step 2 is missing.
 
+From then on, bare `ai-ask` reminds you how to call it, and `ai-ask --help` adds examples and settings.
+
 ## Conclusion
 
 `ai-ask` is the function I expect to reach for most often, precisely because it's the one with the lowest ceremony — no file, no repo, no confirmation prompt, just a question and an answer. It won't replace actually knowing your tools, but it collapses the gap between "I know roughly what I want" and "I have the exact command" from a browser tab down to one line in the terminal I was already in.

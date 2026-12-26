@@ -13,7 +13,61 @@
 AI_COMMANDS[standup]="ai-standup [days]  — summarize your git activity for standup"
 AI_PARAMS[standup]="number"
 
+# _ai_standup_help [short] — what the command does, for people who have never used it.
+# "short" stops after the usage; the full text is what --help prints.
+_ai_standup_help() {
+  cat <<'EOT'
+ai-standup - summarize what you did lately, from your git commits
+
+Usage: ai-standup [days]
+
+Example: ai-standup 7
+EOT
+
+  if [[ "$1" == short ]]; then
+    print -- "\nMore help: ai-standup --help"
+    return 0
+  fi
+
+  cat <<'EOT'
+
+What it does:
+  1. Collects your own commits (those made with your global git email) in every
+     repository you listed, over the last days (default: 1).
+  2. Asks your local AI model (Ollama) to turn them into 3 to 6 bullet points,
+     ready for your daily meeting.
+  It only reads: your repositories are not modified.
+
+Examples:
+  ai-standup         since yesterday
+  ai-standup 14      back from vacation: what was I doing?
+
+Before the first use:
+  List your repositories in ~/.zshrc, then open a new terminal:
+    AI_STANDUP_REPOS=(~/code/project-a ~/code/project-b)
+
+Settings (environment variables, all optional):
+  OLLAMA_MODEL   model to use (default: code-fast)
+  OLLAMA_THINK   reasoning effort: false, low, medium, high, xhigh (default: false)
+                 higher = slower but deeper; ignored by models that can't reason
+  OLLAMA_HOST    where Ollama answers (default: http://localhost:11434)
+  AI_STANDUP_DAYS
+                 number of days when you don't give one (default: 1)
+
+Article: https://www.avonture.be/blog/ollama-ai-standup
+EOT
+}
+
 ai-standup() {
+  if [[ "$1" == (-h|--help) ]]; then
+    _ai_standup_help
+    return 0
+  fi
+
+  # Without arguments the command does its job; say which one, on stderr and only
+  # to a terminal, so that redirected output stays clean.
+  (( $# == 0 )) && [[ -t 2 ]] && print -u2 -- "ai-standup: summarizes your recent git commits for your daily meeting (more: ai-standup --help)\n"
+
   local days="${1:-${AI_STANDUP_DAYS:-1}}"
 
   if [[ ! "$days" =~ ^[1-9][0-9]*$ ]]; then

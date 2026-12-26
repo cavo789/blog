@@ -127,6 +127,8 @@ type ai-ci
 
 `ai-ci is a shell function from …/ai-ci.zsh` means you're ready. `ai-ci not found` means step 2 is missing.
 
+From then on, `ai-ci --help` tells you what the function does, which token it needs, and which settings you can change.
+
 ## Conclusion
 
 Ninety seconds of clicking through the GitLab UI to find one line of actual error, replaced by one command that reads the same API the UI does — just faster, and without leaving the terminal I was already in when the pipeline failed. Between `ai-ci`, `ai-fix` for local commands, and `ai-standup` for the morning recap, this series is turning into exactly what I wanted at the start: not one big AI tool, but a handful of small, boring ones that each remove one specific five-minute tax from my day.

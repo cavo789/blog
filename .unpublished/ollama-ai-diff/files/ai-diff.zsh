@@ -9,13 +9,62 @@
 AI_COMMANDS[diff]="ai-diff <file> [other-file]  — explain what changed, functionally (default: vs last commit)"
 AI_PARAMS[diff]="file"
 
+# _ai_diff_help [short] — what the command does, for people who have never used it.
+# "short" stops after the usage; the full text is what --help prints.
+_ai_diff_help() {
+  cat <<'EOT'
+ai-diff - explain in plain English what changed between two versions of a file
+
+Usage: ai-diff <file>                compare with the last git commit
+       ai-diff <old-file> <new-file>
+
+Example: ai-diff contract-v1.docx contract-v2.docx
+EOT
+
+  if [[ "$1" == short ]]; then
+    print -- "\nMore help: ai-diff --help"
+    return 0
+  fi
+
+  cat <<'EOT'
+
+What it does:
+  Sends both versions to your local AI model (Ollama), which lists the changes by
+  their effect ("the timeout is now 30 seconds") and not line by line.
+  It only reads: neither version is modified.
+
+Examples:
+  ai-diff src/login.php                  what did I change since my last commit?
+  ai-diff old.conf.txt new.conf.txt      compare any two files
+
+Good to know:
+  With one file, run it from the root of the git repository and give the path from
+  there. With two files, no git repository is needed.
+  Two-file mode accepts .md, .txt, .pdf, .docx, .pptx, .xlsx and .html. It needs
+  _ai-docs.zsh, plus docling-convert for anything but .md and .txt.
+
+Settings (environment variables, all optional):
+  OLLAMA_MODEL   model to use (default: code-fast)
+  OLLAMA_THINK   reasoning effort: false, low, medium, high, xhigh (default: false)
+                 higher = slower but deeper; ignored by models that can't reason
+  OLLAMA_HOST    where Ollama answers (default: http://localhost:11434)
+
+Article: https://www.avonture.be/blog/ollama-ai-diff
+EOT
+}
+
 ai-diff() {
+  if [[ "$1" == (-h|--help) ]]; then
+    _ai_diff_help
+    return 0
+  fi
+
   local file1="$1"
   local file2="$2"
   local old_text new_text label_old label_new
 
   if [[ -z "$file1" ]]; then
-    echo "Usage: ai-diff <file> [other-file]   (one arg = compare against the last git commit)" >&2
+    _ai_diff_help short >&2
     return 1
   fi
 

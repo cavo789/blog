@@ -3,7 +3,7 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-09-18T13:07:15.038Z",
   "source": "ai-test.zsh",
-  "sourceHash": "4a9a45d7a0fc604dc663a9df37b71bac81bcdcc0",
+  "sourceHash": "8e853b765d9e4b4026c00372d20908eab0a71159",
   "lang": "bash",
   "textLang": "fr",
   "summary": "ce script génère ou complète des suites de tests unitaires pour des scripts Bash, PHP ou Python en utilisant un LLM local. Il détecte le langage selon l'extension du fichier, cherche une suite de tests existante selon les conventions du framework, puis demande au modèle d'écrire soit une suite complète soit seulement les cas manquants pour combler les lacunes de couverture. Le résultat est affiché, proposé à la sauvegarde au chemin attendu par l'écosystème, puis exécuté dans un conteneur Docker jetable si demandé.",
@@ -22,14 +22,14 @@
     "150": "grep -qE '(^|[^[:alnum:]_])(assert|refute)_[a-z]' cherche les appels aux fonctions assert_* ou refute_* (comme assert_success) qui ne sont pas précédés d'un caractère alphanumérique, avec -q pour ne rien afficher juste retourner le code de succès.",
     "180": "--user \"$(id -u):$(id -g)\" exécute le conteneur avec le même utilisateur et groupe que l'utilisateur courant, ce qui évite les problèmes de permissions et de fichiers root après le --rm.",
     "201": "pip install --quiet --root-user-action=ignore pytest && pytest -p no:cacheprovider '${rel}' installe pytest silencieusement, puis exécute pytest en désactivant le plugin de cache pour éviter les fichiers temporaires.",
-    "214": "${file:e} extrait l'extension du fichier (e = extension) — par exemple .sh, .php ou .py.",
-    "226": "${file:h} extrait le répertoire du fichier (h = head, tout ce qui n'est pas le nom).",
-    "227": "${file:t:r} extrait d'abord le nom du fichier (:t) puis supprime l'extension (:r).",
-    "235": "find « $dir » \"$dir/tests\" \"$root/tests\" -maxdepth 2 -iname cherche dans plusieurs répertoires avec une profondeur maximale de 2 niveaux, cherchant par nom sans tenir compte de la casse (-i).",
-    "249": "source_code=$(<\"$file\") lit tout le contenu du fichier source en une seule variable.",
-    "278": "_ollama_query envoie le prompt au LLM local et retourne le résultat; le || return 1 fait avorter la fonction si la requête échoue.",
-    "282": "_ai_strip_fences supprime les délimiteurs markdown (comme ```bash et ```) que les modèles ajoutent souvent malgré les instructions.",
-    "290": "if bat_bin=$(_ai_bat) appelle une fonction externe pour obtenir le chemin à bat (un outil de coloration syntaxique), en stockant le résultat dans bat_bin — la condition échoue si la fonction retourne une valeur vide.",
-    "321": "${target:A} convertit target en chemin absolu; ${abs_target#${root}/} supprime le préfixe racine du projet pour obtenir le chemin relatif."
+    "271": "${file:e} extrait l'extension du fichier (e = extension) — par exemple .sh, .php ou .py.",
+    "283": "${file:h} extrait le répertoire du fichier (h = head, tout ce qui n'est pas le nom).",
+    "284": "${file:t:r} extrait d'abord le nom du fichier (:t) puis supprime l'extension (:r).",
+    "292": "find « $dir » \"$dir/tests\" \"$root/tests\" -maxdepth 2 -iname cherche dans plusieurs répertoires avec une profondeur maximale de 2 niveaux, cherchant par nom sans tenir compte de la casse (-i).",
+    "306": "source_code=$(<\"$file\") lit tout le contenu du fichier source en une seule variable.",
+    "335": "_ollama_query envoie le prompt au LLM local et retourne le résultat; le || return 1 fait avorter la fonction si la requête échoue.",
+    "339": "_ai_strip_fences supprime les délimiteurs markdown (comme ```bash et ```) que les modèles ajoutent souvent malgré les instructions.",
+    "347": "if bat_bin=$(_ai_bat) appelle une fonction externe pour obtenir le chemin à bat (un outil de coloration syntaxique), en stockant le résultat dans bat_bin — la condition échoue si la fonction retourne une valeur vide.",
+    "378": "${target:A} convertit target en chemin absolu; ${abs_target#${root}/} supprime le préfixe racine du projet pour obtenir le chemin relatif."
   }
 }

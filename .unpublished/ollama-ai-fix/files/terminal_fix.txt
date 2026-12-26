@@ -7,6 +7,8 @@ The most similar command is
 
 $ ai-fix
 
+ai-fix: re-runs your last command to capture its error, then suggests a fix (more: ai-fix --help)
+
 → Re-running to capture the error: git psuh origin main
 
 💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:

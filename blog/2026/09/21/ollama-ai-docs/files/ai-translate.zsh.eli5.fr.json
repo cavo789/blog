@@ -3,14 +3,13 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-23T21:48:23.288Z",
   "source": "ai-translate.zsh",
-  "sourceHash": "2bc3ab09ca65fe116a652edd6787d32ac707ea78",
+  "sourceHash": "992d44d10b58da0de755d0d0cf1ed72b6b60d371",
   "lang": "bash",
   "textLang": "fr",
   "summary": "Cette fonction traduit un document dans une langue spécifiée (français par défaut) en utilisant un modèle IA local. Elle extrait d'abord le texte du fichier (supportant PDF, DOCX, PPTX, XLSX, HTML ou fichiers texte brut), puis envoie ce contenu à Ollama avec une invite structurée pour préserver la mise en forme Markdown.",
   "explanations": {
-    "10": "La syntaxe ${2:-French} signifie : utilise le deuxième argument si fourni, sinon utilise \"French\" comme valeur par défaut.",
-    "12": "Cette condition vérifie que le fichier a bien été passé en argument et qu'il existe réellement sur le système.",
-    "18": "La fonction _ai_extract_text convertit le document dans son format original (PDF, DOCX, etc.) en texte brut qu'on peut envoyer au modèle IA.",
-    "24": "_ollama_query envoie le texte d'invite au modèle IA local installé sur la machine et retourne la traduction."
+    "58": "La syntaxe ${2:-French} signifie : utilise le deuxième argument si fourni, sinon utilise \"French\" comme valeur par défaut.",
+    "71": "La fonction _ai_extract_text convertit le document dans son format original (PDF, DOCX, etc.) en texte brut qu'on peut envoyer au modèle IA.",
+    "77": "_ollama_query envoie le texte d'invite au modèle IA local installé sur la machine et retourne la traduction."
   }
 }

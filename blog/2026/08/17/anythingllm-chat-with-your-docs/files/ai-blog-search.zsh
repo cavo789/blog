@@ -45,10 +45,62 @@ _ai_blog_link() {
 # definition would die with "parse error near '()'". Drop it first.
 (( $+aliases[ai-blog-search] )) && unalias ai-blog-search
 
+# _ai_blog_search_help [short] — what the command does, for people who have never used it.
+# "short" stops after the usage; the full text is what --help prints.
+_ai_blog_search_help() {
+  cat <<'EOT'
+ai-blog-search - ask your blog a question, get an answer and the matching articles
+
+Usage: ai-blog-search <question>
+
+Example: ai-blog-search which posts cover Joomla?
+EOT
+
+  if [[ "$1" == short ]]; then
+    print -- "\nMore help: ai-blog-search --help"
+    return 0
+  fi
+
+  cat <<'EOT'
+
+What it does:
+  1. Asks AnythingLLM, which looks for the relevant passages of your articles and
+     has the AI model answer from those passages only.
+  2. Lists the articles the answer was built from, as clickable links.
+  3. Looks for the words of your question in the title, slug, description and tags
+     of the articles on disk, to catch those the first search missed.
+  It only reads: no article is modified.
+
+Examples:
+  ai-blog-search how do I reduce the size of a Docker image?
+  ai-blog-search "what's new in PHP?"      quotes needed because of the apostrophe
+
+Before the first use:
+  AnythingLLM must be running, with your articles loaded in a workspace.
+  Create a key under Settings > Tools > Developer API, then add to ~/.zshrc:
+    export ANYTHINGLLM_API_KEY=your-key
+
+Settings (environment variables):
+  ANYTHINGLLM_API_KEY   your key (required)
+  ANYTHINGLLM_URL       where AnythingLLM answers (default: http://localhost:3001)
+  AI_BLOG_WORKSPACE     workspace to question (default: blog)
+  AI_BLOG_DIR           blog folder used by step 3 (default: ~/repositories/blog)
+                        step 3 is skipped when that folder doesn't exist
+  AI_BLOG_SITE_URL      address used to build the links of step 3
+
+Article: https://www.avonture.be/blog/anythingllm-chat-with-your-docs
+EOT
+}
+
 ai-blog-search() {
+  if [[ "$1" == (-h|--help) ]]; then
+    _ai_blog_search_help
+    return 0
+  fi
+
   local question="$*"
   if [[ -z "$question" ]]; then
-    echo "usage: ai-blog-search <your question>" >&2
+    _ai_blog_search_help short >&2
     return 1
   fi
 

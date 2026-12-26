@@ -110,6 +110,8 @@ type ai-fix
 
 `ai-fix is a shell function from …/ai-fix.zsh` means you're ready. `ai-fix not found` means step 2 is missing.
 
+From then on, `ai-fix --help` tells you what the function does, when not to use it, and which settings you can change.
+
 ## Conclusion
 
 `ai-fix` doesn't do anything the terminal couldn't already tell me — it just reads the error one more time than I have the patience to, and hands back the one line I actually need. Between this, `ai-standup`, `ai-test` and `ai-commit`, the local model I already had running for other reasons keeps finding new five-second tasks worth delegating — which, at this point, is exactly the point of the series.
