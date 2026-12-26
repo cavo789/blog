@@ -23,6 +23,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { SYSTEM_PROMPT } from "./lib/translate-contract.mjs";
 import { validateTranslation } from "./lib/translate-validate.mjs";
 import { translatableHash, driftRatio } from "./lib/translate-hash.mjs";
+import { syncFrontMatter } from "./lib/translate-front-matter.mjs";
 import {
   MAX_PATCH_DRIFT,
   applyEdits,
@@ -289,8 +290,10 @@ async function main() {
       );
     } else {
       process.stdout.write(`  ${label} — patching (${percent}% drift)… `);
-      const current = fs.readFileSync(target, "utf-8");
-      const diff = unifiedDiff(previous.source, source);
+      // Both sides get today's untranslated fields first, so a new `updates:` entry is neither in
+      // the diff nor missing from the French: the model has nothing to copy, and nothing to break.
+      const current = syncFrontMatter(source, fs.readFileSync(target, "utf-8"));
+      const diff = unifiedDiff(syncFrontMatter(source, previous.source), source);
       const reply = await requestEdits(
         client,
         model,
@@ -319,15 +322,12 @@ async function main() {
         } else {
           // The SAME validator as a full translation. A patch is not trusted more for being
           // small — it faces the identical ten checks before anything is written.
-          const patchProblems = validateTranslation(
-            source,
-            applied.text,
-            validationContext,
-          );
+          const patched = syncFrontMatter(source, applied.text);
+          const patchProblems = validateTranslation(source, patched, validationContext);
 
           if (patchProblems.length === 0) {
             console.log(`${edits.length} edit(s) applied, validated`);
-            translated = applied.text;
+            translated = patched;
           } else {
             console.log(`patched but rejected by the validator; full retranslation`);
             patchProblems.forEach((problem) => console.log(`      - ${problem}`));
@@ -352,6 +352,7 @@ async function main() {
         process.exit(1);
       }
 
+      result.text = syncFrontMatter(source, result.text);
       problems = validateTranslation(source, result.text, validationContext);
       if (problems.length === 0) {
         console.log("validated");
@@ -401,7 +402,9 @@ async function main() {
   }
 
   fs.mkdirSync(path.dirname(target), { recursive: true });
-  fs.writeFileSync(target, `${anchored.content}\n`, "utf-8");
+  // Exactly one final newline: a patched file already ends with one, and a second is stripped by
+  // the end-of-file hook, which changes the hash its question sidecar was generated from.
+  fs.writeFileSync(target, `${anchored.content.trimEnd()}\n`, "utf-8");
   fs.writeFileSync(
     sidecar,
     `${JSON.stringify({ sourceHash, model, translatedAt: new Date().toISOString(), source }, null, 2)}\n`,
