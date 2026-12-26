@@ -12,6 +12,8 @@ ai_assisted: true
 updates:
   - date: 2026-11-08
     note: "The Docker alias is now a yq shell function for zsh and bash, in its own file (~/.zsh/fns or ~/.bash/fns)."
+  - date: 2026-12-26
+    note: "Updated yq from 4.54.1 to 4.55.1 in the demo Dockerfile."
 ---
 
 ![yq — The YAML Processor You Already Know How to Use](/img/v2/linux-yq.webp)

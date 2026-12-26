@@ -1,4 +1,4 @@
-$ CI=true docker run --rm \
+$ docker run --rm -e CI=true \
     -v /var/run/docker.sock:/var/run/docker.sock \
     wagoodman/dive:latest myapp:bad
 

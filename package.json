@@ -39,10 +39,11 @@
     "lint:css": "stylelint \"src/**/*.css\" --max-warnings 350",
     "lint:types": "tsc --noEmit",
     "lint:snippets": "node scripts/check-snippet-sources.mjs",
+    "lint:templates": "node scripts/precompile-handlebars.mjs --check",
     "snippets:lint": "node scripts/lint-snippets.mjs",
     "snippets:stats": "node scripts/lint-snippets.mjs --stats",
     "snippets:judge": "node scripts/lint-snippets.mjs --judge-only",
-    "lint": "yarn lint:js && yarn lint:css && yarn lint:types && yarn lint:snippets",
+    "lint": "yarn lint:js && yarn lint:css && yarn lint:types && yarn lint:snippets && yarn lint:templates",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test:e2e": "playwright test --config tests/playwright.config.ts"

@@ -8,10 +8,10 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 ARG UID=1000
 ARG GID=1000
-ARG DUCKDB_VERSION=2.0.0
+ARG DUCKDB_VERSION=2.0.1
 
-# Download the official CLI release directly — there is no apt/pip package
-# for the interactive shell itself, only for the Python bindings.
+# Download the official CLI release directly: one binary, no Python package
+# to install, and the version is pinned by the build arg above.
 RUN apt-get update && \
     apt-get install -y --no-install-recommends curl ca-certificates && \
     curl -fsSL \

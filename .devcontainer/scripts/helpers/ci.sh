@@ -23,7 +23,7 @@ function run_ci() {
         "local-only — yarn format:check (Prettier)"
         "pre-commit — trailing-whitespace, typos, markdownlint, eslint, prettier, snippets, freshness"
         "quality.yml — internal links on changed/new articles"
-        "quality.yml — yarn lint (ESLint + stylelint + tsc + snippets)"
+        "quality.yml — yarn lint (ESLint + stylelint + tsc + snippets + templates)"
     )
 
     if [[ "${choice}" == "help" || "${choice}" == "--help" || "${choice}" == "-h" ]]; then

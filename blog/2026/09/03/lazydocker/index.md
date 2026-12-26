@@ -11,6 +11,8 @@ language: en
 updates:
   - date: 2026-11-08
     note: "The /usr/local/bin wrapper script is now a lazydocker shell function for zsh and bash (~/.zsh/fns or ~/.bash/fns); config.yml is mounted automatically when present."
+  - date: 2026-12-26
+    note: "Updated the base image from Alpine 3.20, no longer supported since April 2026, to Alpine 3.25."
 ai_assisted: true
 ---
 

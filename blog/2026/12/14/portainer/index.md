@@ -9,6 +9,9 @@ date: 2026-12-14
 description: "Portainer is a browser-based dashboard for Docker: containers, images, volumes, networks and stacks, reachable from any device on the LAN. This article sets it up with the official Community Edition image and compares it to the terminal-based lazydocker from the previous article — same information, different room."
 language: en
 ai_assisted: true
+updates:
+  - date: 2026-12-26
+    note: "Added a note: Portainer 3 has no Community Edition, which stays on the supported 2.45 LTS."
 ---
 
 ![Portainer: A Web Dashboard for Docker, One Compose File Away](/img/v2/portainer.webp)
@@ -38,6 +41,10 @@ This is the same data the Containers page renders in the browser — captured vi
 ## What Portainer Actually Is
 
 Portainer CE is the same category of tool as lazydocker — a dashboard over containers, images, volumes and networks, with live logs and stats — built as a web application instead of a terminal UI. It auto-detects the "local" Docker environment through the same socket lazydocker uses, and adds one thing lazydocker doesn't attempt: **Stacks**, a page where you paste a `compose.yaml` and Portainer deploys it for you, no `docker compose up` on a keyboard required.
+
+<AlertBox variant="info" title="Community Edition stays on Portainer 2.x">
+Portainer 3 is built around Kubernetes and [will not have a Community Edition](https://www.portainer.io/blog/portainer-3-0-is-coming): it is only available as Business Edition, free for up to three nodes. The Community Edition used here stays on 2.45 LTS, which still gets bug and security fixes. The [published lifecycle](https://docs.portainer.io/start/lifecycle) plans the end of support for March 2028. For a single Docker host, nothing changes today.
+</AlertBox>
 
 ## Setting It Up
 

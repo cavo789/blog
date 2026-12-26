@@ -26,7 +26,7 @@ export const sshConfigTemplate = {"0":function(container,depth0,helpers,partials
     + ((stack1 = ((helper = (helper = lookupProperty(helpers,"domain") || (depth0 != null ? lookupProperty(depth0,"domain") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"domain","hash":{},"data":data,"loc":{"start":{"line":6,"column":12},"end":{"line":6,"column":22}}}) : helper))) != null ? stack1 : "")
     + "\n    User "
     + ((stack1 = ((helper = (helper = lookupProperty(helpers,"user") || (depth0 != null ? lookupProperty(depth0,"user") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"user","hash":{},"data":data,"loc":{"start":{"line":7,"column":9},"end":{"line":7,"column":17}}}) : helper))) != null ? stack1 : "")
-    + "\n";
+    + "\n\n";
 },"2":function(container,depth0,helpers,partials,data,blockParams,depths) {
     var stack1, lookupProperty = container.lookupProperty || function(parent, propertyName) {
         if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
@@ -52,7 +52,7 @@ export const sshConfigTemplate = {"0":function(container,depth0,helpers,partials
         return undefined
     };
 
-  return ((stack1 = lookupProperty(helpers,"if").call(depth0 != null ? depth0 : (container.nullContext || {}),(depth0 != null ? lookupProperty(depth0,"domains") : depth0),{"name":"if","hash":{},"fn":container.program(3, data, 0),"inverse":container.program(4, data, 0),"data":data,"loc":{"start":{"line":8,"column":32},"end":{"line":8,"column":64}}})) != null ? stack1 : "");
+  return ((stack1 = lookupProperty(helpers,"if").call(depth0 != null ? depth0 : (container.nullContext || {}),(depth0 != null ? lookupProperty(depth0,"domains") : depth0),{"name":"if","hash":{},"fn":container.program(3, data, 0),"inverse":container.program(4, data, 0),"data":data,"loc":{"start":{"line":9,"column":32},"end":{"line":9,"column":64}}})) != null ? stack1 : "");
 },"7":function(container,depth0,helpers,partials,data,blockParams,depths) {
     var stack1, helper, alias1=depth0 != null ? depth0 : (container.nullContext || {}), alias2=container.hooks.helperMissing, alias3="function", lookupProperty = container.lookupProperty || function(parent, propertyName) {
         if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
@@ -62,29 +62,27 @@ export const sshConfigTemplate = {"0":function(container,depth0,helpers,partials
     };
 
   return "Host "
-    + ((stack1 = (lookupProperty(helpers,"lower")||(depth0 && lookupProperty(depth0,"lower"))||alias2).call(alias1,(depths[1] != null ? lookupProperty(depths[1],"projectName") : depths[1]),{"name":"lower","hash":{},"data":data,"loc":{"start":{"line":10,"column":5},"end":{"line":10,"column":29}}})) != null ? stack1 : "")
+    + ((stack1 = (lookupProperty(helpers,"lower")||(depth0 && lookupProperty(depth0,"lower"))||alias2).call(alias1,(depths[1] != null ? lookupProperty(depths[1],"projectName") : depths[1]),{"name":"lower","hash":{},"data":data,"loc":{"start":{"line":11,"column":5},"end":{"line":11,"column":29}}})) != null ? stack1 : "")
     + "_"
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"environment") || (depth0 != null ? lookupProperty(depth0,"environment") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"environment","hash":{},"data":data,"loc":{"start":{"line":10,"column":30},"end":{"line":10,"column":45}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"environment") || (depth0 != null ? lookupProperty(depth0,"environment") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"environment","hash":{},"data":data,"loc":{"start":{"line":11,"column":30},"end":{"line":11,"column":45}}}) : helper))) != null ? stack1 : "")
     + "_app\n    RequestTTY yes\n    RemoteCommand sudo -u "
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"appUser") || (depth0 != null ? lookupProperty(depth0,"appUser") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"appUser","hash":{},"data":data,"loc":{"start":{"line":12,"column":26},"end":{"line":12,"column":37}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"appUser") || (depth0 != null ? lookupProperty(depth0,"appUser") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"appUser","hash":{},"data":data,"loc":{"start":{"line":13,"column":26},"end":{"line":13,"column":37}}}) : helper))) != null ? stack1 : "")
     + " bash -c \"cd "
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"appDir") || (depth0 != null ? lookupProperty(depth0,"appDir") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"appDir","hash":{},"data":data,"loc":{"start":{"line":12,"column":50},"end":{"line":12,"column":60}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"appDir") || (depth0 != null ? lookupProperty(depth0,"appDir") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"appDir","hash":{},"data":data,"loc":{"start":{"line":13,"column":50},"end":{"line":13,"column":60}}}) : helper))) != null ? stack1 : "")
     + " && exec bash -l\"\n\nHost "
-    + ((stack1 = (lookupProperty(helpers,"lower")||(depth0 && lookupProperty(depth0,"lower"))||alias2).call(alias1,(depths[1] != null ? lookupProperty(depths[1],"projectName") : depths[1]),{"name":"lower","hash":{},"data":data,"loc":{"start":{"line":14,"column":5},"end":{"line":14,"column":29}}})) != null ? stack1 : "")
+    + ((stack1 = (lookupProperty(helpers,"lower")||(depth0 && lookupProperty(depth0,"lower"))||alias2).call(alias1,(depths[1] != null ? lookupProperty(depths[1],"projectName") : depths[1]),{"name":"lower","hash":{},"data":data,"loc":{"start":{"line":15,"column":5},"end":{"line":15,"column":29}}})) != null ? stack1 : "")
     + "_"
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"environment") || (depth0 != null ? lookupProperty(depth0,"environment") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"environment","hash":{},"data":data,"loc":{"start":{"line":14,"column":30},"end":{"line":14,"column":45}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"environment") || (depth0 != null ? lookupProperty(depth0,"environment") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"environment","hash":{},"data":data,"loc":{"start":{"line":15,"column":30},"end":{"line":15,"column":45}}}) : helper))) != null ? stack1 : "")
     + " "
-    + ((stack1 = (lookupProperty(helpers,"lower")||(depth0 && lookupProperty(depth0,"lower"))||alias2).call(alias1,(depths[1] != null ? lookupProperty(depths[1],"projectName") : depths[1]),{"name":"lower","hash":{},"data":data,"loc":{"start":{"line":14,"column":46},"end":{"line":14,"column":70}}})) != null ? stack1 : "")
+    + ((stack1 = (lookupProperty(helpers,"lower")||(depth0 && lookupProperty(depth0,"lower"))||alias2).call(alias1,(depths[1] != null ? lookupProperty(depths[1],"projectName") : depths[1]),{"name":"lower","hash":{},"data":data,"loc":{"start":{"line":15,"column":46},"end":{"line":15,"column":70}}})) != null ? stack1 : "")
     + "_"
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"environment") || (depth0 != null ? lookupProperty(depth0,"environment") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"environment","hash":{},"data":data,"loc":{"start":{"line":14,"column":71},"end":{"line":14,"column":86}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"environment") || (depth0 != null ? lookupProperty(depth0,"environment") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"environment","hash":{},"data":data,"loc":{"start":{"line":15,"column":71},"end":{"line":15,"column":86}}}) : helper))) != null ? stack1 : "")
     + "_app\n    HostName "
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"hostname") || (depth0 != null ? lookupProperty(depth0,"hostname") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"hostname","hash":{},"data":data,"loc":{"start":{"line":15,"column":13},"end":{"line":15,"column":25}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"hostname") || (depth0 != null ? lookupProperty(depth0,"hostname") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"hostname","hash":{},"data":data,"loc":{"start":{"line":16,"column":13},"end":{"line":16,"column":25}}}) : helper))) != null ? stack1 : "")
     + "\n    User "
-    + ((stack1 = (lookupProperty(helpers,"globLookup")||(depth0 && lookupProperty(depth0,"globLookup"))||alias2).call(alias1,(depth0 != null ? lookupProperty(depth0,"hostname") : depth0),(depths[1] != null ? lookupProperty(depths[1],"domains") : depths[1]),"domain","user",(depths[1] != null ? lookupProperty(depths[1],"userB") : depths[1]),{"name":"globLookup","hash":{},"data":data,"loc":{"start":{"line":16,"column":9},"end":{"line":16,"column":68}}})) != null ? stack1 : "")
+    + ((stack1 = (lookupProperty(helpers,"globLookup")||(depth0 && lookupProperty(depth0,"globLookup"))||alias2).call(alias1,(depth0 != null ? lookupProperty(depth0,"hostname") : depth0),(depths[1] != null ? lookupProperty(depths[1],"domains") : depths[1]),"domain","user",(depths[1] != null ? lookupProperty(depths[1],"userB") : depths[1]),{"name":"globLookup","hash":{},"data":data,"loc":{"start":{"line":17,"column":9},"end":{"line":17,"column":68}}})) != null ? stack1 : "")
     + "\n\n";
 },"8":function(container,depth0,helpers,partials,data) {
-    return "4";
-},"9":function(container,depth0,helpers,partials,data,blockParams,depths) {
     var stack1, lookupProperty = container.lookupProperty || function(parent, propertyName) {
         if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
           return parent[propertyName];
@@ -92,12 +90,53 @@ export const sshConfigTemplate = {"0":function(container,depth0,helpers,partials
         return undefined
     };
 
-  return ((stack1 = lookupProperty(helpers,"if").call(depth0 != null ? depth0 : (container.nullContext || {}),(depth0 != null ? lookupProperty(depth0,"domains") : depth0),{"name":"if","hash":{},"fn":container.program(5, data, 0, blockParams, depths),"inverse":container.program(3, data, 0, blockParams, depths),"data":data,"loc":{"start":{"line":18,"column":32},"end":{"line":18,"column":64}}})) != null ? stack1 : "");
+  return ((stack1 = lookupProperty(helpers,"if").call(depth0 != null ? depth0 : (container.nullContext || {}),(depth0 != null ? lookupProperty(depth0,"exceptions") : depth0),{"name":"if","hash":{},"fn":container.program(9, data, 0),"inverse":container.noop,"data":data,"loc":{"start":{"line":19,"column":21},"end":{"line":23,"column":23}}})) != null ? stack1 : "");
+},"9":function(container,depth0,helpers,partials,data) {
+    var stack1, lookupProperty = container.lookupProperty || function(parent, propertyName) {
+        if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
+          return parent[propertyName];
+        }
+        return undefined
+    };
+
+  return "# 4. Explicit exceptions — bypass the bastion, must come BEFORE \"Host *\"\n"
+    + ((stack1 = lookupProperty(helpers,"each").call(depth0 != null ? depth0 : (container.nullContext || {}),(depth0 != null ? lookupProperty(depth0,"exceptions") : depth0),{"name":"each","hash":{},"fn":container.program(10, data, 0),"inverse":container.noop,"data":data,"loc":{"start":{"line":20,"column":0},"end":{"line":23,"column":16}}})) != null ? stack1 : "");
 },"10":function(container,depth0,helpers,partials,data) {
-    return "every host except the bastion";
+    var stack1, lookupProperty = container.lookupProperty || function(parent, propertyName) {
+        if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
+          return parent[propertyName];
+        }
+        return undefined
+    };
+
+  return ((stack1 = lookupProperty(helpers,"if").call(depth0 != null ? depth0 : (container.nullContext || {}),(depth0 != null ? lookupProperty(depth0,"host") : depth0),{"name":"if","hash":{},"fn":container.program(11, data, 0),"inverse":container.noop,"data":data,"loc":{"start":{"line":20,"column":20},"end":{"line":23,"column":7}}})) != null ? stack1 : "");
 },"11":function(container,depth0,helpers,partials,data) {
-    return "every host";
+    var stack1, helper, lookupProperty = container.lookupProperty || function(parent, propertyName) {
+        if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
+          return parent[propertyName];
+        }
+        return undefined
+    };
+
+  return "Host "
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"host") || (depth0 != null ? lookupProperty(depth0,"host") : depth0)) != null ? helper : container.hooks.helperMissing),(typeof helper === "function" ? helper.call(depth0 != null ? depth0 : (container.nullContext || {}),{"name":"host","hash":{},"data":data,"loc":{"start":{"line":20,"column":37},"end":{"line":20,"column":45}}}) : helper))) != null ? stack1 : "")
+    + "\n    ProxyJump none\n\n";
 },"12":function(container,depth0,helpers,partials,data) {
+    return "5";
+},"13":function(container,depth0,helpers,partials,data,blockParams,depths) {
+    var stack1, lookupProperty = container.lookupProperty || function(parent, propertyName) {
+        if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
+          return parent[propertyName];
+        }
+        return undefined
+    };
+
+  return ((stack1 = lookupProperty(helpers,"if").call(depth0 != null ? depth0 : (container.nullContext || {}),(depth0 != null ? lookupProperty(depth0,"domains") : depth0),{"name":"if","hash":{},"fn":container.program(5, data, 0, blockParams, depths),"inverse":container.program(3, data, 0, blockParams, depths),"data":data,"loc":{"start":{"line":23,"column":53},"end":{"line":23,"column":85}}})) != null ? stack1 : "");
+},"14":function(container,depth0,helpers,partials,data) {
+    return "every host except the bastion";
+},"15":function(container,depth0,helpers,partials,data) {
+    return "every host";
+},"16":function(container,depth0,helpers,partials,data) {
     var stack1, helper, lookupProperty = container.lookupProperty || function(parent, propertyName) {
         if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
           return parent[propertyName];
@@ -106,8 +145,8 @@ export const sshConfigTemplate = {"0":function(container,depth0,helpers,partials
     };
 
   return " !"
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"vmIp") || (depth0 != null ? lookupProperty(depth0,"vmIp") : depth0)) != null ? helper : container.hooks.helperMissing),(typeof helper === "function" ? helper.call(depth0 != null ? depth0 : (container.nullContext || {}),{"name":"vmIp","hash":{},"data":data,"loc":{"start":{"line":19,"column":20},"end":{"line":19,"column":28}}}) : helper))) != null ? stack1 : "");
-},"13":function(container,depth0,helpers,partials,data) {
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"vmIp") || (depth0 != null ? lookupProperty(depth0,"vmIp") : depth0)) != null ? helper : container.hooks.helperMissing),(typeof helper === "function" ? helper.call(depth0 != null ? depth0 : (container.nullContext || {}),{"name":"vmIp","hash":{},"data":data,"loc":{"start":{"line":24,"column":20},"end":{"line":24,"column":28}}}) : helper))) != null ? stack1 : "");
+},"17":function(container,depth0,helpers,partials,data) {
     var stack1, helper, alias1=depth0 != null ? depth0 : (container.nullContext || {}), alias2=container.hooks.helperMissing, alias3="function", lookupProperty = container.lookupProperty || function(parent, propertyName) {
         if (Object.prototype.hasOwnProperty.call(parent, propertyName)) {
           return parent[propertyName];
@@ -116,9 +155,9 @@ export const sshConfigTemplate = {"0":function(container,depth0,helpers,partials
     };
 
   return "    ProxyJump "
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"vmUser") || (depth0 != null ? lookupProperty(depth0,"vmUser") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"vmUser","hash":{},"data":data,"loc":{"start":{"line":20,"column":26},"end":{"line":20,"column":36}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"vmUser") || (depth0 != null ? lookupProperty(depth0,"vmUser") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"vmUser","hash":{},"data":data,"loc":{"start":{"line":25,"column":26},"end":{"line":25,"column":36}}}) : helper))) != null ? stack1 : "")
     + "@"
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"vmIp") || (depth0 != null ? lookupProperty(depth0,"vmIp") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"vmIp","hash":{},"data":data,"loc":{"start":{"line":20,"column":37},"end":{"line":20,"column":45}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"vmIp") || (depth0 != null ? lookupProperty(depth0,"vmIp") : depth0)) != null ? helper : alias2),(typeof helper === alias3 ? helper.call(alias1,{"name":"vmIp","hash":{},"data":data,"loc":{"start":{"line":25,"column":37},"end":{"line":25,"column":45}}}) : helper))) != null ? stack1 : "")
     + "\n";
 },"compiler":[8,">= 4.3.0"],"main":function(container,depth0,helpers,partials,data,blockParams,depths) {
     var stack1, helper, alias1=depth0 != null ? depth0 : (container.nullContext || {}), lookupProperty = container.lookupProperty || function(parent, propertyName) {
@@ -129,20 +168,21 @@ export const sshConfigTemplate = {"0":function(container,depth0,helpers,partials
     };
 
   return ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(0, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":1,"column":0},"end":{"line":5,"column":7}}})) != null ? stack1 : "")
-    + ((stack1 = lookupProperty(helpers,"each").call(alias1,(depth0 != null ? lookupProperty(depth0,"domains") : depth0),{"name":"each","hash":{},"fn":container.program(1, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":5,"column":7},"end":{"line":8,"column":9}}})) != null ? stack1 : "")
+    + ((stack1 = lookupProperty(helpers,"each").call(alias1,(depth0 != null ? lookupProperty(depth0,"domains") : depth0),{"name":"each","hash":{},"fn":container.program(1, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":5,"column":7},"end":{"line":9,"column":9}}})) != null ? stack1 : "")
     + "# "
-    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(5, data, 0, blockParams, depths),"inverse":container.program(6, data, 0, blockParams, depths),"data":data,"loc":{"start":{"line":8,"column":11},"end":{"line":8,"column":71}}})) != null ? stack1 : "")
+    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(5, data, 0, blockParams, depths),"inverse":container.program(6, data, 0, blockParams, depths),"data":data,"loc":{"start":{"line":9,"column":11},"end":{"line":9,"column":71}}})) != null ? stack1 : "")
     + ". Short aliases\n"
-    + ((stack1 = lookupProperty(helpers,"each").call(alias1,(depth0 != null ? lookupProperty(depth0,"servers") : depth0),{"name":"each","hash":{},"fn":container.program(7, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":9,"column":0},"end":{"line":18,"column":9}}})) != null ? stack1 : "")
+    + ((stack1 = lookupProperty(helpers,"each").call(alias1,(depth0 != null ? lookupProperty(depth0,"servers") : depth0),{"name":"each","hash":{},"fn":container.program(7, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":10,"column":0},"end":{"line":19,"column":9}}})) != null ? stack1 : "")
+    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(8, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":19,"column":9},"end":{"line":23,"column":30}}})) != null ? stack1 : "")
     + "# "
-    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(8, data, 0, blockParams, depths),"inverse":container.program(9, data, 0, blockParams, depths),"data":data,"loc":{"start":{"line":18,"column":11},"end":{"line":18,"column":71}}})) != null ? stack1 : "")
+    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(12, data, 0, blockParams, depths),"inverse":container.program(13, data, 0, blockParams, depths),"data":data,"loc":{"start":{"line":23,"column":32},"end":{"line":23,"column":92}}})) != null ? stack1 : "")
     + ". Global defaults — fallback for "
-    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(10, data, 0, blockParams, depths),"inverse":container.program(11, data, 0, blockParams, depths),"data":data,"loc":{"start":{"line":18,"column":104},"end":{"line":18,"column":170}}})) != null ? stack1 : "")
+    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(14, data, 0, blockParams, depths),"inverse":container.program(15, data, 0, blockParams, depths),"data":data,"loc":{"start":{"line":23,"column":125},"end":{"line":23,"column":191}}})) != null ? stack1 : "")
     + "\nHost *"
-    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(12, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":19,"column":6},"end":{"line":19,"column":35}}})) != null ? stack1 : "")
+    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(16, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":24,"column":6},"end":{"line":24,"column":35}}})) != null ? stack1 : "")
     + "\n"
-    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(13, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":20,"column":0},"end":{"line":21,"column":7}}})) != null ? stack1 : "")
+    + ((stack1 = lookupProperty(helpers,"if").call(alias1,(depth0 != null ? lookupProperty(depth0,"vmIp") : depth0),{"name":"if","hash":{},"fn":container.program(17, data, 0, blockParams, depths),"inverse":container.noop,"data":data,"loc":{"start":{"line":25,"column":0},"end":{"line":26,"column":7}}})) != null ? stack1 : "")
     + "    IdentityFile ~/.ssh/"
-    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"sshKey") || (depth0 != null ? lookupProperty(depth0,"sshKey") : depth0)) != null ? helper : container.hooks.helperMissing),(typeof helper === "function" ? helper.call(alias1,{"name":"sshKey","hash":{},"data":data,"loc":{"start":{"line":21,"column":31},"end":{"line":21,"column":41}}}) : helper))) != null ? stack1 : "")
+    + ((stack1 = ((helper = (helper = lookupProperty(helpers,"sshKey") || (depth0 != null ? lookupProperty(depth0,"sshKey") : depth0)) != null ? helper : container.hooks.helperMissing),(typeof helper === "function" ? helper.call(alias1,{"name":"sshKey","hash":{},"data":data,"loc":{"start":{"line":26,"column":31},"end":{"line":26,"column":41}}}) : helper))) != null ? stack1 : "")
     + "\n\n    # Optional — prevent silently-dropped idle connections\n    ServerAliveInterval 30\n    ServerAliveCountMax 3";
 },"useData":true,"useDepths":true};

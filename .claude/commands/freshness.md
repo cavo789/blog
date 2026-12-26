@@ -60,7 +60,7 @@ to get the full list of published articles with their `date` and `mainTag`.
 | 1 | `vba`, `excel`, `msaccess`, `oracle`, `database` |
 | 3 | *(any unlisted tag)* |
 
-**Priority formula** for each article not in the reviewed set (or reviewed more than 52 weeks ago):
+**Priority formula** for each article not in the reviewed set (or reviewed more than 26 weeks ago):
 
 ```text
 days_unreviewed = today − max(review-date, publish-date)

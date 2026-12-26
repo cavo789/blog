@@ -10,6 +10,9 @@ date: 2026-12-21
 tried_it: false
 ai_assisted: true
 blueskyRecordKey:
+updates:
+  - date: 2026-12-26
+    note: "Corrected how often the Algolia DocSearch crawler runs: once a week by default."
 ---
 
 ![Dropping Algolia Search for Pagefind on My Docusaurus Blog](/img/v2/adios_algolia.webp)
@@ -53,7 +56,7 @@ For Docusaurus, the `docusaurus-plugin-pagefind` package wraps everything nicely
 
 ## Why Algolia DocSearch Fails on Technical Blogs
 
-Algolia DocSearch works by sending a cloud crawler to your **deployed** production site. That crawler runs on a schedule — typically once every few days — and targets specific HTML selectors: headings, paragraphs, and list items. Code blocks (`<pre>`, `<code>`) are intentionally excluded from the default configuration because Algolia's general-purpose search model treats code as noise, not signal.
+Algolia DocSearch works by sending a cloud crawler to your **deployed** production site. That crawler runs on a schedule — once a week by default — and targets specific HTML selectors: headings, paragraphs, and list items. Code blocks (`<pre>`, `<code>`) are intentionally excluded from the default configuration because Algolia's general-purpose search model treats code as noise, not signal.
 
 On top of that:
 

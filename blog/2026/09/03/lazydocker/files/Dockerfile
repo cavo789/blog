@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7-labs
 
-FROM alpine:3.20
+FROM alpine:3.25
 
 # Check https://github.com/jesseduffield/lazydocker/releases for the current
 # tag before building; this ARG makes bumping it a one-line change.

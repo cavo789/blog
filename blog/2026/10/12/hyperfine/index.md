@@ -66,7 +66,7 @@ cargo install hyperfine
 sudo apt install hyperfine
 </Terminal>
 
-<AlertBox type="info" title="apt ships hyperfine 1.x">
+<AlertBox variant="info" title="apt ships hyperfine 1.x">
 Ubuntu 24.04 packages version 1.18 and Debian 13 version 1.19. Version 2.0 changed the output format and how commands are executed (see [No shell by default](#no-shell-by-default)), so the examples in this article will not look exactly the same. To get 2.0 on Debian or Ubuntu, install the `.deb` attached to the [GitHub release](https://github.com/sharkdp/hyperfine/releases/tag/v2.0.0):
 </AlertBox>
 
@@ -248,7 +248,7 @@ The key numbers:
 - **Memory**: the peak memory the command used. Handy when the faster tool is also the greedier one.
 - **The comparison column**: every benchmark after the first is compared to the first one, as a percentage and as "N.Nx faster" or "slower". This is the number you came for — so put your reference command first.
 
-<AlertBox type="tip" title="Trust the mean, not the minimum">
+<AlertBox variant="tip" title="Trust the mean, not the minimum">
 Some benchmarking tools report only the minimum time (the argument being that the minimum is the "true" speed and everything slower is noise). `hyperfine` compares means because in practice, commands run in real conditions — not in ideal isolation. The mean is what your users experience.
 </AlertBox>
 

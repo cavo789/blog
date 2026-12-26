@@ -10,6 +10,9 @@ description: "Generate your SSH config in seconds — then understand how it wor
 series: SSH - From your first key to remote development
 language: en
 ai_assisted: true
+updates:
+  - date: 2026-12-26
+    note: "Fixed the section numbers: the global defaults are section 5. The generator now also writes section 4, the hosts that bypass the bastion."
 ---
 
 import { sshConfigTemplate } from './files/ssh_config_template_compiled.js';
@@ -150,19 +153,19 @@ Hosts that must bypass the bastion need an explicit `ProxyJump none` stanza **be
 
 </AlertBox>
 
-Three options if that matters:
+Four options if that matters:
 
 - **Replace `Host *` with an explicit domain list:** `Host *.project-a.internal *.cloud.corp.example *.office.corp.example`. Connections to anything outside that list skip the bastion entirely.
 - **Keep `Host *`** if this machine uses SSH exclusively for servers inside your corporate network. In a dedicated work machine, the wildcard is fine.
-- **Override specific hosts above section 4.** Because the global defaults are last, any stanza placed before them wins. Add an exemption anywhere above section 4 — position within sections 1–3 does not matter:
+- **Override specific hosts above section 5.** Because the global defaults are last, any stanza placed before them wins. Section 4 is the natural home for an exemption, but its position within sections 1–4 does not matter:
 
 ```text
-# Anywhere above section 4 — fits naturally in section 3 alongside the other aliases
+# Section 4 — explicit exceptions (anywhere above section 5 works)
 Host github.com gitlab.com
     ProxyJump none
     IdentityFile ~/.ssh/id_ed25519_personal
 
-# Section 4 — global defaults (last, unchanged)
+# Section 5 — global defaults (last, unchanged)
 Host * !windows-vm-ip
     ProxyJump ...
 ```
@@ -192,7 +195,7 @@ Fill in your values once and copy the result directly into `~/.ssh/config`. For 
   title="~/.ssh/config generator"
   storageKey="ssh-config"
   globalFields={[
-    { name: "vmUser",      label: "Bastion/VM username",               default: "vm-user",        section: "Sections 1 & 4 — Bastion + global defaults" },
+    { name: "vmUser",      label: "Bastion/VM username",               default: "vm-user",        section: "Sections 1 & 5 — Bastion + global defaults" },
     { name: "vmIp",        label: "Bastion/VM hostname or IP",         default: "windows-vm-ip" },
     { name: "sshKey",      label: "SSH private key filename",          default: "id_ed25519" },
     { name: "projectName", label: "Project name",                      default: "project",         section: "Section 3 — Servers", lowercase: true },
@@ -202,7 +205,7 @@ Fill in your values once and copy the result directly into `~/.ssh/config`. For 
     {
       type: "list",
       name: "domains",
-      label: "Section 3 — Domain defaults (optional)",
+      label: "Section 2 — Domain defaults (optional)",
       collapsible: true,
       defaultCollapsed: true,
       optional: true,
@@ -217,7 +220,7 @@ Fill in your values once and copy the result directly into `~/.ssh/config`. For 
     {
       type: "list",
       name: "servers",
-      label: "Section 4 — Servers",
+      label: "Section 3 — Servers",
       collapsible: true,
       keyField: "environment",
       defaultRows: [
@@ -241,6 +244,20 @@ Fill in your values once and copy the result directly into `~/.ssh/config`. For 
         { type: "string", name: "appDir",      label: "App directory", default: "/opt/app" },
       ],
     },
+    {
+      type: "list",
+      name: "exceptions",
+      label: "Section 4 — Exceptions that bypass the bastion (optional)",
+      collapsible: true,
+      defaultCollapsed: true,
+      optional: true,
+      defaultRows: [
+        { host: "github.com" },
+      ],
+      fields: [
+        { type: "string", name: "host", label: "Host or pattern", default: "gitlab.com" },
+      ],
+    },
   ]}
 />
 
@@ -250,7 +267,7 @@ Before testing a full alias, verify the bastion itself is reachable and accepts 
 
 <Terminal source="./files/terminal_test_bastion.txt" title="laptop: ~" />
 
-`echo bastion-ok` is a non-interactive command — it exits immediately after printing, leaving no open session. If the output appears, section 1 and section 4 are wired correctly. If it hangs or fails, the problem is between your machine and the bastion, independently of any server alias.
+`echo bastion-ok` is a non-interactive command — it exits immediately after printing, leaving no open session. If the output appears, the bastion stanza (section 1) is wired correctly. If it hangs or fails, the problem is between your machine and the bastion, independently of any server alias.
 
 </AlertBox>
 
@@ -278,7 +295,7 @@ The `_app` variant's `RemoteCommand` chains two things: `cd` to the application 
 
 <Terminal source="./files/terminal_remotecommand.txt" title="laptop: ~" />
 
-All four aliases get the global `ProxyJump` from section 4 automatically.
+All four aliases get the `ProxyJump` from the global defaults automatically.
 
 <AlertBox variant="important" title="sudo must be passwordless — or use su instead">
 

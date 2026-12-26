@@ -11,6 +11,9 @@ language: en
 ai_assisted: true
 series: "Ollama daily use"
 blueskyRecordKey: 3ms5sdpk6kk2a
+updates:
+  - date: 2026-12-26
+    note: "Fixed the Docker install command: the Ubuntu package is docker.io, not docker."
 ---
 
 ![ai-test: Generate Missing Unit Tests From Your Terminal With a Local LLM](/img/v2/ai_test.webp)
@@ -84,7 +87,7 @@ You also need Ollama running somewhere reachable — I've covered <Link to="/blo
 
 <Prerequisite
   name="docker"
-  install="sudo apt install docker"
+  install="sudo apt install docker.io"
   check="docker --version"
   checkOutput="Docker version 29.6.2, build dfc4efb"
   typewriter

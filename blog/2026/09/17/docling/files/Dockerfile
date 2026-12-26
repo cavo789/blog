@@ -11,8 +11,9 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PIP_DISABLE_PIP_VERSION_CHECK=1 \
     DOCLING_ARTIFACTS_PATH=/opt/docling-models
 
-# Latest release at the time of writing; bump it deliberately, not by accident
-ARG DOCLING_VERSION=2.127.0
+# Bump it deliberately, not by accident: a newer release may expect other models
+# than the ones baked in below
+ARG DOCLING_VERSION=2.132.0
 
 # libgl1 and libglib2.0-0t64: OpenCV, pulled in by the OCR stage, needs them at
 # import time and the slim image ships neither. gcc and libc6-dev: the VLM
@@ -35,9 +36,11 @@ RUN groupadd -g 1000 developer && \
 # them in the image layer, so no --no-cache-dir here. The torch wheel pulled in
 # here ships its own CUDA and cuDNN libraries, hence no nvidia/cuda base image:
 # the only thing the container needs from the host is the driver, and --gpus
-# injects that at run time
+# injects that at run time. rapidocr, the OCR engine, is capped below 3.10:
+# that release dropped a name this Docling version imports, and the model
+# download below would fail
 RUN --mount=type=cache,target=/root/.cache/pip \
-    pip install "docling==${DOCLING_VERSION}"
+    pip install "docling==${DOCLING_VERSION}" "rapidocr>=3.9.1,<3.10"
 
 # Bake the models in now, while we are still root and the filesystem is still
 # writable. At run time the container is unprivileged and read-only, so nothing

@@ -20,14 +20,14 @@
         "hooks": [
           {
             "type": "command",
-            "command": "f=$(jq -r '.tool_input.file_path'); if [[ \"$f\" == *.py ]]; then ruff check \"$f\"; fi"
+            "command": "f=$(jq -r '.tool_input.file_path'); if [[ \"$f\" == *.py ]]; then ruff check \"$f\" >&2 || exit 2; fi"
           }
         ]
       }
     ],
     "Stop": [
       {
-        "hooks": [{ "type": "command", "command": "pytest -q" }]
+        "hooks": [{ "type": "command", "command": "pytest -q >&2 || exit 2" }]
       }
     ]
   }

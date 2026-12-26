@@ -9,6 +9,9 @@ tags: [ai, docker, ollama, self-hosted]
 date: 2026-10-26
 ai_assisted: true
 tried_it: false
+updates:
+  - date: 2026-12-26
+    note: "Updated the menu paths for Open WebUI 0.14, where the admin settings moved into Settings, and corrected the default embedding model."
 ---
 
 ![Open WebUI — Beyond the Chat: Models, RAG, Tools and API Keys](/img/v2/exploring_webgui.webp)
@@ -66,14 +69,14 @@ docker compose up -d
 The `open-webui` volume persists all your data — conversations, uploaded documents, custom models, functions — across container restarts and updates. Don't skip it.
 
 <AlertBox variant="info" title="Version note">
-Open WebUI evolves rapidly. Menu paths in this article were checked against the official documentation in October 2026. A recurring change across releases: anything that affects **every** user (web search, document settings, Functions, API keys) lives in the **Admin Panel**, while personal building blocks (Models, Knowledge, Tools) live in **Workspace**.
+Open WebUI evolves rapidly. Menu paths in this article follow the official documentation as of December 2026 (version 0.14). Anything that affects **every** user (web search, document settings, Functions, API keys) is in the admin section of **Settings**, visible to administrators only; earlier versions had a separate **Admin Panel** for it. Personal building blocks (Models, Knowledge, Tools) live in **Workspace**.
 </AlertBox>
 
 ## Model presets — same Ollama model, different persona
 
 Ollama has one `qwen3-coder:30b` model. But you might want to talk to it as a strict code reviewer one moment and a brainstorming partner the next — with different system prompts and temperature settings for each.
 
-### Workspace → Models → + New Model
+### Workspace → Models → + (Create) {#workspace--models---new-model}
 
 Give it a name ("Code Reviewer"), select the base model from Ollama, and configure:
 
@@ -89,7 +92,7 @@ Open WebUI displays model names in the selector list. Using an emoji prefix (`�
 
 ## Knowledge — RAG on your local documents
 
-### Workspace → Knowledge → + New Knowledge
+### Workspace → Knowledge → Create {#workspace--knowledge---new-knowledge}
 
 A Knowledge collection is a group of documents that Open WebUI indexes and uses to ground answers. Unlike raw chat, answers from a RAG query cite the specific passages they drew from. If document Q&A is all you need, <Link to="/blog/anythingllm-chat-with-your-docs">AnythingLLM</Link> is a dedicated alternative that talks to the same Ollama instance.
 
@@ -105,7 +108,7 @@ A Knowledge collection is a group of documents that Open WebUI indexes and uses 
 1. Create a Knowledge collection, e.g., "Project Documentation"
 2. Upload your documents (drag and drop in the collection view)
 3. Wait for indexing — a progress indicator shows each file being processed
-4. In a chat, click the `+` button → **Knowledge** → select your collection
+4. In a chat, click the `+` button → **Attachments** → **Attach Knowledge** → select your collection
 5. Ask questions: *"What does the API authentication section say about token expiry?"*
 
 Open WebUI retrieves the most relevant passages and includes them in the model's context. The model answers based on your documents, not its training data — and cites which document and section it used.
@@ -118,23 +121,23 @@ Open WebUI retrieves the most relevant passages and includes them in the model's
 - Your own blog articles (query your own writing)
 
 <AlertBox variant="info" title="Embedding models">
-RAG requires an embedding model to index documents. Open WebUI defaults to using Ollama for embeddings if available, or a built-in sentence transformer. You can change the embedding model in **Admin Panel → Settings → Documents → Embedding Model**. A dedicated embedding model (like `nomic-embed-text`) improves retrieval quality and uses less VRAM than routing through your main LLM.
+RAG requires an embedding model to index documents. Open WebUI uses a small built-in one by default (`all-MiniLM-L6-v2`, through SentenceTransformers). You can switch to an Ollama model in **Settings → Documents → Embedding** (admin section). A dedicated embedding model (like `nomic-embed-text`) improves retrieval quality and uses less VRAM than routing through your main LLM.
 </AlertBox>
 
 ## Web search integration
 
-### Admin Panel → Settings → Web Search
+### Settings → Web Search (admin section) {#admin-panel--settings--web-search}
 
 Enable it and select a search engine. Options include SearXNG (self-hosted — pairs naturally with a local Open WebUI setup), DuckDuckGo, Google, Brave, and others. For SearXNG, you point it at your own instance URL and no API key is needed.
 
-With web search active, you can toggle it per-message using the search icon in the chat toolbar, or enable it by default for a model preset. When enabled, Open WebUI queries the search engine, fetches the top results, and includes the content in the model's context — giving it current information beyond its training cutoff.
+With web search active, you can switch it on for a chat from the `+` menu of the message box, or enable it by default for a model preset. When enabled, Open WebUI queries the search engine, fetches the top results, and includes the content in the model's context — giving it current information beyond its training cutoff.
 
 ## Tools and Functions — extend Open WebUI with Python {#tools-and-functions}
 
 Open WebUI has two Python plugin systems, managed in two different places:
 
 - **Tools** (**Workspace → Tools**): functions the model can decide to call during a chat, like MCP tools. Any user granted the permission can add them.
-- **Functions** (**Admin Panel → Functions**): admin-only extensions of the platform itself, for every user. Their type is inferred from the class name:
+- **Functions** (**Settings → Functions**, admin section): admin-only extensions of the platform itself, for every user. Their type is inferred from the class name:
   - **Pipes** appear as a selectable model and replace the model call entirely (call an external API, chain models, etc.)
   - **Filters** modify messages in or out — pre-process your prompt, post-process the response
   - **Actions** add a button under a message
@@ -143,7 +146,7 @@ The simplest plugin is a Tool. Here's one that wraps a summarization prompt — 
 
 <Snippet source="./files/summarize-function.py" language="python" />
 
-Install it: **Workspace → Tools → + New Tool → paste → Save**.
+Install it: **Workspace → Tools → + → Create → paste → Save**.
 
 Then enable it for a chat with the `+` button (or attach it permanently to a model preset). Paste text, ask for a summary, and the model calls `summarize`, which frames the request according to the configured word count and language.
 
@@ -163,7 +166,7 @@ The `curl` call at the top of this article sends `Authorization: Bearer $TOKEN`.
 
 ### 1. Turn the feature on (admin)
 
-**Admin Panel → Settings → General → Authentication**, toggle **Enable API Key** on, then **Save**.
+**Settings → Authentication** (admin section), toggle **API Keys** on, then **Save**.
 
 This is the master switch: while it's off, nobody — not even an admin — can generate a key. In the same section, **API Key Endpoint Restrictions** lets you limit which routes a key may call (for example only `/api/models,/api/chat/completions`).
 
@@ -171,12 +174,12 @@ This is the master switch: while it's off, nobody — not even an admin — can 
 
 Non-admin users also need the **API Keys** feature permission:
 
-- **For everybody**: **Admin Panel → Users → Groups → Default Permissions → Features Permissions**, toggle **API Keys** on, then **Save**.
-- **For a few people only** (recommended): **Admin Panel → Users → Groups**, create or select a group, add the users, then **Permissions → Features Permissions → API Keys**.
+- **For everybody**: **Settings → Groups → Everyone → Features Permissions**, toggle **API Keys** on, then **Save**.
+- **For a few people only** (recommended): **Settings → Groups**, create or select a group, add the users, then **Permissions → Features Permissions → API Keys**.
 
 ### 3. Create the key (user)
 
-Click your profile icon (bottom-left) → **Settings → Account**. The **API keys** line is only a heading: the controls sit on the line just below it, **Secrets**. Click **Show** on that line, then **Create new secret key**. Once the key exists, **Copy API Key** puts it on your clipboard; it starts with `sk-`.
+Click your profile icon (bottom-left) → **Settings → Profile**. In the **API keys** section, click **Show** next to **Secrets**, then **Create new secret key**. Once the key exists, the copy button next to the field puts it on your clipboard; it starts with `sk-`.
 
 <Terminal>
 $ export TOKEN="sk-..."

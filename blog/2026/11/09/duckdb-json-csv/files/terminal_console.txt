@@ -1,6 +1,6 @@
 $ duckdb
 Read-only: your files cannot be modified. Start with "duckdb --write" to save files.
-DuckDB v2.0.0 (Cyanoptera)
+DuckDB v2.0.1 (Cyanoptera)
 Enter ".help" for usage hints.
 memory D SELECT * FROM 'orders.csv';
 ┌──────────┬─────────┬────────┐

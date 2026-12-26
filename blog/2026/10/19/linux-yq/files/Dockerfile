@@ -14,7 +14,7 @@ RUN apt-get update && \
 # building the same way; bump it during a /freshness pass.
 ARG TARGETARCH=amd64
 RUN curl -fsSL -o /usr/local/bin/yq \
-    "https://github.com/mikefarah/yq/releases/download/v4.54.1/yq_linux_${TARGETARCH}" && \
+    "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_${TARGETARCH}" && \
     chmod +x /usr/local/bin/yq
 
 # The exact compose.yaml used throughout this article

@@ -12,6 +12,8 @@ ai_assisted: true
 updates:
   - date: 2026-11-08
     note: "docling-convert is now a shell function for zsh and bash (~/.zsh/fns or ~/.bash/fns); the Dockerfile and the conversion script live in ~/tools/docling."
+  - date: 2026-12-26
+    note: "The image no longer built because of a newer rapidocr, now capped below 3.10. Docling moves from 2.127.0 to 2.132.0, which fixes several published vulnerabilities."
 ---
 ![Docling - Convert PDF, Word, PowerPoint, Excel and HTML to Markdown, GPU-Accelerated](/img/v2/docling.webp)
 
@@ -57,7 +59,7 @@ Two files get a permanent home, `~/tools/docling`, so the image can be rebuilt a
 <Snippet filename="docling-convert.sh" source="./files/docling-convert.sh" defaultOpen={false} />
 </ProjectSetup>
 
-`ARG DOCLING_VERSION` pins the exact release rather than letting `pip` grab whatever is newest at build time — Docling ships a new version every few days, and an unpinned build is a different image every time you rebuild it. Bump that `ARG` when you actually want the newer one.
+`ARG DOCLING_VERSION` pins the exact release rather than letting `pip` grab whatever is newest at build time — Docling ships a new version every few days, and an unpinned build is a different image every time you rebuild it. Bump that `ARG` when you actually want the newer one, and convert a PDF right after: a release can switch to another vision model. Version 2.159.2, for instance, looks for `ibm-granite/granite-docling-v2-500m`, so the `download-hf-repo` line of the Dockerfile has to change with it.
 
 <AlertBox variant="note" title="One package name, a whole shopping list behind it">
 Since spring 2026, `docling` on PyPI is a thin metapackage: installing it pulls `docling-slim[standard]`, and *that* is what brings in the PDF, DOCX, PPTX, XLSX and HTML backends, PyTorch and the layout models. So a plain `pip install docling` still covers the five formats this article is about, with no extras to remember — but it is also why the image is heavy. If you only ever convert, say, `.docx`, `pip install "docling-slim[cli,format-docx,models-local]"` gives you a much smaller image; the full extras list is in [the project's PyPI page](https://pypi.org/project/docling-slim/).
@@ -71,7 +73,7 @@ No `compose.yaml` here: conversions go through a shell function that mounts whic
 $ docker build -t docling ~/tools/docling
 </Terminal>
 
-Expect this one to take noticeably longer than Markitdown's: PyTorch, its bundled CUDA libraries and the four baked-in models add up to an 8.3 GB image here. Those models are the part worth paying attention to — they are downloaded once, at build time, and they live *in* the image, so a `--rm` container starts with everything it needs and fetches nothing.
+Expect this one to take noticeably longer than Markitdown's: PyTorch, its bundled CUDA libraries and the four baked-in models add up to an 8.7 GB image here. Those models are the part worth paying attention to — they are downloaded once, at build time, and they live *in* the image, so a `--rm` container starts with everything it needs and fetches nothing.
 
 Optionally, if you want to test it to make sure the image is correct, just run `docker run --rm docling --help` — [the documentation](https://docling-project.github.io/docling/) covers every flag it lists.
 

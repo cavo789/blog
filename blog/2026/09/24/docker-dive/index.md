@@ -10,6 +10,9 @@ tags:
   - linux
   - code-quality
 date: 2026-09-24
+updates:
+  - date: 2026-12-26
+    note: "Fixed the dive download link, the CI commands (dive never saw the CI variable and ignored the rules file) and the Go example, which did not compile."
 ---
 
 <!-- cspell:ignore wagoodman pyc scikit -->
@@ -53,7 +56,7 @@ The `-v /var/run/docker.sock:/var/run/docker.sock` mount is required: it's how t
 If you do prefer a local binary, `dive` is available on Linux, macOS, and Windows:
 
 <Terminal title="user@machine: ~" wrap={true}>
-$ wget -q https://github.com/wagoodman/dive/releases/latest/download/dive_linux_amd64.tar.gz -O - | tar xz dive && sudo mv dive /usr/local/bin/
+$ wget -q https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_linux_amd64.tar.gz -O - | tar xz dive && sudo mv dive /usr/local/bin/
 </Terminal>
 
 Either way, the usage is identical: `dive <image-name>`.
@@ -256,7 +259,7 @@ myserver     scratch   1a2b3c4d5e6f    6.88MB
 100.00% efficiency. 0 bytes wasted. There is literally nowhere left to improve.
 
 <AlertBox variant="note" title="FROM scratch isn't always practical">
-A scratch image has no shell at all — `docker exec mycontainer sh` will fail. No shell means no shell scripts in your entrypoint, no `ping`, no `curl` for health checks from inside the container. For debugging, consider `gcr.io/distroless/static` instead: it's nearly as small as scratch but includes a handful of POSIX tools and is maintained by Google for security patches.
+A scratch image has no shell at all — `docker exec mycontainer sh` will fail. No shell means no shell scripts in your entrypoint, no `ping`, no `curl` for health checks from inside the container. For debugging, consider `gcr.io/distroless/static` instead: it's nearly as small as scratch, adds CA certificates and timezone data, and is maintained by Google for security patches. It has no shell either, but its `:debug` tag ships one (busybox).
 </AlertBox>
 
 ## Dive as a CI Quality Gate
@@ -274,11 +277,10 @@ Create a `.dive-ci.yaml` at the root of your project:
 Then add a step in your CI pipeline:
 
 <Terminal title="CI pipeline step" wrap={true}>
-$ DIVE_CONFIG=.dive-ci.yaml CI=true docker run --rm \
+$ docker run --rm -e CI=true \
     -v /var/run/docker.sock:/var/run/docker.sock \
-    -v $(pwd)/.dive-ci.yaml:/.dive-ci.yaml \
-    -e DIVE_CONFIG=/.dive-ci.yaml \
-    wagoodman/dive:latest myapp:latest
+    -v "$(pwd)/.dive-ci.yaml:/.dive-ci.yaml" \
+    wagoodman/dive:latest --ci-config /.dive-ci.yaml myapp:latest
 </Terminal>
 
 If the image efficiency drops below 95% or wasted bytes exceed 20 MB, the step fails and the deploy never happens. So cool no?

@@ -250,3 +250,43 @@ left off. Do not edit manually — maintained by the `/freshness` skill.
 | 2026-07-30 | git-worktree | git | OK | Built-in git command since v2.5; no external URLs; all commands unchanged. 31 days (< 1yr) — no review_date. |
 | 2026-07-30 | docusaurus-eli5-snippet-tooltips | component | OK | console.anthropic.com 200; claude-haiku-4-5-20251001 still current (not deprecated); pricing $1/M input tokens still correct; claude-sonnet-4-6 still current. 10 days (< 1yr) — no review_date. |
 | 2026-07-30 | docusaurus-reactions | component | OK | No external third-party services; own PHP + React code; avonture.be live. 3 days (< 1yr) — no review_date. |
+| 2026-12-26 | ollama-test-generator | ai | MINOR | apt install docker has no candidate on Ubuntu 24.04 → docker.io. bat, bats, pest active. updates: entry added. |
+| 2026-12-26 | ollama-git-precommit | ai | OK | No external URLs; Ollama active (v0.40.26), no acquisition found. 138 days (< 1yr) — no review_date. |
+| 2026-12-26 | anythingllm-chat-with-your-docs | ai | OK | AnythingLLM active (v1.21.0), image name unchanged, SYS_ADMIN still documented. 131 days (< 1yr) — no review_date. |
+| 2026-12-26 | claude-code-workflow | ai | MINOR | Hooks example fixed: ruff/pytest exit 1 is non-blocking, exit 2 required (code.claude.com/docs/en/hooks). Layer counts (15 commands, 10 skills, 3 rules) are now 18/12/7, left as is. updates: entry added. |
+| 2026-12-26 | docusaurus-ollama-tags | ai | OK | ollama/ollama image and /api/generate still valid; llama3:8b and mistral are old models, not re-pulled. 117 days (< 1yr) — no review_date. |
+| 2026-12-26 | ollama-ai-docs | ai | OK | No external URLs; Docling active (v2.159.2), Ollama active. 96 days (< 1yr) — no review_date. |
+| 2026-12-26 | docusaurus-ask-my-blog | ai | STALE | Recommends task-tiny, contradicted by the 2026-09-23 bench and the embedded script; Google FAQ rich results gone since 2026-05-07 (developers.google.com/search/updates). TODO created. |
+| 2026-12-26 | lazydocker | docker | MINOR | alpine 3.20 (EOL 2026-04-01, endoflife.date/alpine-linux) → 3.25, build tested; lazydocker v0.25.2 still latest. updates: entry added. |
+| 2026-12-26 | docusaurus-llms-txt | docusaurus | OK | llmstxt.org and answer.ai live (200); still a proposal, article already says unproven. 124 days (< 1yr) — no review_date. |
+| 2026-12-26 | docusaurus-shake-easter-egg | docusaurus | OK | No external URLs; own component. 121 days (< 1yr) — no review_date. link-starved (0 Link; Markdown internal links only). |
+| 2026-12-26 | ollama-ai-diagram | ai | OK | mermaid.live links 200; Mermaid active (v13.0.0), diagrams not re-rendered with it. 72 days (< 1yr) — no review_date. |
+| 2026-12-26 | docker-dive | docker | STALE | Sizes and dive scores not reproducible (bad: 96.5% PASS measured vs 63% FAIL published). Failing commands fixed (404 link, CI flags, Go build), updates: entry added. dive last release v0.13.1 (2025-03), repo still active. TODO created. |
+| 2026-12-26 | ollama-ai-data | ai | OK | miller.readthedocs.io 200; Miller active (v6.25.0). 65 days (< 1yr) — no review_date. |
+| 2026-12-26 | open-webui-advanced | ai | MINOR | Menu paths updated for v0.14 (Admin Panel sections now in Settings) and default embedder corrected, from docs.openwebui.com — not checked in a live instance. updates: entry added. |
+| 2026-12-26 | atuin-bash-history | bash | MINOR | CTRL+R (not CTRL+F) cycles filters; --disable-ctrl-r replaces the wrong scroll_exits tip; bash-preexec bundled since 18.18 (docs.atuin.sh). Pinned 18.22.0 still downloads, latest is 18.29.0. updates: entry added. |
+| 2026-12-26 | ollama-ai-explain | ai | OK | No external URLs; Ollama active. 44 days (< 1yr) — no review_date. |
+| 2026-12-26 | hyperfine | linux | OK | v2.0.0 still latest on GitHub, Homebrew and crates.io. Two AlertBox fixed (type= → variant=). 75 days (< 1yr) — no review_date. |
+| 2026-12-26 | linux-yq | linux | MINOR | yq v4.54.1 → v4.55.1 in the demo Dockerfile, main article commands re-run. updates: entry added. |
+| 2026-12-26 | vscode-remote-ssh-proxyjump-devcontainer | devcontainer | MINOR | Links 200; no Remote-SSH/Dev Containers deprecation found. PowerShell tip now shows findstr. updates: entry added. |
+| 2026-12-26 | docusaurus-copy-as-markdown | component | OK | docusaurus.io postBuild docs 200; own component. 107 days (< 1yr) — no review_date. |
+| 2026-12-26 | n8n-latest-ci-check | self-hosted | STALE | Pins 2.46.6; n8n 3 stable since 2026-11-26 (latest 3.7.6). Workflow and CLI tested OK on both, editor labels not checked on 3.x. See .todos/freshness-n8n-latest-ci-check.md. |
+| 2026-12-26 | ssh-config-tips | ssh | MINOR | Section numbers fixed (global defaults = section 5); generator now writes the exceptions section. No web search run on OpenSSH. updates: entry added. |
+| 2026-12-26 | docusaurus-ask-my-blog-bubble | component | OK | Own component, article matches the code (delays, bus, layout). 82 days (< 1yr) — no review_date. |
+| 2026-12-26 | docusaurus-mobile-preview | docusaurus | OK | Port, HTTPS and entrypoint match the devcontainer. link-starved (Markdown links, no Link component). 40 days (< 1yr) — no review_date. |
+| 2026-12-26 | docusaurus-blog-map | component | OK | Own plugin and component, figures are a dated snapshot. 79 days (< 1yr) — no review_date. |
+| 2026-12-26 | docling | markdown | MINOR | Published Dockerfile no longer built (rapidocr 3.10): capped, docling 2.127.0 → 2.132.0 (CVEs). Rebuilt, 5 samples converted. 2.159.2 needs another VLM model. updates: entry added. |
+| 2026-12-26 | hurl | api | OK | 8.1.0 still latest; the 5 .hurl files re-run, 14 requests, all pass. 37 days (< 1yr) — no review_date. |
+| 2026-12-26 | docusaurus-typo-report-component | component | OK | Links 200, own component. 58 days (< 1yr) — no review_date. |
+| 2026-12-26 | wsl-docker-vhdx-cleanup | wsl | MINOR | sparseVhd ignored by WSL 2.6 to 3.0.1, experimental since 3.0.2 (microsoft/WSL PR 41726); task result name fixed. updates: entry added. |
+| 2026-12-26 | ollama-tag-suggester | ai | OK | Model and options match scripts/suggest-tags.mjs. 16 days (< 1yr) — no review_date. |
+| 2026-12-26 | devcontainer-container-name | devcontainer | OK | Links 200, no deprecation found. 51 days (< 1yr) — no review_date. |
+| 2026-12-26 | direnv | linux | OK | Image rebuilt, allow/load/unload demo replayed. 30 days (< 1yr) — no review_date. |
+| 2026-12-26 | act-github-actions-locally | github | OK | act 0.2.99 still latest; image rebuilt, both demo jobs fail as intended. 26 days (< 1yr) — no review_date. |
+| 2026-12-26 | python-ai-helper | python | OK | Image rebuilt, tests generated and passed on helper.py. 23 days (< 1yr) — no review_date. |
+| 2026-12-26 | portainer | docker | MINOR | Portainer 3 has no CE, which stays on 2.45 LTS (portainer.io/blog/portainer-3-0-is-coming); note and updates: entry added. |
+| 2026-12-26 | traefik | docker | OK | Route to Portainer over HTTPS replayed with traefik:v3.8. 9 days (< 1yr) — no review_date. |
+| 2026-12-26 | devcontainer-tips | devcontainer | OK | Links 200, no deprecation found. 19 days (< 1yr) — no review_date. |
+| 2026-12-26 | duckdb-json-csv | database | MINOR | DuckDB 2.0.0 to 2.0.1, queries replayed; duckdb-cli exists on PyPI. updates: entry added. |
+| 2026-12-26 | removing-algolia-for-pagefind | docusaurus | MINOR | DocSearch crawls once a week, not every few days. updates: entry added. |
+| 2026-12-26 | ollama-modelfiles | ollama | OK | Links 200, model tags exist. 2 days (< 1yr) — no review_date. |

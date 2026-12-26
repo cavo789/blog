@@ -11,6 +11,9 @@ date: 2026-08-28
 ai_assisted: true
 language: en
 blueskyRecordKey: 3mu4sz2et3c2u
+updates:
+  - date: 2026-12-26
+    note: "Fixed the hooks example: the ruff and pytest hooks now exit with code 2, the only exit code that sends their failure back to Claude."
 ---
 
 ![Claude Code - From Slash Commands to a Layered Workflow](/img/v2/vibe_coding_claude.webp)
@@ -171,11 +174,20 @@ Four ideas worth carrying over, whatever language a project is in:
 - **`PreToolUse`** here auto-approves `pytest` specifically, so a long, careful session doesn't
   stop for a confirmation prompt every single time the test suite runs.
 - **`PostToolUse`** reacts the instant a Python file is written or edited: it runs `ruff check` on
-  that one file, right then, instead of waiting for the reader — or a CI job — to notice later.
+  that one file, right then, instead of waiting for the reader — or a CI job — to notice later. The
+  edit has already happened, so nothing is blocked: exit code 2 hands the findings to Claude.
 - **`Stop`** fires once, when Claude considers a task finished and is about to end its turn — the
   last checkpoint, not a per-edit one. Here it runs the full test suite one more time; if `pytest`
-  fails, the hook's non-zero exit tells Claude the turn isn't actually over, and why. It's the only
-  hook that can override "I'm done."
+  fails, the hook exits with code 2, which tells Claude the turn isn't actually over, and why. It's
+  the only one of the four that can override "I'm done."
+
+<AlertBox variant="caution" title="Only exit code 2 blocks">
+`pytest` and `ruff` exit with code 1 when they find a problem, and Claude Code treats that as a
+failed hook, not as a refusal: it carries on. That's why both commands end with `>&2 || exit 2`,
+which turns any failure into a blocking one and sends the output to Claude. The
+[hooks reference](https://code.claude.com/docs/en/hooks#exit-code-2-behavior-per-event) lists what
+exit code 2 does for each event.
+</AlertBox>
 
 <AlertBox variant="note" title="A hook is a floor, not a substitute">
 A hook only fires on the tool-call shape it's matched against — it doesn't understand intent the

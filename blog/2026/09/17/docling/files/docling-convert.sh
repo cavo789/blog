@@ -78,7 +78,7 @@ fi
 # and errors. It is not a dead end: Docling ignores --quiet as soon as -v is
 # given, so "docling-convert file.pdf -v" still brings the whole log back.
 #
-# The awk filter handles what --quiet cannot. In 2.127.0, VlmConvertModel.__del__
+# The awk filter handles what --quiet cannot. In 2.132.0, VlmConvertModel.__del__
 # logs through a module global that Python has already torn down by the time it
 # runs, so every VLM conversion ends on an "Exception ignored in" traceback —
 # after the Markdown has been written, and with the exit code still 0. It is

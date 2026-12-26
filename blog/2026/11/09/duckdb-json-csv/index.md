@@ -9,6 +9,9 @@ date: 2026-11-09
 description: "Run real SQL — joins, window functions, GROUP BY — directly against JSON and CSV files, no import step, no server, no schema to define. Dockerized, with a duckdb shell function that works from any folder. The tool I reach for once awk or jq stop being enough."
 language: en
 ai_assisted: true
+updates:
+  - date: 2026-12-26
+    note: "DuckDB bumped from 2.0.0 to 2.0.1, and the text now mentions the duckdb-cli package available on PyPI."
 ---
 
 ![DuckDB - Query JSON and CSV Files With SQL, No Database Required](/img/v2/duckdb-json-csv.webp)
@@ -61,10 +64,10 @@ Click the button below to get a script that creates `/tmp/duckdb-json` with the 
 <Snippet filename="regions.json" source="./files/regions.json" defaultOpen={false} />
 </ProjectSetup>
 
-There's no apt or pip package for the DuckDB CLI itself (only for the Python bindings), so the Dockerfile downloads the official release binary.
+The Dockerfile downloads the official release binary. The CLI also exists on PyPI as [`duckdb-cli`](https://pypi.org/project/duckdb-cli/) (the `duckdb` package is the Python library), but a single pinned binary is all this image needs.
 
 <AlertBox variant="note" title="Version pinned on purpose">
-`DUCKDB_VERSION` is a build arg, pinned to `2.0.0` — the version current as of writing. Check the [releases page](https://github.com/duckdb/duckdb/releases) for a newer one and bump the arg; DuckDB ships new versions often enough that pinning explicitly, rather than tracking `latest`, keeps the build reproducible.
+`DUCKDB_VERSION` is a build arg, pinned to `2.0.1` — the version current as of writing. Check the [releases page](https://github.com/duckdb/duckdb/releases) for a newer one and bump the arg; DuckDB ships new versions often enough that pinning explicitly, rather than tracking `latest`, keeps the build reproducible.
 </AlertBox>
 
 ### Make `duckdb` Available Everywhere
@@ -179,7 +182,7 @@ The original `orders.csv` is untouched; `orders_fixed.csv` holds the EMEA amount
   steps={[
     { content: "**No import step** — `SELECT * FROM 'file.csv'` and `read_json_auto('file.json')` query files directly" },
     { content: "**Real SQL** — joins, window functions, `GROUP BY`, exactly like a full database, no server required" },
-    { content: "**No CLI package** — the Dockerfile downloads the official release binary, version-pinned" },
+    { content: "**One official binary** — the Dockerfile downloads the DuckDB release, version-pinned" },
     { content: "**One file in `~/.zsh/fns/` or `~/.bash/fns/`** — `duckdb` works from any folder, and explains how to rebuild when the image is gone" },
     { content: "**Interactive or one-shot** — bare `duckdb` for a REPL, `-c \"SQL\"` for a single query" },
     { content: "**Read-only by default** — `duckdb --write` to save files with `COPY ... TO` or `ATTACH`" },

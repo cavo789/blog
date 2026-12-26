@@ -8,6 +8,9 @@ mainTag: bash
 tags: [bash, linux, zsh]
 date: 2026-09-14
 ai_assisted: true
+updates:
+  - date: 2026-12-26
+    note: "Fixed the filter shortcut (CTRL+R, not CTRL+F) and the way to keep the CTRL+R of FZF; bash-preexec is now bundled with Atuin."
 ---
 ![Atuin — Supercharge Your Shell History](/img/v2/atuin.webp)
 
@@ -96,12 +99,12 @@ Don't type anything — press <kbd>CTRL</kbd>+<kbd>R</kbd> straight away:
   9  [exit 127] 30ms  55m   ~/projects/blog  yarnn start
  10  [exit 0]  45ms   58m   ~/projects/blog  yarn start
 ──────────────────────────────────────────────────────────────────────────
-  ↑/↓ navigate  Enter select  Ctrl+D delete  Esc quit
+  ↑/↓ navigate  Enter select  Ctrl+R filter  Esc quit
 </Terminal>
 
 Exit code, duration, timestamp, and working directory — all in one view. Entry 9 is the kind of thing you only see with Atuin: a typo (`yarnn`) that died with exit code 127, sitting right next to the corrected command that followed it three minutes later.
 
-Now start typing. Type `git` and the list narrows to the git commands; type `docker` and you'll reach commands run in a *different* project directory, and even on a different machine — the seed data spans two hostnames and three shell sessions, so the <kbd>CTRL</kbd>+<kbd>F</kbd> filter toggle actually has something to chew on.
+Now start typing. Type `git` and the list narrows to the git commands; type `docker` and you'll reach commands run in a *different* project directory, and even on a different machine — the seed data spans two hostnames and three shell sessions, so pressing <kbd>CTRL</kbd>+<kbd>R</kbd> again, which switches between filters (global, host, session, directory), actually has something to chew on.
 
 That history did not come from nowhere: `seed-history.sh` writes it straight into Atuin's SQLite database before the shell starts — its header comment explains why, if you are curious. Let's install the real thing first.
 
@@ -205,19 +208,18 @@ $ curl --proto '=https' --tlsv1.2 -LsSf https://setup.atuin.sh | sh
 
 ## Wiring Atuin Into Your Shell
 
-Whichever route you took above, the binary is on your machine but your shell still has no idea it exists — <kbd>CTRL</kbd>+<kbd>R</kbd> is unchanged for now. Hooking it up is two lines, and they are the two lines worth understanding anyway.
+Whichever route you took above, the binary is on your machine but your shell still has no idea it exists — <kbd>CTRL</kbd>+<kbd>R</kbd> is unchanged for now. Hooking it up takes one line.
 
 ### Bash
 
-Add these two lines at the **end** of your `~/.bashrc`:
+Add this line at the **end** of your `~/.bashrc`:
 
 ```bash title="~/.bashrc"
-source /path/to/bash-preexec.sh   # skip if you're on Bash 4.4+
 eval "$(atuin init bash)"
 ```
 
-<AlertBox variant="note" title="bash-preexec on modern Bash">
-`bash-preexec` is a small hook library that gives Bash the `precmd` / `preexec` mechanism ZSH has natively; Atuin uses it to catch a command before and after it runs, which is how it records the exit code and the duration. On Bash 4.4+ (most recent Linux distros), it is optional. Atuin falls back to a simpler hook. If you want full exit-code and duration tracking, keep `bash-preexec`. On Ubuntu 24.04 (Bash 5.2), it works fine without it too — but the Docker demo includes it for maximum compatibility.
+<AlertBox variant="note" title="bash-preexec is built in">
+`bash-preexec` is a small hook library that gives Bash the `precmd` / `preexec` mechanism ZSH has natively; Atuin uses it to catch a command before and after it runs, which is how it records the exit code and the duration. Atuin has bundled it since version 18.18 and loads it by itself, unless you already use `bash-preexec` or `ble.sh`. You have nothing to install.
 </AlertBox>
 
 Then reload your shell:
@@ -261,17 +263,17 @@ Your old commands are now in the database with their original timestamps (if any
 Atuin's configuration lives in `~/.config/atuin/config.toml`. The defaults are sensible, but a few options are worth knowing:
 
 ```toml title="~/.config/atuin/config.toml"
-# How many results to show in the TUI
+# How Atuin matches what you type
 search_mode = "fuzzy"      # or "prefix", "fulltext"
 
-# Filter by current directory by default (toggle with CTRL+F in the TUI)
+# Filter by current directory by default (press CTRL+R again in the TUI to switch)
 filter_mode = "global"     # or "host", "session", "directory"
 
 # Show the full command, not a truncated one
 show_preview = true
 
 # Inline TUI instead of full-screen overlay
-style = "compact"          # or "full" (default), "auto"
+style = "compact"          # or "full", "auto"
 ```
 
 Restart your shell after editing to apply changes.
@@ -289,7 +291,7 @@ Restart your shell after editing to apply changes.
 | **Working directory** | Yes | No |
 | **Multi-machine sync** | Yes (opt-in, E2E encrypted) | No |
 | **Fuzzy search** | Yes (built-in) | Yes (via FZF) |
-| **Filter by directory** | Yes (`CTRL+F` in TUI) | No |
+| **Filter by directory** | Yes (`CTRL+R` again in TUI) | No |
 | **Filter by host** | Yes | No |
 | **Shell support** | Bash, ZSH, Fish, Nu | Bash, ZSH, Fish |
 | **Dependencies** | One binary | FZF binary + shell plugin |
@@ -306,14 +308,13 @@ They are not mutually exclusive. Some people run both: Atuin for <kbd>CTRL</kbd>
 
 <AlertBox variant="tip" title="Disable Atuin's CTRL+R to keep FZF's">
 
-If you want Atuin to record history silently but keep FZF's <kbd>CTRL</kbd>+<kbd>R</kbd> binding, add this to your config:
+If you want Atuin to record history silently but keep FZF's <kbd>CTRL</kbd>+<kbd>R</kbd> binding, add a flag to the `eval` line of your `~/.zshrc` (or `~/.bashrc`, with `bash` instead of `zsh`):
 
-```toml title="~/.config/atuin/config.toml"
-[keys]
-scroll_exits = false
+```zsh title="~/.zshrc"
+eval "$(atuin init zsh --disable-ctrl-r)"
 ```
 
-And in your shell, bind <kbd>CTRL</kbd>+<kbd>R</kbd> manually to `fzf-history-widget` after sourcing Atuin. Atuin will still capture and store commands; it just won't intercept the key.
+Atuin will still capture and store commands; it just won't intercept the key. Recent versions also accept `bind_ctrl_r = false` in `config.toml`.
 </AlertBox>
 
 ## Conclusion

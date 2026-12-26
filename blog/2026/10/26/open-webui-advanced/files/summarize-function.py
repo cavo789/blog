@@ -2,7 +2,7 @@
 Open WebUI Tool: Summarize text
 Lets the model summarize pasted text on request.
 
-Install: Open WebUI → Workspace → Tools → + New Tool → paste this file
+Install: Open WebUI → Workspace → Tools → + → Create → paste this file
 """
 
 from pydantic import BaseModel

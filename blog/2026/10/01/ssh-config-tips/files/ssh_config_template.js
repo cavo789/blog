@@ -9,6 +9,7 @@ Host {{vmIp}}
 {{/if}}{{#each domains}}{{#if @first}}# {{#if ../vmIp}}2{{else}}1{{/if}}. Domain defaults — in effect when connecting via full FQDN only
 {{/if}}Host {{domain}}
     User {{user}}
+
 {{/each}}# {{#if vmIp}}3{{else}}{{#if domains}}2{{else}}1{{/if}}{{/if}}. Short aliases
 {{#each servers}}
 Host {{lower ../projectName}}_{{environment}}_app
@@ -19,7 +20,11 @@ Host {{lower ../projectName}}_{{environment}} {{lower ../projectName}}_{{environ
     HostName {{hostname}}
     User {{globLookup hostname ../domains "domain" "user" ../userB}}
 
-{{/each}}# {{#if vmIp}}4{{else}}{{#if domains}}3{{else}}2{{/if}}{{/if}}. Global defaults — fallback for {{#if vmIp}}every host except the bastion{{else}}every host{{/if}}
+{{/each}}{{#if vmIp}}{{#if exceptions}}# 4. Explicit exceptions — bypass the bastion, must come BEFORE "Host *"
+{{#each exceptions}}{{#if host}}Host {{host}}
+    ProxyJump none
+
+{{/if}}{{/each}}{{/if}}{{/if}}# {{#if vmIp}}5{{else}}{{#if domains}}3{{else}}2{{/if}}{{/if}}. Global defaults — fallback for {{#if vmIp}}every host except the bastion{{else}}every host{{/if}}
 Host *{{#if vmIp}} !{{vmIp}}{{/if}}
 {{#if vmIp}}    ProxyJump {{vmUser}}@{{vmIp}}
 {{/if}}    IdentityFile ~/.ssh/{{sshKey}}

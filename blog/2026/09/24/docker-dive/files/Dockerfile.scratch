@@ -1,12 +1,12 @@
 # syntax=docker/dockerfile:1
 
-FROM golang:1.22-alpine AS builder
+FROM golang:1.26-alpine AS builder
 
 WORKDIR /build
 
 COPY main.go .
 
-RUN CGO_ENABLED=0 GOOS=linux go build -a -ldflags '-w -s' -o server .
+RUN CGO_ENABLED=0 GOOS=linux go build -a -ldflags '-w -s' -o server main.go
 
 FROM scratch
 

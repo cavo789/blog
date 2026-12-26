@@ -10,6 +10,9 @@ description: "Chain VSCode Remote SSH, ProxyJump and Dev Containers to open a de
 language: en
 ai_assisted: true
 series: SSH - From your first key to remote development
+updates:
+  - date: 2026-12-26
+    note: "The PowerShell tip now shows the findstr command instead of the grep one."
 ---
 
 ![Open a DevContainer on a Remote Server with VSCode Remote SSH and ProxyJump](/img/v2/ssh-devcontainer.webp)
@@ -286,8 +289,8 @@ Extension 'ms-vscode-remote.remote-ssh' v0.120.0 was successfully installed."
 
 <AlertBox variant="tip" title="On Powershell, use findstr instead of grep">
 
-<Terminal title="laptop: ~">
-$ code --list-extensions | grep remote-ssh
+<Terminal title="laptop: PowerShell">
+$ code --list-extensions | findstr remote-ssh
 </Terminal>
 
 </AlertBox>
