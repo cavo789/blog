@@ -11,7 +11,7 @@ language: en
 ai_assisted: true
 updates:
   - date: 2026-12-26
-    note: "Added a note: Portainer 3 has no Community Edition, which stays on the supported 2.45 LTS."
+    note: "Added a note: [Portainer announced](https://www.portainer.io/blog/portainer-3-0-is-coming) that version 3 will have no separate Community Edition build; the Community Edition stays on 2.x and is still maintained."
 ---
 
 ![Portainer: A Web Dashboard for Docker, One Compose File Away](/img/v2/portainer.webp)
