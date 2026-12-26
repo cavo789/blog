@@ -1,0 +1,8 @@
+$ cd ~/.local/share/navi/cheats/denisidoro__cheats
+
+$ ls
+cloud__cf.cheat          container__docker.cheat  os__osx.cheat
+code__git.cheat          misc__crontab.cheat      pkg_mgr__pacman.cheat
+...
+
+$ rm os__osx.cheat pkg_mgr__pacman.cheat

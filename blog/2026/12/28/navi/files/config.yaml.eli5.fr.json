@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:27:01.514Z",
+  "source": "config.yaml",
+  "sourceHash": "c053decfb501d7d82aa3bfaba1a35bbc27fe1f82",
+  "lang": "yaml",
+  "textLang": "fr",
+  "summary": "Ce fichier configure l'exécution de commandes shell pour un outil qui nécessite deux variantes de bash : une avec le flag -v pour afficher chaque commande avant exécution, et une version standard pour l'aperçu utilisateur.",
+  "explanations": {
+    "3": "Le flag -v demande à bash d'imprimer chaque commande avant de l'exécuter, utile pour déboguer ou voir ce qui se passe en arrière-plan.",
+    "5": "finder_command utilise bash sans flag supplémentaire pour que l'aperçu reste lisible et sans bruit de debugging."
+  }
+}

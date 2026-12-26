@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:27:12.966Z",
+  "source": "navi.zsh",
+  "sourceHash": "2c8c025ab322e912ecec9177ada92f3a78239422",
+  "lang": "bash",
+  "textLang": "fr",
+  "summary": "Ce script crée un widget Zsh qui s'active avec Ctrl+G pour rechercher dans des aide-mémoire via l'outil navi. Le texte déjà tapé à la ligne de commande devient la requête de recherche, et si l'utilisateur sélectionne un résultat, il remplace le contenu du buffer.",
+  "explanations": {
+    "4": "local selected déclare une variable locale au widget, elle ne sera accessible que dans cette fonction.",
+    "5": "navi --print --query=\"$LBUFFER\" exécute navi avec le contenu du buffer courant (ce que l'utilisateur a déjà tapé) comme paramètre de recherche, et --print retourne le résultat sélectionné.",
+    "6": "[[ -n \"$selected\" ]] teste si selected n'est pas vide, c'est-à-dire si l'utilisateur a effectivement sélectionné quelque chose.",
+    "7": "LBUFFER=\"$selected\" remplace le contenu du buffer par le résultat sélectionné, préparant la commande trouvée pour exécution.",
+    "9": "zle redisplay redessine l'interface de Zsh pour afficher les changements effectués au buffer.",
+    "11": "zle -N _navi_widget enregistre la fonction _navi_widget comme un vrai widget Zsh, ce qui la rend utilisable par bindkey.",
+    "12": "bindkey '^G' _navi_widget attache le widget au raccourci clavier Ctrl+G, donc Ctrl+G activera désormais le widget."
+  }
+}

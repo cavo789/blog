@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:26:59.156Z",
+  "source": "Dockerfile",
+  "sourceHash": "6502c8f6f566d42a728cda3464716e238bb57e05",
+  "lang": "docker",
+  "textLang": "fr",
+  "summary": "Ce Dockerfile crée une image Ubuntu avec les outils curl, git et fzf installés, puis télécharge navi (un outil de navigation de fiches de triche) en tant que binaire statique. Il copie un fichier de configuration personnalisé et prépare un répertoire de démonstration avec deux fichiers texte, avant de lancer un shell bash interactif avec un prompt personnalisé.",
+  "explanations": {
+    "3": "DEBIAN_FRONTEND=noninteractive évite que apt-get ne pose des questions interactives pendant l'installation, ce qui est crucial dans un conteneur où il n'y a pas d'utilisateur pour répondre.",
+    "5": "Le && enchaîne plusieurs commandes pour qu'elles s'exécutent toutes dans une seule couche Docker, ce qui réduit la taille finale de l'image.",
+    "11": "rm -rf /var/lib/apt/lists/* supprime les caches de paquets téléchargés, ce qui économise de l'espace disque puisque ces fichiers ne sont plus nécessaires après l'installation.",
+    "14": "curl -fsSL télécharge silencieusement (-s) et échoue immédiatement en cas d'erreur (-f), puis le pipe | envoie le résultat directement à tar pour l'extraire sans créer de fichier intermédiaire.",
+    "19": "COPY demo.cheat /root/.local/share/navi/cheats/demo.cheat prend un fichier depuis la machine hôte (au moment du build) et le place dans le conteneur au chemin où navi s'attend à trouver ses fichiers de configuration.",
+    "22": "WORKDIR /root/demo définit le répertoire courant pour toutes les commandes qui suivent, ce qui évite de répéter le chemin complet dans chaque RUN.",
+    "27": "Cette ligne ajoute un prompt personnalisé au fichier .bashrc : elle affiche un emoji de baleine, le nom d'utilisateur en cyan et le répertoire courant pour indiquer visuellement qu'on est dans un conteneur.",
+    "29": "CMD définit la commande par défaut qui s'exécute au lancement du conteneur ; ici c'est /bin/bash -i pour obtenir un shell bash interactif."
+  }
+}

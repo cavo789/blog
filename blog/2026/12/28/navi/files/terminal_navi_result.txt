@@ -1,0 +1,4 @@
+🐳 root ~/demo # navi
+apple
+banana
+cherry

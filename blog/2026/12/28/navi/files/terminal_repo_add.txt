@@ -1,0 +1,1 @@
+$ navi repo add denisidoro/cheats

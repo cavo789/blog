@@ -1,0 +1,6 @@
+$ docker build -t navi-demo .
+[+] Building 15.8s (9/9) FINISHED
+ ✔ exporting to image
+
+$ docker run --rm -it navi-demo
+🐳 root ~/demo # navi

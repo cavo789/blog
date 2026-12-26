@@ -1,0 +1,6 @@
+  demo, files      List all files, largest first      ls -lhS
+  demo, files      Search for a word in a file        grep -n <word> <file>
+  demo, files      Count the lines of a file          wc -l <file>
+> demo, files      Show the first lines of a file     head -n 3 <file>
+  4/4
+>

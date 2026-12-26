@@ -1,0 +1,5 @@
+shell:
+  # -v prints each command before running it
+  command: bash -v
+  # Keep a plain bash for the preview at the top of the list
+  finder_command: bash

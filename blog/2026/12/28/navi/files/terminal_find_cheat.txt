@@ -1,0 +1,4 @@
+$ cd ~/.local/share/navi/cheats
+
+$ grep -r '^%.*java keytool' .
+./denisidoro__cheats/security__keytool.cheat:% java keytool, certificate, encryption

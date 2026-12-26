@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:27:04.481Z",
+  "source": "demo.cheat",
+  "sourceHash": "64b27ab59f87eec1fa01aee0ab310ea5788a6bc9",
+  "lang": "cheat",
+  "textLang": "fr",
+  "summary": "Ce fichier est un aide-mémoire listant des commandes utiles pour manipuler des fichiers en ligne de commande. Il montre comment afficher les premières lignes, compter les lignes, chercher du texte et lister les fichiers par taille.",
+  "explanations": {
+    "4": "head -n 3 affiche seulement les 3 premières lignes du fichier, utile pour prévisualiser rapidement sans voir tout le contenu.",
+    "7": "wc -l compte le nombre de lignes total dans un fichier en une seule commande.",
+    "10": "grep -n cherche le mot et affiche aussi le numéro de ligne où il apparaît, avec le flag -n pour numéroter les résultats.",
+    "13": "ls -lhS liste les fichiers avec l'option -h pour afficher les tailles lisibles (Ko, Mo) et -S pour les trier du plus gros au plus petit."
+  }
+}

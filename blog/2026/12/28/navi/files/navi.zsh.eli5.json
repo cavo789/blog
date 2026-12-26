@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:25:48.760Z",
+  "source": "navi.zsh",
+  "sourceHash": "2c8c025ab322e912ecec9177ada92f3a78239422",
+  "lang": "bash",
+  "textLang": "en",
+  "summary": "This sets up a keyboard shortcut (Ctrl+G) in the zsh shell that lets you search through cheatsheets using a tool called navi. Whatever you've already typed on the command line gets passed to navi as a search term, and if you pick something from the results, it replaces what you typed with that selection.",
+  "explanations": {
+    "4": "This declares a variable that will hold the user's selection from the navi search results.",
+    "5": "It runs the navi tool with --print (output the result) and --query (search for) whatever text is currently in the shell buffer before the cursor.",
+    "6": "This checks if the user actually selected something (if $selected is not empty).",
+    "7": "It replaces the current command line buffer with the selected text.",
+    "9": "This refreshes the display so you can see the new command line text.",
+    "11": "This registers _navi_widget as a valid zsh widget so it can be called by keybindings.",
+    "12": "This binds the Ctrl+G key combination to trigger the _navi_widget function."
+  }
+}

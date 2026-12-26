@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:25:51.014Z",
+  "source": "config.yaml",
+  "sourceHash": "c053decfb501d7d82aa3bfaba1a35bbc27fe1f82",
+  "lang": "yaml",
+  "textLang": "en",
+  "summary": "This configuration sets up a shell environment with two bash commands: one for actual execution that prints commands before running them (useful for debugging), and a separate one for displaying available options in a preview menu.",
+  "explanations": {
+    "3": "The -v flag tells bash to print each command to the screen before executing it, which helps you see what's actually running.",
+    "5": "This uses a plain bash without the -v flag just for showing available commands in a preview list, keeping that list clean and readable."
+  }
+}

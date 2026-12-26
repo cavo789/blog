@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:25:39.717Z",
+  "source": "Dockerfile",
+  "sourceHash": "6502c8f6f566d42a728cda3464716e238bb57e05",
+  "lang": "docker",
+  "textLang": "en",
+  "summary": "This Dockerfile creates an Ubuntu container with curl, git, fzf, and navi (a command-line cheatsheet tool) pre-installed. It downloads navi as a pre-built binary, copies in a demo cheatsheet file, creates a working directory with some sample text files, customizes the shell prompt to show a whale emoji indicator, and starts an interactive bash shell by default.",
+  "explanations": {
+    "3": "This tells the installer to run non-interactively without asking for user input, which is necessary in Docker builds since there's no terminal to respond to prompts.",
+    "11": "After installing packages, this deletes the package manager's cache files to reduce the final image size, since we don't need them after installation.",
+    "14": "The curl command with -fsSL flags downloads the navi release file silently and fails fast on errors; the pipe sends that tar.gz file directly to tar which extracts it into /usr/local/bin without saving it to disk first.",
+    "19": "This copies a local cheatsheet file from your build context into the container's navi configuration directory so navi can find and display those commands.",
+    "22": "WORKDIR changes the default directory for all future commands in the container, so subsequent RUN and CMD commands start in /root/demo.",
+    "27": "This appends a custom prompt string to the shell's startup file; it displays a whale emoji, the username, and current path with custom colors when you open a shell in this container.",
+    "29": "CMD sets the default command to run when the container starts; the -i flag makes it an interactive shell so you can type commands."
+  }
+}

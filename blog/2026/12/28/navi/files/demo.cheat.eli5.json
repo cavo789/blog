@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:25:43.437Z",
+  "source": "demo.cheat",
+  "sourceHash": "64b27ab59f87eec1fa01aee0ab310ea5788a6bc9",
+  "lang": "cheat",
+  "textLang": "en",
+  "summary": "This is a cheat sheet showing common command-line operations for working with files. It demonstrates how to preview file contents, count lines, search within files, and list files sorted by size — all practical tasks you'd do regularly when working in a terminal.",
+  "explanations": {
+    "4": "The `-n 3` flag tells `head` to show only the first 3 lines instead of its default 10, so you get a quick peek at a file without dumping everything to your screen.",
+    "10": "The `-n` flag makes `grep` include line numbers in its output, so you know exactly where in the file each match was found, not just what matched.",
+    "13": "The `-S` flag sorts files by size, and `-h` makes the sizes human-readable (like `1.5M` instead of `1536000`), so you can quickly spot your largest files.",
+    "15": "This line marks the start of a new section in the cheat sheet — the dollar sign indicates this is about the `ls` command, organizing the content by topic."
+  }
+}

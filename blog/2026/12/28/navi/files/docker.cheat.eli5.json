@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:25:47.166Z",
+  "source": "docker.cheat",
+  "sourceHash": "36832d1c3924a820b3c2bce8aea5e6595527a6ff",
+  "lang": "cheat",
+  "textLang": "en",
+  "summary": "This is a cheat sheet file containing Docker commands for common tasks like inspecting container environment variables, accessing a running container as the root user, and listing Docker images by their size. Each snippet shows a practical command you'd run when working with Docker containers and images.",
+  "explanations": {
+    "4": "The {{range .Config.Env}} part loops through all environment variables in the container's configuration, and {{println .}} prints each one on a new line.",
+    "7": "The -it flags mean 'interactive terminal' so you can type commands, -u root runs the command as the root user instead of the default, and bash starts a shell inside the container.",
+    "10": "The format string extracts the size and name of each image, then pipe (|) sends that output to sort -rh which sorts by size in reverse order (largest first) with human-readable numbers like '500MB'.",
+    "12": "The $ and container: syntax defines a variable named 'container' that you can reuse in other commands; running 'docker ps --format {{.Names}}' fills it with a list of all running container names."
+  }
+}

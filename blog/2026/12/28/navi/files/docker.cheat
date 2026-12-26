@@ -1,0 +1,12 @@
+% docker, my snippets
+
+# Inspect environment variables of a container
+docker inspect <container> --format '{{range .Config.Env}}{{println .}}{{end}}'
+
+# Enter a running container as root
+docker exec -it -u root <container> bash
+
+# List images sorted by size (largest first)
+docker images --format "{{.Size}}\t{{.Repository}}:{{.Tag}}" | sort -rh
+
+$ container: docker ps --format "{{.Names}}"

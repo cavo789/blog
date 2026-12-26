@@ -1,0 +1,6 @@
+❯ navi
+docker network ls
+NETWORK ID     NAME      DRIVER    SCOPE
+958fae317984   bridge    bridge    local
+39ddbf94d9c3   host      host      local
+b9c5651b33a5   none      null      local

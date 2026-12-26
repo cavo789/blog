@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-26T21:27:08.371Z",
+  "source": "docker.cheat",
+  "sourceHash": "36832d1c3924a820b3c2bce8aea5e6595527a6ff",
+  "lang": "cheat",
+  "textLang": "fr",
+  "summary": "Ce fichier contient des commandes Docker utiles pour inspecter des conteneurs, accéder à leur environnement et lister les images. C'est un fichier de référence rapide (cheat sheet) avec des snippets prêts à copier-coller pour des tâches courantes d'administration Docker.",
+  "explanations": {
+    "4": "La commande inspect affiche les détails du conteneur, puis on filtre avec --format pour afficher uniquement les variables d'environnement (Env) en les parcourant avec range et en imprimant chacune sur une nouvelle ligne avec println.",
+    "7": "L'option -u root force l'exécution en tant qu'utilisateur root; sans cela, bash s'exécuterait avec l'utilisateur par défaut du conteneur.",
+    "10": "On formate les images pour afficher la taille puis le nom, pipe dans sort avec -rh pour trier par taille numérique en ordre inverse (plus grand en premier).",
+    "12": "C'est une déclaration pour un compléteur de shell: quand tu tapes <container>, il remplace par la liste des noms de conteneurs en exécution fournie par docker ps."
+  }
+}

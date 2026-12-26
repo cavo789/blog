@@ -513,3 +513,4 @@ Target structure: `.claude/skills/blog-post-structure/SKILL.md`
 | 2026-12-13 | traefik | draft (publication 2026-12-14) | 4% (Terminal sortie l. 31, T=25, corps 149) | OK — intro réécrite (récit faux), hosts file en contradiction avec la motivation, signalé à l'auteur | — |
 | 2026-12-13 | portainer | draft (publication 2026-12-14) | 8% (Terminal sortie l. 30, T=24, corps 80) | OK | — |
 | 2026-12-17 | traefik | published 2026-12-17 | 4% (Terminal sortie l. 31) | OK — 3 erreurs factuelles corrigées (socket :ro, exposedbydefault, Portainer HTTP 9000), ProjectSetup, AUTHOR-CHECK résolu | — |
+| 2026-12-26 | navi | published (date 2026-12-28) | 5% (17% avant ; terminal_first_look, T=23) | MINOR → corrigé le 2026-12-26 (7 points : fzf dans Install, widget CTRL+G prérempli, preuve avancée, doublon supprimé…) | — |
