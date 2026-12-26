@@ -54,7 +54,7 @@ l'image démarre sur un cheatsheet vide**.
 - **`devcontainer.json` `initializeCommand`** — crée `.devcontainer/history/` et `.devcontainer/history/.bash_history` sur l'hôte avant le build.
 - **Bind-mount** : `.devcontainer/history/.bash_history` → `/home/node/.bash_history` (persistance de l'historique bash entre rebuilds).
 
-- **Bind-mount rw** (2026-12-24) : `~/.zsh/fns` de l'hôte → `/home/node/.zsh/fns`. Ce sont les **vrais** fichiers de Christophe, hors git : toute modification est immédiate et sans filet.
+- **Bind-mounts rw** : `~/.zsh/fns` et `~/tools` de l'hôte → `/home/node/…`, voir [[project-host-folders-mounted]].
 - **Volume `claude-config`** (2026-12-24) → `/home/node/.claude`, avec `CLAUDE_CONFIG_DIR` pour que `.claude.json` y vive aussi : historique et connexion survivent aux rebuilds. Le `mkdir` de `.claude` dans `Dockerfile` donne à un volume neuf le bon propriétaire.
 
 ## Why: implication pour les renommages

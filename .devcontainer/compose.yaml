@@ -22,6 +22,20 @@ services:
       - claude-config:/home/node/.claude
     ports:
       - "3000:3000"
+    # `default` keeps languagetool reachable; `avonture` is the network shared with Traefik
+    networks:
+      - default
+      - avonture
+    # https://blog.localhost, through the Traefik instance of ~/tools/traefik
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.blog.rule=Host(`blog.localhost`)
+      - traefik.http.routers.blog.entrypoints=websecure
+      - traefik.http.routers.blog.tls=true
+      - traefik.http.services.blog.loadbalancer.server.port=3000
+      # The dev server speaks HTTPS; blog-insecure is declared in ~/tools/traefik/dynamic/transports.yaml
+      - traefik.http.services.blog.loadbalancer.server.scheme=https
+      - traefik.http.services.blog.loadbalancer.serverstransport=blog-insecure@file
     depends_on:
       languagetool:
         condition: service_healthy
@@ -42,6 +56,10 @@ services:
       timeout: 5s
       retries: 5
       start_period: 30s
+
+networks:
+  avonture:
+    external: true
 
 volumes:
   ngrams:
