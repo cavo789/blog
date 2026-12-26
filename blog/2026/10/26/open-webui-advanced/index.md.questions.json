@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:21:35.235Z",
-  "durationMs": 48635,
+  "generated": "2026-12-26T09:02:00.783Z",
+  "durationMs": 54327,
   "source": "index.md",
-  "sourceHash": "30b4d90e1b5dffd9f63a1590f6da3edf0bd148e2",
+  "sourceHash": "49829ac4618c55bfdb3867041813220d6d1c3e7b",
   "questions": [
     {
-      "question": "Open WebUI beyond just chatting with Ollama — what do model presets, Knowledge, web search, Tools and API keys actually let you do?",
+      "question": "What can I do in Open WebUI beyond chatting with Ollama — like custom models, RAG, web search, Tools and API keys?",
       "anchor": ""
     },
     {
-      "question": "docker compose up -d Open WebUI on localhost:4000 — which volume keeps conversations, custom models and uploaded documents after a restart?",
+      "question": "How do I make Open WebUI's terminal API example summarize meeting notes with the actual numbers and dates instead of a generic restatement?",
+      "anchor": "seeing-it-work"
+    },
+    {
+      "question": "Open WebUI docker compose up -d localhost:4000 volume to persist conversations and custom models",
       "anchor": "setup-reminder"
     },
     {
-      "question": "Same Ollama base model, different personas: how do system prompt and temperature change a strict Code Reviewer preset vs a creative Brainstorm Partner preset?",
+      "question": "How do I use the same Ollama model as both a strict Code Reviewer and a Brainstorm Partner with different system prompts?",
       "anchor": "model-presets--same-ollama-model-different-persona"
     },
     {
-      "question": "Workspace → Models → + New Model — where do I set the system prompt, temperature and context length when creating a new preset?",
+      "question": "When creating a model preset in Workspace → Models, what temperature should I pick for deterministic vs creative output?",
       "anchor": "workspace--models---new-model"
     },
     {
-      "question": "How do I get Open WebUI to answer from my own uploaded documents instead of its training data, and cite the source passage?",
+      "question": "How does Open WebUI Knowledge RAG ground answers in my local documents and cite the source passage?",
       "anchor": "knowledge--rag-on-your-local-documents"
     },
     {
-      "question": "Can I upload Markdown files to Open WebUI Knowledge, or only PDFs?",
+      "question": "Open WebUI Knowledge upload PDF and Markdown files",
       "anchor": "what-you-can-upload"
     },
     {
-      "question": "Open WebUI web search toggle per message or default for a preset",
+      "question": "How do I turn on web search for a single message or by default for a preset so answers go beyond the training cutoff?",
       "anchor": "web-search-integration"
     },
     {
-      "question": "Admin Panel → Settings → Web Search — how do admins enable web search for every user?",
-      "anchor": "admin-panel--settings--web-search"
-    },
-    {
-      "question": "Open WebUI Python Tools the model can call vs admin Functions — Pipes, Filters, Actions difference",
+      "question": "How do I write a Python Tool the model can call, and how is that different from an admin Function like a Pipe or Filter?",
       "anchor": "tools-and-functions"
     },
     {
-      "question": "How do I call Open WebUI from a terminal script through its OpenAI-compatible API using a personal API key?",
+      "question": "How do I use a personal API key to call Open WebUI's OpenAI-compatible API from a script?",
       "anchor": "api-keys"
     },
     {
-      "question": "When calling the Open WebUI API, which model name or ID do I put in the request so it actually recognizes it?",
+      "question": "Which model name or id should I use in an Open WebUI API call so the API actually knows it?",
       "anchor": "4-pick-a-model-name-the-api-knows"
     },
     {
-      "question": "How can I access my local Open WebUI install from other devices besides the machine running it?",
+      "question": "How do I access my local Open WebUI instance from other devices?",
       "anchor": "accessing-open-webui-from-other-devices"
     }
   ]

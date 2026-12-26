@@ -1,51 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:50:16.113Z",
-  "durationMs": 41008,
+  "generated": "2026-12-26T09:31:32.382Z",
+  "durationMs": 64564,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "6f7130618a20ce7a7717b19a7ac19fa39d77947d",
+  "sourceHash": "3c56120142dea22883e66cb6501402e2ac69c40e",
   "questions": [
     {
-      "question": "lazydocker en container sans installer sur le host",
+      "question": "dashboard Docker dans le terminal sans rien installer sur l'host, ça existe ?",
       "anchor": ""
     },
     {
-      "question": "lazydocker afficher logs webpack en streaming sans taper docker logs",
+      "question": "comment voir en direct la sortie webpack d'un container Docusaurus dans le panneau de droite de lazydocker, sans taper docker logs ?",
       "anchor": "the-dashboard-running"
     },
     {
-      "question": "lazydocker grouper containers par service compose.yaml navigation vim",
+      "question": "comment naviguer dans lazydocker avec les flèches ou les touches vim et afficher la liste des raccourcis avec la touche ?",
       "anchor": "what-lazydocker-actually-shows"
     },
     {
-      "question": "containeriser lazydocker monter /var/run/docker.sock Docker CLI dans l'image base",
+      "question": "Enter sur un container dans lazydocker pour redémarrer, arrêter, supprimer ou ouvrir un shell, ça marche comment ?",
+      "anchor": "what-lazydocker-actually-shows"
+    },
+    {
+      "question": "pourquoi lazydocker regroupe les containers par service compose quand un compose.yaml est dans le dossier courant ?",
+      "anchor": "what-lazydocker-actually-shows"
+    },
+    {
+      "question": "containeriser lazydocker en montant le socket Docker de l'host, faut-il vraiment abandonner root ?",
       "anchor": "containerizing-it"
     },
     {
-      "question": "fonction zsh lazydocker lire compose.yaml du dossier courant bash",
+      "question": "pourquoi le Dockerfile de lazydocker installe docker et docker compose dans l'image ?",
+      "anchor": "containerizing-it"
+    },
+    {
+      "question": "comment fixer la version de lazydocker avec un ARG plutôt que de l'écrire en dur dans le FROM ?",
+      "anchor": "containerizing-it"
+    },
+    {
+      "question": "fonction shell lazydocker pour zsh et bash qui prend en compte le compose.yaml du projet, comment la créer ?",
       "anchor": "the-global-wrapper"
     },
     {
-      "question": "lazydocker personnaliser configuration affichage",
+      "question": "comment personnaliser lazydocker ?",
       "anchor": "customize"
     },
     {
-      "question": "lazydocker vs mes fonctions zsh docker exec stop logs",
+      "question": "je ne sais pas quel container fait grimper le CPU, je dois utiliser dex ou lazydocker ?",
       "anchor": "my-dex-function-vs-lazydocker"
     },
     {
-      "question": "Docker Desktop encore utile si lazydocker dashboard terminal",
+      "question": "Docker Desktop vaut-il encore le coup face à lazydocker ?",
       "anchor": "does-docker-desktop-still-earn-its-place"
-    },
-    {
-      "question": "lazydocker TTY alloc /var/run/docker.sock permissions root",
-      "anchor": "key-takeaways"
-    },
-    {
-      "question": "lazydocker un seul binaire dashboard containers images volumes réseaux stats",
-      "anchor": "conclusion"
     }
   ]
 }

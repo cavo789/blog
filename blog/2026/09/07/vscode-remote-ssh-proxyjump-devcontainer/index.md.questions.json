@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-12T10:40:31.377Z",
-  "durationMs": 28094,
+  "generated": "2026-12-26T08:56:11.474Z",
+  "durationMs": 45250,
   "source": "index.md",
-  "sourceHash": "cfe0fcc1de37d8addfd97916212007afe1d0ee04",
+  "sourceHash": "5b4d904dcccd219768af39cff3c10ee587e64729",
   "questions": [
     {
-      "question": "vscode devcontainer on remote linux server private network access",
+      "question": "My script needs to fetch from an SFTP server and POST to a secured API that are only reachable from an internal Linux server — how do I develop it from my laptop without manually SSHing through a Windows VM?",
       "anchor": ""
     },
     {
-      "question": "does devcontainer inherit the remote server's network when using remote ssh",
+      "question": "If I chain VSCode Remote SSH with Dev Containers, do I get a full local-like editor and terminal on the remote server with internal SFTP/API access?",
       "anchor": "what-you-get-at-the-end"
     },
     {
-      "question": "ssh -J test if proxyjump path works before configuring vscode",
+      "question": "ssh -J vm-user@windows-vm dev-user@linux-host \"whoami && hostname\" times out or gets connection refused on port 22 — how do I tell which approach to use?",
       "anchor": "which-approach-works-for-you"
     },
     {
-      "question": "why can devcontainer reach services only accessible from the remote host",
+      "question": "Why does a devcontainer running on the remote server inherit network access to private services that a local devcontainer on my laptop can't reach?",
       "anchor": "why-it-works"
     },
     {
-      "question": "ssh config file proxyjump windows vm linux server",
+      "question": "SSH config ProxyJump through Windows VM to Linux host",
       "anchor": "configure-ssh"
     },
     {
-      "question": "vscode remote ssh proxyjump laptop to linux through windows vm",
+      "question": "How do I skip the Windows VM desktop entirely and ProxyJump straight from my laptop to the Linux server in VSCode, if the VM already has an SSH server?",
       "anchor": "recommended-approach--proxyjump-from-your-laptop"
     },
     {
-      "question": "connect vscode to linux server via windows vm without proxyjump",
+      "question": "Laptop can't reach the Windows VM directly — can I install VSCode on the VM itself and SSH onward to the Linux server from there?",
       "anchor": "fallback-approach--vscode-on-the-windows-vm"
     },
     {
-      "question": "vscode remote ssh connect and open project on remote linux",
+      "question": "Connect VSCode Remote SSH using ProxyJump host",
       "anchor": "connect-with-vscode"
     },
     {
-      "question": "verify remote ssh connection before opening devcontainer",
+      "question": "How do I verify VSCode Remote SSH actually landed on the Linux server (not the Windows jump host) before I open anything?",
       "anchor": "verify-the-connection"
     },
     {
-      "question": "open devcontainer on remote server with vscode remote ssh",
+      "question": "Reopen folder in container when connected via Remote SSH — how to run the devcontainer on the remote server instead of locally?",
       "anchor": "open-the-devcontainer"
     },
     {
-      "question": "how does vscode remote ssh devcontainer chain work under the hood",
+      "question": "Under the hood, what happens when VSCode Remote SSH chains into Dev Containers to start a container on the remote host?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "ssh -J one-liner multiple jump hosts",
+      "question": "ssh -J one-liners to run a quick command on the Linux server through the Windows jump host",
       "anchor": "bonus---ssh--j-one-liners"
     }
   ]

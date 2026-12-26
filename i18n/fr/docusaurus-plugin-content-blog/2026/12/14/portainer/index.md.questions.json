@@ -1,51 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-13T09:17:38.109Z",
-  "durationMs": 16501,
+  "generated": "2026-12-26T09:46:12.717Z",
+  "durationMs": 40856,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "ee8113b08b9e935bcbe158d6d4dfd17ea1317d2e",
+  "sourceHash": "64f793f7541886068fcce0bfde209a6705673fc7",
   "questions": [
     {
-      "question": "Portainer dashboard web Docker auto-hébergé",
+      "question": "dashboard Docker dans le navigateur, accessible depuis mon téléphone sans terminal ouvert",
       "anchor": ""
     },
     {
-      "question": "Portainer API REST données containers socket Docker",
+      "question": "L'API REST de Portainer renvoie-t-elle exactement la même liste de containers que la page Containers ?",
       "anchor": "seeing-what-portainer-sees"
     },
     {
-      "question": "installer Portainer CE image officielle docker compose",
+      "question": "Portainer Community Edition gère-t-il Kubernetes, ou c'est réservé à la Business Edition ?",
+      "anchor": "what-portainer-actually-is"
+    },
+    {
+      "question": "installer Portainer CE : docker run avec l'image officielle, sans rien builder",
       "anchor": "setting-it-up"
     },
     {
-      "question": "Portainer setup token compte admin premier lancement",
+      "question": "Comment créer le compte admin sur https://localhost:9443 juste après le premier lancement ?",
       "anchor": "first-run"
     },
     {
-      "question": "Portainer logs container temps réel stats shell",
+      "question": "logs en direct, stats et shell dans un container, directement depuis Portainer",
       "anchor": "containers-logs-stats-and-a-shell"
     },
     {
-      "question": "déployer un compose.yaml depuis le navigateur sans taper docker compose",
+      "question": "Comment déployer un compose.yaml en le collant dans une Stack Portainer, sans passer par docker compose en ligne de commande ?",
       "anchor": "stacks-deploy-a-composeyaml-from-the-browser"
     },
     {
-      "question": "Docker Desktop lazydocker Portainer qui fait quoi",
+      "question": "Portainer, lazydocker ou Docker Desktop : qui fait quoi pour gérer mes containers ?",
       "anchor": "docker-desktop-lazydocker-portainer-who-does-what"
     },
     {
-      "question": "Portainer exposition réseau local certificat auto-signé",
+      "question": "exposer Portainer en dehors du LAN, bonne ou mauvaise idée ?",
       "anchor": "a-word-on-exposure"
     },
     {
-      "question": "Portainer gérer Docker sur une autre machine distante",
+      "question": "ajouter une autre machine Docker à gérer depuis Portainer",
       "anchor": "managing-another-machine"
-    },
-    {
-      "question": "Portainer vs lazydocker différence dashboard terminal",
-      "anchor": ""
     }
   ]
 }

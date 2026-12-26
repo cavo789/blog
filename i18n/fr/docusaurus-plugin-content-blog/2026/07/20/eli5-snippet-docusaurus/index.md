@@ -53,6 +53,8 @@ C'est ce que fait cette fonctionnalité. Un petit badge `?` flotte au bord droit
 
 Les badges `?` n'apparaissent que sur les lignes que Claude a jugées non triviales. Les lignes vides, les accolades fermantes et les affectations évidentes sont ignorées automatiquement.
 
+La même idée fonctionne dans le terminal : <Link to="/blog/ollama-ai-explain">`ai-explain`</Link> envoie un script ou un message d'erreur à un modèle Ollama local et affiche une explication en langage simple.
+
 ## Architecture {#architecture}
 
 Le système comporte trois pièces mobiles qui fonctionnent indépendamment :

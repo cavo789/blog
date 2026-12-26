@@ -1,50 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-12T10:39:38.886Z",
-  "durationMs": 23956,
+  "generated": "2026-12-26T08:59:35.862Z",
+  "durationMs": 44707,
   "source": "index.md",
-  "sourceHash": "7d12afd01705feb862255a97f188e28127d34f50",
+  "sourceHash": "ea1432db582c861319a21ba991ca145132f55922",
   "questions": [
     {
-      "question": "command line benchmarking tool compare two commands statistics",
+      "question": "how to definitively tell which command is faster instead of guessing from one run?",
       "anchor": ""
     },
     {
-      "question": "hyperfine grep vs git grep",
-      "anchor": "a-first-benchmark"
-    },
-    {
-      "question": "install hyperfine ubuntu apt",
+      "question": "install hyperfine 2.0 on Debian 13 / Ubuntu 24.04 when apt only has 1.18/1.19",
       "anchor": "install"
     },
     {
-      "question": "why is my first benchmark run slower cold disk cache",
+      "question": "hyperfine --warmup 3 — how to ignore the first slow cold-cache run?",
       "anchor": "warmup-runs"
     },
     {
-      "question": "hyperfine limit number of runs for slow docker build",
+      "question": "hyperfine --runs 3 vs --min-runs 20 for slow Docker builds and fast commands",
       "anchor": "controlling-run-count"
     },
     {
-      "question": "hyperfine pipe error shell syntax v2.0",
+      "question": "hyperfine 'seq 100 | sort' error: contains unquoted shell syntax '|' — how to fix?",
       "anchor": "no-shell-by-default"
     },
     {
-      "question": "benchmark same command with different input sizes scaling",
+      "question": "benchmark the same hyperfine command at sizes 100, 1000, 10000 with --parameter-list",
       "anchor": "benchmarking-with-variable-inputs"
     },
     {
-      "question": "hyperfine export results csv markdown json",
+      "question": "how to run a setup step before a hyperfine benchmark without it being timed?",
+      "anchor": "prepare-and-cleanup"
+    },
+    {
+      "question": "export hyperfine results to Markdown, CSV or JSON",
       "anchor": "exporting-results"
     },
     {
-      "question": "is ripgrep actually faster than grep benchmark",
+      "question": "is ripgrep actually faster than grep -r, or is the hype justified?",
       "anchor": "grep-vs-ripgrep--is-the-hype-justified"
     },
     {
-      "question": "hyperfine vs time command difference",
-      "anchor": "hyperfine-vs-time"
+      "question": "how to compare two Docker build strategies with hyperfine?",
+      "anchor": "two-docker-build-strategies"
+    },
+    {
+      "question": "measure shell startup time with hyperfine",
+      "anchor": "shell-startup-time"
+    },
+    {
+      "question": "what do hyperfine's mean, standard deviation, min/max and relative time results mean?",
+      "anchor": "interpreting-the-output"
     }
   ]
 }

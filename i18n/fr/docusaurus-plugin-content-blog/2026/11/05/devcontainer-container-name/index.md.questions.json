@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:53:20.581Z",
-  "durationMs": 30139,
+  "generated": "2026-12-26T09:42:02.019Z",
+  "durationMs": 51647,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "7054ebf4ca781ac4a51459f06c24f4505f513c6d",
+  "sourceHash": "6ecd5af102a81eda90ab51f3efb5707bab793873",
   "questions": [
     {
-      "question": "devcontainer VS Code nom aléatoire comment renommer",
+      "question": "nom aléatoire serene_ganguly devcontainer Docker Desktop",
       "anchor": ""
     },
     {
-      "question": "runArgs .devcontainer.json passer flags à docker create",
+      "question": "Pourquoi je ne peux pas cibler mon devcontainer avec un script ou un alias quand son nom change à chaque rebuild ?",
+      "anchor": ""
+    },
+    {
+      "question": "runArgs devcontainer.json --name --label",
       "anchor": "the-two-lines"
     },
     {
-      "question": "forcer un nom stable sur un devcontainer --name",
+      "question": "Quelles options de docker run peut-on passer à la création d'un devcontainer via runArgs ?",
+      "anchor": "the-two-lines"
+    },
+    {
+      "question": "--name runArgs nom stable devcontainer",
       "anchor": "--name-a-stable-container-name"
     },
     {
-      "question": "container name already in use devcontainer deux clones du même repo",
+      "question": "Comment éviter l'erreur Conflict. The container name is already in use quand j'ouvre deux clones du même projet ?",
       "anchor": "--name-a-stable-container-name"
     },
     {
-      "question": "regrouper devcontainer dans Docker Desktop label compose",
+      "question": "--label com.docker.compose.project devcontainer",
       "anchor": "--label-grouping-in-docker-desktop"
     },
     {
-      "question": "com.docker.compose.project label devcontainer VS Code",
+      "question": "Comment faire regrouper un devcontainer dans Docker Desktop comme un projet compose ?",
       "anchor": "--label-grouping-in-docker-desktop"
     },
     {
-      "question": "docker compose stop ne fonctionne pas sur un devcontainer",
+      "question": "Pourquoi docker ps affiche une liste à plat et comment filtrer les containers par label ?",
       "anchor": "--label-grouping-in-docker-desktop"
     },
     {
-      "question": "devcontainer avec compose.yaml comment nommer le container",
+      "question": "runArgs ignoré devcontainer compose.yaml",
       "anchor": "and-if-my-devcontainer-uses-composeyaml"
     },
     {
-      "question": "runArgs ignoré devcontainer compose mode",
+      "question": "Si mon devcontainer utilise compose.yaml, où définir container_name et la clé project ?",
       "anchor": "and-if-my-devcontainer-uses-composeyaml"
-    },
-    {
-      "question": "devcontainer.json runArgs --name --label exemple",
-      "anchor": "conclusion"
-    },
-    {
-      "question": "Docker Desktop liste containers devcontainer comment organiser",
-      "anchor": ""
-    },
-    {
-      "question": "docker ps --filter label devcontainer",
-      "anchor": "--label-grouping-in-docker-desktop"
     }
   ]
 }

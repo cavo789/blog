@@ -1,19 +1,20 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:09:40.909Z",
+  "generated": "2026-12-26T09:18:06.574Z",
   "source": "Dockerfile",
-  "sourceHash": "d4752e84368934bfea0c345caa5a80ed20b9c1d6",
+  "sourceHash": "dccad61bd6b1ae34cf92f57843ed1c0323c26b06",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile crée une image Alpine légère équipée de lazydocker, un outil d'interface graphique pour Docker. Il télécharge la version spécifiée de lazydocker, l'extrait et l'installe dans le PATH système, en nettoyant les fichiers temporaires après. Le conteneur exécutera lazydocker par défaut quand il démarre.",
+  "summary": "Ce Dockerfile crée une image Docker basée sur Alpine Linux qui exécute lazydocker, un gestionnaire Docker interactif. Il installe d'abord l'interface Docker CLI et ses dépendances, puis télécharge et configure lazydocker en tant que point d'entrée principal du conteneur.",
   "explanations": {
-    "1": "Cette directive indique à Docker d'utiliser une version récente du parseur Dockerfile (1.7-labs) qui active des fonctionnalités expérimentales avancées.",
-    "7": "ARG définit une variable de build qu'on peut passer à la compilation avec --build-arg ; ici elle fixe la version de lazydocker, ce qui rend facile de mettre à jour juste cette ligne au lieu de chercher dans tout le fichier.",
-    "11": "apk add --no-cache télécharge et installe les paquets système directement sans les garder en cache local, ce qui garde l'image plus petite.",
-    "13": "curl -Lo télécharge le fichier depuis l'URL en ligne et le sauvegarde sous le nom /tmp/lazydocker.tar.gz.",
-    "15": "tar -xzf décompresse l'archive gzip et extrait le fichier lazydocker dans le répertoire /tmp.",
-    "16": "install copie le binaire lazydocker vers /usr/local/bin avec les permissions exécutables (0755), le rendant accessible depuis n'importe où.",
-    "19": "ENTRYPOINT configure le conteneur pour lancer lazydocker automatiquement au démarrage, sans qu'on ait à le spécifier à chaque fois."
+    "1": "La directive syntax indique à Docker d'utiliser une version spécifique du parser Dockerfile avec les fonctionnalités lab activées, ce qui permet des syntaxes avancées.",
+    "7": "ARG définit une variable de construction qui peut être surpassée au moment du build; ici elle stocke le numéro de version de lazydocker pour faciliter les mises à jour futures.",
+    "11": "apk add avec --no-cache installe des paquets Alpine sans garder le cache d'index en mémoire, ce qui réduit la taille finale de l'image.",
+    "13": "curl télécharge le binaire compilé de lazydocker depuis GitHub en utilisant la version définie dans la variable LAZYDOCKER_VERSION.",
+    "14": "La chaîne ${LAZYDOCKER_VERSION} se substitue à la valeur définie en ARG, construisant dynamiquement l'URL du fichier à télécharger.",
+    "15": "tar -xzf décompresse l'archive téléchargée; le drapeau -C /tmp change le répertoire de destination pour éviter de polluer la racine.",
+    "16": "install place le binaire lazydocker dans /usr/local/bin avec les permissions d'exécution (0755) pour qu'il soit accessible dans le PATH du système.",
+    "19": "ENTRYPOINT configure lazydocker comme programme principal qui s'exécute automatiquement au démarrage du conteneur, sans possibilité de remplacement facile par l'utilisateur."
   }
 }

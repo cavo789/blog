@@ -1,17 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T19:13:59.927Z",
+  "generated": "2026-12-26T08:53:37.319Z",
   "source": "settings-hooks-example.json",
-  "sourceHash": "36d834bff8eb3fae24135c1686895c4d001db706",
+  "sourceHash": "6fa57fa58d15ed67212a0751afc2298f00fdeb99",
   "lang": "json",
-  "summary": "This configuration file sets up security permissions and automated hooks for a development environment. It blocks access to sensitive files like environment variables and private keys, then defines three types of automated checks: allowing pytest commands before tool execution, running a Python linter on modified Python files after writes, and executing tests when the session stops.",
+  "textLang": "en",
+  "summary": "This configuration file sets up security policies and automated checks for a development environment. It blocks access to sensitive files like environment variables and private keys, then uses hooks to automatically run tests when certain operations happen—allowing pytest commands before tool execution, linting Python files after they're written, and running the full test suite when stopping.",
   "explanations": {
-    "3": "This denies read access to three categories of files: .env files (which contain secrets), any .key files anywhere in the project (private keys), and anything in a secrets folder.",
-    "8": "The matcher \"Bash\" means this hook applies when a Bash command tool is about to be used.",
-    "12": "This extracts the command from the incoming request, checks if it starts with 'pytest', and if so, outputs a permission decision to allow it to run.",
-    "19": "The matcher \"Write|Edit\" means this hook triggers after either a file write or edit operation completes.",
-    "23": "This extracts the file path that was modified, checks if it's a Python file (.py), and if so, runs the ruff linter to check for code quality issues.",
-    "30": "This hook runs when the session stops, executing pytest in quiet mode to run all tests before shutdown."
+    "3": "This denies read access to .env files, .key files anywhere in the project, and anything in the secrets folder—these typically contain sensitive credentials we don't want exposed.",
+    "12": "This hook extracts the command being run from the input, checks if it starts with 'pytest', and if so, allows it to proceed by returning an 'allow' permission decision.",
+    "23": "This hook extracts the file path being written to, checks if it's a Python file (ends in .py), and if so, runs ruff (a code linter) on it to catch style and logic errors before the file is saved."
   }
 }

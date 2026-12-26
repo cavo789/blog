@@ -11,6 +11,9 @@ date: 2026-08-28
 ai_assisted: true
 language: fr
 blueskyRecordKey: 3mu4sz2et3c2u
+updates:
+  - date: 2026-12-26
+    note: "Fixed the hooks example: the ruff and pytest hooks now exit with code 2, the only exit code that sends their failure back to Claude."
 ---
 
 ![Claude Code - From Slash Commands to a Layered Workflow](/img/v2/vibe_coding_claude.webp)
@@ -184,11 +187,21 @@ Quatre idées à reprendre, quel que soit le langage du projet :
   tourne.
 - **`PostToolUse`** réagit dès qu'un fichier Python est écrit ou modifié : il lance `ruff check` sur
   ce seul fichier, immédiatement, au lieu d'attendre que le lecteur — ou un job de CI — s'en
-  aperçoive plus tard.
+  aperçoive plus tard. L'édition a déjà eu lieu, donc rien n'est bloqué : le code de sortie 2
+  transmet les constats à Claude.
 - **`Stop`** se déclenche une fois, quand Claude considère une tâche terminée et s'apprête à rendre
   la main — le dernier point de contrôle, pas un par édition. Ici, il relance toute la suite de
-  tests ; si `pytest` échoue, le code de sortie non nul du hook indique à Claude que son tour n'est
-  pas vraiment fini, et pourquoi. C'est le seul hook capable de contredire un « j'ai terminé ».
+  tests ; si `pytest` échoue, le hook sort avec le code 2, ce qui indique à Claude que son tour n'est
+  pas vraiment fini, et pourquoi. C'est le seul des quatre capable de contredire un « j'ai terminé ».
+
+<AlertBox variant="caution" title="Seul le code de sortie 2 bloque">
+`pytest` et `ruff` sortent avec le code 1 quand ils trouvent un problème, et Claude Code traite ça
+comme un hook en échec, pas comme un refus : il continue. C'est pour ça que les deux commandes se
+terminent par `>&2 || exit 2`, ce qui transforme n'importe quel échec en échec bloquant et envoie la
+sortie à Claude. La
+[référence des hooks](https://code.claude.com/docs/en/hooks#exit-code-2-behavior-per-event) liste ce
+que fait le code de sortie 2 pour chaque événement.
+</AlertBox>
 
 <AlertBox variant="note" title="Un hook est un plancher, pas un substitut">
 Un hook ne se déclenche que sur la forme de tool call à laquelle il est associé — il ne comprend pas

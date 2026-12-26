@@ -1,50 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-13T09:13:42.855Z",
-  "durationMs": 35560,
+  "generated": "2026-12-26T08:55:26.150Z",
+  "durationMs": 25843,
   "source": "index.md",
-  "sourceHash": "9f6b94d3691ea316556c24eb1f5349dba60f081e",
+  "sourceHash": "2cbc1fdb06a95fd80659bfd379ff75b457ec9aad",
   "questions": [
     {
-      "question": "docker terminal dashboard no install containerized",
+      "question": "terminal dashboard for Docker containers, images, volumes and networks without installing lazydocker on the host",
       "anchor": ""
     },
     {
-      "question": "lazydocker live log streaming pane without docker logs command",
+      "question": "What does the lazydocker dashboard look like with live CPU/memory stats and streaming logs?",
       "anchor": "the-dashboard-running"
     },
     {
-      "question": "lazydocker group containers by compose service vim keybindings",
+      "question": "how to view a container's logs in lazydocker just by selecting it",
       "anchor": "what-lazydocker-actually-shows"
     },
     {
-      "question": "lazydocker dockerfile mount docker.sock TTY interactive terminal",
+      "question": "lazydocker containers grouped by compose service name when compose.yaml is present",
+      "anchor": "what-lazydocker-actually-shows"
+    },
+    {
+      "question": "How do I run lazydocker inside a Docker container using Docker-out-of-Docker with the host socket?",
       "anchor": "containerizing-it"
     },
     {
-      "question": "zsh function lazydocker mount current folder compose.yaml",
+      "question": "why does the lazydocker image need the Docker CLI and docker compose installed inside it?",
+      "anchor": "containerizing-it"
+    },
+    {
+      "question": "lazydocker container exits immediately without -it / tty",
+      "anchor": "containerizing-it"
+    },
+    {
+      "question": "How do I create a lazydocker shell function for zsh/bash that shows the containers for the project I'm in?",
       "anchor": "the-global-wrapper"
     },
     {
-      "question": "lazydocker customize keybindings config",
-      "anchor": "customize"
+      "question": "lazydocker wrapper mount current directory so it finds the right compose.yaml",
+      "anchor": "the-global-wrapper"
     },
     {
-      "question": "lazydocker vs docker exec shell function quick container tasks",
+      "question": "When should I use my dex functions to jump into a container vs opening lazydocker?",
       "anchor": "my-dex-function-vs-lazydocker"
     },
     {
-      "question": "do I still need Docker Desktop with lazydocker",
+      "question": "Does lazydocker make Docker Desktop unnecessary?",
       "anchor": "does-docker-desktop-still-earn-its-place"
-    },
-    {
-      "question": "lazydocker containerized docker-out-of-docker dockercli inside image",
-      "anchor": "key-takeaways"
-    },
-    {
-      "question": "lazydocker terminal dashboard docker compose workflow",
-      "anchor": "conclusion"
     }
   ]
 }

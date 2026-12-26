@@ -1,16 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-24T06:36:01.461Z",
+  "generated": "2026-12-26T08:54:05.707Z",
   "source": "Dockerfile.scratch",
-  "sourceHash": "05eeb6bd48f6f240320405bffd7b652d8be89942",
+  "sourceHash": "c214e7189d7829b5c1e70c1ae5ce27c1ac230b2c",
   "lang": "scratch",
   "textLang": "en",
-  "summary": "This Dockerfile builds a Go application in two stages to create a tiny, efficient container. First, it compiles the Go code into a standalone binary with no external dependencies, then it copies just that binary into an almost-empty container, resulting in a final image that's just a few megabytes instead of hundreds.",
+  "summary": "This Dockerfile creates a minimal container image for a Go application using a two-stage build process. First, it compiles the Go code into a static binary in a full Alpine Linux environment, then it copies just that binary into an empty 'scratch' image, resulting in a tiny final container that can only run the compiled server.",
   "explanations": {
-    "3": "This pulls the official Go 1.22 image based on Alpine Linux (a tiny Linux distribution) and labels it 'builder' so we can reference it later.",
-    "9": "CGO_ENABLED=0 disables C bindings so the binary has zero external dependencies; GOOS=linux ensures it runs on Linux; the -ldflags strip debug symbols to make the binary smaller; -o server names the compiled output file.",
-    "11": "This starts a new stage with 'scratch', which is literally an empty container—just enough to run a binary with no OS or libraries.",
-    "13": "This copies the compiled 'server' binary from the first stage (builder) into the final empty container so it has something to run."
+    "3": "We're starting with an official Go compiler image based on Alpine Linux (a tiny Linux distribution), and naming this build stage 'builder' so we can reference it later.",
+    "9": "We're compiling the Go program with special flags: CGO_ENABLED=0 makes it not depend on C libraries, GOOS=linux targets Linux, -a forces a rebuild, and -ldflags removes debug symbols to shrink the binary.",
+    "11": "We switch to 'scratch', which is Docker's name for a completely empty container with nothing in it—not even an operating system—so our final image only contains what we explicitly add.",
+    "13": "We copy the compiled server binary from the builder stage into the scratch image, so the final container has only the executable and nothing else."
   }
 }

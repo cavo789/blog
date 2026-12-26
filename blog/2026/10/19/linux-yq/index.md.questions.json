@@ -1,58 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:41:30.554Z",
-  "durationMs": 24667,
+  "generated": "2026-12-26T09:01:06.383Z",
+  "durationMs": 90449,
   "source": "index.md",
-  "sourceHash": "724fd21c979af48f743503bf00146906ec89b763",
+  "sourceHash": "740ae7cab7a1edf150a95ee2efc8583b40d8b4e6",
   "questions": [
     {
-      "question": "jq but for yaml command line",
+      "question": "How do I query and edit Docker Compose and CI YAML files from the terminal the way jq works for JSON?",
       "anchor": ""
     },
     {
-      "question": "which yq to install mikefarah go vs python version",
+      "question": "apt install yq on Debian/Ubuntu installs the wrong tool — how do I get the Go version instead?",
       "anchor": "what-yq-is--and-which-one"
     },
     {
-      "question": "run yq inside a docker container without installing it on the host",
-      "anchor": "seeing-it-in-action-with-docker"
-    },
-    {
-      "question": "yq shell function alias that mounts current directory into container",
+      "question": "How do I run yq through a Docker shell function that mounts my current directory and keeps edited files owned by me?",
       "anchor": "install--or-just-alias"
     },
     {
-      "question": "extract a specific service image tag from docker-compose.yaml in the terminal",
+      "question": "yq get all images from every service in compose.yaml",
       "anchor": "reading-values"
     },
     {
-      "question": "yq filter compose services that have a ports key",
+      "question": "How do I filter a compose file to only show services that define ports?",
       "anchor": "filtering-and-selecting"
     },
     {
-      "question": "how to change a value in a yaml file in place from the command line like jq -i",
+      "question": "yq -i change a service image version in place",
       "anchor": "editing-in-place"
     },
     {
-      "question": "get all port mappings from a docker-compose file",
+      "question": "How do I read YAML from stdin and pipe it into yq instead of passing a filename?",
+      "anchor": "reading-from-stdin-and-piping"
+    },
+    {
+      "question": "extract all port mappings from docker-compose.yml with yq",
       "anchor": "extract-all-port-mappings"
     },
     {
-      "question": "check if a key exists in yaml before running a replace command",
+      "question": "How do I check if a key exists in a YAML file with yq before using its value?",
       "anchor": "check-if-a-key-exists-before-using-it"
     },
     {
-      "question": "bump a version number across a CI pipeline yaml file without sed",
+      "question": "How do I update a version number across a CI YAML file with yq instead of a sed one-liner?",
       "anchor": "update-a-version-across-a-ci-file"
     },
     {
-      "question": "convert yaml to json in terminal without python or ruby",
-      "anchor": "convert-yaml-to-json"
+      "question": "merge two YAML files into one with yq",
+      "anchor": "merge-two-yaml-files"
     },
     {
-      "question": "use jq query syntax directly on yaml files",
-      "anchor": "the-jq-crossover"
+      "question": "convert YAML to JSON with yq",
+      "anchor": "convert-yaml-to-json"
     }
   ]
 }

@@ -1,50 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:44:03.706Z",
-  "durationMs": 37914,
+  "generated": "2026-12-26T09:21:00.657Z",
+  "durationMs": 62077,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "2127900a31131cf2a8fa2fd611c99312b2b5c960",
+  "sourceHash": "658ca95b3a75de291400c677de651e9e8a3a24f2",
   "questions": [
     {
-      "question": "nettoyer tags Docusaurus en masse frontmatter yaml",
+      "question": "Plus de 200 articles et un chaos de tags sur Docusaurus, comment automatiser le nettoyage sans tout faire à la main ?",
       "anchor": ""
     },
     {
-      "question": "lister tous les tags d'un blog Docusaurus avec leur fréquence d'usage",
+      "question": "make tags-manager ARGS=\"list\" doublons probables tags Docusaurus",
       "anchor": "seeing-the-suggestions"
     },
     {
-      "question": "script python renommer supprimer tags markdown sans casser le frontmatter",
+      "question": "Comment renommer ou supprimer un tag Docusaurus sans casser le formatage du frontmatter YAML ?",
       "anchor": "the-solution-a-smart-tag-manager"
     },
     {
-      "question": "détecter variations de casse et pluriels entre tags Docusaurus",
+      "question": "Comment repérer les variations de casse, de singulier/pluriel et les sous-chaînes entre les tags ?",
       "anchor": "smart-suggestions"
     },
     {
-      "question": "docker run python:3.14-slim -v .:/app script tags markdown",
+      "question": "Comment exécuter le gestionnaire de tags dans Docker sans installer les dépendances Python sur la machine hôte ?",
       "anchor": "how-to-run-it-docker-first"
     },
     {
-      "question": "python-frontmatter oyaml parser tags Docusaurus",
+      "question": "Comment utiliser la cible Makefile tags-manager au lieu de retenir la longue commande docker run ?",
+      "anchor": "how-to-run-it-docker-first"
+    },
+    {
+      "question": "script Python complet .scripts/tags-manager.py gestion des tags Docusaurus",
       "anchor": "the-script"
     },
     {
-      "question": "renommer un tag Docusaurus dans tous les fichiers markdown",
+      "question": "make tags-manager ARGS=\"rename snippets,snippet\" fusionner deux tags",
       "anchor": "more-examples"
     },
     {
-      "question": "supprimer un tag Docusaurus de tous les articles",
+      "question": "Comment supprimer un tag inutile avec make tags-manager ARGS=\"delete draft\" ?",
       "anchor": "more-examples"
     },
     {
-      "question": "tags Docusaurus incohérents majuscules singulier pluriel comment nettoyer",
-      "anchor": ""
+      "question": "Comment configurer Docusaurus nativement pour imposer des règles plus strictes sur les tags ?",
+      "anchor": "more-examples"
     },
     {
-      "question": "auditer tags blog Docusaurus régulièrement",
+      "question": "Comment auditer rapidement ses tags et garder le catalogue propre au fil du temps ?",
       "anchor": "conclusion"
     }
   ]

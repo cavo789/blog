@@ -11,6 +11,8 @@ language: fr
 updates:
   - date: 2026-11-08
     note: "The /usr/local/bin wrapper script is now a lazydocker shell function for zsh and bash (~/.zsh/fns or ~/.bash/fns); config.yml is mounted automatically when present."
+  - date: 2026-12-26
+    note: "Updated the base image from Alpine 3.20, no longer supported since April 2026, to Alpine 3.25."
 ai_assisted: true
 ---
 
@@ -89,7 +91,7 @@ Le code est identique pour zsh et bash ; seuls le dossier et le chargeur diffèr
   <Snippet filename="lazydocker.zsh" source="./files/lazydocker.sh" defaultOpen={false} />
 </ProjectSetup>
 
-**2. Chargez le dossier depuis `~/.zshrc`.** Déjà fait si vous avez suivi l'un de mes articles « Ollama au quotidien ». Sinon, ajoutez à la fin de `~/.zshrc` :
+**2. Chargez le dossier depuis `~/.zshrc`.** Déjà fait si vous avez suivi l'un de mes articles <Link to="/series/ollama-daily-use">« Ollama au quotidien »</Link>. Sinon, ajoutez à la fin de `~/.zshrc` :
 
 ```zsh title="~/.zshrc"
 for fn_file in ~/.zsh/fns/*.zsh; do
@@ -202,4 +204,4 @@ En pratique, depuis que j'ai installé lazydocker, j'ouvre cette fenêtre peut-�
 
 ## Conclusion {#conclusion}
 
-`dex`, `dstop` et `dlogs` restent exactement ce que je dégaine dès que je sais ce que je veux faire. lazydocker comble le vide juste avant ce moment — le réflexe « laissez-moi juste regarder une seconde » auquel un menu fuzzy-finder n'est pas fait pour répondre. Et comme ce n'est qu'un container de plus qui partage un socket, il s'intègre dans le même modèle mental que l'article DooD sans ajouter un seul concept nouveau — juste un nouveau dashboard posé sur un mécanisme déjà compris. Prochaine étape : la version navigateur de cette même idée, pour les fois où le terminal n'est pas l'outil que quelqu'un d'autre a sous les yeux.
+`dex`, `dstop` et `dlogs` restent exactement ce que je dégaine dès que je sais ce que je veux faire. lazydocker comble le vide juste avant ce moment — le réflexe « laissez-moi juste regarder une seconde » auquel un menu fuzzy-finder n'est pas fait pour répondre. Et comme ce n'est qu'un container de plus qui partage un socket, il s'intègre dans le même modèle mental que l'article DooD sans ajouter un seul concept nouveau — juste un nouveau dashboard posé sur un mécanisme déjà compris. Prochaine étape : <Link to="/blog/portainer">Portainer</Link>, la version navigateur de cette même idée, pour les fois où le terminal n'est pas l'outil que quelqu'un d'autre a sous les yeux.

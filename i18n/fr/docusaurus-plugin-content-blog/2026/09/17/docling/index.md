@@ -12,6 +12,8 @@ ai_assisted: true
 updates:
   - date: 2026-11-08
     note: "docling-convert is now a shell function for zsh and bash (~/.zsh/fns or ~/.bash/fns); the Dockerfile and the conversion script live in ~/tools/docling."
+  - date: 2026-12-26
+    note: "The image no longer built because of a newer rapidocr, now capped below 3.10. Docling moves from 2.127.0 to 2.132.0, which fixes several published vulnerabilities."
 ---
 ![Docling - Convertir PDF, Word, PowerPoint, Excel et HTML en Markdown, accéléré par GPU](/img/v2/docling.webp)
 
@@ -57,7 +59,7 @@ Deux fichiers obtiennent un emplacement permanent, `~/tools/docling`, pour que l
 <Snippet filename="docling-convert.sh" source="./files/docling-convert.sh" defaultOpen={false} />
 </ProjectSetup>
 
-`ARG DOCLING_VERSION` fige la release exacte au lieu de laisser `pip` attraper la plus récente au moment du build — Docling sort une nouvelle version tous les quelques jours, et un build non figé donne une image différente à chaque reconstruction. Montez cet `ARG` quand vous voulez réellement la plus récente.
+`ARG DOCLING_VERSION` fige la release exacte au lieu de laisser `pip` attraper la plus récente au moment du build — Docling sort une nouvelle version tous les quelques jours, et un build non figé donne une image différente à chaque reconstruction. Montez cet `ARG` quand vous voulez réellement la plus récente, et convertissez un PDF juste après : une release peut basculer sur un autre modèle vision. La version 2.159.2, par exemple, cherche `ibm-granite/granite-docling-v2-500m`, donc la ligne `download-hf-repo` du Dockerfile doit changer avec elle.
 
 <AlertBox variant="note" title="Un nom de package, toute une liste de courses derrière">
 Depuis le printemps 2026, `docling` sur PyPI est un metapackage léger : l'installer tire `docling-slim[standard]`, et c'est *ça* qui amène les backends PDF, DOCX, PPTX, XLSX et HTML, PyTorch et les modèles de layout. Donc un simple `pip install docling` couvre toujours les cinq formats dont parle cet article, sans extras à retenir — mais c'est aussi pour ça que l'image est lourde. Si vous ne convertissez jamais que du `.docx`, par exemple, `pip install "docling-slim[cli,format-docx,models-local]"` vous donne une image beaucoup plus petite ; la liste complète des extras est sur [la page PyPI du projet](https://pypi.org/project/docling-slim/).
@@ -71,7 +73,7 @@ Pas de `compose.yaml` ici : les conversions passent par une fonction shell qui m
 $ docker build -t docling ~/tools/docling
 </Terminal>
 
-Attendez-vous à ce que celui-ci soit nettement plus long que celui de Markitdown : PyTorch, ses bibliothèques CUDA embarquées et les quatre modèles intégrés montent à une image de 8,3 Go ici. Ces modèles sont la partie qui mérite l'attention — ils sont téléchargés une seule fois, au build, et ils vivent *dans* l'image, donc un container `--rm` démarre avec tout ce qu'il lui faut et ne télécharge rien.
+Attendez-vous à ce que celui-ci soit nettement plus long que celui de Markitdown : PyTorch, ses bibliothèques CUDA embarquées et les quatre modèles intégrés montent à une image de 8,7 Go ici. Ces modèles sont la partie qui mérite l'attention — ils sont téléchargés une seule fois, au build, et ils vivent *dans* l'image, donc un container `--rm` démarre avec tout ce qu'il lui faut et ne télécharge rien.
 
 Optionnellement, si vous voulez vérifier que l'image est correcte, lancez simplement `docker run --rm docling --help` — [la documentation](https://docling-project.github.io/docling/) couvre chaque flag listé.
 
@@ -94,7 +96,7 @@ Il reste un script bash volontairement : votre shell ne charge qu'une courte fon
   <Snippet filename="docling-convert.zsh" source="./files/docling-convert.fn.sh" defaultOpen={false} />
 </ProjectSetup>
 
-**2. Chargez le dossier depuis `~/.zshrc`.** Déjà fait si vous avez suivi un de mes articles « Ollama au quotidien ». Sinon, ajoutez à la fin de `~/.zshrc` :
+**2. Chargez le dossier depuis `~/.zshrc`.** Déjà fait si vous avez suivi un de mes articles <Link to="/series/ollama-daily-use">« Ollama au quotidien »</Link>. Sinon, ajoutez à la fin de `~/.zshrc` :
 
 ```zsh title="~/.zshrc"
 for fn_file in ~/.zsh/fns/*.zsh; do

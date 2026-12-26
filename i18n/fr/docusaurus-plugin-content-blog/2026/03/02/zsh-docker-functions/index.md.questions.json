@@ -1,51 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:45:01.716Z",
+  "generated": "2026-12-26T09:21:51.155Z",
+  "durationMs": 45494,
   "source": "index.md",
-  "sourceHash": "b62d66f0a796ff4675cfceb540f49ca8054aec29",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:13:29.545Z",
-    "articleHash": "dc4cc1bd7369a172612a0ec1e783e8c586e3af00",
-    "questionsHash": "bcb89dfcadfb8a32",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "d5972ece7e5df9d2892d7916f53e516a745f4944",
   "questions": [
     {
-      "question": "workflow zsh docker fzf gestion interactive sans retenir de commandes",
+      "question": "fonctions ZSH interactives pour Docker sans retenir les commandes ni les ID de containers",
       "anchor": ""
     },
     {
-      "question": "comment ouvrir une session dans un container docker actif via fzf et zsh ?",
+      "question": "comment ouvrir un nouveau terminal dans un container Docker en cours d'exécution sans chercher son nom ?",
       "anchor": "start-a-new-terminal-session-in-a-running-docker-container"
     },
     {
-      "question": "comment arrêter plusieurs containers docker en même temps avec la sélection multi dans fzf ?",
+      "question": "comment ouvrir une session root dans un container Docker avec Ctrl+R pendant la sélection fzf ?",
+      "anchor": "start-a-new-terminal-session-in-a-running-docker-container"
+    },
+    {
+      "question": "comment arrêter plusieurs containers Docker en même temps avec Tab dans fzf ?",
       "anchor": "stop-one-or-more-running-docker-containers"
     },
     {
-      "question": "consulter les logs d'un container docker avec recherche visuelle et zsh",
+      "question": "comment voir la consommation CPU et mémoire d'un container avant de décider de l'arrêter ?",
+      "anchor": "stop-one-or-more-running-docker-containers"
+    },
+    {
+      "question": "comment consulter les logs d'un container Docker arrêté avec une fonction ZSH et fzf ?",
       "anchor": "access-logs-of-a-running-docker-container"
     },
     {
-      "question": "nettoyage automatique des containers, images, volumes et réseaux docker orphelins via zsh",
+      "question": "nettoyer containers, images, volumes et réseaux Docker inutilisés depuis ZSH",
       "anchor": "clean-up-unused-docker-containers-images-volumes-and-networks"
     },
     {
-      "question": "lancer un nouveau container docker depuis le terminal avec interface fzf",
+      "question": "comment créer un nouveau container Docker de façon interactive depuis ZSH ?",
       "anchor": "creating-a-new-container"
     },
     {
-      "question": "existe-t-il une fonction unique pour piloter tous les workflows docker dans zsh ?",
+      "question": "une seule fonction ZSH pour gérer tous mes containers Docker ?",
       "anchor": "one-to-rule-them-all"
     },
     {
-      "question": "ajout des scripts zsh docker et fzf dans .zshrc ou fichier dédié",
+      "question": "installer fzf avec apt sur Debian pour utiliser ces fonctions ZSH Docker",
+      "anchor": "how-to-install"
+    },
+    {
+      "question": "faut-il ajouter ces fonctions dans .zshrc ou dans un fichier séparé ?",
       "anchor": "how-to-install"
     }
   ]

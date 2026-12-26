@@ -1,22 +1,24 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-11-08T10:59:56.050Z",
+  "generated": "2026-12-26T09:18:48.525Z",
   "source": "Dockerfile",
-  "sourceHash": "83b6e18d8856318e9e010fe5c602492b0eb3e025",
+  "sourceHash": "e6a8e883b4e332aabfbc04b3e6aeffb3d760f878",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile configure un conteneur Python 3.13 minimal avec DuckDB CLI préinstallé. Il télécharge la version spécifiée de l'exécutable DuckDB depuis GitHub, crée un utilisateur non-root nommé developer pour la sécurité, et configure duckdb comme point d'entrée par défaut.",
+  "summary": "Ce Dockerfile construit une image Docker basée sur Python 3.13 qui télécharge et installe le CLI DuckDB comme binaire précompilé plutôt que comme package Python. Il configure ensuite un utilisateur non-root appelé developer avec les UID/GID spécifiés et établit duckdb comme point d'entrée de l'image.",
   "explanations": {
-    "1": "La directive syntax active les fonctionnalités expérimentales du builder Dockerfile (syntax=docker/dockerfile:1.7-labs), ce qui permet d'utiliser certaines instructions avancées.",
-    "5": "ENV avec des antislashes continuées établit trois variables d'environnement Python importantes : PYTHONDONTWRITEBYTECODE empêche la création de fichiers .pyc, PYTHONUNBUFFERED force l'affichage immédiat des logs, et PIP_DISABLE_PIP_VERSION_CHECK désactive les vérifications de version de pip.",
-    "9": "ARG déclare une variable de build utilisable lors de la construction ; UID=1000 est la valeur par défaut qui peut être surchargée via --build-arg UID=... lors du docker build.",
-    "11": "DUCKDB_VERSION est un argument passé à la chaîne de téléchargement ligne 18, permettant de changer facilement la version sans modifier le script.",
-    "15": "apt-get update est chaîné avec les installations pour éviter la mise en cache périmée des métadonnées de paquets dans une couche antérieure.",
-    "17": "curl -fsSL télécharge silencieusement (-s -S -L) et échoue immédiatement (-f) en cas d'erreur HTTP ; le pipe vers tar -xz extrait directement l'archive en mémoire sans fichier intermédiaire.",
-    "21": "rm -rf /var/lib/apt/lists/* supprime les caches de paquets APT pour réduire la taille finale de l'image Docker.",
-    "23": "groupadd crée un groupe système avec le GID fourni ; useradd crée l'utilisateur developer dans ce groupe avec nologin comme shell (empêche la connexion SSH directe).",
-    "26": "WORKDIR établit /workspace comme répertoire de travail par défaut pour les commandes futures et les utilisateurs entrant dans le conteneur.",
-    "28": "USER developer bascule tous les processus suivants pour s'exécuter sous cet utilisateur non-root au lieu de root, renforçant la sécurité du conteneur."
+    "1": "La directive syntax indique à Docker d'utiliser la syntaxe Dockerfile améliorée version 1.7-labs, qui déverrouille des fonctionnalités expérimentales comme les stages de build.",
+    "5": "PYTHONDONTWRITEBYTECODE empêche Python de générer des fichiers .pyc, ce qui réduit la taille de l'image et améliore les performances lors de la construction.",
+    "6": "PYTHONUNBUFFERED force Python à envoyer les sorties directement sans buffering, ce qui est utile pour voir les logs en temps réel dans les conteneurs.",
+    "7": "PIP_DISABLE_PIP_VERSION_CHECK supprime les vérifications de mise à jour de pip au démarrage, ce qui accélère l'installation des dépendances.",
+    "9": "ARG crée une variable de build que tu peux passer lors de la construction avec --build-arg UID=... ; elle sert à créer l'utilisateur avec ce UID spécifique.",
+    "11": "DUCKDB_VERSION est un argument de build qui permet de pincer la version du binaire DuckDB téléchargé.",
+    "17": "curl avec -fsSL télécharge silencieusement le fichier tar.gz depuis GitHub ; le pipe | envoie directement le flux vers tar pour l'extraire sans créer de fichier temporaire.",
+    "21": "rm -rf /var/lib/apt/lists/* supprime les caches de package apt après l'installation pour réduire la taille de l'image.",
+    "23": "groupadd crée un groupe système avec le GID spécifié ; useradd crée ensuite un utilisateur non-root qui appartient à ce groupe et ne peut pas ouvrir de session shell interactive.",
+    "26": "WORKDIR défini /workspace comme répertoire courant par défaut quand le conteneur démarre.",
+    "28": "USER developer bascule vers l'utilisateur developer pour toutes les commandes suivantes, améliorant la sécurité en évitant d'exécuter duckdb en tant que root.",
+    "30": "ENTRYPOINT configure le conteneur pour exécuter duckdb comme commande principale ; toute agrument passé au docker run sera transmis à duckdb."
   }
 }

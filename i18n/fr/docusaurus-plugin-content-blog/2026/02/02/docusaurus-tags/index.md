@@ -113,6 +113,6 @@ Besoin de plus d'infos ? Lisez la documentation officielle [Tags File](https://d
 
 ## Conclusion {#conclusion}
 
-Garder un blog organisé est un travail permanent. Avec ce script, je peux auditer mes tags rapidement et m'assurer que `Docusaurus` ne devienne pas `docusaurus` ou `DocuSaurus` avec le temps.
+Garder un blog organisé est un travail permanent. Avec ce script, je peux auditer mes tags rapidement et m'assurer que `Docusaurus` ne devienne pas `docusaurus` ou `DocuSaurus` avec le temps. Garder le catalogue propre, c'est la moitié du boulot ; choisir les bonnes entrées pour chaque article, c'est l'autre moitié, et c'est désormais <Link to="/blog/ollama-tag-suggester">un modèle Ollama local qui me le revérifie</Link>.
 
 N'hésitez pas à récupérer le script et à l'adapter à votre propre générateur de site statique !

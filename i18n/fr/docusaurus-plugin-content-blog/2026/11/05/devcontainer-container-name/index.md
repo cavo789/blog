@@ -76,4 +76,4 @@ Alors vous n'avez pas besoin de `runArgs` du tout (VS Code l'ignore dans ce mode
 
 ## Conclusion {#conclusion}
 
-Deux lignes dans `devcontainer.json`, et le `serene_ganguly` aléatoire devient `docusaurus-devcontainer`, bien rangé sous `blog-devcontainer` dans Docker Desktop. Je les ajoute maintenant à chaque nouveau devcontainer, juste après la clé `name`.
+Deux lignes dans `devcontainer.json`, et le `serene_ganguly` aléatoire devient `docusaurus-devcontainer`, bien rangé sous `blog-devcontainer` dans Docker Desktop. Je les ajoute maintenant à chaque nouveau devcontainer, juste après la clé `name`, avec les <Link to="/blog/devcontainer-tips">autres astuces devcontainer</Link> que j'utilise tous les jours.

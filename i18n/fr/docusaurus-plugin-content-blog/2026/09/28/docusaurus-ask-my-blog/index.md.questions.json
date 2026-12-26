@@ -1,54 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T16:08:23.010Z",
-  "durationMs": 31374,
+  "generated": "2026-12-26T09:36:38.560Z",
+  "durationMs": 45421,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "85180e862fb69e4544d802f46f499efc70b9c503",
+  "sourceHash": "917101e2e1764f01564c9cc11787430e534fc03d",
   "questions": [
     {
-      "question": "recherche blog statique ne trouve rien vocabulaire lecteur différent de celui de l'auteur",
+      "question": "recherche blog statique sans embeddings, sans clé d'API, sans base vectorielle — BM25 au build suffit ?",
       "anchor": ""
     },
     {
-      "question": "page hub questions par sujet blog docusaurus",
+      "question": "qu'est-ce que j'obtiens avec un hub de questions par tag qui affiche le nombre de questions classées pour Docker, AI, Bash ou WSL ?",
       "anchor": "what-you-get"
     },
     {
-      "question": "recherche sémantique dans le navigateur sans embedding sans clé d'API",
+      "question": "si la génération prend environ 11 secondes par article au build, pourquoi la recherche reste instantanée sans modèle dans le navigateur ?",
       "anchor": "why-this-works-without-a-model-in-the-browser"
     },
     {
-      "question": "ollama local générer questions de recherche pour articles markdown",
+      "question": "comment faire générer à Ollama local 8 à 12 questions par article et les écrire dans un sidecar JSON committé à côté de l'article ?",
       "anchor": "generating-the-questions"
     },
     {
-      "question": "servir un index de questions sur blog statique trois manières différentes",
+      "question": "servir 2 160 questions de trois manières différentes dans Docusaurus",
       "anchor": "serving-2160-questions-three-different-ways"
     },
     {
-      "question": "interroger l'index de questions du blog depuis le terminal",
+      "question": "comment interroger l'index de questions depuis la ligne de commande ?",
       "anchor": "querying-the-index-from-the-command-line"
     },
     {
-      "question": "implémenter BM25 en quarante lignes de javascript sans dépendance",
+      "question": "BM25 en 40 lignes pour scorer les questions dans le navigateur",
       "anchor": "bm25-in-forty-lines"
     },
     {
-      "question": "éviter les doublons dans les questions générées par le LLM",
+      "question": "comment gérer les doublons quand un LLM rédige les questions pour 259 articles ?",
       "anchor": "the-duplicate-problem"
     },
     {
-      "question": "modifier à la main le fichier sidecar JSON des questions",
+      "question": "je peux modifier à la main les sidecars JSON générés, ou faut-il tout régénérer avec Ollama ?",
       "anchor": "sidecars-are-meant-to-be-hand-edited"
     },
     {
-      "question": "détecter la dérive quand un article a changé et les questions sont obsolètes",
+      "question": "comment détecter la dérive entre les articles et leurs questions générées ?",
       "anchor": "detecting-drift"
     },
     {
-      "question": "données structurées FAQ sur la page de sujet d'un blog",
+      "question": "comment embarquer des données structurées FAQ dans les pages de sujet de l'index ?",
       "anchor": "the-topic-pages-carry-faq-structured-data"
     }
   ]

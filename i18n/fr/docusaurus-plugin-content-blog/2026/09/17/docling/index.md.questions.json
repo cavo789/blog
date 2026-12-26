@@ -1,58 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:51:28.694Z",
-  "durationMs": 43777,
+  "generated": "2026-12-26T09:34:56.979Z",
+  "durationMs": 58825,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "b939cccb2df7f4aa97a27798ed38344e1b477d09",
+  "sourceHash": "dcb28f05b6f237f2b21978aa0707f310feecc920",
   "questions": [
     {
-      "question": "convertir PDF Word PowerPoint Excel HTML en markdown 100% local sans cloud",
+      "question": "Docling ou Markitdown pour convertir des documents sensibles en Markdown sans les envoyer en ligne ?",
       "anchor": ""
     },
     {
-      "question": "docling-convert pdf docx pptx xlsx html une seule commande",
+      "question": "PDF, DOCX, PPTX, XLSX et HTML en Markdown avec Docling : une seule commande pour les cinq ?",
       "anchor": "converting-five-formats"
     },
     {
-      "question": "pourquoi docling charge des modèles de layout pour le PDF mais un simple parser pour le DOCX",
+      "question": "Pourquoi Docling utilise des modèles de mise en page, de structure de tableaux et d'OCR pour les PDF, et pas pour les DOCX, PPTX, XLSX et HTML ?",
       "anchor": "what-docling-does-differently"
     },
     {
-      "question": "Dockerfile docling figer version PyPI metapackage extras",
+      "question": "Comment installer Docling en local dans Docker sans installer Python ni rien globalement sur ma machine ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "Comment figer la version de Docling dans le Dockerfile pour éviter une image différente à chaque reconstruction ?",
       "anchor": "create-our-docker-image"
     },
     {
-      "question": "docker build docling sans docker compose monter le dossier courant",
+      "question": "Comment construire l'image Docling avec docker build -t docling ~/tools/docling ?",
       "anchor": "build-the-image"
     },
     {
-      "question": "fonction shell zsh bash docling-convert disponible n'importe quel répertoire",
+      "question": "Comment rendre docling-convert disponible depuis n'importe quel dossier sous zsh ou bash ?",
       "anchor": "make-docling-convert-available-everywhere"
     },
     {
-      "question": "docling pipeline slow par défaut pourquoi pas fast",
+      "question": "Après une première conversion, où se retrouve le fichier Markdown généré par Docling ?",
+      "anchor": "first-conversion"
+    },
+    {
+      "question": "Pourquoi le pipeline lent est-il celui par défaut dans Docling ?",
       "anchor": "why-the-slow-pipeline-is-the-default"
     },
     {
-      "question": "accélérer conversion PDF docling GPU VRAM",
+      "question": "Comment mettre un GPU derrière le pipeline PDF de Docling pour utiliser la VRAM de mon serveur ?",
       "anchor": "optional--putting-a-gpu-behind-the-pdf-pipeline"
     },
     {
-      "question": "tableau disparu dans le markdown après conversion PDF docling",
-      "anchor": "if-that-table-doesnt-show-up"
-    },
-    {
-      "question": "taille image docker docling poids des cinq formats",
-      "anchor": "what-the-five-files-cost"
-    },
-    {
-      "question": "docling extraire les images d'un PDF vers le markdown",
-      "anchor": "a-word-on-images"
-    },
-    {
-      "question": "pourquoi il faut un toolkit autour de docling plutôt qu'un simple import python",
+      "question": "Pourquoi un toolkit est nécessaire pour utiliser un GPU avec Docling dans Docker ?",
       "anchor": "why-a-toolkit-is-needed-at-all"
     }
   ]

@@ -1,54 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T11:00:35.591Z",
-  "durationMs": 25438,
+  "generated": "2026-12-26T09:03:41.892Z",
+  "durationMs": 54808,
   "source": "index.md",
-  "sourceHash": "e71cf68c233148a11d6aad513f68abe9083f5748",
+  "sourceHash": "7581faa7d1b2179168ae69d228ae42bcf53809af",
   "questions": [
     {
-      "question": "query csv and json with sql no database server",
+      "question": "one SQL query instead of a pandas script to merge CSV and JSON files",
       "anchor": ""
     },
     {
-      "question": "duckdb join csv table with json file in one query",
+      "question": "How do I JOIN a CSV file and a JSON file in the same DuckDB query?",
       "anchor": "demo"
     },
     {
-      "question": "sql engine that reads csv files directly and infers schema without import",
+      "question": "window function query on a CSV file, no script needed",
+      "anchor": "demo"
+    },
+    {
+      "question": "Does DuckDB infer column types by sampling a file so I don't define a schema?",
       "anchor": "what-makes-duckdb-different"
     },
     {
-      "question": "duckdb cli docker image build no pip no apt",
+      "question": "query Parquet files directly as tables without importing them",
+      "anchor": "what-makes-duckdb-different"
+    },
+    {
+      "question": "How do I install DuckDB via Docker instead of the PyPI duckdb-cli package?",
       "anchor": "installation"
     },
     {
-      "question": "duckdb docker quick start two minute setup",
+      "question": "docker build -t duckdb-cli . with the three demo files",
       "anchor": "try-it-in-two-minutes"
     },
     {
-      "question": "duckdb shell function zsh bash works from any folder",
+      "question": "How do I load the duckdb function folder from my shell rc file so it works in both zsh and bash?",
       "anchor": "make-duckdb-available-everywhere"
     },
     {
-      "question": "duckdb mount current directory read-only relative paths in sql",
+      "question": "How does the duckdb function mount the current folder so SQL paths are relative to where I am?",
       "anchor": "working-with-duckdb"
     },
     {
-      "question": "duckdb interactive sql console docker",
+      "question": "open interactive DuckDB SQL shell with no arguments",
       "anchor": "the-interactive-console"
     },
     {
-      "question": "duckdb update delete csv --write flag",
+      "question": "Why can't I run UPDATE or DELETE by default, and when do I use --write?",
       "anchor": "update-and-delete-read-only-by-default---write-when-you-mean-it"
-    },
-    {
-      "question": "switch from jq to duckdb when you need a join or window function",
-      "anchor": "key-takeaways"
-    },
-    {
-      "question": "one-off sql query on local csv json files no import step",
-      "anchor": "conclusion"
     }
   ]
 }

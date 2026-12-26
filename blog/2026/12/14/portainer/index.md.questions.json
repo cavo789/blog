@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-17T07:53:35.350Z",
-  "durationMs": 19471,
+  "generated": "2026-12-26T09:04:13.979Z",
+  "durationMs": 32014,
   "source": "index.md",
-  "sourceHash": "9c4911f4ccc51be41ccc06c2de5111f0297ab33f",
+  "sourceHash": "e39d63f4e18a8d1615a66bbc653af7ba7b0fb00c",
   "questions": [
     {
-      "question": "browser-based docker dashboard for LAN access",
+      "question": "Portainer CE vs lazydocker — terminal UI or browser URL for checking containers?",
       "anchor": ""
     },
     {
-      "question": "Portainer REST API endpoint for listing containers",
+      "question": "What does Portainer's REST API return for the Containers page, and how do I get the login token to call it?",
       "anchor": "seeing-what-portainer-sees"
     },
     {
-      "question": "Portainer CE vs lazydocker what's the actual difference",
+      "question": "Portainer 3 Kubernetes Business Edition vs CE 2.45 LTS — when does LTS support end?",
       "anchor": "what-portainer-actually-is"
     },
     {
-      "question": "docker-compose.yml for Portainer CE mount /var/run/docker.sock",
+      "question": "How do I run the official Portainer image from a compose file with the Docker socket mounted and a persistent data volume?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "Portainer setup token window missed how to recover",
+      "question": "Portainer first run: setup token from docker logs, admin account at localhost:9443, self-signed certificate warning",
       "anchor": "first-run"
     },
     {
-      "question": "Portainer container logs stats exec shell",
+      "question": "Can I view live logs, stats, and open a shell in a container from Portainer instead of using docker logs / docker exec?",
       "anchor": "containers-logs-stats-and-a-shell"
     },
     {
-      "question": "paste compose file into Portainer stacks deploy",
+      "question": "deploy a stack by pasting compose.yaml into Portainer browser UI",
       "anchor": "stacks-deploy-a-composeyaml-from-the-browser"
     },
     {
-      "question": "Docker Desktop lazydocker Portainer comparison",
+      "question": "When should I pick Portainer over Docker Desktop or lazydocker for a single self-hosted Docker host?",
       "anchor": "docker-desktop-lazydocker-portainer-who-does-what"
     },
     {
-      "question": "Portainer exposed on LAN security risk self-signed cert",
+      "question": "Is it safe to expose Portainer on port 9443 beyond my LAN?",
       "anchor": "a-word-on-exposure"
     },
     {
-      "question": "point Portainer at another machine's docker daemon",
+      "question": "How do I add and manage another Docker machine from Portainer?",
       "anchor": "managing-another-machine"
     }
   ]

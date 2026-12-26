@@ -1,51 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:46:06.455Z",
-  "durationMs": 26932,
+  "generated": "2026-12-26T09:25:38.269Z",
+  "durationMs": 104893,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "510bd15bbbf3c168ed805f62284c729d36c7224a",
+  "sourceHash": "e5f892a7558733b182e0931815ce1ac01add9c4d",
   "questions": [
     {
-      "question": "convertir word excel pdf en markdown outil microsoft",
+      "question": "Quels formats Markitdown sait-il convertir : PDF, PowerPoint, Word, Excel, images, audio, HTML, CSV, JSON, XML et fichiers ZIP ?",
       "anchor": ""
     },
     {
-      "question": "md-convert convertir un docx en markdown depuis le terminal",
+      "question": "Pour un CSV ou une plage Excel à transformer en tableau Markdown, XLS2MD et CSV2MD sont-ils plus rapides que Markitdown dans Docker ?",
+      "anchor": ""
+    },
+    {
+      "question": "md-convert première conversion depuis n'importe quel dossier",
       "anchor": "first-conversion"
     },
     {
-      "question": "markitdown sans installer python ni dépendances globales",
+      "question": "Pourquoi installer Markitdown dans un container Docker plutôt que d'installer Python et ses dépendances en global ?",
       "anchor": "why-this-approach"
     },
     {
-      "question": "tuto installer markitdown docker pas à pas",
+      "question": "Une fois mes expérimentations terminées, je peux supprimer l'image et ne garder que le Dockerfile pour la recréer à la demande ?",
+      "anchor": "why-this-approach"
+    },
+    {
+      "question": "Installation de Markitdown avec Docker : dans quel ordre créer l'image puis mettre en place la fonction md-convert ?",
       "anchor": "installation"
     },
     {
-      "question": "dockerfile markitdown microsoft docker build image",
+      "question": "créer image Markitdown : docker build -t markitdown ~/tools/markitdown",
       "anchor": "create-our-docker-image"
     },
     {
-      "question": "fonction zsh bash md-convert docker mount dossier courant",
+      "question": "Comment choisir les extensions à inclure dans le Dockerfile pour ne pas alourdir l'image Markitdown ?",
+      "anchor": "create-our-docker-image"
+    },
+    {
+      "question": "fonction md-convert zsh bash : charger .zshrc ou .bashrc",
       "anchor": "make-md-convert-available-everywhere"
     },
     {
-      "question": "image docker markitdown jetable supprimer après conversion",
+      "question": "La fonction md-convert monte le dossier courant en lecture seule et sans privilèges : où est-ce défini ?",
+      "anchor": "make-md-convert-available-everywhere"
+    },
+    {
+      "question": "En résumé, comment convertir facilement des documents Word, Excel et PDF en Markdown avec Markitdown dans Docker, sans rien installer en global ?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "convertir xlsx en markdown docker sans python",
-      "anchor": ""
-    },
-    {
-      "question": "markitdown docker read-only sans privilèges",
-      "anchor": ""
-    },
-    {
-      "question": "commande ligne convertir csv json xml markdown markitdown",
-      "anchor": ""
     }
   ]
 }

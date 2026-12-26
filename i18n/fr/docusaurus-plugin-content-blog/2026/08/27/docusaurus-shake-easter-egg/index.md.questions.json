@@ -1,61 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T02:44:44.496Z",
+  "generated": "2026-12-26T09:28:30.427Z",
+  "durationMs": 55105,
   "source": "index.md",
-  "sourceHash": "626365faf2bc4c7e791b05a57a0bae68e3c16d31",
-  "durationMs": 117308,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:37:51.662Z",
-    "articleHash": "483895192153735314aac16d8f8c7da1fa0e50cb",
-    "questionsHash": "acd44cb5d0315b1c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "03a147f813f05ffd3e43cadd712db13abe8a0206",
   "questions": [
     {
-      "question": "easter egg secousse téléphone Chrome PWA suricate plein écran",
+      "question": "Comment créer un neuvième easter egg qui se déclenche en secouant le téléphone, sans clavier ni panneau DevTools ?",
+      "anchor": ""
+    },
+    {
+      "question": "secousse téléphone Android Chrome PWA installée mascotte plein écran 2 secondes",
       "anchor": "shake-your-phone-see-what-happens"
     },
     {
-      "question": "comment faire apparaître la mascotte en secouant le téléphone sans recharger la page",
-      "anchor": "shake-your-phone-see-what-happens"
-    },
-    {
-      "question": "calcul du jerk avec devicemotion pour détecter une secousse volontaire",
+      "question": "Pourquoi un seul seuil de jerk vaut mieux que des seuils séparés sur les axes x, y et z de devicemotion ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "pourquoi iOS Safari bloque la détection de mouvement des easter eggs",
+      "question": "Pourquoi iOS est-il laissé de côté alors que la permission de mouvement existe, puisqu'elle exige un tap ?",
       "anchor": "why-ios-is-left-out-on-purpose"
     },
     {
-      "question": "simuler une secousse de téléphone dans DevTools sur ordinateur",
+      "question": "Comment installer le composant de secousse une seule fois, globalement, dans Docusaurus sans route dédiée ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "Comment tester l'overlay de secousse depuis la console DevTools sur desktop, sans accéléromètre ?",
       "anchor": "testing-it-without-shaking-anything"
     },
     {
-      "question": "autoriser les capteurs de mouvement pour un site dans Chrome Android",
+      "question": "Secouer le téléphone ne déclenche rien, par où commencer pour débugger ?",
+      "anchor": "how-to-debug-if-the-shake-does-nothing"
+    },
+    {
+      "question": "Chrome Android bloque les capteurs de mouvement sans prévenir, où vérifier l'autorisation du site ?",
       "anchor": "1-allow-motion-sensors-for-the-site"
     },
     {
-      "question": "lire les valeurs brutes de l'accéléromètre via devicemotion",
+      "question": "Comment observer les données brutes du capteur pour voir ce que devicemotion renvoie vraiment ?",
       "anchor": "2-watch-the-raw-sensor-data"
     },
     {
-      "question": "corriger un damier PNG opaque au lieu d'un canal alpha généré par IA",
+      "question": "overlay secousse apparition tremblement disparition animation trois phases",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "Comment repérer un damier de transparence dessiné par un générateur d'images IA en pixels opaques dans les octets bruts du PNG ?",
       "anchor": "the-image-was-the-hard-part-not-the-code"
     },
     {
-      "question": "régler le seuil de jerk pour adapter la détection de secousse sur appareil réel",
+      "question": "Comment régler le seuil de jerk sur un vrai téléphone sans déclencher l'overlay à chaque geste ordinaire ?",
       "anchor": "tuning-the-jerk-threshold-on-a-real-phone"
-    },
-    {
-      "question": "ajouter une vibration haptique à une animation déclenchée par capteur",
-      "anchor": "why-it-works"
     }
   ]
 }

@@ -133,7 +133,7 @@ Le code est identique pour zsh et bash ; seuls le dossier et le loader changent.
   <Snippet filename="sshf.zsh" source="./files/sshf.zsh" defaultOpen={false} />
 </ProjectSetup>
 
-**2. Chargez le dossier depuis `~/.zshrc`.** Déjà fait si vous avez suivi un de mes articles « Ollama au quotidien ». Sinon, ajoutez à la fin de `~/.zshrc` :
+**2. Chargez le dossier depuis `~/.zshrc`.** Déjà fait si vous avez suivi un de mes articles <Link to="/series/ollama-daily-use">« Ollama au quotidien »</Link>. Sinon, ajoutez à la fin de `~/.zshrc` :
 
 ```zsh title="~/.zshrc"
 for fn_file in ~/.zsh/fns/*.zsh; do

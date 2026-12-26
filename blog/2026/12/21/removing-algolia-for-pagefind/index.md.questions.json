@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-21T07:41:33.803Z",
-  "durationMs": 27891,
+  "generated": "2026-12-26T09:04:55.520Z",
+  "durationMs": 41467,
   "source": "index.md",
-  "sourceHash": "e77e88266dd4918d744b860be18ea8ca0206aed2",
+  "sourceHash": "49db976d9103f6dd7546f91e4b594a7bcfc1f001",
   "questions": [
     {
-      "question": "docusaurus search bar ignores code blocks",
+      "question": "Can I replace Algolia DocSearch with Pagefind on a Docusaurus blog with no external account and no cost?",
       "anchor": ""
     },
     {
-      "question": "why does my docusaurus search return no results for CLI commands and docker image names",
+      "question": "Will Pagefind find tool names and CLI flags buried inside code blocks that Algolia DocSearch missed?",
       "anchor": "the-fix-proven"
     },
     {
-      "question": "pagefind docusaurus build time static index",
+      "question": "pagefind docusaurus theme — does it reuse the same DocSearch modal UI as Algolia?",
       "anchor": "enter-pagefind"
     },
     {
-      "question": "algolia docsearch crawler skips pre code selectors",
+      "question": "Why does Algolia DocSearch's crawler exclude <pre> and <code> blocks by default?",
       "anchor": "why-algolia-docsearch-fails-on-technical-blogs"
     },
     {
-      "question": "migrate docusaurus search from algolia to pagefind",
+      "question": "docusaurus algolia to pagefind migration — how many files actually change?",
       "anchor": "migration-what-changed"
     },
     {
-      "question": "which npm packages do I need for pagefind docusaurus",
+      "question": "package.json: what search packages do I remove and add when migrating from Algolia to Pagefind?",
       "anchor": "1-packagejson"
     },
     {
-      "question": "docusaurus.config.js plugins array add pagefind plugin",
+      "question": "How do I add the Pagefind plugin to the plugins array in docusaurus.config.js?",
       "anchor": "2-docusaurusconfigjs--plugins-array"
     },
     {
-      "question": "remove algolia docsearch themeConfig block docusaurus",
+      "question": "What Algolia block should I delete from themeConfig in docusaurus.config.js after switching to Pagefind?",
       "anchor": "3-docusaurusconfigjs--themeconfig"
     },
     {
-      "question": "docusaurus custom.css remove docsearch modal color variables",
+      "question": "Which Algolia modal CSS variable overrides in src/css/custom.css can I remove now?",
       "anchor": "4-srccsscustomcss"
     },
     {
-      "question": "how does pagefind index the static html output of docusaurus",
+      "question": "How does Pagefind index the site under the hood after `docusaurus build` generates the static HTML?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "pagefind docusaurus search broken in dev mode no results",
+      "question": "pagefind search returns \"No results\" in `docusaurus start` dev mode — why?",
       "anchor": "one-caveat-search-does-not-work-in-dev-mode"
     },
     {
-      "question": "pagefind webassembly blocked by content security policy CSP",
+      "question": "Why would a Content Security Policy that blocks WebAssembly break Pagefind search?",
       "anchor": "another-caveat-content-security-policy-blocks-webassembly"
     }
   ]

@@ -1,20 +1,21 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-11-08T10:56:19.054Z",
+  "generated": "2026-12-26T08:54:20.007Z",
   "source": "Dockerfile",
-  "sourceHash": "83b6e18d8856318e9e010fe5c602492b0eb3e025",
+  "sourceHash": "e6a8e883b4e332aabfbc04b3e6aeffb3d760f878",
   "lang": "docker",
   "textLang": "en",
-  "summary": "This Dockerfile creates a minimal Python 3.13 container with DuckDB CLI installed. It sets up environment variables to optimize Python's behavior in containers, downloads and installs the DuckDB command-line tool from GitHub, creates a non-root user called 'developer' for security, and configures the container to run DuckDB as the default command.",
+  "summary": "This Dockerfile creates a minimal Python 3.13 container that downloads and installs the DuckDB command-line tool as a single binary, then sets up a non-root user to run it. The build uses arguments to pin the DuckDB version and control the user ID, making it flexible for different environments.",
   "explanations": {
-    "1": "This special comment tells Docker to use an experimental syntax version that enables advanced features like heredocs and other modern Dockerfile capabilities.",
-    "5": "These environment variables tell Python not to create .pyc cache files, to print output immediately instead of buffering, and to skip checking for pip updates — all good practices for containers.",
-    "9": "These ARG lines define build-time variables that can be passed in when building (like `docker build --build-arg UID=2000`), allowing customization without editing the file.",
-    "15": "The RUN command chains multiple shell commands with && so they all run in one layer; if any command fails, the whole thing stops instead of continuing.",
-    "17": "The curl flags mean: fail on errors (-f), silently suppress progress (-s), show errors (-S), and follow redirects (-L); the pipe (|) feeds curl's output directly to tar without writing to disk first.",
-    "21": "Deleting the apt cache files after installing packages shrinks the final image size significantly since we don't need those files at runtime.",
-    "23": "This creates a Unix group and user called 'developer' with specific numeric IDs; the nologin shell prevents anyone from logging in as this user interactively.",
-    "28": "This switches from running as root to running as the 'developer' user, so the container won't have unnecessary privileges."
+    "1": "This special comment tells Docker to use an experimental version of the Dockerfile syntax that enables advanced features.",
+    "5": "These environment variables configure Python to not create compiled bytecode files and to output logs immediately instead of buffering them, which is better for containers.",
+    "9": "ARG creates a build-time variable that can be passed in with --build-arg; UID and GID control what user IDs the non-root developer account will have.",
+    "15": "The RUN command chains multiple shell commands together (with &&) so they execute in a single Docker layer, keeping the image smaller.",
+    "17": "curl -fsSL downloads the file from GitHub quietly and without showing progress, and the pipe | sends that downloaded tar.gz file directly to tar to extract it.",
+    "19": "tar -xz extracts a compressed archive (-x) and uncompresses it (-z), placing only the duckdb binary into /usr/local/bin.",
+    "21": "Removing apt's cache files after installation keeps the layer size down since we won't need apt again in this image.",
+    "23": "groupadd and useradd create a non-root user account called 'developer' using the UID and GID build arguments, with /usr/sbin/nologin preventing login via shell.",
+    "28": "USER switches all subsequent commands to run as the 'developer' user instead of root, improving security."
   }
 }

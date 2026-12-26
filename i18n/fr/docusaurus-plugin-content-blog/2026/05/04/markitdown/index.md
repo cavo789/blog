@@ -90,7 +90,7 @@ Le code est identique pour zsh et bash ; seuls le dossier et le chargement diff�
   <Snippet filename="md-convert.zsh" source="./files/md-convert.sh" defaultOpen={false} />
 </ProjectSetup>
 
-**2. Chargez le dossier depuis `~/.zshrc`.** C'est déjà fait si vous avez suivi un de mes articles « Ollama au quotidien ». Sinon, ajoutez ceci à la fin de `~/.zshrc` :
+**2. Chargez le dossier depuis `~/.zshrc`.** C'est déjà fait si vous avez suivi un de mes articles <Link to="/series/ollama-daily-use">« Ollama au quotidien »</Link>. Sinon, ajoutez ceci à la fin de `~/.zshrc` :
 
 ```zsh title="~/.zshrc"
 for fn_file in ~/.zsh/fns/*.zsh; do

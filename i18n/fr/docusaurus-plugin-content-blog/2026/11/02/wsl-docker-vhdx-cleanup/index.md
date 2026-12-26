@@ -8,6 +8,9 @@ mainTag: wsl
 tags: [docker, windows, wsl]
 date: 2026-11-02
 ai_assisted: true
+updates:
+  - date: 2026-12-26
+    note: "sparseVhd is ignored by WSL 2.6 to 3.0.1 and experimental since 3.0.2: the reset and prevention sections now say so. Fixed the name of the 267011 task result."
 ---
 
 ![Le build cache Docker a avalé 180 Go — voici comment les récupérer](/img/v2/docker-shrink-vhdx.webp)
@@ -15,7 +18,7 @@ ai_assisted: true
 <!-- cspell:ignoreCase VHDX vhdx diskpart sparseVhd wslconfig fsutil compacted reclaimable nsenter fstrim wslexec Lxss BasePath CanonicalGroupLimited -->
 
 <TLDR>
-Le build cache de Docker s'accumule dans le disque virtuel `.vhdx` de WSL2 — et ce disque ne fait que grossir, il ne rétrécit jamais de lui-même. Le correctif tient en trois étapes à la portée de tous (prune, trim, shutdown), puis une étape de compactage dont la méthode dépend de vos droits d'administrateur local. Sans droits admin, le *Reset to factory defaults* de Docker Desktop crée un `.vhdx` tout neuf — aucun ticket IT nécessaire. Avec les droits admin, `diskpart` ou `Optimize-VHD` compactent le fichier existant sur place. Dans les deux cas, `sparseVhd=true` et un prune hebdomadaire planifié empêchent le problème de revenir.
+Le build cache de Docker s'accumule dans le disque virtuel `.vhdx` de WSL2 — et ce disque ne fait que grossir, il ne rétrécit jamais de lui-même. Le correctif tient en trois étapes à la portée de tous (prune, trim, shutdown), puis une étape de compactage dont la méthode dépend de vos droits d'administrateur local. Sans droits admin, le *Reset to factory defaults* de Docker Desktop crée un `.vhdx` tout neuf — aucun ticket IT nécessaire. Avec les droits admin, `diskpart` ou `Optimize-VHD` compactent le fichier existant sur place. Dans les deux cas, un prune hebdomadaire planifié empêche le problème de revenir ; `sparseVhd=true` peut aider aussi, mais c'est expérimental et il faut WSL 3.0.2 ou plus récent.
 </TLDR>
 
 Windows affiche 2 Go libres. Rien côté Windows ne l'explique — pas de gros téléchargements, pas d'installation récente. Le coupable est un fichier qui n'apparaît pas dans l'analyse d'espace disque de l'Explorateur : `docker_data.vhdx`, le disque virtuel où Docker Desktop stocke tout ce qu'il construit.
@@ -192,7 +195,7 @@ Sans droits admin local, ni `diskpart` ni `Optimize-VHD` ne sont directement acc
 
 Si l'IT peut vous accorder cinq minutes, envoyez à votre collègue les quatre commandes `diskpart` du [chemin admin ci-dessus](#compact-admin) accompagnées du chemin `.vhdx` exact obtenu à l'étape de diagnostic. La séquence est sûre et réversible : `attach vdisk readonly` ouvre le fichier en lecture seule, `compact vdisk` supprime les blocs vides, `detach vdisk` le relâche.
 
-Sinon, le *Reset to factory defaults* de Docker Desktop supprime `docker_data.vhdx` et en crée un neuf. Avec `sparseVhd=true` déjà défini dans `.wslconfig` (voir la section [Prévention](#prevention)), le nouveau fichier se compactera automatiquement à mesure que Docker libère de l'espace — ce qui en fait une opération unique.
+Sinon, le *Reset to factory defaults* de Docker Desktop supprime `docker_data.vhdx` et en crée un neuf. Le nouveau fichier démarre petit, et le prune hebdomadaire de la section [Prévention](#prevention) le maintient ainsi. Sur WSL 3.0.2 ou plus récent, vous pouvez aussi définir `sparseVhd=true` dans `.wslconfig` avant le reset, pour qu'un nouveau disque soit éventuellement créé en sparse ; la vérification après le reset vous dira si ça a été le cas.
 
 <AlertBox variant="danger" title="Le reset usine supprime toutes les données Docker locales">
 Images, containers et volumes sont supprimés. Tout ce qui provient d'un registry public se reconstruit avec `docker compose up`. Sauvegardez les volumes nommés contenant des données importantes avant de continuer.
@@ -216,13 +219,13 @@ Les images provenant de registries publics et les containers arrêtés n'ont pas
 
 Docker Desktop → l'icône d'engrenage → **Troubleshoot** → **Reset to factory defaults**.
 
-Après le reset, vérifiez que le nouveau `.vhdx` est bien sparse :
+Si vous avez défini `sparseVhd=true`, vérifiez si le nouveau `.vhdx` est sparse :
 
 ```powershell
 fsutil sparse queryflag "$env:LOCALAPPDATA\Docker\wsl\disk\docker_data.vhdx"
 ```
 
-La sortie attendue est `This file is set as sparse`. Si elle indique toujours `NOT set as sparse`, c'est que `sparseVhd=true` ne s'applique pas au disque de données de Docker Desktop dans votre version — le prune hebdomadaire ci-dessous empêche le fichier de grossir, et un compactage ponctuel par l'IT (le [chemin admin](#compact-admin)) reste possible si vous avez besoin de récupérer l'espace.
+La sortie que vous espérez est `This file is set as sparse`. Si elle indique `NOT set as sparse`, c'est que `sparseVhd=true` ne s'applique pas au disque de données de Docker Desktop dans votre version — le prune hebdomadaire ci-dessous empêche le fichier de grossir, et un compactage ponctuel par l'IT (le [chemin admin](#compact-admin)) reste possible si vous avez besoin de récupérer l'espace.
 
 #### Restaurer vos données sauvegardées {#restore-your-saved-data}
 
@@ -244,9 +247,9 @@ Reconstruisez tout le reste avec `docker compose up` dans chaque dossier de proj
 
 Le correctif fonctionne, mais sans action le `.vhdx` regrossit en quelques mois. Trois niveaux de défense, de l'immédiat au permanent.
 
-### 1. Activer sparseVhd {#1-enable-sparsevhd}
+### 1. Activer sparseVhd (WSL 3.0.2 ou plus récent) {#1-enable-sparsevhd}
 
-Depuis WSL 1.3.17 (mi-2024), Microsoft a ajouté `sparseVhd` à `.wslconfig` :
+Lancez d'abord `wsl --version`. Les versions 2.6 à 3.0.1 de WSL ignorent ce réglage quand elles créent un disque, parce que Microsoft avait [désactivé les disques sparse](https://github.com/microsoft/WSL/pull/41726) à cause d'une possible corruption de données ; `wsl --update` installe la version actuelle. À partir de 3.0.2, `.wslconfig` accepte :
 
 ```ini
 [experimental]
@@ -255,7 +258,11 @@ sparseVhd=true
 
 Éditez `C:\Users\<your-name>\.wslconfig` et ajoutez ces deux lignes. Un VHDX sparse rend automatiquement à Windows les blocs libérés au fur et à mesure que Docker les supprime — plus besoin de compactage manuel par la suite.
 
-Ce réglage ne concerne que les disques nouvellement créés. Si votre `docker_data.vhdx` actuel n'est pas déjà sparse (vérifiez avec `fsutil sparse queryflag`), il n'a aucun effet dessus. Laissez quand même le réglage dans `.wslconfig` : après un reset usine ou l'ajout d'une nouvelle distribution WSL, le nouveau disque en profitera automatiquement.
+<AlertBox variant="warning" title="Toujours expérimental">
+WSL 3 accepte à nouveau le réglage, mais qualifie toujours les disques sparse d'expérimentaux. Gardez une sauvegarde des volumes que vous ne pouvez pas reconstruire, ou sautez cette étape : le prune hebdomadaire ci-dessous suffit à empêcher le fichier de grossir.
+</AlertBox>
+
+Ce réglage ne concerne que les disques nouvellement créés. Si votre `docker_data.vhdx` actuel n'est pas déjà sparse (vérifiez avec `fsutil sparse queryflag`), il n'a aucun effet dessus. Il peut quand même servir plus tard : un disque créé ensuite, par un reset usine ou une nouvelle distribution WSL, peut en bénéficier.
 
 ### 2. Contrôle quotidien de la taille dans votre terminal {#2-daily-size-check-in-your-terminal}
 
@@ -310,7 +317,7 @@ Get-ScheduledTask -TaskName "Docker-Weekly-Prune" | Get-ScheduledTaskInfo |
     Select-Object LastRunTime, LastTaskResult, NextRunTime
 ```
 
-`LastTaskResult: 0` signifie succès. La valeur `267011` (`SCHED_S_TASK_NOT_SCHEDULED`) est la valeur par défaut de Windows avant la première exécution d'une tâche — ce n'est pas une erreur.
+`LastTaskResult: 0` signifie succès. La valeur `267011` (`SCHED_S_TASK_HAS_NOT_RUN`) est la valeur par défaut de Windows avant la première exécution d'une tâche — ce n'est pas une erreur.
 
 <AlertBox variant="tip" title="La tâche peut ne rien nettoyer lors du premier passage">
 `--filter "until=168h"` protège tout ce qui a été créé ou utilisé durant les 7 derniers jours. Sur une machine active où vous buildez régulièrement, la plupart des entrées de cache tombent dans cette fenêtre et la tâche se termine proprement sans rien supprimer. C'est le comportement voulu : cela évite l'accumulation sur le long terme sans casser les rebuilds incrémentaux. `docker system df` indique séparément l'espace récupérable pour les images et les volumes — ceux-ci ne sont pas touchés par cette tâche.
@@ -382,6 +389,6 @@ Une taille de fichier non nulle et un Docker Desktop qui démarre normalement co
 
 ## Conclusion {#conclusion}
 
-Le build cache Docker s'accumule silencieusement et Windows ne récupère jamais l'espace de lui-même. Trois étapes — prune, trim, shutdown — sont identiques pour tout le monde. La méthode de compactage dépend ensuite d'une seule question : avez-vous les droits admin local ? Avec les droits admin, `diskpart` ou `Optimize-VHD` compactent le fichier existant sur place. Sans droits admin, *Reset to factory defaults* dans Docker Desktop crée un `.vhdx` tout neuf — aucun droit IT nécessaire pour le reset lui-même, uniquement pour le compactage ponctuel si vous voulez éviter la perte de données. Dans les deux cas, `sparseVhd=true` et un prune hebdomadaire planifié empêchent le problème de revenir.
+Le build cache Docker s'accumule silencieusement et Windows ne récupère jamais l'espace de lui-même. Trois étapes — prune, trim, shutdown — sont identiques pour tout le monde. La méthode de compactage dépend ensuite d'une seule question : avez-vous les droits admin local ? Avec les droits admin, `diskpart` ou `Optimize-VHD` compactent le fichier existant sur place. Sans droits admin, *Reset to factory defaults* dans Docker Desktop crée un `.vhdx` tout neuf — aucun droit IT nécessaire pour le reset lui-même, uniquement pour le compactage ponctuel si vous voulez éviter la perte de données. Dans les deux cas, le prune hebdomadaire planifié empêche le problème de revenir.
 
 Pour une vue d'ensemble de ce qui s'accumule avant de décider quoi nettoyer, <Link to="/blog/lazydocker">lazydocker</Link> affiche chaque container, image et volume d'un coup d'œil depuis un seul panneau de terminal. Les <Link to="/blog/zsh-docker-functions">fonctions ZSH pour Docker</Link> que j'utilise au quotidien — `dex`, `dstop`, `dnuke` — rendent la question « qu'est-ce qu'on peut nettoyer sans risque ? » triviale : `dnuke` démonte tout, volumes compris, pour un projet terminé, en une seule commande. Et si le problème de disque est plus profond que le cache — c'est la distribution WSL elle-même qui doit migrer vers un disque plus grand — <Link to="/blog/move-wsl-to-another-location">déplacer une distribution WSL vers un autre emplacement</Link> détaille la méthode export-import.

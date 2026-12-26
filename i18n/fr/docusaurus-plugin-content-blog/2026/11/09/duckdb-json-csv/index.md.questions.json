@@ -1,55 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-12T07:16:41.645Z",
-  "durationMs": 30495,
+  "generated": "2026-12-26T09:43:31.901Z",
+  "durationMs": 84878,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "cdeff9e63fd207bf34c938f03fd6a11eb95fe7d1",
+  "sourceHash": "b57fbb4cdab100341f333d0f87b245252bc84acb",
   "questions": [
     {
-      "question": "interroger CSV JSON en SQL sans base de données sans import",
+      "question": "awk et jq ne suffisent plus pour une jointure entre CSV et JSON, quelle alternative SQL sans serveur ?",
       "anchor": ""
     },
     {
-      "question": "duckdb démo jointure entre CSV et JSON dans la même requête",
+      "question": "Démo DuckDB : fonction de fenêtrage et filtre sur un JSON, sans écrire de script",
       "anchor": "demo"
     },
     {
-      "question": "duckdb déduit les types de colonnes d'un CSV sans CREATE TABLE",
+      "question": "Comment DuckDB déduit-il les types de colonnes en échantillonnant le fichier, sans schéma ni import ?",
       "anchor": "what-makes-duckdb-different"
     },
     {
-      "question": "pas de package apt ni pip pour duckdb CLI, docker build",
+      "question": "Épingler une version de DuckDB dans le Dockerfile pour un build reproductible",
       "anchor": "installation"
     },
     {
-      "question": "docker build -t duckdb-cli test rapide deux minutes",
+      "question": "Comment essayer DuckDB en deux minutes avec `docker build -t duckdb-cli .` et les trois fichiers de démo ?",
       "anchor": "try-it-in-two-minutes"
     },
     {
-      "question": "fonction shell duckdb zsh bash accessible depuis n'importe quel dossier",
+      "question": "Comment rendre la fonction shell `duckdb` disponible depuis n'importe quel dossier, sans qu'elle disparaisse au redémarrage ?",
       "anchor": "make-duckdb-available-everywhere"
     },
     {
-      "question": "duckdb GROUP BY sur un fichier CSV depuis le terminal",
+      "question": "zsh vs bash : où placer le fichier de la fonction `duckdb` et comment le charger au démarrage ?",
+      "anchor": "make-duckdb-available-everywhere"
+    },
+    {
+      "question": "Une fois la fonction installée, comment appeler `duckdb` sur un fichier depuis un autre dossier ?",
       "anchor": "working-with-duckdb"
     },
     {
-      "question": "duckdb console interactive",
+      "question": "Console interactive DuckDB : comment y entrer pour tester plusieurs requêtes à la suite ?",
       "anchor": "the-interactive-console"
     },
     {
-      "question": "duckdb UPDATE DELETE --write lecture seule par défaut",
+      "question": "--write DuckDB : comment faire un UPDATE ou un DELETE alors qu'il est en lecture seule par défaut ?",
       "anchor": "update-and-delete-read-only-by-default---write-when-you-mean-it"
-    },
-    {
-      "question": "duckdb récapitulatif commandes principales",
-      "anchor": "key-takeaways"
-    },
-    {
-      "question": "remplacer awk jq quand il faut une jointure et une fonction de fenêtrage en SQL",
-      "anchor": "conclusion"
     }
   ]
 }

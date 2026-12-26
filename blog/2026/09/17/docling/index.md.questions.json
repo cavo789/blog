@@ -1,54 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:41:05.813Z",
-  "durationMs": 27247,
+  "generated": "2026-12-26T08:57:35.749Z",
+  "durationMs": 48163,
   "source": "index.md",
-  "sourceHash": "766c45e55f6d41ab2fe9fc371d95f48aa204070e",
+  "sourceHash": "8dd2c52ef3a5750b63514131c3d32ce84a664f02",
   "questions": [
     {
-      "question": "local pdf word powerpoint excel to markdown no online converter docker",
+      "question": "Docling or Markitdown — which Docker setup converts badly scanned PDFs to Markdown locally?",
       "anchor": ""
     },
     {
-      "question": "convert pptx xlsx docx html to markdown single command",
+      "question": "PDF, DOCX, PPTX, XLSX and HTML to Markdown with Docling in one command",
       "anchor": "converting-five-formats"
     },
     {
-      "question": "docling pdf layout model vs format-specific parser difference",
+      "question": "Why does Docling use layout, table-structure and OCR models for PDFs but not for DOCX, PPTX, XLSX or HTML?",
       "anchor": "what-docling-does-differently"
     },
     {
-      "question": "docling pip install pulls pytorch heavy metapackage",
+      "question": "install Docling in Docker without Python or pip on the host",
       "anchor": "installation"
     },
     {
-      "question": "dockerfile pin docling version avoid breaking rebuild",
+      "question": "How do I pin a Docling version in the Dockerfile so rebuilds don't pull a newer release and switch vision models?",
       "anchor": "create-our-docker-image"
     },
     {
-      "question": "docling docker build 8.3gb pytorch cuda models",
+      "question": "Why is the Docling Docker image 8.7 GB and so slow to build?",
       "anchor": "build-the-image"
     },
     {
-      "question": "zsh bash function docker mount current directory docling convert",
+      "question": "How do I make docling-convert available from any folder in zsh or bash?",
       "anchor": "make-docling-convert-available-everywhere"
     },
     {
-      "question": "docling slow conversion pipeline why default",
+      "question": "first Docling conversion example with docling-convert",
+      "anchor": "first-conversion"
+    },
+    {
+      "question": "Why is the slow pipeline the default in Docling?",
       "anchor": "why-the-slow-pipeline-is-the-default"
     },
     {
-      "question": "docling gpu acceleration pdf vram 24gb",
+      "question": "What does Docling do with images during conversion?",
+      "anchor": "a-word-on-images"
+    },
+    {
+      "question": "How do I put a GPU behind the Docling PDF pipeline in Docker?",
       "anchor": "optional--putting-a-gpu-behind-the-pdf-pipeline"
     },
     {
-      "question": "docling table not showing in markdown output",
+      "question": "My table didn't show up after a Docling PDF conversion — what should I check?",
       "anchor": "if-that-table-doesnt-show-up"
-    },
-    {
-      "question": "docling converted file sizes pdf docx pptx xlsx html",
-      "anchor": "what-the-five-files-cost"
     }
   ]
 }

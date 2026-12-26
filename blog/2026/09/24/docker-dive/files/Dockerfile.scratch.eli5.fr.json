@@ -1,16 +1,18 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-24T06:59:44.105Z",
+  "generated": "2026-12-26T09:18:34.785Z",
   "source": "Dockerfile.scratch",
-  "sourceHash": "05eeb6bd48f6f240320405bffd7b652d8be89942",
+  "sourceHash": "c214e7189d7829b5c1e70c1ae5ce27c1ac230b2c",
   "lang": "scratch",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une application Go minimale en deux étapes. D'abord, il compile le code Go dans un conteneur Alpine complet, puis il crée une image finale ultra-légère en copiant seulement l'exécutable compilé, sans inclure le système d'exploitation ou les outils inutiles.",
+  "summary": "Ce Dockerfile construit une application Go en deux étapes pour produire une image minimale. D'abord, il compile le code Go dans un conteneur Alpine, puis il copie uniquement l'exécutable résultant dans une image vide (scratch) pour obtenir un artefact aussi petit que possible.",
   "explanations": {
-    "3": "FROM golang:1.22-alpine AS builder crée la première étape de construction en utilisant l'image officielle Go avec Alpine Linux, une distribution très légère.",
-    "9": "CGO_ENABLED=0 désactive le langage C pour garantir que le binaire fonctionne partout, GOOS=linux cible spécifiquement Linux, et les flags ldflags '-w -s' réduisent la taille du fichier exécutable en supprimant les symboles de débogage.",
-    "11": "FROM scratch utilise une image vide complètement dépourvue de système d'exploitation ou de shell — seul l'exécutable sera présent.",
-    "13": "COPY --from=builder récupère le fichier compilé depuis l'étape de construction précédente et le place dans l'image finale."
+    "1": "Cette directive indique à Docker d'utiliser la syntaxe Dockerfile améliorée (version 1) pour activer des fonctionnalités avancées.",
+    "3": "FROM golang:1.26-alpine AS builder crée une première étape de build nommée 'builder' basée sur une image Go allégée alpine.",
+    "9": "CGO_ENABLED=0 désactive les liaisons C pour garantir que le binaire est totalement statique et portable ; GOOS=linux force la compilation pour Linux ; les flags -w et -s réduisent la taille du binaire en supprimant les symboles de débogage.",
+    "11": "FROM scratch démarre une nouvelle étape avec une image complètement vide — aucun système d'exploitation, juste le strict minimum pour exécuter le binaire.",
+    "13": "COPY --from=builder copie l'exécutable compilé de l'étape 'builder' précédente vers la nouvelle image finale.",
+    "15": "EXPOSE 8080 documente que le conteneur écoute sur le port 8080, sans l'ouvrir réellement (c'est informatif pour le déploiement)."
   }
 }

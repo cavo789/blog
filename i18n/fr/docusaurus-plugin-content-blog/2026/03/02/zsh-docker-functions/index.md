@@ -79,7 +79,7 @@ Dans le panneau de droite, vous voyez les logs du container sélectionné en tem
 
 ## Nettoyer les containers, images, volumes et réseaux Docker inutilisés {#clean-up-unused-docker-containers-images-volumes-and-networks}
 
-La fonction dnuke joue le rôle d'un **assistant de nettoyage Docker** intelligent et interactif, conçu pour récupérer de l'espace disque sans risquer de supprimer des ressources à l'aveugle. Contrairement à un simple `docker system prune`, `dnuke` commence par analyser votre environnement et vous présente un **plan d'exécution** dynamique, qui montre exactement ce qui peut être nettoyé (containers arrêtés, images dangling, volumes inutilisés et cache de build).
+La fonction dnuke joue le rôle d'un **assistant de nettoyage Docker** intelligent et interactif, conçu pour <Link to="/blog/wsl-docker-vhdx-cleanup">récupérer de l'espace disque</Link> sans risquer de supprimer des ressources à l'aveugle. Contrairement à un simple `docker system prune`, `dnuke` commence par analyser votre environnement et vous présente un **plan d'exécution** dynamique, qui montre exactement ce qui peut être nettoyé (containers arrêtés, images dangling, volumes inutilisés et cache de build).
 
 Le nettoyage se fait par étapes fines, ce qui vous permet d'ignorer certaines catégories si besoin. Par défaut, la fonction reste en mode « safe » et ne cible que les images dangling (sans tag).
 

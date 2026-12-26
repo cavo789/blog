@@ -1,64 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T22:18:12.365Z",
+  "generated": "2026-12-26T08:56:47.514Z",
+  "durationMs": 35965,
   "source": "index.md",
-  "sourceHash": "4710f2e1b9ae346801626d83065ab53d5a57df39",
-  "durationMs": 23105,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T09:09:29.591Z",
-    "articleHash": "d51e87ff11ce59aed709266eb717fdb2283264cc",
-    "questionsHash": "98f2ecb331a33726",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "7a622e08d2a31247d908749aab59aaac983de641",
   "questions": [
     {
-      "question": "shell history with timestamps exit codes working directory",
+      "question": "I keep losing commands with CTRL+R and the default history only keeps 500 lines — is there a better shell history replacement?",
+      "anchor": ""
+    },
+    {
+      "question": "What does Atuin store for each command in its SQLite database — timestamp, exit code, duration, directory, and hostname?",
       "anchor": "what-is-atuin"
     },
     {
-      "question": "what is atuin shell history replacement sqlite",
+      "question": "Does Atuin sync history across machines, and is that sync opt-in and end-to-end encrypted or can it work 100% offline locally?",
       "anchor": "what-is-atuin"
     },
     {
-      "question": "try atuin in docker container without installing",
+      "question": "How can I try Atuin in a throwaway Docker container before changing my real shell config?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "atuin install linux",
+      "question": "install Atuin with Homebrew",
       "anchor": "just-use-homebrew"
     },
     {
-      "question": "atuin homebrew",
-      "anchor": "just-use-homebrew"
-    },
-    {
-      "question": "atuin winget windows",
+      "question": "How do I install Atuin on Windows using winget?",
       "anchor": "on-windows-winget"
     },
     {
-      "question": "atuin install without apt or brew",
-      "anchor": "without-a-package-manager"
+      "question": "install Atuin with the official one-liner when there is no package manager",
+      "anchor": "last-resort-the-official-one-liner"
     },
     {
-      "question": "atuin bash zsh shell hook setup",
-      "anchor": "wiring-atuin-into-your-shell"
+      "question": "How do I wire Atuin into Bash so CTRL+R opens its full-screen TUI?",
+      "anchor": "bash"
     },
     {
-      "question": "import existing .bash_history into atuin",
+      "question": "atuin zsh setup",
+      "anchor": "zsh"
+    },
+    {
+      "question": "How do I import my existing Bash and ZSH history into Atuin without losing it?",
       "anchor": "import-your-existing-history"
     },
     {
-      "question": "atuin vs fzf history search",
+      "question": "Atuin vs FZF for history search — what are the differences?",
       "anchor": "atuin-vs-fzf-history"
-    },
-    {
-      "question": "atuin config filter by directory and host",
-      "anchor": "configuring-atuin"
     }
   ]
 }

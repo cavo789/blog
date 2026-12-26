@@ -10,6 +10,9 @@ description: "Enchaînez VSCode Remote SSH, ProxyJump et Dev Containers pour ouv
 language: fr
 ai_assisted: true
 series: SSH - From your first key to remote development
+updates:
+  - date: 2026-12-26
+    note: "The PowerShell tip now shows the findstr command instead of the grep one."
 ---
 
 ![Ouvrir un DevContainer sur un serveur distant avec VSCode Remote SSH et ProxyJump](/img/v2/ssh-devcontainer.webp)
@@ -203,6 +206,16 @@ Avec ProxyJump déjà configuré dans `~/.ssh/config`, `ssh-copy-id` fonctionne 
 
 Il demande le mot de passe du serveur Linux une dernière fois, puis ajoute votre clé publique à `~/.ssh/authorized_keys` sur le serveur. Après ça, toute la chaîne est silencieuse — plus aucune question.
 
+<AlertBox variant="tip" title="PowerShell : pas de ssh-copy-id disponible">
+
+`ssh-copy-id` n'existe pas dans Windows PowerShell. Lancez plutôt ce one-liner — avec ProxyJump déjà configuré, il passe automatiquement par la VM :
+
+<Terminal title="laptop: PowerShell" wrap={true}>
+$ Get-Content $env:USERPROFILE\\.ssh\\%%sshKey=id_ed25519%%.pub | ssh %%linuxAlias=linux-test%% "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
+</Terminal>
+
+</AlertBox>
+
 </Details>
 
 <QuickJump
@@ -232,6 +245,16 @@ $ wsl sh -c 'cp "$HOME/.ssh/%%sshKey=id_ed25519%%.pub" "/mnt/c/Users/$(cmd.exe /
 
 $ wsl sh -c 'cp "$HOME/.ssh/%%sshKey=id_ed25519%%" "/mnt/c/Users/$(cmd.exe /c echo %USERNAME% | tr -d "\r")/.ssh/%%sshKey=id_ed25519%%"'
 </Terminal>
+
+#### Autoriser votre clé sur le serveur Linux {#authorize-your-key-on-the-linux-server}
+
+La clé publique se trouve maintenant dans `C:\Users\`<Var name="vmUser">vm-user</Var>`\.ssh\` ; poussez-la vers le serveur Linux depuis PowerShell sur la VM :
+
+<Terminal title="%%vmUser=vm-user%%@%%vmIp=windows-vm-ip%%: PowerShell" wrap={true}>
+$ Get-Content $env:USERPROFILE\\.ssh\\%%sshKey=id_ed25519%%.pub | ssh %%linuxAlias=linux-test%% "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys"
+</Terminal>
+
+Le mot de passe du serveur Linux vous sera demandé une fois — c'est la dernière. À partir de là, `ssh `<Var name="linuxAlias">linux-test</Var> depuis PowerShell se connecte sans aucune demande de mot de passe. *(Utilisateurs WSL : `ssh-copy-id `<Var name="linuxAlias">linux-test</Var> fait la même chose.)*
 
 #### Tester la connexion depuis la VM {#test-the-connection-from-the-vm}
 
@@ -266,8 +289,8 @@ Extension 'ms-vscode-remote.remote-ssh' v0.120.0 was successfully installed."
 
 <AlertBox variant="tip" title="Sous Powershell, utilisez findstr au lieu de grep">
 
-<Terminal title="laptop: ~">
-$ code --list-extensions | grep remote-ssh
+<Terminal title="laptop: PowerShell">
+$ code --list-extensions | findstr remote-ssh
 </Terminal>
 
 </AlertBox>

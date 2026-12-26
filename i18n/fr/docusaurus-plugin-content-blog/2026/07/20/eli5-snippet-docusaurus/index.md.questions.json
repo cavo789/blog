@@ -1,61 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T02:26:41.651Z",
+  "generated": "2026-12-26T09:26:22.845Z",
+  "durationMs": 39570,
   "source": "index.md",
-  "sourceHash": "4d1d0e72b7f539e818da85cffb09b97f3f6b4283",
-  "durationMs": 152427,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:31:25.545Z",
-    "articleHash": "1447698cbd11c8b86ad1f694261d9918931c52bb",
-    "questionsHash": "6db95476272649ef",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "7bda932058f5a169ce7256807c2068684e4041b2",
   "questions": [
     {
-      "question": "0: Comment ajouter des tooltips explicatifs sur les lignes de code dans Docusaurus sans latence côté client ?",
+      "question": "Comment ajouter des tooltips générés par Claude au survol des lignes de code délicates de mon blog Docusaurus, sans clé API ni latence côté navigateur ?",
       "anchor": ""
     },
     {
-      "question": "3: Créer un script node pour appeler l'API Claude et générer des annotations JSON par ligne de code",
+      "question": "Les badges n'apparaissent-ils que sur les lignes non triviales, les lignes vides et accolades fermantes étant ignorées ?",
+      "anchor": "what-it-looks-like"
+    },
+    {
+      "question": "Pourquoi générer les explications au moment de la rédaction plutôt qu'à la lecture, et comment les fichiers JSON sont-ils ensuite embarqués dans le site ?",
+      "anchor": "architecture"
+    },
+    {
+      "question": "Comment le script d'annotation nettoie-t-il la réponse de Claude pour qu'une réponse JSON malformée ne casse pas le build ?",
       "anchor": "step-1--the-annotation-script"
     },
     {
-      "question": "5: Structure du fichier JSON de sortie pour les annotations de code Docusaurus",
+      "question": "Dans le fichier JSON de sortie, que signifient les lignes absentes pour le plugin remark et le composant React ?",
       "anchor": "the-output-format"
     },
     {
-      "question": "6: Lancer la génération d'annotations sur tous les fichiers markdown du dossier docs en une seule commande",
-      "anchor": "phase-3--generate-by-scope"
+      "question": "script par lot Docusaurus : annoter tout un répertoire en une seule passe ?",
+      "anchor": "step-2--the-batch-script"
     },
     {
-      "question": "10: Pourquoi le script d'annotation ignore les fichiers déjà traités et comment forcer la régénération",
+      "question": "Comment éviter de régénérer les annotations déjà présentes et de rappeler l'API Claude inutilement ?",
       "anchor": "the-skip-rule--idempotent-by-design"
     },
     {
-      "question": "12: Utiliser dry-run pour auditer les fichiers à annoter avant de dépenser des crédits",
+      "question": "dry-run du script par lot : comment auditer les fichiers à annoter avant de lancer la génération ?",
       "anchor": "phase-1--audit-with-dry-run"
     },
     {
-      "question": "20: Injecter automatiquement les badges d'annotation dans les blocs de code via un plugin remark personnalisé",
+      "question": "Comment étendre mon plugin remark existant pour injecter automatiquement les annotations dans les blocs de code ?",
       "anchor": "step-3--extend-the-remark-plugin"
     },
     {
-      "question": "22: Comment le composant React superpose les tooltips au survol sur les lignes annotées",
+      "question": "Comment le renderer React du composant Snippet superpose-t-il les badges et affiche le tooltip au survol ?",
       "anchor": "how-the-renderer-works"
-    },
-    {
-      "question": "26: Configurer la clé API Anthropic dans un projet Docusaurus",
-      "anchor": "step-2--add-the-key-to-your-project"
-    },
-    {
-      "question": "30: Quel modèle Claude choisir pour générer des explications de code simples et rapides",
-      "anchor": "what-claude-model-to-use"
     }
   ]
 }

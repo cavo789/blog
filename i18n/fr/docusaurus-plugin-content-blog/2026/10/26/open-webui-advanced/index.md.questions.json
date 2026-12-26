@@ -1,51 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-26T10:04:24.908Z",
-  "durationMs": 25661,
+  "generated": "2026-12-26T09:40:20.137Z",
+  "durationMs": 41928,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "7f778c2fe847f4192f88683049bdaa144b63de40",
+  "sourceHash": "85a7dc2b36d440efb1a986fb168a18e5b9d95d5a",
   "questions": [
     {
-      "question": "Open WebUI workspace IA local RAG tools clés API",
+      "question": "Open WebUI sert à quoi au-delà du chat avec Ollama : presets, RAG, recherche web, Tools et clés API ?",
       "anchor": ""
     },
     {
-      "question": "docker compose up Open WebUI volume persistance données port 4000",
+      "question": "Comment appeler l'API Open WebUI depuis un terminal pour résumer des notes de réunion ?",
+      "anchor": "seeing-it-work"
+    },
+    {
+      "question": "docker compose up -d Open WebUI sur localhost:4000, quel volume utiliser pour ne pas perdre conversations et documents ?",
       "anchor": "setup-reminder"
     },
     {
-      "question": "comment créer un preset de modèle avec system prompt et température fixes dans Open WebUI",
+      "question": "Comment créer plusieurs personas avec le même modèle Ollama en fixant system prompt et température ?",
       "anchor": "model-presets--same-ollama-model-different-persona"
     },
     {
-      "question": "RAG sur PDF et Markdown locaux Open WebUI réponses sourcées",
+      "question": "Comment indexer des documents locaux dans Knowledge pour obtenir des réponses ancrées et sourcées ?",
       "anchor": "knowledge--rag-on-your-local-documents"
     },
     {
-      "question": "quels formats de fichiers peut-on uploader dans Knowledge Open WebUI",
-      "anchor": "ce-que-vous-pouvez-uploader"
+      "question": "Quels types de fichiers puis-je uploader dans Knowledge : PDF, Markdown, et quoi d'autre ?",
+      "anchor": "what-you-can-upload"
     },
     {
-      "question": "activer la recherche web message par message dans Open WebUI",
+      "question": "Comment activer la recherche web pour un message ponctuel ou par défaut dans un preset ?",
       "anchor": "web-search-integration"
     },
     {
-      "question": "étendre Open WebUI avec du code Python Tools Functions",
+      "question": "Comment créer un Tool en Python que le modèle peut appeler automatiquement ?",
       "anchor": "tools-and-functions"
     },
     {
-      "question": "appeler Open WebUI depuis un script endpoint compatible OpenAI",
+      "question": "Comment utiliser une clé API personnelle pour appeler Open WebUI depuis des scripts ?",
       "anchor": "api-keys"
     },
     {
-      "question": "créer sa clé API personnelle dans Open WebUI",
-      "anchor": "3-create-the-key-user"
-    },
-    {
-      "question": "Open WebUI accessible depuis un autre PC sur le même réseau",
-      "anchor": "accessing-open-webui-from-other-devices"
+      "question": "Quel nom de modèle mettre dans une requête API pour qu'Open WebUI le reconnaisse ?",
+      "anchor": "4-pick-a-model-name-the-api-knows"
     }
   ]
 }

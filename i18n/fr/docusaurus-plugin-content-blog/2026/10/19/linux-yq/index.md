@@ -12,6 +12,8 @@ ai_assisted: true
 updates:
   - date: 2026-11-08
     note: "The Docker alias is now a yq shell function for zsh and bash, in its own file (~/.zsh/fns or ~/.bash/fns)."
+  - date: 2026-12-26
+    note: "Updated yq from 4.54.1 to 4.55.1 in the demo Dockerfile."
 ---
 
 ![yq — Le processeur YAML que vous savez déjà utiliser](/img/v2/linux-yq.webp)
@@ -89,7 +91,7 @@ Elle monte votre répertoire courant dans le container et exécute `yq` de faço
   <Snippet filename="yq.zsh" source="./files/yq.sh" defaultOpen={false} />
 </ProjectSetup>
 
-**2. Chargez le dossier depuis `~/.zshrc`.** C'est déjà fait si vous avez suivi un de mes articles « Ollama au quotidien ». Sinon, ajoutez ceci à la fin de `~/.zshrc` :
+**2. Chargez le dossier depuis `~/.zshrc`.** C'est déjà fait si vous avez suivi un de mes articles <Link to="/series/ollama-daily-use">« Ollama au quotidien »</Link>. Sinon, ajoutez ceci à la fin de `~/.zshrc` :
 
 ```zsh title="~/.zshrc"
 for fn_file in ~/.zsh/fns/*.zsh; do

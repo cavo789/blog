@@ -101,6 +101,8 @@ Se lever de son bureau pour secouer physiquement un téléphone, vingt fois de s
 
 Deux appels, espacés de 150 ms, avec un écart suffisamment grand entre les deux relevés d'accélération pour franchir le seuil de jerk — voilà tout le geste « physique », réduit à deux nombres. C'est aussi, honnêtement, comme ça que la capture d'écran ci-dessus a été produite : un navigateur headless, un viewport mobile, et exactement ce snippet envoyé dans la page — pas un vrai téléphone.
 
+Une fois que la version console se comporte correctement, la vérification finale se fait sur un vrai appareil, et ça ne demande aucun déploiement : le serveur de dev local est [accessible depuis un téléphone sur le même Wi-Fi](/blog/docusaurus-mobile-preview).
+
 ## Comment débugger si la secousse ne fait rien {#how-to-debug-if-the-shake-does-nothing}
 
 Deux vérifications, dans l'ordre — chacune prend moins d'une minute et aucune ne demande de toucher au code.

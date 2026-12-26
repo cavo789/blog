@@ -6,9 +6,12 @@ image: /img/v2/duckdb-json-csv.webp
 mainTag: database
 tags: [database, docker, linux]
 date: 2026-11-09
-description: "Exécutez du vrai SQL — jointures, fonctions de fenêtrage, GROUP BY — directement sur des fichiers JSON et CSV, sans étape d'import, sans serveur, sans schéma à définir. Dockerisé, avec une fonction shell duckdb qui fonctionne depuis n'importe quel dossier. L'outil que je sors dès qu'awk ou jq ne suffisent plus."
+description: "Exécutez du vrai SQL — jointures, fonctions de fenêtrage, GROUP BY — directement sur des fichiers JSON et CSV, sans import, sans serveur, sans schéma à définir. Dockerisé, avec une fonction shell duckdb qui marche depuis n'importe quel dossier. L'outil que je sors dès qu'awk ou jq ne suffisent plus."
 language: fr
 ai_assisted: true
+updates:
+  - date: 2026-12-26
+    note: "DuckDB bumped from 2.0.0 to 2.0.1, and the text now mentions the duckdb-cli package available on PyPI."
 ---
 
 ![DuckDB - Interroger des fichiers JSON et CSV en SQL, sans base de données](/img/v2/duckdb-json-csv.webp)
@@ -16,10 +19,10 @@ ai_assisted: true
 <!-- cspell:ignoreCase duckdb -->
 
 <TLDR>
-[DuckDB](https://duckdb.org/) est une base de données analytique embarquée qui interroge des fichiers CSV et JSON directement en SQL — `SELECT * FROM 'file.csv'` fonctionne, tout simplement : pas d'import, pas de serveur, pas de schéma à définir au préalable. Cet article le met en place sous forme d'image Docker avec une fonction shell `duckdb` chargée par votre zsh ou votre bash, le même pattern que [Markitdown](/blog/markitdown) et [Docling](/blog/docling) : une commande, utilisable depuis n'importe quel dossier. C'est l'outil qui prend le relais exactement là où `awk` et `jq` ne suffisent plus — au moment où une question réclame une jointure, une fonction de fenêtrage ou un GROUP BY sur deux formats de fichiers différents à la fois.
+[DuckDB](https://duckdb.org/) est une base de données analytique embarquée qui interroge les fichiers CSV et JSON directement en SQL — `SELECT * FROM 'file.csv'` fonctionne tel quel, sans import, sans serveur, sans schéma à définir au préalable. Cet article le met en place sous forme d'image Docker avec une fonction shell `duckdb` chargée par votre zsh ou votre bash, le même schéma que [Markitdown](/blog/markitdown) et [Docling](/blog/docling) : une commande, utilisable depuis n'importe quel dossier. C'est l'outil qui prend le relais exactement là où `awk` et `jq` ne suffisent plus — au moment où une question demande une jointure, une fonction de fenêtrage, ou un GROUP BY entre deux formats de fichiers différents à la fois.
 </TLDR>
 
-J'ai écrit [Pandas — merge two or more files](/blog/python-pandas-merge) il y a quelque temps pour exactement ce genre de travail, et ça marche, mais cela implique d'écrire un script : importer pandas, lire les fichiers, fusionner, peut-être réexporter. La plupart du temps, ce que je veux vraiment, c'est une requête, lancée une fois, qui répond une fois. `awk` gère la version simple de tout ça — grouper et compter, filtrer — mais dès que j'ai besoin d'un vrai `JOIN` ou d'une fonction de fenêtrage, me revoilà à écrire du Python pour une question qui tient littéralement en une ligne de SQL.
+J'ai écrit [Pandas — merge two or more files](/blog/python-pandas-merge) il y a quelque temps pour exactement ce genre de tâche, et ça marche, mais cela implique d'écrire un script : importer pandas, lire les fichiers, fusionner, peut-être réexporter. La plupart du temps, ce que je veux vraiment, c'est une requête, lancée une fois, répondue une fois. `awk` gère la version simple de ça — grouper et compter, filtrer — mais dès que j'ai besoin d'un vrai `JOIN` ou d'une fonction de fenêtrage, je me retrouve à écrire du Python pour une question qui tient littéralement en une ligne de SQL.
 
 <!-- truncate -->
 
@@ -31,28 +34,28 @@ J'ai écrit [Pandas — merge two or more files](/blog/python-pandas-merge) il y
 
 <Terminal source="./files/terminal_duckdb.txt" typewriter />
 
-Quatre types de requêtes vraiment différents, aucun n'a nécessité d'écrire un script : un `GROUP BY`/`SUM` sur le CSV, un filtre `WHERE` via `read_json_auto` sur le JSON, une fonction de fenêtrage `RANK() OVER (PARTITION BY ...)` et un `JOIN` entre le CSV et un fichier JSON, dans la même requête — le genre de question pour laquelle `awk` n'a tout simplement pas de réponse propre.
+Quatre types de requêtes réellement différents, sans écrire le moindre script : un `GROUP BY`/`SUM` sur le CSV, un filtre `WHERE` via `read_json_auto` sur le JSON, une fonction de fenêtrage `RANK() OVER (PARTITION BY ...)`, et un `JOIN` entre le CSV et un fichier JSON, dans la même requête — le genre de question pour laquelle `awk` n'a tout simplement pas de réponse propre.
 
 ## Ce qui rend DuckDB différent {#what-makes-duckdb-different}
 
-DuckDB est un vrai moteur SQL — la syntaxe, le planificateur de requêtes, tout — sauf qu'il tourne dans le processus, n'a besoin d'aucun serveur et lit les fichiers CSV/JSON/Parquet directement comme s'il s'agissait de tables :
+DuckDB est un vrai moteur SQL — la syntaxe, le planificateur de requêtes, tout — sauf qu'il tourne dans le processus, ne demande aucun serveur, et lit les fichiers CSV/JSON/Parquet directement comme s'il s'agissait de tables :
 
 ```sql
 SELECT * FROM 'orders.csv';
 SELECT * FROM read_json_auto('users.json');
 ```
 
-Pas de `CREATE TABLE`, pas d'étape d'import, pas de schéma à définir — il déduit les types de colonnes en échantillonnant le fichier, la même idée que le parsing automatique de [`jq`](/blog/linux-jq) mais avec tout SQL par-dessus au lieu d'un langage de filtres.
+Pas de `CREATE TABLE`, pas d'import, pas de schéma à définir — il déduit les types des colonnes en échantillonnant le fichier, la même idée que le parsing automatique de [`jq`](/blog/linux-jq) mais avec du SQL complet par-dessus au lieu d'un langage de filtre.
 
 ## Installation {#installation}
 
-### À tester en deux minutes {#try-it-in-two-minutes}
+### Essayez-le en deux minutes {#try-it-in-two-minutes}
 
 Cliquez sur le bouton ci-dessous pour obtenir un script qui crée `/tmp/duckdb-json` avec le Dockerfile et les trois fichiers de démo :
 
 <ProjectSetup folderName="/tmp/duckdb-json" createFolder={true}>
   <Guideline>
-    Lancez maintenant 'docker build -t duckdb-cli .' pour créer l'image Docker, puis
+    Maintenant, lancez 'docker build -t duckdb-cli .' pour créer l'image Docker, puis
     installez la fonction duckdb comme expliqué ci-dessous.
   </Guideline>
 <Snippet filename="Dockerfile" source="./files/Dockerfile" defaultOpen={false} />
@@ -61,15 +64,15 @@ Cliquez sur le bouton ci-dessous pour obtenir un script qui crée `/tmp/duckdb-j
 <Snippet filename="regions.json" source="./files/regions.json" defaultOpen={false} />
 </ProjectSetup>
 
-Il n'existe pas de package apt ou pip pour le CLI DuckDB lui-même (seulement pour les bindings Python), donc le Dockerfile télécharge le binaire officiel de la release.
+Le Dockerfile télécharge le binaire officiel de la release. La CLI existe aussi sur PyPI sous le nom [`duckdb-cli`](https://pypi.org/project/duckdb-cli/) (le package `duckdb`, lui, est la bibliothèque Python), mais un simple binaire épinglé suffit à cette image.
 
-<AlertBox variant="note" title="Version figée volontairement">
-`DUCKDB_VERSION` est un build arg, figé à `2.0.0` — la version courante au moment de l'écriture. Consultez la [page des releases](https://github.com/duckdb/duckdb/releases) pour en trouver une plus récente et montez la valeur de l'arg ; DuckDB publie de nouvelles versions assez souvent pour qu'un pin explicite, plutôt que de suivre `latest`, garde le build reproductible.
+<AlertBox variant="note" title="Version épinglée volontairement">
+`DUCKDB_VERSION` est un build arg, épinglé à `2.0.1` — la version du moment au moment d'écrire ces lignes. Consultez la [page des releases](https://github.com/duckdb/duckdb/releases) pour une version plus récente et mettez l'argument à jour ; DuckDB publie assez souvent pour qu'épingler explicitement, plutôt que de suivre `latest`, garde le build reproductible.
 </AlertBox>
 
 ### Rendre `duckdb` disponible partout {#make-duckdb-available-everywhere}
 
-`/tmp/duckdb-json` servait seulement à la démo : il disparaît au prochain reboot. Ce qui doit rester sur votre PC, c'est le **Dockerfile**, pour que l'image puisse être reconstruite à tout moment (nouvelle machine, `docker image prune`, nouvelle version de DuckDB). Donnez-lui une place permanente dans `~/tools/duckdb`, et construisez l'image depuis là :
+`/tmp/duckdb-json` n'était que pour la démo : il disparaît au prochain redémarrage. Ce qui doit rester sur votre PC, c'est le **Dockerfile**, pour pouvoir reconstruire l'image à tout moment (nouvelle machine, `docker image prune`, nouvelle version de DuckDB). Donnez-lui une place définitive dans `~/tools/duckdb`, et construisez l'image depuis là :
 
 ```bash
 mkdir -p ~/tools/duckdb
@@ -77,9 +80,9 @@ cp /tmp/duckdb-json/Dockerfile ~/tools/duckdb/
 docker build -t duckdb-cli ~/tools/duckdb
 ```
 
-Ce qui transforme cette image en commande, c'est une fonction, et elle a son propre fichier dans un dossier que votre shell charge au démarrage, la même organisation que dans <Link to="/blog/modular-zsh-workflow">mon workflow ZSH modulaire</Link> : votre fichier rc reste court, et supprimer l'outil revient à effacer un fichier.
+Ce qui transforme cette image en commande, c'est une fonction, et elle a son propre fichier dans un dossier que votre shell charge au démarrage, la même organisation que dans <Link to="/blog/modular-zsh-workflow">mon workflow ZSH modulaire</Link> : votre fichier rc reste court, et désinstaller l'outil revient à supprimer un fichier.
 
-Le code est le même pour zsh et bash ; seuls le dossier et le loader diffèrent.
+Le code est le même pour zsh et bash ; seuls le dossier et le chargement diffèrent.
 
 <Tabs groupId="shell">
 <TabItem value="zsh" label="zsh" default>
@@ -90,7 +93,7 @@ Le code est le même pour zsh et bash ; seuls le dossier et le loader diffèrent
   <Snippet filename="duckdb.zsh" source="./files/duckdb.sh" defaultOpen={false} />
 </ProjectSetup>
 
-**2. Chargez le dossier depuis `~/.zshrc`.** Déjà fait si vous avez suivi un de mes articles <Link to="/series/ollama-daily-use">« Ollama au quotidien »</Link>. Sinon, ajoutez à la fin de `~/.zshrc` :
+**2. Chargez le dossier depuis `~/.zshrc`.** Déjà fait si vous avez suivi un de mes articles <Link to="/series/ollama-daily-use">"Ollama daily use"</Link>. Sinon, ajoutez à la fin de `~/.zshrc` :
 
 ```zsh title="~/.zshrc"
 for fn_file in ~/.zsh/fns/*.zsh; do
@@ -109,7 +112,7 @@ done
   <Snippet filename="duckdb.sh" source="./files/duckdb.sh" defaultOpen={false} />
 </ProjectSetup>
 
-**2. Chargez le dossier depuis `~/.bashrc`.** Ajoutez à la fin de `~/.bashrc` (le test `-r` évite qu'un dossier vide n'affiche une erreur) :
+**2. Chargez le dossier depuis `~/.bashrc`.** Ajoutez à la fin de `~/.bashrc` (le test `-r` évite une erreur si le dossier est vide) :
 
 ```bash title="~/.bashrc"
 for fn_file in ~/.bash/fns/*.sh; do
@@ -129,9 +132,9 @@ cd /tmp/duckdb-json
 duckdb -c "SELECT region, COUNT(*) AS orders, SUM(amount) AS total FROM 'orders.csv' GROUP BY region ORDER BY total DESC"
 ```
 
-Désormais, ça fonctionne pareil dans n'importe quel dossier contenant un fichier CSV ou JSON. La fonction monte le **dossier courant** comme `/workspace`, donc les chemins dans votre SQL sont relatifs à l'endroit où vous êtes. Ce dossier est monté en **lecture seule** sauf si le premier argument est `--write` ; `--read-only` de son côté verrouille le système de fichiers du container lui-même, pour que rien ne puisse être écrit dans l'image non plus ; un fichier hors du dossier courant n'est pas visible, faites d'abord un `cd` dessus. Sans argument, `duckdb` ouvre le shell SQL interactif ; avec `-c "SQL"`, il exécute une requête et se termine ; du SQL envoyé par un pipe (`cat report.sql | duckdb`) fonctionne aussi.
+À partir de maintenant, ça marche de la même façon dans n'importe quel dossier contenant un fichier CSV ou JSON. La fonction monte le **dossier courant** comme `/workspace`, donc les chemins dans votre SQL sont relatifs à l'endroit où vous êtes. Ce dossier est monté en **lecture seule** sauf si le premier argument est `--write` ; `--read-only`, de son côté, verrouille le système de fichiers du container lui-même, pour que rien ne puisse être écrit dans l'image non plus ; un fichier hors du dossier courant n'est pas visible, faites d'abord un `cd` dessus. Sans argument, `duckdb` ouvre le shell SQL interactif ; avec `-c "SQL"`, il exécute une requête et se termine ; le SQL envoyé par pipe (`cat report.sql | duckdb`) fonctionne aussi.
 
-Si l'image est absente, la fonction n'échoue pas sur une erreur Docker cryptique, elle vous explique comment la reconstruire depuis `~/tools/duckdb` :
+Si l'image est absente, la fonction n'échoue pas avec une erreur Docker cryptique, elle vous explique comment la reconstruire depuis `~/tools/duckdb` :
 
 ```text
 Error: the Docker image "duckdb-cli" does not exist on this machine.
@@ -141,10 +144,10 @@ How to continue:
   2. Run your duckdb command again.
 ```
 
-Et si `~/tools/duckdb/Dockerfile` a disparu aussi, le message renvoie vers cet article pour le récupérer.
+Et si `~/tools/duckdb/Dockerfile` a disparu lui aussi, le message renvoie vers cet article pour le récupérer.
 
 <AlertBox variant="caution" title="Elle masque un duckdb natif">
-La fonction s'appelle `duckdb`, elle a donc la priorité sur un binaire `duckdb` installé localement. C'est précisément le but ici (pas d'installation locale), mais si vous installez DuckDB nativement un jour, supprimez la fonction ou renommez-la.
+La fonction s'appelle `duckdb`, elle a donc la priorité sur un binaire `duckdb` installé localement. C'est l'objectif ici (aucune installation locale), mais si vous installez DuckDB nativement un jour, supprimez la fonction ou renommez-la.
 </AlertBox>
 
 ## Utiliser `duckdb` {#working-with-duckdb}
@@ -155,10 +158,10 @@ Une fois la fonction en place, taper `duckdb` sans argument ouvre une console SQ
 
 <Terminal source="./files/terminal_console.txt" />
 
-Regardez la seconde table : personne n'a rien déclaré, et pourtant `birth_date` revient en `date` et `active` en `boolean`, déduits des valeurs JSON elles-mêmes. Le prompt `memory D` signifie que la session tourne sur une base en mémoire jetable : un `SELECT` lit vos fichiers et ne change rien. `.help` liste les commandes de la console.
+Regardez la deuxième table : personne n'a rien déclaré, et pourtant `birth_date` revient en `date` et `active` en `boolean`, déduits des valeurs JSON elles-mêmes. Le prompt `memory D` signifie que la session tourne sur une base en mémoire jetable : un `SELECT` lit vos fichiers et ne change rien. `.help` liste les commandes de la console.
 
 <AlertBox variant="tip" title="Pour quitter la console, tapez .quit">
-Les commandes de la console commencent par un **point** : tapez `.quit` (ou `.exit`, ou appuyez sur <kbd>Ctrl</kbd>+<kbd>D</kbd>) pour revenir à votre shell. Un simple `exit` ou `quit` ne fonctionne **pas** : DuckDB le lit comme le début d'une instruction SQL et attend silencieusement la suite, jusqu'à ce qu'un `;` y mette fin avec une erreur de syntaxe.
+Les commandes de la console commencent par un **point** : tapez `.quit` (ou `.exit`, ou pressez <kbd>Ctrl</kbd>+<kbd>D</kbd>) pour revenir à votre shell. Un simple `exit` ou `quit` ne fonctionne **pas** : DuckDB le lit comme le début d'une instruction SQL et attend silencieusement la suite, jusqu'à ce qu'un `;` la termine par une erreur de syntaxe.
 </AlertBox>
 
 ### UPDATE et DELETE : lecture seule par défaut, `--write` quand c'est voulu {#update-and-delete-read-only-by-default---write-when-you-mean-it}
@@ -169,24 +172,24 @@ Cette dernière étape est une écriture, et la fonction `duckdb` la refuse par 
 
 <Terminal source="./files/terminal_write.txt" />
 
-Le `orders.csv` d'origine est intact ; `orders_fixed.csv` contient les montants EMEA avec 21 % de TVA et plus aucune row APAC. Écrivez plutôt dans `'orders.csv'` et c'est le fichier lui-même qui est réécrit. `COPY ... TO` écrit du CSV, du JSON (`'out.json'`) ou du Parquet (`'out.parquet'`), choisi d'après l'extension. Pour conserver des tables entre deux sessions au lieu d'une base en mémoire jetable, attachez un fichier de base de données, ce qui est aussi une écriture : `duckdb --write`, puis `ATTACH 'shop.duckdb' AS shop;`.
+Le `orders.csv` d'origine n'est pas touché ; `orders_fixed.csv` contient les montants EMEA avec 21 % de TVA et plus aucune ligne APAC. Écrivez vers `'orders.csv'` à la place et c'est le fichier lui-même qui est réécrit. `COPY ... TO` écrit du CSV, du JSON (`'out.json'`) ou du Parquet (`'out.parquet'`), choisi selon l'extension. Pour conserver des tables entre deux sessions au lieu d'une base en mémoire jetable, attachez un fichier de base de données, ce qui est aussi une écriture : `duckdb --write`, puis `ATTACH 'shop.duckdb' AS shop;`.
 
 ## À retenir {#key-takeaways}
 
 <StepsCard
   variant="remember"
-  title="duckdb en référence rapide"
+  title="duckdb en bref"
   steps={[
-    { content: "**Aucune étape d'import** — `SELECT * FROM 'file.csv'` et `read_json_auto('file.json')` interrogent les fichiers directement" },
+    { content: "**Aucun import** — `SELECT * FROM 'file.csv'` et `read_json_auto('file.json')` interrogent les fichiers directement" },
     { content: "**Du vrai SQL** — jointures, fonctions de fenêtrage, `GROUP BY`, exactement comme une base complète, sans serveur" },
-    { content: "**Pas de package CLI** — le Dockerfile télécharge le binaire officiel de la release, avec une version figée" },
-    { content: "**Un fichier dans `~/.zsh/fns/` ou `~/.bash/fns/`** — `duckdb` fonctionne depuis n'importe quel dossier, et explique comment reconstruire l'image quand elle a disparu" },
+    { content: "**Un seul binaire officiel** — le Dockerfile télécharge la release DuckDB, avec la version épinglée" },
+    { content: "**Un fichier dans `~/.zsh/fns/` ou `~/.bash/fns/`** — `duckdb` marche depuis n'importe quel dossier, et explique comment reconstruire l'image si elle a disparu" },
     { content: "**Interactif ou one-shot** — `duckdb` seul pour un REPL, `-c \"SQL\"` pour une requête unique" },
     { content: "**Lecture seule par défaut** — `duckdb --write` pour enregistrer des fichiers avec `COPY ... TO` ou `ATTACH`" },
-    { content: "**Complémentaire d'`ai-data`** — sortez `awk`/`jq` d'abord, DuckDB dès que la question réclame une jointure ou une fonction de fenêtrage" }
+    { content: "**Complémentaire d'`ai-data`** — sortez `awk`/`jq` en premier, DuckDB dès que la question demande une jointure ou une fonction de fenêtrage" }
   ]}
 />
 
 ## Conclusion {#conclusion}
 
-Entre [`python-pandas-merge`](/blog/python-pandas-merge) pour tout ce qui demande du vrai scripting, `jq`/`awk`/[`ai-data`](/blog/ollama-ai-data) pour les one-liners rapides, et maintenant DuckDB pour tout ce qui se situe entre les deux et relève vraiment d'une question SQL, j'ai nettement arrêté de me dire « allez, un petit script Python ». Un fichier `.csv` et un fichier `.json`, interrogés et joints ensemble en une ligne de vrai SQL, sans serveur, sans import — voilà un outil qui mérite une place permanente dans mon `~/.zsh/fns/`.
+Entre [`python-pandas-merge`](/blog/python-pandas-merge) pour tout ce qui demande du vrai scripting, `jq`/`awk`/[`ai-data`](/blog/ollama-ai-data) pour les one-liners rapides, et maintenant DuckDB pour tout l'entre-deux qui relève vraiment d'une question SQL, je me dis beaucoup moins souvent « allez, un petit script Python ». Un fichier `.csv` et un fichier `.json`, interrogés et joints en une ligne de SQL, sans serveur, sans import — voilà un outil qui mérite une place permanente dans mon `~/.zsh/fns/`.

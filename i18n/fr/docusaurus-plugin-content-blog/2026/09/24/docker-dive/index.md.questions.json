@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T16:07:21.717Z",
-  "durationMs": 23602,
+  "generated": "2026-12-26T09:35:48.135Z",
+  "durationMs": 46151,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "edc258baab70008f621a9a8405dc23cb56b46b71",
+  "sourceHash": "46d3d0f05989d5062810144db86d8db941974091",
   "questions": [
     {
-      "question": "réduire taille image docker sans toucher au code applicatif",
+      "question": "image Docker de plus de 1 Go pour une petite API Flask, d'où vient le surpoids ?",
       "anchor": ""
     },
     {
-      "question": "outil voir arborescence fichiers par layer docker en terminal",
+      "question": "Pourquoi un fichier supprimé dans un layer supérieur reste-t-il toujours dans l'image finale ?",
       "anchor": "what-is-dive"
     },
     {
-      "question": "docker run dive sans installer quoi que ce soit sur le host",
+      "question": "docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock wagoodman/dive:latest myapp:latest sans rien installer",
       "anchor": "running-dive--no-installation-needed"
     },
     {
-      "question": "image docker 1 Go pour une app Flask avec 5 dépendances pourquoi",
+      "question": "exemple de Dockerfile volontairement désastreux pour une API Flask qui dépasse le gigaoctet",
       "anchor": "the-patient-a-deliberately-terrible-dockerfile"
     },
     {
-      "question": "dive fichiers supprimés dans un layer mais toujours embarqués dans l'image finale",
+      "question": "Dans dive, que signifient les fichiers affichés en jaune et en rouge dans l'arborescence d'un layer ?",
       "anchor": "the-diagnosis-what-dive-reveals"
     },
     {
-      "question": "apt-get install et apt-get clean dans le même RUN dockerfile",
+      "question": "nettoyer le cache apt dans le même RUN que l'installation pour éviter de garder 400 Mo dans l'image",
       "anchor": "fix-1--clean-up-the-apt-mess-in-the-same-layer"
     },
     {
-      "question": "fusionner plusieurs RUN en une seule instruction pour réduire les layers",
+      "question": "Comment regrouper plusieurs instructions en un seul layer réduit-il la surcharge d'une image Docker ?",
       "anchor": "fix-2--fewer-layers-less-overhead"
     },
     {
-      "question": "multi-stage build docker réduire image de 80 %",
+      "question": "Comment un build multi-stage réduit-il la taille d'une image Docker de 80 % ?",
       "anchor": "fix-3--the-multi-stage-build"
     },
     {
-      "question": "FROM scratch image docker un seul binaire et rien d'autre",
+      "question": "FROM scratch, c'est quoi une image avec un seul binaire et rien d'autre ?",
       "anchor": "bonus--from-scratch-the-absolute-minimum"
     },
     {
-      "question": "dive dans le pipeline CI comme garde-fou sur la taille de l'image",
+      "question": "dive comme garde-fou qualité en CI, comment l'utiliser dans un pipeline ?",
       "anchor": "dive-as-a-ci-quality-gate"
     },
     {
-      "question": "claude code automatiser la boucle build docker + analyse dive",
+      "question": "Comment Claude Code peut-il automatiser toute la boucle d'analyse dive et de correction du Dockerfile ?",
       "anchor": "claude-code--automate-the-entire-loop"
-    },
-    {
-      "question": "passer d'une image docker de 1 Go à un build compact étape par étape",
-      "anchor": "putting-it-all-together"
     }
   ]
 }
