@@ -1,38 +1,38 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:44:28.142Z",
-  "durationMs": 51766,
+  "generated": "2026-12-26T09:52:48.935Z",
+  "durationMs": 50496,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "f16c770c78f2b0d06a0e936bfe851043196295d0",
+  "sourceHash": "d8078d8c7d4661a213ce09832fc86eb351f8727e",
   "questions": [
     {
-      "question": "comment isoler les variables d'environnement d'un projet pour qu'elles ne polluent pas mon shell global ?",
+      "question": "comment charger automatiquement les variables d'un projet en y entrant et les décharger en en sortant, sans taper source .env à chaque fois ?",
       "anchor": ""
     },
     {
-      "question": ".envrc is blocked, je fais direnv allow une fois ou à chaque modification ?",
+      "question": "direnv bloque un nouveau .envrc, comment l'autoriser avec direnv allow ?",
       "anchor": "seeing-direnv-in-action"
     },
     {
-      "question": "comment tester direnv dans un container Docker jetable avant de l'installer sur ma machine ?",
+      "question": "docker run --rm -it direnv-demo : tester direnv dans un container sans toucher à mon shell",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "pourquoi direnv ne lance pas de daemon en arrière-plan pour détecter le changement de dossier ?",
+      "question": "comment direnv vérifie le dossier courant et ses parents à chaque cd, sans daemon en arrière-plan ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "sudo apt install direnv sur Ubuntu / Debian, puis hook à ajouter dans .zshrc ?",
+      "question": "installation direnv apt sur Ubuntu / Debian / WSL, activation dans zsh via .zshrc",
       "anchor": "install"
     },
     {
-      "question": "que mettre dans .envrc pour charger le .env du même dossier, le mot dotenv suffit-il ?",
+      "question": "que mettre dans .envrc, juste dotenv, pour charger le .env du même répertoire ?",
       "anchor": "what-goes-in-envrc"
     },
     {
-      "question": "docker compose prend les mauvais identifiants de base de données d'un autre projet, comment direnv corrige ça ?",
+      "question": "docker compose récupère les mauvais identifiants DB, comment isoler les variables par projet avec direnv ?",
       "anchor": "the-docker-compose-use-case"
     },
     {
@@ -40,15 +40,15 @@
       "anchor": "multiple-environments"
     },
     {
-      "question": "avec direnv, on commit .envrc ou .env sur git ?",
+      "question": "avec direnv, qu'est-ce qu'on commit et qu'est-ce qu'on ignore : .envrc ou .env ?",
       "anchor": "what-to-commit"
     },
     {
-      "question": "direnv charge les variables dans le terminal intégré de VSCode ?",
+      "question": "comment faire pour que VSCode charge les variables de direnv comme mon terminal ?",
       "anchor": "direnv-and-vscode"
     },
     {
-      "question": "direnv vs source .env manuel, que se passe-t-il quand je quitte le dossier du projet ?",
+      "question": "quelle est la différence concrète entre direnv et taper source .env à chaque fois ?",
       "anchor": "comparison-with-the-manual-approach"
     }
   ]
