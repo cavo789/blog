@@ -13,6 +13,9 @@ series: Diagrams as code
 date: 2026-04-20
 ai_assisted: true
 blueskyRecordKey: 3mjwbgrn2os2o
+updates:
+  - date: 2026-12-27
+    note: "Updated Node.js from 20 to 24."
 ---
 
 ![Documentation as Code: Transform Your Infrastructure into Beautiful Diagrams with Python and Mermaid](/img/v2/docker-python-mermaid.webp)

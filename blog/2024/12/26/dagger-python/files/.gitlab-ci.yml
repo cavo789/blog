@@ -8,7 +8,7 @@
   extends: [.docker]
   before_script:
     - apk add curl
-    - curl -fsSL https://dl.dagger.io/dagger/install.sh | BIN_DIR=/usr/local/bin sh
+    - curl -fsSL https://dl.dagger.io/dagger/install.sh | DAGGER_VERSION=0.21.12 BIN_DIR=/usr/local/bin sh
 lint:
   extends: [.dagger]
   script:

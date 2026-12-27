@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM python:3.10-slim AS base
+FROM python:3.13-slim AS base
 
 # The /app/out folder where we'll create files
 RUN mkdir -p /app/out

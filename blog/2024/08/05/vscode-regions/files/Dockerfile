@@ -91,7 +91,7 @@ RUN yarn build
 
 # Stage 3: Serve with nginx
 
-FROM nginx:stable-alpine3.19-perl AS production
+FROM nginx:stable-alpine-perl AS production
 
 RUN set -e -x; \
     apk update --no-cache && apk add --no-cache bash \

@@ -1,4 +1,4 @@
-FROM nginx:stable-alpine3.19-perl AS production
+FROM nginx:stable-alpine-perl AS production
 
 # Copy the Docusaurus build output.
 COPY --from=building_production /opt/docusaurus/build /usr/share/nginx/html

@@ -12,6 +12,9 @@ tags:
   - python
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-27
+    note: "Updated Python from 3.10 to 3.13."
 ---
 <!-- cspell:ignore joinpath,pathlib -->
 

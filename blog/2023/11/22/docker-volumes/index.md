@@ -11,6 +11,9 @@ tags:
   - wsl
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-27
+    note: "Updated Alpine from 3.14 to 3.25."
 ---
 ![Using volumes with Docker, use cases](/img/v2/docker_concepts.webp)
 

@@ -15,7 +15,7 @@ ARG APP_HOME="/opt/docusaurus"
 # ─────────────────────────────────────────────────────────────
 # 🧱 Base Image: Devcontainer Node.js environment
 # ─────────────────────────────────────────────────────────────
-FROM mcr.microsoft.com/devcontainers/javascript-node:20-bookworm AS base
+FROM mcr.microsoft.com/devcontainers/javascript-node:24-bookworm AS base
 
 # Install bash and bash-completion (required for Devcontainer shell features)
 RUN --mount=type=cache,target=/var/cache/apt \

@@ -15,6 +15,9 @@ tags:
 language: en
 review_date: 2026-07-30
 blueskyRecordKey: null
+updates:
+  - date: 2026-12-27
+    note: "Updated Alpine from 3.19 to 3.25."
 ---
 ![Docker secrets - Using your SSH key during the build process](/img/v2/docker_secrets.webp)
 

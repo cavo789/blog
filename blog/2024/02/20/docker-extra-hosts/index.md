@@ -11,6 +11,9 @@ tags:
   - linux
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-27
+    note: "Updated Alpine from 3.14 to 3.25."
 ---
 <!-- cspell:ignore allnodes,allrouters,localnet,mcastprefix -->
 ![Using Docker network and the extra_hosts property](/img/v2/docker_tips.webp)

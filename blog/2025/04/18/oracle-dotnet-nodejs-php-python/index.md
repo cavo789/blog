@@ -13,6 +13,9 @@ tags:
 language: en
 review_date: 2026-07-30
 blueskyRecordKey: 3lvnjmthgj22v
+updates:
+  - date: 2026-12-27
+    note: "Updated .NET 8 to 10 and Node.js 20 to 24, removed the unneeded Oracle client from the .NET image and repaired the PHP image, which could no longer be built."
 ---
 ![Accessing an Oracle database using .Net, NodeJS, PHP and Python](/img/v2/oracle.webp)
 

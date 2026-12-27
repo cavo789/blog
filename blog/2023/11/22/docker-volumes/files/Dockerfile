@@ -1,4 +1,4 @@
-FROM alpine:3.14
+FROM alpine:3.25
 
 COPY counter.sh counter.sh
 

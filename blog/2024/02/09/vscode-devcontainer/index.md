@@ -15,6 +15,8 @@ tags:
   - vscode
 language: en
 updates:
+  - date: 2026-12-27
+    note: "Updated Composer from 2.5.5 to 2.11.4."
   - date: 2024-02-23
     note: Install Rector automatically
   - date: 2024-02-29

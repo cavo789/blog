@@ -15,6 +15,8 @@ tags:
 language: en
 blueskyRecordKey: 3lzkrxkfpo22m
 updates:
+  - date: 2026-12-27
+    note: "The sample Dockerfile now uses Node.js 24."
   - date: 2025-10-10
     note: Allow relative paths
   - date: 2026-02-23

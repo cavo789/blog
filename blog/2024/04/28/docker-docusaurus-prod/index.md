@@ -14,6 +14,8 @@ tags:
   - yarn
 language: en
 updates:
+  - date: 2026-12-27
+    note: "Updated Node.js to 24 and moved nginx to its current stable Alpine image."
   - date: 2026-07-30
     note: "Updated base image from node:21-alpine (EOL Jun 2024) to node:22-alpine LTS in Dockerfile."
 ---
@@ -97,7 +99,7 @@ Our goal in this article is to create a final Docker image with a static version
 
 Before being able to do this, we need to:
 
-1. Use a `node` image since Docusaurus is a `NodeJS` application. We'll use `node:21-alpine` as base image.
+1. Use a `node` image since Docusaurus is a `NodeJS` application. We'll use `node:24-alpine` as base image.
 2. Then we need to install `docusaurus` and start `yarn` to install dependencies. This done, we'll copy all files from our current folder in the Docker image. Once copied, we need to build our site and convert markdown files to HTML pages and, finally,
 3. We need a web server like `Apache`, `Caddy` or `nginx` *(`Caddy` will give the smallest image in size but still quite difficult to configure SSL using Docker)*.
 

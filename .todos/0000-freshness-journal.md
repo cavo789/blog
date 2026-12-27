@@ -290,3 +290,16 @@ left off. Do not edit manually — maintained by the `/freshness` skill.
 | 2026-12-26 | duckdb-json-csv | database | MINOR | DuckDB 2.0.0 to 2.0.1, queries replayed; duckdb-cli exists on PyPI. updates: entry added. |
 | 2026-12-26 | removing-algolia-for-pagefind | docusaurus | MINOR | DocSearch crawls once a week, not every few days. updates: entry added. |
 | 2026-12-26 | ollama-modelfiles | ollama | OK | Links 200, model tags exist. 2 days (< 1yr) — no review_date. |
+| 2026-12-27 | docker-volumes | docker | MINOR | alpine 3.14→3.25, image rebuilt and run. updates: entry added. |
+| 2026-12-27 | docker-network-and-extra-hosts | docker | MINOR | alpine 3.14→3.25, image rebuilt and run. updates: entry added. |
+| 2026-12-27 | docker-use-ssh-during-build | ssh | MINOR | alpine 3.19→3.25; built without the private clone step, which needs a real key. updates: entry added. |
+| 2026-12-27 | vscode-devcontainer | php | MINOR | Composer 2.5.5→2.11.4, image rebuilt. PHP 8.2 left as is: end of life 2026-12-31. updates: entry added. |
+| 2026-12-27 | docker-docusaurus-prod | docusaurus | MINOR | Node 24, nginx:stable-alpine-perl; production image built from a fresh site. updates: entry added. |
+| 2026-12-27 | docker-python-devcontainer | python | MINOR | Dockerfile default Python 3.10→3.13, image rebuilt. updates: entry added. |
+| 2026-12-27 | docker-python-devcontainer-windows | python | MINOR | Dockerfile default Python 3.10→3.13, image rebuilt. updates: entry added. |
+| 2026-12-27 | linux-inotifywait | bash | MINOR | Python 3.10→3.13, image rebuilt. updates: entry added. |
+| 2026-12-27 | dagger-python | code-quality | MINOR | Buster image no longer built; Dagger 0.15.1→0.21.12, init/lint/run-all replayed. 1.0 changes `dagger init`: warning added, not migrated. |
+| 2026-12-27 | cypress | tests | MINOR | Cypress 15.19.0→16.7.0, two specs replayed. updates: entry added. |
+| 2026-12-27 | oracle-dotnet-nodejs-php-python | oracle | MINOR | .NET 10, Node 24, PHP image repaired (8.5, pecl gone from 8.6); all four replayed against Oracle Free. updates: entry added. |
+| 2026-12-27 | running-docusaurus-with-docker | docusaurus | MINOR | Node 20→24, production image built from a fresh site. updates: entry added. |
+| 2026-12-27 | docker-python-mermaid | doc-as-code | MINOR | Node 20→24, image rebuilt, mmdc starts. updates: entry added. |

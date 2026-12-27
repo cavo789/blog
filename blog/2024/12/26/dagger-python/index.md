@@ -12,6 +12,8 @@ tags:
   - gitlab
 language: en
 updates:
+  - date: 2026-12-27
+    note: "Updated Dagger from 0.15.1 to 0.21.12 and replaced the Debian Buster base image, which could no longer be built. Added a warning about Dagger 1.0."
   - date: 2026-08-09
     note: "Restructured for time-to-value: the local pipeline proof now comes before the setup steps."
   - date: 2026-07-30
@@ -26,6 +28,11 @@ updates:
 <TLDR>
 This article walks through "daggerizing" a Python project with Dagger.io so CI steps (Pylint, Black, mypy, Ruff) can be defined once in Python functions and run identically both locally (via a Dockerized `dagger` CLI, wrapped in `make lint`/`make format` targets) and in a remote CI like GitLab — eliminating the slow push-and-pray loop of debugging a `.gitlab-ci.yml` only on the server. It covers `dagger init`, writing pipeline functions, running them concurrently with `run-all`, and configuring the GitLab runner to share the Docker socket.
 </TLDR>
+
+<AlertBox variant="warning" title="Written for Dagger 0.x">
+Dagger 1.0 changed the way a project is initialized: `dagger init --sdk=python`, used below, no longer exists in that version. This tutorial pins Dagger 0.21.12, the version its commands were tested with. For Dagger 1.0, please follow the [official documentation](https://docs.dagger.io/).
+
+</AlertBox>
 
 **Be careful, it's a bomb.** Docker has revolutionized the world; let's not be afraid to say it loud and clear, and most probably [Dagger.io](https://dagger.io/), created by the same people as Docker, will follow in its footsteps.
 

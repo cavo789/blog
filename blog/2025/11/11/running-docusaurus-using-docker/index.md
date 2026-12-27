@@ -16,6 +16,9 @@ tags:
   - yarn
 language: en
 blueskyRecordKey: 3m5ec6d4zn22x
+updates:
+  - date: 2026-12-27
+    note: "Updated Node.js from 20 to 24."
 ---
 ![Running Docusaurus using Docker](/img/v2/docusaurus_using_docker.webp)
 

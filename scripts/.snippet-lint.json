@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T17:23:28.805Z",
+  "generatedAt": "2026-12-27T18:06:37.659Z",
   "excluded": {
     "blog/2024/03/02/vscode-tabnine/files/customer.php": "deliberately unfinished: the article's subject is what Tabnine predicts next",
     "blog/2024/07/28/linux-compare-two-versions-of-the-same-script/files/console_v2.part2.sh": "outline: empty function bodies, the article shows the structure not the implementation",
@@ -1424,7 +1424,7 @@
       "diagnostics": []
     },
     "blog/2023/11/22/docker-volumes/files/Dockerfile": {
-      "hash": "80e56143113f040d6c6a97977a9cf0e024247e72",
+      "hash": "215660d6652f03ab41b15656742ed504de4b0fb0",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -2738,7 +2738,7 @@
       "diagnostics": []
     },
     "blog/2024/02/09/vscode-devcontainer/files/devcontainer.json": {
-      "hash": "bd52c81c23ba9d5c5e925e9daedce9309498f566",
+      "hash": "d7bcbea3aee7bbf4c008c8bf86504c042c484691",
       "language": "json",
       "linter": "json-parse",
       "diagnostics": []
@@ -2768,7 +2768,7 @@
       "diagnostics": []
     },
     "blog/2024/02/09/vscode-devcontainer/files/Dockerfile": {
-      "hash": "5bf3fd6ea01933a122fb93ff7af8f477f4bef2fa",
+      "hash": "0a755851ee55f977d610d44ce27e47caf1c63027",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -2925,7 +2925,7 @@
       "diagnostics": []
     },
     "blog/2024/02/20/docker-extra-hosts/files/Dockerfile": {
-      "hash": "716d7a05df035e770de6a680ba2c82e13bdb1603",
+      "hash": "16e121c5acae9fed10f07f95e5bf9c0af82ae929",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -3273,13 +3273,13 @@
       "diagnostics": []
     },
     "blog/2024/04/28/docker-docusaurus-prod/files/Dockerfile": {
-      "hash": "6a8c428ec7e3a8c4148b94433a2059ced9637c2b",
+      "hash": "4b3e3375260d4d03fd4eb866ab3e975b9d2c5b9a",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": []
     },
     "blog/2024/04/28/docker-docusaurus-prod/files/Dockerfile.part2": {
-      "hash": "363ccccb385c01a525c7dcadcaf2017fe2e6b55e",
+      "hash": "d608bc13ff608df6fc3f71d0063f733c09a43ee6",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": []
@@ -3304,7 +3304,7 @@
       ]
     },
     "blog/2024/04/28/docker-docusaurus-prod/files/Dockerfile.part4": {
-      "hash": "5d1c16eaf80f92fa657ce1ab720876498044ffa3",
+      "hash": "6df7838ccfd3e55de4e6b3c7622c85984d010b08",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -4395,7 +4395,7 @@
       "diagnostics": []
     },
     "blog/2024/08/05/vscode-regions/files/Dockerfile": {
-      "hash": "7aceac9ae49217e14389f527c26674c552c2b797",
+      "hash": "e96888b2010293001f72c5585d5c5cd0262623bb",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -4577,7 +4577,7 @@
       "diagnostics": []
     },
     "blog/2024/09/03/docker-use-ssh-during-build/files/Dockerfile": {
-      "hash": "b6fb77182ed56795fc190d4b96d3942e13b9a127",
+      "hash": "2f914f2e21e889fb38a97f589b46dda8e27b39b3",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -5201,7 +5201,7 @@
       "diagnostics": []
     },
     "blog/2024/10/30/docker-python/files/Dockerfile": {
-      "hash": "6327ac8226c1a43ddcd4284fe907646f352963bd",
+      "hash": "3a946db3a76fa0791c13c4ffb03e0d632883f892",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -5252,7 +5252,7 @@
       "diagnostics": []
     },
     "blog/2024/11/24/linux-inotifywait/files/Dockerfile": {
-      "hash": "07b501c261cbacaf9ce8560096f41840cd8bd32b",
+      "hash": "717668e2182f43773138b16f1089b0806aa8abd9",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": []
@@ -5296,7 +5296,7 @@
       "diagnostics": []
     },
     "blog/2024/12/01/docker-python-devcontainer-windows/files/Dockerfile": {
-      "hash": "6327ac8226c1a43ddcd4284fe907646f352963bd",
+      "hash": "3a946db3a76fa0791c13c4ffb03e0d632883f892",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -5481,13 +5481,13 @@
       "diagnostics": []
     },
     "blog/2024/12/26/dagger-python/files/.gitlab-ci.yml": {
-      "hash": "5f87975658d9fcb740412c1b4fed47ff83284c32",
+      "hash": "8cbad10c73a6ad35d7d86120829accd977c33b14",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
     },
     "blog/2024/12/26/dagger-python/files/.gitlab-ci.yml.part2": {
-      "hash": "c7d6857c384c9b29cc92ff5ca3bcc2f69f48231b",
+      "hash": "2456f04ae1f5e1a2efc8c4a02b68fd3571ddce20",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -5514,13 +5514,13 @@
       "diagnostics": []
     },
     "blog/2024/12/26/dagger-python/files/Dockerfile": {
-      "hash": "98be2d60b6af77693f07f373218c1f70de1d0f09",
+      "hash": "6656020726ae96e27da6c3c872df45d123447dfd",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": []
     },
     "blog/2024/12/26/dagger-python/files/Dockerfile.part2": {
-      "hash": "75ef17d042b88bfbc6b51313ed7d28db9e88dfac",
+      "hash": "922aa0edf11406819119650410ccab1c36c1f255",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -5990,7 +5990,7 @@
       "diagnostics": []
     },
     "blog/2025/03/30/cypress/files/Dockerfile": {
-      "hash": "5fe02d3d15ac0f001fcf9a9684389a6bb6ff0980",
+      "hash": "9fbe67451f836de673c2e2cf564020708037d807",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -6003,7 +6003,7 @@
       ]
     },
     "blog/2025/03/30/cypress/files/Dockerfile.part2": {
-      "hash": "74707fdc2fb2504d62f6c4c99a05d8ca8d3adf2f",
+      "hash": "a52b6a4050e526a3bd6ec10ce654e8086e4fbea0",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -6037,7 +6037,7 @@
       "diagnostics": []
     },
     "blog/2025/03/30/cypress/files/package.json": {
-      "hash": "120b642292744b1d9631b1b71ea8578b46a11845",
+      "hash": "783852d583cc9d1e9e925bd34e5f530a3b984966",
       "language": "json",
       "linter": "json-parse",
       "diagnostics": []
@@ -6088,20 +6088,13 @@
       "diagnostics": []
     },
     "blog/2025/04/18/oracle-dotnet-nodejs-php-python/files/Dockerfile": {
-      "hash": "843080a55f94a3704270bdedb249a1314fa50611",
+      "hash": "fb41c4426fb15ab7738f70ea550096034438cc9b",
       "language": "dockerfile",
       "linter": "hadolint",
-      "diagnostics": [
-        {
-          "severity": "warning",
-          "line": 23,
-          "code": "DL3008",
-          "message": "Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`"
-        }
-      ]
+      "diagnostics": []
     },
     "blog/2025/04/18/oracle-dotnet-nodejs-php-python/files/Dockerfile.part2": {
-      "hash": "a21d9f2611ad9dcd4a1224d7ffb9e8236daa5afb",
+      "hash": "34e46ef09d1c66e816df4f9d916856ed92e5be0d",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -6126,19 +6119,19 @@
       ]
     },
     "blog/2025/04/18/oracle-dotnet-nodejs-php-python/files/Dockerfile.part3": {
-      "hash": "bf205ef940806e65b61f22b76de4fbe21da43e8c",
+      "hash": "5787546862031d7f26551f532fd7408d9a6486b5",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
         {
           "severity": "warning",
-          "line": 5,
+          "line": 6,
           "code": "DL3008",
           "message": "Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`"
         },
         {
           "severity": "warning",
-          "line": 32,
+          "line": 31,
           "code": "DL4006",
           "message": "Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
         }
@@ -6184,7 +6177,7 @@
       "diagnostics": []
     },
     "blog/2025/04/18/oracle-dotnet-nodejs-php-python/files/OracleConnector.csproj": {
-      "hash": "812d97797db828d6bf2e96d5c7b7b6810083e91c",
+      "hash": "37bf60f73b26f98cc719af6ed0811f8658e917b8",
       "language": null,
       "linter": null,
       "unsupportedReason": ".csproj — no linter wired",
@@ -6930,7 +6923,7 @@
       "diagnostics": []
     },
     "blog/2025/09/24/docusaurus-snippets/files/Dockerfile": {
-      "hash": "b3642ac29588c88132f9d938c9d7c9b33db0e1b2",
+      "hash": "2e215333f630668dac07791b4746a881fd3d0116",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": []
@@ -7480,7 +7473,7 @@
       "diagnostics": []
     },
     "blog/2025/11/11/running-docusaurus-using-docker/files/Dockerfile": {
-      "hash": "977875153af8ca0f70c5959c729b61b15f1d9c3d",
+      "hash": "682128306d992edec9d31b6bb3603a164428104b",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -8130,7 +8123,7 @@
       "diagnostics": []
     },
     "blog/2026/04/20/docker-python-mermaid/files/Dockerfile": {
-      "hash": "22f374cccc61b3b4aa7514f530b6db4df8d3ce85",
+      "hash": "426ef67ce33b6e4217c078a9cab7de3a8b64a37d",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [

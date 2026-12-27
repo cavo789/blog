@@ -1,6 +1,6 @@
 # cspell:disable
 
-FROM python:3.11-slim-buster AS base
+FROM python:3.13-slim-bookworm AS base
 
 # Dagger is using the Docker technology so we need to install Docker in the image
 # Also install required Linux dependencies
@@ -12,7 +12,7 @@ RUN set -e -x \
     && rm -rf /tmp/* /var/lib/apt/lists/*
 
 # Install Dagger
-ARG VERSION=0.15.1
+ARG VERSION=0.21.12
 ARG ARCHIVE=dagger_v${VERSION}_linux_amd64.tar.gz
 ARG URL=https://github.com/dagger/dagger/releases/download/v${VERSION}/${ARCHIVE}
 

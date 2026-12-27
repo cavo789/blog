@@ -9,7 +9,7 @@ ARG DOCKER_CONTAINER_NAME="python"
 ARG DOCKER_OS_GROUPID=1000
 ARG DOCKER_OS_USERID=1000
 ARG DOCKER_OS_USERNAME="python"
-ARG DOCKER_PYTHON_VERSION=3.10-slim
+ARG DOCKER_PYTHON_VERSION=3.13-slim
 
 # region - Our Python base image. We'll install Linux and Python dependencies here
 # and do some other configuration work

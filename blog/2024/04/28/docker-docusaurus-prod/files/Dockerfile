@@ -4,7 +4,7 @@
 
 # Stage 1: Base image.
 
-FROM node:22-alpine AS base
+FROM node:24-alpine AS base
 
 # Disable color output from yarn to make logs easier to read.
 ENV FORCE_COLOR=0
@@ -43,7 +43,7 @@ RUN yarn build
 
 # Stage 3: Serve with nginx
 
-FROM nginx:stable-alpine3.19-perl AS production
+FROM nginx:stable-alpine-perl AS production
 
 # Copy the Docusaurus build output.
 COPY --from=building_production /opt/docusaurus/build /usr/share/nginx/html

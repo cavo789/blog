@@ -12,6 +12,9 @@ tags:
   - vscode
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-27
+    note: "The sample Dockerfile now uses the current stable nginx Alpine image."
 ---
 ![Working with regions in VSCode](/img/v2/vscode_tips.webp)
 

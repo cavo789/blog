@@ -1,21 +1,19 @@
-# cspell:ignore instantclient,libaio1,libncurses5,libreadline8,ldconfig,pecl
+# cspell:ignore instantclient,libaio1t64,libreadline8,ldconfig,pecl
 
-FROM php:fpm
+# oci8 is installed with pecl, which the PHP 8.6 images no longer include
+FROM php:8.5-fpm
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    libaio1 \
-    libncurses5 \
+    libaio1t64 \
     libreadline8 \
     locales \
     unzip \
     && rm -rf /var/lib/apt/lists/*
 
-RUN locale-gen en_US.UTF-8
+RUN echo "en_US.UTF-8 UTF-8" > /etc/locale.gen && locale-gen
 ENV LANG=en_US.UTF-8
 ENV LANGUAGE=en_US:en
 ENV LC_ALL=en_US.UTF-8
-
-ARG ORACLE_INSTANT_CLIENT_VERSION=21.12
 
 # Downloading Oracle Instant Client
 RUN curl -o /tmp/instantclient-basic.zip -L "https://download.oracle.com/otn_software/linux/instantclient/instantclient-basic-linuxx64.zip" \
@@ -26,6 +24,7 @@ RUN curl -o /tmp/instantclient-basic.zip -L "https://download.oracle.com/otn_sof
     && rm /tmp/*.zip \
     && ln -s /usr/lib/oracle/instantclient_* /usr/lib/oracle/instantclient \
     && sh -c "echo /usr/lib/oracle/instantclient > /etc/ld.so.conf.d/oracle-instantclient.conf" \
+    && ln -s libaio.so.1t64 /usr/lib/x86_64-linux-gnu/libaio.so.1 \
     && ldconfig
 
 # Install OCI8 Extension

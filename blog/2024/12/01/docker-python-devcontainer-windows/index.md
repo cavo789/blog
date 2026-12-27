@@ -13,6 +13,9 @@ tags:
   - python
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-27
+    note: "The default Python version of the Dockerfile is now 3.13, as in the .docker.env file."
 ---
 <!-- cspell:ignore PYTHONDONTWRITEBYTECODE,PYTHONUNBUFFERED,HISTFILE -->
 <!-- cspell:ignore addgroup,adduser,keyscan,hadolint,gecos,endregion -->
