@@ -13,5 +13,15 @@
     "16": "These are fzf options: --height sets how much screen space it uses, --layout=reverse flips the preview direction, --header adds a title, and --border draws a box around it.",
     "19": "This checks if the user canceled or didn't select anything (if selected_op is empty); if so, the script exits cleanly without error.",
     "22": "The 'type' command checks whether a function or command with that name actually exists in the current shell session, avoiding a crash if the function isn't loaded."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:01.417Z",
+    "hash": "68167d6192d03161dc9532c85fe03d5eb97ed478",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

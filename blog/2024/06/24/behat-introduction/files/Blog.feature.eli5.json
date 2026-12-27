@@ -12,5 +12,20 @@
     "4": "Given sets up the initial state before the test runs — the user starts on the homepage.",
     "5": "Then is an action step that simulates what the user does — clicking the Blog menu.",
     "6": "Then is used again to assert what should happen as a result — the page URL should change to /blog."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:16.846Z",
+    "hash": "6891d62d417ea270696b422a33baf7e90a94a4df",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "Then is normally an assertion keyword, not an action keyword; this particular step happens to perform a click, but Then does not mean action."
+      }
+    }
   }
 }

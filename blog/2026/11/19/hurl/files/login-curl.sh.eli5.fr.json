@@ -14,5 +14,15 @@
     "8": "jq --raw-output signifie « extrait '.accessToken' et affiche-le sans les guillemets JSON, juste le texte brut ».",
     "12": "Le jeton stocké dans TOKEN est inséré dans l'en-tête Authorization avec le préfixe Bearer, ce qui indique au serveur que c'est un token d'authentification.",
     "13": "jq '{username, email}' sélectionne uniquement les champs username et email de la réponse pour simplifier l'affichage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:49.192Z",
+    "hash": "2eaba50fcfbf2e060144f2a01e260d6d6f042e71",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

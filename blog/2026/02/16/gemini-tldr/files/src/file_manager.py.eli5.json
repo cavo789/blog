@@ -13,5 +13,15 @@
     "41": "If there's no closing '---' found, the except catches the ValueError that index() raises, and we just start inserting at the beginning of the file.",
     "45": "We loop through lines starting from wherever the frontmatter ended, not from the very beginning, so we only look for images in the content area, not in the metadata block.",
     "59": "We insert the formatted TLDR string at the calculated position, which shifts all existing lines after that position down by one."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:06.576Z",
+    "hash": "d5c37f9a6c4b2df00955524795a871019556fcaf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

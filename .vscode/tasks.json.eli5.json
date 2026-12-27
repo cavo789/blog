@@ -13,5 +13,15 @@
     "10": "Setting reveal to 'always' ensures the output panel pops up immediately when the task runs, so you can see what's happening.",
     "11": "Using 'dedicated' means this task gets its own permanent output panel that doesn't get reused by other tasks.",
     "12": "The 'clear' setting makes sure any previous output is wiped away before the new task runs, so you're not confused by old results."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:49.033Z",
+    "hash": "6290aafa52a0bfb7f86d8a430b186ae4d00899e4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

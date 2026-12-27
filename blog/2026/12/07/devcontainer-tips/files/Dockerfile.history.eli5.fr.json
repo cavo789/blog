@@ -13,5 +13,15 @@
     "4": "touch /commandhistory/.bash_history crée un fichier vide nommé .bash_history dans ce répertoire — bash y écrira l'historique des commandes.",
     "5": "chown -R \"${USERNAME}\" /commandhistory transfère la propriété du répertoire et de tout son contenu à l'utilisateur défini dans USERNAME, sinon cet utilisateur ne pourrait pas écrire dans le fichier historique.",
     "6": "echo '...' >> ajoute deux configurations à la fin du fichier .bashrc : PROMPT_COMMAND=\"history -a\" demande à bash d'enregistrer chaque commande dans l'historique immédiatement après son exécution (plutôt que seulement à la fermeture de la session), et HISTFILE=/commandhistory/.bash_history redirige l'emplacement où bash stocke cet historique."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:53.166Z",
+    "hash": "7209fce0627c6ae8ea0a4af70ceca6ba9325f551",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

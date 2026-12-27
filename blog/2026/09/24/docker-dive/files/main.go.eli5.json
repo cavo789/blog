@@ -11,5 +11,15 @@
     "10": "HandleFunc registers a function to handle HTTP requests to a specific path — in this case '/', which matches any request to the root of the server.",
     "11": "Fprintln writes text to the HTTP response writer 'w', which sends the message back to the client's browser.",
     "15": "ListenAndServe starts the server on port 8080 and blocks indefinitely; log.Fatal will print any error and exit the program if the server fails to start or crashes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:33.516Z",
+    "hash": "08e3b64dae49ff5f7e3c182f57af67bf35b27d64",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

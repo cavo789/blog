@@ -10,5 +10,15 @@
     "12": "This checks that percent is between 0 and 100 inclusive — the syntax `0 <= percent <= 100` chains comparisons together, so it's true only if percent is not too small AND not too large.",
     "15": "We subtract the discount ratio (percent / 100) from 1 to get the multiplier — so a 20% discount means multiply by 0.8. Then round() with 2 as the second argument rounds to exactly 2 decimal places (cents).",
     "26": "sorted(offers) gives us the dict keys in alphabetical order, then min() picks the one with the smallest corresponding price value by using offers.__getitem__ as the comparison key — this ensures alphabetical names break ties consistently."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:07.988Z",
+    "hash": "66596babf1316e17a51546a6c6c769013bec83a1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

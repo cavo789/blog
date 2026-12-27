@@ -16,5 +16,15 @@
     "16": "sed is a text editor that finds and replaces patterns in files; here it's disabling root login by uncommenting and setting PermitRootLogin to 'no' in the SSH config file.",
     "23": "EXPOSE tells Docker which port this container listens on, though it doesn't actually open the port—that happens when you run the container with the right flags.",
     "25": "CMD specifies what command runs when the container starts; the -D flag tells sshd to run in the foreground so Docker can see it running and keep the container alive."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:58.342Z",
+    "hash": "1047dfe791cf4ca38fa5df663d70cdb81c3962fc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "12": "printf '%s' ... > /root/demo/data.xml écrit le contenu XML directement dans un fichier sans interprétation shell, en utilisant printf plutôt que echo pour éviter les problèmes d'échappement.",
     "18": ">> /root/.bashrc ajoute la ligne au fichier de configuration existant (plutôt que de le remplacer), préservant toute configuration antérieure du shell.",
     "20": "CMD [\"/bin/bash\", \"-i\"] lance un shell bash interactif par défaut quand le conteneur démarre, permettant l'interaction directe avec l'utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:56.765Z",
+    "hash": "8b53cedde80be1f5023beb46fe5f5bd827e62b8c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

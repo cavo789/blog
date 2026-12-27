@@ -15,5 +15,20 @@
     "11": "Cette ligne définit une variable d'environnement BLOG_HOST_DIR dans le bashrc, en utilisant sa valeur courante ou une chaîne vide par défaut.",
     "14": "upgrade est un alias qui lance plusieurs commandes yarn pour mettre à jour Docusaurus et ses plugins vers les versions les plus récentes.",
     "17": "echo -e permet d'interpréter les séquences spéciales comme \\n (retour à la ligne) et les emojis."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:05.628Z",
+    "hash": "b03fd19fc01466d140d260d88984806baca5464f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "17": {
+        "verdict": "wrong",
+        "reason": "The explanation claims -e interprets emojis, but -e only interprets backslash escape sequences; emojis are literal Unicode characters printed regardless of -e."
+      }
+    }
   }
 }

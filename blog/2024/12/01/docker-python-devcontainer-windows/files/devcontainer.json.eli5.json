@@ -18,5 +18,20 @@
     "129": "This passes a command-line argument to the mypy type checker, telling it to use a specific configuration file.",
     "139": "This enables strict type checking in Python, meaning mypy will enforce strict rules about type hints and type safety.",
     "142": "This sets Pylance as the language server, which provides intelligent code completion, error detection, and other code analysis features for Python."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:45.248Z",
+    "hash": "60c7431768fd904f4db382ade83ae381d51bd430",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "139": {
+        "verdict": "wrong",
+        "reason": "python.analysis.typeCheckingMode controls Pylance/Pyright analysis, not mypy, so mypy will not enforce these strict rules."
+      }
+    }
   }
 }

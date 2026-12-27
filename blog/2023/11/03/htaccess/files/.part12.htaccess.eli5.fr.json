@@ -18,5 +18,15 @@
     "14": "Cette ligne inclut tous les types MIME commençant par text/ (HTML, CSS, JavaScript, etc.).",
     "20": "mod_gzip_item_exclude mime exclut tous les types d'images de la compression.",
     "21": "Cette ligne écrase l'exclusion précédente pour SVG, qui est du texte et bénéficie de la compression."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:20.586Z",
+    "hash": "a8a9f0df4759358d3330c734f7edb5c794423ef2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

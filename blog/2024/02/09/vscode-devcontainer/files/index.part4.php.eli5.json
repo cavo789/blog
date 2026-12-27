@@ -10,5 +10,15 @@
     "5": "The double equals == checks if the firstname variable is an empty string, meaning no name was passed in.",
     "8": "The dot . operator concatenates (joins together) two strings, so 'Hello ' and the firstname variable become one combined string.",
     "14": "The function is called without any arguments, so $firstname will be empty and the function will return 'Hello World!'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:00.852Z",
+    "hash": "565866d228c56f71fca705d3bfb5080a54030633",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

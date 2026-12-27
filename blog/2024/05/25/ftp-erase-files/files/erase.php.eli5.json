@@ -14,5 +14,15 @@
     "11": "in_array checks if the folder name is either '.' (current directory) or '..' (parent directory), which are special system folders that shouldn't be deleted.",
     "15": "$file->getPathname()!=__FILE__ ensures the script doesn't try to delete itself while it's still running; it saves that for line 24.",
     "24": "unlink(__FILE__) deletes the script file itself now that all other files and folders are gone, effectively destroying the script after it finishes executing."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:39.658Z",
+    "hash": "c70e2b3c715fa736e329ba99d564eda8e6d9c324",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

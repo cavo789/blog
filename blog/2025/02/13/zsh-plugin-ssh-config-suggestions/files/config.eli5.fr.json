@@ -11,5 +11,15 @@
     "1": "Host crée un alias nommé MyAmazingApp_PROD que tu peux utiliser dans la commande ssh pour te connecter à cet ensemble de paramètres.",
     "2": "Hostname spécifie l'adresse IP réelle ou le nom de domaine du serveur auquel tu veux te connecter.",
     "3": "User indique quel nom d'utilisateur SSH doit être utilisé lors de la connexion à ce serveur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:58.459Z",
+    "hash": "bec1759398feef9930fc4fdd44b9e7f466c0be01",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

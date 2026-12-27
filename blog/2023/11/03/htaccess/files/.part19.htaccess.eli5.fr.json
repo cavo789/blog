@@ -13,5 +13,15 @@
     "3": "AuthUserFile indique le chemin absolu vers le fichier .htpasswd contenant les noms d'utilisateurs et mots de passe chiffrés.",
     "5": "La balise <Files> restreint les directives d'authentification à un fichier spécifique, ici confidential.md.",
     "6": "Require valid-user signifie qu'un utilisateur authentifié (n'importe lequel parmi ceux du .htpasswd) peut accéder au fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:56.253Z",
+    "hash": "20a11ccea727dd5a7a0e1117c72ee242cd6b845f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "16": "findAll() cherche tous les éléments du DOM correspondant au sélecteur CSS fourni (ici, tous les liens ayant les classes navbar__item et navbar__link), et stocke le résultat dans un tableau.",
     "22": "getText() récupère le contenu textuel visible de l'élément; on le compare avec la valeur du paramètre $menu pour identifier le lien correct à cliquer.",
     "28": "sleep(1) fait attendre le script pendant une seconde, laissant le temps au navigateur de traiter le clic et de charger la nouvelle page."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:54.288Z",
+    "hash": "0d1c573de9e732a97a897ed9d4cbf7572baeba89",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

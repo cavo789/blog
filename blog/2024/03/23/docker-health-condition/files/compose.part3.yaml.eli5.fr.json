@@ -13,5 +13,15 @@
     "16": "Le healthcheck exécute mysqladmin ping pour vérifier que MySQL répond aux requêtes sur localhost, ce qui indique que la base de données est vraiment prête.",
     "17": "timeout: 20s définit le délai maximum que Docker attend pour que la commande de test se termine ; si elle prend plus de 20 secondes, elle est considérée comme échouée.",
     "18": "retries: 10 signifie que Docker essaie le healthcheck jusqu'à 10 fois avant de déclarer le conteneur en mauvaise santé ; c'est un délai de grâce pour que le service démarre complètement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:06.547Z",
+    "hash": "3fdf9b10315b4ad8929c1b8160a5ac3365ee3e74",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

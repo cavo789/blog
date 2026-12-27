@@ -14,5 +14,15 @@
     "26": "SSLEngine on active le chiffrement SSL/TLS pour cette connexion sécurisée.",
     "28": "SSLCertificateFile pointe vers le fichier contenant le certificat public de sécurité du serveur.",
     "30": "SSLCertificateKeyFile pointe vers le fichier contenant la clé privée qui correspond au certificat."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:31.324Z",
+    "hash": "188908f1d40c752dbac81f628a47ab0be3a7edf1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

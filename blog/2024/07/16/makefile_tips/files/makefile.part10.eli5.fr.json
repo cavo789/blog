@@ -10,5 +10,15 @@
   "explanations": {
     "1": "helloWorld est une cible Makefile — le nom d'une tâche qu'on peut invoquer avec make helloWorld.",
     "2": "L'arobase @ supprime l'affichage de la commande elle-même ; seul le résultat de echo s'affiche. Le terme helloWorld n'apparaît donc pas dans la sortie."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:18.625Z",
+    "hash": "103bf146a9d7692e4e9649042d49c248d2ac3eb5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -32,5 +32,15 @@
     "149": "This finds all index.md and index.mdx files recursively, uses '-print0' to handle special characters safely, and pipes them sorted to the while loop.",
     "152": "After processing all files, this rewrites the state file from scratch with only the posts that were successfully processed, so deleted posts disappear from tracking.",
     "155": "The state file is rewritten sorted by file path so it's consistent and readable for debugging."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:35.639Z",
+    "hash": "460923f723eddeada51f29cafe9954a874bf951c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

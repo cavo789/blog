@@ -10,5 +10,15 @@
   "explanations": {
     "6": "L'opérateur spread (...) copie toutes les propriétés de MDXComponents dans le nouvel objet, ce qui préserve tous les composants MDX standard.",
     "7": "Cette ligne réassigne la propriété Image pour utiliser le composant personnalisé au lieu de celui inclus dans MDXComponents, le remplaçant effectivement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:41.384Z",
+    "hash": "5045b2e1192624d89913c232b5de9b15dd62acd7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

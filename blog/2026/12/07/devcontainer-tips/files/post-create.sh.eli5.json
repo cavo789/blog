@@ -13,5 +13,15 @@
     "9": "This appends a line to the user's bashrc file so that every time a new terminal opens in the container, it automatically runs the welcome script.",
     "12": "This checks if the HOST_GIT_NAME environment variable is set (the :- means use an empty string as default if it doesn't exist); only if it has a value does the script configure Git.",
     "20": "This tells Git to trust the workspace directory even if the user IDs don't match between the container and host, using --replace-all to ensure there are no duplicate entries."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:18.978Z",
+    "hash": "ffb69151daf45e45b15141cb6151a8089dc90eef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

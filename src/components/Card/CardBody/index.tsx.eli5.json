@@ -12,5 +12,15 @@
     "35": "buildTextClasses is a utility function that takes all the text styling options and converts them into actual CSS class names that can be applied to the element.",
     "37": "styles.truncate is being passed as a second argument to buildTextClasses, probably telling it where to find the CSS class for text truncation if that feature is enabled.",
     "41": "clsx is a utility that combines multiple class names together, filtering out any that are undefined or false, so you can conditionally include classes without messy string concatenation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:07.888Z",
+    "hash": "a2e17510daf4dfd3947cef5953b55e9adb6db56a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "7": "Relie le port 3000 de votre machine au port 3000 du conteneur : l'application s'ouvre sur http://localhost:3000.",
     "8": "user: 1000:1000 configure le conteneur pour s'exécuter avec l'utilisateur et le groupe ayant les IDs 1000 au lieu de root, ce qui améliore la sécurité.",
     "10": "Le mount ./blog:/app/blog synchronise le répertoire blog du host avec le répertoire /app/blog du conteneur en temps réel, ce qui permet de modifier le code localement et de voir les changements immédiatement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:46.938Z",
+    "hash": "b87a65bfbfbf27c6088dfb7e9d57e5f7b7201109",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

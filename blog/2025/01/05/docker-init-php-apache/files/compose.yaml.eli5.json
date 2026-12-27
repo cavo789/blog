@@ -8,5 +8,15 @@
   "summary": "This is a Docker Compose configuration that defines a single service called 'server'. It builds a Docker image from the current directory and exposes port 8080 on your machine to port 80 inside the container, allowing you to access the containerized application through localhost:8080.",
   "explanations": {
     "6": "Maps port 8080 on your computer to port 80 inside the container, so you can open the application at http://localhost:8080."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:28.445Z",
+    "hash": "d9f624f528c4bad243908338bf17341ac341d000",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

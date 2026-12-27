@@ -11,5 +11,16 @@
     "3": "(?<!...) est une assertion négative rétroactive en regex : elle signifie « correspond à une position qui n'est pas précédée par ». Donc ce motif cherche les fins de nom de fichier qui ne sont pas précédées par .png, .jpg, etc.",
     "5": "Cette ligne Apache 2.2 bloquerait l'accès en utilisant la directive obsolète deny from all, mais elle est commentée parce que les serveurs modernes utilisent une syntaxe différente.",
     "7": "La syntaxe Apache 2.4 moderne qui remplace deny from all ; elle refuse d'accorder les permissions à qui que ce soit pour les fichiers correspondant."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:01.970Z",
+    "hash": "6a10b2bc6c9269b13edd7b6c1b4bb1a89edd1bd4",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The pattern uses a negative lookbehind (?<!...) before $, so it checks what precedes the end of the filename, not what follows it."
+    },
+    "explanations": {}
   }
 }

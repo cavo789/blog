@@ -24,5 +24,15 @@
     "75": "files.autoSave sauvegarde automatiquement les fichiers quand le focus quitte l'éditeur.",
     "113": "yaml.schemas associe les fichiers de configuration Quarto et GitHub Workflows à leurs schémas JSON respectifs pour la validation et l'autocomplétion.",
     "120": "window.title personnalise la barre de titre de VS Code pour afficher l'état dirty, le nom du projet et l'indication que c'est un DevContainer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:19.168Z",
+    "hash": "e8d50867745be659f2ca6b650ecb2a96e38447df",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

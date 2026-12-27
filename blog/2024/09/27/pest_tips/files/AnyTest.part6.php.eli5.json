@@ -14,5 +14,24 @@
     "13": "This says repositories can only be imported and used by controllers, enforcing a one-way dependency flow.",
     "17": "Instead of a namespace, we can test specific function names as a list — here we're checking that debug functions like `dd()` and `dump()` aren't being called.",
     "23": "The `ignoring()` method creates an exception to the rule — facades can be used everywhere EXCEPT we're allowing the Providers folder to use them without triggering a test failure."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:22.930Z",
+    "hash": "92b443d347469b70da9bf696a89d36373f1cf9f0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "9": {
+        "verdict": "wrong",
+        "reason": "Line 9 belongs to the 'models' test, so it restricts what models may use, not what repositories may use."
+      },
+      "23": {
+        "verdict": "wrong",
+        "reason": "The rule forbids facades everywhere except in App\\Providers, not that facades can be used everywhere except in Providers."
+      }
+    }
   }
 }

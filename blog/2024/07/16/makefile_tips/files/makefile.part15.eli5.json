@@ -8,5 +8,15 @@
   "summary": "This line sets a Makefile variable called SHELL to the value 'bash', which tells Make to use the bash shell (instead of the default sh shell) when executing commands in recipe lines throughout the rest of the Makefile.",
   "explanations": {
     "1": "The ':=' operator in a Makefile assigns a value to a variable. SHELL is a special Makefile variable that controls which shell interpreter executes the commands in your recipes (the indented lines after targets)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:42.547Z",
+    "hash": "caf7b50d232014d6e37aaa6f5dbd30741cc16032",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

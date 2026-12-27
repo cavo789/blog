@@ -20,5 +20,20 @@
     "34": "require_serial force l'exécution séquentielle de ce hook plutôt que parallèle, utile pour éviter les conflits.",
     "35": "args: [\"--line-length 120\"] configure isort pour respecter une limite de 120 caractères par ligne.",
     "42": "Cette option pointe mypy vers un fichier de configuration personnalisé situé dans .config/mypy.ini."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:46.066Z",
+    "hash": "e9f3f34e19aec4fda9c5287d6cbbfc81290f4e13",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "29": {
+        "verdict": "wrong",
+        "reason": "Line 29 is `id: isort`, not `entry`; `entry` is on line 31."
+      }
+    }
   }
 }

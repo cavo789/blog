@@ -20,5 +20,15 @@
     "179": "This creates a new Vue instance that manages the entire app—it connects to the HTML element with id 'app' and controls all the data and interactivity.",
     "191": "event.clipboardData gives access to what's currently in the user's clipboard when they paste.",
     "202": "The marked() function converts a Markdown string into HTML—in this case, the Markdown table becomes an HTML table element."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:34.753Z",
+    "hash": "9800f16bf7117f8927ae0714b6504b84098a01ea",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

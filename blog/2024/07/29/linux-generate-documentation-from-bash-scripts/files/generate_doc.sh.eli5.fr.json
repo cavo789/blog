@@ -32,5 +32,15 @@
     "506": "sed \"s%^[${char//%/\\\\%}]*%%\" remplace les caractères au début de la ligne; les % sont des séparateurs sed au lieu des / habituels pour éviter les échappements.",
     "578": "sed -E 's/[^a-zA-Z0-9]+/-/g' remplace globalement toute suite de caractères non alphanumériques par un tiret unique.",
     "615": "string::ltrim \"$@\" passe tous les arguments à ltrim (y compris le caractère optionnel), puis le résultat passe à rtrim avec les mêmes paramètres."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:40.994Z",
+    "hash": "aadd32d10028b17cf1828bcfb271327b52789ec7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

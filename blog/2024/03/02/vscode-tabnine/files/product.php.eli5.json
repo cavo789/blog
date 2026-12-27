@@ -11,5 +11,15 @@
     "6": "Similar to line 5, but this property holds a decimal number (like 19.99) instead of text.",
     "8": "The constructor is a special method that runs automatically when you create a new Product; the `string $name=''` means it accepts a name parameter but defaults to an empty string if you don't provide one.",
     "10": "The constructor only calls the setter for name, but notice it doesn't set the price at all—that seems like it might be a bug since the constructor accepts a price parameter that's never used."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:50.045Z",
+    "hash": "d65eb96afcd167c2449acbe0662f65725827dce7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

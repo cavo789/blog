@@ -11,5 +11,15 @@
     "4": "The insertAfterMso attribute positions this custom tab right after Office's built-in View tab in the ribbon rather than at the end.",
     "11": "onAction specifies the name of a function (OnButtonClicked) that will be called when someone clicks this button; that function exists elsewhere in your code.",
     "19": "onChange works like onAction but fires whenever the user changes the text in the edit box, calling the OnEditBoxTextChanged function."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:32.436Z",
+    "hash": "880d17f5a3703795f6b90486cc38d57f70c53cf6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

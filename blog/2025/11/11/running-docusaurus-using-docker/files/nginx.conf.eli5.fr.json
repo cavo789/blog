@@ -18,5 +18,15 @@
     "44": "~* \\.(?:...) est une expression régulière qui correspond aux fichiers statiques (images, CSS, fonts, etc.) pour leur appliquer une politique de cache spéciale.",
     "45": "expires 1y dit au navigateur que ces assets peuvent être mis en cache pendant un an sans vérifier s'il y a une nouvelle version.",
     "46": "add_header Cache-Control ajoute un en-tête indiquant au navigateur que le contenu est public et ne changera jamais (immutable)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:28.292Z",
+    "hash": "642848ab91fbc6659db8462da488db52700fe98f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

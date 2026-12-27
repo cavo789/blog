@@ -15,5 +15,24 @@
     "16": "Les deux arguments vides et --unattended --keep-zshrc sont passés au script pour qu'il s'installe sans interaction et conserve le fichier de configuration par défaut.",
     "25": "git init -q -b main crée un nouveau dépôt git silencieusement (-q) en utilisant 'main' comme branche par défaut au lieu de 'master'.",
     "37": "Les drapeaux -i et -l lancent zsh en mode interactif (-i) et en shell de connexion (-l), ce qui charge les fichiers de configuration."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:21.816Z",
+    "hash": "bd1e38dfebbb5bb7a4091713194b1ea1d6c5c28e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "15": {
+        "verdict": "wrong",
+        "reason": "The script is not piped into the shell; it is fetched with curl inside a command substitution $(...) and the resulting text is passed to sh -c."
+      },
+      "16": {
+        "verdict": "wrong",
+        "reason": "There is only one empty argument \"\" on this line, not two empty arguments."
+      }
+    }
   }
 }

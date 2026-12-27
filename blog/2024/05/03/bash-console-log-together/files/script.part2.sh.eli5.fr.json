@@ -11,5 +11,15 @@
     "2": "set -euo pipefail configure bash pour échouer immédiatement si une commande retourne un code d'erreur, empêcher l'utilisation de variables non définies, et propager les erreurs à travers les pipes.",
     "4": "declare -r crée une variable en lecture seule, ce qui signifie qu'elle ne peut pas être modifiée après sa première assignation.",
     "7": "eval évalue la chaîne stockée dans command comme une véritable commande bash, permettant ainsi d'exécuter ls -alhR /tmp."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:15.508Z",
+    "hash": "240cee3007196b773672fba4f443d8cebae167b2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

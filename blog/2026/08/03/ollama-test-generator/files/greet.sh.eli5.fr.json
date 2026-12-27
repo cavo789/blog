@@ -17,5 +17,20 @@
     "31": "Le ${lang,,} convertit la langue en minuscules, donc 'EN' et 'en' seront traités de la même façon.",
     "44": "Le flag -r empêche bash d'interpréter les caractères d'échappement comme \\n, et -p affiche le texte qui suit avant de demander l'entrée.",
     "52": "On compare BASH_SOURCE[0] (le fichier en cours d'exécution) avec $0 (le programme lancé) : si c'est le même, le script a été exécuté directement, pas sourcé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:00.205Z",
+    "hash": "91e937fb44f6dc15e95a2fb2ae33e774dbfba032",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "12": {
+        "verdict": "wrong",
+        "reason": "The code removes trailing whitespace after the last non-space character, not the non-space characters at the end."
+      }
+    }
   }
 }

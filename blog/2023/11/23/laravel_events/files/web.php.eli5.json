@@ -9,5 +9,15 @@
   "explanations": {
     "7": "SampleEvent::dispatch() sends the employee object to any listeners registered for that event type. Those listeners can run code in response, potentially changing the employee's properties before we print them.",
     "9": "PHP_EOL is a constant that represents a newline character appropriate for the current operating system, so the output appears on separate lines."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:11.580Z",
+    "hash": "3da1127f490c826d6db65fd24822dde5f6342b19",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

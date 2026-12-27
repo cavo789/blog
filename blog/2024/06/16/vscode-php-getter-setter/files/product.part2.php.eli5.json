@@ -10,5 +10,15 @@
     "3": "The namespace keyword groups this class into a logical collection called 'Cavo' — it's like putting the class into a folder so you don't have naming conflicts with other classes elsewhere.",
     "7": "The 'private' keyword means only methods inside this Product class can read or change the $name property; code outside the class cannot access it directly.",
     "8": "Similar to line 7, 'private' restricts access to $price. The 'float' type annotation means this variable must hold a decimal number."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:59.625Z",
+    "hash": "d695532e095f66ca67f4ce5e82ad208337283663",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

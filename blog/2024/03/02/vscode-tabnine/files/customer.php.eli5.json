@@ -9,5 +9,15 @@
   "explanations": {
     "5": "This declares a private property that can only hold string values and is only accessible within this class; the $ sign is how PHP marks variables.",
     "7": "This is an incomplete method declaration with a comment explaining that an autocomplete tool would suggest 'setFirstName(string $firstname)' as the completion, helping the developer write the setter method quickly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:42.594Z",
+    "hash": "c58b379c57746846a39013b3bc34250bc0b95ca7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

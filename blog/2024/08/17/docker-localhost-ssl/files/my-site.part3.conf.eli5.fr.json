@@ -13,5 +13,15 @@
     "11": "[::]:443 ssl ajoute un deuxième listening socket pour IPv6 (la notation [::] représente tous les adresses IPv6), également sur le port 443 avec SSL.",
     "15": "ssl_certificate pointe vers le fichier contenant le certificat public utilisé pour établir la connexion HTTPS sécurisée.",
     "16": "ssl_certificate_key pointe vers la clé privée correspondante, nécessaire pour déchiffrer les données reçues et signer les réponses."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:37.864Z",
+    "hash": "d487996bbe23f4c080ab80e9b47d7282b8815b2b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

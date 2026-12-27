@@ -11,5 +11,15 @@
     "7": "Same validation check as line 6, but for the comparison folder path.",
     "9": "This prints a blue header message telling the user which two folders are about to be compared.",
     "11": "pushd changes into the source folder silently, then diff --brief compares it with the other project's folder; LC_ALL=C ensures consistent sorting, and the grep filters out lines showing files that exist only in the local folder. popd returns to the original directory."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:19.881Z",
+    "hash": "7c0c0e5ecfc3424e8c1d36e107dc04f716d06d44",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "1": "L'attribut xmlns déclare l'espace de noms XML standard pour les interfaces personnalisées Office 2009.",
     "7": "insertAfterMso=\"TabView\" positionne ton onglet personnalisé après l'onglet View natif d'Office dans le ruban."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:05.879Z",
+    "hash": "6c3902087e27a9766bcc5ea51eedd8250995a585",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

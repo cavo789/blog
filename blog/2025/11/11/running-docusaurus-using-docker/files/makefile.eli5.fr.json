@@ -31,5 +31,20 @@
     "112": "Force la suppression de l'image Docker de production même si elle est en cours d'utilisation.",
     "127": "Le '@-' au début supprime l'affichage de la commande et ignore les erreurs si le conteneur n'est pas en cours d'exécution.",
     "129": "Lance un conteneur Docker en mode détaché (-d) qui expose le port 443 et le rend accessible en tant que 'blog'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:19.104Z",
+    "hash": "a825ad5445527c33fce370455595235120765c99",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "59": {
+        "verdict": "wrong",
+        "reason": "The loop is a shell `for` loop executed by the recipe, not a Makefile loop."
+      }
+    }
   }
 }

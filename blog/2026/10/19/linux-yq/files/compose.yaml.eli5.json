@@ -13,5 +13,15 @@
     "11": "This tells Docker Compose that the web service shouldn't start until the db service is running.",
     "21": "This creates a named volume called db_data that persists PostgreSQL's database files even if the container is deleted.",
     "23": "This section defines named volumes that can be referenced by services; db_data will store the database files on your machine."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:34.902Z",
+    "hash": "2798a00e2be31e5c1dbd36399d9e36a5c6205ccb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -20,5 +20,15 @@
     "50": "unzip -j extracts files directly to the target directory without creating subfolders, which flattens the archive structure into /usr/local/bin/chrome.",
     "55": "Similar to line 46, this extracts the download URL for the chromedriver (the automation driver) instead of the browser itself.",
     "66": "COPY --from pulls a file from the official Composer Docker image instead of building it ourselves, saving build time and space."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:47.776Z",
+    "hash": "34536ab23bf56548bc2db08663c46bca3e4e0f8c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

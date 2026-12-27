@@ -10,5 +10,15 @@
   "explanations": {
     "3": "Le flag -v demande à bash d'imprimer chaque commande avant de l'exécuter, utile pour déboguer ou voir ce qui se passe en arrière-plan.",
     "5": "finder_command utilise bash sans flag supplémentaire pour que l'aperçu reste lisible et sans bruit de debugging."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:24.445Z",
+    "hash": "c7910eb4bfb340c33fb6f0bf2850235fc586c065",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

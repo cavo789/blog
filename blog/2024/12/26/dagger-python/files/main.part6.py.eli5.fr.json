@@ -27,5 +27,15 @@
     "74": "L'f-string (f\"/app/config/mypy.ini\") construit une chaîne avec interpolation; ici il n'y a rien à interpoler mais c'est le style utilisé.",
     "98": "anyio.create_task_group() crée un contexte où on peut lancer plusieurs tâches asynchrones; elle attend que toutes se terminent avant de continuer.",
     "99": "tg.start_soon() lance une tâche asynchrone sans attendre son résultat; elle s'exécute en parallèle avec les autres."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:36.463Z",
+    "hash": "8a663f7c6f6ca399324d081627aa9da1cb7d7f4b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "7": "ExampleTest extends TestCase, meaning it inherits testing capabilities and helper methods from PHPUnit's TestCase class.",
     "9": "The test method name must start with 'test_' so PHPUnit recognizes it as a test to run. The 'void' return type means this method doesn't return any value.",
     "11": "$this->assertTrue() is a helper method from TestCase that checks if its argument is true; if it isn't, the test fails."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:56.299Z",
+    "hash": "57428fec02d06a0d65b19ac585c4761a24b2ed97",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

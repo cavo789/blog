@@ -27,5 +27,15 @@
     "116": "set -e réactive l'arrêt sur erreur pour le reste du script, maintenant que le statut de docker run est sauvegardé.",
     "122": "Le \"${1%.*}\" supprime l'extension du premier argument (le chemin du fichier source) pour construire le nom du dossier d'artefacts.",
     "124": "rmdir ne supprime que les répertoires vides ; 2>/dev/null cache tout message d'erreur si le dossier n'est pas vide, et || true empêche le script d'échouer sur cette erreur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:03.355Z",
+    "hash": "f692e2dfea818bb0325bb4d6ae0fec05a173bb81",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

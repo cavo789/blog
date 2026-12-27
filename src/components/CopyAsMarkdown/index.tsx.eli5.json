@@ -17,5 +17,20 @@
     "47": "The cleanup function returned from useEffect will cancel any pending timer when the component unmounts or when status changes, preventing memory leaks.",
     "56": "The button is disabled while copying is in progress so the user can't accidentally trigger multiple concurrent fetch requests.",
     "58": "This nested ternary shows different translated text depending on whether the copy succeeded, failed, or is still in the idle state."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:27.703Z",
+    "hash": "e6adf3334ac0b482695f8e6587273680881748bf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "30": {
+        "verdict": "wrong",
+        "reason": "handleCopy is not used as a dependency in the useEffect below; that effect depends only on status."
+      }
+    }
   }
 }

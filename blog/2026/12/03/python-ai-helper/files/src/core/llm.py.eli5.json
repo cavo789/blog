@@ -16,5 +16,15 @@
     "41": "We catch ValueError because if the error response body isn't valid JSON, calling .json() will throw that exception.",
     "48": "This regex looks for code blocks wrapped in triple backticks, optionally labeled as python, and captures everything inside using (.*?) — the ? makes it non-greedy so it stops at the first closing backticks.",
     "54": "This line filters out lines that contain any of the common filler phrases, keeping only the actual content the model generated."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:15.784Z",
+    "hash": "d92d3adc3cdb1df94c6a4a2a69c14223ba320f02",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

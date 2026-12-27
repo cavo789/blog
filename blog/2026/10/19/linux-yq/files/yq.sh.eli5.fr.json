@@ -13,5 +13,15 @@
     "14": "$(id -u):$(id -g) récupère l'UID et GID de l'utilisateur courant pour que le conteneur s'exécute avec les mêmes permissions, évitant les problèmes d'ownership sur les fichiers modifiés.",
     "15": "${PWD}:/workdir mappe le répertoire de travail courant vers /workdir à l'intérieur du conteneur pour que yq accède aux fichiers locaux.",
     "16": "$@ passe tous les arguments fournis à yq à la commande docker run, permettant de transmettre les options et fichiers à l'outil."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:38.510Z",
+    "hash": "38a6b25772c99e35d260bfd5a29bfa117b0c76ee",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

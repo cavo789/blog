@@ -11,5 +11,15 @@
     "4": "The @printf command prints a message to the terminal without echoing the command itself (that's what @ does); the \\e[1;${COLOR_YELLOW}m part makes the text bold and yellow, and \\e[0m resets the formatting back to normal.",
     "5": "This removes the node_modules and vendor directories completely using rm with --recursive (delete folders and contents) and --force (don't ask for confirmation).",
     "7": "This deletes all files inside the .cache, .output, and storage/logs directories using the /* wildcard, which matches everything inside those folders but preserves the folders themselves."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:17.164Z",
+    "hash": "fa51c7471f1ac189dbf79669f97a38da753c0932",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

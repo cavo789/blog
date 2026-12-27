@@ -12,5 +12,15 @@
     "4": "arrArguments crée un tableau bash contenant l'argument --help qu'on veut passer à la fonction testée.",
     "6": "run exécute la commande helpers::showHelp avec les éléments du tableau (${arrArguments[@]} expande tous les éléments) et capture sa sortie et son code de sortie pour les assertions suivantes.",
     "8": "assert_output --partial vérifie que la sortie contient la sous-chaîne spécifiée, sans exiger une correspondance exacte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:14.232Z",
+    "hash": "68ce58124147b119911110143d9094d13df74d49",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

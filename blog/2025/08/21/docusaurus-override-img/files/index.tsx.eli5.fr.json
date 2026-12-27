@@ -13,5 +13,20 @@
     "30": "On passe le chemin à useBaseUrl() seulement s'il est absolu (commence par /), sinon on passe undefined pour qu'il ne soit pas traité.",
     "31": "On construit imgSrc en utilisant soit l'URL résolue (si c'était un chemin absolu) soit la source originale, puis on caste le résultat en string.",
     "35": "Si alt n'existe pas, on utilise title à la place pour l'attribut alt — cela garantit qu'il y a toujours du texte alternatif pour l'accessibilité."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:00.937Z",
+    "hash": "942b6ca2ad2788eee71af7cbd017bcbed81b005d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "35": {
+        "verdict": "wrong",
+        "reason": "The code uses `alt || title`, so if both are missing `alt` is still undefined; it does not guarantee alternative text."
+      }
+    }
   }
 }

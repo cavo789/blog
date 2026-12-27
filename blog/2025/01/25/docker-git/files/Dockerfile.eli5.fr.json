@@ -13,5 +13,15 @@
     "10": "set -e -x active le mode strict : -e arrête le script à la première erreur, et -x affiche chaque commande exécutée pour le débogage.",
     "11": "mkdir -p -m 0700 ~/.ssh crée le répertoire .ssh avec les permissions 0700 (lecture/écriture/exécution seulement pour le propriétaire), comme exigé par SSH pour la sécurité.",
     "14": "ENTRYPOINT avec tail -f /dev/null garde le conteneur en vie en lisant indéfiniment un fichier vide, au lieu de s'arrêter immédiatement après le démarrage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:04.891Z",
+    "hash": "abf62adb343b10c2d921f39d1ba418857cdf45da",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

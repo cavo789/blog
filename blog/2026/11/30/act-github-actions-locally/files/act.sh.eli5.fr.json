@@ -28,5 +28,15 @@
     "57": "DAC_READ_SEARCH est la seule capability gardée, permettant au conteneur de lire les fichiers du projet sans avoir de privilèges supplémentaires.",
     "58": "--security-opt no-new-privileges:true empêche le conteneur de gagner de nouveaux privilèges, même si un binaire setuid était exécuté.",
     "59": "\"$@\" transmet tous les arguments passés à la fonction act (comme -l ou -j lint) directement à la commande act dans le conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:03.736Z",
+    "hash": "ad1fe0407758f16b7af7596b890837a57cab403b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

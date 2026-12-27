@@ -19,5 +19,15 @@
     "45": "tr -s ' ' compresse les espaces multiples en un seul, nettoyant la chaîne de commande avant évaluation.",
     "49": "print -z place la commande dans le buffer zsh pour édition manuelle au lieu de l'exécuter immédiatement.",
     "51": "_d_print_cmd affiche la commande en couleur cyan avant son exécution, pour que l'utilisateur voie ce qui s'exécute."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:25.489Z",
+    "hash": "533692b8ce9050e87ac876058f5438975db4c452",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

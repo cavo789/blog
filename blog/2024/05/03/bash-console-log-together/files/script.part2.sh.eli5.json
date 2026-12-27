@@ -10,5 +10,15 @@
     "2": "These flags make the script exit immediately if any command fails, treat undefined variables as errors, and stop at the first error in a pipeline rather than continuing—basically making the script very strict about mistakes.",
     "4": "The 'declare -r' makes the variable read-only (unchangeable), and we're storing a command as a string rather than running it immediately—we'll execute it later with eval.",
     "7": "The eval keyword evaluates (runs) the command string we stored, then the '>' redirects its output to the log file instead of printing it to the screen."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:18.444Z",
+    "hash": "07035f016c2a411b5fb546506ffbf26b22097879",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

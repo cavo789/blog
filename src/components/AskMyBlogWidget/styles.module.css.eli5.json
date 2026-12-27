@@ -20,5 +20,20 @@
     "107": "The panel fades in and scales up slightly from a smaller size when it first appears, creating a polished entrance effect.",
     "146": "This prevents the mascot image from shrinking if other content is trying to compress it.",
     "147": "This ensures the image fills its circular container without distorting."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:42.985Z",
+    "hash": "7a1ef7b41c72e3c6abb642538cda8a2b058e6b7b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "54": {
+        "verdict": "wrong",
+        "reason": "The 2.2s is the duration of each iteration, not the total; with 3 iterations the animation runs for 6.6s total."
+      }
+    }
   }
 }

@@ -16,5 +16,15 @@
     "21": "De même, si decoding n'est pas spécifié, on utilise 'async' pour permettre au navigateur de décoder l'image sans bloquer le rendu.",
     "22": "On combine la classe CSS passée en prop avec une chaîne vide pour être sûr qu'on a toujours une valeur valide.",
     "25": "On crée un nouvel objet de style qui combine la bordure personnalisée avec n'importe quel style passé en prop (grâce à ...style qui écrase les propriétés du même nom)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:14.648Z",
+    "hash": "f582c7f41ffd8a6c18cb45e4cae549733a0c3306",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

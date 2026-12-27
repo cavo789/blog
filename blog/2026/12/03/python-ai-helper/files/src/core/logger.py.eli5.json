@@ -14,5 +14,15 @@
     "15": "Handlers are the destinations where log messages go; we're setting up two of them here.",
     "16": "StreamHandler sends log messages to stdout, which means they'll appear in the console/terminal.",
     "17": "FileHandler automatically creates and writes log messages to the specified file path on disk."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:22.097Z",
+    "hash": "a8e6dc7e9d6e9e11c191081fbe7ffd05623a564d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

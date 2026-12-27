@@ -12,5 +12,15 @@
     "4": "This YAML key stores partial data — configuration or setup information — that will be used when this document is processed.",
     "5": "Another highlight directive, marking the next line as important for the rendered documentation.",
     "17": "This is a template directive that pulls in (includes) the contents of another file located at `_partials/run.md`, allowing the same instructions to be reused across multiple documentation pages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:19.474Z",
+    "hash": "378be817cefa36b175410a386d181a5046749039",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

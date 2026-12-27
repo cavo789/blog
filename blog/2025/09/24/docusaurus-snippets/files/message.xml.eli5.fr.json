@@ -7,5 +7,15 @@
   "lang": "xml",
   "textLang": "fr",
   "summary": "Ce fichier XML contient une structure simple avec un élément message contenant un élément text avec le contenu « Hello, world! ». C'est un exemple basique de document XML bien formé montrant la hiérarchie parent-enfant.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:29.742Z",
+    "hash": "7b6eeb83eaad2f380e059870e563250c327c6e25",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

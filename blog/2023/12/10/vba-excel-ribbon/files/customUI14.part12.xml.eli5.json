@@ -8,5 +8,15 @@
   "summary": "This XML snippet defines a user interface element called an edit box—a text input field that users can type into. It gives the element an ID for reference, a label that describes it to users, and wires up a callback function that runs whenever the text inside changes.",
   "explanations": {
     "4": "onChange specifies the name of a function (OnEditBoxTextChanged) that will be called automatically each time the user types or modifies the text in this edit box."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:59.904Z",
+    "hash": "2fd1c5ea4f9cd5667ca721a61edc7e294d424c8a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

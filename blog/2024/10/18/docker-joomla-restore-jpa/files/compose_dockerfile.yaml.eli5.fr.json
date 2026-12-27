@@ -12,5 +12,15 @@
     "8": "context: . indique que Docker doit chercher le Dockerfile dans le répertoire courant (le point représente le dossier actuel).",
     "10": "args: introduit une liste d'arguments à passer au Dockerfile lors de la construction, un peu comme des paramètres de fonction.",
     "12": "Cette ligne passe la variable PHP_VERSION au Dockerfile, en utilisant 8.3-apache par défaut si PHP_VERSION n'est pas défini."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:15.021Z",
+    "hash": "c09e2c6d07aa3f6578dbb768d20a222b1ef7660b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

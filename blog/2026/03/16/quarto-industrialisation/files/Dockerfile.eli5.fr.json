@@ -15,5 +15,15 @@
     "9": "ln -s crée un lien symbolique qui rend la commande quarto accessible depuis n'importe quel répertoire en l'ajoutant au PATH système.",
     "14": "PYTHONDONTWRITEBYTECODE=1 empêche Python de créer des fichiers .pyc (bytecode compilé), ce qui réduit la taille de l'image Docker.",
     "17": "PYTHONUNBUFFERED=1 force Python à afficher immédiatement les messages de sortie et d'erreur sans les mettre en cache, ce qui est utile pour voir les logs en temps réel."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:35.746Z",
+    "hash": "e50421e6a48ed4dfdbd0bade78e1cf5721d6a61a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

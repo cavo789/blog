@@ -13,5 +13,15 @@
     "7": "model: llama3.1:8b désigne le modèle spécifique à utiliser — llama3.1 est le nom du modèle, et 8b signifie qu'il a 8 milliards de paramètres.",
     "8": "apiBase: http://127.0.0.1:11434 est l'adresse du serveur Ollama local — 127.0.0.1 représente ta machine, et 11434 est le port standard qu'Ollama écoute.",
     "9": "roles liste les fonctionnalités que ce modèle peut assurer — chat pour les conversations et edit pour modifier du texte existant."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:57.321Z",
+    "hash": "5c782872b83eca6c3591bdc4017982cdd747efb2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -21,5 +21,15 @@
     "44": "timeout: 20s limite à 20 secondes le temps d'attente pour que la commande de healthcheck se termine.",
     "45": "retries: 10 signifie que Docker retentera le healthcheck jusqu'à 10 fois avant de marquer le conteneur comme non sain.",
     "64": "name: running-joomla-in-docker_joomla_network assigne un nom explicite au réseau Docker pour l'éviter qu'il ne soit généré automatiquement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:23.572Z",
+    "hash": "118f8ce4e4a2cefc06c066c12856a5cb7b2ca9d3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

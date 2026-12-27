@@ -19,5 +19,15 @@
     "57": "prefers-reduced-motion is a user accessibility setting; this media query detects when someone has asked their device to minimize animations.",
     "59": "animation: none disables the flying animation for users who prefer reduced motion, giving them a simple instant scroll instead.",
     "69": "This media query applies different styles when the screen width is 600px or smaller, typically for mobile phones."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:13.378Z",
+    "hash": "90e617eda6488f85bde33dff6c6e00c2660c84fc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

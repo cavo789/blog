@@ -14,5 +14,15 @@
     "12": "The 'entrypoints' label specifies which network port Traefik should listen on — 'websecure' is Traefik's name for its HTTPS port.",
     "14": "This tells Traefik that once it receives a request, it should forward it to port 8080 inside the container, where open-webui is actually listening.",
     "17": "The 'proxy' network is defined as 'external: true' because Traefik created and manages it separately — this service just joins an already-existing network rather than creating a new one."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:57.978Z",
+    "hash": "ea4e1d406fc8286b861f5d7747fe8ed00dffff18",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

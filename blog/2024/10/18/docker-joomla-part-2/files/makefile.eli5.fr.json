@@ -17,5 +17,15 @@
     "17": "Les codes \\033 sont des séquences ANSI pour colorer le texte en jaune gras; ${WEB_PORT} remplace la variable d'environnement WEB_PORT.",
     "39": "mkdir -p crée les répertoires de montage (db_data et joomla_data) s'ils n'existent pas, sans erreur s'ils existent déjà.",
     "40": "--detach lance les conteneurs en arrière-plan et --build reconstruit les images Docker si nécessaire."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:31.853Z",
+    "hash": "e7b41a7846aec93c8cba76c413e1c36bb2dacd3d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

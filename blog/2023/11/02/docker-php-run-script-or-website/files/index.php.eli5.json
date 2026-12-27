@@ -9,5 +9,15 @@
   "explanations": {
     "5": "json_decode() tries to parse the string as JSON, but 'Ipso lorem' is not valid JSON syntax, so it returns null silently without raising any error.",
     "9": "Adding JSON_THROW_ON_ERROR as a flag makes json_decode() throw an exception instead of silently returning null when it encounters invalid JSON, which helps catch bugs earlier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:01.135Z",
+    "hash": "6650fa3bb06825b0d19f0cf42ace17d77c018cf0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "32": "Language 'system' means the hook will run the command directly using whatever's installed on the developer's computer, rather than in an isolated environment.",
     "34": "Setting 'require_serial' to true forces this hook to run one file at a time instead of in parallel, which some tools need to avoid conflicts.",
     "35": "The 'args' list passes command-line arguments to the isort tool, in this case telling it to treat lines as valid up to 120 characters long."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:48.369Z",
+    "hash": "8f3e2436f96f506c0527c795f83d2891af5d536b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "12": "\\033[1;34m are escape codes that make text blue; \\033[0m resets the color back to normal. This prints the comparison header in blue.",
     "13": "This prints an informational message using escape codes to color parts of it—red for the source file location and green for the comparison file location.",
     "15": "pushd changes into the source folder (> /dev/null hides the directory change message), diff compares the two files showing only differing lines, then popd returns to the original folder. The && operators mean each command only runs if the previous one succeeded."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:27.313Z",
+    "hash": "78e5bb7b00799665f64862e7dd137d3d129b5472",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "7": "RectorConfig::configure() crée une nouvelle instance de configuration pour Rector que tu peux ensuite personnaliser en chaînant d'autres méthodes.",
     "13": "withPhpSets(php82: true) indique à Rector d'appliquer les règles de modernisation spécifiques à PHP 8.2.",
     "14": "withPreparedSets() active trois groupes de règles prédéfinies : codeQuality améliore la qualité générale, deadCode supprime le code inutilisé, et typeDeclarations ajoute les déclarations de type manquantes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:39.451Z",
+    "hash": "d4884b98b4af037e8c0e668b4ce3cbe5f0db7a34",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

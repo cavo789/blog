@@ -13,5 +13,15 @@
     "18": "preg_replace() cherche toute séquence d'un ou plusieurs caractères qui ne sont pas des lettres ou chiffres (le pattern [^a-z0-9]+) et les remplace par un tiret unique.",
     "19": "Le cast (string) garantit que $slug est bien une chaîne avant d'utiliser trim(), et trim(..., '-') enlève les tirets superflus au début et à la fin.",
     "21": "Si après tout ce nettoyage il ne reste rien (slug vide), on lève une InvalidArgumentException pour signaler que le titre original n'était pas valide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:05.140Z",
+    "hash": "2c1e6450e4ffe26d0e9598dc8fd938b9f6424ef3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

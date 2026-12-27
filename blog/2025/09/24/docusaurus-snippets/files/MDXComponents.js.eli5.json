@@ -9,5 +9,15 @@
   "explanations": {
     "6": "The three dots (...) is the spread operator — it copies all properties from MDXComponents into this new object, so we inherit all the default functionality.",
     "7": "This adds the Snippets component as a new property to the exported object, making it available as a usable component in MDX files alongside all the defaults."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:35.667Z",
+    "hash": "c50aafdc467a3ddbe97bf396f2b3487baaa58092",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

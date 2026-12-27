@@ -24,5 +24,20 @@
     "260": "This regex extracts the post slug from the permalink URL (the part between `/blog/` and the trailing slash), which we use as a key to look up translations.",
     "278": "If a translation exists for this post in the current locale, use its title; otherwise fall back to the English title — ensuring the map never shows untranslated labels.",
     "302": "We filter edges before shipping to keep payload small: all edges power the layout, but the browser only ever renders tag edges with weight 3+, so we drop the weight-2 edges the layout used but the UI never shows."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:56:14.153Z",
+    "hash": "321c261c26d24c6ed0f39be92207cdcb5a61197f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "95": {
+        "verdict": "wrong",
+        "reason": "The explanation claims multiple consecutive spaces create empty strings, but split(/\\s+/) collapses consecutive whitespace into one separator and does not create empty strings for multiple spaces."
+      }
+    }
   }
 }

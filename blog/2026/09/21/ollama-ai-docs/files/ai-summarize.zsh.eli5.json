@@ -12,5 +12,15 @@
     "70": "The function calls a helper named _ai_extract_text that presumably converts PDFs, Word docs, and other formats into plain text. The || return 1 means if extraction fails, this whole function stops and returns an error code.",
     "72": "This is a multi-line string being assigned to the prompt variable. It includes the instruction text plus a placeholder for $points that gets replaced with the actual number.",
     "76": "_ollama_query sends the constructed prompt to a local AI engine (Ollama) and returns the results to the user."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:41.785Z",
+    "hash": "46beccaab337dc2a06fbe2571837a6a71d6aa3c1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

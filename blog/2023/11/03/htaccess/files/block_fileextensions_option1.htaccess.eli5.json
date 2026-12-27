@@ -9,5 +9,15 @@
   "explanations": {
     "1": "RewriteCond is a condition checker: it examines if the requested filename does NOT match the pattern (the ! means 'not'). The pattern lists allowed file extensions like .css, .jpg, .png, etc. Only requests that don't end with these extensions will proceed to the next rule.",
     "2": "RewriteRule . - [F] says: for any request (.), do nothing (-), but apply the [F] flag which means 'forbidden' — essentially rejecting the request with a 403 error."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:13.246Z",
+    "hash": "47bad4d88fb919144a2ee5f23a9618cf8515853c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "1": ".RECIPEPREFIX = > remplace le caractère par défaut (tabulation) qui précède les commandes d'une recette par le caractère >. Cela te permet d'écrire les commandes avec > au lieu de Tab.",
     "3": "changeExt: est le nom de la cible (target) — c'est ce que tu peux appeler en exécutant make changeExt.",
     "5": "@printf \"%s\\n\" \"It works\" exécute la commande printf ; le @ au début empêche make d'afficher la commande elle-même avant de l'exécuter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:03.238Z",
+    "hash": "59355f0d44dc6620bf18ffbdf60d5ccc40ace3be",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

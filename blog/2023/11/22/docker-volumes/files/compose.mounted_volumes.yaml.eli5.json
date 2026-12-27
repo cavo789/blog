@@ -10,5 +10,15 @@
     "5": "The name of the service. Docker Compose commands use it to point at this container, as in docker compose logs counter.",
     "6": "The 'build: .' tells Docker to build the image using the Dockerfile in the current directory rather than pulling a pre-built image.",
     "12": "This line mounts a folder from your computer (./data) into the container at the /data path, so files persist and can be shared between your machine and the running container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:32.161Z",
+    "hash": "f0ec15057c3abc8ec1e883bf132bc9af0fe56d1e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

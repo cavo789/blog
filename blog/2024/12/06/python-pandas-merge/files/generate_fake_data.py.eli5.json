@@ -14,5 +14,15 @@
     "32": "When the loop counter reaches the maximum, we swap it out to use the year number instead, so we can fetch the hard-coded employee for that year.",
     "43": "The fake.random.randint() method generates a random integer, then int() converts it (redundantly, since randint already returns an int) to ensure the salary is a number.",
     "50": "The f-string creates a filename like 'employees_2020.csv', and sep=';' means columns will be separated by semicolons instead of commas."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:07.482Z",
+    "hash": "4e6103435bc52f708f95d4c9da96e7e51c9cb325",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

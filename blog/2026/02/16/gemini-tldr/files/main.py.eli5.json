@@ -20,5 +20,20 @@
     "118": "We're creating a dictionary to track how many files succeeded, were skipped, or failed—we'll print these numbers at the end.",
     "121": "The 'end=\"\"' prevents a newline so the status emoji can overwrite this line; 'flush=True' forces it to display immediately rather than buffering.",
     "125": "We're checking if the word 'SKIPPED' appears anywhere in the status string returned by process_single_file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:46.002Z",
+    "hash": "b31d1345d78eddf106bbf996012d2f1e52ab0323",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "73": {
+        "verdict": "wrong",
+        "reason": "load_dotenv() with no arguments loads a .env file from the current working directory, not the system-wide environment; os.getenv already reads system environment variables."
+      }
+    }
   }
 }

@@ -11,5 +11,15 @@
     "1": "$(shell ...) exécute une commande shell et insère son résultat comme valeur de variable ; ici git rev-parse --abbrev-ref HEAD retourne le nom court de la branche courante.",
     "3": "git rev-parse --show-toplevel retourne le chemin absolu du répertoire racine du dépôt Git, peu importe d'où on exécute la commande.",
     "5": "git config --get remote.origin.url récupère l'URL du dépôt distant, puis sed transforme le format git@host:path.git en format https://host/path, et enfin grep -Po extrait tout sauf l'extension .git."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:38.372Z",
+    "hash": "7417a818c5749287577cb6cfe64e6acd27e8ebf8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

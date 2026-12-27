@@ -35,5 +35,15 @@
     "275": "for key in ${(ok)AI_COMMANDS} boucle sur les clés du dictionnaire ; (ok) les trie alphabétiquement.",
     "286": "fzf --delimiter='\\t' --with-nth=2 utilise la tabulation comme séparateur et affiche seulement la 2e colonne (description) pour la sélection.",
     "294": "${(s: :)${AI_PARAMS[$picked]:-none}} découpe la chaîne par espaces ; :-none signifie utiliser none par défaut si la clé manque."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:56.628Z",
+    "hash": "4622a444652bbb6d3a95390a9cfda1ef6d07aae0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

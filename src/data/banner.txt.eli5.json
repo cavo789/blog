@@ -6,5 +6,15 @@
   "sourceHash": "57eb9d34f04f23a754350564452abe4d17ef2873",
   "lang": "plaintext",
   "summary": "This is ASCII art depicting what appears to be a stylized owl or bird face. The image is constructed entirely from text characters like `@`, `%`, `#`, `*`, `+`, and `-` arranged to create shading and depth that resembles a creature with large eyes and a pointed beak or face. It's purely decorative and serves no programmatic function.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:18.889Z",
+    "hash": "d3b2642ab5a1cc79947bbee0d6828ff4566f5264",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

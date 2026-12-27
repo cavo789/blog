@@ -10,5 +10,15 @@
   "explanations": {
     "3": "apt-get update rafraîchit la liste des paquets disponibles, et apt-get install -y installe x11-apps en mode non-interactif (le -y répond « oui » automatiquement). Le flag --no-install-recommends limite l'installation aux dépendances essentielles.",
     "4": "rm -rf /var/lib/apt/lists/* supprime les fichiers de liste de paquets téléchargés, ce qui réduit significativement la taille finale de l'image Docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:24.737Z",
+    "hash": "62852201a3f796d6b7b43df4ad5e44d909814978",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

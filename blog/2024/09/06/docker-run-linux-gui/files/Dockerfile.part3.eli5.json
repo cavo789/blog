@@ -11,5 +11,15 @@
     "3": "This tells the system not to prompt for user input during installation — it just proceeds with defaults, which is necessary in automated container builds.",
     "6": "The backslash at the end of this line continues the command on the next line, so all these apt-get commands run as one chain rather than separate steps.",
     "9": "After installing Chrome, this removes the package manager's cache files that are no longer needed, reducing the final image size."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:42.947Z",
+    "hash": "65fe72cb1015cda5c3faf4111cb25ea2f8721c61",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

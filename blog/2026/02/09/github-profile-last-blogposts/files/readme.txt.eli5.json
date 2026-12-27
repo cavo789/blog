@@ -11,5 +11,15 @@
     "7": "This line embeds a dynamic image badge from an external service that shows GitHub statistics like commit counts and icons, automatically updating to reflect the current data.",
     "9": "Similar to line 7, this embeds another dynamic badge showing which programming languages the user has used most across their repositories.",
     "17": "These HTML comments act as markers for an automated tool or GitHub Action that will insert the list of recent blog posts between them, replacing or updating this section periodically."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:26.373Z",
+    "hash": "06112c8cdf142b9ebacc06f45846d84cca84e401",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

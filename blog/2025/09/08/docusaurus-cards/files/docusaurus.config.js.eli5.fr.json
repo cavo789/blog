@@ -9,5 +9,15 @@
   "summary": "Ce fichier configure un projet Docusaurus en important un plugin personnalisé et l'enregistrant dans le tableau plugins avec une configuration vide. Le plugin pluginTagRoute est chargé depuis un fichier CommonJS local et ajouté à la liste des plugins actifs.",
   "explanations": {
     "7": "Le tableau contient un élément : pluginTagRoute (la fonction du plugin) et un objet vide {} qui représente ses options de configuration. Quand les options sont vides, le plugin utilise ses valeurs par défaut."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:13.186Z",
+    "hash": "cf48769a34f21865215074b2a4e865dac0fdc9a9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

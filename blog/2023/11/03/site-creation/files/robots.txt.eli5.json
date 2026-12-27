@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The asterisk (*) is a wildcard meaning 'all robots' — this rule applies to every search engine crawler that visits the site.",
     "3": "The dollar sign ($) at the end means 'ends with' — so this blocks any URL path that ends with 'index.xml', preventing crawlers from accessing that file type."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:14.174Z",
+    "hash": "d8d6d243870a18ac6ec089cddc2f2e4914b5cae3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

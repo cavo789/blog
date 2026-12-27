@@ -15,5 +15,15 @@
     "22": "SSLEngine on active le support HTTPS/SSL pour cet hôte virtuel.",
     "23": "SSLCertificateFile pointe vers le fichier contenant le certificat public du serveur, nécessaire pour établir une connexion SSL sécurisée.",
     "24": "SSLCertificateKeyFile pointe vers la clé privée correspondant au certificat—elle doit rester secrète et n'être connue que du serveur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:44.162Z",
+    "hash": "e3344450d1609990c0bfe29c0809a841eb8e7574",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

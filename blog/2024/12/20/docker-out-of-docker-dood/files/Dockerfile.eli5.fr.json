@@ -14,5 +14,15 @@
     "6": "Ce commentaire note que docker.io doit être utilisé au lieu de docker sur les images non-Alpine qui utilisent apt-get au lieu de apk.",
     "7": "apk add --no-cache docker installe le paquet docker via le gestionnaire de paquets Alpine (apk) ; --no-cache évite de stocker les fichiers de cache pour réduire la taille de l'image.",
     "9": "hadolint ignore l'avertissement DL3002 qui se déclenche quand USER est défini sur root (bien que root soit déjà l'utilisateur par défaut)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:06.799Z",
+    "hash": "29f1bbc36b627f12956cf36352c4f201f06494ba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

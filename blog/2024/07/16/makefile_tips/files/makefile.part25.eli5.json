@@ -11,5 +11,15 @@
     "2": "The '@' symbol suppresses echoing the command itself; only the output of the echo command will be printed, not the 'echo' line.",
     "4": "This is a second definition of the same 'hello' target with a different command, which will also execute when you run 'make hello'.",
     "7": "This is a third definition of 'hello', demonstrating that you can chain multiple actions under one target name using the double-colon syntax."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:36.407Z",
+    "hash": "435028a7d1b7a099bc0ba3a966de32e4de5155b5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

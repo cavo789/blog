@@ -7,5 +7,15 @@
   "lang": "html",
   "textLang": "fr",
   "summary": "Ceci est un document HTML minimal qui affiche un simple message de bienvenue. La structure respecte les standards du web moderne avec la déclaration de type de document, l'élément racine html, et le contenu encadré dans des balises body.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:05.321Z",
+    "hash": "e81319c0a66f7322a2e786b04763eb75c21c2297",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

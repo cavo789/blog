@@ -16,5 +16,15 @@
     "64": "suggested_links is a set so that if two articles share multiple tags, we don't accidentally list the same article twice.",
     "68": "The .get(tag, []) safely retrieves articles for this tag, returning an empty list if the tag somehow isn't in the dictionary.",
     "75": "We convert the set to a sorted list so the output is deterministic and easier to read—sets don't have a guaranteed order."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:42.464Z",
+    "hash": "ee3b3dfef8a032858cac2ba5263ec00093666f49",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

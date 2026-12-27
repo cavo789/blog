@@ -9,5 +9,15 @@
   "summary": "Ce fichier XML définit un catalogue de livres avec une structure hiérarchique : un élément racine bookstore contient plusieurs éléments book, chacun ayant des attributs (category) et des enfants (title, author, year, price) qui décrivent les propriétés du livre. C'est un exemple classique de données structurées en XML montrant comment organiser des collections d'objets similaires.",
   "explanations": {
     "1": "La déclaration <?xml version=\"1.0\" encoding=\"UTF-8\"?> indique qu'il s'agit d'un document XML en version 1.0 utilisant l'encodage UTF-8 pour les caractères. Les éléments book peuvent avoir plusieurs auteurs (author) quand nécessaire, contrairement aux autres champs qui n'apparaissent qu'une fois par livre."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:10.103Z",
+    "hash": "9988605d781c57fbde12867a8808f645b94eeea9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

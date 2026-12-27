@@ -15,5 +15,20 @@
     "52": "This creates a cache key based on the operating system and contents of yarn.lock, so different lock files get different caches.",
     "57": "This step only runs if the previous cache lookup found a hit, skipping dependency installation when nothing changed.",
     "74": "The clean_slate input from the manual trigger is converted to a boolean here; when true, it deletes all remote files before uploading to recover from FTP sync corruption."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:32.065Z",
+    "hash": "4e481860dec675ec31f31104b097a07bdecfe13e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "57": {
+        "verdict": "wrong",
+        "reason": "The condition is cache-hit != 'true', so the step runs only on a cache miss, not on a hit."
+      }
+    }
   }
 }

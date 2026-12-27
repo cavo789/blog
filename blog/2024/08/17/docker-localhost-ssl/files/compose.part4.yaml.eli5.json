@@ -14,5 +14,15 @@
     "7": "This maps port 443 on your computer to port 443 inside the container for encrypted HTTPS traffic.",
     "8": "The 'volumes' section defines folders that are shared between your computer and the container.",
     "9": "This shares your local './src' folder with the container's '/var/www/html/' folder, so changes you make locally appear in the running container without rebuilding."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:18.631Z",
+    "hash": "b01eb144eba11465fc38a69718417ed35fad2332",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

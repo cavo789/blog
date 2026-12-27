@@ -10,5 +10,15 @@
     "5": "We're creating a JavaScript object called 'config' that will hold configuration settings for the application.",
     "9": "The 'customFields' property is a container for user-specific customizations, allowing the config to store extra information beyond the defaults.",
     "10": "We're nesting a 'bluesky' object inside customFields to group all Bluesky-related settings together in one place."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:40.686Z",
+    "hash": "bf82a945825cf210e26ea16f7dd27c1c7947dede",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

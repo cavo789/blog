@@ -11,5 +11,15 @@
     "6": "The 'command -v' builtin checks whether a command exists in the shell's search path; >/dev/null 2>&1 silently discards all output so we only care about the success/failure result.",
     "7": "The echo command sends an error message to stderr (>&2) with ANSI color codes that make 'Error:' appear in red terminal color.",
     "13": "'docker info' is a quick test that proves Docker is not just installed but also actually running and responding to commands."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:11.069Z",
+    "hash": "3659245fbfc151f9843d9f240ff1ac36e53a8804",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

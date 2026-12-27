@@ -13,5 +13,15 @@
     "24": "The `run` keyword executes the command and captures its exit code and output so the assertions afterward can inspect what happened.",
     "27": "This asserts that the command we just ran exited with a success code (zero), meaning 'clear' was found on the system.",
     "43": "This asserts the command failed with exit code 1 specifically, which is how the function signals that a binary wasn't found."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:31.649Z",
+    "hash": "b8f2b99c8afea069246b57920d73019254caacce",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

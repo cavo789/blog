@@ -9,5 +9,21 @@
   "summary": "Ce makefile définit une cible git_wip qui crée rapidement un commit de travail en cours sans vérifications. Elle ajoute tous les fichiers modifiés, les commite avec le message 'wip', puis pousse les changements vers le dépôt distant.",
   "explanations": {
     "3": "Le flag --no-verify contourne les hooks git (comme les linters ou tests) qui s'exécuteraient normalement avant le commit, permettant de commiter rapidement sans attendre les vérifications."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:50.662Z",
+    "hash": "8fdade83b4c5c234daffde6644256283b3f82e78",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The commit message is not just 'wip' and --no-verify is inside the quotes, so it is part of the message, not a flag bypassing verifications."
+    },
+    "explanations": {
+      "3": {
+        "verdict": "wrong",
+        "reason": "--no-verify is inside the quoted commit message on line 3, not a git commit flag, so it does not bypass hooks."
+      }
+    }
   }
 }

@@ -12,5 +12,15 @@
     "9": "The --no-install-recommends flag skips optional dependencies that apt would normally pull in, keeping the image smaller.",
     "11": "After installing packages, we delete temporary files and apt's package lists to clean up disk space, since we won't need to install anything else in this image.",
     "14": "The --no-cache-dir flag tells pip not to keep a local copy of downloaded packages after installation, which again saves disk space in the final image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:39.818Z",
+    "hash": "1a1af623d15f0cf091844fdca94ccd31a19cb80b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

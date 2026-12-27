@@ -9,5 +9,15 @@
   "explanations": {
     "2": "This comment tells a documentation tool (like Docusaurus) to highlight the next line visually, usually to draw attention to that specific mapping.",
     "3": "This line tells your computer that whenever you try to connect to 'kingsbridge', route that request to 127.0.0.1 (your own machine), so you can test a local service using a domain name instead of localhost."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:48.693Z",
+    "hash": "3ee415f26f76962b423c3ce3c925c918b4664948",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

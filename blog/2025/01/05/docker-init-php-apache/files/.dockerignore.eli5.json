@@ -8,5 +8,21 @@
   "summary": "This is a gitignore file pattern that tells Git to ignore the `.git` directory and everything inside it everywhere in the repository. The `**` means 'at any nesting level' and `/.git` means 'the .git folder', so this prevents Git from trying to track its own internal folder.",
   "explanations": {
     "1": "The `**/` prefix means 'match this pattern at any directory depth', and `/.git` matches the hidden `.git` folder that Git creates to store version history and configuration — we tell Git to ignore it so it doesn't try to recursively track itself."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:14.137Z",
+    "hash": "10525771b296feb7cbeb5cd3586c212c94db0f55",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file is a .dockerignore, not a .gitignore, so it tells Docker to exclude .git from the build context, not Git to ignore it."
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "The pattern is in a .dockerignore file, so it tells Docker to exclude .git from the build context, not Git to ignore it."
+      }
+    }
   }
 }

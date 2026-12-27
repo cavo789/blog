@@ -13,5 +13,15 @@
     "7": "On vérifie que l'en-tête Content-Type contient \"text/plain\", ce qui confirme que le serveur envoie bien un fichier texte.",
     "8": "bytes count > 1000 s'assure que le fichier téléchargé fait plus de 1000 octets, vérifiant qu'il n'est pas vide ou corrompu.",
     "11": "body split \"\\n\" count > 200 divise le contenu par les sauts de ligne, puis compte qu'il y a plus de 200 lignes, confirming que le fichier contient suffisamment de données de pays."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:33.117Z",
+    "hash": "59b6672dc9cc6ab238ec358b023549730bbd8724",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

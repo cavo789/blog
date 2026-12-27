@@ -11,5 +11,15 @@
     "1": "services: est la section principale de Docker Compose où tu déclares tous les conteneurs que tu veux exécuter.",
     "2": "joomla: est le nom que tu donnes à ce service — tu l'utiliseras pour communiquer avec ce conteneur depuis d'autres services.",
     "3": "image: spécifie quelle image Docker utiliser ; ici c'est une image officielle Joomla avec PHP 8.4 et Apache déjà installés et configurés."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:51.423Z",
+    "hash": "edf35f27f5c28f4fa0403acac04d608456fe3a2d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "summary": "Ce fragment définit une variable Makefile appelée DOCKER_PHPQA qui construit le nom complet d'une image Docker. L'image combine le nom de base jakzal/phpqa avec la version PHP spécifiée dans la variable PHP_VERSION, et cible l'architecture alpine pour un conteneur minimaliste.",
   "explanations": {
     "1": "L'opérateur := en Makefile assigne la valeur à la variable DOCKER_PHPQA au moment de l'analyse du fichier. La syntaxe ${PHP_VERSION} remplace cette variable par sa valeur pour construire le chemin complet de l'image Docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:18.457Z",
+    "hash": "c671e6528bcbace0a77788dfa99f438e032fca0f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

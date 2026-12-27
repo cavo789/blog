@@ -22,5 +22,15 @@
     "154": "This builds a space-separated string of quoted file paths so they can be used directly in the shell command printed next.",
     "167": "This loop counts how many missing sidecars belong to each locale so we can print a per-locale summary instead of one giant list.",
     "185": "Since showing all missing sidecars could produce hundreds of lines, this caps the list at 10 items to keep the output readable during commits."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:57:27.686Z",
+    "hash": "6a94c7209983dc9c043b0e5dedac274f33d50530",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

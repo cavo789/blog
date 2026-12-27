@@ -17,5 +17,15 @@
     "78": "groupadd crée un groupe système avec l'ID spécifié, et useradd ajoute un utilisateur qui appartient à ce groupe et aux groupes www-data et root pour les permissions appropriées.",
     "84": "COPY --from=builder copie les fichiers du builder vers cette étape FPM, tandis que --chown applique la propriété à l'utilisateur créé précédemment.",
     "89": "PATH est étendu pour inclure le répertoire .bin des node_modules, ce qui permet de lancer directement les commandes npm sans préfixe npx."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:23.635Z",
+    "hash": "e094805e1a29545e0d95785bf587a93c642b4ea4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

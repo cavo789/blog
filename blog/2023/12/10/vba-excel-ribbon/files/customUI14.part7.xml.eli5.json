@@ -11,5 +11,15 @@
     "13": "imageMso=\"HappyFace\" uses a pre-built icon from Microsoft Office's standard icon library instead of a custom image.",
     "17": "onAction=\"OnButtonClicked\" specifies the name of the function that will run when a user clicks this button.",
     "25": "onChange=\"OnEditBoxTextChanged\" specifies the function that will run whenever the user modifies the text in this edit box."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:23.881Z",
+    "hash": "34d4b4dd9b34a2a4313e1e3d995bbe13b3bd223e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

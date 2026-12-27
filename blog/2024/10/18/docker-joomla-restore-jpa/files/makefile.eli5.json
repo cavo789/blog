@@ -20,5 +20,15 @@
     "55": "Copies the Kickstart restoration script into the joomla_data directory.",
     "61": "Copies the backup archive (jpa file) into the joomla_data volume for the Kickstart script to restore.",
     "65": "Starts containers without rebuilding images, allowing the Kickstart script to run and restore the backup."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:26.893Z",
+    "hash": "1041cb2f9ab22d4c4f24ea23aa3b8369b26495b9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

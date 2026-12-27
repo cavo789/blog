@@ -11,5 +11,15 @@
     "7": "Same validation as line 6 but for the second folder we're comparing against.",
     "9": "This prints a blue header message telling the user which two folders are being compared, using the variables we defined earlier.",
     "11": "pushd changes into the source folder and hides its output with > /dev/null, then diff compares that folder to the compare folder, then popd returns to the original directory. The LC_ALL=C ensures consistent sorting regardless of locale settings."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:12.691Z",
+    "hash": "11be964223732dacf0477e154c6af1abcbd50c75",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

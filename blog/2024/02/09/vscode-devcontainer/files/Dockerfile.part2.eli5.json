@@ -17,5 +17,15 @@
     "28": "Printf with ANSI escape codes prints a colored message to the build log (magenta background) to make the installation step visible during the build process.",
     "30": "Curl downloads the php-cs-fixer.phar file from GitHub's releases page, using the version variable to construct the exact download URL, and saves it to /usr/local/bin/.",
     "32": "Chmod +x makes the downloaded .phar file executable so it can be run as a command from the shell."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:14.143Z",
+    "hash": "6518303b6564a06ec6220773656bcf16ad776533",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

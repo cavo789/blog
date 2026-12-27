@@ -13,5 +13,15 @@
     "14": "Bearer {{token}} construit l'en-tête Authorization en utilisant le token capturé précédemment, ce qui authentifie la requête suivante.",
     "17": "Cette assertion vérifie que le champ username dans la réponse est identique à la valeur de la variable username qu'on a utilisée pour se connecter.",
     "18": "Cette assertion contrôle que l'adresse email retournée se termine par \"@x.dummyjson.com\", validant ainsi le domaine attendu."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:53.600Z",
+    "hash": "4ffb79e0a0df9218d91c4ceb40ea50c00ec43f17",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

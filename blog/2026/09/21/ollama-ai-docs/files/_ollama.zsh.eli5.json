@@ -37,5 +37,15 @@
     "294": "${(s: :)${AI_PARAMS[$picked]:-none}} splits the value on spaces; if AI_PARAMS[$picked] doesn't exist, it defaults to 'none'.",
     "298": "If _ai_prompt_file fails (returns non-zero), the || return 1 exits the whole ai() function early, canceling the command.",
     "309": "[[ -n \"$n\" ]] checks if n is non-empty; only if it is, the value is added to args, letting empty input skip that parameter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:34.642Z",
+    "hash": "2233799ec69dee401bac3a1669cdd757e0d697cb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

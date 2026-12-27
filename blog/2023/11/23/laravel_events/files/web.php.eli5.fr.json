@@ -10,5 +10,15 @@
   "explanations": {
     "7": "SampleEvent::dispatch() envoie l'événement SampleEvent avec l'employé en paramètre — les listeners de cet événement peuvent exécuter du code et potentiellement modifier l'objet Employee.",
     "9": "PHP_EOL est une constante PHP qui représente le caractère de fin de ligne approprié pour le système d'exploitation courant (\\n sur Linux, \\r\\n sur Windows)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:10.876Z",
+    "hash": "2cffbed0cfdac1287ec3be7b2641cc56e363432c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

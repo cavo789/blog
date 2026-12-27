@@ -15,5 +15,15 @@
     "14": "maven-cache:/root/.m2 persiste le répertoire des dépendances Maven entre les exécutions du conteneur, évitant de télécharger à nouveau les mêmes artefacts.",
     "16": "Le symbole > permet de continuer la commande sur plusieurs lignes YAML, et les espaces supplémentaires sont normalisés en espaces uniques.",
     "21": "Cette section top-level définit les volumes nommés réutilisables que les services peuvent monter, contrairement aux volumes anonymes définis directement dans chaque service."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:54.479Z",
+    "hash": "994cd80b6d50b69444f19bffc77caac47925d0bb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

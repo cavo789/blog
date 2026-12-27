@@ -19,5 +19,15 @@
     "40": "Ce heredoc crée un fichier eslint.config.mjs qui configure eslint pour reconnaître console comme une variable globale et signaler les autres variables non déclarées comme erreurs.",
     "50": "Ce heredoc crée un fichier .actrc qui configure act pour utiliser l'image node:24-bookworm-slim comme environnement de simulation pour le runner ubuntu-latest de GitHub Actions.",
     "54": "git init initialise un dépôt Git, git add . ajoute tous les fichiers, et git commit crée un commit initial ; c'est nécessaire car act exécute les workflows comme s'il y avait un dépôt Git réel."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:55.557Z",
+    "hash": "92aa328070be4d062c603ad36f9abbff890fbae8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

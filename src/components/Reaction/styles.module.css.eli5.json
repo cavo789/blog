@@ -12,5 +12,15 @@
     "54": "This starts a multi-line transition declaration that animates three properties smoothly when the button state changes.",
     "63": "object-fit: contain ensures the image scales proportionally to fit inside the 1.5rem box without cropping or distorting.",
     "100": "tabular-nums makes all numbers the same width so vote counts line up vertically, like on a digital display."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:05.006Z",
+    "hash": "2b6294f166d544b8d1251becb90a95fdd708ea2f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

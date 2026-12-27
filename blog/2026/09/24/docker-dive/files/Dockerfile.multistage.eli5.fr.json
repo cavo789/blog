@@ -14,5 +14,15 @@
     "11": "python:3.12-slim est une version réduite de Python qui exclut les compilateurs et les outils de développement, rendant l'image finale beaucoup plus petite.",
     "15": "COPY --from=builder copie les fichiers spécifiquement depuis l'étape builder précédente au lieu du contexte de build — c'est le cœur du multi-stage qui laisse derrière tous les fichiers temporaires.",
     "17": "PYTHONPATH indique à Python où chercher les modules importés, pointant vers le répertoire packages que tu viens de copier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:58.237Z",
+    "hash": "4146e4b9e9618f4b55e032380bc58256c180c507",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

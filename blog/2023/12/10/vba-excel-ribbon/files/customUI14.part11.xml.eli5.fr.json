@@ -10,5 +10,15 @@
   "explanations": {
     "4": "imageMso=\"AddFolderToFavorites\" utilise une icône prédéfinie du système Microsoft Office plutôt qu'une image personnalisée.",
     "6": "onAction=\"OnButtonClicked\" spécifie le nom de la fonction ou procédure qui s'exécutera quand l'utilisateur clique sur le bouton."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:55.433Z",
+    "hash": "cd41b0c86f3f9699cf85089200caa2a1289fdb64",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

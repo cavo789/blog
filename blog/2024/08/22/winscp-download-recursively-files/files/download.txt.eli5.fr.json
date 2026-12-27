@@ -12,5 +12,15 @@
     "3": "open établit une connexion FTP en utilisant l'URL avec les identifiants intégrés (USERNAME et PASSWORD sont remplacés par des valeurs réelles).",
     "7": "option transfer ascii définit le mode de transfert en texte ASCII au lieu du mode binaire, ce qui convertit les sauts de ligne selon le système d'exploitation.",
     "9": "get -filemask:*.php * télécharge tous les fichiers PHP du répertoire courant du serveur vers le répertoire local, le masque de fichier filtre les résultats."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:47.445Z",
+    "hash": "022e786e17c43453ba62cfa8c7c7038085553854",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

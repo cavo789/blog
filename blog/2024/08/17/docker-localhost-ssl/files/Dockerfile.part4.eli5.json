@@ -14,5 +14,15 @@
     "10": "The `a2enmod` commands enable Apache modules — `ssl` is needed for HTTPS support, and `rewrite` allows URL rewriting rules.",
     "12": "This disables Apache's default HTTP and HTTPS sites so they won't interfere with our custom configuration.",
     "13": "This enables our custom site configuration file that we copied in earlier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:05.741Z",
+    "hash": "c562b4e575258419c790170f6d0e7a9f9435f304",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

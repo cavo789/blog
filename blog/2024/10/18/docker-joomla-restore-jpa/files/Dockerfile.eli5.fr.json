@@ -12,5 +12,15 @@
     "3": "FROM utilise la variable PHP_VERSION entre ${} pour sélectionner l'image de base ; le :- offre une valeur de secours (latest) au cas où la variable serait vide.",
     "5": "set -e -x rend le script d'exécution strict : -e arrête à la première erreur, et -x affiche chaque commande pour le débogage.",
     "6": "docker-php-ext-install compile et installe les extensions mysqli, pdo et pdo_mysql, puis docker-php-ext-enable active spécifiquement pdo_mysql pour que PHP la chargerait au démarrage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:57.726Z",
+    "hash": "736c20021a7863e90fd37b0227d0ffe6a482f979",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

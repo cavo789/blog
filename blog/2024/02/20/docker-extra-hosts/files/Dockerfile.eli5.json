@@ -10,5 +10,15 @@
   "explanations": {
     "1": "FROM sets the base image we're building on top of — think of it as starting with a pre-made foundation rather than building an OS from scratch.",
     "3": "RUN executes a command during image build time; apk is Alpine's package manager (like apt or yum on other Linux systems), and --no-cache tells it to skip caching to keep the image smaller."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:49.265Z",
+    "hash": "0de495f31bc5b17e7b00ea9b673feedb35d5b5b6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

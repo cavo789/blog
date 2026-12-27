@@ -13,5 +13,15 @@
     "18": "This test runs the mysqladmin ping command to check if the MySQL database is responding; if it responds, the service is considered healthy.",
     "20": "timeout: 20s means if the ping command takes longer than 20 seconds to respond, consider that check failed.",
     "22": "retries: 10 means Docker will try the health check up to 10 times before giving up and marking the service as unhealthy."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:49.972Z",
+    "hash": "b5f6a2cf30fd3de2b0bf001ba6eb5790bd997819",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

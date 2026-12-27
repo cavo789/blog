@@ -12,5 +12,15 @@
     "3": "json.load() lit le contenu du fichier et le parse directement en objet Python (dictionnaire dans ce cas).",
     "8": "La fonction validate() de jsonschema compare les données contre le schéma et lève une exception si une non-conformité est détectée.",
     "16": "On capture spécifiquement l'exception ValidationError pour gérer seulement les erreurs de validation, pas les autres erreurs possibles comme les problèmes d'accès fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:35.716Z",
+    "hash": "4c034c6fa28850832b3d5b501e0068a4085b8acb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

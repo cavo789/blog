@@ -19,5 +19,15 @@
     "44": "tail -n +2 extracts everything after the first line, which is the container row the user selected (ID, name, status, image).",
     "45": "awk '{print $1}' grabs the first field (whitespace-separated) from the selection, which is the container ID.",
     "60": "print -z places the command string into the zsh line editor buffer so the user can edit it before pressing Enter to execute."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:41.323Z",
+    "hash": "d27ff2e2e1438259cbc76305f2ee39bd4b98769b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

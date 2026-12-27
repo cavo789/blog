@@ -14,5 +14,15 @@
     "10": "Ce volume nommé persiste les fichiers de configuration de lazydocker entre les exécutions du conteneur.",
     "11": "Cette ligne monte le répertoire courant du projet dans le conteneur, permettant au conteneur d'accéder et de modifier les fichiers du projet.",
     "19": "En donnant un nom explicite au volume nommé, on s'assure que différentes exécutions du conteneur réutilisent le même volume plutôt que d'en créer de nouveaux préfixés par le nom du projet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:51.903Z",
+    "hash": "3498d49262f6624c36fd396d9e06830974c64065",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

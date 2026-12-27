@@ -9,5 +9,15 @@
   "summary": "Ce fichier YAML définit une opération de recherche-remplacement qui ajoute un lien Markdown vers le site de Quarto. L'entrée `+quarto` indique qu'on ajoute une nouvelle clé avec sa valeur correspondante, qui contient du texte formaté en Markdown avec un lien hypertexte.",
   "explanations": {
     "2": "Le symbole `+` au début de `+quarto` signifie qu'on ajoute une nouvelle entrée plutôt que de remplacer une existante. La valeur entre guillemets est du Markdown où `[Quarto]` est le texte affiché et `(https://quarto.org)` est l'URL cible du lien."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:56.079Z",
+    "hash": "158af7d25dc51bf9616a403f29aeedb889816b15",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

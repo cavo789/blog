@@ -8,5 +8,15 @@
   "summary": "This is a simple bash script that prints the text 'Hello, world!' to the console. It's the most basic example of a shell script, demonstrating the shebang line that tells the system to run this file with bash and a single echo command.",
   "explanations": {
     "1": "The shebang (#!) tells the operating system to execute this file using the bash shell interpreter located at /bin/bash."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:57.262Z",
+    "hash": "dc494a129afdec391df69b5a02eb5c7332e2b72a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

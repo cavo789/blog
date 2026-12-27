@@ -25,5 +25,20 @@
     "55": "chmod -R a+rX rend les modèles lisibles par tous tout en conservant la structure de répertoires, ce qui permet à l'utilisateur non-root de les charger à l'exécution.",
     "61": "TRANSFORMERS_VERBOSITY=error réduit au silence les avertissements du framework Transformers sur les modèles, qui seraient autrement imprimés à chaque exécution.",
     "62": "HF_HUB_DISABLE_PROGRESS_BARS=1 supprime les barres de progression du Hugging Face Hub si jamais un code tente de télécharger un modèle (bien que ce soit prévenu par la lecture seule)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:45.812Z",
+    "hash": "3a6d461bfa0783f8ef05237817976880b4e576f7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "32": {
+        "verdict": "wrong",
+        "reason": "groupadd -g 1000 sets a fixed GID for the group, not a UID."
+      }
+    }
   }
 }

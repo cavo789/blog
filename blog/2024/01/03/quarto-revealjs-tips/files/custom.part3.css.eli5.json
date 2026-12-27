@@ -8,5 +8,15 @@
   "summary": "This CSS rule hides the callout title elements within reveal containers by setting their display property to none, which removes them from the page layout entirely as if they don't exist.",
   "explanations": {
     "2": "display: none completely removes the element from the page flow—it won't take up any space and won't be visible, unlike visibility: hidden which just makes it invisible but keeps its space reserved."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:24.945Z",
+    "hash": "97962615d8f0095910102d5b7d20e89bd3e89234",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

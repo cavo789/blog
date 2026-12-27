@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The `find` command searches for all files matching the pattern `compose*.yaml` in the `.docker` directory, and the result (a space-separated list of filenames) is stored in the variable `DOCKER_YAML_FILES`.",
     "2": "The `tr` command translates spaces into colons, converting the space-separated list from line 1 into a colon-separated format, which overwrites the original variable with this new format."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:46.987Z",
+    "hash": "cd5ba3a9732d5346d9a3f29d29ba9fd7a6471487",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

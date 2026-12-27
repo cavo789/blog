@@ -15,5 +15,15 @@
     "17": "COPY <<'RC' est une syntaxe Dockerfile (BuildKit) qui permet d'écrire un contenu littéral multi-ligne directement dans le Dockerfile sans fichier externe.",
     "18": "Cette ligne configure act pour utiliser l'image runner node:24-bookworm-slim par défaut quand tu lances act sans fichier .actrc dans le projet.",
     "22": "ENTRYPOINT fait en sorte que quand tu lances docker run, le conteneur exécute automatiquement la commande act plutôt que bash."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:13.151Z",
+    "hash": "7f9b8963573637f5268fc51060b33e24b16c7114",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "5": "The name of the service. Docker Compose commands use it to point at this container, as in docker compose logs counter.",
     "12": "This mounts a Docker-managed volume named 'counter_data' into the container at the '/data' path, allowing the container to read and write persistent data that won't be lost when the container stops.",
     "17": "This defines 'counter_data' as a named volume that Docker will manage for you — think of it as a labeled storage container that can be reused and survives independently of the running container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:40.617Z",
+    "hash": "3c68acc3d2bad73c73a3c94e3fc6c22192e501e2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

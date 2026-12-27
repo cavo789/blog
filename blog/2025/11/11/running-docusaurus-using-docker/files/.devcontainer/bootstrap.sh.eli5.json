@@ -9,5 +9,15 @@
   "explanations": {
     "2": "This line makes the script exit immediately if any command fails, treat undefined variables as errors, and handle pipe failures properly — basically making the script more robust and less forgiving of mistakes.",
     "5": "This pulls in a separate file of reusable bash functions so this script can use them."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:13.896Z",
+    "hash": "33276a962255fcc5f2de77a126202640c71ff7ba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

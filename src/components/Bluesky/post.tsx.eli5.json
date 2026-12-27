@@ -12,5 +12,15 @@
     "17": "This guard clause exits early and returns null (rendering nothing) if either piece of required data is missing, preventing the component from trying to build a broken link.",
     "21": "The backticks create a template string, which lets us embed variables directly into the URL using ${} syntax rather than concatenating strings.",
     "31": "The aria-hidden=\"true\" tells screen readers to ignore the icon since the link's accessible name comes from the text below it—this prevents redundant announcements for assistive technology users."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:44.994Z",
+    "hash": "b8410718f0dbc281a8b5849cab0bb060ab75278a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

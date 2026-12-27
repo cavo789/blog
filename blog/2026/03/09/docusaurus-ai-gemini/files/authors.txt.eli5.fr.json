@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce fichier définit la configuration d'une entrée pour Google Gemini, un assistant IA. Il spécifie le nom, le titre, l'URL d'accès et le chemin vers l'image du logo pour afficher cet outil dans une interface.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:21.512Z",
+    "hash": "7d307e0e892a1cae49f14e71e84fe2037389e0e3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

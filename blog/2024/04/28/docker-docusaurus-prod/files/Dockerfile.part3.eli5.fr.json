@@ -14,5 +14,15 @@
     "13": "COPY copie les fichiers package.json et yarn.lock depuis la machine hôte vers le répertoire courant de l'image (qui sera /opt/docusaurus après la directive WORKDIR).",
     "16": "yarn install --immutable installe les dépendances exactes listées dans yarn.lock sans les mettre à jour, garantissant que chaque build produit le même résultat.",
     "19": "Cette commande COPY copie tout le code source du projet (.) vers /opt/docusaurus/, y compris les fichiers de contenu et de configuration."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:48.583Z",
+    "hash": "e70b6add2f712b83c02d2255e3d16245f8cdc0d8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

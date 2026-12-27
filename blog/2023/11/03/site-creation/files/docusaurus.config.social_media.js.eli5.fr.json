@@ -10,5 +10,15 @@
   "explanations": {
     "1": "export default signifie que cet objet est l'export principal du module — quand quelqu'un importe ce fichier, il reçoit directement cet objet.",
     "4": "Le chemin 'img/social-card.jpg' est une URL relative qui pointe vers une image dans le dossier img du projet, utilisée comme aperçu lors du partage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:03.496Z",
+    "hash": "aeb9e4259a154a30e58e3b086d9ab492618f0b34",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

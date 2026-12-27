@@ -9,5 +9,20 @@
   "explanations": {
     "2": "The hyphen prefix tells Make to ignore errors from this command — if the lint check fails, Make won't abort the entire target.",
     "3": "This echo only runs if the previous command succeeded, showing that the script is proceeding normally."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:35.091Z",
+    "hash": "a1725de22d13f85db2f7db74d487d61c45a8e4f3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "3": {
+        "verdict": "wrong",
+        "reason": "The leading '-' on line 2 makes Make ignore lint failures, so line 3 runs even if the previous command failed."
+      }
+    }
   }
 }

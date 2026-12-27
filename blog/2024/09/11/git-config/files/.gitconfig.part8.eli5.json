@@ -9,5 +9,20 @@
   "explanations": {
     "1": "This line starts a URL rewrite rule that applies to any URL starting with 'git@github.com' — think of it as a pattern matcher.",
     "2": "This tells Git: whenever you see an HTTPS URL starting with 'https://github.com/', swap it out and use the git@github.com version instead."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:25.073Z",
+    "hash": "8dae62b8690b11d0902ae53645f0a2f80e9ed2e5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "The [url \"git@github.com\"] header defines the replacement base URL, not a pattern matched against input URLs; the pattern is the insteadOf value on line 2."
+      }
+    }
   }
 }

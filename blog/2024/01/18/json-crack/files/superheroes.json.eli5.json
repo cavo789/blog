@@ -9,5 +9,15 @@
   "explanations": {
     "10": "The string \"True\" here should probably be a boolean value (true, without quotes) since we're indicating whether he has web shooters or not. JSON booleans don't use quotes.",
     "11": "Same issue as line 10 — this should be the boolean true, not the string \"True\"."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:35.008Z",
+    "hash": "db2a3c8cdfc8697c3aa3fd2e24dab8b1dd391b5e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

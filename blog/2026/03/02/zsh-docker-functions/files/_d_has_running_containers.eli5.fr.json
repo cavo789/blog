@@ -10,5 +10,15 @@
   "explanations": {
     "5": "Le test [[ -z \"...\" ]] retourne vrai si la chaîne entre guillemets est vide — ici, on vérifie si docker ps -q -n 1 ne retourne rien, ce qui signifierait qu'aucun conteneur n'est en cours d'exécution.",
     "6": "echo >&2 redirige la sortie vers stderr au lieu de stdout (le flux d'erreur standard). Les séquences \\033[0;33m et \\033[0m sont des codes ANSI pour colorier le texte en jaune et le réinitialiser."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:13.217Z",
+    "hash": "6bb4823b7ccf3ab4ee4fbc57745f832ad1c66140",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

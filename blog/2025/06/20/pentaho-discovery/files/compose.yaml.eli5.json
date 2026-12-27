@@ -13,5 +13,15 @@
     "25": "This tells Docker that pgAdmin shouldn't start until postgres is running, ensuring the database is available first.",
     "34": "This creates a custom Docker network named 'pentaho' that lets the postgres and pgAdmin containers communicate with each other by name.",
     "35": "Setting external to false means Docker will create this network itself rather than expecting it to already exist."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:23.047Z",
+    "hash": "3d679f328029280d874f6b9cb2a0a1fea67384bb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

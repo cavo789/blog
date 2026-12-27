@@ -17,5 +17,20 @@
     "25": "Teste seulement l'existence du fichier script pour décider quel message d'erreur montrer — on veut expliquer précisément ce qui manque.",
     "31": "Vérifie si les deux fichiers essentiels (Dockerfile et script) sont là, pour ne proposer que les deux étapes de construction au lieu de quatre.",
     "43": "Lance le vrai script de conversion en passant tous les arguments de la fonction ($@) — par exemple, le nom du fichier à convertir."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:53.098Z",
+    "hash": "b8a3711ba27c2e022a3b75a87176a261cd0bb89f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "31": {
+        "verdict": "wrong",
+        "reason": "The else branch proposes three numbered steps, not four."
+      }
+    }
   }
 }

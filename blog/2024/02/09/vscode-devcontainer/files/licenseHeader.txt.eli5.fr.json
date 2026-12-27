@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ceci est une notice de licence GPL v3 standard qui permet la redistribution et la modification du logiciel sous certaines conditions. Elle précise que le logiciel est fourni sans garantie et renvoie vers les termes complets de la licence GNU General Public License.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:15.387Z",
+    "hash": "0004b41b6a38a11ebd26f4fc828e3f6ed6df4030",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

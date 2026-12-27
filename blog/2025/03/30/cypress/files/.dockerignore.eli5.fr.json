@@ -11,5 +11,16 @@
     "1": "node_modules est le répertoire contenant toutes les dépendances npm installées — il est énorme et peut être régénéré depuis package.json, donc pas besoin de le versionner.",
     "2": "Dockerfile est la recette pour construire une image Docker ; on l'exclut probablement du dépôt source car il appartient à la configuration d'infrastructure.",
     "3": ".dockerignore indique à Docker quels fichiers ignorer lors de la construction d'une image — il n'y a pas besoin de le versionner si on le génère automatiquement ou s'il est spécifique à l'environnement local."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:52.798Z",
+    "hash": "c26a05cc41ad1eeb0f87c4133a2b21e74069c1b7",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file is .dockerignore, not .gitignore, and it excludes files from the Docker build context, not from Git version control."
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "7": "[[ -z ... ]] teste si la chaîne est vide ; && exécute la commande suivante seulement si le test réussit ; >&2 redirige le message vers la sortie d'erreur standard au lieu de la sortie normale.",
     "18": "command -v retourne le chemin d'un binaire s'il existe, sinon rien ; || true empêche la fonction de s'arrêter sur une erreur si command -v échoue.",
     "20": "exit 1 arrête complètement le script bash en renvoyant le code d'erreur 1 pour signaler qu'un problème critique s'est produit."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:47.481Z",
+    "hash": "2f55c7c3f9f861060b1711bf2543795c4169153c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

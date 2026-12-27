@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce fichier liste les dépendances Python nécessaires pour exécuter une application web avec FastAPI. FastAPI est le framework principal pour créer l'API, uvicorn[standard] est le serveur ASGI qui exécute l'application, et gunicorn est un gestionnaire de processus qui permet de déployer et de gérer plusieurs instances du serveur en production.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:19.697Z",
+    "hash": "17ec6713849ef680a5260c6e040a72778c7dbde6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

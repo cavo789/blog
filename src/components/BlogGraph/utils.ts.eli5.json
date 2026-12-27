@@ -23,5 +23,15 @@
     "264": "We use `?? 0` to provide a default of 0 when a node's degree isn't in the map, which shouldn't happen but serves as a safe fallback.",
     "282": "We collect only the edges where both endpoints are in our top nodes; this excludes edges to nodes we filtered out.",
     "295": "For orphan nodes (those with no visible connections), we apply a minimum radius floor so they don't become invisible dots — but connected nodes keep their data-driven size."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:22.383Z",
+    "hash": "9c409a25a798f9982b915bba373ea26a4b194c40",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

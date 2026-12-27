@@ -10,5 +10,20 @@
     "1": "This declares the customUI XML namespace, which tells the system this file contains Office UI customization rules.",
     "5": "The tab id=\"TabHome\" refers to the built-in Home tab in Office applications—this is where you'd add your custom controls.",
     "7": "This is a placeholder comment showing where you would insert actual button definitions with their properties and actions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:12.920Z",
+    "hash": "31b1d77be7bd2014c85f50472adddf40150a998a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "7": {
+        "verdict": "wrong",
+        "reason": "Line 7 is plain text, not an XML comment."
+      }
+    }
   }
 }

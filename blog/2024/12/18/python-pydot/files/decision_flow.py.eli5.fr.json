@@ -13,5 +13,15 @@
     "6": "shape='diamond' crée un losange, la forme standard pour les nœuds de décision.",
     "13": "Le paramètre label='Yes' ajoute du texte sur l'arête pour indiquer le chemin pris si la décision est affirmative.",
     "18": "write_png() génère le fichier image en appliquant l'algorithme de rendu Graphviz."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:52.642Z",
+    "hash": "679065cf43de34de69b306627967121a8dda6eaf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

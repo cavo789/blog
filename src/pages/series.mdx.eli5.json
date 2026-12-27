@@ -12,5 +12,15 @@
     "8": "This imports custom CSS styling rules from a file so the components on this page display with the intended look and feel.",
     "10": "This is an instruction to the Markdown linter to ignore a specific formatting rule for the rest of the file—in this case, the rule about heading hierarchy.",
     "20": "This comment explains a quirk: the statistics component counts only translated articles when viewing the French version, which might mislead readers about the blog's actual size."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:31.193Z",
+    "hash": "e20c4fdc824b87e4bf380f45c7cf9733c1fa4305",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

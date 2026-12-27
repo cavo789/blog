@@ -17,5 +17,15 @@
     "88": "interval avec field: « hours » signifie que le Schedule Trigger s'exécutera toutes les heures.",
     "103": "Cette section mappe les connexions entre nœuds : quand on clique sur Execute workflow, cela déclenche la requête HTTP Request.",
     "136": "Le Schedule Trigger est également connecté à HTTP Request, ce qui signifie que le workflow s'exécute aussi selon l'horaire défini."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:20.553Z",
+    "hash": "5c72e89b59e887c1138183a1183dc7b1b408b3f8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

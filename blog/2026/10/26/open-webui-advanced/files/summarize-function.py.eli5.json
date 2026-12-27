@@ -13,5 +13,15 @@
     "18": "During initialization, an instance of Valves is created and stored so the tool can access the user's configured settings later.",
     "20": "The __user__ parameter with a default empty dict is a placeholder for Open WebUI to pass information about who's using the tool, though this particular function doesn't use it.",
     "26": "This creates a formatted string prompt using the f-string syntax and embeds the user's configuration values (language and max_words) along with the text to summarize."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:26.798Z",
+    "hash": "d9f21b2b8b1e368b8c9b44c14a8f0af97fd03df0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

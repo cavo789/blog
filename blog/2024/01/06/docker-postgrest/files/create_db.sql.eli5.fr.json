@@ -13,5 +13,16 @@
     "13": "nologin signifie que ce rôle ne peut pas se connecter directement à la base — c'est un rôle de groupe qui servira uniquement à grouper des permissions.",
     "18": "noinherit signifie que ce rôle n'hérite pas automatiquement des permissions des rôles qu'on lui attribue — il faut les activer explicitement à chaque session.",
     "19": "grant web_anon to authenticator rend authenticator capable de devenir web_anon, ce qui permet à une session authentifiée d'utiliser les permissions de lecture du rôle web_anon."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:14.688Z",
+    "hash": "129f7cc38a849c3a2a8d6bb44fe7461b2ad9960a",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary says authenticator inherits web_anon's permissions, but line 18 creates authenticator with NOINHERIT, so it does not inherit them automatically."
+    },
+    "explanations": {}
   }
 }

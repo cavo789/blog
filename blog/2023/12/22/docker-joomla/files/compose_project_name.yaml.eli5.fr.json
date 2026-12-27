@@ -11,5 +11,15 @@
     "2": "Nom du projet Docker Compose. Docker s'en sert pour regrouper les conteneurs et pour préfixer les ressources qu'il crée, comme les réseaux et les volumes.",
     "6": "Le container_name définit le nom du conteneur Docker qui sera créé pour ce service ; ici il sera nommé 'kingsbridge-app'.",
     "11": "Donne au conteneur le nom fixe kingsbridge-db, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:21.274Z",
+    "hash": "5d412180c1c09d9d5f6a40cf0fa75da8fe4e3d0a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

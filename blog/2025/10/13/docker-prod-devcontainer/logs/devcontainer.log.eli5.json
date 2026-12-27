@@ -20,5 +20,15 @@
     "43": "A 'volume' mount uses Docker's volume system (not a direct folder connection) to store data, which persists even if the container is deleted.",
     "44": "The VS Code extensions volume name — Docker will create and manage this storage area automatically so your VS Code extensions don't get lost.",
     "54": "This creates a custom name for the default network that all services in this compose file will use to communicate."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:32.747Z",
+    "hash": "be37a0db19bc72dd08fc95a55f8baf0abd75ba25",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

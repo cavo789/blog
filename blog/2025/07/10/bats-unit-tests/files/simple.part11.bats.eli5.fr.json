@@ -12,5 +12,20 @@
     "4": "assert_equal compare la première ligne de sortie (lines[0]) avec la bordure supérieure attendue en caractères égales.",
     "5": "assert_equal vérifie que la deuxième ligne contient le message formaté avec des espaces de remplissage pour centrer le texte entre les bordures.",
     "8": "assert_success confirme que la fonction console::banner s'est terminée avec un code de sortie 0 (succès), sans erreur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:19.036Z",
+    "hash": "9ab820fd4c4df44a7778338f47c8a59cd17c472f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "The expected line is left-aligned with padding only on the right, not centered between the borders."
+      }
+    }
   }
 }

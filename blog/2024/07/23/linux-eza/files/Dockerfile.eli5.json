@@ -18,5 +18,15 @@
     "24": "mkdir -p creates parent directories if they don't exist, so /root/demo/src and /root/demo/docs can be created in one command.",
     "28": "dd copies 200 kilobytes of zeros to create a fake PDF file for demo purposes without wasting time.",
     "35": "The -i flag starts bash in interactive mode so you get a prompt instead of the container just exiting immediately."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:35.444Z",
+    "hash": "3985a9ef59ec396dbb0e1c44fa5938242cca7951",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

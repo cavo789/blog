@@ -23,5 +23,15 @@
     "64": "On applique le transformateur CST au tree parsé, ce qui insère la nouvelle docstring au bon endroit dans l'AST.",
     "67": "On pipe le code modifié dans ruff via stdin pour le reformater selon les conventions de style.",
     "70": "text=True indique que subprocess doit traiter l'input et output comme des strings plutôt que comme des bytes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:04.855Z",
+    "hash": "58c43f30917d81cec0bf83ba053ad916c0677362",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,16 @@
     "18": "command -v recherche la commande dans le PATH ; || true fait en sorte que la fonction ne s'arrête pas si la commande n'existe pas, permettant de capturer le résultat vide.",
     "29": "Les guillemets doubles autour de $imageName dans la chaîne permettent de substituer la variable dans le message d'erreur par défaut.",
     "34": "docker images -q $imageName retourne l'ID de l'image si elle existe, ou rien si elle n'existe pas ; 2> /dev/null supprime les messages d'erreur potentiels."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:40.927Z",
+    "hash": "ceab16c1c494b1ff228e014d629423c9f14030a2",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "assert::notEmpty does not exit with code 1 on failure; it only prints a message and always returns 0."
+    },
+    "explanations": {}
   }
 }

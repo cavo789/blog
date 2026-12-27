@@ -9,5 +9,15 @@
   "summary": "Ce fichier montre comment appliquer des styles CSS inline en Markdown pour colorer du texte et son arrière-plan. Il utilise la syntaxe de crochets suivis d'attributs style pour mettre en évidence certaines parties du contenu.",
   "explanations": {
     "3": "La syntaxe [texte]{style=\"propriétés CSS\"} permet d'ajouter des styles CSS directement à des portions de texte en Markdown — le texte entre crochets reçoit les styles spécifiés dans l'attribut style."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:36.638Z",
+    "hash": "469cf86dd8ac88b4e219b7b9c677bd0d4fe1b086",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

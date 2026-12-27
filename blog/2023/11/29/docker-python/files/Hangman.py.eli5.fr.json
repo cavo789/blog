@@ -19,5 +19,20 @@
     "125": "Cette commande efface l'écran du terminal : 'cls' sur Windows, 'clear' sur Linux/Mac.",
     "144": "random.choice() sélectionne un mot aléatoire dans la liste pour cette partie.",
     "152": "Cette condition garantit que play_hangman() n'est exécutée que si ce fichier est lancé directement, pas s'il est importé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:41.918Z",
+    "hash": "3952009153caf7549b042a727c564f9dfaeaec38",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "9": {
+        "verdict": "wrong",
+        "reason": "The code uses play_game.lower(), so uppercase 'Y' or 'N' are also accepted, not only lowercase."
+      }
+    }
   }
 }

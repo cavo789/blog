@@ -10,5 +10,15 @@
   "explanations": {
     "2": "sensible-browser est un utilitaire qui détecte et lance le navigateur web par défaut du système, puis le dirige vers l'URL spécifiée http://www.google.fr.",
     "3": "Le préfixe @echo supprime l'affichage de la commande elle-même (car @ est spécifié) et affiche seulement le texte du message à l'écran."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:25.311Z",
+    "hash": "4f5bfaed0c77865546ff7e39e8b158fb3e823698",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

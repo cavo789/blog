@@ -14,5 +14,15 @@
     "17": "On remplace le point d'entrée par un shell pour pouvoir utiliser les pipes et opérateurs shell dans la commande.",
     "21": "Le > en YAML démarre une commande multi-lignes ; les lignes suivantes sont concaténées en une seule chaîne.",
     "28": "2>&1 redirige les erreurs (stderr) vers la sortie standard (stdout) pour que grep puisse filtrer les deux flux ensemble."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:58.806Z",
+    "hash": "e48bdeb5c262df70b8118a7c96a5add3fe5c4a3c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "53": "os.path.abspath() converts a relative path (like '.') into a full absolute path, so the script works the same way no matter where it's run from.",
     "61": "subprocess.run() launches the mmdc command-line tool as a separate process, passing all the arguments needed to convert our mindmap file into a PNG image.",
     "68": "After mmdc finishes, we delete the temporary .mmd file since we no longer need it and don't want to clutter the user's folder."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:26.623Z",
+    "hash": "d8b20813d6c03651ac652f3e3df7fa14439dd0f8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

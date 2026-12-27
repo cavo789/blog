@@ -12,5 +12,15 @@
     "8": "L'option init: true lance un processus init dans le conteneur, ce qui gère correctement les signaux système et nettoie les processus zombies.",
     "12": "Le volume mappe le répertoire local './data' vers '/var/opt/memos' dans le conteneur, permettant à Memos de persister ses données au-delà du redémarrage.",
     "13": "restart: unless-stopped signifie que le conteneur redémarre automatiquement après un arrêt, sauf s'il a été arrêté manuellement par l'utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:20.888Z",
+    "hash": "e3488821f9cab8f4ac9bf65eddad966a08ab8806",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

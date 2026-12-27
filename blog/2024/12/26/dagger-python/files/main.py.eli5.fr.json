@@ -9,5 +9,15 @@
   "summary": "Ce code génère un nombre aléatoire entre 0 et 1, puis affiche soit « Hello world » soit « Bonjour le monde! » selon le résultat obtenu. C'est une simple démonstration de branchement conditionnel basé sur une valeur aléatoire.",
   "explanations": {
     "1": "random.randint(0, 1) génère un entier aléatoire qui vaut soit 0 soit 1 avec une probabilité égale, et on le compare à 0 pour décider quelle branche exécuter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:52.673Z",
+    "hash": "f45b4f09de1dee46ae315dbdd705fe8b85e9f3a6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

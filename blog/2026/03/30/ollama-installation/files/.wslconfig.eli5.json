@@ -12,5 +12,15 @@
     "10": "Normally WSL runs in a separate virtual network, but 'mirrored' mode makes it use the same network interfaces as Windows, so you can access services on localhost from both sides without extra networking steps.",
     "13": "When you delete files in the Linux filesystem, the virtual disk file normally stays the same size; this setting makes it shrink back down, freeing up actual disk space on your Windows drive.",
     "18": "This tells WSL to gradually give unused RAM back to Windows instead of hoarding it, so your Windows system doesn't feel sluggish when WSL isn't actively using all its allocated memory."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:33.169Z",
+    "hash": "098616c530bb81f3a4b490f2979b84030bdf5239",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

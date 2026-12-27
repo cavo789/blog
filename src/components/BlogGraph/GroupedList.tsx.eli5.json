@@ -13,5 +13,15 @@
     "28": "map with destructuring—we're iterating over each [mainTag, posts] pair and creating a section for each one. key={mainTag} tells React which sections stayed the same between renders.",
     "33": "Special case: articles with no category tag get bucketed into 'other' by groupByMainTag, but 'other' isn't a real tag in the system, so we can't look up its translation like we do for real tags.",
     "36": "For real tags, we call the tagLabel function we got from the hook to get the proper display name to show the user."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:55.014Z",
+    "hash": "e90c08d1ff737990adffb87e824d3ae6ed29b2dc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

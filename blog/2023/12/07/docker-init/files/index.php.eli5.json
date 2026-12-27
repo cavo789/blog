@@ -8,5 +8,15 @@
   "summary": "This is a simple PHP file that calls the phpinfo() function, which outputs a detailed report about the PHP installation and configuration on the server. This is commonly used to check what version of PHP is running, what extensions are loaded, and various server settings.",
   "explanations": {
     "3": "phpinfo() is a built-in PHP function that generates and displays a large HTML page containing comprehensive information about your PHP setup, including version, loaded modules, environment variables, and configuration settings."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:49.325Z",
+    "hash": "f9782bc9ddb8050910401044d099e49193e7f8b0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

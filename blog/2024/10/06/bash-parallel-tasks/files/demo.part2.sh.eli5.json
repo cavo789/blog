@@ -16,5 +16,15 @@
     "46": "This loop goes through each stored process ID and waits for it to complete before moving on.",
     "56": "After all the tracked jobs finish, we clear the array so we can start collecting new job IDs for the next batch.",
     "64": "This final loop catches any remaining jobs that were started but never waited for because we exited the main loop before hitting the thread limit again."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:11.683Z",
+    "hash": "a7ffcffa23e2a136cd902d7801774dfa18c933d4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

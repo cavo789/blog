@@ -18,5 +18,15 @@
     "29": "jokes[joke_id] accède à la blague à la position joke_id, comme si tu disais « donne-moi le 2e élément ».",
     "30": "IndexError se déclenche quand on essaie d'accéder à une position qui n'existe pas dans la liste (par exemple, demander la blague numéro 10 alors qu'il n'y en a que 5).",
     "31": "La fonction retourne un message d'erreur et le code HTTP 404 pour indiquer que la ressource n'a pas été trouvée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:38.410Z",
+    "hash": "1ed4613bab686fb55cc16993108bbdcb56ac3035",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

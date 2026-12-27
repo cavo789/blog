@@ -15,5 +15,15 @@
     "27": ".: ${DOCKER_APP_HOME} monte le répertoire courant de l'hôte (le '.') vers le chemin DOCKER_APP_HOME dans le conteneur, afin que les modifications du code local se reflètent immédiatement.",
     "29": "vscode-extensions:/home/... monte un volume Docker nommé pour stocker les extensions VSCode de manière persistante, sinon elles se réinstalleraient à chaque démarrage du conteneur.",
     "31": "bashhistory:/home/... monte un volume Docker nommé pour préserver l'historique des commandes bash entre les redémarrages du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:53.719Z",
+    "hash": "af976c0052f9a4077907b3759e8ad4850d0423e7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

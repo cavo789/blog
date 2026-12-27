@@ -12,5 +12,20 @@
     "5": "The browser_name tells Mink to use Chrome as the browser for running tests.",
     "6": "The base_url is the website that tests will navigate to; all relative links in tests will be based on this domain.",
     "10": "The api_url points to ChromeDriver, a service that runs on your machine and controls the Chrome browser remotely. Port 9222 is Chrome's default debugging port."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:16.198Z",
+    "hash": "7bdf8fa668d607081f4d26f3408c0dc0e6eeed3f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "10": {
+        "verdict": "wrong",
+        "reason": "The api_url points to Chrome's remote debugging protocol endpoint, not to ChromeDriver."
+      }
+    }
   }
 }

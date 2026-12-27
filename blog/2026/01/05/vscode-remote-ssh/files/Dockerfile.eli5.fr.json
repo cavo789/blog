@@ -15,5 +15,24 @@
     "16": "sed est un outil de remplacement de texte; cette ligne change la configuration SSH pour interdire la connexion root en remplaçant (ou créant) la ligne PermitRootLogin par PermitRootLogin no.",
     "23": "EXPOSE indique que le conteneur écoute sur le port 22 (le port SSH standard), mais cela n'ouvre pas réellement le port—il faut le mapper lors du lancement.",
     "25": "CMD démarre le serveur SSH avec le flag -D qui le lance en mode daemon au premier plan, nécessaire pour que le conteneur reste actif."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:55.797Z",
+    "hash": "a1e19fa9ab3e61815bcae026e7e51bae92e99fdb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "12": {
+        "verdict": "wrong",
+        "reason": "The flag -r does not remove an existing user; it creates a system user, while -m creates the home directory."
+      },
+      "16": {
+        "verdict": "wrong",
+        "reason": "The sed substitution only replaces an existing commented PermitRootLogin line; it does not create the line if it is absent."
+      }
+    }
   }
 }

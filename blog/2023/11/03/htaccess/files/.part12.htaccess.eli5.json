@@ -17,5 +17,15 @@
     "20": "This explicitly excludes image files from compression because most image formats are already compressed and re-compressing them wastes CPU time.",
     "21": "This adds back SVG images (vector graphics) to the compression list, since SVG is actually text-based and compresses well despite being an image format.",
     "22": "This prevents compressing content that's already been compressed, which would waste processing power and might actually make files larger."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:24.374Z",
+    "hash": "ecaabc6e13e19d3bcbaee3384ae71de07a39cb06",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

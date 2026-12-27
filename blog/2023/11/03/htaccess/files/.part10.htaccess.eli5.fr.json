@@ -13,5 +13,15 @@
     "3": "log_errors on enregistre les erreurs PHP dans le fichier log défini, en plus de les afficher potentiellement à l'écran.",
     "4": "track_errors on mémorise la dernière erreur survenue dans la variable globale $php_errormsg, ce qui permet d'y accéder par programme.",
     "5": "error_log error.log spécifie que les erreurs PHP doivent être écrites dans le fichier error.log à la racine du répertoire."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:06.227Z",
+    "hash": "4704db1b80f9266498dc8dad49ca3ff5011aea4c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "5": "useEffect with an empty dependency array [] means this code runs exactly once after the component first renders, not on every re-render.",
     "7": "The '%c' is a special format code that tells console.log to apply CSS styling to the text that follows. The \\u{1F9AB} is a unicode meerkat emoji.",
     "8": "This string is CSS that gets applied to the previous console.log line, making the text large, bold, and orange."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:34.038Z",
+    "hash": "73a17800ff626e3085445c7b3ad9ceb8d7bf899a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

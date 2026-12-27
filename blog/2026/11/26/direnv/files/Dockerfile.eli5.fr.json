@@ -17,5 +17,20 @@
     "33": "printf '...' suivi de > crée le fichier compose.yaml avec une configuration Docker Compose définissant un service PostgreSQL utilisant les variables d'environnement.",
     "39": "echo ... >> /root/.bashrc ajoute un prompt PS1 personnalisé affichant une ancre emoji et des couleurs pour indiquer visuellement qu'on est dans un conteneur.",
     "41": "CMD [\"/bin/bash\", \"-i\"] lance un bash interactif avec le flag -i quand le conteneur démarre, ce qui charge les fichiers de configuration comme .bashrc."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:49.463Z",
+    "hash": "1208f7bb72bef59cb8b5a5fd158fc067133bec9f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "39": {
+        "verdict": "wrong",
+        "reason": "The emoji in the PS1 is a whale (🐳), not an anchor."
+      }
+    }
   }
 }

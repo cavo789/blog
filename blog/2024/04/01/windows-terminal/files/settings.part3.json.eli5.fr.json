@@ -10,5 +10,15 @@
   "explanations": {
     "6": "source indique quel backend Terminal doit utiliser pour ce profil — ici Windows.Terminal.Wsl qui lance un environnement Linux via WSL.",
     "7": "startingDirectory définit le dossier où tu atterris quand tu ouvres ce profil; les barres obliques inverses échappées (\\\\) et le chemin wsl$ accèdent le système de fichiers WSL depuis Windows."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:07.443Z",
+    "hash": "fcbdba2d46832c12160ae857388e4e542dafe365",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

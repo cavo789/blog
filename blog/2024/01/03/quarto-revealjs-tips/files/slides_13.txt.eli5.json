@@ -8,5 +8,15 @@
   "summary": "This snippet demonstrates how to apply inline CSS styles directly to text in a document by using the style attribute. It shows three examples of styling text with different colors and backgrounds to highlight specific parts of a sentence.",
   "explanations": {
     "3": "The [text]{style=\"...\"} syntax is a way to apply CSS styling to specific words or phrases — the curly braces with the style attribute let you add color, backgrounds, or other visual formatting without leaving the text editor."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:38.638Z",
+    "hash": "e270d86dc4f3171500e4821daf0ba2adb7c4daaa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

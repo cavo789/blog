@@ -18,5 +18,16 @@
     "62": "mode: replicated signifie que Docker Swarm gérera explicitement le nombre de répliques du service (par opposition à global qui en crée une par nœud).",
     "77": "stop_grace_period: 1m30s accorde 90 secondes au service pour s'arrêter proprement avant de le forcer à s'éteindre.",
     "79": "volumes: - /var/run/docker.sock:/var/run/docker.sock monte le socket Docker de l'hôte pour que le visualizer puisse accéder aux informations du cluster."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:44.025Z",
+    "hash": "d291070a2ed711ddf23cdded4b497f9110d58e01",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file defines six services, not five: redis, db, vote, result, worker, and visualizer."
+    },
+    "explanations": {}
   }
 }

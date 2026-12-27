@@ -10,5 +10,15 @@
   "explanations": {
     "1": "[core] est la section de configuration qui regroupe les paramètres fondamentaux de Git.",
     "2": "autocrlf = false désactive la normalisation automatique des fins de ligne — Git gardera exactement les sauts de ligne présents dans tes fichiers sans les convertir."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:26.709Z",
+    "hash": "425beddee47e98445efb8442dce12f1086e8f748",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

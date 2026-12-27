@@ -11,5 +11,15 @@
     "9": "La condition vérifie si slug est une chaîne vide (après le ?? qui fournit une chaîne vide par défaut si la clé POST n'existe pas).",
     "10": "http_response_code(400) envoie au client un code d'erreur HTTP 400 (Bad Request) pour signaler que la requête est mal formée.",
     "11": "json_encode() convertit le tableau PHP en JSON, puis exit() arrête immédiatement l'exécution du script et envoie cette réponse au client."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:52.571Z",
+    "hash": "453bf1cd3da23c3f5dff24724d1b649cc50d0469",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

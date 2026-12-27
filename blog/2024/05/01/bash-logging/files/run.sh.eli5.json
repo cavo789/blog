@@ -11,5 +11,15 @@
     "37": "This loads another script file called log.sh into the current shell so we can use the log::write function defined in it.",
     "44": "$* expands to all the arguments passed to the script, so this logs whatever parameters were given when running the script.",
     "54": "This calls the __main function and passes all command-line arguments to it using \"$@\" (which preserves spacing better than $*)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:13.398Z",
+    "hash": "3cec264464e70036c785dae05632647f2969c961",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

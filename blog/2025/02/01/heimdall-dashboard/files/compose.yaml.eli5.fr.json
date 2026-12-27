@@ -11,5 +11,15 @@
     "9": "PUID=${USER_ID:-1000} utilise la variable USER_ID si elle existe, sinon elle prend par défaut la valeur 1000 — c'est pour que le conteneur s'exécute avec les bonnes permissions utilisateur sur ton système.",
     "10": "De même, PGID=${GROUP_ID:-1000} définit l'ID du groupe avec une valeur par défaut de 1000 pour les permissions de groupe.",
     "15": "Relie le port 80 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:80."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:17.900Z",
+    "hash": "fe4d1b4c5c1bc430b254ebfee063f6c9756d0c78",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

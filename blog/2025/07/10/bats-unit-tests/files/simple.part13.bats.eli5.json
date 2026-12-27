@@ -14,5 +14,15 @@
     "16": "This combines all the individual regex patterns into one larger pattern that matches the complete timestamp format with brackets and a trailing space.",
     "24": "The run command executes the write function with the test sentence and captures its output and exit code for later assertions.",
     "28": "This creates a temporary file showing what the expected pattern should look like—it's primarily for debugging or reference but isn't directly used in the test."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:37.975Z",
+    "hash": "2a454ce4b42d8faa009c5cf3fb824f3aa6865bcb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "1": "The viewBox attribute defines the coordinate system as a 64x64 square, so all positions are measured within that space. The role and aria-label make this icon accessible to screen readers.",
     "2": "rx and ry create rounded corners on the rectangle — they define the radius of the curve at each corner.",
     "3": "text-anchor=\"middle\" centers the text horizontally at x=32, and dominant-baseline=\"middle\" centers it vertically at y=40. The font-family lists fallbacks in case JetBrains Mono isn't available."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:57.559Z",
+    "hash": "4e624b483476f15ef9d07584a291c19ba067bbbf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

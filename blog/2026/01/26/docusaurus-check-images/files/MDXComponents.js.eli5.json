@@ -11,5 +11,15 @@
     "9": "This line extracts loading, decoding, className, and style into separate variables, while ...rest collects all the remaining properties into a new object we can pass along.",
     "15": "If the loading prop wasn't already specified, we set it to 'lazy' so images don't load until the user scrolls near them.",
     "17": "If decoding wasn't specified, we set it to 'async' so the browser decodes images in the background without freezing the page."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:07.479Z",
+    "hash": "10be379f6959faebc59fd0003441df5b8cdbd54b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

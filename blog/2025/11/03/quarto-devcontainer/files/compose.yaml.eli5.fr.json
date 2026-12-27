@@ -14,5 +14,15 @@
     "28": "..:/workspace:cached monte le répertoire parent (votre projet) dans le conteneur à /workspace avec cache optimisé pour les performances.",
     "31": "${HOME}/.quarto accède à une variable d'environnement de votre machine hôte — elle se résout en chemin complet comme /home/utilisateur/.quarto.",
     "39": "Cette commande boucle indéfiniment pour éviter que le conteneur ne s'arrête — sans elle, le conteneur quitterait après avoir exécuté son processus principal."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:28.887Z",
+    "hash": "2191e1ba875fe81142833c3b2ded5f719b253cf4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

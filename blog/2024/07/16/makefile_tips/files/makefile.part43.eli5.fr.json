@@ -9,5 +9,15 @@
   "summary": "Cette cible Makefile nettoie le répertoire vendor en le supprimant s'il existe. C'est une tâche courante dans les projets pour repartir d'une ardoise vierge en supprimant les dépendances téléchargées.",
   "explanations": {
     "2": "test ! -e vendor vérifie que vendor n'existe pas (le ! inverse la condition), et seulement si le répertoire existe, rm -rf vendor le supprime récursivement avec tous son contenu."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:19.721Z",
+    "hash": "ddded3a4b8ecd63460a416e5b51cf9f83513afb6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

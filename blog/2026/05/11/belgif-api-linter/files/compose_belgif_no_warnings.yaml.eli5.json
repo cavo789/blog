@@ -15,5 +15,15 @@
     "17": "By overriding the entrypoint to /bin/sh -c, we allow the command to use shell features like pipes (|) and redirection (2>&1) that wouldn't work with the default Maven entrypoint.",
     "21": "The '>' character allows the command to span multiple lines in YAML; all the lines below are concatenated into a single command string.",
     "22": "'set +e' tells the shell to continue even if a command fails, so the container won't exit if Maven finds validation errors."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:01.497Z",
+    "hash": "5fa3227033107f2579fb7a90858fe37379e0bd20",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

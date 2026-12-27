@@ -11,5 +11,15 @@
     "1": "cServerName spécifie où se trouve le serveur SQL Server (localhost) et sur quel port il écoute (1433 est le port par défaut). Tu dois remplacer ces valeurs par celles de ton serveur réel.",
     "2": "cDBName définit le nom de la base de données sur laquelle tu vas travailler — tu dois la remplacer par le nom de ta vraie base de données.",
     "3": "cSQLStatement contient la requête SQL qui sera exécutée ; ici elle sélectionne toutes les colonnes de la table Customers, mais tu dois l'adapter à tes besoins réels."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:15.733Z",
+    "hash": "2d6b6292d05a2875c30d6d7662fc849698f9e964",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

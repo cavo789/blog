@@ -15,5 +15,15 @@
     "41": "replace() supprime les caractères spéciaux (), [], [ et ] du nom car Mermaid les interprète comme syntaxe et pourrait générer une image invalide.",
     "53": "os.path.abspath() convertit un chemin relatif en chemin absolu complet, assurant que le script fonctionne peu importe le répertoire depuis lequel il est lancé.",
     "61": "subprocess.run() exécute la commande mmdc (le compilateur Mermaid) avec les options de configuration et check=True lève une erreur si la commande échoue."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:23.656Z",
+    "hash": "25888f4d8f211586ed37aec3f9ceebd69b00d221",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

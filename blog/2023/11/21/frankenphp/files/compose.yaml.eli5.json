@@ -13,5 +13,15 @@
     "16": "A named volume is like a persistent folder that survives even if the container stops; here Joomla's files are stored so they don't disappear when you restart.",
     "17": "This ensures the Joomla service waits for the database service to start before trying to connect to it.",
     "30": "This section defines the named volumes referenced above—Docker will create and manage these storage areas automatically."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:22.111Z",
+    "hash": "bc653ada10886aa55ddc4793e46618075d69e9f8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

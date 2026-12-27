@@ -12,5 +12,15 @@
     "9": "imageMso references a built-in Microsoft Office icon library; 'HappyFace' is a predefined icon you can use without providing your own image file.",
     "11": "onAction names a function that will be called when someone clicks this button—you'd define that function elsewhere in your Office add-in code.",
     "15": "onChange names a function that fires whenever the user types or modifies text in this input box."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:37.239Z",
+    "hash": "37cc222d18916f15ebc07cb9f906c20da4c73613",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

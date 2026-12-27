@@ -14,5 +14,15 @@
     "14": "f.suffix donne l'extension du fichier (par exemple '.py'), .lower() la minusculise, et si elle est vide on utilise 'No extension' à la place.",
     "17": "Counter(extensions) compte automatiquement combien de fois chaque extension apparaît, retournant un dictionnaire avec extension → nombre.",
     "21": "Cette ligne reformate l'extension pour l'affichage : elle enlève le point et convertit en majuscules (par exemple '.py' devient 'PY'), ou garde le texte tel quel s'il ne commence pas par un point."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:57.244Z",
+    "hash": "cca74eba0dd291054d62e7fb33fa403dd5fc8e83",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

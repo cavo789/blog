@@ -19,5 +19,15 @@
     "83": "chown changes file ownership; here we make sure the app directory is owned by the non-root user instead of root, so they can edit code.",
     "85": "USER switches from running commands as root to running them as the non-root user for the rest of the build and when the container starts.",
     "89": "Like line 19, this caches pip's downloaded packages between rebuilds to speed things up."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:35.682Z",
+    "hash": "ac80e8f20cbadc16d7f50bc14b67cd7c8d29d083",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

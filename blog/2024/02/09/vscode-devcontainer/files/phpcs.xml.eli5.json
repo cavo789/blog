@@ -11,5 +11,15 @@
     "4": "This tells CodeSniffer to only analyze files with a .php extension, ignoring other file types.",
     "5": "The 's' flag enables showing sniff codes (the names of specific rules being checked) in the output.",
     "6": "The 'p' flag shows progress during scanning, displaying which files are being checked."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:24.969Z",
+    "hash": "ab0bf5a297dd77c512739dfd43621b1eba24d15b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

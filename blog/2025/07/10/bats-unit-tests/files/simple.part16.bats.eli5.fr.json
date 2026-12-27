@@ -13,5 +13,15 @@
     "11": "run exécute la commande et capture son statut de sortie et son output, au lieu de l'exécuter directement.",
     "12": "On vérifie que le message d'erreur personnalisé apparaît quelque part dans la sortie avec --partial (pas besoin qu'il soit exact).",
     "13": "On confirme que la fonction s'est terminée en erreur (statut de sortie non-zéro)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:48.667Z",
+    "hash": "355629d345f96ab239ce50e712400b38b4224c1d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

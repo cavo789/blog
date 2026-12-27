@@ -15,5 +15,15 @@
     "19": "The 'awk' command splits each line by whitespace and prints the first field — in this case, the worktree path, which is what we want to cd into.",
     "23": "The '${...}' syntax gets the git repo root path, then appends a dash and the branch name with slashes converted to dashes (so 'feature/my-thing' becomes 'feature-my-thing'). This creates a sensible folder name for the new worktree.",
     "24": "This creates a new worktree: '-b' makes a new branch with the given name, and 'main' means it branches off from the main branch."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:41.390Z",
+    "hash": "50f887ec933f3c7978ff97cc104d45fc1923f842",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

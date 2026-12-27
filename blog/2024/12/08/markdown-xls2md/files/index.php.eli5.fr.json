@@ -23,5 +23,15 @@
     "191": "event.clipboardData donne accès aux données du presse-papiers du navigateur.",
     "202": "marked() convertit la chaîne markdown en HTML; { sanitize: true } supprime les balises HTML dangereuses.",
     "204": "On remplace la balise <table> générique par une avec les classes Bootstrap pour un style plus joli avec rayures et survol."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:29.988Z",
+    "hash": "a005e1dae50704c61616b7ce32d63eb8e94eab79",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

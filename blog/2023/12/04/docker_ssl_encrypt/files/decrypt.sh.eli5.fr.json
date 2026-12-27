@@ -12,5 +12,15 @@
     "4": "Les parenthèses créent une sous-shell isolée pour que les variables définies à l'intérieur (comme MY_PASSWORD) ne restent pas en mémoire après l'exécution du script.",
     "5": "MY_PASSWORD=\"...\" && assigne le mot de passe et la syntaxe && garantit que la commande docker ne s'exécute que si cette assignation réussit.",
     "6": "docker run lance un conteneur éphémère (--rm) avec un terminal interactif (-it), monte le répertoire courant en /data, et utilise alpine/openssl pour déchiffrer le fichier avec -d (déchiffrement) en utilisant le mot de passe via -k."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:11.098Z",
+    "hash": "f9c1ba77db5346857db8cf58cbad1e162e7afa77",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

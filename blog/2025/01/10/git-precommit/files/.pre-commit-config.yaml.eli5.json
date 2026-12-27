@@ -10,5 +10,15 @@
     "3": "The 'rev' specifies which version of the pre-commit-hooks repository to use, like pinning a dependency to a specific release.",
     "9": "This is the version of the Black formatter tool being used; newer versions might have different formatting rules, so pinning it ensures consistent behavior across your team.",
     "11": "The 'id: black' activates the Black formatter as one of the checks that will automatically run before you commit code."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:32.707Z",
+    "hash": "903fdcaf5288cacbf1656c520ddb4f4b045e2209",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

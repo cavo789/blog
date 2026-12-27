@@ -13,5 +13,15 @@
     "7": "RewriteEngine On activates Apache's URL rewriting feature, which lets you modify request paths before processing them.",
     "8": "RewriteCond %{REQUEST_FILENAME} !-f is a condition that says 'only apply the next rule if the requested file doesn't actually exist on disk'.",
     "9": "RewriteRule ^(.*)$ index.html [QSA,L] redirects any request that matched the condition above to index.html instead, letting a front-end app handle routing. QSA preserves query parameters, and L means stop processing rules."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:28.914Z",
+    "hash": "4e16dcf6b335db9272282ccfe3b16950ea209e95",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

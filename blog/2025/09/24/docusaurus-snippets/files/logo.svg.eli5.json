@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The svg tag is the container for all vector graphics; width and height define the canvas size in pixels, and xmlns declares this as an SVG document so browsers know how to render it.",
     "2": "The circle element draws a circle; cx and cy are the center coordinates (50,50 puts it in the middle of our 100×100 canvas), r is the radius, and fill colors it red."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:25.094Z",
+    "hash": "b15de65d80c5e7df0bef0a0ae143279fdf9e4901",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

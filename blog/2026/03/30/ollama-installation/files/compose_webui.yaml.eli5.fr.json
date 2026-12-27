@@ -14,5 +14,20 @@
     "27": "Cette ligne permet au conteneur open-webui de résoudre host.docker.internal vers l'adresse IP de la passerelle Docker, facilitant la communication entre conteneurs.",
     "29": "Indique à open-webui où joindre Ollama : le nom du service, ollama, sert de nom d'hôte sur le réseau Docker, et 11434 est son port.",
     "34": "depends_on garantit que le service ollama est lancé avant open-webui, même si cela ne garantit pas que ollama soit prêt à accepter les requêtes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:50.984Z",
+    "hash": "c177894bee893411ed30a3cf31ba4e7a44d0a2bb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "27": {
+        "verdict": "wrong",
+        "reason": "host.docker.internal:host-gateway maps the name to the Docker host gateway, not to another container, so it does not facilitate communication between containers."
+      }
+    }
   }
 }

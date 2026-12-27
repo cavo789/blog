@@ -18,5 +18,15 @@
     "42": "command -v cherche le chemin du binaire en vérifiant d'abord zsh, puis bash, puis sh en dernier recours, permettant au conteneur de démarrer avec le meilleur shell disponible.",
     "43": "tr -s ' ' compresse les espaces multiples en un seul espace dans la commande docker run finale pour éviter les espacements superflus.",
     "45": "_d_print_cmd affiche la commande qui va être exécutée en utilisant une couleur cyan (le code ANSI 1;36m) pour que l'utilisateur voit exactement ce qu'il va lancer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:05.792Z",
+    "hash": "1eae2ef1304f2468c917abe6e9fb0ec09db3f587",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

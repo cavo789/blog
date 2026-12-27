@@ -9,5 +9,15 @@
   "explanations": {
     "4": "The 'async' attribute tells the browser to fetch this script in the background without stopping the page from rendering, and execute it as soon as it's ready.",
     "5": "The 'defer' attribute means the script will wait to execute until after the entire HTML document has been parsed, ensuring the DOM is ready before the script runs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:08.761Z",
+    "hash": "ac6a21ec5b5dfdc388f878eb4cdba3fd866b5dae",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

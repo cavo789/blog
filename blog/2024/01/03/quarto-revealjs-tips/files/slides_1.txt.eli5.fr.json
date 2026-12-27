@@ -12,5 +12,20 @@
     "4": "data-background-image définit le chemin vers l'image à afficher en arrière-plan de la première diapositive.",
     "5": "data-background-size: cover indique que l'image doit couvrir toute la surface, en s'adaptant sans laisser d'espaces vides.",
     "6": "data-background-opacity: \"0.9\" règle la transparence de l'image d'arrière-plan à 90%, la rendant légèrement semi-transparente."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:27.006Z",
+    "hash": "df7a39374be6d3363786624d4b7a298451c8f251",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "6": {
+        "verdict": "wrong",
+        "reason": "The explanation says opacity 0.9 sets transparency to 90%, but 0.9 is opacity, i.e. 90% opaque and only 10% transparent."
+      }
+    }
   }
 }

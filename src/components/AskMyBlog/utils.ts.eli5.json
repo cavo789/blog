@@ -20,5 +20,24 @@
     "82": "For very short queries (under 3 characters), we skip prefix matching because almost every word in the vocabulary would match something like 'a' or 'is', making results useless.",
     "98": "We expand all query terms to their matching indexed terms once before the loop, rather than re-expanding for each document, since the result is the same every time and this saves computation.",
     "109": "We count how many times this particular term appears in the current document's token list — a simple frequency count for that one word in that one question."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:30.798Z",
+    "hash": "8095da5997cd3b3232f808c4b7bfe9373d990afa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "46": {
+        "verdict": "wrong",
+        "reason": "The code extracts from `folded`, the de-accented normalized text, not from the original accented text."
+      },
+      "66": {
+        "verdict": "wrong",
+        "reason": "Length normalization penalizes longer documents, not shorter ones; the explanation reverses this."
+      }
+    }
   }
 }

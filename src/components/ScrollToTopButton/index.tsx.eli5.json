@@ -14,5 +14,15 @@
     "21": "After 800 milliseconds (the duration of the animation), we turn off the fly animation so it doesn't loop.",
     "27": "clsx combines multiple class names conditionally—the button gets the 'show' class when visible and the 'fly' class when animating.",
     "29": "The aria-label makes the button accessible to screen readers; translate() provides the text in the user's language."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:08.669Z",
+    "hash": "b226720e56ff9d8328fb5318bfebbd3bfd3da1d4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

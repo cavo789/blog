@@ -23,5 +23,20 @@
     "36": "--add-host=host.docker.internal:host-gateway permet au conteneur de communiquer avec la machine hôte via ce nom d'hôte spécial.",
     "47": "On exporte les variables UID, GID, MOUNT_SRC et TARGET_NAME comme variables d'environnement pour que docker compose y accède.",
     "50": "docker compose run exécute le service ai-agent défini dans le fichier docker-compose.yml avec les arguments supplémentaires passés à l'agent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:48.170Z",
+    "hash": "f536cd2383a933584ebc97b2e7f561c227493fb3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "31": {
+        "verdict": "wrong",
+        "reason": "The @ prefix suppresses echoing of the command, it does not display it."
+      }
+    }
   }
 }

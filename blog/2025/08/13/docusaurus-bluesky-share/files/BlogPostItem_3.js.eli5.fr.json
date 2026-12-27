@@ -14,5 +14,15 @@
     "24": "On récupère metadata (les informations de l'article) et isBlogPostPage (un booléen indiquant si c'est la page d'un article) du hook useBlogPost pour les utiliser dans le rendu.",
     "27": "clsx() fusionne plusieurs classes CSS ensemble, ce qui permet d'appliquer conditionnellement la marge et les autres styles passés en props.",
     "34": "Le composant Bluesky ne s'affiche que si isBlogPostPage est true, grâce à l'opérateur && qui vérifie la condition avant de rendre; metadata est passé en prop pour que Bluesky accède aux données de l'article."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:30.433Z",
+    "hash": "d0f88756c621567622ae30ab42db41abd07273b7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

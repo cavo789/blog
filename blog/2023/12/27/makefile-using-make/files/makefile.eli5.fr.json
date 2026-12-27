@@ -13,5 +13,20 @@
     "5": "Le tiret au début permet à cette commande de s'exécuter même si la précédente échoue. sensible-browser ouvre l'URL dans le navigateur par défaut, et & lance la commande en arrière-plan.",
     "9": "docker compose exec exécute une commande dans un conteneur en cours d'exécution. /bin/sh ouvre un shell interactif à l'intérieur du conteneur joomla.",
     "31": "docker compose up --detach démarre tous les services définis dans docker-compose.yml en mode détaché (arrière-plan), sans bloquer le terminal."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:51.177Z",
+    "hash": "d73e51b264330f2dd9173ea187870877589cdfe0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "The leading '-' in make ignores errors from this command itself, not from the previous command."
+      }
+    }
   }
 }

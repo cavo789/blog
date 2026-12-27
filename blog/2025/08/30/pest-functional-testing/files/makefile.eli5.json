@@ -16,5 +16,15 @@
     "18": "This starts a new container from the pestphp image, runs it in the background (--detach), mounts the ./tests folder into the container's test directory, and names it demo_pest.",
     "22": "This opens an interactive bash shell inside the running container so you can explore or debug inside it.",
     "26": "This runs the Pest command inside the container, injecting the WEBSITE variable so the tests know which site to test against."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:49.018Z",
+    "hash": "88939802d2cf785b14c4bc0f736a914211cbee7f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

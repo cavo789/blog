@@ -11,5 +11,20 @@
     "3": "This denies read access to .env files, .key files anywhere in the project, and anything in the secrets folder—these typically contain sensitive credentials we don't want exposed.",
     "12": "This hook extracts the command being run from the input, checks if it starts with 'pytest', and if so, allows it to proceed by returning an 'allow' permission decision.",
     "23": "This hook extracts the file path being written to, checks if it's a Python file (ends in .py), and if so, runs ruff (a code linter) on it to catch style and logic errors before the file is saved."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:37.178Z",
+    "hash": "b0197b85f7dd52e71d3065fce8de8c301e2e4739",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "23": {
+        "verdict": "wrong",
+        "reason": "The hook is under PostToolUse, so it runs after the file has been written, not before the file is saved."
+      }
+    }
   }
 }

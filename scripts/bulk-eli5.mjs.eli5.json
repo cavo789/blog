@@ -25,5 +25,15 @@
     "267": "This map tracks which markdown files reference each source file, so we can show users which posts are using each code snippet.",
     "271": "We ensure a Set exists for this source path before trying to add to it; Maps need their values initialized before being used.",
     "299": "We count only source files that actually exist on disk and aren't being skipped (unless `--force` is set) to give an accurate cost estimate to the user."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:57:21.376Z",
+    "hash": "3b86906a105af74402c64e6fbd75181c972ac9e8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

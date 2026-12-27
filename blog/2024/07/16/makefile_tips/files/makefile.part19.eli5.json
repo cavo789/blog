@@ -10,5 +10,15 @@
     "1": "By default, Makefile recipes (the commands under a target) must start with a tab character. This line changes that requirement so recipes can start with '>' instead, making them more readable if you prefer.",
     "3": "This defines a Makefile target named 'changeExt' — it's a label for a set of commands you can run by typing 'make changeExt'.",
     "5": "The '@' symbol tells make to run this command silently without echoing the command itself to the terminal. 'printf' is then used to print the text 'It works' followed by a newline."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:04.921Z",
+    "hash": "6f9f5dcb141daecabb9bddc6f9dca6582d534e6c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

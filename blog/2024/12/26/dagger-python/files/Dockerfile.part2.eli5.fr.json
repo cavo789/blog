@@ -13,5 +13,15 @@
     "15": "ARG VERSION=0.21.12 définit une variable de construction que tu peux surcharger au moment du build avec --build-arg, utilisée pour paramétrer la version de Dagger à télécharger.",
     "22": "wget --quiet --output-document ${ARCHIVE} ${URL} télécharge le fichier Dagger depuis l'URL GitHub en silence et le sauvegarde avec le nom spécifié dans la variable ARCHIVE.",
     "30": "pip install anyio installe la bibliothèque Python anyio, qui permet à Python de gérer des tâches concurrentes et asynchrones sans bloquer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:00.263Z",
+    "hash": "ef963d42c8996e2aab8558492ccc1a1574d8e85f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

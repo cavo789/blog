@@ -16,5 +16,15 @@
     "15": "This tells Traefik to use HTTPS when connecting to Portainer internally, not plain HTTP.",
     "16": "This references a custom transport configuration (defined elsewhere) that handles HTTPS connections with custom certificate validation settings.",
     "19": "The 'proxy' network is marked as 'external' because it's shared by multiple services and defined outside this compose file, not created fresh here."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:04.521Z",
+    "hash": "17fe794a37b15a163d9ba5bc9bfd0d07207d3670",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

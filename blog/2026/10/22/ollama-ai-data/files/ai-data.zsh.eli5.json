@@ -17,5 +17,20 @@
     "117": "fzf is an interactive menu tool; --delimiter tells it how to split each line (on the |||), and --with-nth=2 means show only the description part when displaying options.",
     "122": "This extracts just the command part by removing everything from the first ||| onward (${var%% pattern} removes the longest match from the end).",
     "124": "The -z flag loads the command into the shell's input buffer instead of executing it immediately, so you see it in your prompt and can edit it before pressing Enter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:14.927Z",
+    "hash": "be1cb4236601205385bc59c82868c84279893e3c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "73": {
+        "verdict": "wrong",
+        "reason": "The -e flag sets jq's exit status based on the truthiness of the last output; it does not suppress printing output (output is discarded by the >/dev/null redirection)."
+      }
+    }
   }
 }

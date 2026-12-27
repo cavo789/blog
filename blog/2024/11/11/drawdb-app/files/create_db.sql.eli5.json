@@ -13,5 +13,15 @@
     "33": "NUMERIC (8, 2) means a number with up to 8 total digits where exactly 2 are after the decimal point—perfect for dollar amounts like 50000.00.",
     "46": "manager_id points back to the employees table itself, letting you represent a hierarchy where each employee can have a manager who is also an employee.",
     "50": "This self-referential foreign key with CASCADE rules means if you delete an employee who is someone's manager, that relationship is automatically cleaned up."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:22.546Z",
+    "hash": "055082dd4fb77a7dfb361d9397e7944688f3865e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

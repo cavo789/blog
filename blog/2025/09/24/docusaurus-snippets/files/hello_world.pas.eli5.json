@@ -11,5 +11,15 @@
     "2": "The 'begin' keyword marks the start of the main block of code that will actually run when the program executes.",
     "3": "writeln is a built-in function that prints text to the screen and then moves to a new line; the text in single quotes is what gets printed.",
     "4": "The 'end.' keyword (with a period) marks the end of the program — the period is required syntax in Pascal to signal the program is complete."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:15.384Z",
+    "hash": "181e8014d882a7123f290905e31f80642a48ee49",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

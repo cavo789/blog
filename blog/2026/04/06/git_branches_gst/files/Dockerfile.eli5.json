@@ -17,5 +17,15 @@
     "63": "We're setting the commit date to 100 days ago so the main branch appears old compared to the other branches.",
     "68": "The -b flag creates and switches to a new branch in one command.",
     "88": "The -i flag runs Zsh interactively (with a prompt) and -l runs it as a login shell (sources config files like .zshrc)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:19.776Z",
+    "hash": "4f3c5b326f4e6a73298fe5474c671c84a660f081",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

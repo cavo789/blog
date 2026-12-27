@@ -12,5 +12,15 @@
     "2": "The 'certificates' key holds a list of one or more certificate entries that Traefik should use.",
     "3": "certFile points to the public certificate file — this is the file that gets sent to clients to prove Traefik's identity.",
     "4": "keyFile points to the private key file — this is a secret key that must stay secure and matches the public certificate."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:47.987Z",
+    "hash": "91cca935684671eaf604094917ad5c93d66dd43c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

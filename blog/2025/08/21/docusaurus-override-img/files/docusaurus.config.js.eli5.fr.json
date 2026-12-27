@@ -9,5 +9,15 @@
   "summary": "Ce fichier exporte une configuration Docusaurus qui personnalise le préset 'classic' en injectant un plugin remark personnalisé pour transformer les images dans le blog avant que les plugins par défaut ne s'exécutent.",
   "explanations": {
     "9": "beforeDefaultRemarkPlugins insère des plugins remark qui s'exécutent avant les transformations standard de Docusaurus, permettant au plugin remark-image-transformer de modifier le contenu du blog en premier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:45.006Z",
+    "hash": "a20702db06be7e450e0e6d03abd966cf364e865c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

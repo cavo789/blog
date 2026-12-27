@@ -13,5 +13,15 @@
     "11": "We switch to a new, smaller base image (python:3.12-slim) for production, which doesn't include build tools we don't need at runtime.",
     "15": "This copies the pre-built packages folder from the builder stage into the production image, avoiding the need to rebuild everything.",
     "17": "We tell Python where to find the installed packages by adding that packages folder to its search path."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:01.113Z",
+    "hash": "f2ce772a9e301b4ab37a53af8960e5dd03ba8c7a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

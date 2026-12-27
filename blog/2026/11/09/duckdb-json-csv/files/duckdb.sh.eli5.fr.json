@@ -19,5 +19,15 @@
     "59": "-v monte le répertoire courant ($PWD) à /workspace dans le conteneur, avec ${mount_mode} qui vaut :ro (lecture seule) ou rien (lecture-écriture).",
     "65": "$(id -u):$(id -g) récupère l'UID et GID de l'utilisateur courant pour que les fichiers créés dans le conteneur gardent les bonnes permissions.",
     "69": "On capture le code de retour de docker run dans rc ; zsh réserve la variable $status donc on utilise un nom différent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:26.652Z",
+    "hash": "5fa0e3b8862e26c6387af0b5e55713496f0eb804",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

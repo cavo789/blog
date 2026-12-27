@@ -12,5 +12,15 @@
     "28": "This mounts your current directory (.) on your computer into /workspaces/blog_analyzer inside the container, so any code changes you make locally instantly appear in the container.",
     "29": "The app service won't start until the ollama service is running, since the app likely needs to communicate with the ollama LLM.",
     "32": "The sleep infinity command keeps the container running indefinitely instead of exiting, allowing you to execute commands inside it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:50.398Z",
+    "hash": "2325bf75dc45e7043c1b329714ff9d6479521aa0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

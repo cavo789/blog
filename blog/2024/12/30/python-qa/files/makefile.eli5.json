@@ -13,5 +13,15 @@
     "10": "This autoflake command recursively scans the entire current directory (.) for unused variables and imports, removing them automatically.",
     "22": "The config-file flag points mypy to a configuration file rather than using default settings, allowing you to customize which type-checking rules apply.",
     "25": "Pyright reads its configuration from a JSON file in the .config directory, which specifies how strict the type checking should be and what code to include or exclude."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:46.817Z",
+    "hash": "f726e7cdaddc56f0907f528d1c6a47036fab6bec",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

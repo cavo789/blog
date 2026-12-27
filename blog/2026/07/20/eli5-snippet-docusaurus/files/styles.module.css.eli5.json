@@ -23,5 +23,15 @@
     "89": "pointer-events: none makes the tooltip ignore mouse clicks and hovers, so it doesn't interfere with clicking things behind it",
     "92": ".eli5_tooltip::before creates a small decorative arrow pointer using the ::before pseudo-element",
     "102": "transform: rotate(45deg) rotates a small square 45 degrees to make it look like a diamond pointing upward"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:03.491Z",
+    "hash": "c5e9d98f74a3f33f7c56f2484e423384e18a6710",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

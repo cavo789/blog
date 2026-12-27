@@ -15,5 +15,15 @@
     "20": "chmod -R 777 accorde des permissions de lecture, écriture et exécution à tous les utilisateurs sur le répertoire /home/node.",
     "22": "Cette variable d'environnement indique à Puppeteer de ne pas télécharger sa propre copie de Chromium puisqu'on l'a déjà installé via apk.",
     "23": "Pointe Puppeteer vers le Chromium qu'on a installé via apk au lieu d'utiliser sa version groupée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:49.572Z",
+    "hash": "ba0375ed2296b4a9d8d51d9db205cf0ae21ac6e8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

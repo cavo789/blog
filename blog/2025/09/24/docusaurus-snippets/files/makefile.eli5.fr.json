@@ -9,5 +9,15 @@
   "summary": "Ce Makefile définit une cible de compilation appelée build qui utilise gcc pour compiler le fichier source main.c et générer un exécutable nommé app. C'est une automatisation simple pour construire le projet sans avoir à taper la commande complète à chaque fois.",
   "explanations": {
     "2": "La tabulation au début est obligatoire en Makefile — elle indique à make qu'il s'agit d'une commande shell à exécuter, pas juste du texte. L'option -o app dit au compilateur gcc de créer un fichier de sortie (output) nommé app au lieu du nom par défaut a.out."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:26.620Z",
+    "hash": "fa76aeee6d21c92e941939835e7d6fc4e04a6ba5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

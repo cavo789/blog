@@ -13,5 +13,15 @@
     "12": "justMyCode: true fait en sorte que le débogueur ignore les fichiers des dépendances externes et se concentre uniquement sur ton code.",
     "15": "${workspaceFolder}/src est un alias VS Code qui pointe vers le dossier src à la racine de ton espace de travail.",
     "16": "remoteRoot: \".\" indique que sur la machine distante, les fichiers se trouvent à la racine du répertoire de travail Python."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:00.603Z",
+    "hash": "ae4332789b3877db7046c5b0c6c46fe67294a30b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

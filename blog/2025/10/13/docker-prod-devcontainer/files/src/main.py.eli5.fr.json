@@ -11,5 +11,15 @@
     "3": "FastAPI() crée une nouvelle instance d'application web — c'est l'objet central qui va gérer toutes les routes et les requêtes HTTP.",
     "5": "@app.get(\"/\") est un décorateur qui dit à FastAPI : quand quelqu'un fait une requête GET sur la racine du site, exécute la fonction juste en dessous.",
     "7": "return {...} envoie au client un dictionnaire Python que FastAPI convertit automatiquement en JSON dans la réponse HTTP."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:25.095Z",
+    "hash": "1b0e10d1f6a7a11c686048f563d979aef3b9d68f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

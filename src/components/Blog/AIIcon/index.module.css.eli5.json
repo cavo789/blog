@@ -11,5 +11,15 @@
     "3": "align-items: center vertically centers the icon and text within the badge",
     "5": "gap: 8px adds 8 pixels of space between the icon and any text next to it",
     "6": "This references a CSS variable (--ifm-color-primary-dark) which is a dark color defined elsewhere, likely by the theme"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:44.777Z",
+    "hash": "54c85705feff32b42a9fa3bf523dc27c53f82e93",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

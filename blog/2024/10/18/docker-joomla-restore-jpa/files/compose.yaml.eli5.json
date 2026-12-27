@@ -21,5 +21,20 @@
     "42": "A healthcheck tells Docker how to verify the service is actually working—it periodically runs the mysqladmin ping command to confirm MySQL is responding.",
     "44": "Timeout of 20s means if mysqladmin ping takes longer than 20 seconds to respond, Docker considers the check failed.",
     "45": "Retries: 10 means Docker will try the health check up to 10 times before giving up and marking the service unhealthy."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:12.066Z",
+    "hash": "c5581c9da1d44e35b1ba9a84e5d8ee9f5b189528",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "36": {
+        "verdict": "wrong",
+        "reason": "The explanation calls ${MYSQL_PORT-:3306} a typo, but ${VAR-default} is valid Compose syntax meaning use the default only when the variable is unset (unlike :- which also applies when empty)."
+      }
+    }
   }
 }

@@ -15,5 +15,21 @@
     "10": "docker run lance le conteneur en mode interactif (-it), le supprime après (-rm), monte le socket Docker, monte le répertoire courant dans /app/src, et remplace le point d'entrée par /bin/bash pour obtenir un shell.",
     "14": "Cette cible exécute le conteneur et appelle la commande 'call --help' qui affiche l'aide de l'application Dagger.",
     "18": "Cette cible exécute le conteneur et appelle la commande 'call lint' qui lance l'outil de linting à l'intérieur du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:59.369Z",
+    "hash": "dedf580574a598ec00de9ebdcd1b8d1ceb7e1a8f",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary claims every command mounts the Docker socket and current directory, but the `build` target on line 6 is a `docker build` with no volume mounts."
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "DAEMON_NAME is the Docker image name/tag used with `docker build -t` and `docker run <image>`, not the name of a container to be created."
+      }
+    }
   }
 }

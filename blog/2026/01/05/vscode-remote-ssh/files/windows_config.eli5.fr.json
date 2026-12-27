@@ -11,5 +11,15 @@
     "1": "Host planethoster crée un alias — tu pourras ensuite te connecter en tapant ssh planethoster au lieu du nom complet du serveur.",
     "4": "Port 5022 indique que ce serveur écoute sur un port non standard (le SSH utilise habituellement le port 22).",
     "5": "IdentityFile spécifie le chemin vers ta clé privée Ed25519 — SSH l'utilisera automatiquement pour t'authentifier sur ce serveur au lieu de demander un mot de passe."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:01.102Z",
+    "hash": "cdb2d3ddbbeba27bcf659dc058f515076f824bb3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

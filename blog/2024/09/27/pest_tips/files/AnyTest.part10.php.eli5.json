@@ -8,5 +8,16 @@
   "summary": "This configures PHPUnit to use two traits for all feature tests in the Feature directory. The TestCase trait provides basic test utilities, and RefreshDatabase automatically resets the database before each test so tests don't interfere with each other.",
   "explanations": {
     "1": "The `uses()` function tells PHPUnit to apply these traits to all test files matching the `->in('Feature')` path filter, so you don't have to manually add them to each test class."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:46.460Z",
+    "hash": "dc6238befacc645208b8a3305aa2e64bfecc5a2d",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "Tests\\TestCase::class is the base test class, not a trait; only RefreshDatabase is a trait."
+    },
+    "explanations": {}
   }
 }

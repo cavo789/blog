@@ -14,5 +14,15 @@
     "22": "SSLEngine on turns on encryption for this virtual host so it handles HTTPS traffic.",
     "23": "This points to the SSL certificate file that proves the server's identity to clients.",
     "24": "This is the private key that pairs with the certificate—it must be kept secret and is used to decrypt traffic."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:46.131Z",
+    "hash": "0f2cf7f84e06a355e1a093fb6a8a8c2df9673bcc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

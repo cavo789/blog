@@ -11,5 +11,16 @@
     "1": "La ligne définit une cible Makefile nommée php-cs-fixer qui dépend de la cible update-them — elle ne s'exécutera que si update-them réussit d'abord.",
     "3": "vendor/bin/php-cs-fixer exécute l'outil de correction de style de code installé dans le répertoire vendor du projet.",
     "10": "exit 2 termine le script avec un code d'erreur 2, donc le && echo suivant ne s'exécutera jamais — c'est probablement un exemple de commande qui échoue intentionnellement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:46.637Z",
+    "hash": "50cc47f8d8f3546ce171bf7048974b65c252dcd3",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "php-cs-fixer depends directly on both vendor and update-them, not on update-them which would implicitly depend on vendor, and the vendor/update-them recipes only echo messages (plus an exit 2) rather than running Composer."
+    },
+    "explanations": {}
   }
 }

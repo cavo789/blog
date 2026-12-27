@@ -16,5 +16,15 @@
     "33": "We're writing a multi-line Docker Compose configuration as a string into a file; the ${DB_PASSWORD} and ${DB_NAME} syntax means these will be replaced with actual values from the environment when the compose file is used.",
     "39": "This customizes the bash prompt to show a whale emoji and the username/directory, making it visually obvious you're inside a container.",
     "41": "The -i flag makes bash run in interactive mode so you get a prompt you can type into when the container starts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:52.109Z",
+    "hash": "2aec315c3c19e68787a4a27ae1055ab6e5ce5b31",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

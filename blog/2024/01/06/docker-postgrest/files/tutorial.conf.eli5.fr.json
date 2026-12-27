@@ -10,5 +10,15 @@
   "explanations": {
     "1": "db-uri spécifie la chaîne de connexion complète : authenticator est l'utilisateur PostgreSQL, mysecretpassword son mot de passe, localhost:5433 l'adresse du serveur, et postgres la base de données cible.",
     "3": "db-anon-role définit le rôle PostgreSQL utilisé par défaut pour les requêtes sans authentification, limitant les permissions aux opérations autorisées pour ce rôle."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:19.203Z",
+    "hash": "5660fe118d9a8be23afc171954a53120d2a04322",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

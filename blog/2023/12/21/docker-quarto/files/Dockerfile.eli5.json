@@ -21,5 +21,20 @@
     "47": "WORKDIR sets the current directory for subsequent commands; / means the root of the filesystem, though typically commands will run in user directories.",
     "51": "quarto install tool tinytex downloads and installs TinyTeX (a lightweight LaTeX distribution) needed for PDF conversion.",
     "56": "tlmgr install adds specific LaTeX packages that Quarto needs to properly convert documents to PDF with correct formatting."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:38.305Z",
+    "hash": "4aa66eb0ded7b15a3037c5c719b60ec8aee63b6d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "37": {
+        "verdict": "wrong",
+        "reason": "The Dockerfile has a single FROM and is not a multi-stage build; the redeclaration is needed because ARGs defined before FROM are not available after FROM in the same stage."
+      }
+    }
   }
 }

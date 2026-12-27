@@ -24,5 +24,15 @@
     "47": "ENTRYPOINT configures tini as the process manager—it's a tiny init system that properly handles signals and zombie processes.",
     "49": "This tells the Python application where to find its source code modules.",
     "51": "CMD defines the default command to run; when the container starts, it launches Gunicorn with 4 Uvicorn workers listening on all interfaces at port 8000."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:11.922Z",
+    "hash": "a0d916ef891078449ba62d3991f119d2c42acf2b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

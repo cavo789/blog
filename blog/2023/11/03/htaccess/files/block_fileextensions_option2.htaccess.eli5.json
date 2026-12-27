@@ -11,5 +11,15 @@
     "2": "This checks if the requested file is NOT a JavaScript file, including JavaScript files with query parameters after them (the \\? part). Query parameters are those extra bits in URLs like ?v=1.0.",
     "3": "This checks if the requested file is NOT a web font file (eot, svg, ttf, woff formats), again allowing for optional query parameters that might be attached.",
     "5": "The RewriteRule line says if nothing above blocked the request, forbid it with a 403 error (the [F] flag). The period means 'match anything', and the dash means 'don't rewrite it', so combined with [F] it just blocks the request entirely."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:23.362Z",
+    "hash": "f4caca90e80ad99a1eebf2f68b3c00de5d47aa40",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

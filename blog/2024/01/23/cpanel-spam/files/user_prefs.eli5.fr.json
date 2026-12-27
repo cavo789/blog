@@ -11,5 +11,15 @@
     "1": "blacklist_from bloque tous les e-mails provenant de domaines se terminant par .hr (extension Croatie), empêchant toute communication depuis ces adresses.",
     "6": "Cette ligne bloque spécifiquement tous les e-mails du domaine @hair.com, complétant les blocages par domaine de premier niveau.",
     "8": "whitelist_from crée une exception en autorisant explicitement les e-mails de @avonture.be même s'ils seraient normalement filtrés par d'autres règles de blocage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:48.329Z",
+    "hash": "8412caa036cf32c181e24ee83ce7b83d295d9ca9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

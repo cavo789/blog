@@ -10,5 +10,15 @@
     "1": "The $listen property is a protected variable that will be used by the framework's event system to know which listeners to call for which events.",
     "2": "SampleEvent::class gets the full class name as a string (like 'App\\Events\\SampleEvent'), which serves as the key that identifies what event we're listening for.",
     "3": "SampleListener::class is stored in an array because one event can have multiple listeners — if several listeners needed to respond to SampleEvent, they'd all be listed here."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:59.870Z",
+    "hash": "97120ac4ac103ee346d207ab51467d33d8f493e9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

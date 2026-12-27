@@ -21,5 +21,15 @@
     "142": "Read only the title, the description metadata at the top, and the first 40 lines after the truncate marker—this simulates how a real reader decides whether the article is worth their time.",
     "161": "RESTRUCTURE is triggered by any one of several failure conditions (shown as separate checks with 'or')—if any of them is true, the article needs a TODO filed; TTV being too high alone is enough to require restructuring.",
     "167": "When filing a RESTRUCTURE TODO for a reorder fix, always note which existing section you're moving and where it comes from, so the author knows nothing is being thrown away."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:37.187Z",
+    "hash": "3e62798599eef24e56c7cfa072ea9e3131d1f1ad",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -28,5 +28,15 @@
     "57": "This adds back only the DAC_READ_SEARCH capability, which lets the container read files it normally couldn't due to permissions (like chmod 600 secrets).",
     "58": "This prevents the container from gaining new privileges, so even if something inside tries to escalate, it can't.",
     "59": "This passes any arguments given to the 'act' function straight to the act tool inside the container, so 'act -l' or 'act -j lint' works as expected."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:09.149Z",
+    "hash": "2849f303a95d089c7c4a6467fa2b286d2dc61aaf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

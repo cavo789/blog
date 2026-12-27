@@ -13,5 +13,15 @@
     "10": "yarn install downloads and installs all the project dependencies defined in package.json into node_modules.",
     "12": "COPY . . copies all files from your local project directory into the /app directory inside the container.",
     "14": "CMD sets the default command to run when the container starts. The --host 0.0.0.0 makes the server accessible from outside the container, not just localhost."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:43.622Z",
+    "hash": "64e36c08ad5448d0cc52d8ad09902324751b39ea",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

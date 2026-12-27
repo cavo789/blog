@@ -16,5 +16,15 @@
     "42": "groupadd crée un groupe système avec l'ID GID, et -o permet les IDs dupliquées si nécessaire.",
     "43": "useradd crée un utilisateur non-root avec les paramètres spécifiés: -l ignore NIS, -m crée le répertoire home, -u définit l'UID, -g assigne le groupe, -s définit le shell.",
     "51": "quarto install tool tinytex télécharge et configure TinyTeX, un écosystème LaTeX léger nécessaire pour générer des PDFs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:32.562Z",
+    "hash": "a9f98b38dd4c76065817d6a8cd4f97713a91bfbf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

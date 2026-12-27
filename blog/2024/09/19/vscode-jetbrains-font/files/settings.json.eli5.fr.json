@@ -11,5 +11,21 @@
     "2": "JetBrains Mono est le nom de la police que l'éditeur va utiliser pour afficher le texte du code.",
     "3": "14 est la taille de la police mesurée en points, qui détermine la hauteur visible des caractères.",
     "4": "Les ligatures sont des caractères spéciaux qui combinent deux ou plus symboles (comme => ou ==) en une seule forme visuelle optimisée pour la lecture."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:33.567Z",
+    "hash": "53fcadc3a437f925726c553cebe3bd69853d085e",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary states the font size is in points, but VS Code's editor.fontSize is measured in pixels."
+    },
+    "explanations": {
+      "3": {
+        "verdict": "wrong",
+        "reason": "The explanation states 14 is measured in points, but VS Code's editor.fontSize is measured in pixels."
+      }
+    }
   }
 }

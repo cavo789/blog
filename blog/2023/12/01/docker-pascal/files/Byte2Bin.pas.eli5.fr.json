@@ -11,5 +11,15 @@
     "10": "La boucle parcourt les positions 7 à 0, ce qui correspond aux 8 bits d'un byte, en commençant par le bit le plus significatif (le poids fort).",
     "11": "Cette ligne effectue un décalage binaire (1 shl I crée une puissance de 2) puis utilise and pour vérifier si le bit à cette position est activé, le résultat étant stocké dans Temp.",
     "12": "Si Temp vaut 0, c'est que le bit n'était pas activé donc on ajoute '0', sinon on ajoute '1' à la chaîne."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:57.050Z",
+    "hash": "2f3450b9d12d8ad956f6682a914394b718661e1f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

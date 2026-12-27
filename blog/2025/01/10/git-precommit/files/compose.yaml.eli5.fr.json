@@ -10,5 +10,15 @@
   "explanations": {
     "3": "build: . indique à Docker Compose de construire l'image en utilisant le Dockerfile trouvé dans le répertoire courant (le point représente le répertoire actuel).",
     "5": "Le chemin local . (répertoire courant) est monté sur le chemin /app/src à l'intérieur du conteneur, ce qui signifie que les modifications apportées aux fichiers locaux sont immédiatement visibles dans le conteneur sans redémarrage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:57.987Z",
+    "hash": "15f03e251bb7d23e802674bc16e30f396b64bc8d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

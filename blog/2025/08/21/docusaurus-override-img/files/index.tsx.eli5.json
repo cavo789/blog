@@ -12,5 +12,15 @@
     "30": "We only pass `src` to `useBaseUrl()` if it's an absolute path; otherwise we pass `undefined` because relative paths or required assets don't need URL resolution.",
     "31": "We cast the final image source to a string because TypeScript can't automatically narrow down the type after all our conditional logic—we know it's safe, so we tell TypeScript to trust us.",
     "35": "If no `alt` text is provided, we fall back to using the `title` attribute for accessibility, so the image still has a meaningful description for screen readers."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:04.614Z",
+    "hash": "6a07b18af32145703ffb2a585b491a67e8b28ec8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

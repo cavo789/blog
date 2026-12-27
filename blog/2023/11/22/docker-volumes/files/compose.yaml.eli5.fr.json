@@ -11,5 +11,15 @@
     "5": "Nom du service. Les autres commandes Docker Compose s'en servent pour le désigner, comme docker compose logs counter.",
     "6": "build: . indique à Docker de construire l'image en utilisant le Dockerfile présent dans le répertoire courant (le point représente le répertoire actuel).",
     "7": "Donne au conteneur le nom fixe counter, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:41.614Z",
+    "hash": "8d5749467e3bcb8608f20d0a9e62c493ea54b1ba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

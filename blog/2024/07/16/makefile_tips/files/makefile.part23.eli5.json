@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The shell command `docker ps -a -q -f name=sonarqube` lists container IDs matching the name 'sonarqube'; if the result is empty, the `ifeq` condition is true and we proceed to create the container.",
     "6": "The `-@` prefix means 'ignore errors (the dash) and don't print the command itself (the at sign)', so failed start attempts won't break the build; the `> /dev/null 2>&1` redirects all output and errors to nowhere, keeping things quiet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:27.609Z",
+    "hash": "3c5cd38c9dec57b11959f23b3f7a4541c2819976",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

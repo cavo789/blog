@@ -17,5 +17,15 @@
     "18": "./site_joomla est un dossier de votre machine qui synchronise automatiquement avec /var/www/html dans le conteneur (où Joomla stocke ses fichiers).",
     "27": "Cette commande teste que MySQL répond aux pings ; si ça échoue, Docker relance la vérification selon retries et timeout.",
     "32": "./db synchronise le dossier de données MySQL entre votre machine et le conteneur, préservant la base de données même si le conteneur s'arrête."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:42.799Z",
+    "hash": "f608a9e313d7a6d09343bb846b2a42e1319eeb92",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

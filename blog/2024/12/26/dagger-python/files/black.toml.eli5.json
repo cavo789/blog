@@ -10,5 +10,15 @@
     "1": "This starts a configuration section for the Black tool within a TOML configuration file (TOML is a simple config format similar to INI files).",
     "4": "Black will break lines longer than 120 characters, rather than using its default of 88 characters.",
     "8": "This tells Black to format code compatible with Python 3.13 specifically; multiple versions can be listed in the array if you need to support multiple Python versions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:08.128Z",
+    "hash": "61819b5bbbe5775e7b132bec145f659f883d229c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

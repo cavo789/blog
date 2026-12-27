@@ -11,5 +11,15 @@
     "3": "local var=\"${1}\" stocke le premier argument passé à la fonction (le nom de la variable à chercher) dans une variable locale nommée var.",
     "5": "[[ -z \"${var}\" ]] teste si var est vide ; -z signifie « longueur zéro ».",
     "11": "--type-add 'config:*.{env,cfg,ini,conf}' crée un nouveau type de fichier appelé config qui correspond aux fichiers se terminant par .env, .cfg, .ini ou .conf."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:03.364Z",
+    "hash": "77bc44fdce5158993705f4ab449ebc284238602d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

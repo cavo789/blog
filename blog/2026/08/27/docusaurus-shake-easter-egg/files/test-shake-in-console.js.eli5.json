@@ -12,5 +12,15 @@
     "7": "DeviceMotionEvent is the standard browser event type that real accelerometers trigger; we're creating a fake one with made-up data to test our code.",
     "10": "interval: 16 mimics the typical update frequency of real device sensors (roughly 60 times per second), making the simulation feel realistic.",
     "16": "setTimeout delays the second shake event by 150 milliseconds, simulating a realistic two-part shake motion instead of just one jolt."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:23.895Z",
+    "hash": "e88b5f49c30ad78de8f6a5785605f9e05106fea8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

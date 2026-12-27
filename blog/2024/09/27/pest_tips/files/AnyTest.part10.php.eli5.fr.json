@@ -9,5 +9,16 @@
   "summary": "Ce fichier configure Pest pour que tous les tests Feature utilisent deux traits : TestCase (la classe de base pour les tests Laravel) et RefreshDatabase (qui réinitialise la base de données après chaque test). C'est une façon centralisée de définir le comportement commun à tous les tests du dossier Feature.",
   "explanations": {
     "1": "La fonction uses() applique les traits listés à tous les tests du dossier spécifié par in('Feature'). Chaque test héritera automatiquement de TestCase et aura la capacité de rafraîchir la base de données grâce à RefreshDatabase."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:42.432Z",
+    "hash": "d1915405d28bd2f79a3da45d724214c797eb1b62",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "TestCase is a base class, not a trait; only RefreshDatabase is a trait."
+    },
+    "explanations": {}
   }
 }

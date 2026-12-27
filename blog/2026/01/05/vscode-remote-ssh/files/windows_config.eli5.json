@@ -12,5 +12,15 @@
     "3": "User specifies which username to log in with on that remote server.",
     "4": "Port tells SSH to connect on port 5022 instead of the default port 22.",
     "5": "IdentityFile points to the private cryptographic key file that proves your identity to the server; the tilde (~) is a shortcut for your home directory."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:02.758Z",
+    "hash": "cc737570c1dd7c9df2337899ff43323574514440",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

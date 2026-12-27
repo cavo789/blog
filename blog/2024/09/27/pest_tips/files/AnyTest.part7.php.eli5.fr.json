@@ -17,5 +17,15 @@
     "7": "classes->toBeFinal() accède spécifiquement aux classes et exige qu'elles soient marquées final, empêchant toute héritage.",
     "8": "classes->toExtendNothing() vérifie que les classes n'héritent d'aucune autre classe parente.",
     "9": "classes->toImplementNothing() s'assure que les classes n'implémentent aucune interface."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:25.898Z",
+    "hash": "80b22e72a5e7852fcb151d3d3dc2e3d22d2061c5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

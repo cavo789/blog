@@ -11,5 +11,20 @@
     "2": "slug est l'identifiant utilisé dans l'URL de l'article — ici, l'article serait accessible via une adresse comme /mon-super-article.",
     "4": "authors est un tableau contenant une liste ; ici il ne contient qu'un seul auteur identifié par le nom christophe.",
     "5": "ai_assisted est un booléen (vrai/faux) qui indique que cet article a été créé ou modifié avec l'aide d'une intelligence artificielle."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:27.267Z",
+    "hash": "2fb82973130945175283490bb732421f795623b5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "2": {
+        "verdict": "wrong",
+        "reason": "The slug is 'my-awesome-post', so the URL would be /my-awesome-post, not /mon-super-article."
+      }
+    }
   }
 }

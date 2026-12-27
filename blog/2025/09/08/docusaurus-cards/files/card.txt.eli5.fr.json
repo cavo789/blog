@@ -11,5 +11,15 @@
     "10": "cardImageUrl passe le chemin de l'image /img/docux.png au composant CardImage pour qu'il affiche cette image dans la carte.",
     "12": "style avec backgroundColor et color applique directement des styles CSS en ligne au composant CardFooter pour personnaliser son apparence.",
     "15": "button-group button-group--block crée un conteneur qui aligne les trois boutons côte à côte et les fait prendre toute la largeur disponible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:08.021Z",
+    "hash": "832c20ac99124db87b6748475cd949a59cdcd33c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

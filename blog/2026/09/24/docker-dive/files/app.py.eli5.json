@@ -13,5 +13,15 @@
     "11": "jsonify() wraps a Python dictionary in Flask's JSON response formatter, so it gets sent to the client with the correct content-type header.",
     "13": "This condition checks if the script is being run directly (not imported as a module), so the app only starts if you explicitly execute this file.",
     "14": "host='0.0.0.0' makes the server listen on all available network interfaces instead of just localhost; port=5000 is the network port where requests arrive."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:24.589Z",
+    "hash": "2ad8567e39044a16d05f6348847e689ad902c697",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

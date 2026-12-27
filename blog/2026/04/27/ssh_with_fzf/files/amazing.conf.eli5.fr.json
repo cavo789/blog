@@ -14,5 +14,15 @@
     "26": "De même, Host MyAmazingApp_TEST définit un nouvel hôte SSH distinct pour l'environnement de test.",
     "27": "Hostname 6.7.8.9 indique l'adresse IP différente du serveur de test.",
     "30": "Host YourAmazingApp est une troisième configuration SSH pour un hôte différent nommé YourAmazingApp."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:44.697Z",
+    "hash": "4985691dfcda1237e3ac337e344b13080b381078",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

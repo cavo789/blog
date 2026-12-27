@@ -7,5 +7,15 @@
   "lang": "yaml",
   "textLang": "fr",
   "summary": "Ce fichier YAML définit les métadonnées de base d'un projet ou d'une application, en spécifiant son nom comme 'Example' et sa version comme '1.0.0'. C'est une structure minimale couramment utilisée pour identifier et versionner un composant logiciel.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:50.225Z",
+    "hash": "9bd73645f342a74004c810f452a2e22418da3ff0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

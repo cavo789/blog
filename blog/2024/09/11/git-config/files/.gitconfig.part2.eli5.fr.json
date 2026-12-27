@@ -9,5 +9,15 @@
   "summary": "Cette configuration Git active l'option autoSetupRemote pour les opérations push, ce qui établit automatiquement une branche de suivi sur le serveur distant quand vous poussez une branche locale pour la première fois, sans devoir spécifier explicitement la destination.",
   "explanations": {
     "2": "autoSetupRemote = true signifie que Git va automatiquement configurer la relation de suivi entre ta branche locale et la branche distante correspondante lors d'un push initial."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:55.254Z",
+    "hash": "9d102af9eaaa21d1151bcac1d9d2ab2da5a6452f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

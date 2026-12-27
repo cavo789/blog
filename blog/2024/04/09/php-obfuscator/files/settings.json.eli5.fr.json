@@ -11,5 +11,15 @@
     "2": "La clé replace indique que ceci est une configuration de remplacement — chaque paire clé-valeur en dessous spécifie quoi remplacer et par quoi.",
     "3": "getRandomWord est le nom original d'une fonction; ppmx est son nouveau nom court après obfuscation.",
     "10": "wordList est probablement une liste ou tableau contenant les mots du jeu; il sera renommé ppmu partout dans le code."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:02.904Z",
+    "hash": "c1256caa06ea7ff3805e66a6855748b5f1f69263",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

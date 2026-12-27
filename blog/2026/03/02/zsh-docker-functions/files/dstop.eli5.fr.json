@@ -19,5 +19,20 @@
     "53": "Vérifie si l'utilisateur a appuyé sur Ctrl-K plutôt que sur Entrée, ce qui change le comportement du script.",
     "59": "Affiche la commande qui va être exécutée à l'écran avec couleur avant de l'exécuter réellement, pour que l'utilisateur confirme ce qu'il va faire.",
     "60": "Exécute la commande docker stop ou docker kill sur tous les conteneurs sélectionnés en une seule fois."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:14.567Z",
+    "hash": "5f85e25d7cfe151e53400156d87d0ade009d92c6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "59": {
+        "verdict": "wrong",
+        "reason": "The line only prints the command; it does not wait for or obtain user confirmation before execution."
+      }
+    }
   }
 }

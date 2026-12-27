@@ -19,5 +19,16 @@
     "28": "Cette section top-level db-data déclare le volume nommé qui sera utilisé et géré par Docker.",
     "30": "Cette section top-level déclare les secrets qui seront injectés dans les conteneurs de manière sécurisée.",
     "32": "Le secret db-password est lu depuis le fichier db/password.txt sur la machine hôte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:22.485Z",
+    "hash": "56c1c24c4e8e490fdbf6f66cca7038edd740ede3",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary falsely claims both services share a persistent volume and secrets, but only the db service mounts db-data and uses db-password."
+    },
+    "explanations": {}
   }
 }

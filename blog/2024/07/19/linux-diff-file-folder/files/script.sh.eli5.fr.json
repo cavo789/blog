@@ -12,5 +12,15 @@
     "7": "[[ ! -d \"${FOLDER_SOURCE}\" ]] vérifie que le dossier source existe; le ! signifie « non », donc cette condition est vraie si le dossier n'existe pas, auquel cas on affiche une erreur en rouge et on quitte.",
     "12": "printf avec les codes \\033[1;34m active l'affichage en bleu gras, et \\033[0m réinitialise la mise en forme; cela affiche le message de comparaison en couleur.",
     "15": "pushd change le répertoire courant vers FOLDER_SOURCE, puis diff compare le fichier local avec le fichier distant en supprimant les lignes identiques; popd revient au répertoire initial, et > /dev/null supprime l'affichage des messages de changement de répertoire."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:22.944Z",
+    "hash": "1f98efd73a3f6068ab7dc95889b4739e897b5877",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

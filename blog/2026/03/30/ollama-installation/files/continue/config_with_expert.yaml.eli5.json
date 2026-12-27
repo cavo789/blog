@@ -10,5 +10,15 @@
     "3": "The schema version tells the system what format this configuration file follows—think of it like a version number for the structure itself so the program knows how to read it.",
     "8": "The apiBase is the web address where the Ollama server is running on this machine; if not specified (like for line 14), it likely defaults to this same address.",
     "9": "The roles list under each model tells the system which tasks or features that model should be used for—like whether it's good enough for quick chat responses versus detailed expert analysis."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:10.104Z",
+    "hash": "f7d5cd4a394ab733a3936ef3ef541e15e731c9dd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

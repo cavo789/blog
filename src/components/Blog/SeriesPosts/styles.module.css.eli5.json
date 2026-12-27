@@ -14,5 +14,15 @@
     "46": "counter-increment adds 1 to the post-counter each time a list item appears, so each item gets the next number in sequence.",
     "58": "The content property with counter() displays the current value of post-counter as text in the ::before pseudo-element (the generated content before each list item).",
     "64": "font-variant-numeric: tabular-nums makes all digits the same width, so the numbers don't jiggle around as the counter goes from single to double digits."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:26.893Z",
+    "hash": "14edb214721641587eebf2ce42c896d0b83f8284",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

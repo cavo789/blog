@@ -18,5 +18,15 @@
     "24": "On copie les dépendances compilées du stage builder directement dans /usr/local du runtime, sans avoir besoin du code source de compilation.",
     "32": "HOME=/tmp configure le répertoire home de l'utilisateur, PYTHONPATH ajoute /app/src au chemin de recherche des modules Python, et PYTHONDONTWRITEBYTECODE=1 empêche Python de générer des fichiers .pyc.",
     "36": "ENTRYPOINT définit que le conteneur lancera toujours python src/main.py par défaut, ce qui est le point d'entrée principal de l'application."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:19.231Z",
+    "hash": "99654ed9602a0b548a0af6f5d4f39102ca447543",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

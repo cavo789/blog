@@ -20,5 +20,15 @@
     "140": "The -q flag makes read silent (no echo), and the '?' after the string makes it a yes/no prompt that returns 0 for yes and 1 for no.",
     "171": "This uses eval to execute the img_cmd string (which was built earlier), allowing the command to expand properly with variables and special characters.",
     "208": "This checks if the buildx command exists by running its version subcommand; if it succeeds, the script uses the newer buildx-based pruning instead of the standard builder prune."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:54.107Z",
+    "hash": "aed8ed06b2712c6fbafc2c39f1e89169c60e0b7e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

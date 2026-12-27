@@ -16,5 +16,15 @@
     "24": "mkdir -p crée les dossiers demo/src et demo/docs en une seule commande, même si les dossiers parents n'existent pas encore.",
     "28": "dd if=/dev/zero of=/root/demo/docs/report.pdf bs=1024 count=200 status=none crée un fichier de 200 KB rempli de zéros pour simuler un PDF dans la démo.",
     "33": "Ce echo ajoute une ligne au bashrc qui affiche un prompt avec emoji de baleine et couleurs ANSI, rendant évident qu'on est dans un conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:30.410Z",
+    "hash": "c7bd7505ae826e6e0984c076c342303097f32bb7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "33": "NNNN means a 4-digit number with leading zeros (like 0042), and the script pads shorter numbers with zeros automatically.",
     "37": "The filename itself never changes — it's the permanent identity of the task. Information like priority or status goes inside the file as metadata, not in the filename.",
     "43": "These bullet points are metadata fields that other tools parse; they're set to safe defaults here and the user can edit them later as the task evolves."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:16.021Z",
+    "hash": "c8961bba9356bee338669d2c594986c45a088254",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -25,5 +25,15 @@
     "82": "The 'sed' command strips out all ANSI color codes from the selected line, then 'cut -d: -f1' extracts just the first field (the filename).",
     "83": "Same as above but 'cut -d: -f2' extracts the second field instead, which is the line number.",
     "89": "VSCode's '--goto' flag takes a path in 'file:line' format and jumps directly to that line when opening."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:10.135Z",
+    "hash": "5d419c16020bf8be5ba7d00a692c535c8e83bce1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

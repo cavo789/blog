@@ -6,5 +6,15 @@
   "sourceHash": "c2723c3b5a64031d77fa22591918cf1225458752",
   "lang": "json",
   "summary": "This is a simple JSON object that defines metadata for a package or project, specifying its name as 'example' and version as '1.0.0'. It's typically what you'd see in a package.json or similar configuration file.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:58.369Z",
+    "hash": "27e5b226f3bc0bf53e59a97cfd133527dc18572a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

@@ -10,5 +10,15 @@
     "2": "This 'plugins' array is part of a larger configuration object (like for Rollup or Vite) that lists all the plugins to run during the build process.",
     "4": "Each item in the plugins array is itself an array: the first element is the plugin file path, and the second element is the options object to pass to that plugin.",
     "6": "The 'bannerPath' property tells the ascii-injector plugin where to find the text file it should read and use."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:44.956Z",
+    "hash": "5e338beaf30667b3cc1e246b4a116a0b6b878e56",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

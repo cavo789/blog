@@ -16,5 +16,15 @@
     "15": "tar -xzf décompresse l'archive téléchargée; le drapeau -C /tmp change le répertoire de destination pour éviter de polluer la racine.",
     "16": "install place le binaire lazydocker dans /usr/local/bin avec les permissions d'exécution (0755) pour qu'il soit accessible dans le PATH du système.",
     "19": "ENTRYPOINT configure lazydocker comme programme principal qui s'exécute automatiquement au démarrage du conteneur, sans possibilité de remplacement facile par l'utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:46.916Z",
+    "hash": "fd421a24b790ddf94ed2eec67d0ee017c8f1d500",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

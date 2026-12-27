@@ -12,5 +12,15 @@
     "6": "tty: true alloue un pseudo-terminal au conteneur, ce qui te permet d'interagir avec lui comme tu le ferais avec une session shell interactive.",
     "8": "volumes: commence la section où tu définis les dossiers ou fichiers à partager entre la machine hôte et le conteneur.",
     "10": "Cette ligne monte le socket Docker de l'hôte dans le conteneur, ce qui permet aux processus à l'intérieur du conteneur de communiquer avec le démon Docker et ainsi d'exécuter des commandes docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:33.983Z",
+    "hash": "4c7d89b1bd9c1adb9c58ca5c1d62a295089e57e4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

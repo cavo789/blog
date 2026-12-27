@@ -15,5 +15,15 @@
     "12": "type catégorise cet outil comme étant destiné au langage PHP.",
     "23": "{{< partial indique que le contenu sera remplacé par un fichier partiel importé depuis le répertoire _partials.",
     "31": "Cette ligne importe un fichier partiel qui contient les instructions de configuration génériques, adaptées au type de configuration par fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:30.532Z",
+    "hash": "efd092b98b08663f9a8f787caa011148e8b059e2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

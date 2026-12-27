@@ -18,5 +18,15 @@
     "79": "On convertit la valeur de `draft` en booléen strictement, au cas où elle serait présente mais non-booléenne dans le frontmatter.",
     "82": "On récupère le tableau des tags du frontmatter, en utilisant un tableau vide par défaut si le champ n'existe pas ou est vide.",
     "89": "On filtre le tableau pour supprimer les entrées falsy (null, undefined, false) — c'est une sécurité au cas où un post serait invalide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:26.995Z",
+    "hash": "fcae9a1de10d4e470bd98a42a69e7cd9ecd508a1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

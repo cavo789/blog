@@ -18,5 +18,15 @@
     "49": "unzip with the -j flag extracts files directly into the destination folder without creating a subfolder, so the Chrome executable lands directly in /usr/local/bin/chrome.",
     "54": "Similar to line 45, this queries the same JSON file but this time extracts the chromedriver download URL instead of the browser.",
     "65": "COPY --from copies the composer executable from the official composer image into this image, a technique called multi-stage building that lets us get pre-built binaries without bloating our image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:36.695Z",
+    "hash": "7a594b3ab7ab4350bfa14046d0dfce3cdf1cffef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

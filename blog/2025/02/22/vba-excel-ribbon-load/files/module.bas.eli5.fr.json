@@ -20,5 +20,15 @@
     "56": "Cette routine callback est appelée par le ruban Excel quand l'utilisateur sélectionne un élément ; id contient la valeur de cet élément.",
     "71": "ByRef returnedVal signifie que ce paramètre est passé par référence, donc la procédure modifie la valeur reçue plutôt que d'en créer une copie.",
     "82": "Cells(index + 1, 1) ajoute 1 à l'index car le ruban compte à partir de 0, mais les lignes Excel commencent à 1."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:09.798Z",
+    "hash": "3ab97f9a6e13de8c4bb19f3b996cf7b04021883c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -18,5 +18,15 @@
     "30": "pip install adds the anyio library to Python, which allows Python code to run multiple tasks at the same time instead of waiting for each one to finish.",
     "33": "WORKDIR sets /app/src as the default directory where commands will run inside the container.",
     "35": "ENTRYPOINT makes /usr/local/bin/dagger the main program that runs when you start this container, so you interact with Dagger automatically."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:02.867Z",
+    "hash": "6b245e7ec1195bfa8ba8aebac2ecaaf93dc3b754",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

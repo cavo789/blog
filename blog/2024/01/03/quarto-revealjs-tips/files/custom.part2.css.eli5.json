@@ -8,5 +8,15 @@
   "summary": "This CSS rule hides any paragraph elements with the 'caption' class inside elements with the 'reveal' class. It's a way to keep caption text invisible by default, likely until some JavaScript or user interaction makes it visible later.",
   "explanations": {
     "2": "display: none completely removes the element from the page layout, making it invisible and taking up no space, as opposed to just hiding it visually with opacity or visibility."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:18.193Z",
+    "hash": "fb267f6b98a2bf168c590f1c84884ea3008e984a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

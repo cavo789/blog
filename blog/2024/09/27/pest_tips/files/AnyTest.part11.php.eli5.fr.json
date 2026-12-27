@@ -9,5 +9,15 @@
   "summary": "Ce fichier configure Pest pour exécuter les tests unitaires en utilisant la classe TestCase du projet. Il indique au framework de test quels fichiers charger et dans quel contexte les exécuter.",
   "explanations": {
     "1": "uses() enregistre une classe de base (TestCase) qui sera hérité par tous les tests situés dans le répertoire 'Unit', ce qui permet de partager une configuration commune entre ces tests."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:48.337Z",
+    "hash": "329b21e59b0dd7716c966429b2261cdbf40234c0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

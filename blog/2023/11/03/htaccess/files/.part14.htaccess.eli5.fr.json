@@ -10,5 +10,15 @@
   "explanations": {
     "2": "Deny from all refuse l'accès à toutes les requêtes dans Apache 2.2 — c'est l'ancienne directive pour bloquer complètement.",
     "5": "Require all denied est le remplaçant moderne de Deny from all, utilisant le système d'autorisation d'Apache 2.4+."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:34.420Z",
+    "hash": "e7d8e1f7778084cdd19e30db42a9c532d299e01c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

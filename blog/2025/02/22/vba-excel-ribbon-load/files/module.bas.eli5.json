@@ -19,5 +19,15 @@
     "62": "This displays a quick message at the bottom of Excel's window to confirm what was just selected.",
     "72": "The ribbon calls this to ask 'how many items should I put in this dropdown?'",
     "82": "The ribbon calls this repeatedly (once per item) to get the internal ID for each dropdown entry; 'index + 1' shifts from 0-based indexing to 1-based because Excel ranges start at row 1."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:13.702Z",
+    "hash": "7186017cde0b27edbe3c99a253c3cc29534009e7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

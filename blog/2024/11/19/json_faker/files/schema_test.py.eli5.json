@@ -11,5 +11,20 @@
     "14": "requests.get() sends an HTTP GET request to that URL and stores the server's response, including both the data and metadata like whether it succeeded.",
     "17": "status_code 200 means the request succeeded; any other number indicates an error, so we check for exactly 200 before trying to use the data.",
     "19": "response.json() converts the text response from the server into a Python dictionary so we can work with it as structured data."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:33.493Z",
+    "hash": "b1518cd27bfdbe41b3554e825fd5cdccc2071f43",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "19": {
+        "verdict": "wrong",
+        "reason": "response.json() parses the Mockaroo generate response, which is a JSON array of records, into a Python list, not a dictionary."
+      }
+    }
   }
 }

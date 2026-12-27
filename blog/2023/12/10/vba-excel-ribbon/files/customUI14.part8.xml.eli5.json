@@ -10,5 +10,15 @@
     "2": "The id attribute gives this button a unique name so other parts of the code can reference it if needed.",
     "4": "imageMso means 'image from Microsoft Office' — it's telling the system to use a built-in happy face icon rather than loading a custom image file.",
     "6": "onAction specifies which function to run when the user clicks the button; in this case it will call a function named OnButtonClicked."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:27.462Z",
+    "hash": "896e232c22d37581051821de26a7057574eb5d9d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

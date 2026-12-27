@@ -18,5 +18,20 @@
     "59": "Error code 429 means 'quota exceeded' or 'rate limited'—so we want to retry; other error codes mean real problems we should fail on.",
     "60": "If we've already used all our retries and still got a 429, there's no point waiting again, so we throw an error.",
     "64": "This calculates exponential backoff: 2^0 = 1, 2^1 = 2, 2^2 = 4, etc., so delays are 5, 10, 20, 40, 80 seconds."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:55.816Z",
+    "hash": "461320ea363b24e56b8b44d58ed5ee067a093aab",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "64": {
+        "verdict": "wrong",
+        "reason": "The 80-second delay never occurs because on the last attempt (attempt 4) the code raises before calculating a wait; actual waits are only 5, 10, 20, and 40 seconds."
+      }
+    }
   }
 }

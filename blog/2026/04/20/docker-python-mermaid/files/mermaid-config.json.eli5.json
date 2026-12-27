@@ -11,5 +11,15 @@
     "3": "\"themeVariables\" is an object that holds all the customizable color and font settings that override the default base theme.",
     "9": "\"cScale0\" through \"cScale4\" define five colors used in a gradient or categorical scale; the numbers indicate the scale level, starting from 0.",
     "10": "\"cScaleLabel0\" and similar entries specify the text color for labels that appear on top of or inside the corresponding cScale color, ensuring text is readable against that background."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:56.063Z",
+    "hash": "df831ad9797128549aea9021d5ba77d061e8b30e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

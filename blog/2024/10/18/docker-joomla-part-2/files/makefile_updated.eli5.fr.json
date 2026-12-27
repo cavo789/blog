@@ -19,5 +19,15 @@
     "23": "%-30s crée un espace réservé de 30 caractères aligné à gauche pour le label, suivi par la variable qui est affichée sur fond bleu.",
     "52": "mkdir -p crée les répertoires s'ils n'existent pas; le drapeau -p empêche une erreur si les répertoires sont déjà présents.",
     "53": "--detach lance les conteneurs en arrière-plan et --build force la reconstruction des images Docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:43.037Z",
+    "hash": "ea4f50b8f233bf928c367776c97b5c8e9d482e34",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

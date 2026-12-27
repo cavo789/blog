@@ -10,5 +10,15 @@
     "2": "The double-slash comments with 'highlight-next-line' are special markers used by documentation tools to draw attention to the following line in rendered output.",
     "3": "This defines the first service called 'joomla', which will be the web server running the Joomla content management system.",
     "6": "This defines the second service called 'joomladb', which is the database service that stores all the Joomla application data."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:42.571Z",
+    "hash": "daec596045fbfd583e8a7956d70d4888669fef00",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

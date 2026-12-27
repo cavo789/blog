@@ -12,5 +12,15 @@
     "37": "source ./log.sh charge et exécute le fichier log.sh dans le contexte du script courant, ce qui rend les fonctions définies dans log.sh disponibles pour utilisation.",
     "44": "$* représente tous les arguments passés au script — log::write les enregistre pour tracer ce qui a été lancé.",
     "54": "__main \"$@\" appelle la fonction principale en lui passant tous les arguments du script — \"$@\" préserve correctement les espaces dans les arguments contrairement à $*."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:10.612Z",
+    "hash": "372d291cd1b5f49cdf54432c36704b1998fd0ae5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

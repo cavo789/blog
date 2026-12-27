@@ -33,5 +33,24 @@
     "286": "--with-nth=2 tells fzf to filter and display only the second column (the description), not the command name.",
     "294": "${(s: :)…} splits the string on spaces; this unpacks a space-separated list of parameter types into separate items to loop over.",
     "309": "[[ -n \"$n\" ]] checks if n is non-empty before adding it, allowing the user to skip optional number parameters by just pressing Enter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:01.281Z",
+    "hash": "a0448a815431d0aa67c46180fde117e3337b2abc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "176": {
+        "verdict": "wrong",
+        "reason": "Line 176 is a multi-line command substitution $(...), not a here-document."
+      },
+      "197": {
+        "verdict": "wrong",
+        "reason": "Line 197 only declares bat_bin and preview; the _ai_bat call is on line 198."
+      }
+    }
   }
 }

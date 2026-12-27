@@ -28,5 +28,20 @@
     "263": "(( ${+AI_COMMANDS[$cmd]} )) checks if the key $cmd exists in the AI_COMMANDS array; the + operator tests existence rather than value.",
     "275": "${(ok)AI_COMMANDS} expands the array keys in sorted order (the 'o' flag sorts, 'k' gets keys).",
     "294": "${(s: :)...} splits the string on spaces, so 'file language' becomes two separate param_type values to loop through."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:04.312Z",
+    "hash": "c735c08e1782ac98c58e00efa19aa5cfe9ec917b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "100": {
+        "verdict": "wrong",
+        "reason": "The pattern only anchors whitespace and ``` at the start of a line; it also matches lines with trailing text such as a language name after the backticks, so it does not require the line to contain only whitespace and backticks."
+      }
+    }
   }
 }

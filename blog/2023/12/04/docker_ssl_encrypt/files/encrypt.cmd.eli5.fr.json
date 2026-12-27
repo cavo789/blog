@@ -12,5 +12,15 @@
     "3": "cls efface tout le contenu de l'écran du terminal avant de lancer le conteneur Docker.",
     "5": "docker run crée et exécute un conteneur Docker; --rm le supprime après son exécution, -it permet l'interaction en direct, -v %CD%:/data monte le répertoire courant dans le conteneur, -w /data définit le répertoire de travail, et alpine/openssl est l'image Docker utilisée. Les options enc -aes-256-cbc -salt -pbkdf2 -a chiffrent le fichier avec AES-256 en mode CBC, ajoutent du salt, utilisent PBKDF2 pour dériver la clé, et encodent le résultat en base64.",
     "8": "IF EXIST vérifie que le fichier secrets.encrypted existe réellement sur le disque avant de continuer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:14.996Z",
+    "hash": "bba6adfc1a281d05490bdb4f0e8d2fe9a6be1389",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

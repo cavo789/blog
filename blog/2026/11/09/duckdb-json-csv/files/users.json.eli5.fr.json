@@ -12,5 +12,15 @@
     "2": "Cet objet représente la première personne avec ses propriétés : name est le nom complet, birth_date est la date de naissance au format YYYY-MM-DD, et active est un booléen indiquant si la personne est active.",
     "3": "Bruno a active défini à false, ce qui signifie qu'il n'est pas actif contrairement aux autres entrées.",
     "5": "Les crochets fermants marquent la fin du tableau JSON."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:45.810Z",
+    "hash": "a030beb0f8619cd575827a0fc57ceb7792e5ae53",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

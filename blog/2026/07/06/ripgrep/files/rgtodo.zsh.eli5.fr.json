@@ -12,5 +12,15 @@
     "5": "rg est l'outil ripgrep, une alternative rapide à grep pour chercher du texte dans les fichiers.",
     "9": "Cette expression régulière cherche les mots TODO, FIXME, HACK ou NOTE suivis optionnellement d'un deux-points et d'un espace blanc — les parenthèses créent un groupe, la barre verticale | signifie « ou ».",
     "11": "sort classe les résultats de la recherche par ordre alphabétique, rendant la sortie plus lisible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:07.785Z",
+    "hash": "589a59ecdaf1a272371b12d0a1d6c6ee33764b52",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

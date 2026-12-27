@@ -9,5 +9,15 @@
   "explanations": {
     "3": "In Python, a non-empty string is 'truthy' (considered true in an if statement), while an empty string is 'falsy' (considered false). So this checks whether the user actually typed something.",
     "4": "The f-string syntax (the 'f' before the quotes) lets you put variable names inside curly braces to insert their values directly into the string."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:05.670Z",
+    "hash": "45b5b523156ff7e6928f60d2275203768d1744d4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "3": "The backslash at the end of the line lets us continue the same RUN command on the next line, which keeps the Docker image smaller by running everything as one layer instead of multiple separate commands.",
     "5": "This removes the temporary package cache files that apt-get left behind, which reduces the final image size since we don't need them anymore.",
     "7": "This copies the SSL certificate file from our local ssl folder into the nginx container at the path where nginx expects to find certificates for HTTPS."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:01.415Z",
+    "hash": "8ba5d5f8149d4ea4ac751432fd8f077f1f2f9f27",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

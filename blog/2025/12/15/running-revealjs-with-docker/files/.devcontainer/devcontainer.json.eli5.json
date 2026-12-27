@@ -17,5 +17,15 @@
     "72": "This tells VS Code to treat all .json files inside the 'resources' folder as JSONC (JSON with Comments), which is a superset of JSON that allows comments.",
     "78": "The 'exclude' section hides certain folders and files from the file explorer on the left, reducing clutter from build artifacts and cache directories.",
     "113": "This maps URLs to schema definitions, so VS Code can provide autocomplete and validation for Quarto config files and GitHub workflow files based on their official schemas."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:25.700Z",
+    "hash": "6d67947ca6ee0f3da5c43b6f16318c5a60c43863",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

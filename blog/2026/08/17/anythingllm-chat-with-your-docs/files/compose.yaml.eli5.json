@@ -12,5 +12,15 @@
     "12": "env_file tells Docker to load environment variables from a .env file, which is where sensitive data like API keys are typically stored separately from this config.",
     "16": "This sets the URL where the anythingllm service can reach the Ollama AI model server — it's pointing to a specific machine on the local network.",
     "26": "VECTOR_DB specifies lancedb as the database for storing embeddings, which are numerical representations of text used for semantic search."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:57.579Z",
+    "hash": "051eb0adb25dc029eab7dc2c0278189df2439df4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

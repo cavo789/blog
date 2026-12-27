@@ -9,5 +9,15 @@
   "summary": "Cet extrait définit un élément XML pour un onglet personnalisé nommé customTab. L'onglet sera inséré après TabView dans l'interface et porte le label « Tab » qui s'affichera à l'utilisateur.",
   "explanations": {
     "1": "L'attribut insertAfterMso spécifie la position relative de cet onglet — il sera placé après l'élément TabView existant dans la hiérarchie d'onglets."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:14.533Z",
+    "hash": "5a8e29a0703764466c6e79c84f110643476f411c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

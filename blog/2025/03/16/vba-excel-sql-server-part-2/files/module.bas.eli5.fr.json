@@ -14,5 +14,15 @@
     "8": "Définit le nom d'utilisateur de connexion à 'SA' (System Administrator, l'administrateur système par défaut de SQL Server).",
     "10": "Définit le mot de passe de connexion de manière codée en dur, ce qui est une mauvaise pratique de sécurité.",
     "12": "Exécute la méthode SQL_CopyToSheet qui lance la requête SQL stockée dans cSQLStatement et place les résultats dans la plage commençant à A1 de la feuille active ; le résultat est assigné à rng."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:23.928Z",
+    "hash": "05d498854dbffa34a4627ea87a827dc1106bbacd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

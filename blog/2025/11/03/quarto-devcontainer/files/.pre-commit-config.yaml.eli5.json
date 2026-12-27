@@ -15,5 +15,15 @@
     "48": "The {} placeholder gets replaced with the actual filename being checked, so each Quarto file gets validated one at a time.",
     "49": "This restricts the hook to only run on files ending in .qmd (Quarto markdown files), not on every file in the repo.",
     "64": "This tells cspell to skip checking anything inside _extensions folders, which contain third-party code that shouldn't be spell-checked."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:07.673Z",
+    "hash": "413c9314573b1753d80d7bd971d6f348c2e7bc93",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

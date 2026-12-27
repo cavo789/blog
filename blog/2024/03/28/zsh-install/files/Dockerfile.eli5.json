@@ -17,5 +17,15 @@
     "25": "The -q flag makes git init quiet (no output), and -b main sets the default branch name to 'main' instead of 'master'.",
     "31": "This sets the default directory where the shell will start, placing you deep in the nested folder structure for testing cd navigation features.",
     "37": "The -i flag makes the shell interactive, and -l makes it a login shell, so it reads startup files and feels like a real terminal session."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:24.771Z",
+    "hash": "45216b7cda2459d4abde35920fbe767ea7e329f7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,33 @@
     "8": "*.log capture tous les fichiers journaux (logs) avec l'extension .log pour les exclure du versioning.",
     "15": "blog/ est un répertoire contenant le contenu du blog qui n'est probablement pas du code à versionner, ou qui est généré.",
     "16": "pages/ est un répertoire de pages (possiblement générées ou du contenu) à exclure du suivi Git."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:36.486Z",
+    "hash": "ab7beccbc3b6e66bf406bd063871f5fcd8178830",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file is a .dockerignore, which only affects Docker build context, not Git versioning."
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "build/ is excluded from the Docker build context by .dockerignore, not from Git versioning."
+      },
+      "8": {
+        "verdict": "wrong",
+        "reason": "*.log is excluded from the Docker build context, not from Git versioning."
+      },
+      "15": {
+        "verdict": "wrong",
+        "reason": "blog/ is excluded from the Docker build context, not necessarily from Git versioning."
+      },
+      "16": {
+        "verdict": "wrong",
+        "reason": "pages/ is excluded from the Docker build context, not from Git tracking."
+      }
+    }
   }
 }

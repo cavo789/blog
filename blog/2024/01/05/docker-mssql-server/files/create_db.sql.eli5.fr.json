@@ -14,5 +14,15 @@
     "10": "CATALOG_COLLATION = DATABASE_DEFAULT utilise l'ordre de tri (collation) par défaut de la base de données pour les métadonnées du catalogue système.",
     "17": "[varchar](50) NULL signifie que la colonne accepte du texte de jusqu'à 50 caractères et peut contenir des valeurs NULL (absence de valeur).",
     "19": "ON [PRIMARY] indique que la table doit être créée sur le groupe de fichiers PRIMARY, qui est le groupe par défaut."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:08.187Z",
+    "hash": "01c7786ad6c576ecc8633f933ae81ae3bf117cd8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

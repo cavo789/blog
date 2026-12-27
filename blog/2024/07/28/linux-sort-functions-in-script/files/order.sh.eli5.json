@@ -15,5 +15,15 @@
     "24": "<(...) is process substitution—it runs the command inside and feeds its output as if it were a file, so diff can compare two streams.",
     "25": "The right side does the same grep but pipes to sort, so it shows what the function order should be alphabetically.",
     "31": "set -e turns 'exit on error' back on so any failures after this point will stop the script."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:28.479Z",
+    "hash": "0e7fb93d396a0db957184ba589c88f298e509760",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

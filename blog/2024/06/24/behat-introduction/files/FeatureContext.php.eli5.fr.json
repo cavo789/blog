@@ -14,5 +14,15 @@
     "28": "Initialise le driver Chrome qui communiquera avec le serveur de débogage distant pour contrôler le navigateur réel.",
     "29": "Spécifie l'adresse du serveur de débogage Chrome; 9222 est le port standard pour le protocole de débogage.",
     "44": "Lance une exception PendingException pour marquer que cette étape de test n'a pas encore d'implémentation concrète."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:06.729Z",
+    "hash": "4c0d357f5950813b18e58158bdfcd2e53203a105",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

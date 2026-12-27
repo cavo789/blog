@@ -10,5 +10,15 @@
     "1": "The {{ command }} is a placeholder that will be replaced with the actual command users should type when this documentation is rendered.",
     "5": "The backticks around --debug mark it as a literal command-line flag that users type exactly as written.",
     "6": "ANSI colors are special codes that terminals use to display text in different colors; this flag lets users turn that off if their terminal doesn't support it or they prefer plain text."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:39.740Z",
+    "hash": "c53a3ac2b074c4ba6181a0e9bbe59528c36372de",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

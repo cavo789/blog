@@ -24,5 +24,15 @@
     "44": "On empêche le conteneur d'acquérir de nouveaux privilèges, ce qui bloque certains vecteurs d'attaque.",
     "45": "On exécute le conteneur avec les mêmes identifiants utilisateur et groupe que l'utilisateur courant (id -u pour l'UID, id -g pour le GID).",
     "46": "On passe tous les arguments restants de la fonction ($@) à la commande docker, ce qui correspond au fichier à convertir."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:37.317Z",
+    "hash": "569fc1753035a455217c2a0e95fd1dca3efcc9fb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

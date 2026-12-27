@@ -7,5 +7,15 @@
   "lang": "python",
   "textLang": "fr",
   "summary": "Ce programme affiche simplement le message 'Hello World!' à l'écran en utilisant la fonction print().",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:48.475Z",
+    "hash": "ea795d8dbe49e29c75da58058c81a57f5014afeb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

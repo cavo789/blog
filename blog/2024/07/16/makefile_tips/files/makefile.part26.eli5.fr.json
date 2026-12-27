@@ -11,5 +11,15 @@
     "1": "$(shell pwd) exécute la commande pwd du système et substitue son résultat (le chemin du répertoire courant) dans la variable PWD.",
     "3": "current_dir est une cible Makefile — un label que tu peux exécuter avec make current_dir.",
     "4": "Le @ au début supprime l'affichage de la commande elle-même, seule sa sortie (echo) s'affiche ; ${PWD} récupère la valeur de la variable PWD définie plus haut."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:38.375Z",
+    "hash": "d6b7b056252da06b58668fca7f6a00a2394a7962",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

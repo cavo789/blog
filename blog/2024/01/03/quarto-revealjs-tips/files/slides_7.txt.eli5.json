@@ -8,5 +8,15 @@
   "summary": "This is a Pandoc markdown syntax block that declares 'Big Text' as content that should be automatically sized to fit its container. It's typically used in presentations or documents where you want text to scale responsively based on available space.",
   "explanations": {
     "3": "The `{.r-fit-text}` is a class selector in Pandoc markdown — it tells the renderer to apply 'r-fit-text' styling, which is a common reveal.js class that makes text scale to fit the slide or container width."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:43.975Z",
+    "hash": "a487dac48ca4c342d9b955557e4ff2f4b9558474",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

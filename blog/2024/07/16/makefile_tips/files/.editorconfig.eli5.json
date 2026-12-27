@@ -12,5 +12,15 @@
     "3": "This ensures every file ends with a newline character, which is a common best practice in Unix/Linux development.",
     "5": "The [Makefile] section header means the rules below override the [*] rules, but only for files named Makefile.",
     "6": "This tells the editor to use actual tab characters for indentation in Makefiles (rather than spaces), which is required by Makefile syntax."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:06.378Z",
+    "hash": "35437d4c3fe22e6acf5a30bb0bb717ead5f04d2d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

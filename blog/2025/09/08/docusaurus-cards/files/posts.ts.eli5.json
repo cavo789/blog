@@ -16,5 +16,15 @@
     "79": "Boolean() converts truthy/falsy values to explicit true or false, since draft might be undefined or a string.",
     "82": "We use || [] to provide an empty array as a default if tags aren't defined in the frontmatter, preventing undefined from appearing in the metadata.",
     "89": "filter(Boolean) removes any falsy entries (though with the current structure, this is mainly a safety check)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:30.068Z",
+    "hash": "d4c68ee9c4dcd2c1af751476542aa090b4ea888d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

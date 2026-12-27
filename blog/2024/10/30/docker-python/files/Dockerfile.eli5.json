@@ -22,5 +22,15 @@
     "81": "The --gecos option sets the user's full name field; passing an empty string means no descriptive name.",
     "92": "This command appends a custom bash prompt to the user's .bashrc file, so the shell shows a styled prompt with the container name and current user.",
     "98": "This creates a snippet that enables bash history persistence by saving history to a file on every command, so the history survives container restarts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:51.112Z",
+    "hash": "99b09d1b178e1d9ba0a52c728716c955d19da272",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

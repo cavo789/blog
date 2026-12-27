@@ -10,5 +10,15 @@
     "1": "FilesMatch is a directive that matches files by their filename pattern; the regex here says 'any file ending in .pdf'",
     "2": "ForceType tells the server to send this file with a specific MIME type (application/octet-stream is a generic 'binary blob' type that browsers don't know how to display)",
     "3": "Header set Content-Disposition attachment instructs the browser to treat this as a file to download and save, rather than a resource to display inline"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:54.698Z",
+    "hash": "5b2b6f767e599eec02b30b3b8443967689e455ff",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

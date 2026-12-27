@@ -11,5 +11,15 @@
     "8": "The list under 'networks' contains the name of the network to connect to—in this case, 'my_network'.",
     "11": "The 'networks' section at the top level defines the networks themselves, separate from which containers use them.",
     "15": "Setting 'external: true' tells Docker that this network already exists outside this Compose file, so Docker shouldn't try to create it—it just needs to connect to it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:53.800Z",
+    "hash": "531fb1d4a070de13456d3f06755aae30a682ae28",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "17": "Counter tallies up how many times each extension appears, essentially building a frequency table of all the different file types.",
     "20": "We're iterating through the Counter results, which gives us each unique extension and how many files have that extension.",
     "21": "This cleans up the extension for display—if it starts with a dot, remove the dot and make it uppercase (so '.py' becomes 'PY'), otherwise use it as-is."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:59.683Z",
+    "hash": "e10dd394ababfe892fd7e70a7f3c559ffe5c2c09",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

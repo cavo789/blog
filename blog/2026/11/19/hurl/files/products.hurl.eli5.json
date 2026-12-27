@@ -16,5 +16,15 @@
     "24": "This assertion checks that the products array has more than 100 items; if it doesn't, the test fails.",
     "25": "This assertion verifies that every product has a title field populated; the [?!@.title] syntax finds any products missing a title.",
     "26": "This assertion ensures no products have a price of zero or negative, which would be data quality issues."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:00.900Z",
+    "hash": "0d24c9c7d25f14bd2cb653bc797b55bdddfa4088",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

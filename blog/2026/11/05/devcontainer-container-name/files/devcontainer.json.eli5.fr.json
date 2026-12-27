@@ -12,5 +12,15 @@
     "6": "runArgs est un tableau d'arguments passés à la commande docker run au démarrage du conteneur.",
     "7": "--name=docusaurus-devcontainer assigne un nom lisible au conteneur pour pouvoir le référencer facilement dans les commandes Docker.",
     "8": "--label=com.docker.compose.project=blog-devcontainer ajoute une métadonnée au conteneur pour l'organiser logiquement dans Docker Compose."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:12.732Z",
+    "hash": "e72a3b5d90c2389b9d3b7e1e6264057bacfe7340",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

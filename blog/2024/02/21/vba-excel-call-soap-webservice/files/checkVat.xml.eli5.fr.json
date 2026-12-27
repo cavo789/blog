@@ -12,5 +12,15 @@
     "4": "checkVat est l'opération distante qu'on appelle, identifiée par son espace de noms urn qui pointe vers le service de vérification de TVA de l'UE.",
     "5": "countryCode est un champ qui sera remplacé par la variable %COUNTRY% contenant le code du pays (comme FR, DE, IT).",
     "6": "vatNumber est un champ qui sera remplacé par la variable %VATNUMBER% contenant le numéro de TVA à vérifier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:11.154Z",
+    "hash": "b3fbdc023954a80a77794d7ee7f864f2c5beaed5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "1": "La directive default spécifie quelle cible Make doit exécuter si l'utilisateur lance make sans arguments — ici, elle pointe vers la cible hello.",
     "4": "Le symbole @ supprime l'affichage de la commande elle-même, seul le résultat de echo s'affiche; l'indentation doit obligatoirement être une tabulation, pas des espaces, sinon Make génère une erreur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:46.041Z",
+    "hash": "0ecf5fe6994e649093adbcaa1dd8b68cdde188f5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

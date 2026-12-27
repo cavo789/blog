@@ -10,5 +10,15 @@
     "4": "This defines the shape of the props object that the component accepts, ensuring TypeScript knows what data structure is being passed in.",
     "6": "The frontMatter object is optional (the question mark means it may not exist), and inside it there's an optional blueskyRecordKey that identifies a Bluesky post.",
     "12": "The curly braces around metadata is destructuring — we're extracting just the metadata property from the Props object instead of accessing it as props.metadata."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:36.581Z",
+    "hash": "688d9701e61bbada5839cbed1f015f9e27480ad3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

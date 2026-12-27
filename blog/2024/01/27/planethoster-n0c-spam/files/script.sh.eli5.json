@@ -16,5 +16,15 @@
     "17": "This loop reads each sorted pattern one line at a time into the variable called 'pattern'.",
     "19": "The tr command removes all quote marks from the pattern string, so if the JSON had \"example\", it becomes just example.",
     "21": "This sed command finds the placeholder {{ pattern }} in the spam.template file and replaces it with the actual pattern value, then appends the result to roundcube.sieve. The >> means append, not overwrite."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:09.424Z",
+    "hash": "e2c7c4a2cd2b6b8a24ca19b51472fa0a5b9ec7cb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

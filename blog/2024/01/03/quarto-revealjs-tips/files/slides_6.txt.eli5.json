@@ -8,5 +8,15 @@
   "summary": "This is a YAML configuration file for a Reveal.js presentation (a tool for making slideshows). It's setting up the presentation so that headings with three hash marks (###) become the top-level slides, rather than the usual two hash marks (##). This lets you organize your content with more granular control over what appears on each slide.",
   "explanations": {
     "8": "The slide-level property tells Reveal.js which heading level should define individual slides — setting it to 3 means each ### heading starts a new slide instead of the default ## headings."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:38.244Z",
+    "hash": "154bef11ccddbe4184375ce0587ab3bf19a4112c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

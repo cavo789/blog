@@ -13,5 +13,15 @@
     "3": "COPY . . copie tous les fichiers du répertoire courant sur ta machine locale vers le répertoire /app du conteneur.",
     "4": "RUN npm install exécute la commande npm install dans le conteneur pour télécharger et installer toutes les dépendances listées dans package.json.",
     "5": "CMD [\"node\", \"index.js\"] définit la commande par défaut à exécuter quand le conteneur démarre — elle lancera ton application Node.js."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:17.630Z",
+    "hash": "94c9ffcbaf357aa2eb4097da7609a3f8c50a95e6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

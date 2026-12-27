@@ -8,5 +8,15 @@
   "summary": "This is a Git configuration snippet that sets up automatic pruning during fetch operations. When you run git fetch, Git will remove references to remote branches that no longer exist on the remote repository, keeping your local repository clean.",
   "explanations": {
     "2": "The 'prune = true' setting tells Git to automatically delete local tracking branches whose corresponding remote branches have been deleted on the server."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:01.938Z",
+    "hash": "00e9ad1928d90c706b182741bff3c22f6557434d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

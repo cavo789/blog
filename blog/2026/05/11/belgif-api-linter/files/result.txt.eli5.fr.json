@@ -19,5 +19,16 @@
     "16": "Voici la première catégorie de violations : les réponses d'erreur ne retournent pas le type de contenu application/problem+json comme requis, trouvé 2 fois.",
     "17": "Cet élément spécifique du fichier (le chemin /items/{item_id} en GET, réponse 422) viole la règle err-problem.",
     "40": "Les identifiants d'opération (operationId) ne suivent pas la convention lowerCamelCase — ils utilisent snake_case (avec des underscores) au lieu."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:24.868Z",
+    "hash": "26e97893a8c6aaf96e08e40e50d9dc252961088d",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The text claims 30 checks were run and all 30 violations are mandatory, but line 15 reports 30 violations (not checks) and line 55 shows at least one violation is [RECOMMENDED], not [MANDATORY]."
+    },
+    "explanations": {}
   }
 }

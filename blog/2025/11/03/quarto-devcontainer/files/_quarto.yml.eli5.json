@@ -11,5 +11,15 @@
     "6": "The navbar section configures the top navigation bar that appears on the website.",
     "8": "The tools array is a list of external links or social icons that appear in the navbar—each one needs an icon name and a URL.",
     "9": "The icon property specifies which icon to display (like a GitHub logo), and href on the next line is the web address it links to."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:26.360Z",
+    "hash": "106b42ef169d43c554e85397d91e7a4e59ae4677",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "8": "updateRemoteUserUID synchronise l'identifiant utilisateur entre la machine hôte et le conteneur pour éviter les problèmes de permissions sur les fichiers partagés.",
     "12": "${dirty} et ${rootName} sont des variables que VS Code remplace automatiquement pour afficher l'état du projet dans la barre de titre.",
     "19": "postCreateCommand s'exécute automatiquement une fois le conteneur créé pour installer les dépendances Python listées dans requirements.txt."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:43.097Z",
+    "hash": "37dc7e0fc43e124d71efb7acdce647d2c5d23093",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

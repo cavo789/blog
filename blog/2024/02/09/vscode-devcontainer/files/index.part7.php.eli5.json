@@ -9,5 +9,15 @@
   "explanations": {
     "3": "The function parameter $firstname has a type hint (string) and a default value of empty string, meaning you can call the function with or without providing a name.",
     "5": "This uses a ternary operator (the ? :) to check if firstname is empty—if it is, use 'World!', otherwise use whatever name was passed in."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:10.673Z",
+    "hash": "b65fbbfc7dd102127dca54983195f1db1b02dff0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

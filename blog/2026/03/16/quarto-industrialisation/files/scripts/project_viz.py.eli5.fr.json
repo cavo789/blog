@@ -16,5 +16,15 @@
     "25": "On vérifie d'abord si ':' existe dans la chaîne avant d'appeler .split(':'), sinon .split(':')[0] retournerait juste la chaîne entière.",
     "38": "La chaîne f'...' est une f-string qui insère la valeur de parent_image directement dans le texte en remplaçant {parent_image}.",
     "51": "\".join(mermaid) combine tous les éléments de la liste mermaid en une seule chaîne, avec des retours à la ligne '\\n' entre chaque ligne."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:12.638Z",
+    "hash": "d219f53f9b303ac393fa4817cfba3aef2ce5e6b1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

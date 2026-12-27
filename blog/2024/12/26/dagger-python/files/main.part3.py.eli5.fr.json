@@ -17,5 +17,15 @@
     "15": ".from_(\"python:3.13-slim\") définit l'image de base du conteneur, ici Python 3.13 dans une version légère.",
     "17": ".with_mounted_directory(\"/app/src\", source) monte le répertoire source fourni en paramètre à l'emplacement /app/src à l'intérieur du conteneur.",
     "20": ".stdout() récupère la sortie standard du conteneur et la retourne sous forme de chaîne."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:19.899Z",
+    "hash": "00c6913043ad91edc733495cc96cc607d399efa4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

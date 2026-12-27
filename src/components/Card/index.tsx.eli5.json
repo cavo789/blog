@@ -10,5 +10,15 @@
     "12": "The shadow prop can only be one of three specific string values: 'lw' (low), 'md' (medium), or 'tl' (tall) — TypeScript will complain if you pass anything else.",
     "16": "This line checks if a shadow prop was provided; if it was, it builds a class name like 'item shadow--lw' by concatenating strings, otherwise it's an empty string.",
     "18": "clsx() is a utility that combines multiple class name arguments (including conditional ones) into a single string, automatically filtering out falsy values like empty strings."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:17.748Z",
+    "hash": "4efdaf555b2be63aeda37ad8f34f4cb83b35ef94",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

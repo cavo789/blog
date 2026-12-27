@@ -14,5 +14,15 @@
     "10": "npm ci fonctionne comme npm install mais suit strictement package-lock.json sans négociation. --omit=dev exclut les outils de développement uniquement, réduisant la taille de l'image finale.",
     "11": "EXPOSE documente le port écouté par le conteneur — c'est une étiquette, pas une règle de pare-feu. C'est docker run -p qui ouvre réellement le port.",
     "12": "CMD est la commande par défaut au démarrage du conteneur. La syntaxe en crochets (exec form) exécute node directement sans shell intermédiaire."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:52.194Z",
+    "hash": "4443580d88972e973a67e16cc8b52ea2ad208a0f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

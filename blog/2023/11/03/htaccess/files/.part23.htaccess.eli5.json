@@ -8,5 +8,15 @@
   "summary": "This line tells the web server to permanently redirect any requests for /old.php to a new location at http://www.yoursite.com/new.php. The 301 status code signals to browsers and search engines that this is a permanent move, so they'll update their records accordingly.",
   "explanations": {
     "1": "Redirect 301 means 'send a permanent redirect response' — the 301 is the HTTP status code that tells clients this resource has moved for good. /old.php is the old path the user might request, and the long URL is where they should actually go instead."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:21.520Z",
+    "hash": "b0a58c98424c6b47df9ab91f87b3901135a00da2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

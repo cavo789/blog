@@ -13,5 +13,15 @@
     "4": "guid est un identifiant unique universel qui distingue ce profil des autres profils de terminal.",
     "7": "source indique que ce profil utilise le backend WSL (Windows Subsystem for Linux) plutôt qu'une autre source de terminal.",
     "8": "startingDirectory définit le répertoire initial quand le terminal Ubuntu se lance ; ici c'est le dossier repositories de l'utilisateur christophe dans WSL."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:57.018Z",
+    "hash": "70b191d23b27642557348f46165dcbb64dcedd4c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

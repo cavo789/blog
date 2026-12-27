@@ -12,5 +12,15 @@
     "11": "If we're NOT on the full blog post page (meaning we're in a list view), we add bottom margin spacing; otherwise we return undefined so no extra margin is applied.",
     "13": "This component accepts children (the main content) and className (any extra CSS classes the parent might want to apply).",
     "16": "clsx is a utility that combines multiple CSS class names together, filtering out any undefined or false values, so we get a clean final className string."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:28.106Z",
+    "hash": "48b526c9299149521cf1d9d5ff17b4714482fffa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

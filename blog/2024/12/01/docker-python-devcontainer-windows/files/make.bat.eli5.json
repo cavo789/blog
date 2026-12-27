@@ -20,5 +20,15 @@
     "65": "The %* variable captures all arguments passed to this label; we store them in a variable so we can manipulate them next.",
     "66": "This removes the first and last character (the double quotes) from the error message using batch string slicing (~1,-1 means 'from position 1 to position -1').",
     "68": "[31m and [0m are ANSI color codes; [31m turns text red and [0m resets to default color, making the error message stand out."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:56.872Z",
+    "hash": "6a6074481512086999b3d7e29bca42e4eee0090a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

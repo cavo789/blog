@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This marks the start of the [package] section, which tells the TOML parser that the key-value pairs below describe the package itself rather than other configuration sections.",
     "3": "The version field uses semantic versioning (major.minor.patch format) to track releases; 0.1.0 is the standard starting point for new projects before a stable 1.0 release."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:37.274Z",
+    "hash": "2ae6338673b28bf339320adda12a397606391f42",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

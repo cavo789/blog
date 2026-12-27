@@ -10,5 +10,15 @@
     "4": "We're explicitly setting the username to 'SA' (SQL Server's system admin account), which is highlighted because hardcoding credentials like this is a security risk.",
     "6": "We're hardcoding the password directly in the source code, which is highlighted as a security problem—anyone with access to the code can see the password.",
     "12": "We're calling a method that runs a SQL query to select all rows from the Customers table, then pastes the results into the active Excel sheet starting at cell A1; the result is stored in the 'rng' variable so we can reference that range if needed later."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:30.844Z",
+    "hash": "e11468c2c71520cbf6eb28db12937d64ea14e1dd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

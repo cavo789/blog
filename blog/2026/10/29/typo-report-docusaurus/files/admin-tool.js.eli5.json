@@ -10,5 +10,20 @@
   "explanations": {
     "2": "The curly braces create an object literal — a collection of key-value pairs that describe this single menu item.",
     "6": "The accent property stores a hex color code that will likely be used to highlight or style this menu item in the UI."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:47.165Z",
+    "hash": "e319c8e539614803154daa1906157f2bb111a5ff",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "2": {
+        "verdict": "wrong",
+        "reason": "Line 2 is `icon: \"🔤\"`, not the curly braces; the opening brace is on line 1."
+      }
+    }
   }
 }

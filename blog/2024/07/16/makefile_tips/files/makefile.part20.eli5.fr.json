@@ -9,5 +9,15 @@
   "summary": "C'est une cible Makefile nommée hello qui affiche un message de salutation personnalisé. Quand on exécute make hello, elle utilise echo pour afficher un texte qui incorpore la variable firstname, ce qui permet de créer des salutations dynamiques.",
   "explanations": {
     "2": "La syntaxe @echo supprime l'affichage de la commande elle-même avant d'exécuter echo, et ${firstname} est remplacée par la valeur de la variable firstname au moment de l'exécution."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:11.302Z",
+    "hash": "e0f3d12924d7c75371bef51956d095c88c021ee4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

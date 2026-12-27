@@ -9,5 +9,15 @@
   "summary": "Ce fichier de configuration YAML définit les paramètres de rendu pour un document Reveal.js. Il active l'affichage du numéro de diapositive au format « numéro actuel / total » en bas de chaque présentation.",
   "explanations": {
     "3": "slide-number: c/t signifie que chaque diapositive affichera son numéro sous la forme « numéro courant / nombre total » (c pour « current », t pour « total »)"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:11.807Z",
+    "hash": "dd29db899d5534aa70e3b6484f0ea834ea4fd622",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

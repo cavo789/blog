@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The 'export default' syntax means this object is the main thing this file sends out, so other files can import and use it.",
     "4": "The 'image' property is a path to a picture file; social media sites will grab this image and display it as a preview when a link is shared."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:05.324Z",
+    "hash": "81c324a112d3a95d545c34cf91d49c99d076d9d9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

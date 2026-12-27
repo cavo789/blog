@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The `test()` function registers a new test case with a descriptive label 'true is true' and a callback function that contains the test logic.",
     "2": "The `expect()` function wraps the value `true` so we can chain assertion methods on it; `toBeTrue()` then asserts that this value is actually the boolean `true`."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:53.179Z",
+    "hash": "295a363868af981db3138fe8b303214928bb0315",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

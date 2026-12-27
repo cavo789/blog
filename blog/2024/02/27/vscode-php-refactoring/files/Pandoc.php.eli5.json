@@ -19,5 +19,15 @@
     "30": "We tell the browser how many bytes of data to expect so it can show an accurate progress bar.",
     "35": "This clears PHP's output buffer to make sure nothing else gets sent before our file data.",
     "37": "The @ suppresses any error warnings, and readfile sends the actual file contents to the browser so it gets downloaded."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:23.656Z",
+    "hash": "0439de4eff7b3bcec49bf5ddfbf3d22749dbc5e4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

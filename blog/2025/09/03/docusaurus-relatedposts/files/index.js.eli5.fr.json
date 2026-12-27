@@ -14,5 +14,15 @@
     "15": "BlogPostItem est le composant principal qui reçoit en props les enfants (contenu à afficher) et une classe CSS personnalisée optionnelle.",
     "20": "clsx() est une utilitaire qui fusionne les noms de classes CSS de manière intelligente, en gérant les valeurs undefined ou nulles.",
     "25": "On affiche le composant RelatedPosts uniquement si isBlogPostPage est vrai, grâce à l'opérateur && qui s'évalue conditionnellement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:51.218Z",
+    "hash": "43aa6bafeaeb5ed9410f48dd6ee35a2acbf6feaa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

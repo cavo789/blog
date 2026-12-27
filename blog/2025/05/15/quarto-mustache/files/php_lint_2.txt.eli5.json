@@ -15,5 +15,15 @@
     "23": "This pulls in a reusable template snippet that explains which kinds of projects this linter works with.",
     "27": "This pulls in a standard instruction template explaining how to execute the linter.",
     "31": "This pulls in a configuration template showing users how to set up the tool with the config file mentioned earlier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:32.912Z",
+    "hash": "100044af1941acaf2e17b18bee338039c7fea1d4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

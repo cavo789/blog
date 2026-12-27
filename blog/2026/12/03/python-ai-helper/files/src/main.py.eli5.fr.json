@@ -18,5 +18,20 @@
     "72": "On détermine si les tests générés doivent être exécutés après leur création en combinant le drapeau CLI --run-tests avec la config.",
     "81": "divmod divise le temps écoulé par 60 pour obtenir les minutes et les secondes restantes, ce qui permet d'afficher un temps formaté lisible.",
     "104": "yaml.safe_load() parse le fichier YAML en dictionnaire Python; le 'or {}' garantit une config vide si le fichier est invalide ou vide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:28.041Z",
+    "hash": "cde1e6ee408e61470b792608cae4bed9502c1fbb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "104": {
+        "verdict": "wrong",
+        "reason": "yaml.safe_load raises an exception on invalid YAML instead of returning a falsy value, so 'or {}' only handles an empty file returning None."
+      }
+    }
   }
 }

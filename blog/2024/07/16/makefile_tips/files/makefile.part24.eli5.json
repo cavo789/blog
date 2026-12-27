@@ -9,5 +9,15 @@
   "explanations": {
     "2": "The @ symbol tells make to execute the echo command silently, so you only see the output 'Hello world' without seeing the echo command printed first.",
     "5": "This second 'hello' target overwrites the first one with the same name, so running 'make hello' will only ever print 'Nice to meet you'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:31.233Z",
+    "hash": "fd9347bcefd64b43159d22df5d8bccae518911d9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

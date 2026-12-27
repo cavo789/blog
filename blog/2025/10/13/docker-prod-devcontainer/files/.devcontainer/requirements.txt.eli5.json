@@ -6,5 +6,15 @@
   "sourceHash": "ecf672e034e4cea29f699910d16586af9b99ecd6",
   "lang": "plaintext",
   "summary": "This is just the name 'debugpy', which is a Python debugging package. On its own, it's not actually executable code — it would typically appear in a requirements file, import statement, or configuration.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:54.366Z",
+    "hash": "42f1978e0b6c865b7a398c4fe9c7487e53112994",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

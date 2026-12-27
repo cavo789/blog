@@ -12,5 +12,15 @@
     "3": "This tells Cypress to open that website in a browser as the starting point for the test.",
     "6": "This finds a link (anchor tag) containing the text 'Tags' and simulates a user clicking it.",
     "10": "This finds a link containing 'jomla' and clicks it; note there's a typo here — it probably should be 'joomla'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:24.204Z",
+    "hash": "76e0ee150985e86a617df6119d1447439cc791d9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

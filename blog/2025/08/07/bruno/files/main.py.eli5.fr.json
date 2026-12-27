@@ -17,5 +17,15 @@
     "22": "def read_item(joke_id: int) déclare que le paramètre joke_id doit être un entier ; FastAPI convertira automatiquement la valeur de l'URL.",
     "26": "try-except est un bloc qui capture les erreurs : si l'accès à jokes[joke_id] échoue (index invalide), le code dans except s'exécute au lieu de crasher.",
     "29": "Cette ligne retourne un dictionnaire d'erreur avec le code HTTP 404 (non trouvé) quand l'ID de blague n'existe pas."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:15.448Z",
+    "hash": "58ad74258eece6d3cc53191ff55a382cd8bab223",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

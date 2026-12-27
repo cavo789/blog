@@ -31,5 +31,15 @@
     "195": "This tries to return from the script as if it were sourced; a sourced script succeeds, but running it directly fails, so this detects which happened.",
     "196": "If sourcing failed (sourced=0), the script was run directly instead of sourced, which is an error.",
     "201": "Now that the file is sourced, call the initialization function to set up all the logging infrastructure."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:08.172Z",
+    "hash": "f0deceb3cc468d34317302f8d0681afef3c08c79",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -17,5 +17,15 @@
     "29": "This gives the container access to Docker's control socket, allowing you to run Docker commands from inside the container (Docker-in-Docker).",
     "31": "The ${HOME} syntax substitutes your actual home directory path at runtime, so it points to wherever your user's home folder actually is on your machine.",
     "39": "This command runs an infinite loop that never exits, which keeps the container alive and ready for you to connect to it and work interactively."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:12.874Z",
+    "hash": "190fa72aa8ea22b3c50e0436add10ea12cdf9882",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

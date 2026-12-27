@@ -11,5 +11,15 @@
     "5": "main indique le fichier JavaScript que Node.js doit charger en priorité quand le projet est importé comme module par un autre projet.",
     "7": "Cette entrée scripts crée une commande raccourcie : en tapant npm start, on exécute node main.js sans avoir à taper la commande complète.",
     "10": "Le caret (^) signifie que npm peut installer n'importe quelle version 6.x.x d'oracledb tant qu'elle est compatible, mais pas la version 7.0.0 ou supérieure."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:50.985Z",
+    "hash": "b7f7ceb8bab912c64e6849f6172af6cab61e8cb2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

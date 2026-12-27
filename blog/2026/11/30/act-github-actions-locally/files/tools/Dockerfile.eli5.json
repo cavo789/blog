@@ -18,5 +18,15 @@
     "18": "This line inside the heredoc configures act to use the Node.js 24 image as the default runner instead of prompting the user to choose one.",
     "21": "WORKDIR sets the default directory where act will run, so workflows execute in /workspace.",
     "22": "ENTRYPOINT makes 'act' the main command that runs when the container starts, so you can pass act arguments directly to 'docker run'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:16.130Z",
+    "hash": "400477f94e410b47493be5fd0a6eb0e71a4744fd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

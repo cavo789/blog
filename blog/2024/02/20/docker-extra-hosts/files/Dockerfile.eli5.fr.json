@@ -9,5 +9,15 @@
   "summary": "Ce Dockerfile crée une image Docker basée sur Alpine Linux 3.25, puis installe l'outil curl dans le conteneur en utilisant le gestionnaire de paquets apk. Alpine est choisi pour sa petite taille, ce qui rend l'image finale légère et rapide à télécharger.",
   "explanations": {
     "3": "Le flag --no-cache indique à apk de ne pas stocker les fichiers de cache des paquets après installation, ce qui réduit la taille finale de l'image Docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:47.884Z",
+    "hash": "c869e49796a6a6bbe9bcd3cc2c13b56c7a399675",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

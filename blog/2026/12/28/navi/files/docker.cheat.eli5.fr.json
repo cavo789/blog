@@ -12,5 +12,15 @@
     "7": "L'option -u root force l'exécution en tant qu'utilisateur root; sans cela, bash s'exécuterait avec l'utilisateur par défaut du conteneur.",
     "10": "On formate les images pour afficher la taille puis le nom, pipe dans sort avec -rh pour trier par taille numérique en ordre inverse (plus grand en premier).",
     "12": "C'est une déclaration pour un compléteur de shell: quand tu tapes <container>, il remplace par la liste des noms de conteneurs en exécution fournie par docker ps."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:35.045Z",
+    "hash": "a9c4665072c82752f7b5eaa23ff748811f1e5917",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

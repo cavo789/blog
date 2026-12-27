@@ -10,5 +10,15 @@
     "3": "This copies all files from your current directory on your computer into /var/www/html, which is the standard location Apache serves web files from.",
     "5": "This renames the production-ready PHP configuration file (php.ini-production) to the active configuration name (php.ini) so Apache uses those production settings instead of development defaults.",
     "7": "This switches the user context so that when the container runs, processes execute as 'www-data' (a non-root user) rather than root, which is a security best practice."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:17.868Z",
+    "hash": "6f04b131de97f176f9dcbbfd61e5641bdd44a617",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

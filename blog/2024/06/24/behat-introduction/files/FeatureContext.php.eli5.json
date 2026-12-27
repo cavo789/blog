@@ -14,5 +14,15 @@
     "28": "ChromeDriver is the actual bridge that talks to Chrome; it's what makes the browser do things like clicking and typing.",
     "29": "This URL points to where ChromeDriver is running (localhost on port 9222, which is Chrome's debugging protocol port).",
     "44": "PendingException is a Behat convention that means this step definition is recognized but not yet implemented—tests will skip rather than fail."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:09.808Z",
+    "hash": "255ffd3e5c601d4603b705f169b783b06b52a27c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -19,5 +19,15 @@
     "49": "WORKDIR /root/demo définit le répertoire de travail par défaut pour les commandes RUN et CMD suivantes, et pour tout utilisateur qui lance le conteneur.",
     "52": "PS1=... personnalise le prompt du bash avec un emoji baleine, la couleur jaune, le nom d'utilisateur en cyan, et le chemin courant pour signaler clairement qu'on est dans un conteneur.",
     "54": "CMD [\"/bin/bash\", \"-i\"] lance un shell bash interactif quand le conteneur démarre, permettant à l'utilisateur d'exécuter des commandes manuellement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:25.263Z",
+    "hash": "cdc71b1647fec434cf03a182b5903541938a772f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "24": "docker-compose* exclut tous les fichiers commençant par docker-compose (docker-compose.yml, docker-compose.override.yml, etc.).",
     "27": "Le point d'exclamation ! inverse la règle : ceci dit « n'exclus pas composer.json malgré la règle précédente **/compose* ».",
     "30": "Dockerfile* exclut tous les fichiers Dockerfile et ses variantes (Dockerfile.prod, Dockerfile.dev, etc.)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:32.781Z",
+    "hash": "493ac4824b46b7a365aa4965339adaf07400b420",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

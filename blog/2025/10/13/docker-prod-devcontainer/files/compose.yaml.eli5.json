@@ -14,5 +14,15 @@
     "16": "Maps port 8000 on your computer to port 8000 inside the container, so you can open the application at http://localhost:8000.",
     "17": "Runs the container as user ID 1001 with group ID 1001 instead of root, which is a security best practice.",
     "19": "Prevents the container from gaining new privileges, even if a process inside tries to escalate permissions—another security hardening measure."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:17.529Z",
+    "hash": "d5f77b25d1c850eb0b6cd79773424660b88d9240",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

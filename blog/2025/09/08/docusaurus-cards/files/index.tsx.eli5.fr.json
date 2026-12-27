@@ -19,5 +19,15 @@
     "97": "flex: 1 fait que ce conteneur s'étire pour remplir tout l'espace disponible, poussant le footer du card vers le bas.",
     "126": "La classe col col--3 prend 1/4 de la largeur (3 sur 12 colonnes), différente du layout \"small\" qui utilise col--4.",
     "131": "aria-label fournit une description textuelle pour les lecteurs d'écran, ce qui est important car le titre est suivi d'une flèche qui ne décrit pas vraiment l'action."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:18.403Z",
+    "hash": "a8643bce688b8ba0ea8a71bc532b250964dfc1cf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

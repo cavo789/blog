@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This creates an array variable called 'plugins' that will hold multiple plugin names.",
     "4": "zsh-autosuggestions is a Zsh plugin that suggests commands based on your history as you type, helping you complete commands faster."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:28.237Z",
+    "hash": "de930a018b3474d20af610be63ba074d65e20500",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

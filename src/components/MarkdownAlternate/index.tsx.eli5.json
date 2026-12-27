@@ -11,5 +11,15 @@
     "14": "useBlogPost() is a Docusaurus hook that gives us metadata about the current blog post we're rendering, like its URL path. We're extracting just the metadata part.",
     "21": "We're building a URL by taking the post's permalink and appending .md to it — so if the article is at /blog/my-post, the Markdown mirror is at /blog/my-post.md.",
     "22": "The translate() function looks up a string in Docusaurus's translation system using that id, falling back to the message if no translation exists. This makes the link's title translatable to other languages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:42.715Z",
+    "hash": "1e9a741cd5fd657122cff3bbdf74da87abdd42fb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

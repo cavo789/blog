@@ -11,5 +11,15 @@
     "4": "This SQL command switches the database context to a specific pluggable database (a partition within Oracle) so subsequent commands run in that isolated environment.",
     "6": "The `@` symbol in sqlplus means 'execute this SQL script file', so this line runs the hr_create.sql script to set up the HR table structure.",
     "7": "Similar to line 6, this runs the hr_populate.sql script to fill the HR tables with sample data."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:56.170Z",
+    "hash": "edd6fe53c3e817fb5879545b59d3079db62dc660",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

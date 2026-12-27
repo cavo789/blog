@@ -9,5 +9,15 @@
   "summary": "Ce snippet de configuration Docker Compose monte le répertoire SSH de l'utilisateur hôte dans le conteneur pour que l'application puisse accéder aux clés SSH. La variable d'environnement ${HOME} se résout au répertoire personnel de l'utilisateur, ce qui rend la configuration portable entre différentes machines.",
   "explanations": {
     "7": "${HOME} est une variable d'environnement qui représente le répertoire personnel de l'utilisateur sur la machine hôte; Docker substitue cette valeur au moment de l'exécution, et le format gauche:droite indique qu'on monte le dossier ~/.ssh de l'hôte vers /root/.ssh dans le conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:10.559Z",
+    "hash": "6f0983284044f4c13abdff81cb723c8f0c3431a5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

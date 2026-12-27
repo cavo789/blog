@@ -9,5 +9,15 @@
   "summary": "Ce snippet CSS masque les titres des callouts dans les présentations Reveal en les supprimant du flux d'affichage. C'est une personnalisation de thème pour épurer l'interface en retirant les étiquettes des boîtes de contenu particulier.",
   "explanations": {
     "2": "display: none supprime complètement l'élément de la page, comme s'il n'existait pas — il ne prend pas de place et n'est pas visible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:23.557Z",
+    "hash": "ca3285d9135f82e82b00e6bcd905881d9ba095a6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

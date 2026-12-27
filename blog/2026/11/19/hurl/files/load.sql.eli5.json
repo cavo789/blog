@@ -11,5 +11,15 @@
     "2": "unnest() flattens nested arrays in the JSON data so each product becomes its own row; recursive := true means it keeps flattening nested structures at any depth.",
     "3": "read_json_auto() loads the JSON file and automatically figures out the column names and types based on what it finds.",
     "5": "count(*) counts rows (products) and sum(stock) adds up the stock values to get a total inventory amount per category."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:46.622Z",
+    "hash": "bd9be4e422774aebf330dde9cbdf68a29a57e0ef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

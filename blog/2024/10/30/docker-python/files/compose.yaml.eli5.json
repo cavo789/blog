@@ -14,5 +14,15 @@
     "27": "This mounts the current directory (.) from your computer into the container at the path stored in DOCKER_APP_HOME, so code changes on your machine are immediately visible inside the container.",
     "29": "This creates a persistent volume that survives container restarts, storing VSCode's extensions so you don't have to reinstall them every time you restart the container.",
     "31": "Similarly, this volume stores bash command history, so your terminal history persists between container sessions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:57.150Z",
+    "hash": "4da66fba3ead890698844ddac858ccd9e58fd307",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

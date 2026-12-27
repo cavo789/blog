@@ -9,5 +9,15 @@
   "summary": "Ce script bash démarre mais est incomplet — il déclare une fonction sans nom ni corps, ce qui causera une erreur de syntaxe lors de l'exécution.",
   "explanations": {
     "3": "Le mot-clé 'function' en bash introduit la déclaration d'une fonction, mais il manque le nom de la fonction et les accolades qui contiendraient son code."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:34.989Z",
+    "hash": "c64972c6a88d8d38317e0facba2b1a23e7483577",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

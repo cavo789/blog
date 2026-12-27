@@ -19,5 +19,15 @@
     "58": "The print stylesheet ensures that when someone prints the documentation, only the main content appears in a nicely formatted way without the distracting sidebars and navigation.",
     "64": "A multi-stage build means the Docker image is constructed in multiple steps—first compiling/installing everything, then copying only the final artifacts into a smaller production image to save space.",
     "70": "The documentation folder is mounted as read-only (`:ro`) so the running application cannot accidentally modify the user's original Markdown files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:28.316Z",
+    "hash": "b9ffc9140c08ba6e2377cad3376bd047abdf78f8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

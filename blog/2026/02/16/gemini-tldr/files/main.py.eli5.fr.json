@@ -23,5 +23,15 @@
     "121": "end='' supprime le saut de ligne et flush=True affiche immédiatement le message, utile pour afficher un état qui sera écrasé à la ligne suivante.",
     "125": "On teste si la chaîne 'SKIPPED' apparaît dans status plutôt que de vérifier l'égalité exacte, car le status complet peut contenir plus de détails.",
     "127": "\\r retourne au début de la ligne courante, ce qui permet de remplacer le message 'Processing' par le résultat final."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:39.850Z",
+    "hash": "d57d331baac6a31db9c7847f6a0573bedda70a34",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

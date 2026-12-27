@@ -14,5 +14,15 @@
     "14": "Instead of opening an empty editor, VS Code will start by showing the terminal so you can immediately run commands.",
     "16": "These are VS Code extensions that will be automatically installed in the container—Python support and Pylance (a language intelligence tool).",
     "19": "After the container starts, this command runs automatically to download and install all Python packages listed in your requirements.txt file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:44.606Z",
+    "hash": "791b1e5b7278cec9a7f7b432f3f9e65cf398f0c3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

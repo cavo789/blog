@@ -7,5 +7,15 @@
   "lang": "python",
   "textLang": "fr",
   "summary": "Ce snippet affiche simplement un message texte à l'écran pour montrer que c'est du code Python qui fonctionne.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:47.321Z",
+    "hash": "8cebeb653aa04d245b0bad6061137bbbf6a4176f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

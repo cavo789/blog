@@ -12,5 +12,15 @@
     "5": ".PHONY tells Make that 'bash' is not a real file to create, just a command label — this prevents Make from getting confused if a file named 'bash' exists.",
     "7": "The @ symbol suppresses echoing the command itself to the output. The printf uses ANSI escape codes (\\e[1;...m) to print the help text in bold yellow, then resets the color with \\e[0m.",
     "18": "The colon after 'deploy' means this target depends on 'build' — Make will run the build target first before running deploy's commands."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:04.822Z",
+    "hash": "6eeefaa2502784dbe36fc93b2c3d52ac910d6a33",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

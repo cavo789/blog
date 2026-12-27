@@ -13,5 +13,15 @@
     "14": "This makes the sniffer display where each error comes from (which rule in the standard triggered the violation).",
     "16": "This points to a custom phpcs.xml configuration file that defines your team's specific PHP coding style rules instead of using a generic preset.",
     "22": "This installs the phpsab extension in VS Code, which is the plugin that integrates all these PHP quality tools into the editor."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:30.751Z",
+    "hash": "15c414edabf518d65517e5112178a586d7fea283",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "7": "useBlogPost() est un hook qui retourne des informations sur l'article courant, notamment isBlogPostPage qui indique si on est sur la page dédiée à cet article ou juste un aperçu.",
     "11": "On applique l'ID seulement si isBlogPostPage est vrai, sinon on passe undefined, ce qui signifie que l'attribut id ne sera pas présent du tout.",
     "12": "clsx combine plusieurs noms de classe CSS en une seule chaîne, en gérant les cas où certains seraient undefined ou faux — ici on combine toujours 'markdown' avec la className passée en prop."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:08.530Z",
+    "hash": "a3d4edf57d5d53968e278d5896e5aaee94d77d8e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

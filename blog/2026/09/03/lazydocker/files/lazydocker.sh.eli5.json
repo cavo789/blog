@@ -19,5 +19,15 @@
     "37": "If a custom config file is found, we add the volume mount syntax to the array so it gets passed to docker run.",
     "40": "The --rm flag deletes the container after it exits, -it keeps it interactive with a terminal attached, and the -v flags mount volumes.",
     "43": "This unpacks the config_mount array into the docker run command; if the array is empty, nothing gets added, but if it has content, it gets inserted here."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:07.290Z",
+    "hash": "5a2d58f3a4ad7a7418abc46610b9c1bfc7a343a4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

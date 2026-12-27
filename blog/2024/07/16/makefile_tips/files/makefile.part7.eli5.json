@@ -9,5 +9,15 @@
   "explanations": {
     "3": "This runs the php-cs-fixer executable from the vendor directory, which is a tool that automatically fixes PHP code style issues.",
     "10": "The 'exit 2' terminates the script with error code 2 before the echo statement ever runs, so that message will never be printed; this appears to be either a bug or intentional error handling."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:49.167Z",
+    "hash": "2b318954530d6a0ba20b1a57fc305f7c8d85706a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

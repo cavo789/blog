@@ -8,5 +8,15 @@
   "summary": "This change adds the --parallel flag to a Pest testing command running inside a Docker container. This tells Pest to run tests in parallel across multiple processes instead of sequentially, which speeds up test execution.",
   "explanations": {
     "2": "The --parallel flag tells Pest to distribute tests across multiple CPU cores, running them concurrently rather than one after another, making the test suite finish faster."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:44.077Z",
+    "hash": "591ab8d46f5b561ada629b17b6d9917adbcfa678",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

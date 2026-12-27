@@ -14,5 +14,15 @@
     "28": "Le répertoire courant du projet est monté dans le conteneur à /workspaces/blog_analyzer, permettant à l'éditeur d'accéder et modifier les fichiers.",
     "29": "depends_on garantit que le service ollama démarre avant app, car app en dépend pour fonctionner.",
     "32": "sleep infinity garde le conteneur app en fonctionnement indéfiniment, sinon il s'arrêterait immédiatement après le démarrage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:47.414Z",
+    "hash": "7c02a35427ee2e22771449748ded3ccb78f0c68b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

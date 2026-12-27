@@ -10,5 +10,15 @@
     "3": "The function parameter has a default value of an empty string, so if you call sayHello() without arguments, $firstname will be empty rather than causing an error.",
     "5": "This is a ternary operator—a compact if-else. It checks if $firstname is empty; if so, return 'Hello World!', otherwise return 'Hello ' concatenated with the name using the dot operator.",
     "8": "The echo statement sends the returned string from sayHello() directly to output; since no argument was passed, it uses the default empty string and prints 'Hello World!'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:07.798Z",
+    "hash": "583c7f20ecd82fe603a89effa6a8c745f3f380f8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

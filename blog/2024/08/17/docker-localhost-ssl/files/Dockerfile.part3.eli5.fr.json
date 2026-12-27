@@ -13,5 +13,15 @@
     "5": "rm -rf /var/lib/apt/lists/* supprime les fichiers de cache du gestionnaire de paquets pour réduire la taille de l'image Docker.",
     "7": "COPY copie le certificat SSL du répertoire ssl local vers l'emplacement /etc/nginx/ssl/ à l'intérieur du conteneur.",
     "8": "COPY copie la clé privée SSL du répertoire ssl local vers le répertoire ssl du conteneur nginx."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:59.427Z",
+    "hash": "c1af95811cabe983a3fd1f0379ffa0c1a553ae2d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "2": "run exécute la commande echo « hello » et capture sa sortie et son code de retour pour les assertions suivantes.",
     "3": "assert_output vérifie que la sortie capturée par run correspond exactement à la chaîne « hello ».",
     "4": "assert_success vérifie que la commande exécutée par run s'est terminée avec un code de retour de succès (0)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:52.527Z",
+    "hash": "88c56d325886baf132adcf3b0df18c523f2d7fa7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

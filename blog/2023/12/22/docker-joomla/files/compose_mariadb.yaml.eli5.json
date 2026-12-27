@@ -15,5 +15,20 @@
     "12": "The password Joomla uses to connect to the database. It must match the one set in the database service; replace example with a real password outside a local test.",
     "13": "The depends_on ensures the joomladb service starts before the joomla service, preventing connection errors at startup.",
     "18": "MariaDB is a database system similar to MySQL; version 11.4 is specified to ensure consistency across deployments."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:09.129Z",
+    "hash": "f3f79145010050658be80423dc6c3152d97245cf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "13": {
+        "verdict": "wrong",
+        "reason": "depends_on only orders container startup; it does not wait for the database to be ready, so it does not prevent connection errors at startup."
+      }
+    }
   }
 }

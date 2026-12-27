@@ -13,5 +13,15 @@
     "9": "The 'run' keyword executes the command (echo \"hello\") and captures its output and exit status so assertions can check them.",
     "10": "This asserts that the output from the previous 'run' command exactly matches the string 'hello'.",
     "16": "The --regexp flag tells assert_output to treat the argument as a regular expression pattern instead of a literal string, so it matches either 'Simple.bats' or 'simple.bats'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:10.644Z",
+    "hash": "93cfe3f6f7c70be2329230b656399001253d76e5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

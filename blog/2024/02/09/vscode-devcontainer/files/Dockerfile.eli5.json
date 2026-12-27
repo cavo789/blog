@@ -25,5 +25,15 @@
     "68": "docker-php-ext-install is a helper script from the PHP image that compiles and enables the zip extension for PHP.",
     "69": "docker-php-source delete removes the PHP source code that was used for compilation, shrinking the final image size.",
     "71": "These commands clean up package manager caches and temporary files to reduce the image size."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:07.975Z",
+    "hash": "6d72d4a38d9920dad076028c58739a3c132aca91",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

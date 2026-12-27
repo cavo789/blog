@@ -18,5 +18,15 @@
     "46": "assert_output with a string checks that the command's output exactly matches this error message.",
     "54": "Defining docker() as a function here temporarily overrides the real docker command for this test only, letting us control what it returns without needing actual Docker installed.",
     "74": "assert_output --partial checks that the output contains this text somewhere within it, rather than matching the exact full output."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:37.387Z",
+    "hash": "54805c8ad8cec9cc3eda8b92163159b098606d5b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

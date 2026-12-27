@@ -12,5 +12,15 @@
     "9": "This mounts Docker's control socket from your host machine into the container, allowing the containerized app to manage Docker containers on your host.",
     "10": "This creates a persistent named volume that survives container restarts, storing lazydocker's configuration files.",
     "19": "By explicitly naming the volume instead of letting Docker auto-name it, the wrapper script can reliably find and reuse the same volume across different container runs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:54.170Z",
+    "hash": "67bb92d39d34939092f485ba850005bff6672fbe",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

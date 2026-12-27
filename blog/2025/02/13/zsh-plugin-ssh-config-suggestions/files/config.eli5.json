@@ -13,5 +13,15 @@
     "5": "This creates another named profile for a test environment on a different IP, following the same pattern as the production one above.",
     "9": "Here's a third host entry showing that multiple applications can share the same physical server (same IP as production) but use different usernames.",
     "13": "This final host entry represents a legacy system, probably older software that still needs SSH access."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:00.589Z",
+    "hash": "00890240ad98bd8547da6f3cae27ad0eb3253628",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

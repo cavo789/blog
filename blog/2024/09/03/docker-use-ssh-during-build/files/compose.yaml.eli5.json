@@ -12,5 +12,15 @@
     "12": "This passes a regular build argument (not a secret) that tells the container what the SSH key filename is called, so the build process knows which key to use.",
     "15": "This is where you define the actual secrets at the top level—it's like saying 'here's where Docker can find these sensitive files on my computer'.",
     "19": "This tells Docker that the secret named `my_ssh_key` should be loaded from the SSH key file at `${HOME}/.ssh/id_ed25519` on the host machine (the `${HOME}` gets replaced with your actual home directory)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:22.466Z",
+    "hash": "4c06c1ab7de2d41035df10de3e2e3bc4fae95411",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

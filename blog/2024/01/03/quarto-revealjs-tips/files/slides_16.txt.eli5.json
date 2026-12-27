@@ -9,5 +9,15 @@
   "explanations": {
     "3": "The 'format' key tells Quarto what kind of output to create — in this case a reveal.js presentation (a popular JavaScript framework for making slideshows).",
     "5": "Setting 'navigation-mode' to 'vertical' means the slide navigation will work top-to-bottom, so Slide 1.1 appears below Slide 1 rather than to the side."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:51.452Z",
+    "hash": "525525617433b30f3302e3de6faeefca121edb67",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

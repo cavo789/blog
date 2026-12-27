@@ -11,5 +11,15 @@
     "4": "The @object_type decorator tells Dagger that this class is a reusable component in a pipeline that can be called from other systems.",
     "6": "The @function decorator marks this method as a Dagger function that can be invoked as a pipeline step.",
     "7": "Annotated[Directory, DefaultPath(\"src\")] means the source parameter expects a directory, but if none is provided, it defaults to looking for a folder named 'src'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:21.823Z",
+    "hash": "1c8e924c457c83e05012e91ffd2dbf72d4dadac8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

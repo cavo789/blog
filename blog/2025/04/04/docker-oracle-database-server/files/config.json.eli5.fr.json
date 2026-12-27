@@ -11,5 +11,15 @@
     "2": "La clé \"auths\" est la section standard de Docker config.json qui contient les informations d'authentification pour chaque registry.",
     "3": "container-registry.oracle.com est l'URL du registry Oracle ; l'objet vide {} signifie qu'aucun credential n'est actuellement stocké pour ce registry.",
     "4": "https://index.docker.io/v1/ est l'endpoint du registry Docker Hub ; l'objet vide {} indique également l'absence de credential configuré pour le moment."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:33.128Z",
+    "hash": "e383f763381ddcec5003562984ec3b24bf12380a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

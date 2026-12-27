@@ -48,5 +48,20 @@
     "494": "We add a hit padding zone around each node so you can hover near it without being dead-center—makes it easier to click on small nodes.",
     "495": "We check if the cursor position falls within the padded circle using the distance formula; if it does, we found the hovered node.",
     "516": "We use withBaseUrl to prefix the permalink with the current locale, so clicking in the French build goes to /fr/blog/x, not /blog/x."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:12.802Z",
+    "hash": "b3714b4445e41f70027e19fa14b5a662306cc8b2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "73": {
+        "verdict": "wrong",
+        "reason": "EDGE_ALPHA only maps edge types to alpha/transparency; line thickness is in the separate EDGE_WIDTH constant, not in this object."
+      }
+    }
   }
 }

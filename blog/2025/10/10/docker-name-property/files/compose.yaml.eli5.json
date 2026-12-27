@@ -12,5 +12,20 @@
     "10": "This maps port 5230 on your computer to port 5230 inside the container, so you can access the memos service via localhost:5230.",
     "12": "This creates a named volume that stores the memos data from inside the container (/var/opt/memos) to a folder called 'data' on your computer, so the data persists even if the container is deleted.",
     "13": "This tells Docker to automatically restart the container if it crashes, unless you manually stop it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:23.096Z",
+    "hash": "ae6287c1ebb736666c789ec7ca8ec6e2b0aa6366",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "12": {
+        "verdict": "wrong",
+        "reason": "The text calls it a named volume, but ./data:/var/opt/memos is a bind mount of a local host directory, not a named Docker volume."
+      }
+    }
   }
 }

@@ -21,5 +21,15 @@
     "155": "trap configure le gestionnaire WINCH pour appeler progress_bar::__change_column_size chaque fois que le terminal est redimensionné.",
     "159": "[[ $line =~ Progress=([[:digit:]]{1,}) ]] vérifie si la ligne contient « Progress= » suivi d'un ou plusieurs chiffres, et capture les chiffres dans BASH_REMATCH[1].",
     "167": "(return 0 2> /dev/null) && sourced=1 || sourced=0 teste si le script a été sourcé ou exécuté directement : return fonctionne uniquement dans un script sourcé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:26.503Z",
+    "hash": "80c1235993d0f1ea56053a3946e0984d670a62ca",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

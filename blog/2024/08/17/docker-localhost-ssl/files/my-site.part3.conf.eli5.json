@@ -12,5 +12,15 @@
     "11": "[::]:443 is the IPv6 equivalent of listening on port 443, so this server accepts both IPv4 and IPv6 connections.",
     "15": "This points to the public certificate file that proves this server's identity to clients connecting via HTTPS.",
     "16": "This is the private key that matches the certificate and must be kept secret; Nginx uses it to decrypt data and prove ownership of the certificate."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:41.290Z",
+    "hash": "eb1db9ee4290856dd8a457292d1516cca7319977",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

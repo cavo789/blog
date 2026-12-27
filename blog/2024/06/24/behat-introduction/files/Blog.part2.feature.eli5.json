@@ -12,5 +12,15 @@
     "4": "Given sets up the starting condition — the test begins with the user already on the homepage.",
     "5": "Then is an action step — the user performs a click on the Blog menu item.",
     "6": "Then is an assertion step — it verifies the expected outcome, that the URL changed to /blog."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:24.131Z",
+    "hash": "3ade6853fe0bc29f0a04e98d1eb86196b69c1bc2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

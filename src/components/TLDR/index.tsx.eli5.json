@@ -13,5 +13,15 @@
     "25": "useMemo caches the structured data object so it only recalculates when the children prop changes, avoiding unnecessary recreations.",
     "37": "We're inserting a JSON-LD script tag (a format search engines recognize) into the document head via Docusaurus's Head component.",
     "43": "The translate function pulls user-facing text from a localization system, allowing the aria-label to be translated to different languages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:52.073Z",
+    "hash": "f417258c76e1054aa6d336276a77bcb86dad5e09",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

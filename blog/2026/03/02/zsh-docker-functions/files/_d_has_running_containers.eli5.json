@@ -9,5 +9,16 @@
   "explanations": {
     "5": "docker ps -q -n 1 lists running containers (quiet mode, max 1 result), and -z checks if that output is empty—meaning no containers are running.",
     "6": ">&2 redirects the echo output to standard error instead of standard output, and \\033[0;33m...\\033[0m are ANSI escape codes that make the word 'Info:' display in yellow on compatible terminals."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:16.191Z",
+    "hash": "34ad553bee3b23d7c6c5b11eb647ad80f419c5b4",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The comment on line 4 says using 'read' is faster than piping to 'grep', not that parameter expansion is more efficient, and the code uses command substitution rather than 'read'."
+    },
+    "explanations": {}
   }
 }

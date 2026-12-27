@@ -12,5 +12,15 @@
     "9": "We're compiling the Go program with special flags: CGO_ENABLED=0 makes it not depend on C libraries, GOOS=linux targets Linux, -a forces a rebuild, and -ldflags removes debug symbols to shrink the binary.",
     "11": "We switch to 'scratch', which is Docker's name for a completely empty container with nothing in it—not even an operating system—so our final image only contains what we explicitly add.",
     "13": "We copy the compiled server binary from the builder stage into the scratch image, so the final container has only the executable and nothing else."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:06.592Z",
+    "hash": "188dfeeaa61ba7ca86c7e1db5b251273a6f24434",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

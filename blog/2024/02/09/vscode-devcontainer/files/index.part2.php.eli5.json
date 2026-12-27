@@ -10,5 +10,15 @@
     "5": "This checks if the firstname variable is empty (an empty string means nothing was passed in).",
     "8": "The dot (.) operator concatenates strings together, so this joins 'Hello ' with whatever name was provided.",
     "14": "This calls sayHello() without passing any argument, so firstname will be empty and the function will return 'Hello World!'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:46.323Z",
+    "hash": "63f080cf524137db2cdfe1a30345f87efee16335",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

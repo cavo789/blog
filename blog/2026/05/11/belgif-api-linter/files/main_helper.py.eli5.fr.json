@@ -18,5 +18,15 @@
     "114": "Cette fonction interne custom_openapi() remplace le générateur OpenAPI par défaut. Elle encapsule la logique pour générer et corriger le schéma, et elle peut accéder à la variable 'app' de la portée externe.",
     "115": "Cette vérification évite de régénérer le schéma à chaque fois — si un schéma a déjà été généré et mis en cache, on le retourne directement au lieu de refaire tout le travail.",
     "143": "Cette ligne remplace la méthode openapi de l'instance FastAPI par ta fonction custom_openapi(). Le # type: ignore[method-assign] indique au vérificateur de type d'ignorer l'avertissement selon lequel tu assigns une fonction à un endroit où la méthode originale était attendue."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:13.229Z",
+    "hash": "1567beb0efbae8e0f0dc4e5a216540da53df5db1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

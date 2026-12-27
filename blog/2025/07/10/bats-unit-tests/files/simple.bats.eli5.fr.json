@@ -12,5 +12,15 @@
     "5": "bats_load_library charge la bibliothèque bats-assert qui fournit les fonctions d'assertion comme assert_output et assert_success.",
     "9": "run exécute la commande echo et enregistre son résultat (code de sortie et output) pour qu'on puisse le vérifier ensuite.",
     "16": "assert_output --regexp compare la sortie avec une expression régulière au lieu d'une correspondance exacte, ici pour accepter 'simple.bats' ou 'Simple.bats'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:07.800Z",
+    "hash": "da9485810b74baeb1f7bec97371cc0ed9ecb72ca",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

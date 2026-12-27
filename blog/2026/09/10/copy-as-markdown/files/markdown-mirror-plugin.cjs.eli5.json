@@ -13,5 +13,15 @@
     "53": "frontMatter parses a string that has YAML metadata at the top (like `slug: my-post`) followed by the actual content, splitting it into attributes (the parsed YAML as an object) and body (the content below).",
     "64": "This removes the Docusaurus 'truncate' marker that tells the homepage to show only a preview, then trims whitespace and adds back a single newline at the end.",
     "67": "recursive: true ensures parent directories are created if they don't exist yet, so we don't crash when writing to a path with missing folders."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:12.909Z",
+    "hash": "4464a76d4c9bfa3302ebed5a5c97620e07512b4b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

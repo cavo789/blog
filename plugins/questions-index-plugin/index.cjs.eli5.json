@@ -29,5 +29,20 @@
     "263": "JSON.stringify(entries) converts the array of question objects to JSON text; this plain file is served as an HTTP asset, not bundled into JavaScript.",
     "269": "actions.createData() registers a data file that Docusaurus will bundle; await ensures the file is written before we reference it in the next step.",
     "276": "normalizeUrl() concatenates URL segments into a single route path, handling leading/trailing slashes; baseUrl ensures the route works under non-English locales."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:57:02.571Z",
+    "hash": "dd7b113b86bcfdc48d26bb82e38b0af2d1a4abd3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "142": {
+        "verdict": "wrong",
+        "reason": "The catch block does not silently skip the sidecar; it logs a console.warn before continuing."
+      }
+    }
   }
 }

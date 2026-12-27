@@ -11,5 +11,15 @@
     "8": "The context: . tells Docker to build the image using files from the current directory (the dot means current directory).",
     "10": "The args section defines build-time variables that get passed to the Dockerfile during the image build process.",
     "12": "This passes the PHP_VERSION variable to the Dockerfile, defaulting to version 8.3 with Apache if the PHP_VERSION environment variable isn't already set."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:17.065Z",
+    "hash": "490bee9b821d3fcc8e97055684e2959ae949e5f2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

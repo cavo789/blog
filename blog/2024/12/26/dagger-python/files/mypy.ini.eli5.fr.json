@@ -18,5 +18,15 @@
     "20": "warn_redundant_casts signale les conversions de type inutiles qui n'ont aucun effet.",
     "21": "warn_unused_ignores met en évidence les directives qui ignorent des erreurs mypy mais qui ne sont pas nécessaires.",
     "23": "python_version indique à mypy la version de Python cible pour adapter sa vérification."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:14.261Z",
+    "hash": "14782ac7fd751d718f572b18c1cd2516d8c39715",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

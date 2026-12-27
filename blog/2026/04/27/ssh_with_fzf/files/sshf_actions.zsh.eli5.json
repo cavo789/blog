@@ -28,5 +28,20 @@
     "125": "Line 2 of the fzf output contains the actual selected host line.",
     "128": "If a keyboard shortcut key was pressed (like ctrl-a or ctrl-h), call sshf_actions to handle it instead of connecting.",
     "133": "ssh -G outputs the fully resolved SSH configuration for the selected host, which we then parse to get the actual username, hostname, and key file to use."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:23.757Z",
+    "hash": "b36b72b24fe8538316488388983d1b1f53d5ee17",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "100": {
+        "verdict": "wrong",
+        "reason": "--delimiter defines the field separator used for placeholders such as {2}; it does not split the display so the left part is in the main list and the right part in the preview."
+      }
+    }
   }
 }

@@ -14,5 +14,15 @@
     "73": "_ollama_query envoie le prompt au modèle local et récupère la réponse générée; de nouveau, || return 1 quitte la fonction si le modèle n'est pas disponible.",
     "80": "read -k1 capture un seul caractère au clavier sans attendre d'appui sur Entrée, ce qui permet une réponse rapide de l'utilisateur.",
     "84": "git commit -m utilise directement le message généré, tandis que git commit -e -m ouvre l'éditeur pour que l'utilisateur puisse modifier le message avant validation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:34.786Z",
+    "hash": "a4a098a7d5ab1f371e40ede6f7fdad044923f031",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

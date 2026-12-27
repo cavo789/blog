@@ -14,5 +14,20 @@
     "19": "The 'sleep infinity' command keeps the container running indefinitely so you can execute other commands inside it; without this, the container would exit immediately.",
     "22": "This references a pre-built Docker image from Docker Hub (erikvl87 is the username, languagetool is the image name).",
     "25": "This tells the LanguageTool Java application where to find grammar rule files; the /ngrams path is inside the container and maps to the named volume defined below."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:23.286Z",
+    "hash": "889b7d83291e087b995d194b38147b1522726003",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "25": {
+        "verdict": "wrong",
+        "reason": "The variable is a languageModel path for ngram/language-model data, not a location for grammar rule files."
+      }
+    }
   }
 }

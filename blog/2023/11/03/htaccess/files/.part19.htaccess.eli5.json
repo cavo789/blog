@@ -11,5 +11,15 @@
     "3": "AuthUserFile points to the actual password file on the server that contains the list of valid usernames and encrypted passwords.",
     "5": "The <Files> directive means the authentication rules inside only apply to files matching that pattern — in this case, just the confidential.md file.",
     "6": "Require valid-user is the actual permission rule: it says only users who have successfully logged in (provided valid credentials) can access this file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:58.210Z",
+    "hash": "ab512669861775afc29ef2e197b511ce96fd98a2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

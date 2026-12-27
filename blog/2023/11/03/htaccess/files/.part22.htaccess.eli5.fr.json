@@ -9,5 +9,15 @@
   "summary": "Ce fichier .htaccess configure une redirection HTTP permanente (code 301) qui envoie les visiteurs accédant à /old.php vers http://www.yoursite.com/new.php. C'est utile pour migrer du contenu vers une nouvelle URL tout en préservant le classement SEO et en informant les navigateurs que le changement est définitif.",
   "explanations": {
     "1": "RedirectPermanent envoie un code de statut 301 (moved permanently) au navigateur, lui disant que la vieille page a été déplacée de manière permanente vers la nouvelle adresse."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:15.277Z",
+    "hash": "2f8056b9ea0fdabd6f14903aee21e871cdc8bf6e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

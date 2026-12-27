@@ -10,5 +10,15 @@
   "explanations": {
     "6": "Relie le port 80 de votre machine au port 80 du conteneur : c'est le port HTTP standard, utilisé par les adresses en http://.",
     "10": "volumes monte le répertoire ./src du système hôte dans le chemin /usr/local/apache2/htdocs du conteneur, permettant à Apache de servir les fichiers locaux."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:07.264Z",
+    "hash": "050d8dfe72245415e2983af2b4f731a2c8428e8b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "15": "-I tells curl to fetch only the HTTP headers, not the full response body, which is faster when you just want to check the status code.",
     "19": "This test intentionally omits the nonce field to verify the API rejects unauthenticated requests.",
     "27": "This test uses an invalid type value (\"question\" instead of an allowed type like \"typo\") to verify the API validates input correctly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:10.647Z",
+    "hash": "fdb2c0b72c136ab542857fc0f0020607a6f3aef8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

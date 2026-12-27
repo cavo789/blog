@@ -10,5 +10,15 @@
     "2": "This imports a custom Docusaurus plugin from a local file that handles creating routes for a series of pages (like chapters in a book).",
     "12": "This tells Docusaurus to not treat broken links as errors during the build process, since the dynamic routes created by our custom plugin won't be recognized by the built-in link checker.",
     "16": "This registers the imported plugin into Docusaurus's plugin system; the empty object `{}` would be where you'd pass configuration options to that plugin if it needed any."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:46.086Z",
+    "hash": "b906c8283025f3c80702b4c253b89ac189f224a4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

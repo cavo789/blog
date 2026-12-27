@@ -16,5 +16,16 @@
     "22": "user-service connects to both backend (to receive requests from api-gateway) and database (to reach Redis and PostgreSQL directly).",
     "29": "The pg_data volume stores PostgreSQL's actual database files at the container's /var/lib/postgresql/data directory.",
     "41": "Explicitly setting driver: bridge means the database network uses Docker's bridge driver, though that's the default anyway."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:08.901Z",
+    "hash": "86684dc1dafefaf8fee4270758eb416167ec21a2",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file defines six services (nginx-proxy, api-gateway, auth-service, user-service, db-primary, redis-cache), not five."
+    },
+    "explanations": {}
   }
 }

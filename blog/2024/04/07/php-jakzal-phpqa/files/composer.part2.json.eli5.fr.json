@@ -10,5 +10,15 @@
   "explanations": {
     "3": "La description explique le rôle du plugin : il normalise les fichiers composer.json, c'est-à-dire qu'il formate et organise leur contenu selon des conventions standardisées.",
     "4": "Le type \"composer-plugin\" indique à Composer que ce paquet est un plugin capable d'étendre les fonctionnalités de Composer lui-même, plutôt qu'une simple bibliothèque."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:22.577Z",
+    "hash": "82d79129bc1dd58e1ea451c8adb97500acc5cec6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "4": "An empty array means no related articles have been suggested for this Docker introduction piece yet.",
     "8": "This array contains one suggested link, meaning the local LLMs article should reference the Ollama getting-started guide.",
     "16": "This creates a bidirectional reference: the Ollama article links back to the local LLMs article, so readers can navigate between these related topics in both directions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:17.299Z",
+    "hash": "2272a6839ab838c33d4aba9b61242b516b8887c6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

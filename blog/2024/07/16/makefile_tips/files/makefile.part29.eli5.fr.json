@@ -10,5 +10,15 @@
   "explanations": {
     "1": "La directive include importe les variables du fichier .env pour les utiliser dans ce Makefile.",
     "4": "Le @ empêche Make d'afficher la commande echo avant son résultat, donnant une sortie plus propre."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:52.151Z",
+    "hash": "8934abf1cca64bdb0a49235da01a800b57f3f156",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

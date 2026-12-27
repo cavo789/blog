@@ -23,5 +23,15 @@
     "69": "Window is the time window (120 seconds) in which Docker counts restart attempts; after this period, the counter resets.",
     "77": "Stop_grace_period gives the container up to 1 minute 30 seconds to shut down gracefully before Docker force-kills it.",
     "79": "Mounting docker.sock lets the visualizer container talk to the Docker daemon to see information about other containers."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:49.999Z",
+    "hash": "9a5478c6266048e5a2d7693192051798020aaa6f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

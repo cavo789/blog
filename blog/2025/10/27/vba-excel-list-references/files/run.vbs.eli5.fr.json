@@ -49,5 +49,20 @@
     "355": "UBound(arrFiles) retourne l'indice du dernier élément du tableau.",
     "357": "On concatène le dossier courant avec le nom du fichier pour obtenir le chemin complet.",
     "364": "Call cMSExcel.Open(True) ouvre le fichier en mode lecture seule (le True)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:50.119Z",
+    "hash": "b75e88bb8927c9a6d263ea68d0c6f87cabf2feb9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "85": {
+        "verdict": "wrong",
+        "reason": "Line 85 is an If checking oApplication Is Nothing, not On error Resume Next, which is on line 87."
+      }
+    }
   }
 }

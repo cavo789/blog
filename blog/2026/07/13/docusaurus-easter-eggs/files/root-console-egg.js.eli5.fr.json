@@ -14,5 +14,15 @@
     "8": "Cette chaîne CSS applique un style au texte du premier console.log : augmente la taille de la police à 18px, la rend gras et colore le texte en orange.",
     "12": "Cette chaîne CSS applique un style au texte du deuxième console.log : taille de police de 12px et couleur grise.",
     "14": "Le tableau vide [] en deuxième argument du useEffect signifie que cet effet n'a aucune dépendance, donc il s'exécute une seule fois au montage du composant et jamais après."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:25.815Z",
+    "hash": "970544d30025461b3b935bbadc99ac067270e491",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

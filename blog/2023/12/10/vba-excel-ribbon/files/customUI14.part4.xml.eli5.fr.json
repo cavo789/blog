@@ -10,5 +10,15 @@
   "explanations": {
     "1": "Cette ligne déclare le document XML et établit l'espace de noms (namespace) customUI spécifique à Microsoft Office, qui permet au système de reconnaître les éléments personnalisés.",
     "5": "L'élément tab crée un onglet dans le ruban Office avec l'identifiant TabHome, qui servira de point d'ancrage pour ajouter des contrôles comme des boutons."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:09.910Z",
+    "hash": "6896455dc12df96116f5dd2a0cc331886210c1e1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

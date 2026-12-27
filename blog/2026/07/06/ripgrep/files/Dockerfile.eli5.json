@@ -21,5 +21,15 @@
     "79": "We initialize a git repository in the demo folder so the sample files have git history, making the demo more realistic.",
     "80": "The -c flags set temporary git config values just for this one command so we can commit without a pre-configured user.",
     "90": "The -i flag makes the shell interactive and -l makes it a login shell, so it reads your configuration files when it starts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:57.636Z",
+    "hash": "1d2a274f88131104b421c39bfe60b2ed7339ddd2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "29": "We capture the output of normalize_name in the clean variable, but the || return 1 means if normalize_name fails (returns a non-zero status), this function immediately exits with that same failure status rather than continuing.",
     "31": "The ${lang,,} converts the language to lowercase so that 'EN', 'En', and 'en' all match the same case branch — the double comma is bash's lowercase conversion operator.",
     "52": "This checks whether the script is being run directly (BASH_SOURCE[0] equals the script name) versus being sourced by another script. If sourced, the functions are available but main() won't automatically run, letting test suites use the functions without interactive prompts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:02.974Z",
+    "hash": "933c65177295ef23c8c61f78f6711944f43f4343",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "1": "The 'services:' keyword tells Docker Compose that we're about to list the different containers we want to run.",
     "2": "We're naming this particular service 'joomla' so we can refer to it later and potentially link it to other services.",
     "3": "The 'image:' line specifies which pre-built Docker image to download and run — in this case, Joomla with PHP 8.4 and Apache already included."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:53.294Z",
+    "hash": "8e8257acb2488b5c50509a641d306c07e886f9b0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "10": "mkdir crée le répertoire et tous les répertoires parent si nécessaire. exist_ok=True empêche une erreur si le répertoire existe déjà.",
     "15": "tempfile.mktemp() génère un nom de fichier temporaire unique, et os.path.basename récupère juste le nom sans le chemin. joinpath combine ce nom avec notre répertoire.",
     "18": "L'expression with open crée le fichier et le ferme automatiquement après le bloc. Le pass signifie qu'on n'écrit rien dedans, on crée juste un fichier vide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:53.550Z",
+    "hash": "141b73e3056d8472e75636002794b01a559bdbf3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

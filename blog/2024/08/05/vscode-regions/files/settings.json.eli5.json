@@ -12,5 +12,20 @@
     "5": "foldEndRegex is a regular expression (a pattern) that matches the end marker more flexibly, allowing optional whitespace and other text after '#endregion'",
     "6": "foldStart is the literal text that marks where a foldable region begins—the '[NAME]' is a placeholder showing you can put a custom name there",
     "7": "foldStartRegex is the flexible pattern version that matches '# region' followed by optional whitespace and captures whatever text comes after it"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:45.241Z",
+    "hash": "69d307bb13ffb96e474c669cb9959d0e62cc11a8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "The code requires '# endregion' with a space, not '#endregion' as stated."
+      }
+    }
   }
 }

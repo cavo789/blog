@@ -18,5 +18,15 @@
     "16": "MacAddress est l'adresse physique (MAC) de l'interface virtuelle du conteneur sur ce réseau.",
     "17": "IPPrefixLen de 24 signifie un masque de sous-réseau /24, soit 255.255.255.0 — définit la portée du réseau local.",
     "21": "DNSNames liste les noms d'hôte associés à ce conteneur — « facade » (l'alias) et « 5abd45eecfa3 » (probablement l'ID court du conteneur)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:40.015Z",
+    "hash": "b8e3884b82c721f05c31fb8c2715df546fd9b4e6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

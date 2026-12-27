@@ -11,5 +11,15 @@
     "1": "[[runners]] crée un nouveau tableau de sections nommées 'runners' — c'est la syntaxe TOML pour définir un élément dans un tableau de tables.",
     "4": "[[runners.docker]] crée une sous-section imbriquée sous le runner actuel, spécifiquement pour configurer les options relatives à Docker.",
     "8": "volumes monte des chemins du système hôte à l'intérieur du conteneur Docker ; /var/run/docker.sock permet au conteneur d'utiliser le daemon Docker de l'hôte (Docker-in-Docker), et /builds:/builds rend accessible le répertoire des builds du projet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:07.380Z",
+    "hash": "5364fafd1270b3de3d570593e6df8a9ae093e4ce",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

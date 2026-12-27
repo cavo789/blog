@@ -10,5 +10,25 @@
   "explanations": {
     "1": "$(shell ...) exécute une commande shell et remplace le contenu par son résultat — ici find *.md -type f récupère la liste de tous les fichiers .md du répertoire courant et la stocke dans la variable concat.",
     "2": "Cette ligne lance le script concat.sh chaque fois que la cible concat est demandée; sans dépendances explicites, elle s'exécute toujours."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:56.707Z",
+    "hash": "063193b10f42b9cb1312cf44f06b089c39070934",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "concat is a target whose prerequisites are the found files, not a variable storing them."
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "The result of $(shell find ...) becomes the prerequisites of the concat target, not the value of a variable named concat."
+      },
+      "2": {
+        "verdict": "wrong",
+        "reason": "Line 1 does give the target explicit prerequisites via $(shell find ...), contrary to 'sans dépendances explicites'."
+      }
+    }
   }
 }

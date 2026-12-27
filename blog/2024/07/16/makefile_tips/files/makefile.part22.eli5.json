@@ -9,5 +9,15 @@
   "explanations": {
     "2": "The shell command `docker ps -a -q -f name=sonarqube -f status=running` lists container IDs matching the name 'sonarqube' with status 'running'; if the output is empty (the `ifeq` condition), the container isn't running.",
     "4": "$(_RED) is a variable that likely contains ANSI color codes to make the error message print in red; @printf outputs the message without echoing the command itself to the console."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:23.671Z",
+    "hash": "bad02ca18736a68d0b1922d87671e70e0fb564e3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

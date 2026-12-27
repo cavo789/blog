@@ -9,5 +9,15 @@
   "summary": "Cette configuration définit le comportement de la commande fetch dans git en activant l'option prune, qui supprime automatiquement les références locales aux branches distantes qui n'existent plus sur le serveur distant.",
   "explanations": {
     "2": "prune = true active le nettoyage automatique des branches de suivi distant qui ont été supprimées sur le serveur distant lors d'un fetch."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:59.132Z",
+    "hash": "7e15ab7fd661a0c1e85b8dd50c4c4c275db134b4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "1": "export default exporte cet objet comme valeur par défaut du module, ce qui signifie que tout fichier qui importe ce module recevra directement cet objet.",
     "5": "hideOnScroll: true indique au système de configuration que la navbar doit disparaître automatiquement quand l'utilisateur scrolle vers le bas."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:59.937Z",
+    "hash": "f553d36b16a61777393c58d173b6be4b91a82333",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

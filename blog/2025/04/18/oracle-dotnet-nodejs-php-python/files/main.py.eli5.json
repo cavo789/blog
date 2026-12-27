@@ -15,5 +15,15 @@
     "37": "fetchall() grabs all the results from the query at once and returns them as a list of tuples, where each tuple is one employee record.",
     "48": "This unpacks each tuple (which has 4 values) into the four variables, so we can access employee_id, first_name, etc. individually.",
     "55": "We check 'if cursor' because cursor might still be None if the connection failed, and we don't want to try closing something that was never created."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:48.035Z",
+    "hash": "0031377596eee965aab2ff9fecfd959862f03b1b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

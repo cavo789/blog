@@ -11,5 +11,15 @@
     "2": "sensible-browser est une commande qui ouvre l'URL fournie dans le navigateur web par défaut du système.",
     "5": "Le chemin /pipelines appelle le sous-dossier des pipelines CI/CD du dépôt, c'est généralement l'historique des builds.",
     "8": "Le chemin /-/wikis/home renvoie à la page wiki du dépôt Git, où est documenté le projet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:42.965Z",
+    "hash": "07816aa7b2f0fe1e42cfef7566fb33f532ca84fb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

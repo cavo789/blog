@@ -9,5 +9,15 @@
   "summary": "Ce fichier définit une diapositive Quarto avec une image centralisée qui s'étire pour remplir l'espace disponible, suivie d'un texte. La classe CSS .r-stretch fait en sorte que l'image s'adapte dynamiquement à la taille de la diapositive.",
   "explanations": {
     "5": "La syntaxe ![texte](fichier){.classe} est la syntaxe Markdown de Quarto pour insérer une image avec une classe CSS ; ici .r-stretch est une classe de présentation qui agrandit l'image pour occuper tout l'espace vertical disponible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:47.761Z",
+    "hash": "ea8246231f85d32998b13bf110974e67a8b88a97",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "11": "Si on n'est pas sur la page de l'article complet (donc on est dans une liste), on applique une classe de marge; sinon undefined veut dire pas de classe supplémentaire.",
     "14": "On appelle le hook pour récupérer le nom de classe conditionnel à utiliser sur le conteneur.",
     "16": "clsx combine plusieurs noms de classes ensemble, en ignorant les valeurs undefined ou false, pour créer une chaîne de classes CSS finales."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:25.409Z",
+    "hash": "01f96c6c82cfe0bc665a1a3ced37d02bb20baa0d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

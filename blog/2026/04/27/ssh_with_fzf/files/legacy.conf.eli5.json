@@ -10,5 +10,15 @@
     "1": "This declares a named host configuration block — 'LegacyApp' is an alias you can use in SSH commands like 'ssh LegacyApp' instead of typing the full address.",
     "2": "This specifies the actual IP address or domain name that SSH should connect to when you use the 'LegacyApp' alias.",
     "3": "This sets the default username for connections to this host, so SSH automatically logs in as 'legacy' without asking you to provide a username."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:50.811Z",
+    "hash": "a24a7b643729507a9f38dd567ee3363785e1d76d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

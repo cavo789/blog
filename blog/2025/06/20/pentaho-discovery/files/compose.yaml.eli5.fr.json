@@ -12,5 +12,20 @@
     "24": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "25": "depends_on assure que le service postgres démarre avant pgadmin, ce qui garantit que la base de données est disponible quand pgAdmin essaie de se connecter.",
     "35": "external: false indique que le réseau pentaho est créé par Docker Compose lui-même plutôt que d'utiliser un réseau existant défini ailleurs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:20.038Z",
+    "hash": "fdfce4bafd066a47501894d8f874ba55b5d8b7e8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "25": {
+        "verdict": "wrong",
+        "reason": "depends_on only orders container startup; it does not guarantee PostgreSQL is ready/available when pgAdmin connects."
+      }
+    }
   }
 }

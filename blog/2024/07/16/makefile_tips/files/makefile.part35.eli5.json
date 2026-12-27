@@ -9,5 +9,20 @@
   "explanations": {
     "1": "The shell command runs a regex test on PHP_VERSION; if it matches the pattern '7' followed by digits and a decimal point at the end, echo 'yes', otherwise echo nothing. The result gets stored in IS_PHP_7.",
     "4": "ifdef checks whether the variable IS_PHP_7 was defined and has a non-empty value—if yes, execute the next block; if no, jump to the else block."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:30.354Z",
+    "hash": "b980935520d81ac425725991a4aebd4217879952",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "The pattern is 7[0-9.]+$ , meaning '7' followed by one or more digits or dots anchored at the end, not digits followed by a decimal point at the end."
+      }
+    }
   }
 }

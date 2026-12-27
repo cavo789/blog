@@ -21,5 +21,15 @@
     "44": "Compares the downloaded content with the original script; if they're different, an update is available.",
     "47": "Opens the script file in write mode (2 means write, which overwrites existing content).",
     "49": "Replaces the entire script file with the newer downloaded version."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:56.872Z",
+    "hash": "2aa62c7702d33a90ec5013bf058d9c0ccb5e9797",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

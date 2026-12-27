@@ -13,5 +13,15 @@
     "31": "cubic-bezier(0.34, 1.56, 0.64, 1) is a custom easing curve that creates a bouncy overshoot effect—the element actually scales up slightly past its target before settling, giving it a springy feel.",
     "32": "The tremble animation runs 6 times, but starts 0.35 seconds after the pop-in animation begins, so the shake happens after the initial pop completes.",
     "90": "This media query checks if the user has enabled 'reduce motion' in their system settings, and if so, removes all animations to prevent motion sickness or distraction."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:21.297Z",
+    "hash": "d80fd757bf3a46181e58f9919e5f30d244379150",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

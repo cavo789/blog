@@ -13,5 +13,15 @@
     "7": "We loop through years 2021, 2022, 2023, and 2024 (range(2021, 2025) stops before 2025).",
     "15": "We join the current year's data to our merged dataset using an outer join on id, first_name, and last_name — this keeps all employees even if they appear in only some years.",
     "18": "We write the final merged dataset to a CSV file with semicolon separators, using UTF-8 encoding and excluding pandas' row index column."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:11.688Z",
+    "hash": "0be496731738fe27f6ae7a502f53da2582a031de",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

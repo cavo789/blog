@@ -13,5 +13,15 @@
     "8": "args passe des arguments de build au Dockerfile, ici le nom du fichier de clé SSH attendu.",
     "13": "${HOME}/.ssh:/root/.ssh monte le répertoire .ssh de l'utilisateur hôte sur le chemin /root/.ssh dans le conteneur pour que l'application puisse accéder aux clés SSH.",
     "17": "file: ${HOME}/.ssh/id_ed25519 indique où Docker Compose doit chercher le fichier de clé SSH sur la machine hôte pour le fournir comme secret."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:03.787Z",
+    "hash": "70a6492e4d47ed07ba5692b9c7033ad2b48e181b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

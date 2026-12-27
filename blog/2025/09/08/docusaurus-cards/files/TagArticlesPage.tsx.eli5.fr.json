@@ -15,5 +15,15 @@
     "32": "On cherche le vrai nom du tag en comparant les slugs générés (version URL-friendly) avec le rawTag extrait de l'URL; si on ne trouve pas de match, on affiche le rawTag tel quel.",
     "37": "On garde seulement les articles dont au moins un tag transformé en slug correspond au rawTag de l'URL.",
     "38": "new Date() convertit les chaînes de date en objets Date, getTime() les transforme en millisecondes, et la soustraction b - a les classe du plus récent au plus ancien (ordre décroissant)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:02.435Z",
+    "hash": "3671f97ccbdf9b6dc542f2e53b091955fb304452",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -16,5 +16,15 @@
     "22": "WORKDIR /root/demo définit le répertoire courant pour toutes les commandes qui suivent, ce qui évite de répéter le chemin complet dans chaque RUN.",
     "27": "Cette ligne ajoute un prompt personnalisé au fichier .bashrc : elle affiche un emoji de baleine, le nom d'utilisateur en cyan et le répertoire courant pour indiquer visuellement qu'on est dans un conteneur.",
     "29": "CMD définit la commande par défaut qui s'exécute au lancement du conteneur ; ici c'est /bin/bash -i pour obtenir un shell bash interactif."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:19.899Z",
+    "hash": "c5c8308a0bff344bd11780b874550b4c755ab0f3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "4": "async indique que le script doit être téléchargé en arrière-plan sans attendre ; il s'exécutera dès qu'il sera disponible.",
     "5": "defer signifie que le script attendra que le DOM soit complètement analysé avant de s'exécuter, ce qui est utile quand le script dépend du contenu HTML."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:07.267Z",
+    "hash": "bb8d3581d42eaee00546a5c928a092cd17a3ef5e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

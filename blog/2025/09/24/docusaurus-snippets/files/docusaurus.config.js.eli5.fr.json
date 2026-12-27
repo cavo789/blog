@@ -10,5 +10,15 @@
   "explanations": {
     "2": "Cette ligne importe le module remarkSnippetLoader depuis un chemin local en utilisant l'extension .cjs (CommonJS) au lieu du format ES modules habituel.",
     "12": "beforeDefaultRemarkPlugins est un tableau qui ordonne à Docusaurus d'exécuter ces plugins avant ses plugins remark intégrés, ce qui donne au plugin personnalisé une priorité plus élevée dans la chaîne de transformation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:01.766Z",
+    "hash": "e40318528cf4ed42d8b36ce8797ddd70145ecb95",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

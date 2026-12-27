@@ -36,5 +36,15 @@
     "158": "telemetry.telemetryLevel désactive complètement l'envoi de données de télémétrie à Microsoft.",
     "159": "terminal.integrated.profiles.linux définit les profils de terminal disponibles à utiliser dans VS Code.",
     "168": "update.mode empêche VS Code de se mettre à jour automatiquement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:40.063Z",
+    "hash": "7772bc5ebc27eeb436781b9c234b18e172814bea",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

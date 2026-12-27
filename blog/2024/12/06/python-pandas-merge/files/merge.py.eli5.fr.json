@@ -13,5 +13,15 @@
     "7": "range(2021, 2025) génère les années 2021, 2022, 2023 et 2024 (le dernier nombre n'est pas inclus).",
     "11": "f'salary_{year}' crée une chaîne dynamique comme 'salary_2021', 'salary_2022', etc., en injectant la variable year.",
     "15": "merge() combine deux DataFrames en trouvant les lignes avec les mêmes valeurs dans les colonnes spécifiées; how='outer' garde toutes les lignes même si elles ne correspondent pas parfaitement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:09.530Z",
+    "hash": "54fa7a3dcce5bd4272851095326a8e1e63727497",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

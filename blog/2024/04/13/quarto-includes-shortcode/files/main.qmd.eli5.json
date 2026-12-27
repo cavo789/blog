@@ -9,5 +9,15 @@
   "explanations": {
     "3": "This line tells Quarto to insert the contents of chapter1.md file directly at this location in the document.",
     "5": "This line tells Quarto to insert the contents of chapter2.md file directly at this location in the document."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:27.028Z",
+    "hash": "13f6b0b9c7bc4c642bf38d53496d4a27a95324cd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

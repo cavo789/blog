@@ -12,5 +12,15 @@
     "2": "begin marque le début du bloc d'instructions exécutables du programme.",
     "3": "writeln() affiche du texte à l'écran et ajoute automatiquement un saut de ligne à la fin.",
     "4": "end. termine le programme avec un point qui est obligatoire en Pascal pour indiquer la fin du bloc principal."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:12.635Z",
+    "hash": "7bcbb8a64fa18240212f49cbf2903615ab676266",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "4": "On force une connexion avec le compte SA (administrateur système) au lieu d'utiliser les identifiants de l'utilisateur connecté.",
     "6": "On définit le mot de passe en dur pour l'authentification SQL Server — c'est marqué en évidence probablement parce que c'est une mauvaise pratique de sécurité.",
     "12": "La méthode SQL_CopyToSheet exécute la requête et place automatiquement le résultat dans la feuille active, en démarrant à la cellule A1."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:28.563Z",
+    "hash": "f439ec3cbd4fd7965e5aad67568e791be87ffed6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

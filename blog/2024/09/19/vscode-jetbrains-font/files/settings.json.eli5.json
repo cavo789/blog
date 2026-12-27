@@ -8,5 +8,15 @@
   "summary": "This is a VS Code settings file that configures how text appears in the editor. It sets the font to JetBrains Mono at size 14 and enables font ligatures, which are special character combinations that render as single stylized glyphs (like an arrow from => or a not-equal from !=).",
   "explanations": {
     "4": "Font ligatures are decorative rendering features where certain character pairs automatically combine into a single prettier symbol — for example, \"=>\" might display as a single arrow. Setting this to true enables that feature."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:35.387Z",
+    "hash": "e7c2ceb0a491b416aed5fab3abf4ce6a1c933fcd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

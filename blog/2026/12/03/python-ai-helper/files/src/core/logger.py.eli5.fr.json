@@ -15,5 +15,15 @@
     "16": "StreamHandler(sys.stdout) envoie les logs à la console (l'écran).",
     "17": "FileHandler crée un gestionnaire qui écrit tous les logs dans le fichier /tmp/agent.log sur le disque.",
     "20": "getLogger retourne l'instance du logger nommé 'AI-Agent' ; tous les appels avec ce même nom partageront cette instance."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:19.607Z",
+    "hash": "ae58d736c130d90c88c76de59ef0d2d3aef5b1f3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

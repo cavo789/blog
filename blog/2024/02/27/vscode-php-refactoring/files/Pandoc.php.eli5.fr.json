@@ -19,5 +19,15 @@
     "30": "On indique la taille du fichier au navigateur; utf8_decode() convertit l'encodage car filesize() ne supporte pas directement UTF-8.",
     "35": "ob_end_flush() vide le buffer de sortie pour s'assurer que tout ce qui a été généré est envoyé au navigateur.",
     "37": "Le @ supprime les avertissements potentiels; readfile() lit et envoie le fichier directement au navigateur par chunks."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:18.032Z",
+    "hash": "8356bb77b8540eb1afe72191df1d9003e3944005",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

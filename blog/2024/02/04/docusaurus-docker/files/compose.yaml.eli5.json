@@ -10,5 +10,15 @@
     "7": "Maps port 3000 on your computer to port 3000 inside the container, so you can open the application at http://localhost:3000.",
     "8": "This runs the container as user ID 1000 and group ID 1000 instead of root, which is a security best practice to limit what the application can do if compromised.",
     "10": "This mounts the './blog' folder from your computer into the '/app/blog' folder inside the container, so any changes you make locally are immediately visible to the running application without rebuilding."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:48.858Z",
+    "hash": "a738da6e5a37368bb9341f3beae59ec875acd116",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

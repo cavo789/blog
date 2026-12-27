@@ -18,5 +18,15 @@
     "45": "`click()` can also match clickable elements by their visible text content, even if it's a long string.",
     "46": "`assertPathIs()` checks the URL path changed after the click action.",
     "51": "This test verifies the website correctly shows an error page when someone tries to visit a URL that doesn't exist."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:36.567Z",
+    "hash": "534e438d62d9ecf6b51f90757f37e46e27e81fc2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

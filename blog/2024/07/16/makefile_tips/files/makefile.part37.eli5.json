@@ -10,5 +10,15 @@
     "1": "The $(shell ...) syntax tells Make to run a Git command and save its output. This particular command gets the current branch name you're on.",
     "3": "This runs a Git command to find the absolute path to the root folder of your repository, no matter which subfolder you're currently in.",
     "5": "This extracts the repository URL and transforms it from SSH format (git@github.com:user/repo.git) into HTTPS format (https://github.com/user/repo), then strips off the .git extension at the end using grep."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:40.830Z",
+    "hash": "53077864f9c26d106aad23e997b608134d139b2a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

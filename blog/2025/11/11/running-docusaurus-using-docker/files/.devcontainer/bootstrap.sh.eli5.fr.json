@@ -11,5 +11,15 @@
     "2": "set -euo pipefail configure le shell pour quitter immédiatement si une commande échoue (-e), empêche l'utilisation de variables indéfinies (-u), et propage les erreurs dans les pipelines (-o pipefail).",
     "5": "source charge les fonctions définies dans le fichier bash_helpers.sh pour les rendre disponibles dans ce script.",
     "8": "HTTPS=true passe une variable d'environnement à la commande yarn qui suit, en utilisant la syntaxe backslash pour continuer sur les lignes suivantes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:12.097Z",
+    "hash": "9cb7e4e39a17b41e534c50d4e06654c33e8e858f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "10": "Le format userid:groupid spécifie sous quel utilisateur et groupe le conteneur doit s'exécuter ; là aussi, des valeurs par défaut sont utilisées si les variables ne sont pas définies.",
     "13": "group_add ajoute le conteneur à un groupe supplémentaire sur l'hôte, ce qui permet d'accéder aux ressources de ce groupe (ici, probablement le groupe propriétaire du socket Docker).",
     "17": "Cette ligne monte le socket Docker de l'hôte à l'intérieur du conteneur, permettant au service dood de communiquer avec le démon Docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:29.121Z",
+    "hash": "9d5238527052573ed7117012774649187ee647ec",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

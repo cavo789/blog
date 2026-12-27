@@ -32,5 +32,15 @@
     "133": "ssh -G \"$selected\" affiche la configuration SSH résolue pour l'alias sélectionné, y compris les valeurs par défaut.",
     "136": "head -n 1 prend seulement le premier fichier de clé identité au cas où plusieurs seraient définis.",
     "140": "ssh \"$selected\" établit la connexion SSH en utilisant l'alias, qui applique automatiquement tous les paramètres configurés."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:13.847Z",
+    "hash": "0f7bc8c398c716646a2fa45190dbc5f8612e56f3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

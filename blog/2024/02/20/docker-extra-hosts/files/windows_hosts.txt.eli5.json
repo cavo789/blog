@@ -9,5 +9,15 @@
   "explanations": {
     "2": "This is a special comment syntax used by documentation tools to highlight the next line of code, making it stand out visually in rendered docs.",
     "3": "This line tells your computer that when you type 'mysite.local' in your browser, it should point to 127.0.0.1 (your own machine) instead of trying to look it up on the internet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:09.635Z",
+    "hash": "475478b64a3c7e93b2c0ec6cbc3a48b4f8f9ab51",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

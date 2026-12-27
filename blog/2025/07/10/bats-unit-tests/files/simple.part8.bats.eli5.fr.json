@@ -12,5 +12,15 @@
     "3": "arrArguments=(...) crée un tableau bash contenant les arguments à passer à la fonction testée, ici --input suivi d'un nom de fichier qui n'existe pas.",
     "4": "run exécute la commande et enregistre sa sortie et son code de retour pour qu'on puisse les vérifier ensuite avec les assertions.",
     "5": "assert_output --regexp vérifie que la sortie produite correspond à l'expression régulière donnée, permettant de tester le message d'erreur sans correspondance exacte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:17.559Z",
+    "hash": "a3dc39b4681114b6374a6482af124c32c30fc2cd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "1": "IfModule checks whether the mod_headers Apache module is installed and enabled; if it's not available, Apache will skip the block inside instead of throwing an error.",
     "2": "Header always set adds an HTTP response header that gets sent to every browser request; 'always' means send it even if there's an error response, and X-Content-Type-Options nosniff tells browsers not to sniff the MIME type of the response."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:45.176Z",
+    "hash": "dab4b094656992dda89f7d5515933d22f09b1a1b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

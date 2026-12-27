@@ -10,5 +10,15 @@
   "explanations": {
     "2": "$this->get('/') effectue une requête HTTP GET sur l'URL racine et stocke la réponse dans la variable.",
     "3": "toMatchSnapshot() compare la réponse reçue avec un snapshot sauvegardé antérieurement — si le contenu diffère, le test échoue."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:30.809Z",
+    "hash": "32093e9177e49eab934ea8ec095d805c7ba8c53b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

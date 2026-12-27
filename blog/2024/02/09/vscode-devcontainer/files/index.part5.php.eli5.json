@@ -10,5 +10,15 @@
     "3": "The $firstname parameter has a default value of an empty string, meaning you can call this function without passing any argument and it will still work.",
     "8": "The dot (.) operator concatenates strings together, so this joins 'Hello ' with whatever name was passed in.",
     "14": "The echo statement outputs the return value of the function to the screen; since no argument was passed, it will print 'Hello World!'"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:03.680Z",
+    "hash": "2816954ce36435c25e8eb85dcbf7a3f23156114d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

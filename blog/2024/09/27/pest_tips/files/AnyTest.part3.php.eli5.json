@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The `it()` function defines a test case, and `function (string $email)` accepts one parameter that will be filled in by the `->with()` call below.",
     "3": "The `->with()` method tells the test to run the preceding test function multiple times, once for each item in the array passed to it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:04.695Z",
+    "hash": "c2d2378cb24bd0a7a290fb4bc005a8a2c7a34e9f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

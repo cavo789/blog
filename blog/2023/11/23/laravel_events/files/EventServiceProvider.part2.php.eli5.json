@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The `protected` keyword means this property can only be accessed from within this class or its child classes, not from outside. The `$listen` variable will hold our event-to-listener mappings.",
     "2": "SampleEvent::class is a PHP syntax that gets the fully qualified class name as a string. It's a safe way to reference a class without having to type out the whole namespace."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:56.065Z",
+    "hash": "3b5dd6d0a4bd1bd028ccb699a7f15fa6e0ab966a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

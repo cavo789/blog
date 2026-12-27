@@ -11,5 +11,15 @@
     "3": "console::printCyan crée une fonction avec un namespace console:: pour afficher du texte en couleur cyan; le double deux-points est une convention bash pour organiser les fonctions en groupes logiques.",
     "6": "console::askYesNo est une fonction destinée à interagir avec l'utilisateur en posant une question binaire et attendre une réponse oui ou non.",
     "15": "console::banner est une fonction destinée à afficher un élément visuel de bannière, typiquement utilisé pour les en-têtes ou les séparations visuelles dans la sortie console."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:12.055Z",
+    "hash": "451f89566abd74ce86a00e46fba50309f86064cb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

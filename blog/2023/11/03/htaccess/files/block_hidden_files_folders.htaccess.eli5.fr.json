@@ -11,5 +11,15 @@
     "2": "RewriteCond vérifie une condition avant d'appliquer une règle de réécriture. %{SCRIPT_FILENAME} représente le chemin complet du fichier demandé, et -d teste si c'est un répertoire.",
     "3": "-f teste si le chemin correspond à un fichier existant. [OR] à la ligne précédente signifie que la règle s'applique si l'une ou l'autre condition est vraie.",
     "4": "RewriteRule applique la règle : le pattern \"(^|/)\" match un point au début de la chaîne ou après une barre oblique, le tiret \"-\" signifie « pas de substitution », et [F] retourne une erreur 403 Forbidden."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:33.199Z",
+    "hash": "9cf7e05b8d95add2f20b2aac428404cf7a34542f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

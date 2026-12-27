@@ -10,5 +10,15 @@
   "explanations": {
     "3": "The && operator chains commands together so they run one after another, and apt-get install -y automatically answers 'yes' to prompts. The --no-install-recommends flag tells it to skip extra packages that aren't strictly necessary.",
     "4": "After installing packages, we delete the apt cache directory (/var/lib/apt/lists) because those files aren't needed in the running container and just waste disk space in the final image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:26.465Z",
+    "hash": "ed05ca2ea0564b7a0753eecb3d6aa8ea3b5cece7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

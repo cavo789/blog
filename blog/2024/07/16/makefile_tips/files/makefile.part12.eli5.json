@@ -9,5 +9,15 @@
   "explanations": {
     "1": "ifneq checks if two values are not equal; here it's testing whether DB_TYPE (accessed with $(...)) is not equal to an empty string.",
     "5": "ifeq checks if two values are equal; here it's testing whether DB_TYPE is equal to an empty string, which handles the opposite case from line 1."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:27.642Z",
+    "hash": "487cadbae345979f91c5696b65f22d44d4118a28",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

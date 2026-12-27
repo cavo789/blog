@@ -16,5 +16,15 @@
     "18": "We start by assuming the container has no health check configured, so we use gray as the default color.",
     "22": "If the status isn't 'null' (meaning a health check exists) but also isn't 'healthy', it must be unhealthy, so we use red.",
     "26": "This prints the container name padded to 40 characters, then the status in the chosen color; the escape sequences apply and remove the coloring."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:46.009Z",
+    "hash": "deaaaa9d377e79a5d736f73af83798d325478a02",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

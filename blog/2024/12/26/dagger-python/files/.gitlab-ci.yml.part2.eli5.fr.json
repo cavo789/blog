@@ -16,5 +16,15 @@
     "11": "Cette ligne télécharge et exécute le script d'installation de Dagger, en spécifiant la version 0.21.12 et l'emplacement d'installation /usr/local/bin",
     "13": "extends: [.dagger] fait hériter ce job de la configuration .dagger, incluant Docker et Dagger",
     "15": "dagger call exécute le pipeline Dagger défini dans le répertoire src avec la configuration .config"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:43.665Z",
+    "hash": "daf7e982cfa4f7ae1d24bce597e4b906310c2dee",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

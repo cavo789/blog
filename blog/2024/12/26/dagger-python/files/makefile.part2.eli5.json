@@ -14,5 +14,15 @@
     "10": "docker run -it starts an interactive container with a terminal, --rm cleans it up after it exits, and --entrypoint /bin/bash opens a bash shell instead of running the default command.",
     "14": "This runs the format command inside the container by passing 'call format' as arguments, which presumably triggers code formatting in whatever tool the container uses.",
     "30": "docker rmi removes the Docker image itself (not just a running container), and --force deletes it even if it's still in use."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:10.563Z",
+    "hash": "efa1165b205681873a2b8ab811bb2dd164842da5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

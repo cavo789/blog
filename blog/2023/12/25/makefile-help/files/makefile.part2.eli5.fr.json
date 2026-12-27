@@ -13,5 +13,16 @@
     "6": "COLOR_YELLOW:=33 stocke le code de couleur ANSI 33 (jaune) dans une variable pour le réutiliser dans les messages formatés.",
     "8": ".PHONY: bash indique à Make que 'bash' est une cible fictive (elle ne produit pas de fichier), donc elle s'exécutera toujours même si un fichier 'bash' existe.",
     "10": "@printf ... utilise printf avec des codes d'échappement ANSI (\\e[1;${COLOR_YELLOW}m et \\e[0m) pour afficher le texte en jaune gras, puis en couleur normale; le @ supprime l'affichage de la commande elle-même."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:08.464Z",
+    "hash": "38f92c27807b05b694dfb6ac46286882cdca584d",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The shown `bash` target only prints a message with `printf`; it does not launch an interactive shell in a Docker container."
+    },
+    "explanations": {}
   }
 }

@@ -7,5 +7,15 @@
   "lang": "json",
   "textLang": "fr",
   "summary": "Ce fichier JSON définit les métadonnées de base d'un paquet ou projet, avec un nom et un numéro de version. C'est généralement la structure minimale qu'on trouve dans un fichier package.json ou manifest.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:56.255Z",
+    "hash": "56d5a8d20fd0dd0ee7c0abcbceee26b35fe3c9d8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

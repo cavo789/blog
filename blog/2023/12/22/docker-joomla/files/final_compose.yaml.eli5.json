@@ -13,5 +13,15 @@
     "15": "This tells Joomla not to start until the database service is healthy, ensuring the database is ready before Joomla tries to connect to it.",
     "16": "This sets the user ID and group ID for the container process; ${UID:-1000} means 'use the UID environment variable if it exists, otherwise default to 1000', which helps with file permission issues.",
     "27": "This runs the mysqladmin ping command inside the container to check if MySQL is responding; Docker uses this test to determine if the database is 'healthy' and ready for connections."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:44.736Z",
+    "hash": "dc6e0a2eb66a0656da5c5c9fc008869867ed0793",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

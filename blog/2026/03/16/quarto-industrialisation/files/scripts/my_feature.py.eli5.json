@@ -12,5 +12,15 @@
     "6": "We skip creating an arrow for the very first node since there's nothing before it to connect from.",
     "7": "This creates an arrow in Mermaid syntax that points from the previous node to the current node, forming the chain.",
     "10": "The triple backticks with {mermaid} is special Quarto syntax that tells it to interpret the following block as a Mermaid diagram rather than plain text."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:03.899Z",
+    "hash": "e5f14e055227feaf3daf0030687c42469264199f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

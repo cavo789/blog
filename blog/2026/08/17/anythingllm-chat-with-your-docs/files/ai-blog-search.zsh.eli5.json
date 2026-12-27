@@ -21,5 +21,15 @@
     "190": "This counts how many blog post files exist, then sets ceiling to one-tenth of that count (with a minimum of 3) — this filters out super-common words that appear in too many articles to be useful.",
     "204": "This counts the number of matching files by piping the list through grep -c . which counts non-empty lines, since $files is already a newline-separated list.",
     "218": "sed -n 's/^slug: *//p' finds lines starting with 'slug: ' and removes that prefix, printing only matches; head -1 takes the first one in case there are multiples, and the final sed strips surrounding quotes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:21.212Z",
+    "hash": "90481a79cb58fb1768e1871c90e528b09fb87af5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

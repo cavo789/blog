@@ -14,5 +14,15 @@
     "8": "RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301] redirige toute URL (^ = début de la chaîne) vers sa version HTTPS en conservant le domaine et le chemin ; [L] arrête le traitement, [R=301] indique une redirection permanente.",
     "12": "RewriteCond %{HTTP_HOST} !^www\\. est une condition qui s'applique seulement si le domaine ne commence pas par www. (^= début, ! = négation).",
     "13": "RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301] redirige toute URL en ajoutant www. devant le domaine, tout en conservant le protocole HTTPS et le chemin."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:56.994Z",
+    "hash": "4e480f134a4aa6db768b08e81445d3867404f8de",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

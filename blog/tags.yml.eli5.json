@@ -10,5 +10,15 @@
     "2": "The 'label' field stores the friendly name that users see displayed on the website, as opposed to the technical identifier used in the URL.",
     "3": "The 'permalink' is the URL path where articles tagged with this topic can be accessed — it follows a consistent pattern of '/tags/' plus the tag identifier.",
     "4": "The 'description' is a short explanation of what this tag covers, helping both users and search engines understand the scope of content tagged here."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:46.332Z",
+    "hash": "203b187507d3e1e6cd1642076c1e07fc7f107e15",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

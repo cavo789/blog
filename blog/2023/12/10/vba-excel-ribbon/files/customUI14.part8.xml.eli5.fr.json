@@ -10,5 +10,15 @@
   "explanations": {
     "4": "imageMso=\"HappyFace\" fait référence à une icône prédéfinie dans la bibliothèque Microsoft Office — ici un visage souriant — plutôt que de charger une image personnalisée depuis un fichier.",
     "6": "onAction=\"OnButtonClicked\" indique le nom de la fonction qui s'exécutera quand l'utilisateur clique sur le bouton."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:25.548Z",
+    "hash": "bedb06a4a387dc025a1433ec84c45c62af5ed8cb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

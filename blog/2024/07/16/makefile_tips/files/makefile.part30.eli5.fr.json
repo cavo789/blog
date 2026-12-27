@@ -11,5 +11,15 @@
     "1": "ifeq compare deux valeurs — ici on vérifie si la variable APP_ENV vaut exactement 'production'.",
     "2": "Le := assigne une valeur vide à CMD, ce qui signifie que les commandes s'exécuteront sans préfixe.",
     "4": "Le := assigne à CMD le préfixe docker compose exec my_docker_image, si bien que les commandes suivantes s'exécuteront à l'intérieur du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:59.333Z",
+    "hash": "7ea0656fa1ff8cd7f4ad5cef00f06b80cb0f26f4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

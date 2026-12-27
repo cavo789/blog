@@ -22,5 +22,15 @@
     "116": "We check if the img tag has a 'loading' attribute set to 'lazy', which is the HTML standard way to indicate an image should lazy-load.",
     "119": "We check if both width and height attributes exist on the tag; missing these is a performance issue because the browser can't reserve space for the image before it loads.",
     "134": "We check if the image format is JPEG or PNG rather than the more modern WebP format, which offers better compression."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:17.500Z",
+    "hash": "3be4e8a03d47b7ea71e225823f4018d94e67face",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

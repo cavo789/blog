@@ -17,5 +17,15 @@
     "24": "The `joke_id: int` parameter tells FastAPI to extract a number from the URL and pass it to this function.",
     "29": "We're using bracket notation to retrieve the joke at the position matching the `joke_id`.",
     "30": "We're catching the `IndexError` exception that happens when someone requests a joke number that doesn't exist (like joke 10 when we only have 5)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:41.132Z",
+    "hash": "909baada9bf775d691783cccbe0ed092acd7cd2f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

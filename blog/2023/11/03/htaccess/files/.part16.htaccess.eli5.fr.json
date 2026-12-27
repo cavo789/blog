@@ -10,5 +10,15 @@
   "explanations": {
     "1": "IfModule vérifie que le module Apache mod_headers est chargé avant d'exécuter les directives à l'intérieur, évitant les erreurs si ce module n'est pas disponible.",
     "2": "Header always set définit le header HTTP X-Content-Type-Options avec la valeur nosniff, qui s'applique à toutes les réponses du serveur, même en cas de redirection ou d'erreur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:43.438Z",
+    "hash": "322ac94e228831bdd1f0f22856aa7e2cb0c81ab6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

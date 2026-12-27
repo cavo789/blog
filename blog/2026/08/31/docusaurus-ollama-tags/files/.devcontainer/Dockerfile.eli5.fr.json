@@ -10,5 +10,15 @@
   "explanations": {
     "2": "FROM charge une image de base existante — ici, l'image officielle de Microsoft pour les devcontainers avec Python 3.11 pré-installé.",
     "8": "WORKDIR définit le répertoire par défaut à l'intérieur du conteneur où les commandes suivantes s'exécuteront et où le code sera placé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:38.936Z",
+    "hash": "4281ebbb145cb470fd619820eedb195d09d7c833",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

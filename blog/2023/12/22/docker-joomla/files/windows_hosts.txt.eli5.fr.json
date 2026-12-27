@@ -10,5 +10,15 @@
   "explanations": {
     "2": "Le commentaire // highlight-next-line est une directive pour des outils de documentation ou de mise en évidence syntaxique, signalant que la ligne suivante mérite une attention particulière.",
     "3": "Cette ligne ajoute un alias de nom d'hôte supplémentaire en pointant kingsbridge vers la même adresse 127.0.0.1, permettant d'accéder à un service local en utilisant http://kingsbridge au lieu de l'adresse IP."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:46.932Z",
+    "hash": "7d3393538bf882f7d06d30f578b92b632dfe322e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

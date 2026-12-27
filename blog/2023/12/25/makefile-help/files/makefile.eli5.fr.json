@@ -13,5 +13,15 @@
     "5": ".PHONY: bash indique à make que 'bash' est une cible virtuelle (pas un vrai fichier), donc make l'exécute toujours sans vérifier si un fichier bash existe.",
     "7": "@printf avec \\e[1;${COLOR_YELLOW}m...\\e[0m affiche le texte en jaune gras (\\e[1; pour le gras, ${COLOR_YELLOW} pour la couleur, \\e[0m pour réinitialiser) et @ supprime l'affichage de la commande elle-même.",
     "18": "deploy: build signifie que la cible deploy dépend de build — make exécutera d'abord build avant deploy."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:02.626Z",
+    "hash": "dc884f301757f5400c1615bcc0786730a526343e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,16 @@
     "5": "Le ${1|...} crée une liste déroulante avec des choix : l'utilisateur sélectionnera un type de callout parmi note, tip, warning, caution, ou important.",
     "6": "Le ${2:title} est un champ éditable où le curseur se place après qu'on choisisse le type — tu peux y taper le titre du callout.",
     "7": "Le ${3:body} est un troisième champ editable qui vient après le titre — tu y mets le contenu principal du callout."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:22.020Z",
+    "hash": "670646bb0de19ece61b7dcee8b85116852cc56cf",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary claims six callout types, but the code lists only five: note, tip, warning, caution, and important."
+    },
+    "explanations": {}
   }
 }

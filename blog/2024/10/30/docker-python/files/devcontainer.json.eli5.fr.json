@@ -21,5 +21,20 @@
     "106": "stickyScroll garde la première ligne d'un bloc visible au haut de l'écran quand tu fais défiler.",
     "115": "files.autoSave sauvegarde automatiquement les modifications quand tu passes à un autre fichier ou application.",
     "139": "typeCheckingMode strict signifie que mypy applique les vérifications de type les plus rigoureuses."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:02.365Z",
+    "hash": "064886892a9157b6a3a527bed7a825c37c01b404",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "139": {
+        "verdict": "wrong",
+        "reason": "python.analysis.typeCheckingMode controls Pylance's type checking, not mypy's checks."
+      }
+    }
   }
 }

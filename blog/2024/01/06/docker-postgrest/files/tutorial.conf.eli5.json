@@ -10,5 +10,15 @@
     "1": "This is the connection string that tells the application how to reach the PostgreSQL database—it includes the username, password, server address, port, and database name.",
     "2": "This limits the API to only expose tables and functions from the 'api' schema, rather than exposing everything in the database.",
     "3": "This sets the database user role that will be used for any requests that don't provide authentication credentials, restricting what unauthenticated visitors can do."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:21.075Z",
+    "hash": "fc96b170095ed545d803ebaa2a6522b8335b3677",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

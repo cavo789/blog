@@ -14,5 +14,15 @@
     "13": "--hidden inclut les fichiers et répertoires cachés (ceux commençant par un point) dans la recherche.",
     "14": "--max-filesize=10M saute les fichiers plus gros que 10 mégaoctets pour accélérer la recherche.",
     "15": "--smart-case active la correspondance sensible à la casse uniquement si la requête contient des lettres majuscules."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:43.591Z",
+    "hash": "6311b64c4877dfc5ab1e72c1b308501a2ae6af65",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

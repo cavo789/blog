@@ -15,5 +15,15 @@
     "13": "Includes hidden files (those starting with a dot) in the search, rather than skipping them by default.",
     "14": "Skips searching inside any single file larger than 10 megabytes to keep searches fast.",
     "15": "Uses smart case matching: searches are case-insensitive unless you type uppercase letters in your search query."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:46.001Z",
+    "hash": "48c77238e9aa0a59d6e9217dfa7db3558399549b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

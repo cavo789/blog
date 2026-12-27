@@ -10,5 +10,21 @@
     "1": "The colon-equals operator creates a variable called 'outfile' that takes the INFILE variable and swaps .md with .pdf at the end—so if INFILE is 'readme.md', outfile becomes 'readme.pdf'.",
     "3": "This defines a constant variable COLOR_BLUE with the value 34, which is the ANSI terminal color code for blue.",
     "6": "The printf command with \\e escape sequences prints colored text to the terminal—the \\e[1;34m part turns text blue and bold, and \\e[0m resets it back to normal. The %s gets replaced with the message about the input and output files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:58.658Z",
+    "hash": "737a0666ae4c5f9933d49fb830e244719dfd6299",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The `convert` target only prints a message with `printf`; it contains no command that actually converts Markdown to PDF."
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "Line 1 uses `=` with a substitution reference `$(INFILE:.md=.pdf)`, not a `:=` colon-equals operator."
+      }
+    }
   }
 }

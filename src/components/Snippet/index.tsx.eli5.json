@@ -34,5 +34,15 @@
     "739": "We pick the Eli5CodeBlock renderer if there are line-by-line explanations or if the code contains invisible control characters (which only Eli5CodeBlock can display safely while preserving copy behavior).",
     "751": "We extract just the filename (everything after the last slash) and lowercase it for comparison, since 'dockerfile' can appear as './Dockerfile' or other case variants.",
     "792": "peeking is true when the file is long, the user has opened it, but hasn't clicked 'show all lines' yet—at this point we show only the first PEEK_LINES lines with a fade."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:36.771Z",
+    "hash": "2612fa841c259d2605c5fe83f2856c9b5c58b298",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

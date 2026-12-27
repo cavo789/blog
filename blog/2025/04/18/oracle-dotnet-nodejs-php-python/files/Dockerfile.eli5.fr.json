@@ -14,5 +14,15 @@
     "11": "FROM mcr.microsoft.com/dotnet/runtime:10.0 AS final démarre une nouvelle image beaucoup plus petite contenant uniquement le runtime, pas le SDK complet.",
     "15": "COPY --from=build copie les fichiers depuis l'étape 'build' précédente, ce qui signifie qu'on ne garde que les binaires compilés et pas les outils de compilation.",
     "17": "ENTRYPOINT définit la commande qui s'exécute automatiquement quand le conteneur démarre, ici lancer la DLL compilée avec dotnet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:57.388Z",
+    "hash": "8433c851ffe72cfbcd49f43a565d95d4602cc018",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

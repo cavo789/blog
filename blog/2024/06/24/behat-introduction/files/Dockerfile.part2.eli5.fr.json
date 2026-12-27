@@ -17,5 +17,20 @@
     "46": "curl $DOWNLOAD_URL récupère un fichier JSON, et jq -r le parse pour extraire l'URL de téléchargement du Chrome correspondant à la version et la plateforme (linux64) spécifiées.",
     "50": "unzip -j extrait les fichiers sans créer de sous-dossier portant le nom de l'archive, donc tous les fichiers vont directement dans /usr/local/bin/chrome.",
     "66": "COPY --from=composer:latest copie un fichier depuis une image Docker complètement différente (l'image composer) dans l'image en cours de construction, pratique pour récupérer des binaires sans installer tout le reste."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:43.042Z",
+    "hash": "3219268ed67cb3f5271b19f2e46bd387ae4134ca",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "25": {
+        "verdict": "wrong",
+        "reason": "--home-dir only sets the home directory path; it is --create-home that creates it."
+      }
+    }
   }
 }

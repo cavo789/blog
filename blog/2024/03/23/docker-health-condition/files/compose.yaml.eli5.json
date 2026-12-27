@@ -12,5 +12,15 @@
     "2": "This names the first service 'joomla' — it's the identifier you'd use to reference this container within the application.",
     "6": "This names the second service 'joomladb' — following a naming convention that makes it clear this is the database backing the Joomla service.",
     "7": "The 'mysql:8.4' specifies which exact image to pull; the colon separates the image name from its version tag, ensuring a specific MySQL version runs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:12.600Z",
+    "hash": "5a2586b36d78278025c5ea90186ca8350e253859",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

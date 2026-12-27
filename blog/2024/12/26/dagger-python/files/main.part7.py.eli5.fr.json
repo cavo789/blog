@@ -11,5 +11,15 @@
     "1": "Annotated est un type générique qui permet d'attacher des métadonnées supplémentaires à un type — ici, Directory est le type réel, et ce qui suit sont des informations additionnelles sur cette variable.",
     "3": "Doc est une annotation qui ajoute une description textuelle à la variable pour expliquer son rôle.",
     "4": "DefaultPath spécifie le chemin par défaut que ce répertoire doit utiliser si aucune valeur n'est fournie ailleurs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:43.136Z",
+    "hash": "240f8fe5a94b70561571fa25432af441dc48f748",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

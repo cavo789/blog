@@ -27,5 +27,20 @@
     "523": ":where() removes the specificity that this selector would normally add, so the button's own :hover rule on line 512 always wins when you hover over it.",
     "536": "min(270px, 90vw) returns whichever is smaller: 270 pixels or 90% of the viewport width, so the tooltip shrinks on mobile without getting cut off.",
     "548": "translateY moves the tooltip up by its own height (100%) plus 8 pixels of gap, positioning it above the badge."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:49.148Z",
+    "hash": "083ac52cfcf26f38fbbbec6c50ac96208b6f8bfa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "471": {
+        "verdict": "wrong",
+        "reason": "The explanation swaps the channels: rgb(147, 183, 100) is red 147, green 183, blue 100, not green 147, blue 183, red 100."
+      }
+    }
   }
 }

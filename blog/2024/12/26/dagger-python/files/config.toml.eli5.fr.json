@@ -10,5 +10,20 @@
   "explanations": {
     "1": "La section [runners.docker] configure les paramètres spécifiques au runner Docker dans le fichier de configuration GitLab CI.",
     "5": "Le tableau volumes liste les chemins à monter dans le conteneur ; le format cible:source permet de mapper un chemin hôte vers un chemin conteneur, et /var/run/docker.sock est le socket Unix qui permet la communication avec le démon Docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:11.435Z",
+    "hash": "0df0424ff6927b3f80c679584f83983b6488175f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "The volume format is host:container (source:target), not cible:source as stated."
+      }
+    }
   }
 }

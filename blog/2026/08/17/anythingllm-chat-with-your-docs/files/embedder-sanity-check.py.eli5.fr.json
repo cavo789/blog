@@ -16,5 +16,15 @@
     "36": "sys.argv[1:] récupère tous les arguments en ligne de commande après le nom du script ; si aucun n'est fourni, on utilise mxbai-embed-large par défaut.",
     "37": "embed retourne une liste de vecteurs, un pour chaque phrase dans SENTENCES.",
     "41": "La chaîne f-string formate l'affichage avec le nom du modèle, la dimension des vecteurs, et les trois scores de similarité alignés en colonnes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:00.524Z",
+    "hash": "080112c0bdb78387bcf8bf69f01b4b5933a6c57e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

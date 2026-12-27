@@ -8,5 +8,15 @@
   "summary": "This configuration file sets the port the REST server listens on for incoming connections: port 3000.",
   "explanations": {
     "1": "The port PostgREST listens on: the API answers at http://localhost:3000."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:26.656Z",
+    "hash": "63c82c12fe3cfe702c8ecc4bac2495dfd346a89b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

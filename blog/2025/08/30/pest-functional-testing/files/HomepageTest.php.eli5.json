@@ -15,5 +15,15 @@
     "21": "assertPathIs() verifies that after the click, the browser ended up at the expected URL path '/blog'.",
     "37": "click() with a CSS selector like '.DocSearch-Button' finds and clicks the element matching that selector instead of searching by text.",
     "38": "type() simulates a user typing text into a form input field identified by the CSS selector '.DocSearch-Input'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:41.603Z",
+    "hash": "dd2aee13be6628745743a0b1eea5bf161bc27aca",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "4": "Le commentaire explique la stratégie : plutôt que d'énumérer chaque option stricte individuellement, on active tout d'un coup avec strict = True, puis on désactiverait les options trop gênantes si nécessaire.",
     "7": "Cela définit où mypy stockera son cache (les résultats précédents) pour accélérer les vérifications futures au lieu de tout re-analyser à chaque fois."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:23.479Z",
+    "hash": "6f75620a8aea239412a564ecc79f39917cf4c2b3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

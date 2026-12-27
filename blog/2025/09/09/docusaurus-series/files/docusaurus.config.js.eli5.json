@@ -8,5 +8,15 @@
   "summary": "This code defines a configuration object that describes the layout of a website's navigation bar, specifically adding a link to a series page. The config is then exported so other parts of the application can use these settings.",
   "explanations": {
     "4": "The parentheses here are wrapping an object literal — they're optional syntax but sometimes used for clarity or when the object spans multiple lines."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:41.742Z",
+    "hash": "9686abcb6e5ac6b63c91dfbb036ae19973a84b56",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

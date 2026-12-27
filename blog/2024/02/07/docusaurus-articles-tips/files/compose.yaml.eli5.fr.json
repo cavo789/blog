@@ -14,5 +14,15 @@
     "17": "./site_joomla:/var/www/html mappe le répertoire local site_joomla vers le répertoire où Joomla stocke ses fichiers dans le conteneur, rendant les fichiers persistants et modifiables depuis l'hôte.",
     "25": "user: 1000:1000 applique la même sécurité au conteneur MySQL pour qu'il n's'exécute pas en tant que root.",
     "29": "./db:/var/lib/mysql mappe le répertoire local db vers le répertoire où MySQL stocke sa base de données, assurant que les données persistent entre les redémarrages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:51.257Z",
+    "hash": "530481f59f3f8fb6dae1113ff036d26384e2d3aa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

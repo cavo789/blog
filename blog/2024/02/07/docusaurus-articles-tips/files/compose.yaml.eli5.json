@@ -13,5 +13,15 @@
     "17": "This mounts a folder from your computer (./site_joomla) into the container's /var/www/html directory, so changes you make to files locally are reflected in the running website.",
     "25": "Like line 13, this runs the MySQL container as user 1000:1000 for security and consistent file ownership with the Joomla service.",
     "29": "This persists the MySQL database files from the container to a ./db folder on your host machine, so the data survives when you stop or restart the container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:53.057Z",
+    "hash": "a5e5bdc8c1447c08bff5a804f23099b77df2e857",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

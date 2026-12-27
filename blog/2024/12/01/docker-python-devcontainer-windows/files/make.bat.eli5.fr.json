@@ -18,5 +18,15 @@
     "56": "Cette condition vérifie que l'utilisateur a bien fourni un deuxième argument (le nom du script à exécuter).",
     "65": "On capture tous les arguments passés à la fonction error dans ERROR_MESSAGE.",
     "66": "Cette ligne supprime les guillemets au début et à la fin du message d'erreur pour un affichage plus propre."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:52.881Z",
+    "hash": "5f072dcf2e4080cae9de26868e9bb030d15a8815",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

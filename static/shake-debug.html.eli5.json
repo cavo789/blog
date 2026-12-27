@@ -22,5 +22,15 @@
     "145": "Jerk is the rate of change of acceleration — sum up how much each axis changed, divide by the time elapsed, then multiply by 1000 to convert to per-second units.",
     "152": "Keep track of the largest jerk value we've seen so we can display it separately.",
     "158": "Store the current acceleration as the 'last' sample so we can compare against it on the next event."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:43.530Z",
+    "hash": "ff6862a20e1481c510deddf52a72387f42d972cc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

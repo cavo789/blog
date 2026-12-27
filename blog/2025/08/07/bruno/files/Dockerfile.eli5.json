@@ -11,5 +11,15 @@
     "2": "The 'slim' variant is a smaller version of the official Python image that includes just enough to run Python—it cuts out extra tools and libraries you probably won't need, making your final container smaller.",
     "8": "The --no-cache-dir flag tells pip not to store downloaded package files locally in the container, which saves space since we don't need them after installation is complete.",
     "15": "The --reload flag makes Uvicorn automatically restart whenever main.py changes, which is helpful during development; --host 0.0.0.0 makes the server accessible from outside the container, and --port 82 runs it on port 82 instead of the default 8000."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:04.540Z",
+    "hash": "ef4b5a1d15cca93e4ffedb1f6aa225e49a64252d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

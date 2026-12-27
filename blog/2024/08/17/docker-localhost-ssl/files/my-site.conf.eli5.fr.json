@@ -12,5 +12,15 @@
     "7": "RewriteEngine On active le moteur de réécriture d'URL pour ce répertoire.",
     "8": "Cette condition vérifie que le fichier demandé n'existe pas réellement sur le disque (le ! signifie NOT et -f teste si c'est un fichier).",
     "9": "Si la condition est vraie, toutes les requêtes sont redirigées vers index.html en préservant les paramètres de requête (QSA) et en arrêtant le traitement (L)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:26.001Z",
+    "hash": "913ae0727e34a687c663418d2019d3ae3385d661",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

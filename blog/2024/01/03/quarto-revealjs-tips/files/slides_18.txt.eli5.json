@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The HTML comment `<!-- highlight-next-line -->` is an instruction to a markdown processor (likely Docusaurus or similar) to visually emphasize or highlight the very next line of content.",
     "2": "The `{#intro}` syntax creates an anchor link with ID 'intro' — this lets other pages link directly to this section using a URL like `page#intro`."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:00.526Z",
+    "hash": "6541353b6663052bc2fa4acb7b443e5a9b6ecf81",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

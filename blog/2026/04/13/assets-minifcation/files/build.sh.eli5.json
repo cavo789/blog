@@ -17,5 +17,15 @@
     "51": "docker run --rm means run a container and delete it when done; -v mounts the current directory into the container so the minify tool can access your files.",
     "57": ">&2 redirects the error message to stderr (the error stream) instead of stdout, which is the standard way to output errors in scripts.",
     "66": "This checks if the build_failed variable is 1, and if so, exits with status 1 to signal to the operating system that something went wrong."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:36.698Z",
+    "hash": "83f70d49e72b3462e5c5aac97c8f6ad915f7eaa1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

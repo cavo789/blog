@@ -19,5 +19,15 @@
     "51": "Le cast (int) convertit explicitement la valeur texte de EMPLOYEE_ID en nombre entier pour le formatage ultérieur.",
     "55": "printf formate et affiche chaque ligne d'employé avec des colonnes alignées à gauche et des largeurs fixes pour la lisibilité.",
     "61": "is_resource vérifie que $statement est effectivement une ressource active avant de la libérer, évitant une erreur si elle n'a pas été initialisée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:38.655Z",
+    "hash": "ed0a1e8b6a2b9df3dfa21cffcaefd784d1716758",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

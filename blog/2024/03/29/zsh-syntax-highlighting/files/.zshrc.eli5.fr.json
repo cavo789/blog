@@ -10,5 +10,15 @@
   "explanations": {
     "1": "plugins=( ouvre une déclaration de tableau en Zsh où on va énumérer les noms des plugins à activer.",
     "4": "zsh-syntax-highlighting est un plugin qui ajoute la coloration syntaxique en temps réel dans le terminal."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:37.692Z",
+    "hash": "dff0c18118790fe30703cf464b724c3c2a9d77ff",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -27,5 +27,15 @@
     "224": "Transition: opacity 0.15s smoothly animates opacity changes over 150 milliseconds, creating a subtle hover effect.",
     "250": "Background: none removes the default background, leaving only the border visible; this creates an outlined button style.",
     "274": "The attribute selector [data-theme=\"dark\"] targets styles that only apply when dark mode is enabled."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:41.979Z",
+    "hash": "40e7d154bfabff5cc92caa8063c125cf0b0f0c47",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

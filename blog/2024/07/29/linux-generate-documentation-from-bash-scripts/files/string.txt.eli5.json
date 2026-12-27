@@ -9,5 +9,15 @@
   "explanations": {
     "3": "This line is telling you that if you want to update this documentation, you need to run a generation script (the word 'true' is a placeholder for the actual script name).",
     "5": "This marks when the documentation was last automatically updated—it would show a date like '2024-01-15' in a real file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:08.219Z",
+    "hash": "d7567b4956b506a7866090a57c7200f206343e2a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

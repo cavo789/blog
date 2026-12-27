@@ -10,5 +10,15 @@
     "3": "This tells users they can optionally specify which branch to compare against when running this tool; if they don't provide one, it uses 'main' by default.",
     "4": "This declares which commands the tool is allowed to run — it can execute git diff and git log commands, plus read files.",
     "9": "This is the instruction for what the tool should actually do: examine the git changes and history, then write a one-paragraph explanation of why the changes exist followed by a bullet-point list of what changed — but skip the test plan section unless test files were modified."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:29.279Z",
+    "hash": "d9a41061e93626dc199a9de5af1e067fce53305d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

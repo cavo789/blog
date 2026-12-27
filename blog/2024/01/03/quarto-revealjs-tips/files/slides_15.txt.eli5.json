@@ -8,5 +8,15 @@
   "summary": "This is a markdown section introducing terminal customization as an optional topic. It uses a callout box to let readers know they can skip this section if they're not interested in customizing their terminal right now.",
   "explanations": {
     "3": "The :::{.callout-note} syntax creates a special highlighted box in the rendered document to draw attention to important information."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:47.189Z",
+    "hash": "d5fddf4cb06a9df4ee5350ca80aaea0966ee1d84",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

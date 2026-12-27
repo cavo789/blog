@@ -13,5 +13,16 @@
     "5": "Se reconnecte avec l'utilisateur system au lieu de sys, toujours dans le PDB défini par le paramètre.",
     "6": "Exécute un script SQL situé à ce chemin pour créer les objets du schéma HR.",
     "7": "Exécute un script SQL pour insérer les données de test dans les tables HR précédemment créées."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:46.594Z",
+    "hash": "d1db18d60d4870c458668a6b1cffda5c1d778e66",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The script uses hardcoded credentials and connection parameters, not interpolated parameters."
+    },
+    "explanations": {}
   }
 }

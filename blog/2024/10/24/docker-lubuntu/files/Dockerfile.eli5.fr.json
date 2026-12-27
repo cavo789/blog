@@ -14,5 +14,15 @@
     "7": "Configure LightDM en écrivant le chemin vers l'exécutable lightdm dans le fichier de gestionnaire d'affichage par défaut.",
     "19": "DISPLAY=host.docker.internal:0.0 indique au conteneur d'envoyer son interface graphique vers l'écran X11 de l'hôte Docker.",
     "21": "CMD démarre le service dbus (système de communication) puis lance le gestionnaire de session lightdm au démarrage du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:30.096Z",
+    "hash": "b2dcff055ce7ef606b8c0918dbfb1a05392d29d1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

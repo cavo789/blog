@@ -16,5 +16,15 @@
     "88": "This regex checks if the URL starts with one or more dots followed by a slash (like `./` or `../../`), which indicates a relative path.",
     "91": "We add the src attribute to the front of the attributes array with `unshift` so it appears first in the resulting JSX tag.",
     "115": "We're replacing the original image node in the tree with our new MDX component node at the same position."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:57.500Z",
+    "hash": "d5415a37f7c00486c5b754c97385d8ff94a00596",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

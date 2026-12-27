@@ -10,5 +10,15 @@
   "explanations": {
     "1": "La fonction find cherche récursivement dans ./.docker tous les fichiers dont le nom commence par 'compose' et finit par '.yaml'. Le résultat (une liste de fichiers séparés par des espaces) est stocké dans la variable DOCKER_YAML_FILES.",
     "2": "Cette ligne remplace tous les espaces dans la liste précédente par des deux-points, transformant plusieurs chemins séparés par des espaces en un seul chemin délimité par des deux-points — ce format est requis par Docker Compose pour spécifier plusieurs fichiers de configuration."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:44.950Z",
+    "hash": "8569dde30ae6874d0fba8ee67c16a42d8d3958f9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

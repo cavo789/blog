@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce fichier de configuration liste les motifs de chemins à ignorer, probablement pour un outil comme un linter, un formatter ou un système de contrôle de version. Il exclut tous les fichiers markdown présents dans les répertoires node_modules et vendor, puisque ce sont des dépendances externes qu'on ne souhaite pas traiter.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:30.843Z",
+    "hash": "e17c2d132acdfd1a15feefee3b3c61c32b1a1dc1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

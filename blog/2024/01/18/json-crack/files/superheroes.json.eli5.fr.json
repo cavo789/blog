@@ -10,5 +10,20 @@
   "explanations": {
     "4": "abilities est un tableau (array) qui contient une liste de chaînes de caractères représentant chacun des pouvoirs du héros.",
     "9": "equipment est un objet imbriqué qui regroupe les équipements du personnage sous forme de paires clé-valeur booléennes indiquant leur disponibilité."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:33.466Z",
+    "hash": "ad12d11be5875a497cda28cc55ac94231a588ad7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "9": {
+        "verdict": "wrong",
+        "reason": "The values under \"equipment\" are the strings \"True\", not JSON booleans."
+      }
+    }
   }
 }

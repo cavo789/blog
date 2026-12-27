@@ -7,5 +7,15 @@
   "lang": "javascript",
   "textLang": "fr",
   "summary": "Ce snippet affiche simplement le message « Hello, world! » dans la console. C'est un programme minimal qui démontre comment utiliser console.log() pour produire une sortie.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:52.125Z",
+    "hash": "46c76e4a6725a175eb27d4690dd572ec58b2fb1b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

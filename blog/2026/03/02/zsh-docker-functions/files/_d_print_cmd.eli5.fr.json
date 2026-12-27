@@ -12,5 +12,15 @@
     "9": "${#cmd_str} donne la longueur de la chaîne, et on teste si elle dépasse 200 caractères.",
     "10": "La syntaxe ${cmd_str:0:197} extrait les 197 premiers caractères, puis on ajoute \"...\" pour indiquer qu'il y a du texte tronqué.",
     "13": "echo -e interprète les séquences ANSI comme \\033[0m pour appliquer les couleurs ; les variables sont interpolées pour construire le message final."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:19.056Z",
+    "hash": "1cc78ee2c3025e8a13a8a6645c7de7d48ffe30f6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

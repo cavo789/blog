@@ -9,5 +9,15 @@
   "explanations": {
     "8": "The three dots (...) mean 'spread' — it's copying all the properties from MDXComponents into this new object, so we keep all the default markdown behavior.",
     "11": "We're explicitly adding the TLDR component to our object so that when someone writes markdown, they can use <TLDR /> tags and it will render our custom React component."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:34.650Z",
+    "hash": "e8ce6580e848ae2ee280f0439749dc45b646fc9d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

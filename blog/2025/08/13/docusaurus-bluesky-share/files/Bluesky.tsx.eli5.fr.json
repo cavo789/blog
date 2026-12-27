@@ -13,5 +13,15 @@
     "7": "blueskyRecordKey? est une clé optionnelle qui contiendra probablement l'identifiant unique d'un enregistrement Bluesky.",
     "12": "La destructuration { metadata } extrait la propriété metadata de l'objet Props pour l'utiliser directement dans le composant.",
     "14": "className={styles.blueskyContainer} applique une classe CSS importée depuis le module styles pour styliser le div."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:34.677Z",
+    "hash": "78ddcfd2876b918049760e3b31a178bf6feee5ee",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

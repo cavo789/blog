@@ -10,5 +10,15 @@
     "3": "test() is a function that defines a single test case with a name and a callback function containing the actual test logic.",
     "5": "$this->assertTrue(true) is the traditional way to assert that a value is true; it's a method call on the test object.",
     "6": "expect(true)->toBeTrue() is a newer, more readable syntax for the same assertion; it uses a fluent interface where you wrap a value in expect() and chain a matcher like toBeTrue()."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:01.258Z",
+    "hash": "85cebcd2817f2364070f07dd10c73c29800f0515",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

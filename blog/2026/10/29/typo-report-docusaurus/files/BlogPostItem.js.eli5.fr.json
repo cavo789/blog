@@ -11,5 +11,15 @@
     "2": "On importe le composant TypoReport depuis le dossier des composants du site — c'est un composant qu'on va afficher pour permettre aux gens de signaler des erreurs.",
     "5": "useBlogPost() est un hook personnalisé qui récupère les informations sur l'article actuel (metadata) et un booléen isBlogPostPage indiquant si on est sur la page complète ou sur une liste.",
     "15": "La condition isBlogPostPage vérifie si on affiche un article individuel — si c'est le cas, on montre le TypoReport, sinon on le cache."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:41.443Z",
+    "hash": "ddd5020f9cd627f540d6d60956dce4e02323b7d4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

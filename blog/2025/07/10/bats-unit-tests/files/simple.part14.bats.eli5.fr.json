@@ -15,5 +15,15 @@
     "14": "ENV_ROOT_DIR est défini à /tmp pour indiquer où chercher le fichier .env dans ce test spécifique.",
     "16": "touch crée un fichier vide à l'emplacement spécifié afin que la fonction env::assertFileExists le trouve.",
     "17": "run exécute env::assertFileExists avec les variables ENV_ROOT_DIR et ENV_FILENAME configurées, pour tester son comportement quand le fichier existe."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:40.249Z",
+    "hash": "2bd6e9c2cd2673b0c76b15aa03bbefc4e0ac8851",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

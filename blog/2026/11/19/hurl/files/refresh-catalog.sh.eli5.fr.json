@@ -13,5 +13,15 @@
     "10": "source ./.env exécute le fichier .env dans le contexte du script courant, ce qui rend les variables d'environnement définies dedans accessibles au reste du script.",
     "15": "hurl --test télécharge et valide les données en exécutant les assertions définies dans products.hurl; si une assertion échoue, Hurl n'écrit pas products.json et quitte avec un code d'erreur, ce qui arrête le script avant que la base de données ne soit modifiée.",
     "21": "docker run --rm lance un conteneur Docker qui s'efface automatiquement après son exécution; les options -v, -w et -u montent le répertoire courant, définissent le répertoire de travail et fixent les permissions utilisateur pour éviter les problèmes de propriété de fichiers."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:03.538Z",
+    "hash": "71456d831a00ccd8efcb3c982b8a9e51832484cf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

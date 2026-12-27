@@ -16,5 +16,15 @@
     "21": "prepare() crée un modèle SQL avec des points d'interrogation (?) comme espaces réservés pour éviter les injections SQL.",
     "22": "execute() insère les valeurs réelles dans la requête préparée en substituant les ? par les vraies données.",
     "26": "mail() envoie un email au client avec le sujet et le corps de message concernant sa facture."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:57.199Z",
+    "hash": "679ce7ab81d4632b13180e116ee639c0bbec5bc9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

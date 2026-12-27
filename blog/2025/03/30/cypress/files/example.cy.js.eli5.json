@@ -11,5 +11,15 @@
     "2": "it() defines a single test case with a description of what should happen.",
     "3": "cy.visit() tells Cypress to navigate to that URL in the browser, just like you'd type it in the address bar.",
     "4": "cy.contains() searches the page for that exact text and fails the test if it's not found anywhere."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:18.394Z",
+    "hash": "8b95e264d25070fcb8aeeb28548674cf2428799e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

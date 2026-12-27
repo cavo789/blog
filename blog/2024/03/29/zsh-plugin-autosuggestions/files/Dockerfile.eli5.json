@@ -18,5 +18,15 @@
     "24": "The printf command writes multiple lines to the history file; each line follows Zsh's history format with a fake timestamp and command.",
     "31": "This appends a custom prompt to the Zshrc file; %B makes it bold, %F{color} sets the foreground color, and %n and %~ are placeholders for username and current directory.",
     "33": "The -i flag starts an interactive shell, -l makes it a login shell (which reads startup files), and this becomes the default command when the container starts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:36.131Z",
+    "hash": "4fb0015037a64fd30f64dd3b3d352b9c8ff9babd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

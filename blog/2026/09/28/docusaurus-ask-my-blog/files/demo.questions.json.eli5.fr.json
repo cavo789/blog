@@ -15,5 +15,20 @@
     "6": "sourceHash stocke un hash SHA-1 du contenu source pour détecter si le fichier d'origine a changé depuis la génération.",
     "10": "anchor est un identifiant pour lier directement à la section du document qui répond à la question correspondante.",
     "26": "L'anchor 'how-it-works' apparaît ici pour la troisième fois, ce qui suggère que plusieurs questions pointent vers la même section."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:37.489Z",
+    "hash": "44578ed097b76df0d5bc995518d02caa452ca287",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "26": {
+        "verdict": "wrong",
+        "reason": "The anchor 'how-it-works' appears for the second time on line 26, not the third; the third occurrence is on line 30."
+      }
+    }
   }
 }

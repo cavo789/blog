@@ -14,5 +14,15 @@
     "38": "host.docker.internal est une adresse spéciale qui permet au conteneur Docker de communiquer avec l'instance Ollama qui tourne sur ta machine hôte.",
     "42": "Le timeout de 300 secondes est le délai maximum qu'on attend avant d'abandonner si l'IA n'a pas terminé sa génération — à augmenter si tu utilises des modèles plus gros ou du matériel lent.",
     "46": "La temperature de 0.0 rend le modèle complètement déterministe et prévisible, ce qui est essentiel pour générer du code fiable et reproductible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:25.077Z",
+    "hash": "c2556478fb469ddb43a2d0e707c73b57c52574e6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "2": "The 'run' command executes 'ls simple.bats' and captures its output and exit status for the assertions that follow.",
     "3": "This checks that the captured output matches the regular expression pattern, which allows for either uppercase or lowercase 's' in 'Simple' and treats the dot as a literal character rather than a wildcard."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:59.392Z",
+    "hash": "10df07ba0c0d8b4a0c17b682e5588d6350a89e78",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

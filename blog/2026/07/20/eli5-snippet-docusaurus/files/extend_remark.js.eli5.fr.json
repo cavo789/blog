@@ -15,5 +15,20 @@
     "7": "Cette vérification s'assure que la propriété 'explanations' existe et est bien un objet (pas null, pas un array, pas une primitive).",
     "11": "On reconvertit l'objet des explications en chaîne JSON pour l'inclure comme valeur d'attribut dans le nœud MDX.",
     "15": "Le message d'avertissement s'affiche si le fichier ELI5 existe mais est invalide ou corrompu, sans arrêter l'exécution du programme."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:46.067Z",
+    "hash": "6005a2b722fdcf3c3b6804b3ca9b518a119b1101",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "7": {
+        "verdict": "wrong",
+        "reason": "The check does not exclude arrays, since typeof [] is \"object\"; it only excludes falsy values and non-object types."
+      }
+    }
   }
 }

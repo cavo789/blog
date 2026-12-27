@@ -7,5 +7,15 @@
   "lang": "powershell",
   "textLang": "fr",
   "summary": "Ce script affiche simplement le message 'Hello, world!' dans la console en utilisant la cmdlet Write-Output, qui est le moyen standard en PowerShell pour produire une sortie de texte.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:31.647Z",
+    "hash": "95417a888248053c52a00e5aca504b68a125009c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

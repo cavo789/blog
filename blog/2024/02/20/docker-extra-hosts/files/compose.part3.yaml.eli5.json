@@ -10,5 +10,15 @@
     "8": "extra_hosts lets you add custom entries to the container's hosts file, mapping hostnames to IP addresses like you'd do manually on your computer.",
     "10": "This line adds a hosts file entry so anything running in the container can access my_site.local and have it resolve to the IP 172.20.0.1, which is likely another container on the network.",
     "14": "external: true means this network already exists outside this Compose file—Docker won't try to create it, so you must have set it up beforehand."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:58.174Z",
+    "hash": "8aecd26c51dadbaf7ba4d57c5068eedefb1f2345",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

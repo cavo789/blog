@@ -11,5 +11,15 @@
     "4": "This checks that the first line of output (index 0) is exactly 44 equals signs, which forms the top border of the banner.",
     "5": "This checks that the second line contains the original message surrounded by equals signs on both sides, with padding spaces added to make it fit the expected width.",
     "8": "This assertion verifies that the command we ran exited successfully with a zero exit code, meaning no errors occurred."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:21.870Z",
+    "hash": "8f7485ffd852ed43cff0a1754979b2e255909570",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

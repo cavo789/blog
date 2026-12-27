@@ -9,5 +9,15 @@
   "summary": "Cette règle redirige permanemment (code 301) toutes les URL commençant par /fruit/ vers /fruits/ en conservant le reste du chemin. Cela permet de corriger une ancienne URL mal orthographiée et de préserver les paramètres de route.",
   "explanations": {
     "1": "RedirectMatch applique une redirection basée sur une expression régulière (regex) ; 301 signifie une redirection permanente (« moved permanently ») que les moteurs de recherche et navigateurs mémoriseront. ^/fruit/(.*)$ capture /fruit/ suivi de n'importe quel contenu (les parenthèses créent un groupe), et /fruits/$1 remplace l'URL en utilisant $1 pour injecter le contenu capturé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:28.166Z",
+    "hash": "03c18fbcadf2bf80554253de26483fda3b785ccf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

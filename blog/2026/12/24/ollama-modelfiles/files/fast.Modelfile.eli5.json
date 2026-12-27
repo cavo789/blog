@@ -14,5 +14,15 @@
     "7": "top_k limits the model to only considering the 20 most probable words at each step, further narrowing down options to avoid weird tangents.",
     "8": "top_p is another safety rail that only lets the model pick from words that together make up the top 80% of probability, filtering out unlikely alternatives.",
     "9": "num_ctx sets the context window to 16384 tokens — that's how much of the conversation history the model can 'see' and remember when generating its response."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:08.539Z",
+    "hash": "e313c6a9f3ee9d23ceb4131be269c77808c56aac",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

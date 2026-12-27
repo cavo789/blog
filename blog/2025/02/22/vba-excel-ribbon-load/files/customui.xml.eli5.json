@@ -10,5 +10,15 @@
     "1": "This declares the XML namespace, which tells Office this is a custom UI definition file following Microsoft's 2009 schema.",
     "4": "The insertBeforeMso attribute positions this custom tab right before the standard Home tab in the ribbon instead of appending it to the end.",
     "6": "The onAction callback fires when a user selects an item; the other callbacks handle populating the dropdown list (getItemCount, getItemID, getItemLabel) and retrieving which item is currently selected (getSelectedItemID)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:04.812Z",
+    "hash": "f950688f8bcc27af123104e740b979388ec61512",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

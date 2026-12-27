@@ -12,5 +12,15 @@
     "4": "On crée une variable $text (précédée du symbole $ comme en PHP) et on lui assigne la valeur \"Hello World!\".",
     "5": "Le mot-clé return envoie la valeur de $text au code qui a appelé la fonction.",
     "8": "echo affiche le résultat retourné par sayHello() directement dans la sortie (généralement le navigateur)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:12.526Z",
+    "hash": "412dc7d4b8acb990f480fa4adc8a5b91e98f9070",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

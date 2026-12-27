@@ -11,5 +11,15 @@
     "2": "La clé patterns contient un tableau de chaînes de caractères qui servent de règles de correspondance pour les adresses e-mail.",
     "3": "Le joker * en début signifie « n'importe quel nom d'utilisateur ou sous-domaine », donc ce motif correspond à tous les e-mails terminant par le domaine .india.",
     "6": "Ce motif utilise * de chaque côté du @ : il correspondrait à n'importe quelle adresse contenant « newsletter » dans la partie domaine (par exemple user@newsletter.example.com)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:56.695Z",
+    "hash": "12cda12bf67becc21cecc0d566a39d81c3b75f81",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

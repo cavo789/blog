@@ -9,5 +9,15 @@
   "explanations": {
     "1": "PHONY tells Make that 'config' is a target name that doesn't correspond to an actual file on disk, so Make should always run it when you ask for it rather than checking if a file exists.",
     "3": "The ${DOCKER_YAML_FILES} is a variable substitution that gets replaced with the actual list of Docker Compose YAML files; this is passed as an environment variable to the docker compose config command, which outputs the final merged configuration after processing all those files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:50.640Z",
+    "hash": "a7f746998fd9f5030e94cb240283738a6a21a2ad",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

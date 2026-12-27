@@ -11,5 +11,16 @@
     "3": "The 'AS base' part gives this stage a name, which is useful if you're building multi-stage Dockerfiles where you might reference this stage later.",
     "6": "The '-p' flag creates the directory and any parent directories that don't exist yet, so it won't fail if /app doesn't already exist.",
     "12": "ENTRYPOINT runs the 'tail -f /dev/null' command when the container starts, which essentially does nothing forever—this keeps the container alive so you can shell into it and run commands manually."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:44.984Z",
+    "hash": "6bd97adee2af3461eb09a6cdb139dcd4af82914d",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The Dockerfile sets only one WORKDIR (/app/src); /app/out is created with mkdir, not made a working directory."
+    },
+    "explanations": {}
   }
 }

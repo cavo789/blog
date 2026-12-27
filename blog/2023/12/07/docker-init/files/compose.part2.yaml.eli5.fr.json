@@ -9,5 +9,15 @@
   "summary": "Ce fichier YAML définit la configuration des services Docker Compose. Il déclare un service appelé « server » dont les détails de configuration sont abrégés par des points de suspension, ce qui indique que les propriétés complètes du service sont définies ailleurs ou omises pour la lisibilité.",
   "explanations": {
     "2": "Le commentaire « highlight-next-line » est une directive utilisée par certains outils de documentation ou de présentation (comme Docusaurus) pour mettre en évidence la ligne suivante dans les affichages ou les documents générés."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:42.339Z",
+    "hash": "8355c32dd4d0c73382aaecf6f4ead8852cc3ad1e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "13": "useBlogPost() is a hook from Docusaurus that gives us metadata about the current blog post context, including a flag that tells us whether we're viewing the full post page or just a preview in a list.",
     "21": "clsx is a utility that combines multiple CSS class names together, ignoring any that are undefined — so it smartly merges the container spacing class with any additional classes passed in.",
     "24": "This conditional rendering means the SeriesPosts component only shows when isBlogPostPage is true, so readers only see the series navigation when they're reading the full post, not when browsing a list."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:51.053Z",
+    "hash": "f40770f0bd85ddbe7c5832f1c3df2d1e5f3d6678",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

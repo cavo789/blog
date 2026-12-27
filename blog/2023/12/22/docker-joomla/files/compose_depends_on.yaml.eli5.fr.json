@@ -14,5 +14,15 @@
     "18": "Le test exécute la commande mysqladmin ping pour vérifier que MySQL répond sur localhost, confirmant que la base de données est accessible.",
     "20": "timeout: 20s impose un délai maximal de 20 secondes pour que la commande ping se termine; si ça prend plus longtemps, le test échoue.",
     "22": "retries: 10 signifie que Docker relancera le test de santé jusqu'à 10 fois avant de marquer le service comme malsain."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:46.714Z",
+    "hash": "47ae4ecd3970b3518599594ec094b23323610062",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

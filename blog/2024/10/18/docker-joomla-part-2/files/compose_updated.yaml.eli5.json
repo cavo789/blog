@@ -15,5 +15,20 @@
     "39": "There's a typo here—it should be ${MYSQL_PORT:-3306} without the dash before the colon; as written it won't properly default to 3306.",
     "43": "Setting this to '1' tells MySQL to generate a random root password automatically instead of using a fixed one.",
     "46": "This health check periodically runs a command inside the container to verify MySQL is running; Docker uses this to know when the database is actually ready."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:17.540Z",
+    "hash": "81979cf0b2113c1fdceea15cd478beb9b7dcd5a5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "39": {
+        "verdict": "wrong",
+        "reason": "The explanation claims ${MYSQL_PORT-:3306} is a typo that won't properly default, but the - form is valid and defaults to 3306 when MYSQL_PORT is unset."
+      }
+    }
   }
 }

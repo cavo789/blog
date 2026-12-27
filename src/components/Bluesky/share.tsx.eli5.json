@@ -11,5 +11,15 @@
     "22": "The logic is inverted — if a blueskyRecordKey exists, it means the article was already shared to Bluesky, so we return null to hide the button.",
     "29": "This builds a Bluesky compose URL by concatenating the base intent URL with the article title and permalink, using encodeURIComponent to safely escape special characters so they work in a URL.",
     "31": "The siteConfig.url provides the domain part of the article's full URL, which then gets combined with the metadata.permalink to create the complete shareable link."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:47.560Z",
+    "hash": "3e184b7579fa1b2e6bf467ee030225050e5a5d84",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

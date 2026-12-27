@@ -37,5 +37,15 @@
     "275": "${(ok)AI_COMMANDS} expands the array keys in sorted order using the (o) flag and k flag for keys only.",
     "286": "--with-nth=2 tells fzf to display the second column (the description) in the picker, so users see descriptions instead of just command names.",
     "294": "${(s: :)…} splits the AI_PARAMS value on spaces, so \"file language\" becomes an array of two items to process in the loop."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:28.376Z",
+    "hash": "bcbcd0e1f715e333a83fe04133c95f08694cbe02",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

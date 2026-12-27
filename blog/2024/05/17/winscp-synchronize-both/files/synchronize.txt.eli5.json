@@ -11,5 +11,15 @@
     "5": "lcd stands for 'local change directory' — it changes the working directory on your own computer to C:\\Christophe.",
     "6": "cd changes the working directory on the remote FTP server to /Christophe.",
     "8": "synchronize remote copies files from your local machine to the remote server, -preservetime keeps the original file timestamps, -transfer=automatic picks the best mode for each file type, and -filemask=|.git/ tells it to skip anything in a .git folder."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:34.639Z",
+    "hash": "912bac5fe8856f6585c6f25fafea6a626bda815c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

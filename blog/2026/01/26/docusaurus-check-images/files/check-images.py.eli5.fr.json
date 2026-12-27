@@ -22,5 +22,20 @@
     "116": "On vérifie si l'attribut loading de la balise img a la valeur 'lazy', ce qui indique que l'image utilise le lazy loading natif du navigateur.",
     "119": "On vérifie que la balise img possède à la fois les attributs width et height, ce qui aide à prévenir les décalages visuels pendant le chargement.",
     "134": "On vérifie si le format de l'image est JPEG, JPG ou PNG, et on suggère de convertir vers WebP car ce format offre une meilleure compression."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:12.575Z",
+    "hash": "f241978093195a1bd4a3271ebac3fb1e5757c714",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "The comment is for Python type checkers such as mypy, not for TypeScript."
+      }
+    }
   }
 }

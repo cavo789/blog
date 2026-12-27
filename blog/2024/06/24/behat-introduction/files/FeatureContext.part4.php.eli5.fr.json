@@ -14,5 +14,15 @@
     "43": "Cette vérification crée le répertoire '.output' s'il n'existe pas encore, car on va y sauvegarder les captures d'écran.",
     "53": "findAll cherche tous les éléments DOM correspondant au sélecteur CSS fourni et retourne un tableau d'objets NodeElement représentant chaque lien trouvé.",
     "59": "Cette condition compare le texte visible du lien avec le paramètre $menu fourni à la fonction, pour identifier le bon lien à cliquer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:00.863Z",
+    "hash": "9bf96e73184a762c84d30dc8080de62febd7ddc8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "3": "slug est l'identifiant unique qui forme l'URL finale de cet article — ici l'article sera accessible via /docusaurus-relatedposts",
     "7": "series indique que cet article fait partie d'une suite d'articles sur le même sujet, ce qui permet à Docusaurus de les regrouper",
     "8": "# highlight-start et # highlight-end (ligne 11) sont des directives Docusaurus pour marquer les lignes entre elles comme devant être visuellement surlignées dans le rendu"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:55.784Z",
+    "hash": "9db2bdd19f1b93e7f69ca653e99de9dfbbfe1d08",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

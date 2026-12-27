@@ -15,5 +15,15 @@
     "88": "Cette regex teste si l'URL commence par `.` ou `./` (chemins relatifs); si oui, on doit l'envelopper dans un `require()`.",
     "92": "Les URLs commençant par `/` sont des chemins absolus que Docusaurus résout automatiquement, donc on les passe directement sans `require()`.",
     "115": "splice() remplace le nœud image original par le nouveau nœud MDX à la même position dans l'arbre des enfants du parent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:54.299Z",
+    "hash": "fe64477c9d074239142c573b6c63e3422ad35b75",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

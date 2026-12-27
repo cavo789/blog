@@ -14,5 +14,15 @@
     "72": "This checks if the `input` variable is empty using `-z`. If nothing was captured from any source, the function should error out rather than send an empty prompt.",
     "85": "The `$(uname -s)` runs a command to get the operating system name (like Linux or Darwin) and embeds it in the prompt string, so the AI only suggests OS-appropriate commands.",
     "90": "This calls another function `_ollama_query` (defined elsewhere) with the constructed prompt, which actually sends the request to the AI model and returns the explanation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:11.824Z",
+    "hash": "9a162e6da3e61bd89dba6167f1a671f325caa8e9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

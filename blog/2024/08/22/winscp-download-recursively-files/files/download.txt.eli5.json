@@ -11,5 +11,15 @@
     "3": "Opens an FTP connection using embedded credentials in the URL—the username, password, and server address are all specified inline.",
     "7": "Sets the transfer mode to ASCII, which means text files will be converted to the local system's line-ending format (as opposed to binary mode, which copies bytes exactly).",
     "9": "Downloads all files matching the *.php pattern from the FTP server's current directory to the local c:\\temp folder; the -filemask flag filters which files to grab."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:49.807Z",
+    "hash": "39babf7bf615025299b1ba2c469b46ffc19d80b8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "28": "py-version = 3.13.0 tells Pylint what Python language features to expect when analyzing code—essentially saying 'check this code as if it's Python 3.13'.",
     "31": "fail-under=9.50 sets a passing grade threshold; if Pylint's overall quality score falls below 9.50 out of 10, the program exits with an error status.",
     "34": "max-line-length=120 means any line of code longer than 120 characters will be flagged as violating the style guide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:37.637Z",
+    "hash": "97bdc2d92f099e0fa0e13edc70e184d26c20be2e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

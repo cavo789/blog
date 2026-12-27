@@ -7,5 +7,15 @@
   "lang": "json",
   "textLang": "fr",
   "summary": "Ce fichier contient un tableau de trois objets représentant des régions géographiques avec leurs gestionnaires respectifs. Chaque entrée spécifie une région (EMEA, APAC, AMER) et le nom de la personne responsable de cette région.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:41.684Z",
+    "hash": "dc8fcafc8c9f60aa9d5f640ea675ef3c50d2e3aa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

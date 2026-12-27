@@ -8,5 +8,15 @@
   "summary": "This is a complete Turbo Pascal program that prints a single line of text to the console. The `begin` and `end.` keywords mark the start and finish of the main program block.",
   "explanations": {
     "2": "The `writeln` procedure outputs text and moves the cursor to a new line. The two single quotes `''` represent an escaped single quote, so the output will literally include an apostrophe in the word \"I'm\"."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:02.086Z",
+    "hash": "9ee023c57ab266616fb5ed0989ccfa801bea5206",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

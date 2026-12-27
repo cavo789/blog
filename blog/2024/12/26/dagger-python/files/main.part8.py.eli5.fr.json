@@ -11,5 +11,15 @@
     "2": "Le mot-clé async indique que cette fonction peut être mise en pause et reprendre plus tard, ce qui permet à d'autres code de s'exécuter pendant ce temps.",
     "4": "anyio.create_task_group() crée un conteneur qui supervise plusieurs tâches asynchrones et attend que tous les travaux qu'on lui confie soient terminés avant de quitter ce bloc.",
     "5": "tg.start_soon() ajoute une tâche au groupe sans attendre qu'elle se termine immédiatement — cela lance simplement le travail en arrière-plan."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:47.080Z",
+    "hash": "e01c2325a0151e8e8e1f4e94ff69dfe9cced6b50",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

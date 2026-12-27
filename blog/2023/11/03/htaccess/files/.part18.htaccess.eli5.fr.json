@@ -10,5 +10,15 @@
   "explanations": {
     "1": "IfModule vérifie que le module mod_autoindex est chargé sur le serveur Apache avant d'appliquer les directives à l'intérieur du bloc.",
     "2": "Options -Indexes désactive l'indexation automatique : le trait d'union signifie « retirer cette option »."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:50.971Z",
+    "hash": "92471a009acdc6b357bcd3f7fc6966e576bfd1c6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

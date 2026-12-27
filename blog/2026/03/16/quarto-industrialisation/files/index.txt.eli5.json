@@ -10,5 +10,15 @@
     "8": "The `echo: false` directive tells the document renderer not to display the Python code itself, only its output.",
     "9": "The `output: asis` directive means the Python function's output should be inserted directly into the document as-is, rather than being wrapped in code output formatting.",
     "23": "The dot `\".\"` means 'analyze the current directory and all its contents recursively' — it's the Unix way of saying 'this folder'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:49.601Z",
+    "hash": "e88a42a37c215a1fd9150e34ee6811e2007307dd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

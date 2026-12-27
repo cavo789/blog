@@ -16,5 +16,15 @@
     "11": "-w /public définit /public comme répertoire de travail par défaut à l'intérieur du conteneur.",
     "12": "-v \"./.build/.quarto_deno_cache_data:/container_cache\" monte le dossier de cache local dans le conteneur pour que Deno et Quarto puissent réutiliser les données en cache.",
     "19": "cd .build change dans le répertoire .build, puis explorer.exe ouvre le fichier overview.html dans l'explorateur de fichiers Windows."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:52.562Z",
+    "hash": "9f2c8fdd862fe0e0bcaa823dd095ffef92cfe587",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

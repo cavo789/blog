@@ -10,5 +10,15 @@
   "explanations": {
     "5": "serversTransports est une section Traefik qui définit comment communiquer avec les serveurs backend — ici on crée un nommé portainer-insecure.",
     "8": "insecureSkipVerify: true dit à Traefik de ne pas vérifier que le certificat SSL du serveur est valide ou émis par une autorité de confiance, utile pour les certificats auto-signés en développement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:49.860Z",
+    "hash": "d2a5645c1905ec698b2013d4fe2f9ad9e3208ea7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

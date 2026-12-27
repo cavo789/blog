@@ -19,5 +19,20 @@
     "31": "${HOME} est une variable d'environnement qui se résout au répertoire personnel de l'utilisateur hôte.",
     "36": "read_only: true rend le fichier de clé SSH inaccessible en écriture à l'intérieur du conteneur pour des raisons de sécurité.",
     "39": "Cette boucle infinie maintient le conteneur actif en arrière-plan, permettant de l'utiliser pour l'exécution de commandes sans qu'il s'arrête."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:09.692Z",
+    "hash": "ac522eadf1327deda98d844860798d26a76a63b1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "28": {
+        "verdict": "wrong",
+        "reason": "The mount is from the host path ./history/.bash_history to the container path /home/vscode/.bash_history, not from the container toward the host."
+      }
+    }
   }
 }

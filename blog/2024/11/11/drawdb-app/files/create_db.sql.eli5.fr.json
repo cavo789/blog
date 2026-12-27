@@ -14,5 +14,15 @@
     "10": "ON UPDATE CASCADE ON DELETE CASCADE signifie que si une région est modifiée ou supprimée, tous les pays liés se mettront à jour ou seront supprimés automatiquement.",
     "33": "NUMERIC (8, 2) stocke un nombre avec 8 chiffres totaux dont 2 après la virgule, parfait pour les montants en euros.",
     "50": "Cette clé étrangère permet à un employé d'avoir un manager qui est lui-même un employé — c'est une relation récursive."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:18.654Z",
+    "hash": "bb698ad45d2c8e7c0b3f7b4cf4b2e224b79d6561",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "3": "This declares a variable that holds a list of dictionaries; each dictionary must have string keys and string values, which is what list[dict[str, str]] means.",
     "16": "The openapi_tags parameter tells FastAPI to use our metadata list to group and label endpoints in the auto-generated OpenAPI documentation (the interactive API docs)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:32.690Z",
+    "hash": "8c3a25876c589cc7db3b64cad846802206b24c6a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce fichier contient simplement le nom 'debugpy', qui est le nom d'un paquet Python utilisé pour le débogage à distance et l'intégration avec des environnements de développement. C'est probablement un fichier de configuration ou de métadonnées qui identifie le paquet.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:52.442Z",
+    "hash": "5ea7daa2666b55174685daf7068a7bf39f0c2b27",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

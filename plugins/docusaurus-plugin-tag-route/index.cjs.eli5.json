@@ -13,5 +13,20 @@
     "32": "`async contentLoaded` is a hook that runs during the build process after content is loaded, and `actions` is an object containing methods to register routes and other build artifacts.",
     "33": "`listTagSlugs()` retrieves the list of actual tag slugs found in the blog's frontmatter data, so we only create routes for tags that actually exist.",
     "40": "`normalizeUrl()` combines the base URL (which might be `/` or `/fr/` for French locale) with the tag path to create the correct full URL, ensuring links work regardless of the site's language prefix."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:56:21.044Z",
+    "hash": "0fd6a52bbe7bdd4f8061e56c6871e4c6b37f9c2a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "30": {
+        "verdict": "wrong",
+        "reason": "The pattern is `blog/**/index.{md,mdx}`, so it matches only files named `index.md`/`index.mdx`, not all markdown files in the blog folder."
+      }
+    }
   }
 }

@@ -15,5 +15,15 @@
     "9": "zle redisplay redessine l'interface de Zsh pour afficher les changements effectués au buffer.",
     "11": "zle -N _navi_widget enregistre la fonction _navi_widget comme un vrai widget Zsh, ce qui la rend utilisable par bindkey.",
     "12": "bindkey '^G' _navi_widget attache le widget au raccourci clavier Ctrl+G, donc Ctrl+G activera désormais le widget."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:39.853Z",
+    "hash": "dfc320fe8629a7412d4947581c71ed75d9b99492",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

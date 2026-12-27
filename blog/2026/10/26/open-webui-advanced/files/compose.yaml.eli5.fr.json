@@ -14,5 +14,15 @@
     "9": "C'est une clé secrète utilisée pour chiffrer les données sensibles — il faut la remplacer par une chaîne aléatoire pour la sécurité en production.",
     "11": "Les données de l'application sont sauvegardées dans un volume persistant nommé open-webui, ce qui signifie qu'elles survivent au redémarrage du conteneur.",
     "13": "Cela fait correspondre le nom d'hôte host.docker.internal à la passerelle du réseau Docker, permettant ainsi la communication avec l'hôte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:18.264Z",
+    "hash": "280b8305af9d5139e5a35d57734653439dc8063b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

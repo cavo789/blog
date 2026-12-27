@@ -9,5 +9,15 @@
   "explanations": {
     "5": "The includeIf directive tells Git to apply the following settings only if a certain condition is met — in this case, only when the repository is located within the ~/private_repositories/ directory.",
     "6": "This email address will be used instead of the default one (me@work.be) whenever you commit in a repository that matches the directory condition above."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:19.869Z",
+    "hash": "dd9a47c6dea47cd29878f1e8e108166427df6d11",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

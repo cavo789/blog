@@ -11,5 +11,15 @@
     "1": "xmlns declare l'espace de noms XML qui spécifie le schéma Microsoft Office pour les interfaces utilisateur personnalisées.",
     "4": "insertBeforeMso=\"TabHome\" place le nouvel onglet avant l'onglet Accueil natif de Microsoft Office dans la barre de ruban.",
     "6": "onAction, getSelectedItemID, getItemLabel et les autres attributs pointent vers des fonctions VBA dans le module modToolbar qui gèrent l'interaction de la liste déroulante — par exemple, onAction s'exécute quand l'utilisateur sélectionne une option."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:02.754Z",
+    "hash": "bcdd9257eb12508b68e61844a3ff2fa6beea3077",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

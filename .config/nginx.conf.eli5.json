@@ -18,5 +18,15 @@
     "72": "If the requested path isn't a real file or directory, serve a 404 error instead of pretending it exists; this tells search engines and link checkers the page is genuinely gone.",
     "78": "The internal directive hides 404.html from being directly requested by users; they see it only when nginx internally serves it for a missing page.",
     "83": "expires 1y tells the browser to cache these files for one year since they're immutable—their names change when content updates, so old cached versions won't cause stale data."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:41.403Z",
+    "hash": "947877622960a4e432df1fe7bfc404a6c5ed5bc3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

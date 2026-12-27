@@ -12,5 +12,15 @@
     "10": "The `-n` flag makes `grep` include line numbers in its output, so you know exactly where in the file each match was found, not just what matched.",
     "13": "The `-S` flag sorts files by size, and `-h` makes the sizes human-readable (like `1.5M` instead of `1536000`), so you can quickly spot your largest files.",
     "15": "This line marks the start of a new section in the cheat sheet — the dollar sign indicates this is about the `ls` command, organizing the content by topic."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:31.954Z",
+    "hash": "49ef881b3fec810294ee65271f58b2bf61920030",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

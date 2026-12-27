@@ -20,5 +20,20 @@
     "76": "replace swaps '.vbs' with '.csv' in the script's filename, so if the script is called 'scan.vbs', it creates 'scan.csv' in the same location.",
     "79": "CreateTextFile makes a new file at the path you specify, using ForWriting mode and True for Unicode encoding.",
     "82": "The underscore at the end of a line lets you continue a long statement on the next line for readability."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:07.599Z",
+    "hash": "9c178eecf1f433c24630b070feae0bc25590fed4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "34": {
+        "verdict": "wrong",
+        "reason": "The fields are delimited by semicolons, not commas, so commas inside data would not break the format; the quotes protect against the semicolon delimiter."
+      }
+    }
   }
 }

@@ -9,5 +9,15 @@
   "summary": "Ce fichier de balisage crée un en-tête de page festif avec le texte « Merry Christmas » et applique plusieurs styles CSS directement à l'élément, y compris une image d'arrière-plan, un alignement du texte centré, une couleur de fond semi-transparente rose-violet et une couleur de texte violet foncé.",
   "explanations": {
     "1": "La syntaxe {background-image=\"...\" style=\"...\"} entre accolades est une extension de syntaxe Markdown (probablement Pandoc ou un dialecte similaire) qui permet d'ajouter des attributs HTML et des styles CSS directement à un élément Markdown."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:23.649Z",
+    "hash": "d5f688fdc1f72ddd49e89bdf57d075ea8c9c370b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

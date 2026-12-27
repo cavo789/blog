@@ -11,5 +11,15 @@
     "5": "Le guid est un identifiant unique universel au format UUID qui permet d'identifier de manière certaine ce profil, même s'il est renommé par la suite.",
     "6": "La propriété hidden est un booléen qui contrôle si ce profil doit être affiché ou masqué dans l'interface utilisateur de l'application.",
     "7": "La propriété name contient simplement le label lisible du profil qui sera affiché à l'utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:16.051Z",
+    "hash": "fc1f7f26a6e3e297d7e677910a32fb4b08a41aa8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "1": "This shebang line tells the system to execute this script using bash, found wherever it is installed on the system (via the env command).",
     "3": "The double-colon naming convention (console::printCyan) is a bash naming pattern that mimics namespacing—it groups related functions under a 'console' namespace to avoid naming conflicts with other scripts.",
     "6": "This function likely prompts the user with a yes/no question and waits for their response, then returns or acts on that answer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:02.622Z",
+    "hash": "21d9d003d36cbcfa311542af9c8cd60bcf10314c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

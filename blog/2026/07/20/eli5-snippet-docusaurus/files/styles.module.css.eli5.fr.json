@@ -24,5 +24,15 @@
     "92": "::before crée un pseudo-élément permettant d'afficher une petite flèche pointant vers le badge sans ajouter de HTML.",
     "102": "transform: rotate(45deg) tourne le petit carré de 45 degrés pour créer l'effet de flèche pointant vers le haut.",
     "105": "[data-theme=\"dark\"] cible les styles qui s'appliquent uniquement quand l'attribut data-theme est défini à dark sur un ancêtre."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:58.698Z",
+    "hash": "56bf5fbd9c8e6f687b86ef7f3bc1f60e2545fee6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

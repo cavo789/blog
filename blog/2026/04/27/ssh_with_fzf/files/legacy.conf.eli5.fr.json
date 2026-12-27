@@ -11,5 +11,15 @@
     "1": "Host LegacyApp crée un alias — c'est un raccourci nommé que tu peux utiliser dans les commandes ssh au lieu de taper l'adresse IP complète.",
     "2": "Hostname 1.2.3.4 indique l'adresse IP réelle du serveur vers lequel cet alias doit se connecter.",
     "3": "User legacy spécifie le nom d'utilisateur à utiliser pour l'authentification quand tu te connectes via cet alias."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:48.854Z",
+    "hash": "e62ceea5eb46b10b8b069c89dbdafc20c0ba8d5d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

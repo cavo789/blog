@@ -9,5 +9,15 @@
   "summary": "Ce snippet crée un réseau Docker de type bridge appelé my_network, en supprimant tout message de sortie. Le @ au début empêche l'affichage de la commande elle-même, et || true garantit que le Makefile continue même si le réseau existe déjà.",
   "explanations": {
     "2": "Le @ désactive l'affichage de la commande dans la sortie du Makefile. Le >/dev/null 2>&1 redirige la sortie standard et les erreurs vers nulle part. Le || true signifie que si la commande échoue (par exemple, si le réseau existe déjà), la recette continue plutôt que de s'arrêter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:37.359Z",
+    "hash": "58d51eb0a80834f764694f2570abd6b02e6e7583",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

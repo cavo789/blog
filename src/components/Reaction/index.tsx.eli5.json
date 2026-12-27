@@ -15,5 +15,20 @@
     "46": "We're asking the backend server for the current vote counts for this specific article slug.",
     "54": "useCallback memoizes this vote function so it doesn't get recreated on every render, which prevents unnecessary re-renders of child components.",
     "71": "We try to save the vote to localStorage but silently ignore errors—on some browsers or in private mode, localStorage might be unavailable or throw an exception."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:02.257Z",
+    "hash": "6487addcd12ca595159d5727247ab9f13c600a7a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "54": {
+        "verdict": "wrong",
+        "reason": "handleVote is not passed to any child component, so memoizing it does not prevent re-renders of child components in this code."
+      }
+    }
   }
 }

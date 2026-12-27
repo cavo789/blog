@@ -12,5 +12,15 @@
     "12": "Le constructeur accepte un Employee en paramètre et le stocke automatiquement comme propriété privée grâce à la syntaxe de promotion de propriété de PHP 8.",
     "16": "Cette méthode retourne self (l'instance courante) plutôt que void, ce qui permet d'appeler plusieurs setters à la suite sans réassigner la variable.",
     "19": "return $this permet le pattern d'interface fluente, où tu peux faire $event->setFirstName('John')->setLastName('Doe')->setPseudo('johndoe')."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:02.073Z",
+    "hash": "e83893b6c92d1bd02a35da171e4e19f623cb8b79",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

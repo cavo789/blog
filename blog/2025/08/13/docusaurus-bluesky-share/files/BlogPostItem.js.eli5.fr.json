@@ -11,5 +11,15 @@
     "10": "useBlogPost() est un hook fourni par Docusaurus qui récupère les informations sur l'article actuel, notamment isBlogPostPage qui indique si on est sur la page dédiée de l'article ou dans une liste.",
     "11": "Cette ligne retourne une classe CSS de marge uniquement si on n'est pas sur la page de l'article lui-même (donc on est dans une liste), sinon retourne undefined pour ne pas ajouter de classe.",
     "16": "clsx() combine plusieurs noms de classes CSS en une seule chaîne, en ignorant les valeurs undefined ou false, ce qui permet d'appliquer les styles conditionnellement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:20.095Z",
+    "hash": "ef3423213a35a3eb7b60dd833a4067667bdfaaed",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

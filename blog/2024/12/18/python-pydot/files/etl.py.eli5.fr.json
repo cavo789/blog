@@ -15,5 +15,15 @@
     "13": "Ajoute une arête reliant le nœud CSV au nœud Extract, créant ainsi une connexion entre ces deux étapes.",
     "19": "Crée un nœud supplémentaire 'Get more data' qui sera inséré dans le flux pour enrichir les données pendant la transformation.",
     "23": "Exporte le graphique complet au format PNG avec le nom de fichier 'etl.png'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:02.386Z",
+    "hash": "1b9d795d8e2a3a9ca576bd4459eec60f385b7b32",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

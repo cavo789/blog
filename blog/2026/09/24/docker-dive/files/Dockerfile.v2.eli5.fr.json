@@ -17,5 +17,15 @@
     "22": "COPY app.py /app/ copie le fichier app.py de ta machine locale dans le répertoire /app/ du conteneur.",
     "24": "WORKDIR /app définit /app comme répertoire courant pour les commandes suivantes et pour quand le conteneur démarre.",
     "26": "CMD spécifie la commande par défaut à exécuter quand le conteneur démarre — ici, lancer Python avec app.py."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:10.853Z",
+    "hash": "4ebc883aac54d384946d735419788f0fd783c192",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

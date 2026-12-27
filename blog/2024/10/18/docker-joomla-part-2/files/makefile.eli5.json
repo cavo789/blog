@@ -15,5 +15,15 @@
     "23": "This printf formats and aligns output: %-30s reserves 30 characters left-aligned for the label, then prints the variable value in a different color.",
     "39": "This creates the db_data and joomla_data directories if they don't exist, using -p to create parent directories without errors if they're already there.",
     "40": "The --detach flag runs containers in the background, and --build forces a rebuild of images before starting."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:36.987Z",
+    "hash": "f11d6d333f3ea7d3c1271a225f4d128f69849b58",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

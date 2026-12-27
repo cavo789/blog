@@ -11,5 +11,15 @@
     "1": "La clé repo: local indique que ce hook provient d'un référentiel local plutôt que d'un dépôt distant.",
     "5": "entry: prospector spécifie la commande exacte à exécuter quand le hook se déclenche.",
     "6": "language: system signifie que prospector s'exécute directement comme une commande système disponible dans le PATH, plutôt que d'être installé par pre-commit lui-même."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:34.763Z",
+    "hash": "539387f513dff4d4cafb6d59c2554ea5dad571a4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

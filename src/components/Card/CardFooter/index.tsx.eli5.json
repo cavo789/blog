@@ -12,5 +12,15 @@
     "24": "buildTextClasses is a utility function being called with all the text styling options; it returns an object with multiple CSS class strings (text, textColor, etc.) that will be applied to the footer.",
     "34": "styles.truncate is being passed as a second argument to buildTextClasses, likely telling it where to find the CSS module class for text truncation if needed.",
     "38": "clsx is a utility that combines multiple class names together, filtering out any that are undefined or empty, so only valid classes end up in the final className string."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:10.086Z",
+    "hash": "55c0a3b186a3db9226dadcfa2d110006bb0dff55",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

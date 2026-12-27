@@ -16,5 +16,16 @@
     "10": "The wslpath command converts the Windows-style path into a WSL-compatible Linux-style path so bash can work with it.",
     "13": "The du command measures the file size in gigabytes, then cut extracts just the number part, and tr removes the 'G' suffix to leave us with a plain number.",
     "14": "We compare the gigabyte value to 150, and if it's larger, print a warning message telling the user to run a Docker cleanup command."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:10.535Z",
+    "hash": "b9306f37ca69313a06bb5eb1afeb587f6b589233",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The code uses PowerShell only to get the LocalApplicationData path; the disk file size is measured with du, not through PowerShell."
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "7": "col--6 means this column takes up 6 out of 12 grid columns, which is exactly half the width of its parent container.",
     "12": "This inline style object sets the background color to a greenish shade and text color to yellow for the card footer.",
     "15": "button-group--block makes the buttons stretch to fill their container width and stack responsively."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:10.679Z",
+    "hash": "59252e7faf1dc167e8de84523473266db0d1967d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

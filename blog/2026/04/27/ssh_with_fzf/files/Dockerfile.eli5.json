@@ -25,5 +25,20 @@
     "160": "ssh -G shows the computed SSH configuration for an alias, resolving any defaults or config file settings so we can display exactly what will be used.",
     "176": "This adds a custom command prompt that displays a whale emoji and shows the current user and directory, making it visually clear you're in a container.",
     "178": "CMD specifies what runs when the container starts; -i flag makes bash interactive so you get a shell prompt."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:42.648Z",
+    "hash": "e86de04c863ec2158e3a54586d7c03774d253fcf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "52": {
+        "verdict": "wrong",
+        "reason": "The file contains three Host definitions (MyAmazingApp_PROD, MyAmazingApp_TEST, and YourAmazingApp), not two."
+      }
+    }
   }
 }

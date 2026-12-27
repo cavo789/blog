@@ -18,5 +18,15 @@
     "42": "chmod 600 sets strict permissions on the SSH config file so only the owner can read it — SSH requires this for security.",
     "45": "We're appending a custom prompt to the Zsh config that includes a whale emoji and color formatting to make it obvious when we're inside a container.",
     "47": "The -i flag starts an interactive shell, and -l makes it a login shell so it loads all the profile and config files we set up."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:56.856Z",
+    "hash": "9f40b084a34c0ee8a7c2f4b4e5063e1acf87d669",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

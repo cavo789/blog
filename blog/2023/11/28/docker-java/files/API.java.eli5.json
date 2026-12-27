@@ -12,5 +12,15 @@
     "19": "InputStreamReader converts the raw byte stream from the connection into characters we can read as text.",
     "20": "BufferedReader wraps the InputStreamReader to let us read the response line by line instead of character by character, which is more efficient.",
     "23": "This reads one line at a time; the assignment inside the while condition means we read a line, store it in output, and the loop continues as long as output isn't null (null means we've reached the end of the response)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:33.743Z",
+    "hash": "fad3adc75774a4e8c961f45449b012401c50747e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

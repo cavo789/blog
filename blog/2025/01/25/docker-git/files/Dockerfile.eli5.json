@@ -13,5 +13,15 @@
     "10": "The 'set -e -x' command makes the script exit on any error and print each command before running it, which helps catch problems early and debug if something fails.",
     "11": "This creates the .ssh directory with 0700 permissions (readable/writable only by the owner), which is required for SSH to work securely.",
     "14": "This command makes the container stay alive by continuously reading from /dev/null instead of exiting immediately after startup."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:06.909Z",
+    "hash": "9b9a8b014bdceec2dc6f70d9cdcd9e52b889d786",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

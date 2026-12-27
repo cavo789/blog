@@ -11,5 +11,15 @@
     "4": "This SQL command tells Oracle to use a specific pluggable database (a sub-database) for subsequent commands; it's like changing directories before running files.",
     "6": "The @ symbol in sqlplus means 'execute this SQL file'. This runs the first script to create the database schema structure.",
     "7": "This executes the second SQL file to fill that schema with test data."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:49.136Z",
+    "hash": "938c45574bae019ef510921963b759e41012e98e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

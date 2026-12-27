@@ -8,5 +8,15 @@
   "summary": "This is a bash function that converts text to uppercase. It uses the `tr` command, a standard Unix tool that translates characters from one set to another, to swap all lowercase letters for their uppercase equivalents.",
   "explanations": {
     "30": "`tr '[:lower:]' '[:upper:]'` reads from standard input (the piped text) and replaces every character in the lowercase set with the corresponding character in the uppercase set, then outputs the result."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:03.152Z",
+    "hash": "4211ecd43183aed4fa11d1df7f61b21533c77ce4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

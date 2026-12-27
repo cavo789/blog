@@ -9,5 +9,15 @@
   "summary": "Ce fichier définit la version de PHP à utiliser pour ce projet. Il utilise une variable Makefile qui définit PHP_VERSION à 8.1 si aucune valeur n'a déjà été fournie, permettant aux utilisateurs de surcharger cette valeur par défaut lors de l'exécution.",
   "explanations": {
     "1": "La syntaxe $(or ...) en Makefile retourne le premier argument non vide, donc si PHP_VERSION est déjà défini, on l'utilise, sinon on utilise 8.1 comme valeur par défaut."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:06.604Z",
+    "hash": "44ba057f4b71f625344015649b7cfe31ce4f5f09",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

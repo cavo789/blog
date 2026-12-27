@@ -6,5 +6,15 @@
   "sourceHash": "82178485d054fc38425b32f969c4b114b03264b0",
   "lang": "plaintext",
   "summary": "This is the introduction to a guide about Ollama, a tool for running large language models on your personal computer. It promises to teach you how to install Ollama, download a model, and use it through both command-line and web-based interfaces, highlighting the benefits of privacy and cost savings.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:00.023Z",
+    "hash": "fc4ca955da1b90ca62c7f3369f8c1bb525f5bdb1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

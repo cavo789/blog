@@ -8,5 +8,15 @@
   "summary": "This configures a test suite to use the TestCase class from the Tests namespace for all test files in the Feature directory. It's a setup line that tells the test runner which base class to inherit from and which folder to apply it to.",
   "explanations": {
     "1": "uses() is a Pest PHP function that applies a configuration (in this case, the TestCase class) to all test files in the specified directory. It's like saying 'make all tests in Feature use this base class'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:37.044Z",
+    "hash": "16214d91db23fda7d976a6586ee16b06ab6d4b14",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

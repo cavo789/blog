@@ -11,5 +11,15 @@
     "1": "Le shebang indique au système d'utiliser bash pour exécuter ce script, quel que soit l'interpréteur par défaut.",
     "3": "console::printCyan définit une fonction avec un namespace (console) et un nom (printCyan) séparés par ::, ce qui est une convention pour organiser les fonctions en groupes logiques.",
     "6": "askYesNo est une fonction destinée à poser une question à l'utilisateur et attendre une réponse oui/non, souvent utilisée dans des scripts interactifs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:00.123Z",
+    "hash": "0f3e04866ccc77716419f4b0da21e1a90e8a39fe",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

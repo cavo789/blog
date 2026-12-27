@@ -15,5 +15,15 @@
     "12": "Donne au conteneur le nom fixe php-app, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
     "13": "working_dir définit le répertoire de travail par défaut à l'intérieur du conteneur où les commandes s'exécuteront.",
     "16": ".:/opt/behat crée un point de montage qui lie le répertoire courant sur votre machine locale au chemin /opt/behat dans le conteneur, synchronisant ainsi les fichiers du projet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:29.293Z",
+    "hash": "f854a2a32fdb035d3fd767fed96dd5d81756dc5f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

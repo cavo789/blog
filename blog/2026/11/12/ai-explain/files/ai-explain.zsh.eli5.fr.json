@@ -12,5 +12,15 @@
     "65": "(( $# > 0 )) teste si au moins un argument a été passé à la fonction ; si oui, tous les arguments sont concatenés dans input.",
     "72": "[[ -z \"$input\" ]] vérifie si la variable input est vide, ce qui permettrait à la fonction de rejeter les cas où aucune entrée valide n'a été détectée.",
     "85": "$(uname -s) exécute uname pour obtenir le nom du système d'exploitation et l'insère dans le prompt afin que l'IA ne suggère que des commandes pertinentes pour cette plateforme."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:09.608Z",
+    "hash": "7566c1d0b87ffabc75eac4879c8b18d1efecfe88",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

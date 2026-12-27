@@ -16,5 +16,15 @@
     "18": "COLOR reçoit la valeur GRAY par défaut, puis peut être modifiée selon le statut réel trouvé.",
     "22": "Cette condition vérifie que le statut n'est pas \"null\" (c'est-à-dire qu'une vérification de santé existe réellement) ; si oui et qu'il n'est pas \"healthy\", on le colore en rouge.",
     "26": "printf avec %-40s formate le nom du conteneur sur 40 caractères alignés à gauche, puis applique la couleur et le statut avant de réinitialiser le formatage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:41.784Z",
+    "hash": "65a57d50b85832045aeff14022674a1fc35b4802",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

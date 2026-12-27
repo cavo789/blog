@@ -11,5 +11,15 @@
     "4": "This checks if QUIET equals 'false' — if it does, the following lines until 'endif' will be executed; otherwise they're skipped.",
     "5": "The `@` symbol suppresses echoing the command itself to the terminal. The `\\e[1;30m` and `\\e[m` are ANSI escape codes that make the text bold and dark gray, then reset formatting.",
     "7": "This always runs (not inside an if block). The escape codes here make the text bold and bright green (`\\e[1;32m`). The `\\n\\n` adds two newlines for spacing."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:34.750Z",
+    "hash": "79837022be75264d5ac32a4c9c324837775afed1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

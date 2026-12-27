@@ -13,5 +13,15 @@
     "13": "Nologin means this role can't directly log into the database—it's just a container for permissions that other roles can use.",
     "18": "Login means this role can actually connect to the database, and noinherit means it won't automatically have permissions unless explicitly granted; password sets what you'd use to connect.",
     "19": "This grants the authenticator role membership in web_anon, so authenticator can act as web_anon and use its limited permissions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:17.134Z",
+    "hash": "a883c9b6e75ae8f0bf7c5278988baf2d0682e0d8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

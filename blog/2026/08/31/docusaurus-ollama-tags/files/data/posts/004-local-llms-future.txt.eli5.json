@@ -6,5 +6,15 @@
   "sourceHash": "62115d4d550dd7a697a12cae21a331032e4affab",
   "lang": "plaintext",
   "summary": "This is an article introduction that explains the advantages of running large language models on your own computer rather than using cloud services, and it outlines what the article will cover—privacy benefits, practical tools, hardware needs, and when to use local models versus remote ones.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:08.821Z",
+    "hash": "408c7650e9e0a3092f13d61e2670a58217a784c7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

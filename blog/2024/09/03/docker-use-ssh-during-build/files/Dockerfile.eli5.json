@@ -14,5 +14,15 @@
     "13": "--mount=type=secret mounts a secret file (the SSH key) into the container during build without baking it into the final image, keeping credentials out of the image.",
     "17": "ssh -T git@github.com tests the SSH connection to GitHub to ensure authentication works; || true means ignore any error so the build continues.",
     "19": "This clones a private GitHub repository using the SSH key that was mounted as a secret."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:57.017Z",
+    "hash": "3fd4aa1cf8bfe9fbd382d775f9ccbdc4d2bae898",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

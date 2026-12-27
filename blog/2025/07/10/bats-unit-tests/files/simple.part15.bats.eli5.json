@@ -12,5 +12,15 @@
     "9": "We're loading the assert.sh file that contains the actual assert::dockerImageExists function we want to test.",
     "10": "The 'run' keyword executes the assert::dockerImageExists function with a test image name and captures its output and exit code so we can check them on the next lines.",
     "11": "We're verifying the function produced no output, which is the expected behavior when everything works correctly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:46.886Z",
+    "hash": "e9b7f1f166cf4d7ee7bd222134fdb5426828ef16",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

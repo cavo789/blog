@@ -9,5 +9,15 @@
   "explanations": {
     "2": "This key stores the total count of distinct tags found across all the content being analyzed.",
     "3": "This is an array that holds objects representing the most frequently used tags, ordered from highest to lowest count."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:21.312Z",
+    "hash": "aed199fe0437e78dc9ffbcbf49a7397a699d978d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

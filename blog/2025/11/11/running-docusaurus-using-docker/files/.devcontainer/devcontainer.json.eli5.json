@@ -26,5 +26,20 @@
     "57": "These vertical lines appear at column positions 120 and 70 as visual guides to help you keep lines a reasonable length.",
     "70": "This tells the grammar checker to connect to a LanguageTool service running on port 8010 inside the container.",
     "75": "This configures bash as the default shell in the VS Code terminal that runs inside the container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:40.976Z",
+    "hash": "6be15a20b337cca21dfa7a52ec177e4a6c2257cf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "75": {
+        "verdict": "wrong",
+        "reason": "This block only defines a bash terminal profile; the default profile is set separately on line 81."
+      }
+    }
   }
 }

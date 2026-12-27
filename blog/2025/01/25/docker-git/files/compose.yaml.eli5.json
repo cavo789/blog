@@ -11,5 +11,15 @@
     "4": "The 'tty: true' allocates a pseudo-terminal, which lets you interact with the container as if you're running it interactively.",
     "7": "This mounts the host's SSH private key into the container so Git commands inside the container can authenticate with remote repositories. The ':ro' at the end means read-only, so the container can't accidentally modify your real SSH key.",
     "9": "This mounts your Git configuration file into the container so it inherits your Git settings like username and email without having to reconfigure them."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:11.938Z",
+    "hash": "4cc0bbe84031d59718973570a878ac9dd377bd6d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

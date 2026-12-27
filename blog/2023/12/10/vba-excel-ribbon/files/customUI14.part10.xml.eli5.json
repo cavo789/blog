@@ -11,5 +11,15 @@
     "5": "insertAfterMso positions this new custom tab right after the existing View tab in the ribbon; id is the unique name for this tab.",
     "11": "imageMso uses a built-in Office icon rather than a custom image; this particular icon looks like a folder being added to favorites.",
     "13": "onAction specifies which function to call when the user clicks the button—in this case, a VBA or script function named OnButtonClicked."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:53.899Z",
+    "hash": "2dd952b0214858b75bc5b0192daba2f09756d32f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

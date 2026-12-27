@@ -7,5 +7,15 @@
   "lang": "json",
   "textLang": "en",
   "summary": "This is a list of three regional sales or operations teams, each with a geographic region code and the manager responsible for that region. It's the kind of data you'd use to look up who oversees a particular area or to iterate through all teams.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:44.066Z",
+    "hash": "1f7f9f6019d2d32b68f59cf0f36103e10684558d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

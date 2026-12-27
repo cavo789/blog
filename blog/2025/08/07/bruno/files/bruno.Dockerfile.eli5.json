@@ -11,5 +11,15 @@
     "3": "We use npm (Node's package manager) to install the Bruno CLI tool globally with the -g flag, so it's available as a command anywhere in the container.",
     "4": "ENTRYPOINT sets 'bru' as the main executable that always runs when the container starts, no matter what arguments are passed.",
     "5": "CMD provides default arguments ('run') that get passed to the ENTRYPOINT if the user doesn't override them when starting the container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:12.503Z",
+    "hash": "aab62ff884ca8963d180b9982f170c4d6838a75a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "3": "set -o allexport active le mode où chaque variable définie est automatiquement exportée, ce qui la rend disponible aux processus enfants.",
     "4": "source .env exécute le fichier .env dans le shell courant, chargeant ainsi toutes les variables qu'il contient.",
     "5": "set +o allexport désactive le mode allexport pour éviter que les variables définies après ce point ne soient exportées automatiquement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:22.708Z",
+    "hash": "7a3ff53d418820d88561d17e52345f74870bd2da",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

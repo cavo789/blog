@@ -11,5 +11,15 @@
     "1": "Options -Indexes disables directory listing, so if someone visits a folder URL, they won't see a list of files in that directory.",
     "3": "FilesMatch uses a regex pattern (the ^ and $ anchors mean 'from start to end') to identify exactly these three filenames, nothing more and nothing less.",
     "4": "Require all denied is the rule that actually blocks access — it tells the web server to reject every request for files matching the pattern above."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:39.135Z",
+    "hash": "9475e9273768e65fb306f511d4a393034e102418",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

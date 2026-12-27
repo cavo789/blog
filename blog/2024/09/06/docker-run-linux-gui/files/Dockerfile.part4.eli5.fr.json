@@ -10,5 +10,15 @@
   "explanations": {
     "3": "DEBIAN_FRONTEND=noninteractive dit au système de ne pas afficher de questions interactives pendant l'installation des paquets, ce qui est nécessaire pour que le Dockerfile s'exécute sans intervention manuelle.",
     "5": "L'option --no-install-recommends réduit la taille de l'image en installant uniquement les paquets obligatoires pour GIMP, sans les suggestions supplémentaires. La suppression de /var/lib/apt/lists/* à la fin nettoie les fichiers de cache qu'apt crée, économisant encore de l'espace disque."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:46.099Z",
+    "hash": "1381a93d958c1de1d86be655d18c32c846e9b81a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

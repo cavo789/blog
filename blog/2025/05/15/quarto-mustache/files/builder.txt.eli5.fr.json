@@ -11,5 +11,15 @@
     "3": "partial-data est une variable de configuration qui fournit des données au modèle de template, ici une commande à exécuter.",
     "4": "Cette commande make builder sera disponible comme variable dans le template pour que les utilisateurs sachent comment construire le projet.",
     "15": "Cette ligne inclut un fichier template partiel (un morceau de contenu réutilisable) depuis un répertoire parent pour éviter de dupliquer les instructions d'exécution."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:08.272Z",
+    "hash": "85cbffa712b131b2b23a70515c7ee1457d401736",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

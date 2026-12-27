@@ -13,5 +13,15 @@
     "8": "Le flag --no-cache-dir réduit la taille finale de l'image en évitant de stocker le cache pip des paquets téléchargés.",
     "11": "COPY main.py main.py copie le fichier main.py depuis votre machine hôte vers le répertoire /app du conteneur.",
     "15": "CMD définit la commande par défaut au lancement du conteneur ; --reload active le rechargement automatique du serveur lors de modifications du code, et --host 0.0.0.0 expose le serveur à tous les interfaces réseau."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:02.327Z",
+    "hash": "833083755ac6f296bee693bfed9012e3e3fe38fa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

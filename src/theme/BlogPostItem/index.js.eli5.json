@@ -14,5 +14,15 @@
     "34": "The article actions (like share buttons or edit links) only make sense when someone is reading the full post, not when they're browsing a card in the blog list.",
     "46": "This translation notice banner only displays on the full post page; it warns readers if the content has been translated and may not be the original.",
     "55": "This checks if the frontMatter has a tried_it field, and only shows the TriedIt component if that field is not explicitly set to false—allowing posts to opt out of this feature."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:35.189Z",
+    "hash": "f9fbd42d53598c70fe94afe138a51168242d7367",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

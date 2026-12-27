@@ -12,5 +12,15 @@
     "6": "COLOR_YELLOW:=33 is a variable storing the ANSI color code for yellow, which will be used later to colorize terminal output.",
     "8": ".PHONY: bash tells Make that 'bash' is not a real file to be created, just a label for a command to run.",
     "10": "@printf uses ANSI escape codes (the \\e[...m parts) to print colored text; the @ symbol prevents Make from echoing the command itself before running it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:11.390Z",
+    "hash": "9737b75d44cf0d0a7d698e6a25053f732eb0c6dc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

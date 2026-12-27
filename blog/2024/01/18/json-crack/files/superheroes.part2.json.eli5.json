@@ -12,5 +12,15 @@
     "7": "This is an array (a list) that will contain multiple hero objects; the square bracket means we're about to list items.",
     "12": "This is an array of text strings listing all the superpowers that this character possesses.",
     "26": "This character's age is one million, which is the dataset's humorous way of indicating an extremely old or immortal being."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:39.924Z",
+    "hash": "4d3f35f5c7d62cdbd8afd34fe157aa00f062d081",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

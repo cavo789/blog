@@ -12,5 +12,15 @@
     "3": "The 'Given' step describes the initial state or precondition—the user needs to be positioned at the login page before we test anything.",
     "4": "The 'When' step describes the action the user takes—entering their username and password.",
     "5": "The 'Then' step describes the expected outcome or assertion—if login works, the user should see the dashboard page instead."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:21.617Z",
+    "hash": "25dd0381e86ee4f6451b9e9d67c26223d4d7270d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

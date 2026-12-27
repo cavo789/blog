@@ -12,5 +12,15 @@
     "7": "run exécute la commande qui suit et capture son statut de sortie et sa sortie, ce qui permet aux assertions suivantes de vérifier le comportement.",
     "16": "Si msg n'est pas fourni, on utilise un message par défaut qui inclut le nom du binaire manquant — l'expression ${...:-...} définit une valeur par défaut.",
     "18": "On cherche le binaire avec which, et si le résultat est vide (le binaire n'existe pas), on affiche le message et on quitte avec une erreur (exit 1). Le || true empêche que which qui échoue n'arrête le script."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:09.279Z",
+    "hash": "5d9015da1cca587d964a44a16497f01fab3f8956",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

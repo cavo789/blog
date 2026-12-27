@@ -8,5 +8,15 @@
   "summary": "This is a documentation file that introduces 'Contextual Canvas,' a feature designed to help users manage multiple related documents and information in one organized visual workspace. Rather than switching between scattered files and browser tabs, the Canvas intelligently gathers relevant information based on what you're currently doing, keeping everything in sight within your main application.",
   "explanations": {
     "13": "This line includes a partial template file from another location in the project—it's a way to reuse common documentation (like setup instructions) across multiple pages without duplicating the content."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:14.403Z",
+    "hash": "ae4bc753cfbb019aaba65228cf9420e1a12853ef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

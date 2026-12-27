@@ -18,5 +18,16 @@
     "47": "Cette liste en compréhension itère sur les fichiers du répertoire et ne garde que ceux dont le suffixe (l'extension) correspond exactement.",
     "52": "On vérifie que le fichier existe avant de le supprimer pour éviter une exception si quelqu'un l'a déjà supprimé.",
     "53": "unlink() supprime le fichier de manière permanente."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:39.718Z",
+    "hash": "244d5953631105a46e1b94d9b135d3f48d62bc6a",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "Not every function logs errors: get_file_info and list_files_by_extension have no logging, only raising or returning []."
+    },
+    "explanations": {}
   }
 }

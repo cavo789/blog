@@ -14,5 +14,15 @@
     "24": "We're converting the response from the API (which is formatted as JSON text) into a Python dictionary so we can access the data using keys.",
     "34": "This creates the separator row in Markdown tables—the dashes under the headers that tell Markdown to treat the first row as column titles.",
     "37": "We're combining the user's first and last name into a single string using an f-string, which lets us embed variables directly into text."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:55.011Z",
+    "hash": "757757d05d176ff8e5cb1b9dd03495da00e28bdb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

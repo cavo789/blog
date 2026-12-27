@@ -10,5 +10,20 @@
     "4": "attach: true means the command's output will be displayed to the user interactively rather than running silently in the background.",
     "5": "The {{ .Container.ID }} and {{ .Image.Name }} syntax are template placeholders that get replaced with actual container IDs or image names when the command runs.",
     "6": "serviceNames: [] is an empty list that acts as a filter—when empty, it means this command applies to all services rather than being restricted to specific ones."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:01.514Z",
+    "hash": "838a987db53689c0bf9af8393293ff88827141bd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "Line 5 contains only {{ .Container.ID }}; {{ .Image.Name }} does not appear on this line."
+      }
+    }
   }
 }

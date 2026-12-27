@@ -6,5 +6,15 @@
   "sourceHash": "8e4ace821ced172f311ef2f52282193fe6b57db1",
   "lang": "javascript",
   "summary": "This script outputs the string 'Hello, world!' to the console, which is typically the first program beginners write when learning a new programming language.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:53.086Z",
+    "hash": "da9ffaab77e66af4aeb459d2cfed52e35ab60e13",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

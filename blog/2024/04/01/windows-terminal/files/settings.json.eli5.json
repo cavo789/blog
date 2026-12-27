@@ -11,5 +11,15 @@
     "4": "The guid is a unique identifier for this profile that Windows Terminal uses internally to distinguish it from other profiles.",
     "7": "This specifies that this profile should launch a WSL (Windows Subsystem for Linux) instance rather than a regular Windows command prompt or PowerShell.",
     "8": "This is the directory path where the terminal will open by default; the unusual double-backslashes and wsl$ syntax is how Windows accesses files inside the WSL Ubuntu environment."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:59.023Z",
+    "hash": "04a0a38ff7a6b9cb815753482704014527a6b063",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

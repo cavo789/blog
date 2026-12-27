@@ -20,5 +20,15 @@
     "40": "yarn build compile le site Docusaurus et génère les fichiers HTML statiques prêts pour la production dans le dossier /opt/docusaurus/build.",
     "46": "FROM nginx:stable-alpine-perl AS production crée la dernière étape qui démarre une nouvelle image nginx pour servir uniquement les fichiers générés, sans tout le reste du build.",
     "49": "COPY --from=building_production copie les fichiers HTML générés depuis l'étape précédente vers le répertoire que nginx utilise pour servir les fichiers web."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:34.722Z",
+    "hash": "7d6d79ab0d5634e59ed9cfb52d0fb043530bd954",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -17,5 +17,15 @@
     "21": "Removing apt's cache files after installation keeps the layer size down since we won't need apt again in this image.",
     "23": "groupadd and useradd create a non-root user account called 'developer' using the UID and GID build arguments, with /usr/sbin/nologin preventing login via shell.",
     "28": "USER switches all subsequent commands to run as the 'developer' user instead of root, improving security."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:23.026Z",
+    "hash": "6d6083792768d4537c20878b19ea7963a84d0d01",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "2": "The {{#type}} syntax is a conditional block that executes only if the 'type' variable exists and has a value.",
     "9": "The {{^type}} syntax is the opposite—it executes only if 'type' is empty, undefined, or falsy."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:36.570Z",
+    "hash": "617b4a9e6704f4cef2a7192dbd514f20ff5bbf0e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

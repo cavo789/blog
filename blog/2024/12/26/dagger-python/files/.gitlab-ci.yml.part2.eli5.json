@@ -12,5 +12,15 @@
     "6": "This sets where Docker commands should connect to find the Docker daemon — it's pointing to a socket file that the dind service created, essentially telling Docker 'talk to that service over there'.",
     "8": "The 'extends' keyword means 'copy all the configuration from .docker and use it as my starting point', so .dagger automatically gets the Docker setup without rewriting it.",
     "11": "This downloads and runs Dagger's installation script, passing in a specific version number and telling it where to put the executable so it's available in the job."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:45.853Z",
+    "hash": "cbb8c99d7ec68025916b53daa071700929f7903d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

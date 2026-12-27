@@ -17,5 +17,24 @@
     "47": "strip() enlève les espaces au début et fin de la ligne pour éviter que les indentations n'interfèrent avec la détection du tag d'image.",
     "59": "insert() ajoute la chaîne formatée du composant TLDR à la position calculée dans la liste de lignes.",
     "60": "join() reconstitue le contenu en joignant toutes les lignes avec des retours à la ligne pour restaurer la structure du fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:03.016Z",
+    "hash": "b5535d739df676823c032bfeebd61d8790fb1887",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "9": {
+        "verdict": "wrong",
+        "reason": "Final is only a typing annotation in Python and does not prevent reassignment at runtime."
+      },
+      "47": {
+        "verdict": "wrong",
+        "reason": "The explanation describes strip() from line 46, not the startswith() image-tag check on line 47."
+      }
+    }
   }
 }

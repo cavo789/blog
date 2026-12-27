@@ -10,5 +10,15 @@
     "1": "FilesMatch uses a regular expression (the pattern in parentheses) to match file names; the backslashes before the dots are escaping special regex characters so it matches literal dots, and the pipe | means 'or', so this targets either file_1.gif OR file_2.png.",
     "2": "Order Allow,Deny sets the sequence for processing access rules — it means 'first check Allow rules, then check Deny rules', making the final Deny directive take precedence.",
     "3": "Deny from all rejects requests from all clients, essentially blocking everyone from accessing the matched files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:28.957Z",
+    "hash": "0c9d2b52e148a1e09dc73e2244b5dec7aa39e66b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

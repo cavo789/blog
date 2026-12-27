@@ -11,5 +11,15 @@
     "1": "La directive VirtualHost *:80 crée un bloc de configuration pour un site web qui accepte les connexions sur n'importe quelle adresse IP de la machine (*) sur le port 80.",
     "2": "ServerName spécifie le nom de domaine auquel ce bloc s'applique — les requêtes HTTP pour www.example.com seront traitées par cette configuration.",
     "3": "DocumentRoot indique où Apache doit chercher les fichiers à servir (index.html, images, etc.) pour ce site web."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:39.487Z",
+    "hash": "dc64408a068fbf6b9d84af48cfe7886ddd95a804",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

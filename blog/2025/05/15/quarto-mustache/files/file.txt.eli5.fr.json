@@ -11,5 +11,15 @@
     "2": "{{#config_file}} commence un bloc conditionnel qui s'affiche uniquement si config_file est définie et non-vide.",
     "4": "{{ name }} et {{ config_file }} sont des variables que le moteur de template remplacera par leurs valeurs réelles lors du rendu.",
     "9": "{{^config_file}} inverse la condition : ce bloc s'affiche uniquement si config_file est vide ou non définie."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:21.457Z",
+    "hash": "48d371974d31f32b878f038d09b28ab8b92b02c8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

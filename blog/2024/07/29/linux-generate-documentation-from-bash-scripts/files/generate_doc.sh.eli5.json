@@ -28,5 +28,20 @@
     "468": "The '<(...)' syntax is process substitution—it treats the output of printf as a file that the while loop reads from, line by line.",
     "505": "Uses the '-r' read-only flag again for safety, and '${1:-[:space:]}' provides a default character class (any whitespace) if no argument is given.",
     "506": "The sed pattern finds characters at the start of the line and removes them. The escaping with '\\%' prevents the '%' itself from being interpreted as a special character."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:53.341Z",
+    "hash": "ee62b8b91c0757d8d448d24b2f5b194daf70eff7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "439": {
+        "verdict": "wrong",
+        "reason": "The pattern uses a single #, not //, so it replaces only the first # in the string, not each #."
+      }
+    }
   }
 }

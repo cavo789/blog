@@ -11,5 +11,15 @@
     "2": "The -d flag checks if the requested path is a directory that actually exists on the server; the [OR] means 'or check the next condition too'.",
     "3": "The -f flag checks if the requested path is a file that actually exists; together with the previous line, these conditions catch both hidden files and hidden directories.",
     "4": "This rule matches any path containing a dot at the beginning (like .htaccess), and the [F] flag tells Apache to return a 403 Forbidden response instead of serving the file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:35.486Z",
+    "hash": "18d143fa9c89ca3883c9744ace5ff892a853924e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -17,5 +17,15 @@
     "34": "fetch envoie une requête HTTP GET au serveur et retourne une promesse ; le await pause la fonction jusqu'à la réponse.",
     "39": "DOMContentLoaded est un événement qui se déclenche une fois que le navigateur a construit l'arborescence du DOM complet, garantissant que les éléments existent avant manipulation.",
     "42": "if(appContainer) vérifie que querySelector a trouvé un élément correspondant avant de tenter de le modifier, évitant une erreur si la classe container n'existe pas."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:40.037Z",
+    "hash": "63fc8c8174272405ead45bcd69ea0c18d85c5c94",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

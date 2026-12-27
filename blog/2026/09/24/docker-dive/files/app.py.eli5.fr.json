@@ -14,5 +14,15 @@
     "11": "jsonify() convertit un dictionnaire Python en réponse HTTP au format JSON avec les en-têtes appropriés.",
     "13": "La condition if __name__ == '__main__' vérifie que ce fichier est exécuté directement (pas importé comme module), et lance l'application seulement dans ce cas.",
     "14": "host='0.0.0.0' signifie que le serveur écoute sur toutes les interfaces réseau disponibles, ce qui est utile pour Docker ou le déploiement en réseau."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:22.868Z",
+    "hash": "00d82856f1d969ed462c476dd9ce725fd5d178c0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

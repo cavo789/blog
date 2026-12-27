@@ -12,5 +12,15 @@
     "8": "my_network est le nom du réseau auquel ce conteneur doit se connecter.",
     "11": "Cette section networks au niveau racine définit les réseaux que ce fichier Compose peut utiliser.",
     "15": "external: true signifie que ce réseau existe déjà dans Docker et ne doit pas être créé par Compose — le fichier s'y connecte simplement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:51.541Z",
+    "hash": "44a01b97e0db8ba666bc7f00fb1e975fab4638ea",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

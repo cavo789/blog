@@ -11,5 +11,15 @@
     "1": "La fonction it() définit un cas de test paramétrisé qui reçoit une chaîne $email en argument.",
     "2": "expect($email)->not->toBeEmpty() affirme que l'email ne doit pas être une chaîne vide.",
     "3": "La méthode with() fournit un tableau de valeurs — Pest exécutera le test une fois pour chaque élément du tableau."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:03.358Z",
+    "hash": "fdf5153e0942ee7cb7d1026cc9ebc3ec1b9ff5d7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

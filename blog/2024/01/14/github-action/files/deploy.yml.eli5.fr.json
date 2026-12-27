@@ -14,5 +14,15 @@
     "52": "Cette clé de cache utilise le hash du fichier yarn.lock pour créer une clé unique; si yarn.lock change, le cache est invalidé et les dépendances sont réinstallées.",
     "57": "Cette condition saute l'installation des dépendances si le cache a déjà été trouvé (cache-hit == 'true'), économisant du temps.",
     "74": "dangerous-clean-slate supprime tous les fichiers du serveur FTP avant de tout réuploader, mais seulement si clean_slate est passé à 'true' lors d'un appel manuel du workflow."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:29.419Z",
+    "hash": "17d54391920c484e94a18adb93cceba54f792442",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "5": "The name of the service. Docker Compose commands use it to point at this container, as in docker compose logs counter.",
     "10": "This specifies that the container should run as user ID 1000 with group ID 1000, which is a non-root user; this is a security best practice to prevent the container from having root permissions.",
     "12": "This mounts (connects) a folder from your computer called './data' to a folder inside the container called '/data', so files you create in either location are shared between both."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:36.290Z",
+    "hash": "5a75de9692151cfd516e5816bf931fa31089f923",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

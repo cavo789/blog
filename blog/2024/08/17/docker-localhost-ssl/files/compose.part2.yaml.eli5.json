@@ -8,5 +8,15 @@
   "summary": "This is a Docker Compose configuration that sets up an Apache web server service. It builds an image from the current directory, exposes ports 80 and 443 for HTTP and HTTPS traffic, and mounts a local source directory into the container so Apache serves files from there.",
   "explanations": {
     "6": "Maps port 80 on your computer to port 80 inside the container, so plain http:// addresses reach the web server."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:09.317Z",
+    "hash": "1a890aaa266394f07798c4303ae9dd0bf5437cac",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

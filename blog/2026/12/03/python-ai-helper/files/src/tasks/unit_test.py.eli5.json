@@ -22,5 +22,15 @@
     "55": "The 'no:cacheprovider' flag tells pytest not to use its caching plugin, which helps in read-only container environments.",
     "59": "cwd changes pytest's working directory to the temporary folder, so any files tests create go there instead of the read-only app directory.",
     "64": "pytest's last output line contains the summary like '5 passed in 0.02s'; we strip the leading and trailing '=' characters for a clean message."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:40.440Z",
+    "hash": "9a31f35f32a5e98470c569d939575adb354477f5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "9": "from() tells the database which table to look in; the '#__' is a placeholder that gets replaced with the actual table prefix when the query runs.",
     "10": "where() adds a condition that filters results to only rows where the content_id equals 8.",
     "13": "loadColumn() executes the query and returns just the values from that one selected column as a simple array, rather than returning full row objects."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:38.291Z",
+    "hash": "7bfddec123684515f5c094098de0851db4779f70",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

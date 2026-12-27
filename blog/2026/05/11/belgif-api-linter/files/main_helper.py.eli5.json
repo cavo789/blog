@@ -13,5 +13,15 @@
     "62": "Once we find and update a $ref that matched the old name, we return early because we don't need to search deeper into that branch anymore.",
     "85": "We use pop() to remove the old key and simultaneously get its value, then assign that value to the new key—this effectively renames the schema in one line.",
     "143": "We're assigning our custom function to the app's openapi method, overriding FastAPI's default behavior; the type: ignore comment tells the type checker to not complain that we're replacing a method with a regular function."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:19.300Z",
+    "hash": "997a37b3a0e365ea7e6b059212d05d7b1b8c8420",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

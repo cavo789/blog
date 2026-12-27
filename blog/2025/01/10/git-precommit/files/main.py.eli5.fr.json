@@ -9,5 +9,15 @@
   "summary": "Ce script affiche deux messages textes simples à l'écran. Il démontre l'utilisation basique de la fonction print() avec deux styles de guillemets différents.",
   "explanations": {
     "3": "Les guillemets simples et doubles fonctionnent de manière identique en Python pour délimiter une chaîne de caractères — tu peux utiliser l'un ou l'autre."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:01.457Z",
+    "hash": "07f257017ed52c2304e3336a5c44d44a1f8bc6fb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

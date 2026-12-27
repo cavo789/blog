@@ -13,5 +13,15 @@
     "17": "This creates a named volume called 'db-data' and mounts it to the PostgreSQL data directory, so database files persist even if the container stops or restarts.",
     "20": "Instead of passing the password directly, the database reads it from a file that Docker injected from the secret, which is more secure.",
     "24": "This runs the 'pg_isready' command to check if PostgreSQL is actually accepting connections, not just that the container started."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:25.006Z",
+    "hash": "1e1c8f071aab6faa6508b4f407e52ff161b48643",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

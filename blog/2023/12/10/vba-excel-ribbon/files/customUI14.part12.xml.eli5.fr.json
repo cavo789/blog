@@ -10,5 +10,15 @@
   "explanations": {
     "2": "L'attribut id=\"customEditBox\" assigne un identifiant unique à cet élément pour pouvoir le référencer dans le code ou les styles.",
     "4": "L'attribut onChange=\"OnEditBoxTextChanged\" spécifie que la fonction OnEditBoxTextChanged doit être exécutée chaque fois que le contenu de la boîte de texte change."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:58.536Z",
+    "hash": "cf12dc9fe3a413f9088a13e1b0046fa9575f4792",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

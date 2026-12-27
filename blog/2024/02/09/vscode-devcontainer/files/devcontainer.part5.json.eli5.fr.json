@@ -9,5 +9,15 @@
   "summary": "Ce snippet JSON configure un environnement de développement avec une commande exécutée automatiquement après création du conteneur. La ligne postCreateCommand installe Rector, un outil PHP qui refactorise automatiquement le code, en tant que dépendance de développement via composer.",
   "explanations": {
     "7": "postCreateCommand est une clé spéciale qui dit au conteneur de développement d'exécuter cette commande composer automatiquement dès qu'il est créé, installant ainsi Rector dans le projet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:37.123Z",
+    "hash": "95dc4e0d4e38f2f29730c6785421ec7dd7f3130b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

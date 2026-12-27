@@ -23,5 +23,15 @@
     "201": "L'opérateur spread { ...r, resolved: ... } crée une copie de l'objet rapport avec le champ resolved inversé.",
     "232": "Object.entries(data) transforme l'objet imbriqué en tableau de paires [slug, reports], puis flatMap les aplatit dans une liste unique.",
     "243": "reduce construit un objet compteur où chaque clé est un type de rapport et la valeur est le nombre d'occurrences."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:25.517Z",
+    "hash": "b1b2b02d61730e10d43fd819926e54a4e5170996",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

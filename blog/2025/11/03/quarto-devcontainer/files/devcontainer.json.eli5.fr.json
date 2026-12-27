@@ -19,5 +19,15 @@
     "72": "files.defaultLanguage utilise la variable ${activeEditorLanguage} pour assigner automatiquement le langage selon le fichier ouvert.",
     "94": "markdownlint.config désactive deux règles de linting Markdown spécifiques (MD033 et MD036) pour ce projet.",
     "109": "yaml.schemas associe des fichiers YAML spécifiques à des schémas JSON en ligne pour la validation et l'autocomplétion."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:36.635Z",
+    "hash": "ef73ae847a034b9f2d365aa69bc80f714edb32a2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,20 @@
     "3": "The namespace keyword organizes this class under a 'Cavo' folder-like structure, preventing naming conflicts if other code also defines a Product class.",
     "7": "The colon after $name tells PHP this property must always contain a string value, and the = '' sets its default starting value to an empty string.",
     "8": "Similarly, float means this property only holds decimal numbers, and = 0 gives it a default starting value of zero."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:10.499Z",
+    "hash": "9e5dc317761a2e9ced5918ec0707a3378f1b1c68",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "7": {
+        "verdict": "wrong",
+        "reason": "There is no colon after $name; the type 'string' appears before the variable name in PHP typed-property syntax."
+      }
+    }
   }
 }

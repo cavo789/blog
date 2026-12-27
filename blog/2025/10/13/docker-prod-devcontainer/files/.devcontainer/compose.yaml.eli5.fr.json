@@ -14,5 +14,20 @@
     "19": "Ce volume nommé vscode-extensions persiste les extensions VS Code entre les relances du conteneur, évitant de devoir les réinstaller à chaque fois.",
     "20": "Ce volume monte le fichier .bash_history du conteneur vers un dossier sur le host, avec rw permettant une lecture-écriture bidirectionnelle, pour conserver l'historique des commandes entre les sessions.",
     "22": "La commande sleep infinity gardera le conteneur en cours d'exécution indéfiniment au lieu qu'il s'arrête immédiatement après son démarrage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:40.518Z",
+    "hash": "57f56ee41ff315ac5b9502cbffe6837cad9831c4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "20": {
+        "verdict": "wrong",
+        "reason": "The host file ./.devcontainer/history/.bash_history is mounted into the container at /home/.../.bash_history, not a container file mounted to a host folder."
+      }
+    }
   }
 }

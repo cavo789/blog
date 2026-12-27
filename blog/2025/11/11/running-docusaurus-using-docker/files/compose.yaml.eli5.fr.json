@@ -11,5 +11,15 @@
     "7": "La variable TARGET est remplacée par sa valeur d'environnement, ou par 'development' par défaut si elle n'existe pas.",
     "9": "Donne au conteneur le nom fixe docusaurus, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
     "13": "Cette commande garde le conteneur actif indéfiniment ; sans elle, le conteneur s'arrêterait immédiatement après son démarrage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:51.890Z",
+    "hash": "5adcc177712bd6fcceff98aab441dde638483edb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

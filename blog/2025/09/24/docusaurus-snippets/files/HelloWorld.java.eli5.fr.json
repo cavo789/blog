@@ -10,5 +10,15 @@
   "explanations": {
     "2": "La méthode main avec les paramètres public static void est le point d'entrée obligatoire que la machine virtuelle Java cherche pour lancer le programme. Elle doit toujours avoir cette signature exacte.",
     "3": "System.out.println() envoie du texte vers la sortie standard (la console) et ajoute une nouvelle ligne à la fin du message."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:21.258Z",
+    "hash": "238528738cc69f2403a25fafd8fa5e14a05d9c39",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

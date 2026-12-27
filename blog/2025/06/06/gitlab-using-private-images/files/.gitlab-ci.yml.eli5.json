@@ -10,5 +10,15 @@
     "4": "The pipe character (|) tells YAML to treat the following lines as a multi-line string, preserving line breaks — useful for writing shell commands that span multiple lines.",
     "5": "This pipes the Docker Hub access token into the login command via stdin (the --password-stdin flag) rather than passing it as an argument, which keeps it out of the command history for security.",
     "7": "Another pipe (|) for a multi-line shell command, this time to pull (download) the Docker image from the registry."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:51.547Z",
+    "hash": "1cef16e064c131dc9fc3356cb090122b2cffdc7b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "2": "On importe un plugin Remark personnalisé depuis le dossier plugins — c'est un module qui va modifier ou transformer le contenu markdown.",
     "12": "beforeDefaultRemarkPlugins est un tableau où on peut placer des plugins Remark qui doivent s'exécuter avant les plugins standards — cela garantit que notre plugin personnalisé traite le contenu en premier.",
     "15": "On ajoute notre plugin importé à ce tableau pour qu'il soit appliqué au traitement des articles du blog."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:09.921Z",
+    "hash": "701ad1073a4f4886efc7c1388ac80fe7642c88ef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

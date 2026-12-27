@@ -16,5 +16,15 @@
     "24": "run exécute la commande assert::binaryExists \"clear\" et capture son code de sortie et sa sortie pour les tester ensuite.",
     "54": "docker() { ... } redéfinit la commande docker pour cette portée de test uniquement — c'est un mock qui retourne une valeur simulée au lieu d'appeler le vrai docker.",
     "72": "assert::dockerImageExists reçoit un deuxième argument qui est le message d'erreur personnalisé à afficher en cas d'échec."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:34.357Z",
+    "hash": "8a6032a4bdb0a9da96c41b72dbbef380112dfe59",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

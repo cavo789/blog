@@ -13,5 +13,15 @@
     "10": "This runs the Docker container interactively with a bash shell as the entry point; the flags mount the Docker socket (so the container can access Docker), mount the current directory into /app/src, and clean up the container when done.",
     "14": "Similar to bash, this runs the container but executes 'call --help' instead, showing documentation for what commands the daemon supports.",
     "18": "This runs the container with the 'call lint' command to execute a linting check inside the containerized environment."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:01.355Z",
+    "hash": "e46eeb460f9d4375e6a06b29ee5edcd90c3027f2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

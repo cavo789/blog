@@ -12,5 +12,20 @@
     "5": "L'option -X POST force la méthode HTTP à POST, et -H ajoute un en-tête indiquant que le corps contient du JSON.",
     "7": "Les caractères \\\" sont des guillemets échappés pour que le shell les transmette littéralement dans le JSON, et $NONCE substitue la valeur du jeton récupéré à l'étape 2.",
     "11": "L'option -I demande un en-tête HTTP uniquement (sans le corps de réponse), pour vérifier que le serveur rejette l'accès au fichier de données."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:08.505Z",
+    "hash": "2e4e9a536edbd4b522357deb6b071e16f75bc0f6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "11": {
+        "verdict": "wrong",
+        "reason": "Line 11 uses `curl -s ... | jq .` to fetch and pretty-print the admin endpoint response, not `-I` to request headers only for checking rejection of the data file."
+      }
+    }
   }
 }

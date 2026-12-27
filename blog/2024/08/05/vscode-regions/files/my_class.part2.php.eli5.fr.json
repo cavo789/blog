@@ -14,5 +14,20 @@
     "11": "where('content_id = 8') ajoute une condition pour filtrer uniquement les lignes où content_id vaut 8.",
     "15": "setQuery($query) enregistre la requête construite dans l'objet base de données pour qu'elle soit exécutée.",
     "16": "loadColumn() exécute la requête et retourne uniquement la première colonne du résultat (note dans ce cas) sous forme de tableau simple."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:28.399Z",
+    "hash": "d7599f26a49279504c487cf5faf9b8bbf51f035c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "8": {
+        "verdict": "wrong",
+        "reason": "getQuery(true) asks for a new query object, not automatic escaping to prevent SQL injection."
+      }
+    }
   }
 }

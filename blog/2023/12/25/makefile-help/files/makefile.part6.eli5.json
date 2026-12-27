@@ -16,5 +16,20 @@
     "14": ".PHONY: bash marks 'bash' as a command target rather than a file.",
     "19": "##@ creates another category header 'Data quality' to group the code analysis commands that follow.",
     "30": "##@ creates a third category header 'Database management' for database-related commands."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:37.711Z",
+    "hash": "0453056580458f02740cc2412f4875fc014ca7ad",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "12": {
+        "verdict": "wrong",
+        "reason": "There is only one '@' in '##@', and the awk code prints everything from character 5 onward, including the category name, not just a description after a second '@'."
+      }
+    }
   }
 }

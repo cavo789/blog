@@ -9,5 +9,15 @@
   "summary": "Ce script utilise le module random pour générer aléatoirement 0 ou 1, puis affiche un message en anglais ou en français selon le résultat. C'est un exemple simple de branchement conditionnel basé sur un tirage aléatoire.",
   "explanations": {
     "5": "random.randint(0, 1) génère un nombre entier aléatoire entre 0 et 1 inclus, donc soit 0 soit 1 avec probabilité égale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:23.968Z",
+    "hash": "fb3d697821e5b26ac339f58f98fae3cce4c7837f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

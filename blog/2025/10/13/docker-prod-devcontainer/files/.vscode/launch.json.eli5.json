@@ -12,5 +12,20 @@
     "8": "This object specifies where to find the Python process you want to debug — in this case, on your local machine at port 5679.",
     "12": "Setting this to true means the debugger will only step through your own code, not through third-party libraries, keeping debugging less cluttered.",
     "13": "This mapping tells the debugger how to translate file paths so it can find your source code; your local 'src' folder corresponds to the '.' (current directory) on the remote side."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:03.557Z",
+    "hash": "cd0f925d7ecade9220af3eac355e3a40ad8d6a1a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "6": {
+        "verdict": "wrong",
+        "reason": "Line 6 is \"type\": \"debugpy\", not the configuration name; the name label is on line 5."
+      }
+    }
   }
 }

@@ -27,5 +27,15 @@
     "116": "L'expansion ${entry#*$'\t'} retire tout avant la tabulation, laissant juste l'emplacement du document dans le workspace.",
     "134": "jq extrait le champ location de la réponse JSON; // empty retourne une valeur vide si le champ n'existe pas, au lieu de null.",
     "149": "find cherche tous les index.md et index.mdx dans le dossier blog; -print0 utilise des zéros comme séparateur pour éviter les soucis avec les espaces; sort -z trie par nom de fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:28.218Z",
+    "hash": "7e0a15e79a9ce19c11e91bc255c334f57776e479",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

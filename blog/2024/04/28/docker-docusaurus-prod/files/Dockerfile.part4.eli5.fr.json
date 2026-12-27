@@ -11,5 +11,15 @@
     "1": "FROM nginx:stable-alpine-perl AS production crée une nouvelle étape de build nommée 'production' basée sur l'image nginx stable compilée pour Alpine Linux avec le module Perl inclus.",
     "4": "COPY --from=building_production copie les fichiers du répertoire /opt/docusaurus/build d'une étape précédente nommée 'building_production' vers /usr/share/nginx/html, qui est où nginx cherche les fichiers à servir.",
     "6": "WORKDIR /usr/share/nginx/html définit le répertoire courant pour les commandes suivantes dans le conteneur, ce qui facilite les opérations de fichiers ultérieures."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:52.933Z",
+    "hash": "5d485673a72ba85e2961a76e3dbfe492d9cd5927",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

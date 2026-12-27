@@ -11,5 +11,15 @@
     "4": "This creates the first column and sets it to take up 70% of the slide width.",
     "8": "This creates the second column and sets it to take up the remaining 30% of the slide width.",
     "15": "This starts a notes section containing speaker notes that won't display on the slide itself but will appear in presenter view or speaker notes output."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:19.942Z",
+    "hash": "8f433e1a99289394af2c1c57f3564cf37899fd7a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

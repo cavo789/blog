@@ -11,5 +11,15 @@
     "1": "La déclaration XML indique que le fichier utilise la version 1.0 du standard XML et l'encodage UTF-8 pour les caractères.",
     "3": "L'attribut category=\"cooking\" définit une propriété du livre qui le classe dans une catégorie spécifique, ici la cuisine.",
     "4": "L'attribut lang=\"en\" spécifie que le titre est écrit en anglais; c'est utile si le document pouvait contenir des titres dans plusieurs langues."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:01.436Z",
+    "hash": "7db58999da504a89b5b03836124ae82f790ae690",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce fichier .gitignore spécifie trois répertoires et fichiers que Git doit ignorer lors du suivi des modifications du projet. node_modules/ contient les dépendances installées, dist/ contient les fichiers compilés ou générés, et .env contient les variables d'environnement sensibles — on ne les version pas pour éviter les fuites de données ou les fichiers volumineux inutiles.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:14.312Z",
+    "hash": "e790662ce73c3a234688dc1e3d2a83715d0f143f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

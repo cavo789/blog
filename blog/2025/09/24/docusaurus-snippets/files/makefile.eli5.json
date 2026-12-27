@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The 'build:' line defines a target — a named recipe that you can run with the 'make' command, so 'make build' will execute the commands below it.",
     "2": "The leading tab character (shown as \\t) is required by Make syntax; it tells Make that this is a command to execute. The command itself runs gcc (the C compiler) on main.c and uses the '-o' flag to name the output executable 'app'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:28.222Z",
+    "hash": "bb0dc3f72a8fbead59713b2a037149040e459520",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

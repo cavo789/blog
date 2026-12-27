@@ -18,5 +18,15 @@
     "26": "run: true explicitly enables the dodgy checker, which looks for suspicious code patterns.",
     "29": "run: true explicitly enables pyflakes, which finds unused imports and undefined variables.",
     "32": "run: true explicitly enables mccabe, which measures code complexity."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:53.600Z",
+    "hash": "0ff36ebef88e472c83015c91cee5ef7087a57b50",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "9": "jsonpath \"$.users\" isCollection vérifie que la clé 'users' contient bien une collection (un tableau).",
     "12": "jsonpath \"$.users[?!@.firstName]\" not exists cherche les utilisateurs sans firstName et affirme qu'aucun n'existe — donc tous ont ce champ.",
     "15": "matches /^[a-z.]+@x\\.dummyjson\\.com$/ vérifie que l'email du premier utilisateur respecte le format spécifié par cette expression régulière."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:09.711Z",
+    "hash": "5782e5227578a2c1e122832dd3c654ee1882289e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

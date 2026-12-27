@@ -24,5 +24,15 @@
     "182": "A honeypot is a hidden field that real users won't fill but bots will—if it has a value when submitted, the request is probably spam and should be rejected server-side.",
     "218": "When the phase is idle (no selection active), the component returns `null` so nothing renders—this prevents flickering and is safe for server-side rendering.",
     "220": "This looks up the icon and label for the currently selected feedback type so we can display it in the confirmation form."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:01.239Z",
+    "hash": "81db5b698aaa6cfddf1f45ce590b8addc34a2e4d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

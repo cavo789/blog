@@ -11,5 +11,15 @@
     "8": "ELB creates a load balancer icon labeled 'Olivier' — in this case used to represent a person/role rather than an actual AWS load balancer.",
     "9": "The '>>' operator chains these elements together to show data flow; the square brackets create a list of five EC2 instances that all sit between Olivier and the database, representing five team members.",
     "10": "RDS represents a relational database labeled 'Work together', which is the final destination of the data flow from all team members."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:26.450Z",
+    "hash": "a1070a6719e77c2ba4f8f8c80f1446a055d2937f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

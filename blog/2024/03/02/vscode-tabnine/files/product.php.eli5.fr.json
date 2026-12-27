@@ -12,5 +12,15 @@
     "8": "Le constructeur accepte des paramètres optionnels (avec valeurs par défaut) pour initialiser l'objet lors de sa création avec new Product().",
     "10": "Plutôt que d'assigner directement, on passe par setProductName() pour que toute logique de validation dans ce setter soit exécutée.",
     "25": "Le paramètre float garantit que seule une valeur numérique décimale peut être assignée à setProductPrice(), rejettant les types incompatibles."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:47.533Z",
+    "hash": "cffb27d9f4a73fa1d716ef236d291c9210777667",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

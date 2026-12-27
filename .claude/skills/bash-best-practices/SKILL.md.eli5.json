@@ -18,5 +18,20 @@
     "96": "[[ ]] is Bash's safer conditional operator compared to [ ]; it handles unquoted variables better and supports more features.",
     "107": "Instead of running a command, then later checking its exit status with $?, just use the command directly in an if statement—it's clearer and less error-prone.",
     "146": "The single quotes around 'EOF' tell Bash not to expand variables inside the heredoc, so ${job_name} stays literal in the output file rather than being replaced."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:31.019Z",
+    "hash": "cd26d82ee43185f9f49c378585cc406ab0acfc99",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "69": {
+        "verdict": "wrong",
+        "reason": "In an assignment like `files=$file_list`, Bash does not perform word splitting or glob expansion on the right-hand side, so the value is not split into separate arguments."
+      }
+    }
   }
 }

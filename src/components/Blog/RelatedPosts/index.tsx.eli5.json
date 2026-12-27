@@ -12,5 +12,15 @@
     "46": "This hook must be called at the top level (before any early returns) because React hooks have strict ordering rules—we can't call hooks conditionally or after returns.",
     "53": "If there's no mainTag and no tags at all, there's no criteria to find related posts, so we return null to render nothing instead of showing an empty state.",
     "75": "When description is false, we spread the post object but override its description to null, effectively hiding descriptions without modifying the original post data."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:12.945Z",
+    "hash": "fd780d8787df40da0205f914f101bb957978ce2a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

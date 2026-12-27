@@ -17,5 +17,15 @@
     "28": "The leading dash allows this command to fail gracefully; it tries to open the website in a browser but won't crash if the browser command isn't available.",
     "31": "docker compose up --detach starts all services defined in docker-compose.yml in the background (detached mode) without blocking the terminal.",
     "36": "Similar to line 4, this starts a phpMyAdmin container linked to the database, exposes it on port 8089, and sets up networking."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:53.917Z",
+    "hash": "f22145c0b56c8dcdaa363f0edf9feef6bd9a8cf3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -31,5 +31,24 @@
     "339": "_ai_strip_fences supprime les délimiteurs markdown (comme ```bash et ```) que les modèles ajoutent souvent malgré les instructions.",
     "347": "if bat_bin=$(_ai_bat) appelle une fonction externe pour obtenir le chemin à bat (un outil de coloration syntaxique), en stockant le résultat dans bat_bin — la condition échoue si la fonction retourne une valeur vide.",
     "378": "${target:A} convertit target en chemin absolu; ${abs_target#${root}/} supprime le préfixe racine du projet pour obtenir le chemin relatif."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:40.955Z",
+    "hash": "a08a7701ff6a356762feb54f01bcf9cebfde3cb8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "271": {
+        "verdict": "wrong",
+        "reason": "${file:e} returns the extension without the leading dot (e.g. sh, not .sh), as shown by the following case statement."
+      },
+      "347": {
+        "verdict": "wrong",
+        "reason": "The if tests the exit status of _ai_bat, not whether its output is empty; an assignment's status is the command substitution's status."
+      }
+    }
   }
 }

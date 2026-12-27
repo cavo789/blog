@@ -17,5 +17,15 @@
     "13": "tls=true force Traefik à utiliser TLS (HTTPS) pour ce routeur.",
     "14": "Cette label indique à Traefik que le conteneur écoute sur le port 8080 en interne — c'est où Traefik envoie le trafic.",
     "17": "proxy est déclaré comme un réseau external existant, ce qui signifie qu'il doit déjà exister (créé ailleurs, typiquement par la configuration Traefik) plutôt que d'être créé par ce fichier compose."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:54.767Z",
+    "hash": "ec5e152fdf8749e9534fc32cb89ad4a38cdd3c38",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "15": "La syntaxe ${UID:-1000}:${GID:-1000} définit l'utilisateur et le groupe Unix du conteneur, en utilisant les variables d'environnement UID et GID ou les valeurs par défaut 1000 si elles ne sont pas définies.",
     "24": "init: true lance un processus init à l'intérieur du conteneur pour gérer correctement les signaux et les processus orphelins, ce qui est recommandé pour les conteneurs Chrome.",
     "40": "meilisearch:/meili_data crée un volume Docker nommé 'meilisearch' et le monte au chemin /meili_data du conteneur, ce qui permet de persister les données de recherche même après l'arrêt du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:36.202Z",
+    "hash": "b3a2385470c0d05a25cdc6257ba900680116e5d2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

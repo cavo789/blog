@@ -28,5 +28,15 @@
     "82": "sed supprime tous les codes d'échappement ANSI (codes couleur) du texte sélectionné, puis cut extrait le 1er champ (avant le premier ':'), qui est le nom du fichier.",
     "83": "On utilise le même sed pour nettoyer, puis cut extrait le 2e champ (entre les deux ':'), qui est le numéro de ligne.",
     "89": "code --goto ouvre VSCode et va directement à la ligne spécifiée dans le format fichier:numéro."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:04.899Z",
+    "hash": "9e1eccd1537fcbd9eeadafcb012fcfd229c07df5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

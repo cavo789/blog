@@ -10,5 +10,15 @@
   "explanations": {
     "1": "La fonction test() définit un cas de test avec un libellé descriptif et une fonction callback qui contient les assertions à vérifier.",
     "2": "expect(true) crée un objet d'assertion autour de la valeur true, puis toBeTrue() vérifie que cette valeur est bien le booléen true."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:51.178Z",
+    "hash": "63fe922e1639bc62010c4175021f563f30744d55",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

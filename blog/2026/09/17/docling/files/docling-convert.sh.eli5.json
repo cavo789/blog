@@ -32,5 +32,15 @@
     "116": "We turn the exit-on-error flag back on so that any errors after this point will cause the script to exit.",
     "122": "This extracts the filename without extension and appends _artifacts to get the directory name that Docling may have created.",
     "124": "The rmdir command only succeeds if the directory is empty; we suppress error output and use || true to prevent the script from exiting if the directory doesn't exist or contains files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:10.618Z",
+    "hash": "6da018dda73f8013e5fd11bac2abf03411dc67b3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

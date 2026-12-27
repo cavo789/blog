@@ -12,5 +12,15 @@
     "4": "ifeq compare deux valeurs et exécute le bloc suivant seulement si elles sont identiques — ici on teste si QUIET vaut false pour afficher un avertissement.",
     "5": "Le @ au début supprime l'affichage de la commande elle-même dans la sortie, et \\e[1;30m... \\e[m sont des codes ANSI pour formater le texte en gris clair.",
     "7": "\\e[1;32m...\\e[m formate le texte en vert clair, et ce printf s'exécute toujours peu importe la condition car il n'est pas dans le bloc ifeq/endif."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:33.528Z",
+    "hash": "45719aa0ec1a2360c7761b5a4d78c3842b2bbcfc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

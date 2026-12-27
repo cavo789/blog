@@ -12,5 +12,15 @@
     "13": "The 'await' keyword here means we're pausing execution until this asynchronous container operation finishes running, because building and running Docker containers takes time.",
     "14": "dag.container() starts building a new Docker container specification—think of it like writing a Dockerfile, but in Python code.",
     "20": ".stdout() extracts the text output that the command printed to the terminal and returns it as the function's result."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:31.636Z",
+    "hash": "e1a309c306c760c526418562b4cc076aa0b31bc7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

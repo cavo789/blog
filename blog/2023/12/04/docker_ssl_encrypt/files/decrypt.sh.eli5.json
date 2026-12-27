@@ -11,5 +11,15 @@
     "4": "The parentheses create a subshell, which is a separate environment; this keeps any variables or changes isolated so they don't affect the main shell.",
     "5": "The password is stored in a variable so it can be referenced later without typing it out again in the long command.",
     "6": "This runs the openssl encryption tool inside a temporary Alpine Linux container; --rm deletes the container after it finishes, -v mounts your current directory into /data inside the container, -u runs it with your user ID so file permissions stay correct, and the rest tells openssl to decrypt the file using AES-256 with the password."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:13.856Z",
+    "hash": "022498afa3890d76504e37691a67c68adbde6119",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

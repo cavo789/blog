@@ -12,5 +12,20 @@
     "6": "readonly WORKSPACE=\"${1:?Usage: post-create.sh <workspace folder>}\" crée une variable immuable qui prend le premier argument du script, et ${...?message} affiche le message d'erreur si l'argument manque.",
     "12": "if [[ -n \"${HOST_GIT_NAME:-}\" ]]; teste si la variable HOST_GIT_NAME existe et n'est pas vide, avec ${...:-} qui retourne une chaîne vide par défaut si elle n'existe pas.",
     "20": "git config --global --replace-all safe.directory \"${WORKSPACE}\" \"^${WORKSPACE}$\" ajoute le répertoire à la liste de confiance de git en remplaçant toutes les entrées existantes, avec une regex pour éviter les doublons."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:15.918Z",
+    "hash": "4b8b64799236cb224161fba331ec3828e7a1510d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "20": {
+        "verdict": "wrong",
+        "reason": "The explanation says it replaces all existing entries, but the third argument `^${WORKSPACE}$` is a value-pattern, so `--replace-all` only replaces existing `safe.directory` entries matching that pattern."
+      }
+    }
   }
 }

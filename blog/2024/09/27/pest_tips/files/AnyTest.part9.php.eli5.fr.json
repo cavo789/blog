@@ -9,5 +9,15 @@
   "summary": "Cette ligne configure l'environnement de test en spécifiant que tous les tests du répertoire 'Feature' doivent utiliser la classe TestCase comme classe de base. Cela permet à Pest (le framework de test) de savoir quel contexte appliquer à ces tests.",
   "explanations": {
     "1": "uses() enregistre une classe de base pour un ensemble de tests, et in('Feature') limite cette configuration à tous les fichiers de test dans le répertoire Feature."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:34.299Z",
+    "hash": "cdb7914418c63e4ec54cd22e1d60acc45568f759",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

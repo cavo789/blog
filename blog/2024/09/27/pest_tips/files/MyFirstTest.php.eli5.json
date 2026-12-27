@@ -10,5 +10,15 @@
     "3": "The `test()` function registers a new test case with a description string and a callback function containing the actual test logic.",
     "4": "The `expect()` function wraps a value so you can call assertion methods on it; here we're asserting that true should be true using the `toBeTrue()` method.",
     "8": "The `->not` modifier flips the assertion to its opposite — instead of asserting true, we're now asserting false, so `not->toBeTrue()` means 'is not true'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:45.522Z",
+    "hash": "dc99ace7cf1e2649b959ae989019d14d4f963e6c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

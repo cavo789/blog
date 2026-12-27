@@ -11,5 +11,15 @@
     "2": "The {#intro data-menu-title=\"Introduction\"} syntax adds an anchor ID so this section can be linked to, and specifies what text should appear in the navigation menu instead of the full heading.",
     "4": "Same highlighting instruction as line 1, preparing the next section header for visual emphasis.",
     "5": "Similar to line 2, this creates an anchor point and tells the menu system to display 'Chapter 1' in navigation instead of the longer heading text."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:04.214Z",
+    "hash": "faa2df5261fa2d924c921a098ac06995b9f41539",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

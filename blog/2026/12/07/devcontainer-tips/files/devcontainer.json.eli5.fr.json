@@ -29,5 +29,20 @@
     "57": "requireLocalPort: true force VS Code à utiliser le port 3000 sur l'hôte plutôt que de chercher un port libre alternatif.",
     "64": "On installe deux extensions VS Code (eslint et prettier) pour que tout le monde dans l'équipe ait les mêmes outils de linting et formatage.",
     "69": "window.title personnalise le titre de la fenêtre VS Code pour afficher le nom du projet, le chemin local et le fait qu'on travaille dans un DevContainer, utile quand on a plusieurs fenêtres ouvertes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:02.629Z",
+    "hash": "40ff4e02f977af53c8948a58a381f652b6f58ce6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "13": {
+        "verdict": "wrong",
+        "reason": "The feature is docker-outside-of-docker, which gives access to the host's Docker daemon via its socket, not Docker-in-Docker installed inside the container."
+      }
+    }
   }
 }

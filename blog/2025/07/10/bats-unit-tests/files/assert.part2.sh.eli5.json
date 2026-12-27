@@ -12,5 +12,15 @@
     "18": "command -v checks if a binary exists in your PATH. The || true at the end prevents the function from crashing if the command isn't found—we want to capture the result regardless.",
     "29": "This uses parameter expansion to embed the imageName variable directly into the string. When you double-quote a string with $ inside, bash substitutes the variable's value.",
     "34": "docker images -q returns just the image ID if the image exists, or nothing if it doesn't. The 2> /dev/null silently discards any error messages from docker. If the result equals an empty string, the image doesn't exist."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:43.815Z",
+    "hash": "5e6a34e3020b6ec976589de43b2b5707f5777afa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

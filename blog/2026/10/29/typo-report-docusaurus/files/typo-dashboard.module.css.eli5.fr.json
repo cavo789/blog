@@ -26,5 +26,15 @@
     "164": "display: inline-flex crée un conteneur flexbox qui reste inline (n'occupe que l'espace nécessaire).",
     "224": "transition: opacity 0.15s ajoute une animation douce de 150ms quand l'opacité change.",
     "274": "[data-theme=\"dark\"] sélectionne les éléments quand l'attribut data-theme est défini à \"dark\", appliquant les couleurs du mode sombre."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:36.799Z",
+    "hash": "5063d2e17fec4b94a6bcf8466434994843c80062",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

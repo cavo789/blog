@@ -11,5 +11,15 @@
     "1": "RIPGREP_CONFIG_PATH indique à ripgrep où trouver son fichier de configuration personnalisé ; ici dans le répertoire home de l'utilisateur.",
     "5": "La boucle itère sur tous les fichiers .zsh du répertoire ~/.zsh/fns/ pour les charger automatiquement.",
     "6": "source exécute le contenu du fichier ZSH dans le shell courant, rendant ses fonctions disponibles dans la session active."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:12.848Z",
+    "hash": "91910ff485ffa5d8e5fb818adc6b367035c1d46b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

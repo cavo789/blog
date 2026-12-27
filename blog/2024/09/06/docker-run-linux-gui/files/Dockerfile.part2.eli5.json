@@ -16,5 +16,20 @@
     "21": "This creates a new APT source that tells the system 'Firefox packages come from this Mozilla URL, and trust them because they're signed with this specific key'.",
     "24": "This tells APT to prefer Firefox packages from Mozilla's repository over any other source, giving them highest priority (1000).",
     "27": "The -qq flag makes apt-get extra quiet (only errors shown), and --no-install-recommends skips optional extra packages to keep the image smaller."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:37.058Z",
+    "hash": "5cc6e3875b76b7561f0bd773a6b9f557f4bd6712",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "18": {
+        "verdict": "wrong",
+        "reason": "The key is a GPG signing key (repo-signing-key.gpg), not a 'GPT signing key'."
+      }
+    }
   }
 }

@@ -22,5 +22,15 @@
     "232": "This flattens the data structure from {slug: [reports]} into a single sorted array of all reports, adding the slug to each report so we know which page it came from.",
     "243": "This counts how many reports exist for each type by looping through all reports and incrementing a counter for each type; it's used to show summary statistics.",
     "273": "This loops through all defined report types and renders a summary card for each, even if there are zero reports of that type — showing 0 explicitly is clearer than omitting it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:31.776Z",
+    "hash": "947a3319f15043b151c574d604e214bfb87ed79f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

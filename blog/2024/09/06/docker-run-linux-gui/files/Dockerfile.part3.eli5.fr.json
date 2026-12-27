@@ -13,5 +13,15 @@
     "6": "apt-get install -y dit oui automatiquement à toutes les demandes de confirmation, et --no-install-recommends installe uniquement les paquets strictement nécessaires sans les extras.",
     "9": "rm -rf /var/lib/apt/lists/* supprime le cache des listes de paquets APT pour réduire la taille finale de l'image Docker.",
     "11": "CMD définit la commande par défaut qui s'exécutera quand le conteneur démarre ; --disable-dev-shm-usage et --disable-gpu sont des drapeaux qui désactivent certaines fonctionnalités de Chrome gourmandes en ressources."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:40.027Z",
+    "hash": "5a2fa4411322bd85a0a090626e316468b22bc29f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

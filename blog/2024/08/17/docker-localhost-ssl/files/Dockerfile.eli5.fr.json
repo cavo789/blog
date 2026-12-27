@@ -9,5 +9,15 @@
   "summary": "Ce Dockerfile crée une image Docker basée sur Apache httpd version 2.4, puis copie un fichier de configuration de site personnalisé dans le répertoire de configuration Apache. Il configure essentiellement un serveur web Apache avec une configuration spécifique pour un site.",
   "explanations": {
     "3": "COPY copie le fichier my-site.conf depuis le répertoire httpd de ta machine locale vers le chemin /etc/apache2/sites-available/ à l'intérieur du conteneur, ce qui permet à Apache de trouver et utiliser cette configuration de site."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:48.478Z",
+    "hash": "565ec07bb02150882e914b0815ee4e30139ab15e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

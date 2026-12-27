@@ -12,5 +12,15 @@
     "4": "mkdir -p creates the directories (the -p flag means create parent folders too if they don't exist), and ${USERNAME} substitutes in the value from line 3.",
     "5": "chmod 700 sets permissions so only the owner can read, write, or enter the .ssh directory — this is a security best practice for SSH keys.",
     "6": "chown -R changes ownership of these directories and everything inside them (-R means recursive) so the node user owns them instead of root."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:50.084Z",
+    "hash": "3ec758d7380df2c3eb6d08bc841036480c9f496f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

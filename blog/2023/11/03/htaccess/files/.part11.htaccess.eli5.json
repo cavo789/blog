@@ -14,5 +14,15 @@
     "5": "Another condition: only continue if the visitor's IP is not the placeholder value 'ADD_YOUR_IP_HERE' (you'd replace this with actual allowed IPs).",
     "6": "This condition says 'only continue if the requested file is NOT maintenance.php', so people accessing maintenance.php directly aren't redirected again (avoiding an infinite loop).",
     "7": "RewriteRule is the actual redirect: take any request (.*) and send it to /maintenance.php; [L,NC,QSA] means 'Last rule, No Case sensitivity, and keep query strings attached'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:15.985Z",
+    "hash": "2a06e208913bc9734bbc0d2dda2f44454621c487",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -7,5 +7,15 @@
   "lang": "css",
   "textLang": "fr",
   "summary": "Ce fragment CSS masque tous les éléments paragraphe ayant la classe 'caption' à l'intérieur d'éléments avec la classe 'reveal'. La propriété display: none les rend invisibles et les retire complètement du flux de la page.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:15.951Z",
+    "hash": "67ec417880eb5fed8d8bb23dd4c43a41e1c3ee6e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

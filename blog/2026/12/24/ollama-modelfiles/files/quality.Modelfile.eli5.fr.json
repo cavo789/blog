@@ -11,5 +11,15 @@
     "1": "FROM charge un modèle de base existant (muse-glimmer-1.5 avec 30 milliards de paramètres en quantification q4_K) qui servira de fondation.",
     "3": "SYSTEM définit les instructions système que le modèle reçoit à chaque interaction — ici on lui demande de se comporter comme un vérificateur de code strict et pragmatique.",
     "8": "PARAMETER num_ctx augmente la fenêtre de contexte (mémoire à court terme du modèle) à 32768 tokens, permettant d'analyser des fichiers de code plus longs sans les tronquer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:10.653Z",
+    "hash": "4689b147fff86f12ff943111622fc33754c5a598",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -23,5 +23,20 @@
     "140": "read -q affiche une question et attend une seule touche (y ou n) sans nécessiter d'appuyer sur Entrée.",
     "171": "eval est utilisé ici car img_cmd est une variable contenant une commande complexe (docker image prune -a ou docker buildx prune -f) qui doit être exécutée dynamiquement.",
     "208": "Ce test vérifie si buildx est disponible en exécutant docker buildx version en silencieux ; si c'est le cas, on utilise une commande de pruning plus moderne."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:47.353Z",
+    "hash": "55f4a3f6e882f70d23fd19e5918c2129ed9e7027",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "171": {
+        "verdict": "wrong",
+        "reason": "img_cmd in this --all branch is only 'docker image prune -a -f'; 'docker buildx prune -f' is the separate prune_cmd used for the build cache, not img_cmd."
+      }
+    }
   }
 }

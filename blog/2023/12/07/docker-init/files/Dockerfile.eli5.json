@@ -10,5 +10,15 @@
     "2": "The PHP Docker image includes both a development and production configuration file; this line renames the production one to the default name so PHP actually uses it instead of development settings.",
     "3": "This copies all files from your local project directory (the dot means current directory) into /var/www/html, which is where Apache looks for files to serve.",
     "4": "By switching to the www-data user, we ensure the application runs with minimal permissions—if something gets hacked, the attacker can't do as much damage as they could running as root."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:39.651Z",
+    "hash": "8fc27a92ef18717684a3b9328b90d123a7323c03",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

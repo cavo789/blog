@@ -11,5 +11,15 @@
     "4": "toBe() vérifie que la valeur ET le type sont identiques, donc 2 + 2 = 4 (nombre) réussit, mais comparé à '4' (chaîne) échoue.",
     "5": "Cette assertion échoue car toBe() est strict : l'entier 4 n'est pas égal à la chaîne '4', même si numériquement ils valent la même chose.",
     "8": "toEqual() fait une comparaison plus souple qui ignore les différences de type, donc l'entier 4 et la chaîne '4' sont considérés comme égaux."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:39.368Z",
+    "hash": "182f5ae1a283ab842f6304807e906fd4e3716f22",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

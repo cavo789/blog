@@ -18,5 +18,15 @@
     "104": "sed supprime les codes ANSI (codes d'échappement colorés) du résultat sélectionné avant de découper le chemin et le numéro de ligne, car les couleurs rendraient le parsing impossible.",
     "115": "> /root/.zsh/fns/rgf redirige tout le texte précédent (construit par printf) dans le fichier cible pour créer la fonction complète.",
     "120": ">> /root/.zshrc ajoute les lignes à la fin du fichier de configuration zsh existant (contrairement à > qui le remplacerait)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:52.055Z",
+    "hash": "06c96890d7131398145ae505902d8fc768488b0a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

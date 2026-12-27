@@ -14,5 +14,15 @@
     "9": "This is a security key that the application uses for encryption; you should replace this placeholder with an actual random string before running in production.",
     "11": "This creates a persistent storage volume so that the application's data survives even if the container is deleted and recreated.",
     "13": "This adds a hostname mapping inside the container so it can properly resolve 'host.docker.internal' to your host machine's gateway."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:21.187Z",
+    "hash": "1f7ba4349428b7f826893982cdb7d83797a41fc6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

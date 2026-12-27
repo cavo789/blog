@@ -10,5 +10,15 @@
   "explanations": {
     "1": "La syntaxe plugins=( ...) déclare un tableau en Zsh où tu énumères les noms des plugins à charger.",
     "4": "zsh-ssh-config-suggestions est le nom du plugin qu'on ajoute au tableau — il va être activé au démarrage de Zsh."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:46.703Z",
+    "hash": "d8dfb2fb4ed6bc5a2957d19c4bf9c584aad07fbb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

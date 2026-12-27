@@ -13,5 +13,21 @@
     "5": "CONNECT ferme la connexion sys précédente et établit une nouvelle connexion avec l'utilisateur system sur le PDB, utilisant les paramètres interpolés pour la chaîne de connexion.",
     "6": "Le @ est la directive sqlplus pour exécuter un fichier SQL externe ; ici on lance le script hr_create.sql qui contient les commandes DDL (création de tables et structures) pour le schéma HR.",
     "7": "Similaire à la ligne 6, on exécute hr_populate.sql qui remplit les tables créées précédemment avec les données initiales."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:53.693Z",
+    "hash": "0ef024b28ac5ef1c7de1d7d4a4758dcd2d2218d7",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The script uses hardcoded credentials and connection strings (e.g. sys/admin@localhost:1521/ORCLCDB), not interpolated parameters."
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "The connection string @orclpdb1 is hardcoded, not interpolated with parameters."
+      }
+    }
   }
 }

@@ -9,5 +9,15 @@
   "summary": "Cette configuration Git définit un ordre de tri pour les branches basé sur la date du commit, en ordre décroissant (les branches les plus récentes d'abord). C'est utile pour voir rapidement quelles branches ont été modifiées le plus récemment.",
   "explanations": {
     "2": "Le tiret devant committerdate indique un tri décroissant, donc les dates les plus récentes apparaîtront en premier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:04.268Z",
+    "hash": "41a6cede9cf918ecc377ccb7e9cedff0d1841954",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

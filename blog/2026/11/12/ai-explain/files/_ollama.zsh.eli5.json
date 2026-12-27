@@ -29,5 +29,20 @@
     "263": "${+AI_COMMANDS[$cmd]} is a zsh idiom that returns 1 (true) if the array key exists, 0 (false) if it doesn't—so this checks whether the requested command is registered.",
     "275": "${(ok)AI_COMMANDS} sorts the keys of the array alphabetically; (o) means sort, (k) means keys only.",
     "294": "${(s: :)...} splits a string on spaces into an array; so if AI_PARAMS[$picked] is 'file language', it becomes an array with two elements that the loop iterates over."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:06.034Z",
+    "hash": "509c746643550593378f235f5d58f63cc75454f1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "94": {
+        "verdict": "wrong",
+        "reason": "The code checks for triple backticks '```', not any backticks at all."
+      }
+    }
   }
 }

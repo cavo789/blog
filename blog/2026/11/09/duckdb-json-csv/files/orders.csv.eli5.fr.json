@@ -7,5 +7,15 @@
   "lang": "csv",
   "textLang": "fr",
   "summary": "Ce fichier CSV contient un registre de commandes avec leurs identifiants, régions géographiques assignées et montants associés. Les en-têtes de colonne sont définis à la première ligne, suivis de cinq enregistrements de commandes répartis entre trois régions: EMEA, APAC et AMER.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:37.839Z",
+    "hash": "c697c63c0550bc732d109a731ad12cc9a126e772",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

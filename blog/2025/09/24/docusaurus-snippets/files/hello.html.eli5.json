@@ -8,5 +8,15 @@
   "summary": "This is a minimal HTML document that displays the text 'Hello, world!' in a paragraph on a web page. It uses the standard HTML5 structure with a DOCTYPE declaration, html tag, and body containing content.",
   "explanations": {
     "1": "DOCTYPE html tells the browser this is an HTML5 document, which is the modern standard for web pages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:06.566Z",
+    "hash": "b97dcb56e8b176c6ce65e6e7da11ab30564617d5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

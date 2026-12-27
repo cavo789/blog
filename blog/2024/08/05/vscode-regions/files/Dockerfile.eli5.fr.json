@@ -28,5 +28,20 @@
     "94": "FROM nginx:stable-alpine-perl AS production crée l'étape finale pour servir le site, en utilisant nginx sur Alpine Linux (très léger).",
     "97": "apk update et apk add installe bash sur Alpine (qui utilise apk au lieu d'apt), puis on nettoie le cache apk pour réduire la taille.",
     "107": "COPY --from=building_production copie le répertoire 'build' généré à l'étape précédente vers le répertoire public de nginx, sans inclure les dépendances ou le code source."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:15.929Z",
+    "hash": "ec4f274edb1fc5af39d3db3e626fefb31379cec3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "79": {
+        "verdict": "wrong",
+        "reason": "The pattern `package.*` matches files starting with `package.`, such as `package.json`, but not `yarn.lock`."
+      }
+    }
   }
 }

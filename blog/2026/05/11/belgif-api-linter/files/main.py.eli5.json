@@ -10,5 +10,15 @@
     "2": "Union[str, None] means the parameter can be either a string or None (nothing), allowing it to be optional.",
     "11": "The q parameter has a default value of None, so callers don't have to provide it—if they don't, it will be None.",
     "15": "These parameters have default values (skip defaults to 0, limit to 10), so they're optional query parameters that the caller can override if needed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:05.467Z",
+    "hash": "ddf232040ea0e77a8f77f3de2dd8f84b15d2c341",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

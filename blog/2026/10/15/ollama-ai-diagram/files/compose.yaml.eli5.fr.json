@@ -12,5 +12,20 @@
     "4": "depends_on spécifie que le service app ne doit démarrer qu'après que db et cache soient disponibles.",
     "8": "La syntaxe \"8080:80\" mappe le port 8080 de ta machine locale vers le port 80 à l'intérieur du conteneur, donc tu accèdes à l'app via http://localhost:8080.",
     "13": "db-data:/var/lib/postgresql/data crée un volume nommé qui persiste les données PostgreSQL même si le conteneur est arrêté ou supprimé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:18.280Z",
+    "hash": "165c25ceed68f7020ed4f11f9e7f243794a15d49",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "4": {
+        "verdict": "wrong",
+        "reason": "depends_on only orders container startup; it does not wait for db and cache to be available/ready."
+      }
+    }
   }
 }

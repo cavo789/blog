@@ -13,5 +13,15 @@
     "3": "section .text marque le début de la section contenant le code exécutable du programme.",
     "4": "global _start expose le symbole _start comme point d'entrée du programme pour l'éditeur de liens.",
     "6": "mov edx, 13 copie la valeur 13 dans le registre edx, qui sera probablement utilisée comme paramètre de taille pour un appel système d'écriture."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:43.667Z",
+    "hash": "e8fefca0e6087216f55647e8c22dcecdf7f7ebb6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

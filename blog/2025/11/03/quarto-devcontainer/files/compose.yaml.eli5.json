@@ -22,5 +22,15 @@
     "34": "This mounts your SSH private key into the container so it can authenticate with Git or other services using your credentials.",
     "36": "The 'read_only' flag means the container can read your SSH key but cannot modify it, which is a security best practice.",
     "39": "This command runs an infinite loop that sleeps, effectively keeping the container running so you can connect to it and use it as needed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:32.421Z",
+    "hash": "798970e350dc5d40b22f34c6765852c517e73bd5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

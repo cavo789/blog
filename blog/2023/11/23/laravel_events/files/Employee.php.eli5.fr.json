@@ -11,5 +11,15 @@
     "7": "Le constructeur PHP 8 utilise la promotion de propriétés : les paramètres avec des modificateurs d'accès (private) deviennent automatiquement des propriétés de classe sans besoin de code supplémentaire.",
     "8": "La valeur 'John' est une valeur par défaut ; si aucun prénom n'est fourni lors de la création d'un objet Employee, il sera défini à 'John'.",
     "22": "Le setter retourne $this, qui est l'objet courant ; cela permet de chaîner plusieurs appels de méthode comme $employee->setFirstName('Jane')->setLastName('Smith')."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:50.808Z",
+    "hash": "09ad0a3ede73b0d8cc20ebd7938b3f28dbe591a0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

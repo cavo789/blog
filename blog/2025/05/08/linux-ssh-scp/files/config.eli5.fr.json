@@ -10,5 +10,15 @@
   "explanations": {
     "1": "Host my_app crée un alias — quand tu tapes 'ssh my_app', SSH utilisera les paramètres définis dans ce bloc plutôt que de chercher un hôte littéral nommé my_app.",
     "4": "IdentityFile spécifie le fichier de clé privée que SSH doit utiliser pour l'authentification par clé ; ~/.ssh/id_ed25519_my_blog se développe au chemin complet dans ton répertoire utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:58.965Z",
+    "hash": "4ff318eeece21d2c54aff0e683b804e913bc70e7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

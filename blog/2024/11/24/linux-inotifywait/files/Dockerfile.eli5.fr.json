@@ -12,5 +12,15 @@
     "6": "RUN mkdir -p /app/out crée le répertoire /app/out avec le drapeau -p qui ne génère pas d'erreur si le répertoire existe déjà et crée les répertoires parents nécessaires.",
     "9": "WORKDIR '/app/src' définit le répertoire de travail courant à l'intérieur du conteneur, c'est là que les commandes suivantes s'exécuteront et où les fichiers seront créés par défaut.",
     "12": "ENTRYPOINT ['tail', '-f', '/dev/null'] configure le processus principal du conteneur pour qu'il affiche continuellement /dev/null (un fichier vide), ce qui le garde actif sans rien faire de particulier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:42.025Z",
+    "hash": "f5486016b0e7b80cdefaaa66ddb3a7dafb2edd83",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

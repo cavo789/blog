@@ -14,5 +14,15 @@
     "13": "max-height: unset removes any height restrictions so this logo can use its full 100px height without being capped.",
     "21": "position: fixed makes the logo stay in place relative to the viewport even when scrolling, rather than moving with the content.",
     "22": "width: 100x is likely a typo—should probably be 100% or 100px—but with unset max-width, the element's width isn't artificially constrained."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:00.234Z",
+    "hash": "a3f058592483eadd25c4a0439e6c36ee98e2c112",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "34": "The while loop reads one row at a time from the query results; reader.Read() returns false when there are no more rows.",
     "36": "reader.GetInt32(0) gets the integer value from the first column (index 0) of the current row; subsequent GetString calls get columns 1, 2, and 3.",
     "41": "The {employeeId,-12} syntax means 'left-align the employee ID in a field 12 characters wide'; the negative number indicates left alignment."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:28.535Z",
+    "hash": "78d9135500762ce5140001ee539106706fd78fb5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

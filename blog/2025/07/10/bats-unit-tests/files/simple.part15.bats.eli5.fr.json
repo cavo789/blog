@@ -12,5 +12,15 @@
     "9": "On charge le fichier assert.sh qui contient les fonctions d'assertion, y compris assert::dockerImageExists.",
     "10": "run exécute la fonction assert::dockerImageExists avec le nom d'image 'A-great-Docker-Image' et capture son résultat pour les assertions suivantes.",
     "11": "On vérifie que la fonction n'affiche rien sur la sortie standard quand elle réussit."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:45.004Z",
+    "hash": "db4f97f0c1b00e6c8dd073a169dbf29bf3ccfab7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -17,5 +17,24 @@
     "43": "MYSQL_RANDOM_PASSWORD='1' génère un mot de passe aléatoire pour l'utilisateur root MySQL au démarrage, améliorant la sécurité par rapport à un mot de passe fixe.",
     "46": "La vérification de santé utilise la commande mysqladmin ping pour vérifier que le serveur MySQL est accessible et prêt à accepter les connexions.",
     "47": "Le timeout de 20 secondes signifie que chaque tentative de vérification de santé attend au maximum 20 secondes avant d'être considérée comme échouée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:13.671Z",
+    "hash": "e859dc73baad95cc0a1778e738c7db6afa557dd7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "39": {
+        "verdict": "wrong",
+        "reason": "The syntax ${MYSQL_PORT-:3306} is valid and effective: it uses 3306 when MYSQL_PORT is unset, differing from :- only for empty values."
+      },
+      "43": {
+        "verdict": "wrong",
+        "reason": "The code sets MYSQL_RANDOM_ROOT_PASSWORD, not MYSQL_RANDOM_PASSWORD as stated."
+      }
+    }
   }
 }

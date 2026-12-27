@@ -15,5 +15,20 @@
     "17": "[[ ]] is bash's extended conditional that handles quoting better than the older [ ] syntax, which is from the POSIX shell standard.",
     "18": "When a command fails, you should explicitly handle it by logging an error and returning/exiting, rather than silently continuing with a bad value.",
     "22": "In a pipefail script, if grep finds nothing it returns exit code 1, which aborts the script — so you add || true to say 'it's okay if this returns 1'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:20.224Z",
+    "hash": "16bfc26afc1853a2d9703abba49e585567a9c340",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "The pattern is **/.bash_aliases, matching .bash_aliases in any directory at any depth, not only in the current directory."
+      }
+    }
   }
 }

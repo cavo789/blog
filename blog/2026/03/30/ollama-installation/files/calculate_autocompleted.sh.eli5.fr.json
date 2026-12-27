@@ -15,5 +15,15 @@
     "32": "[ $# -ne 3 ] vérifie que le nombre total d'arguments ($#) est exactement 3, sinon le script affiche l'usage et se termine.",
     "48": "[[ \"$1\" == \"help\" ]] teste si le premier argument est exactement la chaîne \"help\" pour décider d'afficher l'aide ou d'exécuter le calcul.",
     "51": "\"$@\" passe tous les arguments du script à la fonction main, en les préservant individuellement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:39.289Z",
+    "hash": "a3d4e584440b92c6a3c294a2167812a2a10bc6cc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

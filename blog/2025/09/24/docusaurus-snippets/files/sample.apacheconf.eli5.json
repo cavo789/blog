@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The asterisk means this virtual host listens on all network interfaces; the :80 specifies the HTTP port.",
     "3": "DocumentRoot is the directory path where Apache looks for the website files to serve to visitors."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:40.931Z",
+    "hash": "9a128219a78bfcaf68091762406aa53083e27595",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

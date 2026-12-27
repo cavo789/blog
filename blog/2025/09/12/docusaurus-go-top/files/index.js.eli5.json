@@ -11,5 +11,15 @@
     "10": "The useBlogPost hook gives us context about where we are in the app—specifically whether we're on a dedicated blog post page or viewing a list of posts.",
     "11": "If we're NOT on a single blog post page (meaning we're in a list), apply the margin class; otherwise return undefined so no extra spacing is added.",
     "16": "The clsx utility merges multiple CSS class names together, combining the dynamic margin class with any additional classes passed in from the parent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:03.261Z",
+    "hash": "67c76eb4701eadad688748c6a5dca6205f20a950",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -29,5 +29,15 @@
     "208": "matched+=(${(f)files}) ajoute chaque fichier à l'array matched; ${(f)...} divise files sur les retours à la ligne.",
     "216": "${(u)matched} déduplique les fichiers avant de boucler — évite d'afficher la même source deux fois.",
     "218": "sed -n 's/^slug: *//p' cherche la ligne commençant par 'slug:' et imprime juste la partie après (supprimant le préfixe)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:14.363Z",
+    "hash": "e56ed5f1dd5ae05a2034279c5ce7700b45f1c453",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

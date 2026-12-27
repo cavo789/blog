@@ -13,5 +13,15 @@
     "3": "image: joomla indique à Docker de télécharger et utiliser l'image Joomla officielle depuis le registre Docker Hub.",
     "6": "joomladb est le nom du deuxième service, c'est la base de données qui supportera Joomla.",
     "7": "image: mysql:8.4 spécifie la version exacte de MySQL à utiliser — la version 8.4 — pour garantir la compatibilité."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:11.499Z",
+    "hash": "cebf8d23ecf5b4bf08b2dafe68713d45c6bcf67b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

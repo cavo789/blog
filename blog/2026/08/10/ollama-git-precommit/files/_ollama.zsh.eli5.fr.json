@@ -34,5 +34,15 @@
     "286": "--delimiter='\\t' --with-nth=2 dit à fzf de découper les lignes sur tab et d'afficher seulement le 2e champ (la description).",
     "287": "| cut -f1 extrait le 1er champ (séparé par tab), c'est-à-dire la clé de commande choisie.",
     "294": "${(s: :)${AI_PARAMS[$picked]:-none}} récupère AI_PARAMS[$picked] ou none par défaut, puis découpe (s) sur l'espace (:)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:18.020Z",
+    "hash": "9b12b6e92590d517dd6195ce7acaa63f815ea9b1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

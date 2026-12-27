@@ -11,5 +11,15 @@
     "9": "[].forEach.call() is a way to loop through all elements in the list, even though querySelectorAll returns a special type that doesn't normally have a forEach method — we're borrowing the forEach method from an empty array to make it work.",
     "22": "This sets up a listener that runs once when the page finishes loading, so we can initialize the logo styling and set up listeners for later slide changes.",
     "31": "Reveal.on() hooks into the presentation library (Reveal.js) to listen for whenever someone changes to a different slide, then calls our updateLogoSizePosition function."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:14.434Z",
+    "hash": "696fe3b3bc0b96dc56c843765044accb0b96c75a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

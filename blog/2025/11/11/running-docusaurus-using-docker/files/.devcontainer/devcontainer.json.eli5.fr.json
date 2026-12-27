@@ -30,5 +30,28 @@
     "70": "Cette URL pointe vers le service LanguageTool dans le conteneur pour la vérification grammaticale en temps réel.",
     "75": "Cette section configure le profil bash comme shell intégré par défaut dans le terminal VSCode du conteneur.",
     "82": "window.title personnalise la barre de titre de VSCode pour afficher le nom du projet et indiquer qu'on est dans un DevContainer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:32.192Z",
+    "hash": "6d1f174cfe419cbc3c39df9cdb76705b1ab9028c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "3": {
+        "verdict": "wrong",
+        "reason": "The \"service\" field selects the service named \"docusaurus\" defined in the Compose file; it does not specify a base image or configuration."
+      },
+      "70": {
+        "verdict": "wrong",
+        "reason": "The URL points to the separate \"languagetool\" service host, not to a LanguageTool service inside the same container."
+      },
+      "75": {
+        "verdict": "wrong",
+        "reason": "This block only defines the bash terminal profile; making it the default is done separately by \"terminal.integrated.defaultProfile.linux\" on line 81."
+      }
+    }
   }
 }

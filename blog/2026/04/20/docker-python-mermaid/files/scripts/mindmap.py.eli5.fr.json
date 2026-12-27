@@ -20,5 +20,15 @@
     "63": "Vérifie que le fichier de configuration Mermaid existe avant de l'ajouter à la commande, sinon mmdc pourrait échouer.",
     "64": "extend ajoute plusieurs arguments à la liste de commandes existante, contrairement à append qui ajouterait la liste comme un seul élément.",
     "66": "Lance le processus mmdc; check=True lève une exception si la commande échoue, au lieu de continuer silencieusement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:13.295Z",
+    "hash": "b8ae190d198b7cd670035911e9644f47d84c137b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

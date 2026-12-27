@@ -11,5 +11,15 @@
     "1": "Cette ligne crée une cible Makefile appelée hello — c'est le nom de la règle que tu peux invoquer avec make hello.",
     "2": "Le @ au début supprime l'affichage de la commande elle-même dans la sortie, tu vois seulement le résultat de echo.",
     "4": "En redéfinissant la même cible hello ici, tu écrase la première définition — Makefile gardera seulement cette dernière version."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:29.990Z",
+    "hash": "1eb1c6d2bc9283b2ba903d9ff91aee6fc4afcb6e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

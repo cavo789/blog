@@ -16,5 +16,15 @@
     "41": "The <(...) syntax is process substitution, which treats the output of a command as if it were a file; here it's extracting function names from both files and comparing them with diff.",
     "42": "grep -P uses Perl regex to find lines starting with 'function' followed by a name and (), then awk extracts just the function name (the second field), and sort orders them.",
     "43": "This diff command shows lines that differ between the two files; the grep -E -v \"<$\" at the end filters out functions that only exist in the first file (to show only mismatches)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:47.810Z",
+    "hash": "4aebbf5af1a0ba9aa5212c40ba9bafa8d54aff46",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

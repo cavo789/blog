@@ -7,5 +7,15 @@
   "lang": "sql",
   "textLang": "fr",
   "summary": "Cette requête récupère tous les enregistrements de la table users où la colonne active a la valeur 1, ce qui signifie typiquement que seuls les utilisateurs actifs sont retournés.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:37.564Z",
+    "hash": "79de1160fd67a3b9c894f8014a49b480bfabb504",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

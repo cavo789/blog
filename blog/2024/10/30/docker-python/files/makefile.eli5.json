@@ -19,5 +19,20 @@
     "72": "Black is a Python code formatter that automatically reformats your code to follow a consistent style; the @ prefix hides the command itself from output.",
     "77": "pylint analyzes your Python code for bugs, style issues, and other problems without actually executing it, giving you a quality report.",
     "82": "mypy checks that your Python code uses types correctly (for example, that you're not passing a number where text is expected) and caches results in /tmp/mypy for speed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:15.815Z",
+    "hash": "4d3237b55730aab2dc7a123de2d4f2f9c651d28a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "23": {
+        "verdict": "wrong",
+        "reason": "The text claims _CYAN is used by the help command, but _CYAN is never referenced anywhere in the file; the help target hardcodes its own \\033[36m escape codes."
+      }
+    }
   }
 }

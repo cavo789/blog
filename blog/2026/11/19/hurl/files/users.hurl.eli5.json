@@ -16,5 +16,15 @@
     "14": "Same idea but for email — the test ensures no user record is incomplete by lacking an email.",
     "15": "The 'matches' operator checks that the email matches the regex pattern, ensuring emails follow the expected format like 'name@x.dummyjson.com'.",
     "16": "This confirms the entire request and response cycle completed in under 5000 milliseconds, checking that performance is acceptable."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:12.354Z",
+    "hash": "46f5e8a660a6e643ee54973527d6de041c1379c8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

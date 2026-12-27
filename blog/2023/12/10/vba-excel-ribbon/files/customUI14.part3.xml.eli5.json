@@ -10,5 +10,15 @@
     "1": "This declares the XML file is using the Microsoft Office 2009 custom UI schema, which defines the rules for building ribbon customizations.",
     "7": "This creates a new tab in the ribbon with the id 'customTab'. The insertAfterMso attribute tells Office to place this tab right after the standard 'TabView' tab in the interface.",
     "9": "This creates a group (a logical container) within your custom tab where related buttons or controls can be organized together."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:08.069Z",
+    "hash": "0567b7ac4073b6d43d35a6a096b442cab7471f08",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -29,5 +29,20 @@
     "254": "We create a temporary object URL pointing to the ZIP blob so the browser can download it.",
     "259": "Firefox requires the link to actually be in the DOM before clicking it, even though we remove it right after.",
     "367": "If the file came from an original Snippet component, we clone it and pass the resolved content and expandAll state to it, preserving any custom rendering logic."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:53.496Z",
+    "hash": "dbb1bfbd2bec816f3e15da7ea96586deb244410f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "367": {
+        "verdict": "wrong",
+        "reason": "The clone passes the raw `content` from `fileList`, not resolved content; the displayed Snippet resolves its own variables itself."
+      }
+    }
   }
 }

@@ -11,5 +11,15 @@
     "5": "cy.contains('a', 'Tags') finds a link element (the 'a' tag) that has the text 'Tags' in it, and .click() simulates a user clicking on it.",
     "7": "cy.url() gets the current page's address, and .should('include', '/tags') asserts that the address must contain '/tags' to prove we navigated to the right place.",
     "9": "cy.get('h1') finds the main heading on the page, and .should('contain', 'Tags') verifies that heading text includes the word 'Tags'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:26.998Z",
+    "hash": "4dd6541b187acac0efd981c0571f4287aa77c1a4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

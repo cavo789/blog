@@ -23,5 +23,15 @@
     "32": "COPY --from=builder copies only the installed packages from the builder stage, leaving behind all the build tools and bloat.",
     "36": "USER switches to running as the unprivileged developer user instead of root, preventing containers from having full system access.",
     "39": "ENTRYPOINT sets the default command, so running the container automatically executes the markitdown CLI tool."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:31.367Z",
+    "hash": "2fc8fd96f43a079a7ad4595533bf8148bf82e0a2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

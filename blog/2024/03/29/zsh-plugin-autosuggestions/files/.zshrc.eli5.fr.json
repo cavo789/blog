@@ -10,5 +10,15 @@
   "explanations": {
     "1": "plugins=( crée un tableau zsh (délimité par des parenthèses) nommé plugins qui va contenir une liste de noms de plugins.",
     "4": "zsh-autosuggestions est le nom du plugin à ajouter au tableau — ce plugin offre des suggestions automatiques pendant la saisie dans le shell."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:26.515Z",
+    "hash": "99690d25f9fc7cf45f5b6f039387e98d1b93fbca",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

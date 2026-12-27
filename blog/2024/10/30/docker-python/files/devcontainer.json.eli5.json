@@ -28,5 +28,15 @@
     "146": "This configures the import sorting tool (isort) to use 'black' style, ensuring imports match your code formatter's expectations.",
     "159": "This defines available terminal shells and their paths inside the Linux container.",
     "172": "This disables the editor preview feature, so clicking files in the explorer opens them in a permanent tab rather than a preview."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:07.828Z",
+    "hash": "ea10b2e6dbebe5fb5aa1fc47cfedf680745fb8db",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

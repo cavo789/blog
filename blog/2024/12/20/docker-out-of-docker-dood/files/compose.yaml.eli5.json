@@ -11,5 +11,15 @@
     "5": "The 'build: .' instruction tells Docker Compose to build the image using the Dockerfile in the current directory rather than pulling a pre-built image.",
     "6": "Setting 'tty: true' allocates a pseudo-terminal for the container, making it behave like an interactive shell session.",
     "10": "By mounting the Docker socket (/var/run/docker.sock) from the host into the container, the container can send commands to the host's Docker daemon, effectively letting it run Docker commands from inside itself."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:36.028Z",
+    "hash": "7e9286f6fa4bf945c1747aa24caa953e91646f62",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

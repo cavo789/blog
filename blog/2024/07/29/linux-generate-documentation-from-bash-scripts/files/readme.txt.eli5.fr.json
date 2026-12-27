@@ -11,5 +11,16 @@
     "2": "Ce commentaire indique que le contenu du fichier a été créé automatiquement par un processus de génération plutôt qu'écrit manuellement.",
     "3": "Le script generate_doc.sh est l'outil qui crée ou met à jour ce fichier de documentation — tu dois l'exécuter si tu modifies les helpers sous-jacents.",
     "5": "Cette ligne était destinée à afficher la date de la dernière génération du document, mais elle n'a pas encore été remplie avec une date réelle (xxx est un placeholder)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:57.909Z",
+    "hash": "c69d0abca07111de377d46d463642d0a368c698e",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file is a Markdown/plaintext readme.txt, not an HTML document; only the header comment uses HTML comment syntax."
+    },
+    "explanations": {}
   }
 }

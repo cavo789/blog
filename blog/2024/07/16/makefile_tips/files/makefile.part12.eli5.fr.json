@@ -10,5 +10,15 @@
   "explanations": {
     "1": "ifneq est une directive conditionnelle du Makefile qui signifie « si pas égal ». Elle teste si DB_TYPE contient quelque chose (n'est pas égal à une chaîne vide).",
     "5": "ifeq est l'opposé : elle teste si DB_TYPE est égal à une chaîne vide, c'est-à-dire si la variable ne contient rien."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:27.196Z",
+    "hash": "25a88731970bc9e464f739d762a709ed8aeda522",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

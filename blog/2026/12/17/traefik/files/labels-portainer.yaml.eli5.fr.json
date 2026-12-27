@@ -15,5 +15,15 @@
     "15": "On configure le schéma HTTPS pour que Traefik communique avec Portainer en utilisant HTTPS plutôt que HTTP.",
     "16": "On désigne le transport serverstransport nommé portainer-insecure, défini ailleurs, pour gérer les certificats SSL/TLS lors de la communication avec Portainer.",
     "20": "On marque le réseau proxy comme externe, ce qui signifie qu'il est créé en dehors de ce fichier de composition et ne doit pas être créé automatiquement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:01.053Z",
+    "hash": "978fd3ec8250d37056d17e78ea4e442bb451bead",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

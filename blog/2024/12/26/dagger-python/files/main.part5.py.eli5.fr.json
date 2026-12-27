@@ -16,5 +16,15 @@
     "15": ".from_(\"python:3.13-slim\") définit l'image Docker de base à utiliser pour ce conteneur.",
     "17": ".with_mounted_directory(\"/app/src\", source) attache le répertoire source fourni en paramètre au chemin /app/src à l'intérieur du conteneur, rendant les fichiers accessibles pour les opérations suivantes.",
     "20": ".stdout() extrait et retourne la sortie texte standard du dernier with_exec() exécuté."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:28.845Z",
+    "hash": "4765cf63b8fb961cf80a3600cf0091885d031d3f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The '# highlight-next-line' comment is a special directive that tells documentation tools or editors to visually emphasize or mark the next line as important.",
     "2": "In a Makefile, 'help:' defines a target (a command you can run), and '##' followed by text is a convention where the comment becomes the help text displayed when listing available commands."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:22.964Z",
+    "hash": "d7be044010e153dd98bc3b1a8bb861ad07df5ce5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

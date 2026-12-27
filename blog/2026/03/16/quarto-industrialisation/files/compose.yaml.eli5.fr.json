@@ -13,5 +13,16 @@
     "7": "Relie le port 4242 de votre machine au port 4242 du conteneur : l'application s'ouvre sur http://localhost:4242.",
     "9": "PYTHONPATH=/workspace/scripts dit à Python où chercher les modules à importer, dans ce cas le dossier scripts du workspace.",
     "11": "chmod +x rend le fichier preview.sh exécutable, puis sleep infinity garde le conteneur actif indéfiniment plutôt que de le fermer après exécution."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:41.475Z",
+    "hash": "a57ec15da096fc6400f3abd91ff82d1e3e3ddf6a",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The command does not launch preview.sh; it only makes it executable with chmod +x and then runs sleep infinity."
+    },
+    "explanations": {}
   }
 }

@@ -22,5 +22,20 @@
     "159": "This regex looks for the pattern \"Progress=\" followed by one or more digits, capturing just the digits in a special variable called `BASH_REMATCH[1]`.",
     "167": "This tries to return from the script (which works when sourced) and uses the exit code to detect whether we're being sourced (return succeeds) or run directly (return fails).",
     "169": "This prints an error message in bold red to stderr, telling the user they must use `source` instead of running the script directly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:33.595Z",
+    "hash": "85f5e55f28824fbf35d6c050f50291bec3508361",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "49": {
+        "verdict": "wrong",
+        "reason": "The code exits on failure, so the claim that the script keeps running is false."
+      }
+    }
   }
 }

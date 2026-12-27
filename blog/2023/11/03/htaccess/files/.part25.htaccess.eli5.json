@@ -8,5 +8,15 @@
   "summary": "This rule tells the web server to permanently redirect any request starting with '/fruit/' to '/fruits/' instead, keeping whatever comes after 'fruit/' in the URL. It's useful when you've renamed a folder or want to send traffic from an old URL path to a new one.",
   "explanations": {
     "1": "RedirectMatch 301 means 'send a permanent redirect response (301 is the HTTP code for permanent)'. The ^/fruit/(.*)$ is a pattern that matches URLs starting with '/fruit/' and captures everything after it in parentheses. The /fruits/$1 is where to send them, with $1 being replaced by whatever was captured."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:30.263Z",
+    "hash": "976fe2e0ceeca9d07c24caa2e07e42a1e87ed7ec",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce guide présente Ollama, un outil permettant d'exécuter des modèles de langage volumineux localement sur ta machine. Il couvre l'installation, le téléchargement d'un premier modèle et l'interaction via la ligne de commande et une API REST, offrant ainsi confidentialité et économies.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:58.033Z",
+    "hash": "47cb9d061f21b5c13ea738ffb152a4e92eecc465",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

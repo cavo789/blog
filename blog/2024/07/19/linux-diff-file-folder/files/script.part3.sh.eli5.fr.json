@@ -12,5 +12,15 @@
     "7": "Même vérification pour le deuxième dossier — on s'assure que les deux chemins sont valides avant de continuer.",
     "9": "printf affiche le message de comparaison en bleu clair (code \\033[1;34m) pour que l'utilisateur voit ce qui va se passer.",
     "11": "pushd change temporairement le répertoire courant, LC_ALL=C force l'ordre de tri standard pour diff, l'option --brief affiche juste les fichiers différents, grep -v filtre les lignes commençant par 'Only in .' pour masquer les fichiers uniques au dossier source, et popd revient au répertoire initial."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:16.878Z",
+    "hash": "69379f3a01bc583a4e886ef178b4e3ab514ca37a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

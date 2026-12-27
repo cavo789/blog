@@ -14,5 +14,15 @@
     "10": "cScaleLabel0 et cScaleLabel1 à cScaleLabel4 définissent les couleurs du texte affichées sur les zones coloriées correspondantes — ici toujours blanc pour assurer la lisibilité.",
     "24": "nodeBorder spécifie la couleur du contour des nœuds ou des boîtes dans le diagramme.",
     "25": "clusterBkg définit la couleur de fond des groupes ou des clusters qui regroupent plusieurs éléments."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:53.732Z",
+    "hash": "398d41d945d8318d352bb6ae4459fb7d6a7a837a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

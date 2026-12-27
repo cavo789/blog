@@ -13,5 +13,15 @@
     "9": "[].forEach.call() est une astuce pour utiliser forEach sur la liste retournée par querySelectorAll (qui n'est pas un vrai tableau) — on utilise la méthode forEach d'un tableau vide pour itérer sur nos éléments.",
     "22": "addEventListener('load', ...) exécute la fonction callback une fois que la page et ses ressources sont entièrement chargées.",
     "31": "Reveal.on('slidechanged', ...) enregistre un écouteur qui se déclenche chaque fois que l'utilisateur change de diapositive dans la présentation Reveal.js."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:11.098Z",
+    "hash": "426a8eac1a409b41e8490f17b78f6cf600f0edfe",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "5": "last-modified indique que la date affichée sera automatiquement celle de la dernière modification du fichier.",
     "12": "resources: images spécifie le répertoire où chercher les ressources (images) référencées dans la présentation.",
     "13": "header-includes permet d'injecter du HTML brut dans l'en-tête du document généré, ici pour charger un script JavaScript personnalisé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:06.691Z",
+    "hash": "177a893ba41e8bfde62c7879075f274479357d1e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

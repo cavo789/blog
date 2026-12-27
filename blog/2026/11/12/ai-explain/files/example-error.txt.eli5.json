@@ -11,5 +11,15 @@
     "1": "The code tried to use .map() on a variable that is undefined — like trying to iterate over something that was never set up or didn't load properly.",
     "2": "This tells you exactly where the problem happened: in the ProductList component at line 42, column 32 of the source file.",
     "9": "React is recommending you wrap components in an Error Boundary, which is a special React component that catches errors in child components and shows a fallback UI instead of crashing everything."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:26.632Z",
+    "hash": "99696610b6c7e2cd57ccb6a23ddfbba6c8ccf1e3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

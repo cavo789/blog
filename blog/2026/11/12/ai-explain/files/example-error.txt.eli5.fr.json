@@ -12,5 +12,15 @@
     "2": "Le fichier ProductList.jsx à la ligne 42 est le lieu exact où l'erreur se manifeste, c'est là qu'il faut chercher le problème.",
     "8": "React te signale que l'erreur vient du composant ProductList, pour t'aider à identifier où ça casse.",
     "9": "Un error boundary est un mécanisme React qui permet de rattraper les erreurs et d'afficher un message personnalisé à la place du crash blanc."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:24.610Z",
+    "hash": "0a0f86f4f5c68dcfcfff479ab58ce8079f4542b0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

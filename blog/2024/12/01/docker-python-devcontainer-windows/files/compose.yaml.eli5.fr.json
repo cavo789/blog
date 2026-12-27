@@ -15,5 +15,15 @@
     "27": "Le point . représente le répertoire courant de votre machine locale, qui est monté à ${DOCKER_APP_HOME} dans le conteneur, permettant à Docker d'accéder et modifier votre code en direct.",
     "29": "Ce volume nommé vscode-extensions persiste les extensions VSCode installées dans le conteneur, évitant de devoir les réinstaller à chaque redémarrage.",
     "31": "Ce volume nommé bashhistory préserve l'historique des commandes bash tapées dans le conteneur entre les sessions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:30.839Z",
+    "hash": "8caeb8ef4690df9065cd1518aa23a0114c0b0c74",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "3": "La syntaxe ::: avec l'attribut style applique du CSS directement — ici on augmente la taille du texte à 2em et on le colore en bleu (#75AADB).",
     "7": "La classe .fragment .fade-up indique à reveal.js que l'image doit s'animer en apparaissant progressivement vers le haut lorsque l'utilisateur avance dans la présentation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:52.113Z",
+    "hash": "f528a24ca62fe25d66c57dab719b6c68ddf853e5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

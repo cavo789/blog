@@ -17,5 +17,15 @@
     "37": "Les parenthèses créent un sous-shell pour isoler les variables locales FILE1 et FILE2.",
     "42": "<(grep -P ...) utilise la substitution de processus pour transformer la sortie de grep en un flux que diff peut lire; grep -P utilise les expressions régulières Perl pour extraire les lignes commençant par \"function\".",
     "43": "Le &&  après le diff signifie que le printf suivant ne s'exécute que si diff ne trouve aucune différence (exit code 0)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:51.843Z",
+    "hash": "0f8c2fa920fc300845831a6c08ae29dbec68aedc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

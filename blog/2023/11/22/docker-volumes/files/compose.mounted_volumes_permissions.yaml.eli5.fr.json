@@ -11,5 +11,15 @@
     "5": "Nom du service. Les autres commandes Docker Compose s'en servent pour le désigner, comme docker compose logs counter.",
     "10": "user: 1000:1000 indique que le conteneur s'exécutera en tant qu'utilisateur avec l'UID 1000 et GID 1000 au lieu de root, ce qui améliore la sécurité.",
     "12": "volumes crée un montage entre le répertoire ./data de la machine hôte et /data à l'intérieur du conteneur pour que les données persistent après l'arrêt du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:34.322Z",
+    "hash": "ad817aa86cd7ebbc8772755c488e5248e13414b0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

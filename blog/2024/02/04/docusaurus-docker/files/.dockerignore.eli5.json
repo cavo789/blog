@@ -11,5 +11,15 @@
     "2": "The `node_modules/` directory is excluded because it's typically very large and should be regenerated fresh inside the container rather than copied from your local machine.",
     "8": "Log files matching `*.log` are excluded to keep the image clean and prevent stale logs from previous builds from being included.",
     "15": "The `blog/`, `pages/`, and `static/` directories are excluded, likely because they're source files or content that don't need to be in the runtime image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:38.291Z",
+    "hash": "e3cc0e4183e5b338168060f508042f4f693389de",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "3": "This sets a local variable 'dir' to either the first argument passed to the function, or the current directory (.) if no argument was provided.",
     "9": "This is a regular expression that matches any of the four keywords (TODO, FIXME, HACK, NOTE) followed by an optional colon and at least one space, so it finds comments like 'TODO fix this' or 'FIXME: update the logic'.",
     "11": "The pipe sends all the search results to 'sort', which arranges them in alphabetical order by filename and line number, making the output easier to scan through."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:10.671Z",
+    "hash": "5aa193498dea6a14b76c00e86da2bba6a6472dad",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

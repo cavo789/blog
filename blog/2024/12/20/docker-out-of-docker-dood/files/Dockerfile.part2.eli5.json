@@ -14,5 +14,15 @@
     "21": "addgroup creates a Linux group (like a team) with a specific numeric ID that users can belong to; this one is for our application user.",
     "23": "adduser creates the actual user account; the flags mean: -S (system user), -D (no password), -u (user ID), -G (primary group), -h (home directory path), and the last argument is the username.",
     "27": "USER switches the container to run as this non-root user instead of root, which is a security best practice—containers run as this account by default now."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:16.524Z",
+    "hash": "ac52ac8dea63a911cfe2ad2594dfcf582b380cdb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

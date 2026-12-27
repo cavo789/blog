@@ -9,5 +9,15 @@
   "summary": "Ce fichier de configuration définit un paramètre VS Code pour enregistrer automatiquement les fichiers quand l'éditeur perd le focus. C'est une façon pratique de s'assurer que les modifications ne sont pas oubliées sans avoir à sauvegarder manuellement.",
   "explanations": {
     "2": "La valeur \"onFocusChange\" signifie que VS Code sauvegarde le fichier actif dès que tu cliques ailleurs ou que tu quittes l'éditeur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:42.111Z",
+    "hash": "e6888a198e77a7f6e23a8159c02ed6d12b825a80",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

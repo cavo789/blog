@@ -13,5 +13,15 @@
     "7": "After Docusaurus is installed, we change ownership of the files from root (the default) to the 'node' user so the node user can work with them safely.",
     "13": "We copy just the package.json and yarn.lock files first (before copying all source code) because Docker caches layers—if source code hasn't changed, we can skip reinstalling dependencies.",
     "16": "The '--immutable' flag tells yarn to use exact versions from yarn.lock, preventing different versions from being installed on different builds."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:50.690Z",
+    "hash": "cde49985eea0d4b08d38b5e8a31aa921e6a7e5f5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

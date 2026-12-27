@@ -20,5 +20,15 @@
     "26": "WORKDIR défini /workspace comme répertoire courant par défaut quand le conteneur démarre.",
     "28": "USER developer bascule vers l'utilisateur developer pour toutes les commandes suivantes, améliorant la sécurité en évitant d'exécuter duckdb en tant que root.",
     "30": "ENTRYPOINT configure le conteneur pour exécuter duckdb comme commande principale ; toute agrument passé au docker run sera transmis à duckdb."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:19.572Z",
+    "hash": "65e134bb2ea18f190a2a029754b8728de50535f0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

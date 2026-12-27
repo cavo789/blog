@@ -11,5 +11,15 @@
     "5": "Disables use of /dev/shm (shared memory), forcing the browser to use disk instead; prevents 'out of memory' errors in restricted container environments.",
     "6": "Disables GPU-accelerated 2D canvas rendering, falling back to software rendering; prevents graphics driver issues in headless or containerized setups.",
     "8": "Disables the zygote process, which is Chrome's fork server; helps avoid forking issues in restricted environments."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:59.944Z",
+    "hash": "a6274101777a85e15d44ae19454d68559a7c56d5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

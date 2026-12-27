@@ -8,5 +8,15 @@
   "summary": "This YAML snippet defines a volumes section that mounts a directory from the host machine into a container. Specifically, it maps the './config' folder on the host to '/config' inside the container, allowing the container to read and write configuration files from your local machine.",
   "explanations": {
     "2": "The dot-slash notation './config' means the config folder in the current directory on your computer, and the colon separates it from '/config', which is the path inside the container where that folder will appear."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:15.752Z",
+    "hash": "2dd540878f9f08ec8d596b9e47a015fd7fb0ad19",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -7,5 +7,15 @@
   "lang": "json",
   "textLang": "en",
   "summary": "This is a JSON array containing three person records, each with a name, birth date, and active status flag. It's a simple data structure you might use to store user information in a database or configuration file.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:46.733Z",
+    "hash": "b2526afcf35c69ffd43a1857558551d99626b29a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

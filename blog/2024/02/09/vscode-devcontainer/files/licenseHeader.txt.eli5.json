@@ -6,5 +6,15 @@
   "sourceHash": "ce6ff9440f834d8c7aec140e37d21b36c61760e8",
   "lang": "plaintext",
   "summary": "This is a standard GPL (GNU General Public License) header that appears at the top of open-source software files. It explains that the code is free to use, modify, and redistribute under specific legal terms, but comes with no warranties or guarantees.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:17.213Z",
+    "hash": "96f304893304e4c116f2c679beb6b656121b990f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

@@ -14,5 +14,15 @@
     "42": "The `getPathsToWatch` method tells Docusaurus to monitor all blog article files, so when you add a new series to an article's front matter, the dev server automatically picks it up without restarting.",
     "46": "This loop runs once at build time, creating one route for each series that exists in your blog articles.",
     "50": "`normalizeUrl` combines the base URL, the literal string \"series\", and the series slug into a properly formatted route path, accounting for your site's locale and base configuration."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:56:17.458Z",
+    "hash": "bae5f1d28128f08e1d1f46f1753f84a1dde7a998",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -16,5 +16,15 @@
     "21": "addgroup crée un groupe système avec l'ID spécifié ; -g fixe l'ID numérique.",
     "23": "adduser crée l'utilisateur applicatif avec -S (système), -D (pas de mot de passe), -u pour l'UID, -G pour le groupe principal, et -h pour le répertoire home.",
     "27": "USER change l'utilisateur par défaut du conteneur : toutes les commandes suivantes (et celles lancées avec docker run) s'exécuteront sous johndoe au lieu de root."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:14.276Z",
+    "hash": "c4b93175edbc5954503e685d0777463d062271b2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

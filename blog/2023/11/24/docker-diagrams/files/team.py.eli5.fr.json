@@ -12,5 +12,15 @@
     "8": "ELB() représente un Elastic Load Balancer (répartiteur de charge) nommé Olivier qui reçoit les requêtes.",
     "9": "L'opérateur >> indique le flux de connexion entre les composants; les crochets [] regroupent les cinq instances EC2 pour montrer qu'elles reçoivent toutes le trafic du load balancer.",
     "10": "Après le traitement par les instances EC2, le flux se connecte à RDS (la base de données), aussi nommée Work together."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:24.173Z",
+    "hash": "7fabb4e2f26065f24b5c95e57ed810551ebfb733",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

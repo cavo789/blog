@@ -10,5 +10,15 @@
     "1": "This is a special comment that tells documentation generators or code highlighters to emphasize the very next line of code.",
     "4": "The 'category' is an attribute of the book element that describes what type of book it is; in this case, it's a cooking book.",
     "6": "The 'lang' attribute on the title element specifies that the title text is in English; attributes provide extra information about an element."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:07.946Z",
+    "hash": "0df04f6cf2827e296ac96f43dcee12db099d2dcc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "11": "pydot.Edge creates a connection line between two nodes; here it's connecting the start node to process 1, showing the flow direction.",
     "13": "The 'label' parameter adds text to the edge line itself, so 'Yes' appears on the arrow going from Decision to Process 2.",
     "18": "write_png() renders the graph using Graphviz and saves it as a PNG image file that you can view or embed in documents."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:55.505Z",
+    "hash": "c61415a3fe510e94467adca5c7f8c0de02595e95",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

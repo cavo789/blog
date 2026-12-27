@@ -28,5 +28,20 @@
     "336": "unknownComponents is a list of custom React components the MDX-to-Markdown converter couldn't fully convert; we collect all of them to warn the developer later.",
     "348": "We construct the output file path by taking the post's permalink (like '/blog/my-post') and appending '.md', then converting it to a real file system path under outDir.",
     "352": "Only posts that are not marked draft and not marked unlisted get added to the searchable index—everything else gets mirrored but hidden from the llms.txt catalog."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:56:52.270Z",
+    "hash": "10d3d71edde30c1475e06a826e81b7ce8f61bb4e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "215": {
+        "verdict": "wrong",
+        "reason": "byTag.get(tag) returns an array, not a Map values iterator; the spread copies that array."
+      }
+    }
   }
 }

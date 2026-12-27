@@ -11,5 +11,15 @@
     "5": "Nom du service. Les autres commandes Docker Compose s'en servent pour le désigner, comme docker compose logs counter.",
     "12": "counter_data:/data monte le volume Docker nommé counter_data dans le conteneur au chemin /data, de sorte que les données écrites à cet emplacement persistent même après l'arrêt du conteneur.",
     "17": "counter_data: déclare un volume Docker nommé qui sera créé et géré par Docker, prêt à être utilisé par les services qui le référencent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:38.463Z",
+    "hash": "1da3e652bb7266678b933a55600decf90387e8a6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

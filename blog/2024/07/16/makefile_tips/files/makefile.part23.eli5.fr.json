@@ -11,5 +11,15 @@
     "1": "La commande shell docker ps -a -q -f name=sonarqube liste les identifiants des conteneurs (l'option -q signifie quiet, juste les IDs) qui correspondent au nom sonarqube. Si aucun conteneur ne correspond, la condition est vraie.",
     "3": "L'option -d lance le conteneur en arrière-plan (detached mode), et --name sonarqube lui donne un nom pour pouvoir le référencer facilement plus tard.",
     "6": "Le tiret initial - supprime les erreurs de commande (au cas où le conteneur serait déjà en cours d'exécution), et @ empêche Make d'afficher la commande avant de l'exécuter. Le redirection > /dev/null 2>&1 cache la sortie standard et les erreurs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:25.675Z",
+    "hash": "f346753447a8fd468c03c67e726f353171feacca",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

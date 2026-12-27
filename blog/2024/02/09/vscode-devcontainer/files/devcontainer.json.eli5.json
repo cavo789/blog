@@ -16,5 +16,15 @@
     "35": "This points to your PHP-CS-Fixer configuration file inside the container so the tool knows your project's formatting rules.",
     "38": "PSR12 is a widely-adopted PHP coding standard — this tells the fixer to follow those conventions.",
     "63": "After the container finishes setting up, this command runs Composer to download and install Rector, a PHP code modernization tool."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:20.709Z",
+    "hash": "80bd4be377fac543d03d9a6459e90fc98da148ff",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

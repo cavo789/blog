@@ -15,5 +15,15 @@
     "32": "Quand l'id atteint la valeur max (10), on entre dans ce cas spécial pour ajouter l'employé extra associé à l'année en cours.",
     "33": "La variable id est réassignée à year pour utiliser year comme clé pour chercher dans extra_employees.",
     "43": "int() convertit le résultat de randint() en entier — randint() retourne déjà un entier, donc cette conversion est redondante."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:05.049Z",
+    "hash": "776ea56cc1dc6dd2688524bf2ab5fe1960fd7b55",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -17,5 +17,15 @@
     "58": "This determines whether to overwrite existing files, checking the command-line flag first, then falling back to the config file setting.",
     "61": "If we're processing a single file, show just the filename; if it's a directory, show the relative path so users can see where nested files are located.",
     "81": "This converts the elapsed time in seconds into minutes and seconds, so 125 seconds becomes '2m 5.00s' instead of staying as a large decimal number."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:31.384Z",
+    "hash": "3d8ac56a13fbb8b6b2e60e338fc5da3bb24d437f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

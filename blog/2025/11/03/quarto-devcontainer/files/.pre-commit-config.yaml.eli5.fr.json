@@ -16,5 +16,15 @@
     "48": "args: [\"{}\" ] passe le nom du fichier en cours de traitement à la commande — {} est un placeholder que pre-commit remplace par chaque nom de fichier correspondant.",
     "49": "files: \\.qmd$ limite ce hook aux fichiers dont l'extension est .qmd (fichiers Quarto).",
     "64": "exclude exclut le dossier _extensions de la vérification orthographique, probablement parce qu'il contient du code généré ou des dépendances externes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:04.389Z",
+    "hash": "d5f6039d20bed9297d3cc889368555dd40cde798",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

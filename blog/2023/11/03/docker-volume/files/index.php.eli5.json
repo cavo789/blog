@@ -6,5 +6,15 @@
   "sourceHash": "b3187814bbb79b5cbdfd206dd93943752bf21085",
   "lang": "php",
   "summary": "This is a simple PHP script that outputs an HTML heading displaying 'Hello world! I'm a shared script'. It's a basic example showing how PHP can generate HTML content to send to a web browser.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:03.431Z",
+    "hash": "ffc0310d56273e61921710c73f8307ab2758d0df",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "2": "These flags make the script exit immediately if any command fails, treat undefined variables as errors, and stop if any command in a pipe fails—this prevents silent failures.",
     "5": "dirname \"$0\" gets the directory where this script itself is located, so Docker Compose can find the compose.yaml file even if you run the script from a different folder."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:35.211Z",
+    "hash": "87956ef2101cd0bdbd5625ad55513376d11bdb77",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

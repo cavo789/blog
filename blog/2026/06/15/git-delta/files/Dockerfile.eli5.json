@@ -18,5 +18,15 @@
     "34": "This modifies the file we just committed, so now git diff will show a real change — the file has been edited but not yet staged or committed.",
     "39": "This appends a custom shell prompt to the bashrc file; the \\e codes are terminal color escape sequences, and \\$(whoami) will expand to show the current user.",
     "41": "CMD tells Docker what to run by default when the container starts — in this case, an interactive bash shell."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:16.544Z",
+    "hash": "6fa806803c5d84c035d68dd18be8c2215204fb16",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

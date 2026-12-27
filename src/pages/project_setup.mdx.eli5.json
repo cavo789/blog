@@ -12,5 +12,15 @@
     "12": "This imports CSS styles specifically for this page, which are referenced later (like the headingIcon class used in the section headers).",
     "20": "The ProjectSetup component is being used here with a folderName prop that sets what the project directory will be called; this is a practical example showing how the component works.",
     "42": "Guideline is a special component that displays instructional text to users after they've set up their files—in this case, telling them how to start the Docker containers."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:21.732Z",
+    "hash": "c34a5ab9be537818140fa52557559dc06ee85da1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

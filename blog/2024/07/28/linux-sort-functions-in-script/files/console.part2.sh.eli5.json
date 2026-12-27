@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This shebang line tells the system to execute this script using bash, found wherever it's installed on the system (via the env command), rather than assuming it's in a specific location.",
     "3": "The function keyword creates a reusable block of code named console::askYesNo (the double colon is just part of the function name, acting as a namespace separator for organization)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:17.044Z",
+    "hash": "5eb121b9782a1001ed7da5b253b09881dd5c7dd6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

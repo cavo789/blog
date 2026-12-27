@@ -17,5 +17,15 @@
     "30": "printf with %s prints each line followed by a newline, building a fake command history that looks like real commands a user typed.",
     "41": "This adds a custom shell prompt that shows a whale emoji and username in yellow/cyan colors, making it visually obvious you're inside a container.",
     "43": "The -i flag runs bash in interactive mode even though there's no terminal attached, so you get a working shell prompt when you run the container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:54.264Z",
+    "hash": "1c3f5251331fe5612f9b4e9d462c17a182418d93",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

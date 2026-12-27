@@ -11,5 +11,15 @@
     "1": "RIPGREP_CONFIG_PATH tells the ripgrep search tool where to find its configuration file, similar to how other tools look for .gitignore or .editorconfig.",
     "5": "This loop runs through every .sh file in the ~/.bash/fns/ directory, preparing to load them as custom functions.",
     "6": "[[ -r \"${fn_file}\" ]] checks if the file exists and is readable, then source loads it into the current shell so its functions become available. The && means 'only run source if the test succeeds'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:01.505Z",
+    "hash": "5d6a47fdb8a16bb9a95bee6dbae8c18c8a32721c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

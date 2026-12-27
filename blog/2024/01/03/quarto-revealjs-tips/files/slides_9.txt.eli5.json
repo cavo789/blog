@@ -9,5 +9,15 @@
   "explanations": {
     "3": "This creates a styled text block using Reveal.js syntax; the style attribute sets the font size to 2em (twice the normal size) and the text color to a light blue (#75AADB).",
     "7": "This wraps the image in a Reveal.js fragment with two effects: 'fragment' means it won't appear until you advance, and 'fade-up' makes it smoothly fade in while sliding upward."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:54.128Z",
+    "hash": "6904218f5f44b49dd7e54300f87e78c41da15126",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

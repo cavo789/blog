@@ -12,5 +12,15 @@
     "7": "The -it flags mean 'interactive terminal' so you can type commands, -u root runs the command as the root user instead of the default, and bash starts a shell inside the container.",
     "10": "The format string extracts the size and name of each image, then pipe (|) sends that output to sort -rh which sorts by size in reverse order (largest first) with human-readable numbers like '500MB'.",
     "12": "The $ and container: syntax defines a variable named 'container' that you can reuse in other commands; running 'docker ps --format {{.Names}}' fills it with a list of all running container names."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:37.141Z",
+    "hash": "dd001a6aad034102aebae6137d48fe5e6c1bdc96",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

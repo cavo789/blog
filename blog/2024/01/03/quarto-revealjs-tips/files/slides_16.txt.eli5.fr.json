@@ -11,5 +11,15 @@
     "3": "La clé format indique à Quarto quel type de sortie générer ; ici on utilise revealjs qui est une bibliothèque JavaScript pour créer des présentations interactives.",
     "4": "revealjs est le moteur de présentation spécifique qu'on configure avec les options imbriquées ci-dessous.",
     "5": "navigation-mode: vertical configure la présentation pour que les diapositives de niveau 2 (avec ##) s'affichent verticalement quand on descend dans les sous-sections, plutôt que horizontalement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:49.374Z",
+    "hash": "283584fa3ea83ff2ad07aeb66b0a8acaf6692736",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

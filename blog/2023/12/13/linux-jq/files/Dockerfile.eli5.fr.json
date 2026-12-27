@@ -14,5 +14,20 @@
     "16": "printf '%s' suivi d'un redirection > crée le fichier sample.json avec les données JSON exactes à l'intérieur du conteneur, fournissant des données de test sans dépendre d'une connexion réseau.",
     "22": "Cette commande modifie le fichier .bashrc pour ajouter une invite shell personnalisée (PS1) qui affiche une ancre emoji et le nom d'utilisateur, utile pour rappeler visuellement qu'on est dans un conteneur.",
     "24": "CMD avec -i lance bash en mode interactif, permettant à l'utilisateur d'entrer des commandes directement au démarrage du conteneur au lieu de terminer simplement l'exécution."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:48.787Z",
+    "hash": "8f129778d93cd3c24ca265a411f47004b6cdf63c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "22": {
+        "verdict": "wrong",
+        "reason": "The prompt uses a whale emoji (🐳), not an anchor emoji."
+      }
+    }
   }
 }

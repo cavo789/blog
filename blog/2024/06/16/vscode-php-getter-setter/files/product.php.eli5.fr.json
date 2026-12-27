@@ -11,5 +11,15 @@
     "3": "namespace Cavo; place cette classe dans l'espace de noms Cavo, ce qui permet d'organiser le code et d'éviter les conflits de noms si d'autres classes portent le même nom.",
     "7": "public string $name = ''; déclare une propriété de type string (texte) avec une valeur par défaut vide, accessible de l'extérieur de la classe.",
     "8": "public float $price = 0; déclare une propriété de type float (nombre décimal) avec une valeur par défaut zéro, accessible de l'extérieur de la classe."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:07.526Z",
+    "hash": "e81566e8f8f9edf885f160782a04f3d1d0cb69a5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

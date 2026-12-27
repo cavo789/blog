@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The [credential] section header tells Git that the settings that follow apply to how it manages usernames and passwords.",
     "2": "The 'helper' setting points Git to an external program that will handle credential storage and retrieval; the double backslashes are escape characters needed because backslashes are special in configuration files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:13.725Z",
+    "hash": "2212b8e3a990f018f2ffe988c0b88504f164a522",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

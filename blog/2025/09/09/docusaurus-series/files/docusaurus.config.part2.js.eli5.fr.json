@@ -11,5 +11,15 @@
     "2": "pluginSeriesRoute importe un fichier .cjs (CommonJS) depuis le dossier plugins, ce qui permet d'utiliser du code Node.js classique dans une configuration Docusaurus.",
     "12": "onBrokenLinks: \"ignore\" désactive la vérification des liens cassés pendant la compilation, sinon Docusaurus échouerait en détectant les routes créées dynamiquement par le plugin.",
     "16": "[pluginSeriesRoute, {}] enregistre le plugin avec une configuration vide (les options du plugin seraient passées dans l'objet vide si nécessaire)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:44.211Z",
+    "hash": "d7f769975bfbf0a8f5c624b023a0128b98c6f61d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

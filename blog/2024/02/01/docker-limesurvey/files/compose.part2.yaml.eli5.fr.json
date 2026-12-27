@@ -18,5 +18,15 @@
     "45": "test: [\"CMD\", \"mysqladmin\", \"ping\", \"-h\", \"localhost\"] vérifie que MySQL répond aux pings pour détecter si le service est réellement prêt.",
     "47": "timeout: 10s définit le délai maximal d'attente pour que la commande de vérification réponde.",
     "49": "retries: 10 signifie que Docker tentara la vérification jusqu'à 10 fois avant de déclarer la base de données comme indisponible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:12.360Z",
+    "hash": "3020ea0ff70264cf104ff1bf7e76a8ca5c028a5f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

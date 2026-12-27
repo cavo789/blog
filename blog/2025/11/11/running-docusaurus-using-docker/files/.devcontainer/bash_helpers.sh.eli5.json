@@ -12,5 +12,15 @@
     "7": "The grep command searches for the exact marker line in the bashrc file; the -q flag means 'quiet' (no output), and -xF means match the whole line exactly as literal text. The ! negates it, so this checks 'if the marker is NOT already there'.",
     "8": "The cat command with <<EOF reads all the text between this line and the closing EOF, then appends it (>>) to the bashrc file.",
     "11": "This sets a variable called BLOG_HOST_DIR in bashrc, using its current value if it exists, or an empty string if it doesn't — the curly braces let you provide a fallback default."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:10.095Z",
+    "hash": "1f29e93f8ae808104e03da14a91a5480ab8b9e4a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

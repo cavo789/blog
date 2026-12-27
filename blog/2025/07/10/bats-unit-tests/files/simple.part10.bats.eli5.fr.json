@@ -10,5 +10,15 @@
   "explanations": {
     "2": "run exécute la commande console::printRed avec le message fourni et capture sa sortie pour les assertions suivantes.",
     "3": "assert_output vérifie que la sortie correspond exactement au message entouré de codes ANSI : [1;31m active le texte rouge avec contraste fort, et [0m réinitialise les attributs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:13.121Z",
+    "hash": "5d8a44af596a53d25856c34950222f21c8012295",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

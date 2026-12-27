@@ -10,5 +10,15 @@
   "explanations": {
     "1": ".PHONY déclare que 'config' est une cible fictive — elle ne correspond pas à un fichier réel, juste à une action à exécuter.",
     "3": "COMPOSE_FILE=${DOCKER_YAML_FILES} passe la liste des fichiers YAML à docker compose via une variable d'environnement, et 'docker compose config' affiche la configuration finale après avoir fusionné tous ces fichiers."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:48.916Z",
+    "hash": "40b30459291aeae37ca95463c5a4fdda603854ee",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "8": "You should never reference, mention, or use the search index date for anything — it's guaranteed to be misleading.",
     "11": "When you write any date in your response, format it as day/month/year (for example, 25/12/2023).",
     "14": "If the search results don't contain enough information to answer the question accurately, admit that directly instead of making something up."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:09.416Z",
+    "hash": "166411a9a33112e47f458daec39b562bbfa0aa61",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -19,5 +19,15 @@
     "38": "php-cs-fixer.rules définit que le formatage doit suivre la norme PSR12.",
     "44": "phpsab.standard désigne le fichier de configuration phpcs.xml qui contient les règles de style de code pour le sniffer PHP.",
     "63": "postCreateCommand exécute automatiquement composer require pour installer Rector (un outil de refactorisation PHP) dès que le conteneur est créé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:17.666Z",
+    "hash": "d9c0280bd10966150ffe62617db6a4a3ee068ed3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

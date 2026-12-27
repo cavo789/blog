@@ -10,5 +10,15 @@
   "explanations": {
     "4": "Le commentaire <!-- highlight-next-line --> indique au système de documentation de mettre en évidence visuellement la ligne immédiatement suivante (la ligne 5) dans le rendu HTML final.",
     "5": "La propriété series relie cet article à une collection d'articles du même nom, permettant à la plateforme de les grouper ensemble et d'afficher les liens de navigation entre les parties."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:52.965Z",
+    "hash": "fef98b0522448d6c5cfcee8a372b97ada8754f92",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

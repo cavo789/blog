@@ -10,5 +10,15 @@
   "explanations": {
     "2": "Ce commentaire highlight-next-line est une directive destinée à des outils externes (comme Docusaurus) pour mettre en évidence ou faire ressortir la ligne qui suit dans la documentation ou l'affichage.",
     "3": "Cette entrée redirige le domaine mysite.local vers 127.0.0.1, permettant d'accéder à un serveur local via ce nom de domaine au lieu de l'adresse IP brute."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:07.808Z",
+    "hash": "eefab04c4dfc668087ac5e7e91a289f340a43144",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

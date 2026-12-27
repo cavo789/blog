@@ -10,5 +10,15 @@
   "explanations": {
     "1": "FROM charge l'image de base qwen2.5-coder:3b, qui est un modèle de langage spécialisé dans la génération de code.",
     "4": "PARAMETER num_ctx définit la taille maximale du contexte à 4096 tokens, ce qui limite la quantité de texte que le modèle peut traiter à la fois."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:14.464Z",
+    "hash": "43553d84050b708bd33ca3d6d9b5c45e809ef2a4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "1": "The 'services:' keyword marks the start of the section where we list all the containers this Docker Compose file will create and manage.",
     "3": "The 'build:' keyword tells Docker Compose that instead of using a pre-built image, it should build a new image by running a Dockerfile.",
     "4": "The 'context: .' tells Docker where to find the Dockerfile and any files it might need — the dot (.) means 'the current directory where this yaml file is located'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:02.165Z",
+    "hash": "c5d62cc8600151b8e6d8f87cb2664ff1d21b323c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

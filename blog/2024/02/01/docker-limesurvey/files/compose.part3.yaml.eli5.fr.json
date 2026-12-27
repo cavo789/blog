@@ -14,5 +14,15 @@
     "19": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "21": "Cette condition garantit que le service limesurvey-app n'attendra de démarrer que lorsque le service base de données rapportera qu'il est en bon état.",
     "33": "Le conteneur MySQL exécute la commande mysqladmin ping pour vérifier que le serveur de base de données répond et peut accepter les connexions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:18.630Z",
+    "hash": "5a158b73e9bfe452f4b45880b2e8960648216a5b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

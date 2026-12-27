@@ -9,5 +9,15 @@
   "explanations": {
     "3": "exclude=[] means no files or directories are being excluded from Ruff's checking — the empty brackets indicate an empty list.",
     "6": "line-length = 120 sets the maximum number of characters allowed per line to 120 before Ruff complains; this matches settings in other config files mentioned in the comment above."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:57.563Z",
+    "hash": "c798d397c68209eb63fac4e0f3e6dedd7ee446af",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

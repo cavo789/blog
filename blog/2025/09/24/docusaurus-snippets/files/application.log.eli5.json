@@ -6,5 +6,15 @@
   "sourceHash": "943cace34601f5ffe6cf353247f5865001f239f0",
   "lang": "log",
   "summary": "This is a log file showing two events from a server session: the server successfully started at 10:00 AM, followed by a connection failure error. These are typical operational log entries that track what happened and when.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:42.985Z",
+    "hash": "b8b2791ec2a4568f957ee1d22bca8d937a0d0f7b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

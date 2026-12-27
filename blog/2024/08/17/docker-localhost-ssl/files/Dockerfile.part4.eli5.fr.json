@@ -16,5 +16,15 @@
     "11": "a2enmod rewrite active le module rewrite, qui permet de réécrire les URLs (utile pour le routing, les redirections, etc.).",
     "12": "a2dissite désactive les deux configurations de site par défaut qui viendraient interférer avec notre configuration personnalisée.",
     "13": "a2ensite my-ssl active notre configuration personnalisée my-ssl.conf, la rendant opérationnelle."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:03.733Z",
+    "hash": "3bd59f19a5233f735e03ad04fb90b18d515026e7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

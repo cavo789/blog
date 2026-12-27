@@ -11,5 +11,15 @@
     "3": "schema: v1 indique la version du schéma de configuration que ce fichier respecte, permettant au système de valider et interpréter correctement la structure.",
     "8": "apiBase: http://127.0.0.1:11434 spécifie l'adresse locale et le port où Ollama écoute les requêtes — 127.0.0.1 signifie 'machine locale' et 11434 est le port standard d'Ollama.",
     "9": "roles: liste les capacités ou les cas d'usage autorisés pour ce modèle — ici le modèle peut gérer des conversations (chat) et des tâches d'édition de texte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:01.488Z",
+    "hash": "bb5afa259002452db69089df31d76afa6b25a7c8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

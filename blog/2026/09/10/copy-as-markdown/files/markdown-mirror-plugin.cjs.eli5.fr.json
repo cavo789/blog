@@ -16,5 +16,15 @@
     "61": "Cette vérification filtre automatiquement les articles en brouillon puisque Docusaurus ne les ajoute pas à routesPaths, évitant de dupliquer la logique de détection.",
     "64": "replace('<!-- truncate -->\\n', '') supprime le marqueur de troncature utilisé par Docusaurus pour limiter l'aperçu, puis trim() enlève les espaces superflus avant d'ajouter une newline finale.",
     "67": "mkdirSync crée le dossier de destination et tous ses parents si nécessaire grâce à { recursive: true }, ce qui garantit que le répertoire existe avant d'écrire le fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:10.371Z",
+    "hash": "7c16259f5e348cb6e2de82ebeb64901ba6a3a5a4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

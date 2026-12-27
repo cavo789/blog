@@ -17,5 +17,15 @@
     "31": "eval \"${cmd}\" exécute la chaîne cmd en tant que commande bash réelle, ce qui permet de lancer la commande curl construite dynamiquement.",
     "41": "declare -A arr crée un tableau associatif (comme un dictionnaire ou une map) avec les paires clé-valeur pour endpoint et token.",
     "48": "runCurl arr appelle la fonction en passant le nom du tableau arr sans le symbole $, puisque la fonction attend une référence au tableau et non sa valeur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:56.696Z",
+    "hash": "30b1c57ba1661b5c3af1c32ff069f26cfcecd938",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

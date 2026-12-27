@@ -9,5 +9,15 @@
   "summary": "Ce script batch affiche simplement le message « Hello, world! » à l'écran. La première ligne désactive l'affichage des commandes elles-mêmes, de sorte que seul le résultat s'affiche.",
   "explanations": {
     "1": "Le paramètre off de echo off supprime l'affichage des commandes batch au fur et à mesure de leur exécution, rendant la sortie plus propre pour l'utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:48.325Z",
+    "hash": "3fdfb7ba134b21b16f07bf848abb0f33387b7560",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

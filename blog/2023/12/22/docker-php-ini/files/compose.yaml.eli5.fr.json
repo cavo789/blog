@@ -11,5 +11,15 @@
     "6": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "8": "JOOMLA_DB_HOST=joomladb indique au conteneur Joomla le nom du service de base de données auquel se connecter — Docker résout automatiquement joomladb vers l'adresse IP du conteneur MySQL.",
     "9": "JOOMLA_DB_PASSWORD=example définit le mot de passe que Joomla utilisera pour s'authentifier auprès de la base de données MySQL."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:54.011Z",
+    "hash": "9594920f8dbf4edf7d654fc3059addd531611c07",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

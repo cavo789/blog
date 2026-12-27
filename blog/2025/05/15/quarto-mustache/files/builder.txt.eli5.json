@@ -9,5 +9,15 @@
   "explanations": {
     "3": "This is metadata telling the build system (when you run 'make builder') that this file has some partial data associated with it.",
     "15": "This is a template tag that pulls in shared instructions from another file about how to run this builder — it's a way to reuse the same instructions across multiple documentation pages without copying them."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:10.821Z",
+    "hash": "ea4e561523703411aed128de79ba805cc492bfba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "3": "php_flag log_errors on active l'enregistrement des erreurs dans les logs du serveur plutôt que de les afficher.",
     "4": "php_flag track_errors on permet à PHP de stocker le dernier message d'erreur dans la variable spéciale $php_errormsg, utile pour un traitement personnalisé.",
     "5": "php_value error_log error.log spécifie le fichier nommé error.log où tous les messages d'erreur doivent être écrits."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:03.234Z",
+    "hash": "e2e19a3917bc638fa40f103fc26fa7afe4353201",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

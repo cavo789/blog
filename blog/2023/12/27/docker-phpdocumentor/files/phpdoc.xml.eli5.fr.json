@@ -12,5 +12,15 @@
     "4": "xmlns:xsi définit l'espace de noms pour les attributs de validation XML qui permettront de vérifier que ce fichier respecte le schéma officiel.",
     "6": "xsi:noNamespaceSchemaLocation pointe vers le fichier de schéma officiel qui valide la structure et les éléments autorisés dans ce fichier de configuration.",
     "14": "dsn=\".\" indique que la source du code se trouve à partir du répertoire courant (le point représente le répertoire racine du projet)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:44.557Z",
+    "hash": "477772cd7811260b1d83fc9acffbd91f429938bc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

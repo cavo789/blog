@@ -8,5 +8,15 @@
   "summary": "This is a Git configuration file setting up core behavior. It disables automatic line-ending conversion, meaning Git won't try to convert between Windows-style (CRLF) and Unix-style (LF) line endings on this repository.",
   "explanations": {
     "2": "The 'autocrlf = false' setting tells Git not to automatically convert line endings when you commit or check out files. This is useful when you want to preserve exactly the line endings that are in your files without Git messing with them."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:29.379Z",
+    "hash": "dd893dc539b30428b358297ebf0d89cabb2fa37b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

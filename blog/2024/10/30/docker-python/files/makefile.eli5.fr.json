@@ -17,5 +17,15 @@
     "35": "ARGS est une variable optionnelle que l'utilisateur peut passer (make build ARGS=\"--no-cache\") pour ajouter des arguments supplémentaires à la commande build.",
     "50": "awk analyse ce Makefile lui-même pour extraire et afficher les descriptions d'aide — cherche le motif ## suivi du texte pour créer un menu formaté.",
     "56": "--remove-orphans supprime les conteneurs sans service défini, --rmi all supprime toutes les images, --volumes supprime les volumes associés."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:11.165Z",
+    "hash": "7c8f1e8a07ea90e1ef4d7869083ae768c8d71b7b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

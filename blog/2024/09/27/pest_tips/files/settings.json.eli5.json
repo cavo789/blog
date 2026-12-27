@@ -9,5 +9,15 @@
   "explanations": {
     "3": "This command tells Docker to run the test inside a service called 'app' that's part of a docker-compose setup, and the '-u root:root' flag runs it as the root user so it has permission to access everything.",
     "4": "This section maps your computer's file paths to the paths where those same files exist inside the Docker container, so when the extension tries to open or reference a file, it knows how to translate between the two locations."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:05.120Z",
+    "hash": "17e943f724f30baa1117ad76f2ee1d8b2b37aa89",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

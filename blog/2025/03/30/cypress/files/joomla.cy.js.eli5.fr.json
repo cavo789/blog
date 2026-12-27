@@ -11,5 +11,15 @@
     "3": "cy.visit() charge la page web à l'URL spécifiée avant d'exécuter les assertions du test.",
     "6": "cy.contains() trouve l'élément de lien (balise 'a') qui contient le texte 'Tags' et le clique automatiquement.",
     "10": "De la même façon, cy.contains() localise et clique sur l'élément contenant 'jomla' (probablement une balise de tag individuelle)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:21.841Z",
+    "hash": "c74dee74da89dcdcee87d6e1c2ac551d9f15a4b6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "2": "local rend la variable image locale à cette fonction, isolée du reste du script. Le \"${1}\" récupère simplement le premier argument passé à la fonction.",
     "3": "La syntaxe \"${2:-valeur}\" signifie : utilise la variable 2 si elle existe, sinon utilise la valeur par défaut après le tiret. Ici on fournit un message d'erreur par défaut qui inclut le nom de l'image.",
     "6": "docker images -q retourne l'ID de l'image si elle existe, ou une chaîne vide sinon. Le [[ ]] teste si le résultat est vide (==\" \"), et si c'est le cas, affiche le message et quitte avec le code 1 (erreur)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:59.880Z",
+    "hash": "ac6183f8ed847a784e40b22b04c6a4d70f50c932",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

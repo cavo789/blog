@@ -13,5 +13,15 @@
     "64": "_git_staged_diff est une fonction appelée pour récupérer le diff des fichiers en attente; le '|| return 1' signifie que si elle échoue, on quitte la fonction ai-review immédiatement avec un code d'erreur.",
     "77": "${diff} insère le contenu du diff récupéré directement dans la chaîne prompt, pour que l'IA puisse analyser les changements réels.",
     "79": "_ollama_query envoie le prompt au modèle d'IA et affiche la réponse; c'est l'étape qui fait la revue de code proprement dite."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:39.581Z",
+    "hash": "323ff365594e81c50606f4c82c2c04ad4f035987",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

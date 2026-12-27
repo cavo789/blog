@@ -11,5 +11,15 @@
     "4": "The 'context: .' means Docker will look for a Dockerfile in the current directory to build the image.",
     "5": "The 'ports' section maps ports from the container to your host machine — the number before the colon is on your computer, the number after is inside the container.",
     "8": "The 'volumes' section creates a live link between a folder on your computer and a folder inside the container, so changes to your local files are immediately visible to nginx."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:14.404Z",
+    "hash": "c2eacde953b217387acd79759199eb2c5c965f24",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

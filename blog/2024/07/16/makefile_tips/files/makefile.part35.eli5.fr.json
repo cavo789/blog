@@ -10,5 +10,15 @@
   "explanations": {
     "1": "La syntaxe $(shell ...) exécute une commande shell et capture son résultat; ici on teste si PHP_VERSION commence par 7 suivi de chiffres, et on assigne 'yes' à IS_PHP_7 si c'est vrai.",
     "4": "ifdef vérifie si la variable IS_PHP_7 a été définie et contient une valeur non-vide (donc 'yes' dans ce cas)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:23.738Z",
+    "hash": "e3bd1e95b1563122cda52abece70d08b4d09d1c3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -17,5 +17,20 @@
     "27": "Ce lien symbolique résout une incompatibilité de nom de fichier pour la version 64-bit de libaio, garantissant que les programmes trouvent la bonne bibliothèque.",
     "28": "ldconfig met à jour le cache du linker dynamique pour qu'il reconnaisse les nouvelles bibliothèques Oracle qu'on vient de placer.",
     "31": "pecl install oci8 compile et installe l'extension oci8; l'entrée stdin 'instantclient,/usr/lib/oracle/instantclient' fournit automatiquement les réponses aux questions de configuration."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:10.422Z",
+    "hash": "1e5a765fcb083a364ab264023373eb892b2aa0b8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "6": {
+        "verdict": "wrong",
+        "reason": "--no-install-recommends skips packages listed under Recommends, not Suggests/suggested dependencies."
+      }
+    }
   }
 }

@@ -12,5 +12,15 @@
     "4": "[[ ! -f /data/counter.txt ]] teste si le fichier n'existe pas ; les crochets doubles [[ ]] sont la syntaxe bash moderne pour les conditions.",
     "5": "mkdir -p /data crée le répertoire /data et tous les répertoires parents s'ils n'existent pas (le flag -p empêche les erreurs si le dossier existe déjà).",
     "10": "$(cat /data/counter.txt) exécute la commande cat et remplace cette partie par son résultat (le contenu du fichier), puis $(( ... + 1 )) effectue l'addition arithmétique et stocke le résultat dans counter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:46.998Z",
+    "hash": "bb7a40be94b4a6365e2affc066595c57cb0dc38f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

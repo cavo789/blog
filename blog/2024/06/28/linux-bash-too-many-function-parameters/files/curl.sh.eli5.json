@@ -17,5 +17,15 @@
     "31": "The `eval` executes the curl command string as if you'd typed it directly, and the `$()` captures its output into the `json` variable; the `!` inverts the exit status to catch failures.",
     "41": "This declares an associative array (like a dictionary or object) with key-value pairs, where the keys are option names and values are their settings.",
     "48": "Pass the array by name without the `$` prefix—if you used `$arr`, you'd pass the array's string representation instead of a reference to the actual array."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:59.243Z",
+    "hash": "0099853fe64ffafaa3fd892f5f0b0ab3d5b5b4a4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

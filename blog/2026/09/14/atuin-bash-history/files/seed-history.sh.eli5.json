@@ -20,5 +20,25 @@
     "139": "In SQL strings, single quotes need to be escaped by doubling them; this replaces each \\' with \\'\\'\\' so the SQL parser treats it as a literal quote.",
     "141": "We're generating a single INSERT statement per row; the printf formats the command, working directory, and other metadata into the SQL syntax.",
     "145": "We pipe all the accumulated SQL (wrapped in BEGIN/COMMIT for a single transaction) to sqlite3, which executes them all at once against the Atuin database."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:38.422Z",
+    "hash": "717124f60735883a7009577fecf286e4133d3752",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The single transaction does not avoid timestamp collisions; the per-row jitter in the timestamp calculation does that."
+    },
+    "explanations": {
+      "125": {
+        "verdict": "wrong",
+        "reason": "The jitter is added in seconds before multiplication by 1000000000, so it is 7 seconds per row, not 7 nanoseconds."
+      },
+      "139": {
+        "verdict": "wrong",
+        "reason": "The code replaces each single quote with two single quotes (''), not with three."
+      }
+    }
   }
 }

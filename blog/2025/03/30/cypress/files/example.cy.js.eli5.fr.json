@@ -12,5 +12,15 @@
     "2": "it() définit un test individuel appelé 'Check my last name is somewhere' qui sera exécuté.",
     "3": "cy.visit() demande à Cypress de naviguer vers l'URL spécifiée dans le navigateur du test.",
     "4": "cy.contains() fait échouer le test si le texte 'Christophe Avonture' n'est pas trouvé n'importe où sur la page."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:15.956Z",
+    "hash": "81a24b06d0b1805e272acc9d184be48a87451985",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

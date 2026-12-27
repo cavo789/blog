@@ -17,5 +17,15 @@
     "28": "Cette ligne remplace la partie du chemin correspondant à HOST_HOME par rien, puis réajoute ~ au début, transformant par exemple /home/user/projects/blog en ~/projects/blog.",
     "34": "sed cherche les lignes commentées qui commencent par # @cmd, en extrait le nom et la description, et les sort dans un format tabulé pour la boucle read suivante.",
     "35": "while IFS=$'\t' read -r name description lit chaque ligne en séparant par une tabulation, stockant la première partie dans name et le reste dans description."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:24.721Z",
+    "hash": "81540ad9e0f18334caa17d4a10616488350e86d7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

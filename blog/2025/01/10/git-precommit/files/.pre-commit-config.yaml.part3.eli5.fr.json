@@ -13,5 +13,15 @@
     "6": "language: system signifie que le hook exécute directement une commande système (mypy) plutôt que d'utiliser un interpréteur ou environnement spécifique fourni par pre-commit.",
     "8": "require_serial: true force mypy à s'exécuter de manière séquentielle plutôt qu'en parallèle, ce qui est nécessaire car mypy peut avoir des problèmes de concurrence.",
     "9": "args passe des arguments en ligne de commande à mypy, ici on spécifie que la configuration se trouve dans le fichier .config/mypy.ini au lieu de la localisation par défaut."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:39.677Z",
+    "hash": "6ecf73dfa09c6a9b62727f6503d4339ceab6418c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

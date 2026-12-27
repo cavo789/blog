@@ -9,5 +9,15 @@
   "summary": "Cette règle redirige permanemment (code 301) toutes les URLs commençant par /category/ vers la racine, en supprimant le préfixe /category/. Par exemple, /category/produits devient /produits. C'est utile quand on réorganise la structure d'un site et qu'on veut que les anciennes URLs restent fonctionnelles.",
   "explanations": {
     "1": "RedirectMatch utilise une expression régulière pour capturer ce qui suit /category/ dans les parenthèses (.*), puis la variable $1 remplace ce contenu capturé dans l'URL de destination — ici simplement / suivi du contenu capturé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:23.644Z",
+    "hash": "5bb29707d644618f4c21c25539aaa3aec8bad17b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "1": "Annotated wraps a type (Directory) along with extra metadata that describes what this variable is for and how to use it.",
     "4": "DefaultPath sets a fallback directory name ('src') that will be used if the user doesn't explicitly provide a source folder location.",
     "10": "Similarly, DefaultPath('.config') means if no configuration folder is specified, the system will look for or create a folder named '.config'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:45.039Z",
+    "hash": "20bdbc1852d708c0379cab98db2c66644bd589c2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -16,5 +16,15 @@
     "56": "2592000 seconds équivaut à 30 jours en secondes, une façon alternative de spécifier la durée d'expiration.",
     "78": "FilesMatch \"\\.(swf)$\" cible tous les fichiers se terminant par .swf en utilisant une expression régulière.",
     "79": "Header set Expires avec une valeur en secondes raw est une alternative à ExpiresByType pour définir l'expiration des fichiers SWF."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:28.805Z",
+    "hash": "7d5af494ec33b5b09aa66511da724ad7bb05224f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

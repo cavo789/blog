@@ -7,5 +7,15 @@
   "lang": "json",
   "textLang": "fr",
   "summary": "Ce fichier de configuration active la fonctionnalité de défilement collant dans l'éditeur de code. Cette feature garde visible en haut de la fenêtre les en-têtes de structure (comme les noms de fonctions ou de classes) pendant que tu fais défiler le code.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:28.271Z",
+    "hash": "5f98b5c425dcf45a359db1533c4f103f8dc364d1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

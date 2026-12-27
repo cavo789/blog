@@ -12,5 +12,20 @@
     "11": "strtolower converts the input string to all lowercase letters before storing it.",
     "25": "This checks if the price is negative; if it is, the method stops execution and throws an exception instead of allowing bad data into the system.",
     "31": "Returning $this allows method chaining—you can call setPrice(...)->setName(...) in a single statement instead of on separate lines."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:05.620Z",
+    "hash": "4424e4da3789416771c49254fa6bdc59aee5c4ba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "8": {
+        "verdict": "wrong",
+        "reason": "Line 8 is setName, which takes a string $name, not setPrice taking a float."
+      }
+    }
   }
 }

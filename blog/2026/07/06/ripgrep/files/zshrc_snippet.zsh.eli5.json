@@ -10,5 +10,15 @@
     "1": "This sets an environment variable telling ripgrep where to find its configuration file, so it will automatically load your custom settings whenever you run ripgrep.",
     "5": "This loop looks for all files ending in .zsh inside the ~/.zsh/fns/ directory and will process each one.",
     "6": "The 'source' command loads and runs each function file, making all the custom functions inside them available to use in your shell session."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:14.901Z",
+    "hash": "69713521a062d73e7ce1e65fabd96a265649fa30",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

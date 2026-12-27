@@ -16,5 +16,15 @@
     "67": "HTML files get zero seconds of caching, meaning browsers always fetch the latest version from the server instead of using a cached copy.",
     "78": "This uses a pattern matcher to find all .swf files (Flash files) by their filename extension and apply a special rule just to them.",
     "79": "This overrides any earlier expiration rules specifically for .swf files, telling browsers to cache them for about 30 days."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:32.597Z",
+    "hash": "7b12256c03e38f5e2610ec5bf40af1935d15dced",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -24,5 +24,24 @@
     "92": "Cette commande écrit dans .bashrc un PS1 (prompt bash personnalisé) qui affiche le nom du conteneur, l'environnement DEV, et l'utilisateur courant.",
     "98": "SNIPPET crée une variable multilignes qui configure bash pour sauvegarder l'historique des commandes dans un fichier persistant à chaque commande.",
     "101": "echo ajoute la configuration SNIPPET au .bashrc pour que ces paramètres soient chargés à chaque démarrage du shell."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:45.174Z",
+    "hash": "66f0990b3a41158a58ba89f41641d8df3bdc1dc2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "17": {
+        "verdict": "wrong",
+        "reason": "The line is FROM python:${DOCKER_PYTHON_VERSION} AS base, not FROM base; it creates the base stage from the Python image, not from a previously defined base image."
+      },
+      "98": {
+        "verdict": "wrong",
+        "reason": "SNIPPET is a single-line assignment, not a multiline variable."
+      }
+    }
   }
 }

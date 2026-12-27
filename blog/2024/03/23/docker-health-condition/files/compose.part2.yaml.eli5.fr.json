@@ -12,5 +12,15 @@
     "12": "Cette commande teste si MySQL répond en exécutant mysqladmin ping sur localhost ; c'est la vérification que Docker effectue pour confirmer que la base de données fonctionne.",
     "14": "timeout: 20s signifie que Docker attend maximum 20 secondes pour que la commande ping se termine ; si elle prend plus longtemps, elle est considérée comme échouée.",
     "16": "retries: 10 indique que Docker relancera cette vérification jusqu'à 10 fois avant de déclarer le conteneur en mauvais état."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:59.720Z",
+    "hash": "cb3010151dd2742fb7c3dfe4f3e1dacd21555200",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

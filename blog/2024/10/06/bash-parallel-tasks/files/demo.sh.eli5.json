@@ -11,5 +11,15 @@
     "11": "The {1..10} syntax expands to the numbers 1 through 10, so the loop runs exactly 10 times.",
     "16": "This captures the current Unix timestamp (seconds since January 1, 1970) before the main work starts, so we can measure elapsed time later.",
     "19": "This subtracts the start time from the end time to calculate how many seconds passed; the $((...)) syntax performs arithmetic in bash."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:16.813Z",
+    "hash": "9f3e010a29ccacca58694de2a0dd650f6aa15f16",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

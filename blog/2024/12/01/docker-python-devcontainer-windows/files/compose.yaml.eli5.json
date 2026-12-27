@@ -13,5 +13,15 @@
     "21": "This sets which user and group IDs the container will run as; the format is userid:groupid, and it uses the same defaults as the build arguments above.",
     "27": "The dot (.) represents your current directory on your host machine, and it gets mounted at the DOCKER_APP_HOME path inside the container, so code changes on your computer are instantly visible in the container.",
     "29": "This creates a named volume that persists VSCode server extensions across container restarts, so you don't have to reinstall extensions every time the container stops and starts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:33.654Z",
+    "hash": "9177c9bf316a28dbbd7b93dd3cbe5feea6d99e03",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

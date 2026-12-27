@@ -32,5 +32,24 @@
     "275": "Uses ${(ok)AI_COMMANDS} to iterate over the keys of the associative array in sorted (o) order, with the k flag meaning iterate over keys rather than values.",
     "283": "Similar sorted key iteration, but formatting each command as a tab-separated row for fzf to display (command name, then description).",
     "294": "Splits the AI_PARAMS value for the picked command on spaces, so 'file language' becomes two separate iterations: once for 'file', once for 'language'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:29.572Z",
+    "hash": "0d98284741e0d171fefe65f42cc996b420927a1d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "40": {
+        "verdict": "wrong",
+        "reason": "The caller is used to show an example invocation in the tip message, not for error messages."
+      },
+      "60": {
+        "verdict": "wrong",
+        "reason": "The prompt variable is used only once, in the print at line 73, not multiple times in the pipeline."
+      }
+    }
   }
 }

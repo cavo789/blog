@@ -27,5 +27,15 @@
     "275": "for key in ${(ok)AI_COMMANDS} boucle sur les clés du dictionnaire AI_COMMANDS dans l'ordre alphabétique (o = ordre, k = clés); l'option (o) tri les résultats.",
     "283": "for key in ${(ok)AI_COMMANDS} crée la liste des commandes avec leurs descriptions pour fzf en réutilisant la boucle précédente avec un tri identique.",
     "294": "for param_type in ${(s: :)${AI_PARAMS[$picked]:-none}} divise la chaîne AI_PARAMS[$picked] en mots séparés par des espaces (s: :), puis boucle sur chaque type de paramètre."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:24.210Z",
+    "hash": "82c9e8d4bd23037f125c7490774d37e1ee2cc942",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

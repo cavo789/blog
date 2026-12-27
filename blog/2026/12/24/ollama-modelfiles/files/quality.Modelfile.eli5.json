@@ -11,5 +11,15 @@
     "1": "The FROM line specifies which base AI model to use as the starting point—think of it like choosing which version of a tool you want to customize.",
     "3": "The SYSTEM block sets the personality and rules for how the AI should behave—it's like writing a job description that tells the AI exactly what role to play.",
     "8": "PARAMETER num_ctx sets how many tokens (roughly words or small chunks) the model can consider at once; 32768 is a large window so it can review substantial code files without forgetting the beginning."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:12.616Z",
+    "hash": "3679d700563c8d48b9b6ee2503131c82a714cf28",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

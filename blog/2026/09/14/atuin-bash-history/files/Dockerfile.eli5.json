@@ -16,5 +16,15 @@
     "29": "This makes the seed-history.sh script executable so it can actually run when called later.",
     "33": "This printf command appends three lines to the .bashrc file (which runs every time bash starts), setting up Atuin and running the history seeding script.",
     "39": "The -i flag starts an interactive bash shell, so you can type commands when you run this container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:21.691Z",
+    "hash": "ec2ca1617f2206967173de37e8c692988e5e40fd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

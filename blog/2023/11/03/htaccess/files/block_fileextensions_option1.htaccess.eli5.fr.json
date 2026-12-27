@@ -10,5 +10,15 @@
   "explanations": {
     "1": "RewriteCond vérifie une condition avant d'appliquer une règle. Ici, on teste si le nom du fichier demandé NE correspond PAS (!) à l'une des extensions listées (bmp, css, eot, html, png, etc.) — c'est une liste blanche inversée.",
     "2": "RewriteRule . - [F] signifie : si la condition ci-dessus est vraie, applique cette règle à toutes les requêtes (le point .). Le tiret (-) dit 'ne pas récrire vers une autre URL', et le flag [F] retourne une erreur 403 Forbidden au client."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:11.109Z",
+    "hash": "4a9691800d79b1f9776ed669d0a99ba9f12c370d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

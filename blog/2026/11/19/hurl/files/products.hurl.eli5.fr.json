@@ -16,5 +16,15 @@
     "24": "jsonpath \"$.products\" count > 100 vérifie que le tableau products contient plus de 100 éléments, garantissant un catalogue de taille minimale.",
     "25": "jsonpath \"$.products[?!@.title]\" not exists s'assure qu'aucun produit n'est dépourvu de titre (le filtre ?!@.title sélectionne les objets sans propriété title).",
     "26": "jsonpath \"$.products[?@.price <= 0]\" not exists valide qu'aucun produit n'a un prix zéro ou négatif, détectant les données invalides."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:58.594Z",
+    "hash": "dfedbe9979cefc5198c834463c6a303c9089a27e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -16,5 +16,15 @@
     "67": "We grab the character immediately before the matched word, or an empty string if there's nothing before it (at the start of text).",
     "68": "Same idea but for the character immediately after the matched word, so we can detect if it's part of a compound word.",
     "71": "If there's a hyphen, dot, or slash right before or after the match, we leave it alone because it's probably part of a compound word or path like 'vscode-docker' or 'foo.markdown'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:57:05.889Z",
+    "hash": "e0bab97c1096331409217893d0e1f277905932da",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

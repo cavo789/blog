@@ -10,5 +10,20 @@
   "explanations": {
     "2": "set -euo pipefail active trois options de sécurité : -e arrête le script si une commande échoue, -u signale les variables non définie comme erreur, et -o pipefail propage les erreurs dans les tubes de commandes.",
     "5": "$(dirname \"$0\") récupère le répertoire du script courant pour construire le chemin absolu vers compose.yaml, garantissant que la commande fonctionne peu importe d'où on l'exécute."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:33.416Z",
+    "hash": "3c8d667be1ca682ae4deb2d7623af1c59d6b8eab",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "dirname \"$0\" can return a relative path (e.g. \".\" for ./start.sh), so it does not necessarily build an absolute path."
+      }
+    }
   }
 }

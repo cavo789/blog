@@ -23,5 +23,28 @@
     "65": "This runs the container as the same user (by ID) who invoked the command, preventing privilege escalation and permission issues with files created inside the container.",
     "69": "In zsh, $? is reserved, so we store the Docker exit code in rc to preserve it before other commands might overwrite it.",
     "70": "If the command failed and files were read-only, we show a tip suggesting the user try again with --write in case the failure was due to write permissions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:36.350Z",
+    "hash": "1d676ed13b9b0e7fea48b17e18a6ab11ef93c6e7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "58": {
+        "verdict": "wrong",
+        "reason": "The following flags configure filesystem access and security, but no flag configures networking."
+      },
+      "62": {
+        "verdict": "wrong",
+        "reason": "nosuid prevents setuid/setgid programs from gaining privileges; it does not forbid changing ownership."
+      },
+      "69": {
+        "verdict": "wrong",
+        "reason": "$? is not reserved in zsh; the comment says zsh reserves $status, which is why rc is used instead."
+      }
+    }
   }
 }

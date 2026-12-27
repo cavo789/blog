@@ -14,5 +14,15 @@
     "32": "Since tags might have spaces or special characters that get converted to URL-friendly slugs, this finds the original tag name by comparing slugs, falling back to the raw URL version if no match is found.",
     "37": "The filter checks if any of a post's tags, when converted to a slug, match the slug from the URL—this handles the case where a tag like 'React JS' becomes 'react-js' in the URL.",
     "38": "Posts are sorted by comparing their dates as numbers; subtracting an earlier date from a later date puts newer posts first (descending order)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:05.407Z",
+    "hash": "7019548a8a4d7cd9d55462c0ebeb60c89e2217cc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "3": "This specifies which Claude model was used to generate the explanations — haiku-4-5-20251001 is a specific version of Claude.",
     "4": "The ISO 8601 timestamp indicates when this analysis was generated.",
     "8": "The explanations object maps line numbers (as strings) to plain-English descriptions of what confusing Docker commands do."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:54.180Z",
+    "hash": "c417f09070faef7d4a8b56961c905f74c909ee66",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

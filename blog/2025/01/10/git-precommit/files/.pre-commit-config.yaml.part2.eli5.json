@@ -10,5 +10,15 @@
     "1": "The 'repo: local' tells the pre-commit framework that this hook is defined locally in this project rather than pulled from a remote repository.",
     "5": "The 'entry: prospector' specifies the actual command that will be run—in this case, the prospector tool executable.",
     "6": "The 'language: system' means prospector should be run as a system command (assuming it's already installed on the developer's machine), rather than having pre-commit try to install it in a virtual environment."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:36.536Z",
+    "hash": "bdd055c585483d851af83d76694fc16f9b712681",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

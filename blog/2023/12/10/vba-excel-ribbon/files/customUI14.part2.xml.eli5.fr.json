@@ -9,5 +9,15 @@
   "summary": "Ce fichier XML définit l'interface utilisateur personnalisée pour une application Microsoft Office. Il utilise l'espace de noms customUI pour décrire les éléments d'interface que tu veux ajouter ou modifier dans le ruban Office.",
   "explanations": {
     "1": "L'attribut xmlns déclare l'espace de noms XML que ce document utilise — c'est comme dire au navigateur XML « les balises dans ce fichier suivent les règles définies à cette adresse Microsoft »."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:02.282Z",
+    "hash": "2789beeb71afa301b307833d57605970ac7db5fa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

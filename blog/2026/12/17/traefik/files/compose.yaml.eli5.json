@@ -18,5 +18,20 @@
     "25": "This makes certificate files available to Traefik inside the container for HTTPS encryption.",
     "30": "This label tells Traefik to route requests to traefik.localhost specifically to the dashboard service.",
     "36": "This creates a username and password for dashboard access; the double dollar signs are escaped for YAML, and you must replace the hash with your own generated password."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:44.178Z",
+    "hash": "d299afee293658935504bac7f873f02d10511e63",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "36": {
+        "verdict": "wrong",
+        "reason": "The $$ escaping is for Docker Compose variable interpolation, not YAML, so the stated reason for the double dollar signs is false."
+      }
+    }
   }
 }

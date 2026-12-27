@@ -11,5 +11,15 @@
     "2": "This tells PHP to display error messages directly in the browser output, which is helpful for debugging but should usually be turned off in production.",
     "4": "This makes PHP remember the last error that occurred so you can retrieve it later, which is useful for custom error handling.",
     "5": "This specifies that PHP errors should be written to a file called 'error.log' instead of (or in addition to) being displayed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:08.777Z",
+    "hash": "0854f75790dc9160302d63c1dffe682bd9ea19ec",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "6": "The port mapping '127.0.0.1:5678:5678' means only your local machine can access n8n on port 5678—it's not exposed to the network.",
     "10": "The volume mount persists n8n's data to a Docker volume named 'n8n_data' so your workflows and configuration survive container restarts.",
     "12": "The 'volumes' section at the bottom defines the named volume 'n8n_data' that Docker will create and manage for you."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:17.054Z",
+    "hash": "adf6f4679c494a2d67a8f02d3ffc31131eea14a8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

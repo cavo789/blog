@@ -9,5 +9,15 @@
   "summary": "Ce script ajoute le répertoire de Pentaho Data Integration aux chemins exécutables du système pour que les outils Pentaho soient accessibles en ligne de commande. Cela permet à l'utilisateur de lancer les commandes Pentaho depuis n'importe quel répertoire sans devoir spécifier le chemin complet.",
   "explanations": {
     "1": "La variable PATH regroupe tous les répertoires où le système cherche les programmes exécutables. Ici on ajoute le dossier Pentaho en tête et on concatène l'ancien PATH avec ':' pour que le système continue à trouver les autres commandes existantes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:14.358Z",
+    "hash": "fc645798357fa1c6406c3a43754387febd1e4d25",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

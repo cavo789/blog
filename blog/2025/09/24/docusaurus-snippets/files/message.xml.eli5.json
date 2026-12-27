@@ -6,5 +6,15 @@
   "sourceHash": "fb16250a44026cd59a98947d5008ee716745206d",
   "lang": "xml",
   "summary": "This is a simple XML document containing a message element with a text element inside it. It demonstrates the basic hierarchical structure of XML where elements can be nested inside other elements.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:31.471Z",
+    "hash": "e4848a07c56d241ed2d06f8f3f6e3aaf22dec6e9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

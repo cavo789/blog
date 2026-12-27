@@ -15,5 +15,15 @@
     "31": "Similarly, this action is pinned to a commit SHA even though a tag version is mentioned in the comment, ensuring the actual code that runs cannot be modified by whoever controls the tag.",
     "33": "The feed_list specifies the RSS feed URL where the workflow will fetch blog post data from.",
     "35": "The comment_tag_name is an HTML comment marker that wraps the blog post section in the README, allowing the workflow to find and replace only that specific section on each run."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:45.454Z",
+    "hash": "41b288198d294be5c4951c374210ee904f4e702c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

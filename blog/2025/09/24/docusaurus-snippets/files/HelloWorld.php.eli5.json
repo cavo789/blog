@@ -6,5 +6,15 @@
   "sourceHash": "08ad255555ceaeeb189c682da2d844c222a4d059",
   "lang": "php",
   "summary": "This is a simple PHP script that outputs the text 'Hello, world!' to the browser or console. It demonstrates the most basic use of PHP's echo statement to display content.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:26.164Z",
+    "hash": "aa9b75fa02b0ed512ec106e67dc520d44ea0d4ec",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

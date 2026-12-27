@@ -11,5 +11,15 @@
     "3": "schema: v1 indique la version du schéma de configuration utilisée, pour garantir la compatibilité avec les versions futures du format.",
     "8": "apiBase spécifie l'URL du serveur Ollama en cours d'exécution localement sur le port 11434, où les requêtes API seront envoyées.",
     "14": "qwen3-coder:30b est un modèle avec 30 milliards de paramètres, plus volumineux et potentiellement plus puissant que les autres, adapté aux tâches de codage complexes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:06.900Z",
+    "hash": "40ba9cab71b950ab276efaf3059f5d96760fe361",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

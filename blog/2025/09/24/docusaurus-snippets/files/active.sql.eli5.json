@@ -8,5 +8,15 @@
   "summary": "This query retrieves all columns from the users table, but only for rows where the active column has a value of 1, which typically means those user accounts are currently active or enabled.",
   "explanations": {
     "1": "The WHERE clause filters results to only include rows where active equals 1; without it, you'd get all users regardless of status."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:38.881Z",
+    "hash": "34d75bdbc9c7c536e557036eefccbbed00abb957",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

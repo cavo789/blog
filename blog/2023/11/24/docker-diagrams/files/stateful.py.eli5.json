@@ -13,5 +13,15 @@
     "15": "The minus operator (-) and right-shift operator (>>) are used to draw connections between components; this line connects pod to statefulset to pvc.",
     "16": "This appends a chain of connections to the apps list—showing that the service routes to the pod, which routes to the pvc; the >> operator draws directional arrows.",
     "18": "This line connects everything in the apps list to a shared PV, which is connected to the StorageClass; the << operator draws arrows pointing backward (from right to left)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:21.704Z",
+    "hash": "0cc967dadfa94500eff20bae71715d412ecc308d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

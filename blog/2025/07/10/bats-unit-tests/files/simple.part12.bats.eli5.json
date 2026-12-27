@@ -14,5 +14,15 @@
     "17": "The run command executes the function we're testing and captures its output/exit status for verification.",
     "28": "cat --show-ends adds a $ at line endings, --show-tabs shows tabs as ^I, then tr converts newlines to # symbols so we can see the file structure as a single string without actual line breaks.",
     "31": "We compare the processed file content against the expected pattern: five empty lines (shown as $#), followed by the HTML tag, and a final line ending (\\$#)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:30.590Z",
+    "hash": "3ffb51a14acc7ece7aec5b519444212458dc3518",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,21 @@
   "explanations": {
     "3": "The '%-40s' format specifier means print the first argument as a string left-aligned in a 40-character field; the '= ' and ' =' on either side add the left and right borders, making the total line 42 characters.",
     "4": "This prints the bottom border, which is the same row of equals signs as line 2 to close off the box."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:56.930Z",
+    "hash": "bb265b0fb26e18345802db6d689592438e03309a",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The text is left-aligned with %-40s, not centered, and the line is 44 characters wide, not 42."
+    },
+    "explanations": {
+      "3": {
+        "verdict": "wrong",
+        "reason": "The line is 44 characters wide (= + space + 40-character field + space + =), not 42."
+      }
+    }
   }
 }

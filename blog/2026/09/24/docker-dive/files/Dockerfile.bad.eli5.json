@@ -14,5 +14,15 @@
     "18": "This deletes the package lists, but too late: they were saved in an earlier layer, so the image does not get any smaller. This is the waste that dive reports.",
     "24": "This sets /app as the working directory, so any relative file paths used later (like in CMD) will be relative to this location.",
     "26": "CMD specifies the default command that runs when the container starts — in this case, it launches the Flask app by running python3 app.py."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:54.006Z",
+    "hash": "6678bd406b84016bb8de5701c4d44a597507c75f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

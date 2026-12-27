@@ -16,5 +16,15 @@
     "34": "[\"---\"] * len(headers) crée une liste de tirets répétée autant de fois qu'il y a de colonnes, pour la ligne de séparation du Markdown.",
     "37": "On concatène prénom et nom avec une f-string, en accédant aux clés imbriquées 'first' et 'last' dans le dictionnaire user[\"name\"].",
     "40": "On va chercher la ville dans l'objet imbriqué location du dictionnaire utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:52.996Z",
+    "hash": "cede8515c2326b71c6c5e9870da17492b31377af",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

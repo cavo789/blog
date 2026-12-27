@@ -13,5 +13,15 @@
     "8": "Le port 8000 permet aux agents Portainer distants de se connecter à ce nœud central — tu peux le supprimer si tu ne gères jamais de conteneurs sur d'autres machines.",
     "10": "Monter /var/run/docker.sock permet à Portainer d'accéder à l'API Docker de ton hôte pour gérer les conteneurs.",
     "11": "portainer-data est un volume Docker nommé qui persiste les données de configuration et l'historique de Portainer entre les redémarrages du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:33.016Z",
+    "hash": "a1968f227cc01fe069bc16cae55e416850107a68",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

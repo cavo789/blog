@@ -13,5 +13,15 @@
     "8": "L'option echo: false masque le code source dans le document final, affichant uniquement le résultat.",
     "9": "L'option output: asis indique que la sortie Python doit être insérée brute dans le document sans formatage supplémentaire.",
     "23": "Le point \".\" représente le répertoire courant, pour analyser tous les fichiers du workspace à partir de la racine."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:46.150Z",
+    "hash": "d284f5fc0c5aca3f1a7c83ac18282f68a73b76c8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "48": "Here we call useBaseUrl to convert the relative cardImageUrl into a full URL that the browser can actually load.",
     "52": "clsx merges the default 'card__image' class with any extra className the caller provided, so you get base styling plus custom overrides.",
     "57": "This sets the img's loading attribute to 'lazy' if lazy is true, otherwise undefined (which means normal eager loading); undefined attributes are omitted from the HTML."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:15.359Z",
+    "hash": "f5bace66a0f702b4b8a41850a31b9e276f14cb27",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

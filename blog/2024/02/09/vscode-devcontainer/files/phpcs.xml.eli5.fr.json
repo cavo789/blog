@@ -13,5 +13,25 @@
     "5": "Le flag s affiche un résumé simplifié des résultats (summary mode).",
     "6": "Le flag p parallélise le traitement sur plusieurs processus pour analyser plus rapidement.",
     "7": "PSR12 est une norme de codage PHP qu'on applique à tous les fichiers analysés."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:22.802Z",
+    "hash": "2e93b332437de37c6193988accb7c6168f639a75",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary claims lines 5 and 6 configure verbose mode and parallelisation, but `-s` and `-p` do not enable verbose mode or parallel processing."
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "The `-s` flag shows the source code for each sniff, not a simplified summary of the results."
+      },
+      "6": {
+        "verdict": "wrong",
+        "reason": "The `-p` flag shows a progress bar, not parallel processing on multiple processes."
+      }
+    }
   }
 }

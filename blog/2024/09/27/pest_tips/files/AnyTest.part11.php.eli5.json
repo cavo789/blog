@@ -8,5 +8,15 @@
   "summary": "This line configures a testing framework (likely Pest) to use the TestCase class from the Tests namespace for all test files in the 'Unit' directory. It's a setup instruction that tells the test runner how to prepare the environment before running unit tests.",
   "explanations": {
     "1": "uses() is a configuration function that says 'for all tests in the following directory, automatically extend or include this TestCase class'; it's like saying 'every test file in Unit should have access to these helpers and setup methods'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:51.012Z",
+    "hash": "a10cfb5350670b34ce06e88df4d09f9d6b146940",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

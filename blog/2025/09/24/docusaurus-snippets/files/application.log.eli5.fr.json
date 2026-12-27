@@ -7,5 +7,15 @@
   "lang": "log",
   "textLang": "fr",
   "summary": "Ce fichier de log enregistre les événements d'une application : le démarrage du serveur a réussi à 10:00, mais une tentative de connexion ultérieure a échoué. Ces deux entrées montrent l'historique d'exécution avec les niveaux de sévérité (INFO et ERROR) pour aider au diagnostic.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:40.430Z",
+    "hash": "47cf113db67005549b487fa15386e51d32428663",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

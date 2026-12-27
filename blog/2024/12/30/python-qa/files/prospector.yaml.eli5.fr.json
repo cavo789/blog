@@ -14,5 +14,15 @@
     "7": "max-line-length: 120 fixe la limite de caractères par ligne à 120 au lieu du standard PEP8 de 79.",
     "9": "La section disable liste les codes de règles pycodestyle qu'on veut ignorer — D100, D203, etc. sont des identifiants de règles de documentation.",
     "23": "run: true active l'outil bandit, qui cherche les failles de sécurité courantes en Python."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:50.133Z",
+    "hash": "51e6efa75de754fc3a008cf6141745ddb3d50f4d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

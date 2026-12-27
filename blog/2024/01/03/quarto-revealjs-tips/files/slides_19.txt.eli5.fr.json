@@ -12,5 +12,15 @@
     "2": "Les accolades en fin de ligne contiennent des attributs MDX : #intro crée un identifiant unique pour cette section, et data-menu-title=\"Introduction\" définit le texte affiché dans le menu de navigation.",
     "4": "Comme la ligne 1, ce commentaire signale que le titre suivant doit être mis en évidence.",
     "5": "Ce titre utilise #chapter1 comme identifiant unique et affiche \"Chapter 1\" dans le menu de navigation, permettant une navigation facile entre les sections du document."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:02.153Z",
+    "hash": "73cfe4985d193a5d5064caaa2db7c206bdf85111",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "14": "This uses the token we captured earlier, inserting it into the Authorization header with the Bearer scheme, which is the standard way to send OAuth-style tokens.",
     "17": "This assertion checks that the username in the response matches the username we originally sent, confirming the server logged us in as the right user.",
     "18": "This assertion verifies that the email field ends with the specific domain, using a pattern-matching check rather than an exact equality."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:55.226Z",
+    "hash": "40829ba2ecd6f27e7a489a8b6f25583c900852b9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "5": "The guid is a globally unique identifier that serves as the permanent internal ID for this profile, used by the system to reference it even if the name changes.",
     "6": "The hidden property is a boolean flag that determines whether this profile appears in the terminal's profile dropdown menu (false means it's visible to the user)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:17.765Z",
+    "hash": "b61111cbdda00b0b53564b3fc882e3f53598d0f1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

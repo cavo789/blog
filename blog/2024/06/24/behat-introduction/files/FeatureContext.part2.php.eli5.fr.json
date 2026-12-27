@@ -12,5 +12,15 @@
     "7": "mkdir() crée le répertoire '.output' avec les permissions 0777 (accès complet pour tous).",
     "11": "getSession()->getDriver()->getScreenshot() récupère une capture d'écran du navigateur actuel, puis file_put_contents() l'écrit dans un fichier PNG.",
     "13": "PendingException() indique à Behat que ce test n'est pas encore terminé et doit être ignoré pour l'instant."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:50.871Z",
+    "hash": "d0e8d71a0ef1a615edb39c2c2466f5b5c378f53c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

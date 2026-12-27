@@ -11,5 +11,15 @@
     "6": "depends_on tells Docker that the joomla service needs joomladb to exist, but by itself doesn't wait for it to be ready.",
     "10": "condition: service_healthy means Docker will wait for joomladb to pass its health check before allowing joomla to start, not just waiting for the container to exist.",
     "15": "healthcheck defines a test that Docker runs periodically to determine if the container is healthy; if it fails too many times, the container is marked as unhealthy."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:08.635Z",
+    "hash": "a8237c0abccdaae63c1925b4af46e92fd1275e71",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The highlight comment tells documentation tools or IDEs to visually emphasize the next line as important.",
     "9": "The port mapping '8081:80' means traffic arriving on your computer's port 8081 gets forwarded to port 80 inside the container, allowing you to access Joomla by visiting localhost:8081."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:31.821Z",
+    "hash": "bb23ff1aa3da2af1f21e0615e354927693e3ddcf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

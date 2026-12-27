@@ -13,5 +13,15 @@
     "26": "The `.json()` method returns a Promise, so we cast it with `as Promise<QuestionEntry[]>` to tell TypeScript what shape of data we expect back from the server.",
     "28": "We wrap the catch handler to detect failures — if the fetch fails, we reset inFlight back to null so that when someone calls this function again, they'll trigger a fresh fetch attempt rather than getting stuck with a failed Promise forever.",
     "31": "Clearing inFlight to null here is key: it means 'forget we tried to fetch this' so the next caller will attempt the network request again instead of getting the same error."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:19.973Z",
+    "hash": "fbbbc359a95d451a7fd0d0c993f94846dba0e292",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -18,5 +18,15 @@
     "42": "chmod 600 restreint les permissions du fichier SSH config pour que seul l'utilisateur root puisse le lire, ce qui est requis par les clients SSH pour des raisons de sécurité.",
     "45": "On ajoute cette ligne au fichier zshrc pour personnaliser le prompt avec une emoji bateau et des couleurs, rendant visible que le shell exécute dans un conteneur.",
     "47": "Le flag -i lance zsh en mode interactif et -l le lance comme shell de connexion, préservant l'environnement complet configuré dans les fichiers de démarrage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:51.649Z",
+    "hash": "c7e87b2a0eed3e30fd369eae240f7288dfab13f6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

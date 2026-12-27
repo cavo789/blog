@@ -11,5 +11,15 @@
     "6": "command specifies the actual terminal command name users would run to execute this linter (lint-php).",
     "21": "This template syntax includes a reusable partial (a snippet of content) from another file so you don't have to repeat the same explanation about project types across multiple documentation pages.",
     "29": "Similar to line 21, this pulls in a reusable section about how to configure linters so the instructions don't need to be written separately for each tool."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:28.999Z",
+    "hash": "c15ca2be20115f61907e534302d98256ca90f7db",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

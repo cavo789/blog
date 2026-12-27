@@ -18,5 +18,15 @@
     "15": "top: 5px positionne le logo à 5 pixels du haut de l'écran.",
     "21": "position: fixed ancre le logo à une position fixe dans la fenêtre du navigateur, donc il reste visible même en défilant.",
     "22": "width: 100x !important est probablement une typo (devrait être 100% ou 100px) et force la largeur avec le !important."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:56.800Z",
+    "hash": "7c5cd6b1624a181192bd8f3e7cc187ead90b6e4e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

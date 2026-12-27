@@ -15,5 +15,15 @@
     "19": "date +%Y%m%d-%H%M%S génère un horodatage au format YYYYMMDD-HHMMSS.",
     "21": "basename extrait juste le nom du répertoire sans le chemin ; ce nom devient le préfixe de l'archive avec l'horodatage.",
     "25": "tar -czf crée (-c), compresse avec gzip (-z) et écrit dans un fichier (-f) ; l'option -C change de répertoire avant compression pour éviter les chemins absolus dans l'archive ; 2>/dev/null supprime les messages d'erreur tar."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:53.769Z",
+    "hash": "929a3c34a20887ac0e4bc03c354cf33184271a0f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

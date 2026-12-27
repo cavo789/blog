@@ -42,5 +42,15 @@
     "469": "The `resolvedUri` from the thread response uses the post's DID instead of the handle, which is required by getLikes and getRepostedBy APIs.",
     "470": "We only fetch likers if there's at least one like, and reposters if there's at least one repost — no point making an API call for zero results.",
     "474": "We use the setState callback form to merge the new likers/reposters into the existing engaged list, keeping the commenters we already fetched."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:05.401Z",
+    "hash": "bdad288e78ca43e6cb772277b32bf4cab0fc9a1d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

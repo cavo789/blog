@@ -10,5 +10,15 @@
     "4": "The username is being hardcoded as 'SA', which is SQL Server's system administrator account—this is a security risk in production code.",
     "6": "The password is being hardcoded directly in the source code—this is a major security vulnerability because anyone with access to the code can see the credentials.",
     "10": "The 'Call' keyword invokes a subroutine (a reusable function) that executes the SQL query and automatically creates a new Excel workbook populated with the results; the 'False' parameter likely means don't include headers or some similar option."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:42.532Z",
+    "hash": "3f00406f858b524d48bf79c40f93b7aa7ca8af38",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

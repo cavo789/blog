@@ -12,5 +12,15 @@
     "5": "The ${1|note,tip,warning,caution,important|} syntax means the editor will show you a dropdown menu to pick one of those five callout types when you use this snippet.",
     "6": "The ${2:title} creates a second placeholder that says 'title' — after you pick the callout type, your cursor will jump here so you can replace it with your actual title.",
     "7": "The ${3:body} is the third placeholder where your cursor will jump next, letting you fill in the main content of the callout box."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:23.961Z",
+    "hash": "aabc9908eb813b92a961ba0529991de0d1b3fcb4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

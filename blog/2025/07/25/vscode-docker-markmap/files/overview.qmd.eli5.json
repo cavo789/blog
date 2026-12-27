@@ -11,5 +11,15 @@
     "11": "Next.js is a React framework for building web applications, and Tailwind is a utility-first CSS framework for styling; they're listing the two main frontend technologies.",
     "12": "This is noting that the product will use OpenAI's API to provide AI features to users.",
     "14": "PostgreSQL is the database system they've chosen to store application data."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:49.642Z",
+    "hash": "12dd1c71e970081a8fa59195ac5fbf257948df4b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

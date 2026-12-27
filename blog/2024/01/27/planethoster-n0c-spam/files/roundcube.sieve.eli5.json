@@ -10,5 +10,20 @@
     "3": "The asterisk is a wildcard meaning 'anything', so '*.india' matches any email address ending in .india, like spam@example.india",
     "6": "This pattern matches any email sent TO a newsletter address at any domain, like incoming@newsletter.example.com",
     "7": "This matches emails FROM an address called 'newsletter' at any domain, like newsletter@example.com, which is a common pattern for marketing emails"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:04.099Z",
+    "hash": "56dd5956502077e590e2889b34491cfb31858d81",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "6": {
+        "verdict": "wrong",
+        "reason": "The pattern '*@newsletter.*' matches any local part at a domain starting with 'newsletter.', not specifically a 'newsletter' address, and the file gives no basis for saying it is about mail sent TO such an address."
+      }
+    }
   }
 }

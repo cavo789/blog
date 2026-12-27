@@ -11,5 +11,15 @@
     "2": "${CMD} is a variable (likely defined elsewhere in the Makefile) that runs the actual command; composer update regenerates the lock file based on your requirements.",
     "4": "This declares that the vendor directory depends on composer.lock — if the lock file changes, we need to reinstall packages.",
     "5": "composer install reads from the lock file and installs the exact versions specified there into the vendor directory."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:04.056Z",
+    "hash": "b997320241eb6429fca2fed0fa56fc2a6797222f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

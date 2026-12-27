@@ -15,5 +15,15 @@
     "9": "constant est le nom de la constante PHP que ce linter définit ou utilise en interne.",
     "21": "{{< partial ... >}} est une directive du générateur de site statique Hugo qui inclut le contenu d'un fichier de modèle à cet endroit.",
     "29": "Ce partial inclut le modèle pour expliquer comment configurer le linter à partir d'un fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:26.929Z",
+    "hash": "451bb78c4ae274afbad75f772248a243d6b07498",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

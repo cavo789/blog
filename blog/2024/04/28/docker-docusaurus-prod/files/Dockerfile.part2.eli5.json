@@ -11,5 +11,15 @@
     "1": "We're starting from a pre-built Node.js image (version 24) based on Alpine Linux, which is a minimal Linux distribution that keeps container sizes small.",
     "4": "FORCE_COLOR=0 tells yarn and other tools to output plain text without terminal color codes, which makes logs easier to parse and read in CI/CD systems.",
     "7": "Corepack is a Node.js feature that lets you use specific versions of yarn or npm without installing them separately — it comes built-in with Node.js."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:45.051Z",
+    "hash": "1a55ec3f1f9a81532c5628016156415c70d3cb5c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

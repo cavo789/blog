@@ -11,5 +11,15 @@
     "1": "Options -Indexes supprime la capacité du serveur à lister le contenu des répertoires quand aucun fichier index n'existe.",
     "3": "FilesMatch utilise une expression régulière pour cibler exactement les trois fichiers JSON listés — les ^ et $ assurent que seuls ces noms exacts correspondent.",
     "4": "Require all denied refuse l'accès à tous les utilisateurs sans exception pour les fichiers correspondant à la directive FilesMatch."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:37.419Z",
+    "hash": "5fb28ca2df3e433ff568e20c072403c1515b105e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

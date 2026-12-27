@@ -22,5 +22,20 @@
     "44": "This prevents the container from gaining new privileges, like escalating to root.",
     "45": "This runs the container as your user (same numeric ID) instead of as root, so even if something breaks, it can't do root-level damage.",
     "46": "This passes any arguments you gave to md-convert directly to the Docker image's entry point."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:43.778Z",
+    "hash": "484ef9a1d49bc34d4566b6d2effcf193c43af289",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "40": {
+        "verdict": "wrong",
+        "reason": "The -v mount of ${PWD} to /workspace is writable by default, so the container can modify files in the current folder, not only in /tmp and /run."
+      }
+    }
   }
 }

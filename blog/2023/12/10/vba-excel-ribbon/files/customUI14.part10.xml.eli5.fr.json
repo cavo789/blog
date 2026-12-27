@@ -12,5 +12,15 @@
     "5": "insertAfterMso positionne ce nouvel onglet après l'onglet Affichage (TabView) dans le ruban.",
     "11": "imageMso utilise une icône prédéfinie de Microsoft Office au lieu d'une image personnalisée.",
     "13": "onAction spécifie le nom de la fonction à appeler côté serveur ou dans votre macro quand l'utilisateur clique sur ce bouton."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:51.569Z",
+    "hash": "ce6b08bd9b8bff62429f63589eb30693f032c7d2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

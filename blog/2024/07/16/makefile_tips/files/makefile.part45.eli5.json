@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This line runs a shell command that grabs your Git remote URL, uses sed to convert SSH format (git@github.com:user/repo.git) to HTTPS format (https://github.com/user/repo), and then grep extracts just the base URL without the .git extension.",
     "4": "The @ symbol suppresses echoing the command itself to the terminal, so you only see the browser opening, not the command that triggered it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:31.976Z",
+    "hash": "5cb3027b975d59be5efb9fda66950e67f30a41c5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

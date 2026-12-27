@@ -14,5 +14,15 @@
     "16": "We're passing the image tag as an environment variable to docker compose so it knows which image to run for the app service.",
     "18": "This loop runs 12 times (seq 1 12 generates numbers 1 through 12), giving the app up to a minute to become healthy since each iteration sleeps 5 seconds.",
     "19": "curl -w '%{http_code}' extracts just the HTTP status code from the response, and we check if it equals 200 to confirm the health endpoint is returning success."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:19.325Z",
+    "hash": "f952fb017060e1e66f8fb4aff9e5a11a8907ec83",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

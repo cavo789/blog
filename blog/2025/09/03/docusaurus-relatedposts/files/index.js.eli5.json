@@ -11,5 +11,15 @@
     "13": "This returns a CSS class name only if we're NOT on the full blog post page (meaning we're in a list), otherwise it returns undefined so no extra margin is applied.",
     "18": "We're calling that helper function to get the appropriate class name, which will either be a margin class or undefined depending on context.",
     "25": "The double ampersand (&&) is a shortcut: only render the RelatedPosts component if isBlogPostPage is true, otherwise render nothing."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:53.479Z",
+    "hash": "d4d4b3fd33d28d30d733bd8bee6b9d93cd5e2685",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

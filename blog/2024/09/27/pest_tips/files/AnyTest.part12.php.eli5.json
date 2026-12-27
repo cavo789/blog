@@ -11,5 +11,21 @@
     "2": "The `dd()` method stands for 'dump and die' — if any assertion after this point fails, it will print out the response object so you can debug what went wrong.",
     "3": "This assertion checks that the response has a key named 'data' — like checking if an array has a particular index.",
     "4": "This chains to the 'data' property and asserts it's empty, meaning it contains no elements (or is null/false depending on context)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:57.241Z",
+    "hash": "46baf472873ff594c2c29c323e9600324a37dd01",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The `dd()` call does not dump only if a later assertion fails; it dumps and dies immediately when executed."
+    },
+    "explanations": {
+      "2": {
+        "verdict": "wrong",
+        "reason": "`dd()` dumps and dies immediately, not only if a later assertion fails."
+      }
+    }
   }
 }

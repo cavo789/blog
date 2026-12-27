@@ -14,5 +14,15 @@
     "13": "EndpointID is a unique identifier for this specific container's connection to the network.",
     "17": "IPPrefixLen of 24 means the subnet mask is 255.255.255.0, allowing 254 usable IP addresses on this network.",
     "21": "DNSNames are the hostnames other containers can use to find this one; they include both the service name and the container's ID."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:43.119Z",
+    "hash": "c1fa3cfa3af1e8e545d2e3f19e7809fcd1e5e512",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

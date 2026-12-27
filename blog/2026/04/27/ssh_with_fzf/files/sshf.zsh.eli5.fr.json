@@ -30,5 +30,24 @@
     "92": "On extrait du résultat précédent le nom d'utilisateur en trouvant la ligne qui commence par 'user ' et en récupérant le deuxième champ.",
     "94": "head -n 1 limite le résultat à une seule clé, au cas où plusieurs identityfile seraient configurées.",
     "97": "printf affiche la commande SSH qui va être exécutée, en la formatant en gras et cyan pour la rendre visible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:01.593Z",
+    "hash": "3f65c0c9266873ddbe7ca9d526ca8f1b7f39b2be",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "40": {
+        "verdict": "wrong",
+        "reason": "Line 40 contains only one substitution removing the leading '#'; the '|' to '-' replacement is on line 41, not line 40."
+      },
+      "97": {
+        "verdict": "wrong",
+        "reason": "The printed expanded 'ssh -i ... user@host' command is only a display; the code actually executes 'ssh \"$selected\"' on line 99."
+      }
+    }
   }
 }

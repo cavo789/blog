@@ -9,5 +9,15 @@
   "explanations": {
     "2": "The `$this->get('/')` simulates a web browser visiting the home page (the `/` route) and stores the server's response in a variable.",
     "3": "The `toMatchSnapshot()` method compares the actual response against a saved 'snapshot' file; if they don't match exactly, the test fails, alerting you to unexpected changes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:32.174Z",
+    "hash": "5963661970acc556ec3cbdf14d3155e6ae01a1ac",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

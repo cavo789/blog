@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The 'test -s' command checks if the file exists and has size greater than zero (not empty). The || means 'if that fails, then do this instead', so it prints the error message only if the file is missing.",
     "3": "The && means 'if the previous command succeeds, then do this', so it prints the success message only if the file actually exists and has content."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:16.750Z",
+    "hash": "f1972aaeaae8d0e69715f7e0e34ba802f9d6acae",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

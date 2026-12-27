@@ -21,5 +21,15 @@
     "106": "The aria-label uses the translate function to provide an accessible label that announces the article title when screen readers encounter this link.",
     "117": "This condition checks if there's anything to display in the metadata row (date or reading time) before rendering the paragraph container.",
     "126": "Math.ceil() rounds up the reading time to the nearest whole minute so users see '5 min read' instead of '4.7 min read'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:02.769Z",
+    "hash": "88e9caff3fa56b65637a54bdf8a9632c61bbfe1e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

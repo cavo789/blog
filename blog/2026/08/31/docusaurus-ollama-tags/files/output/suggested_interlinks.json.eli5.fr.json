@@ -13,5 +13,15 @@
     "4": "Le champ suggested_links est un tableau vide, ce qui signifie que cet article n'a aucun lien suggéré vers d'autres articles.",
     "8": "Ici, suggested_links contient un tableau avec un élément : une chaîne de caractères pointant vers un autre article markdown.",
     "16": "Cet article sur Ollama crée une relation bidirectionnelle en suggérant le lien vers l'article 004, qui lui-même suggère celui-ci."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:16.059Z",
+    "hash": "3deb8e61cc8306a4b4fcf25e1f810f6bba35cd58",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "7": "This indicates the post belongs to a series called 'Creating Docusaurus components', which might group related articles together on the site.",
     "8": "The # highlight-start and # highlight-end comments tell Docusaurus to visually emphasize or differently render the lines between them, usually in code examples or documentation displays.",
     "9": "mainTag designates 'docusaurus' as the primary category or theme for this post, probably used for filtering or organization purposes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:58.768Z",
+    "hash": "8b63a5fb8bcd8e226c98fc938f97944a691ca7ff",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

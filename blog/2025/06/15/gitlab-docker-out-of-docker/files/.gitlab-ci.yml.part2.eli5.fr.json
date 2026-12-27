@@ -12,5 +12,15 @@
     "4": "DOCKER_HOST indique au client Docker où trouver le daemon Docker — ici via un fichier socket Unix au lieu d'une connexion TCP.",
     "5": "DOCKER_TLS_CERTDIR: \"\" désactive la vérification SSL/TLS pour la communication Docker, nécessaire dans cet environnement CI car le socket Docker n'utilise pas de certificats.",
     "7": "La commande docker run crée un conteneur temporaire (--rm), monte le répertoire du projet dans /app, puis exécute phplint (un outil de vérification de syntaxe PHP) sur tous les fichiers de ce répertoire."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:58.606Z",
+    "hash": "aac03a104dd2f16b5e055f92df2e65052d1c5b8a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

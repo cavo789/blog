@@ -9,5 +9,15 @@
   "summary": "Ce document présente Contextual Canvas, une fonctionnalité qui crée un espace de travail dynamique et visuel intégré directement dans votre application principale. Elle rassemble intelligemment les informations pertinentes en fonction de votre contexte actuel, permettant de gérer plusieurs documents et tâches sans basculer entre plusieurs fenêtres ou onglets.",
   "explanations": {
     "13": "La syntaxe {{< partial ../_partials/run.md >}} est une directive de template Hugo qui inclut le contenu d'un fichier externe nommé run.md situé dans le répertoire _partials parent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:12.638Z",
+    "hash": "fe3f427223c0ae23c68e535de3b74e44a9f71e7d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

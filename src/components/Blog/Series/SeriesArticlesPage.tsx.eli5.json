@@ -16,5 +16,15 @@
     "89": "We're sorting posts newest-first by converting their date strings to timestamps and comparing them—the negative sign flips the order from oldest to newest.",
     "95": "The `translate` function is being called here to generate a page title that can be displayed in different languages, with the series name substituted into the template.",
     "164": "If we're on a translated version of the site (not the default locale), we also add an RSS feed link pointing to the source language version, which may have more articles since not everything is translated yet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:17.350Z",
+    "hash": "18bd728c99e81c60c2e1060b6f1360eb49adf9d4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

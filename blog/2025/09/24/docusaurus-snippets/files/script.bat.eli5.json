@@ -8,5 +8,15 @@
   "summary": "This is a simple batch script that prints a greeting message to the console. The first line turns off command echoing so only the output is shown, not the commands themselves, and the second line displays the text 'Hello, world!'.",
   "explanations": {
     "1": "@echo off suppresses the display of each command before it executes, so the user only sees the final output, not the underlying batch commands."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:50.439Z",
+    "hash": "2957b720b96842b1f0bd0f2723a7a91aeb2268d8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

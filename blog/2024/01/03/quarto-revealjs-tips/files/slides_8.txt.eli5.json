@@ -8,5 +8,15 @@
   "summary": "This is a Quarto slide that displays an image with the filename 'image.webp' using a special stretching effect, followed by some text. The `.r-stretch` class makes the image expand to fill available space on the slide.",
   "explanations": {
     "5": "The `{.r-stretch}` syntax at the end adds a CSS class that tells the slide engine to stretch the image to fill the available width and height of the slide container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:50.120Z",
+    "hash": "da6b763c2190e83b8d9256704e3774587c698d73",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

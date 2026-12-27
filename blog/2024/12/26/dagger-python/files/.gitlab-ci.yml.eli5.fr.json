@@ -12,5 +12,15 @@
     "8": "Le job `.dagger` hérite de `.docker` pour obtenir automatiquement la configuration Docker et les services associés, puis ajoute ses propres étapes.",
     "11": "On installe Dagger en téléchargeant et exécutant son script d'installation, en fixant sa version à 0.21.12 et en le plaçant dans /usr/local/bin pour qu'il soit accessible globalement.",
     "15": "On appelle Dagger avec le répertoire source `src` et le fichier de configuration `.config`, puis on exécute la tâche lint définie dans la configuration Dagger."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:38.679Z",
+    "hash": "37c961879883ab36470e1665e125c71ad8702f24",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -17,5 +17,15 @@
     "17": "while read -r pattern boucle sur chaque ligne (motif) en la lisant comme variable.",
     "19": "pattern=$(echo \"$pattern\" | tr -d '\"') supprime les guillemets doubles du motif pour qu'il soit utilisable dans la substitution sed.",
     "21": "sed \"s/{{ pattern }}/${pattern}/g\" remplace toutes les occurrences de {{ pattern }} par la valeur du motif actuel dans spam.template, puis ajoute le résultat à la fin du fichier roundcube.sieve."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:06.772Z",
+    "hash": "852c526d6ec31d61fcea2b71cdc541c752cda1ba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

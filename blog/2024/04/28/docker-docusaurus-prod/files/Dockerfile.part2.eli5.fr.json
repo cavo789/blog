@@ -11,5 +11,15 @@
     "1": "FROM node:24-alpine AS base crée une étape de build nommée 'base' en utilisant l'image officielle Node.js version 24 sur Alpine Linux, une distribution minimale.",
     "4": "ENV FORCE_COLOR=0 définit une variable d'environnement qui dit à yarn de ne pas utiliser les codes couleur ANSI dans sa sortie.",
     "7": "RUN corepack enable active corepack, un gestionnaire de version pour les gestionnaires de paquets (npm, yarn, pnpm) directement intégré à Node.js."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:42.564Z",
+    "hash": "ee6bc29f97ef793a3e668a6e566e07528dfe2d7b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

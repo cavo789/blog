@@ -19,5 +19,15 @@
     "117": "fzf est lancé avec --delimiter=' \\|\\|\\| ' pour découper chaque ligne à partir du séparateur ||| et --with-nth=2 pour afficher uniquement la description (la deuxième partie) dans l'interface.",
     "122": "On extrait la commande elle-même en supprimant tout ce qui suit le séparateur ||| (le %% retire le motif le plus long à partir de la fin).",
     "124": "print -rz charge la commande dans le buffer d'édition de zsh (l'option -z) sans l'exécuter, avec -r pour éviter que les caractères d'échappement comme \\n soient interprétés."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:08.532Z",
+    "hash": "00596b93a2ba92de3660af326dcce09e6a750315",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -23,5 +23,20 @@
     "203": "We grab the plain text from what the user pasted, rather than letting Vue use its default behavior.",
     "204": "This regex finds all tab characters (the whitespace character) and replaces them with commas, making pasted Excel data compatible.",
     "215": "The marked() function converts our Markdown table syntax into HTML table tags that can be displayed in a browser."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:24.312Z",
+    "hash": "05961a7eb075562007e3e9e954ea74d84e6705aa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "76": {
+        "verdict": "wrong",
+        "reason": "The assignment to $cat is evaluated unconditionally before is_file() checks it, so $cat is set whether or not the file exists."
+      }
+    }
   }
 }

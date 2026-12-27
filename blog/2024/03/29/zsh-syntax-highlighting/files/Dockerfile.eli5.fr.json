@@ -15,5 +15,15 @@
     "18": "git clone --depth=1 récupère uniquement l'historique de commit le plus récent du dépôt, ce qui accélère le téléchargement et réduit la bande passante utilisée.",
     "20": "sed -i modifie le fichier .zshrc directement en remplaçant la liste des plugins pour ajouter zsh-syntax-highlighting à côté de git.",
     "25": "CMD définit la commande par défaut lancée au démarrage du conteneur ; les drapeaux -i et -l lancent zsh en mode interactif avec des options de login."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:42.231Z",
+    "hash": "3abfaaab527673ce78432fe92776b3a854644624",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

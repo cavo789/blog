@@ -10,5 +10,15 @@
   "explanations": {
     "3": "Le paramètre $firstname a un type string, un type par défaut vide '', et la fonction retourne aussi une string. Les deux points après le type paramètre et avant les accolades indiquent le type de retour.",
     "5": "L'opérateur ternaire ? : teste si $firstname est vide: si oui affiche 'World!', sinon affiche la valeur de $firstname. Le point concatène les chaînes de caractères ensemble."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:36.023Z",
+    "hash": "887a330d74957bfd516eb65c253ea23baf832ed1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

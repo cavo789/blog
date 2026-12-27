@@ -16,5 +16,15 @@
     "80": "The -k1 flags mean 'read exactly one character without waiting for Enter', so the user just presses a single key and we respond immediately.",
     "84": "If the user pressed 'y' or 'Y', this commits using the AI-generated message as-is.",
     "85": "If the user pressed 'e' or 'E', the -e flag opens their text editor to let them modify the message before committing."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:37.371Z",
+    "hash": "9e5faaeffd24e315b0f9337f7274f4087142f805",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

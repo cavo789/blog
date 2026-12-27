@@ -12,5 +12,15 @@
     "16": "^3 signifie que Composer acceptera n'importe quelle version de Behat 3.x mais pas la version 4 ou supérieure.",
     "17": "mink-extension est un module Behat qui ajoute des capacités de simulation de navigateur web pour tester des interfaces utilisateur.",
     "18": "L'extension Chrome permet à Behat de contrôler un vrai navigateur Chrome pendant les tests, plutôt que de faire juste du parsing HTML."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:34.487Z",
+    "hash": "b0a069431b66a0cf15d358740b30214d34d00005",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

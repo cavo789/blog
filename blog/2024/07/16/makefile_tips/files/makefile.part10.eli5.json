@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This creates a target called 'helloWorld' — a named task that make can execute when you run 'make helloWorld'.",
     "2": "The @echo command prints 'Hello world' to the screen; the @ prefix tells make to run this quietly without showing the command line itself."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:20.115Z",
+    "hash": "86dc1944318c02126482b168ab3a84a2d73b2de1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

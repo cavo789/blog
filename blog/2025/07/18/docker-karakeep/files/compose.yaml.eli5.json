@@ -13,5 +13,15 @@
     "15": "The ${UID:-1000}:${GID:-1000} sets which user the container runs as—using your system's user ID and group ID if available, defaulting to 1000 if not, so file permissions work correctly.",
     "24": "The init: true setting ensures that init signals (like stop commands) are properly handled inside the container, which is especially important for browser processes.",
     "40": "The meilisearch:/meili_data creates a named Docker volume (defined at the bottom) that persists the search database between container restarts, rather than losing data each time."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:38.533Z",
+    "hash": "b4e9aee4fc1517fc93ab88e3722ccf7dfb2f2de3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

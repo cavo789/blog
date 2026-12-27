@@ -11,5 +11,15 @@
     "3": "namespace Cavo déclare que cette classe appartient à l'espace de noms Cavo, ce qui permet d'organiser le code et d'éviter les conflits de noms avec d'autres classes portant le même nom.",
     "7": "private string $name = '' déclare une propriété privée de type string avec une valeur par défaut vide ; seules les méthodes de cette classe peuvent la lire ou la modifier.",
     "10": "Le constructeur avec paramètres par défaut permet de créer un Product en passant un nom et un prix, ou de laisser ces valeurs vides si rien n'est fourni."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:25.660Z",
+    "hash": "31c48997ea521e5058b3dfccb51dd9a8d7ec410c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

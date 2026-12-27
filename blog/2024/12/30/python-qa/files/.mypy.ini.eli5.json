@@ -13,5 +13,15 @@
     "9": "This prevents mypy from assuming that variables without explicit types might be None—it requires you to be clear about when something could be empty.",
     "11": "This makes mypy stricter about comparing different types (like comparing a string to a number), catching bugs where you accidentally mix incompatible types.",
     "15": "This tells mypy which version of Python syntax and built-in types to expect, so it knows what features are available and how to interpret the code."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:27.624Z",
+    "hash": "c5dc22fe430197ee8c0d5a662877e6cd2533a508",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -20,5 +20,20 @@
     "53": "cp copie le fichier de configuration Kickstart dans le répertoire monté du conteneur Joomla.",
     "61": "cp copie le fichier de sauvegarde Joomla (.jpa) dans le conteneur pour restauration ultérieure.",
     "65": "docker compose up --detach démarre les conteneurs en arrière-plan pour que la restauration via Kickstart puisse commencer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:22.236Z",
+    "hash": "ab1520990764d9926a32c1c8ab4ea4092712b0f3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "6": {
+        "verdict": "wrong",
+        "reason": "Line 6 is 'down: stop' and contains neither '@' nor '-'; those prefixes are on the recipe line 7, not on this dependency declaration."
+      }
+    }
   }
 }

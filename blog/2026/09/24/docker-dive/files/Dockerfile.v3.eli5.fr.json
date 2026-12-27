@@ -17,5 +17,15 @@
     "23": "Copie le fichier app.py depuis la machine hôte vers le répertoire /app de l'image.",
     "25": "Définit /app comme répertoire courant pour toutes les commandes ultérieures dans le conteneur.",
     "27": "Spécifie la commande par défaut à exécuter quand le conteneur démarre — ici lancer app.py avec Python 3."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:17.818Z",
+    "hash": "eb61c8dd28bd37e0e460e552428540504240caf8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "2": "The {{#config_file}} syntax means 'if config_file has a value, show everything until the closing tag'. It's a conditional check.",
     "4": "The {{ name }} and {{ config_file }} are placeholders that will be replaced with actual values when the template is rendered.",
     "9": "The {{^config_file}} syntax means 'if config_file is empty or doesn't exist, show this section instead'. The caret (^) inverts the condition."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:23.503Z",
+    "hash": "bab56be7686c99c20ec419c9582b76b2795b81d7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

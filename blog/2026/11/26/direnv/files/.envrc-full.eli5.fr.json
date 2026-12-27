@@ -11,5 +11,20 @@
     "2": "dotenv lit le fichier .env à la racine du projet et expose toutes ses variables dans l'environnement shell courant.",
     "5": "PATH_add ajoute ./scripts au début du PATH, ce qui permet d'exécuter les scripts du répertoire scripts directement sans écrire le chemin complet.",
     "8": "export rend la variable APP_name accessible à tous les processus enfants lancés depuis ce shell, pas seulement au shell actuel."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:42.927Z",
+    "hash": "859c7eea8e6926674bc563f61bc57af2662e0594",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "8": {
+        "verdict": "wrong",
+        "reason": "The code defines APP_NAME in uppercase, not APP_name; shell variable names are case-sensitive."
+      }
+    }
   }
 }

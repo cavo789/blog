@@ -17,5 +17,16 @@
     "25": "X-XSS-Protection 1; mode=block active le filtre XSS du navigateur pour arrêter le rendu si une attaque est détectée.",
     "29": "Referrer-Policy no-referrer supprime complètement l'en-tête Referer, cachant la page source lors des requêtes sortantes.",
     "40": "Cette ligne Content-Security-Policy complète est commentée car elle est complexe et peut bloquer des ressources légitimes ; décommentez et testez en profondeur avant de l'utiliser."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:39.392Z",
+    "hash": "46c740270163a2e04ad091a980d01656a22bb888",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary claims the file activates a Content Security Policy, but the Content-Security-Policy directive on line 40 is commented out and therefore not active."
+    },
+    "explanations": {}
   }
 }

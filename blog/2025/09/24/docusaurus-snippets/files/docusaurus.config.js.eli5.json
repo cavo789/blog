@@ -10,5 +10,15 @@
     "2": "This imports a custom plugin file from a local directory that extends remark (a markdown processor) with snippet-loading functionality.",
     "12": "This array tells the build system to run our custom plugins before running the standard markdown processing plugins, ensuring our snippet loader transforms the content first.",
     "15": "This adds our imported plugin to the list of custom processors that should run early in the markdown transformation pipeline."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:03.784Z",
+    "hash": "0af6a4e3a0b06fe2001ee22cedd3ee68ba088ed4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

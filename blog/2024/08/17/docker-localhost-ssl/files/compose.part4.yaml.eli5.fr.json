@@ -15,5 +15,15 @@
     "7": "\"443:443\" mappe le port 443 du conteneur vers le port 443 de l'hôte pour le trafic HTTPS.",
     "8": "volumes permet de partager des fichiers ou dossiers entre l'hôte et le conteneur.",
     "9": "./src:/var/www/html/ synchronise le dossier src de l'hôte avec le répertoire web par défaut du serveur PHP dans le conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:16.697Z",
+    "hash": "876a2f27e764fda8a407e479fe3db229978e08d0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

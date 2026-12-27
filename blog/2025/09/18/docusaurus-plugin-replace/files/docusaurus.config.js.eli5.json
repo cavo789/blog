@@ -10,5 +10,15 @@
     "2": "This imports a custom remark plugin from a local file; remark is a markdown processor, and plugins let you transform markdown before it's converted to HTML.",
     "12": "beforeDefaultRemarkPlugins is an array where you list plugins that should run before Docusaurus's built-in markdown processors, so your custom transformations happen first.",
     "15": "remarkReplaceWords is being added to that array, meaning it will be invoked to process the blog markdown files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:12.200Z",
+    "hash": "fa393faf67b69d2fdace4577191fd7742620a363",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

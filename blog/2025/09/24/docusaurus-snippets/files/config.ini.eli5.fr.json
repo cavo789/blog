@@ -7,5 +7,15 @@
   "lang": "ini",
   "textLang": "fr",
   "summary": "Ce fichier de configuration définit les paramètres du serveur en utilisant le format INI. Il spécifie que le serveur doit écouter sur le port 8080 et se lier à l'adresse localhost, ce qui signifie que le serveur n'sera accessible que depuis la machine locale.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:47.680Z",
+    "hash": "abd08b17b4554979146a8be1d555bf4d81fc5ba7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

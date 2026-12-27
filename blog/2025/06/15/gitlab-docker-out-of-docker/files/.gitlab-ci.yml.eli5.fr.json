@@ -9,5 +9,15 @@
   "summary": "Cette configuration GitLab CI exécute une vérification de syntaxe PHP sur tous les fichiers du projet. Le script recherche chaque fichier .php et le teste avec php -l pour s'assurer qu'il n'y a pas d'erreurs de syntaxe.",
   "explanations": {
     "3": "find . -name \"*.php\" -print0 trouve tous les fichiers PHP et les sépare avec des caractères nuls au lieu d'espaces, xargs -0 les récupère par lot de 1 (-n1) pour éviter les problèmes avec les noms de fichiers contenant des espaces, et php -l vérifie la syntaxe de chaque fichier sans l'exécuter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:53.695Z",
+    "hash": "c340968bba1e7b2313e04d91761562f399963824",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

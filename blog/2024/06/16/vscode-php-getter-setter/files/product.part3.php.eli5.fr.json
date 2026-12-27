@@ -12,5 +12,15 @@
     "13": "Le setter retourne $this pour permettre l'enchaînement de méthodes (fluent interface), tu peux appeler plusieurs setters d'affilée.",
     "25": "On vérifie que le prix est positif et on lance une exception si quelqu'un essaie de passer une valeur négative.",
     "31": "Comme le premier setter, on retourne $this pour permettre l'enchaînement de mutateurs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:02.934Z",
+    "hash": "dbcf732a0ee4cc8c1deb31ebec27136dea6efdb2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

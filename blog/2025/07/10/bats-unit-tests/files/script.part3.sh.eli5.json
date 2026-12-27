@@ -9,5 +9,15 @@
   "explanations": {
     "3": "This sets a default error message if the caller didn't provide one as the second argument — the ${2:-...} syntax means 'use argument 2, but if it's empty, use this default string instead'.",
     "6": "[[ ... ]] is bash's extended test operator. The && means 'if the left side is true, run the right side', so this reads as: 'if the docker images command returns empty, then print the message and exit with code 1 (failure)'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:01.926Z",
+    "hash": "e751cefe3bd3d804a88d925e3ae42124145bc24d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -8,5 +8,15 @@
   "summary": "This is a configuration entry that defines what action to perform when the application starts up. It specifies that a new tab should be opened using a profile called 'DOS Command Prompt'.",
   "explanations": {
     "1": "The semicolon at the start is a separator or delimiter used in configuration parsing to indicate the beginning of an action. The '--profile' flag tells the system which saved profile settings to use when creating the new tab."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:14.711Z",
+    "hash": "ba5f57775a1c710b750c24eefb14bbc487c25eba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

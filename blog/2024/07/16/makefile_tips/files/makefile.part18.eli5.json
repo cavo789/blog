@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The colon after 'helloWorld' defines this as a Makefile target — a named task you can run by typing 'make helloWorld' at the command line.",
     "2": "The tab character at the start is required by Makefile syntax; it tells Make that this line is a command to execute, not part of the target declaration. Without it, Make will error out."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:01.027Z",
+    "hash": "5a2988de44c07a8b2486acda608fb5c83d4f5403",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "4": "Les parenthèses créent un sous-shell, une sorte d'environnement isolé où les variables comme MY_PASSWORD ne pollueront pas le shell parent après la fin du script.",
     "5": "La variable MY_PASSWORD contient le mot de passe utilisé pour dériver la clé de chiffrement via pbkdf2.",
     "6": "docker run lance un conteneur jetable (--rm); -it active le mode interactif; -v monte le répertoire courant comme /data dans le conteneur; -w /data change le répertoire courant; -u \"$(id -u):$(id -g)\" exécute la commande avec l'ID utilisateur et groupe de l'hôte pour éviter les problèmes de permissions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:19.955Z",
+    "hash": "1d4f0e32ae097967d746ed38a82f31345b40a6b2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "summary": "Ce snippet de configuration Docker Compose monte le répertoire SSH de la machine hôte dans le conteneur pour que l'utilisateur christophe puisse accéder aux clés SSH. Cela permet au conteneur d'utiliser l'authentification SSH sans dupliquer les credentials.",
   "explanations": {
     "7": "${HOME} est une variable d'environnement qui se développe au chemin du répertoire personnel de l'utilisateur sur la machine hôte — ici on monte son dossier .ssh vers /christophe/.ssh à l'intérieur du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:14.442Z",
+    "hash": "070c6f89c2d07d132dd4ae689a604b2999fee0ae",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -18,5 +18,15 @@
     "91": "Jerk is the sum of absolute changes across all three axes, divided by elapsed time, then multiplied by 1000 to convert from per-millisecond to per-second.",
     "98": "We only trigger the Easter egg if both conditions are met: the jerk exceeds our shake threshold AND enough time has passed since the last trigger (cooldown prevents rapid retriggering).",
     "112": "This cleanup effect ensures timers are cleared on component unmount, preventing memory leaks and callbacks firing after the component is gone."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:17.150Z",
+    "hash": "2837ee582729334f8a8d45aa9d2d41137aa30809",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

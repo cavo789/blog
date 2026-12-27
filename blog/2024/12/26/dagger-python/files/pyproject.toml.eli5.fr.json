@@ -11,5 +11,15 @@
     "3": "exclude=[] vide la liste des fichiers/répertoires que Ruff ignorerait normalement, forçant l'outil à analyser tout le code du projet.",
     "6": "line-length = 120 définit la largeur maximale autorisée pour une ligne de code avant que Ruff ne signale un dépassement.",
     "7": "indent-width = 4 spécifie que chaque niveau d'indentation doit représenter 4 espaces (la convention standard Python)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:19.214Z",
+    "hash": "ddb9f00d0bc00188255fbb5548b427a5cc77a38f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

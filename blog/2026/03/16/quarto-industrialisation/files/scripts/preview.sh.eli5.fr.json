@@ -11,5 +11,15 @@
     "2": "set -euo pipefail configure le shell pour arrêter immédiatement en cas d'erreur (-e), rejeter les variables non définies (-u), et propager les erreurs dans les pipelines (-o pipefail).",
     "3": "echo -e active l'interprétation des séquences d'échappement comme \\e[1;34m (couleur bleue gras) et \\e[0m (réinitialisation du formatage), permettant d'afficher du texte coloré dans le terminal.",
     "7": "--host 0.0.0.0 expose le serveur sur toutes les interfaces réseau (pas seulement localhost), tandis que --no-browser empêche l'ouverture automatique du navigateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:06.197Z",
+    "hash": "9f4b0ac6eaa1cb4e7a9df29461495bc0fa50ae0b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

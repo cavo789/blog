@@ -13,5 +13,15 @@
     "4": "The ISO 8601 timestamp records exactly when this metadata was created, useful for knowing if the information is fresh.",
     "6": "This is the hash (a digital fingerprint) of the source file, used to detect if the original document has changed since this metadata was generated.",
     "10": "An anchor is like a bookmark within a webpage — it points to a specific heading or section so you can link directly to that part of the article."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:40.134Z",
+    "hash": "b71bf9129296ca027f58d0e01a0f2ff253644c80",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "7": "This calls the Rector configuration setup and returns an object that we'll chain method calls onto to customize its behavior.",
     "13": "This enables Rector's PHP 8.2-specific rules so it can modernize code to take advantage of PHP 8.2 features.",
     "14": "These three preset rulesets enable automatic fixes: codeQuality improves code style and patterns, deadCode removes unused variables and functions, and typeDeclarations adds missing type hints throughout the code."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:30.618Z",
+    "hash": "1efb7703d5dd805263c8ad6b07784fe566262851",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

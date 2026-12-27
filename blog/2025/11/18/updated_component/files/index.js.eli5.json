@@ -11,5 +11,15 @@
     "6": "This custom hook gives us two pieces of information: the blog post's metadata (like title, date, front matter) and a boolean flag telling us if we're currently viewing the full blog post page versus a preview or list.",
     "12": "The && operator here means 'only render the following JSX if isBlogPostPage is true', which prevents showing the Updated component on list views or previews.",
     "15": "This passes the updates array from the blog post's front matter (metadata stored at the top of the markdown file) to the Updated component so it can display the update history."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:35.356Z",
+    "hash": "dc34f61f88ba653d7a2b3d12a0090156f8e302ed",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

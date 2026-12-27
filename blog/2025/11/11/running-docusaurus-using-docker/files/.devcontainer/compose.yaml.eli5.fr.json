@@ -14,5 +14,15 @@
     "17": "node_modules:/opt/docusaurus/node_modules crée un volume nommé qui persiste les dépendances npm entre les redémarrages, évitant une réinstallation complète.",
     "19": "sleep infinity garde le conteneur docusaurus actif indéfiniment pour qu'on puisse y exécuter des commandes, plutôt que de quitter immédiatement.",
     "25": "langtool_languageModel=/ngrams configure languagetool pour utiliser le dossier /ngrams (monté via le volume) pour stocker ses modèles de langue."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:17.832Z",
+    "hash": "6d436f8a0b0f5fe6b7556e37eb7743093dba8153",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

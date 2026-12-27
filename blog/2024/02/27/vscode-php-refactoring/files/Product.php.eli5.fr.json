@@ -13,5 +13,15 @@
     "10": "Le constructeur accepte un nom et un prix optionnels (avec des valeurs par défaut) et les passe aux setters pour initialiser l'objet.",
     "20": "void signifie que cette méthode ne retourne rien, elle modifie simplement l'état interne de l'objet.",
     "24": "float est le type de retour, garantissant que getProductPrice() retourne toujours un nombre décimal."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:29.704Z",
+    "hash": "e08e44f70fe210ce8634d1b73e44d86a9972dae1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

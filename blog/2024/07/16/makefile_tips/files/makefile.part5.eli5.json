@@ -11,5 +11,15 @@
     "2": "The @ symbol suppresses echoing the command itself to the console, so only the echo output appears.",
     "5": "Similar to line 1, but inverted logic: this tests if the folder exists; if it does, the test succeeds and we echo 'yes', then compare that output to the string 'yes'.",
     "6": "Same as line 2: @ prevents Makefile from printing the echo command, only its output."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:35.743Z",
+    "hash": "2ae5557a066c7873629b2c7ac1b3fd3baaf74eb7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

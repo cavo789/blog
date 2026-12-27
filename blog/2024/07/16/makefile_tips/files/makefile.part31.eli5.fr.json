@@ -9,5 +9,15 @@
   "summary": "Cette cible Makefile exécute la commande composer update avec le flag --no-interaction pour mettre à jour les dépendances PHP du projet sans attendre d'entrée utilisateur.",
   "explanations": {
     "2": "${CMD} est une variable qui référence la commande shell à exécuter, et --no-interaction empêche composer de poser des questions interactives pendant la mise à jour."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:02.373Z",
+    "hash": "2db42985bd86a801ce35cb4ea37017f24e7bb1fb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

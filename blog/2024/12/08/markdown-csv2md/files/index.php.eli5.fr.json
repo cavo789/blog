@@ -21,5 +21,15 @@
     "195": "window.atob décode la réponse base64 du serveur pour récupérer le Markdown lisible.",
     "203": "event.clipboardData.getData('Text') récupère le texte brut depuis le presse-papiers lors d'un collage.",
     "204": "replace(/\t/g, ',') remplace globalement tous les caractères de tabulation par des virgules, utile quand on copie depuis Excel."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:16.960Z",
+    "hash": "73187085af76465a4694052618aace9ccd4bc988",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

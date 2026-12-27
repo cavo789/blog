@@ -10,5 +10,15 @@
   "explanations": {
     "3": "list[dict[str, str]] est une annotation de type qui dit : cette variable contient une liste, et chaque élément est un dictionnaire dont les clés et les valeurs sont toutes des chaînes de caractères.",
     "16": "openapi_tags=tags_metadata enregistre tes métadonnées auprès de FastAPI pour que la documentation OpenAPI/Swagger les utilise quand elle génère l'interface interactive."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:30.958Z",
+    "hash": "f3e6fa21f2a0cf6b0457b8fc58beb1d510a42308",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

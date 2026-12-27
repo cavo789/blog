@@ -15,5 +15,15 @@
     "28": "py-version = 3.13.0 spécifie que ce projet cible Python 3.13.0, ce qui permet à pylint d'adapter ses vérifications à cette version spécifique.",
     "31": "fail-under=9.50 configure pylint pour échouer (retourner une erreur) si la note de qualité globale du code descend sous 9.50/10.",
     "34": "max-line-length=120 limite la longueur maximale d'une ligne de code à 120 caractères."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:35.366Z",
+    "hash": "fbc223e2bc2541976f4e54f566d80725e19445b7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

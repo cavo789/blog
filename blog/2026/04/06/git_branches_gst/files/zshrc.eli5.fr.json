@@ -17,5 +17,20 @@
     "30": "unalias gst 2>/dev/null supprime d'abord tout alias existant nommé gst pour éviter les conflits.",
     "34": "return $? retourne le code d'exit de la dernière commande (git status) pour que gst se comporte exactement comme git status du point de vue du shell.",
     "38": "chpwd() est une fonction spéciale de Zsh qui s'exécute automatiquement chaque fois que vous changez de répertoire avec cd."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:23.894Z",
+    "hash": "f5a85918ce809f633403ec031d81c2fbf4a64dcb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "22": {
+        "verdict": "wrong",
+        "reason": "The explanation says the least recent comes first with '-', but --sort=-committerdate sorts descending, so the most recently modified branches come first."
+      }
+    }
   }
 }

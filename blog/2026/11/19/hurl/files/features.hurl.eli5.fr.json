@@ -16,5 +16,15 @@
     "24": "matches est un opérateur qui vérifie que la valeur correspond à une expression régulière — ici on s'assure que l'UUID généré a le bon format.",
     "40": "La section [Options] modifie le comportement de la requête ; location: true indique de suivre automatiquement les redirections HTTP.",
     "45": "redirects count permet de vérifier combien de sauts entre serveurs ont eu lieu avant d'arriver à la réponse finale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:39.336Z",
+    "hash": "fcf4b751f56b2466cdb64c7187fb71e817432500",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -8,5 +8,15 @@
   "summary": "This is a YAML configuration file for a Reveal.js presentation that sets up metadata like the title and author, and configures how the presentation should be rendered with a custom logo, stylesheet, image resources, and a JavaScript file.",
   "explanations": {
     "5": "Instead of a static date, 'last-modified' tells the system to automatically use the file's last modification date."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:08.912Z",
+    "hash": "453043660fb6b1c741e282f57745804494f31a5c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

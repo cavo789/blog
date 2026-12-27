@@ -14,5 +14,16 @@
     "18": "auth_data:/data crée un volume persistant nommé qui survit à l'arrêt et redémarrage du conteneur, garantissant que les données d'authentification ne sont pas perdues.",
     "24": "Cette variable d'environnement communique à user-service l'adresse du service Redis ; redis est résolvable par DNS Docker car les deux services partagent le réseau database.",
     "31": "Le mot de passe PostgreSQL est défini en clair à titre d'exemple, mais en production cela doit provenir de secrets ou d'un fichier .env non commité."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:05.535Z",
+    "hash": "67dc684345afa0ebe9dab22eb7e2b6a32b2f234f",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file defines six services (nginx-proxy, api-gateway, auth-service, user-service, db-primary, redis-cache), not five."
+    },
+    "explanations": {}
   }
 }

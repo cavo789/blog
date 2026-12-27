@@ -9,5 +9,15 @@
   "explanations": {
     "2": "@sensible-browser is a command that detects and launches your system's default web browser with the given URL; the @ prefix suppresses the command itself from being printed to the terminal.",
     "3": "@echo prints the text to the terminal; the @ prefix keeps Make from echoing the echo command itself, showing only the message."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:26.971Z",
+    "hash": "320f835c9c464c3a1eda438ee94e15e48cd5bf59",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

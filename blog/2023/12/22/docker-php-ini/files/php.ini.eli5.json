@@ -11,5 +11,15 @@
     "3": "Sets the maximum size of a single file that can be uploaded; both this and post_max_size need to be at least 500M for 500M files to work.",
     "4": "Sets the maximum size of all data sent in a single HTTP POST request; it must be at least as large as upload_max_filesize or uploads will fail.",
     "5": "Allows PHP scripts to run for up to 600 seconds (10 minutes) before the server forcefully stops them; useful for long-running operations like large file processing."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:00.387Z",
+    "hash": "4c501749527e462e19018447741d66204e8f9b03",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

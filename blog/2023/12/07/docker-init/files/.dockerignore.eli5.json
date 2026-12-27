@@ -11,5 +11,15 @@
     "8": "This comment with //highlight-next-line is a marker for documentation or tutorials to draw attention to the line that follows.",
     "27": "The exclamation mark reverses the previous exclusion rule—this tells Docker to NOT ignore composer.json files, even though a previous pattern might have excluded them.",
     "30": "This excludes Dockerfile and any similar files (like Dockerfile.prod), using the * wildcard to match variations."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:34.983Z",
+    "hash": "07cc5bd471545bfa878392337e90a7315463e3f7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

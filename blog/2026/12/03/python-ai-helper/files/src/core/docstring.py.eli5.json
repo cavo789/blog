@@ -23,5 +23,15 @@
     "64": "We apply the transformer to the parsed code tree, which injects our docstring at the top and removes the old one if needed.",
     "67": "We pipe the modified code through ruff (a code formatter) via subprocess to ensure consistent formatting before writing.",
     "69": "The input parameter passes our modified code as a string to ruff's stdin, and text=True tells subprocess to treat it as text not bytes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:09.608Z",
+    "hash": "6dc96df761f29bb6bf48778e8b72a15338dba549",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

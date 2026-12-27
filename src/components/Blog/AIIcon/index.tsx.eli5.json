@@ -11,5 +11,15 @@
     "8": "className applies a CSS class from the imported styles module, which contains the styling rules for the aiIcon container.",
     "9": "The translate() function prepares a string for translation by assigning it a unique ID and providing a default English message—Docusaurus uses this ID to find translated versions in other languages.",
     "33": "The Translate component wraps text that should be translatable; the id attribute lets Docusaurus match it to translations, while the children (the text inside) serve as the default English version."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:46.104Z",
+    "hash": "1391b67bee6eb182182b9363b4d7cf5b83505598",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

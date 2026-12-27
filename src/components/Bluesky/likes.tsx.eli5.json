@@ -15,5 +15,15 @@
     "66": "The `??` operator means 'use this value if the left side is null or undefined, otherwise use the left side'—here we default reposts to 0 if it's null for display purposes.",
     "80": "The zIndex is set dynamically so earlier avatars in the list appear on top visually, creating a nice overlapping effect.",
     "81": "The title attribute creates a tooltip that describes what this specific person did—like 'Alice (@alice_handle) liked and commented on this post'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:42.630Z",
+    "hash": "5f09d88368b2e6b6093e37cb02de705b910b53dd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

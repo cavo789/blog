@@ -12,5 +12,15 @@
     "3": "The `with()` method provides an array of data sets; the test callback will execute once for each array.",
     "4": "This is the first data set being passed in—a name and corresponding email address.",
     "5": "This is the second data set—the test will run again with these values instead."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:08.848Z",
+    "hash": "af95163a2e3de8fff378010566558648886db453",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

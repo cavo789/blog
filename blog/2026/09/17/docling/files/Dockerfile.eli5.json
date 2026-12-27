@@ -18,5 +18,15 @@
     "42": "The --mount=type=cache directive tells Docker to cache pip's download folder between builds without storing it in the final image layer, speeding up rebuilds.",
     "51": "docling-tools models download fetches pre-trained AI models for document layout recognition, table extraction, and OCR and stores them in the DOCLING_ARTIFACTS_PATH location.",
     "55": "chmod -R a+rX makes the downloaded models readable by all users while keeping directories executable so they can be traversed, important since the app runs as the unprivileged 'developer' user."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:49.900Z",
+    "hash": "f17e0263d0ec53744e6be54b1b36d7ec4b3a7204",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "9": "The `beforeDefaultRemarkPlugins` array tells the system to run this custom image transformer plugin *before* any built-in image plugins run, giving it first chance to modify images.",
     "12": "This closing paren and comma finishes passing the configuration object as the second argument to the 'classic' preset — the preset name is the first argument in the array."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:49.551Z",
+    "hash": "bfa94c6be028725659850276cc8a17bb375246a6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

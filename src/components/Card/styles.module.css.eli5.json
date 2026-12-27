@@ -13,5 +13,15 @@
     "7": "text-overflow: ellipsis adds the three dots (…) at the end when text gets cut off, so users know there's more content.",
     "10": "max-height calculates the physical height: 3 lines × 1.5em per line = 4.5em total, which gives the browser a hard pixel limit to respect.",
     "11": "line-height: 1.5em sets the height of each line of text to 1.5em, which is used in the max-height calculation above."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:23.049Z",
+    "hash": "b7f81d6267d932016935326b6fa261ac93cfe0c2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

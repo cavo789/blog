@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The minus sign means this line existed in the old version but is being removed.",
     "2": "The plus sign means this line is new and being added in the updated version."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:45.835Z",
+    "hash": "8ab0b25bf124a02d57d0d65942b1dda89ffe2cd0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

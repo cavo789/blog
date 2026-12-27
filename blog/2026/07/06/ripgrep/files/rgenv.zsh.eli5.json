@@ -10,5 +10,15 @@
     "3": "This stores the first argument (the variable name you're searching for) in a local variable so we can use it later.",
     "5": "This checks if the variable is empty—meaning the user didn't provide a name to search for.",
     "11": "This tells ripgrep to treat files ending in .env, .cfg, .ini, or .conf as a new file type called 'config' so it knows to search inside them."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:04.719Z",
+    "hash": "9ab056e0ebe1bc313876063b808df9f65a957156",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

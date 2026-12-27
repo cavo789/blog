@@ -13,5 +13,15 @@
     "14": "This runs the container as your user (not root) by passing your user ID and group ID, so when yq modifies files with the -i flag, you remain the owner instead of root owning them.",
     "15": "This mounts your current working directory (PWD) as '/workdir' inside the container, so yq can access and edit your files.",
     "16": "The '\"$@\"' passes all arguments you give to the yq function directly to the docker command, so 'yq myfile.yaml' becomes 'docker run ... mikefarah/yq:4 myfile.yaml'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:40.799Z",
+    "hash": "e9251c79406c07f764aa0a472ed912cf9ddd1365",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

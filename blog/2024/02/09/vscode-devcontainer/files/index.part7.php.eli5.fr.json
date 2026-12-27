@@ -10,5 +10,15 @@
   "explanations": {
     "3": "Le paramètre $firstname a un type string déclaré, et il possède une valeur par défaut vide \"\", ce qui rend l'argument optionnel lors de l'appel de la fonction. Le : string indique que la fonction retournera toujours une chaîne de caractères.",
     "5": "L'opérateur ternaire ? : teste si $firstname est vide ; si c'est le cas, il retourne \"World!\", sinon il retourne la valeur de $firstname. Le point . concatène les chaînes ensemble."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:09.008Z",
+    "hash": "4bcc0d1de2a818454d273968be5a00c5e897d327",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -24,5 +24,20 @@
     "92": "Cette commande ajoute un prompt bash personnalisé et coloré affichant le nom du conteneur, 'DEV', l'utilisateur courant et le répertoire.",
     "98": "SNIPPET stocke un fragment de commande bash qui sera ajouté au fichier de configuration ; il configure l'historique bash pour être sauvegardé dans un fichier persistant.",
     "102": "Cette ligne ajoute le même snippet une deuxième fois au bashrc (probablement une erreur de copier-coller involontaire)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:22.170Z",
+    "hash": "27615aacb18bbccab70fbf42cec4084a1968d229",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "30": {
+        "verdict": "wrong",
+        "reason": "The base image is Debian-based python:*-slim using apt-get, not Alpine/apk, so no APK packages are downloaded or cached by this mount."
+      }
+    }
   }
 }

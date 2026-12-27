@@ -9,5 +9,20 @@
   "explanations": {
     "8": "The square brackets and parentheses create a Markdown link that will render as clickable text 'Jupyter' pointing to the URL in parentheses.",
     "9": "Similar to line 8, this creates a Markdown link for Knitr, but uses angle brackets around the URL because the URL contains parentheses that would otherwise confuse the Markdown parser."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:02.808Z",
+    "hash": "e26cff7373c56163389391748e872250f6312e6a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "9": {
+        "verdict": "wrong",
+        "reason": "The URL https://yihui.name/knitr contains no parentheses, so angle brackets are not needed to avoid confusing the Markdown parser."
+      }
+    }
   }
 }

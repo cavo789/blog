@@ -16,5 +16,15 @@
     "74": "We're building a human-readable string that combines the published article count with a draft count suffix, both using the translate function to support multiple languages.",
     "79": "If there are no draft posts, we skip adding the 'in progress' section entirely; otherwise we append it with a bullet separator.",
     "93": "We use the first post's image if available, otherwise fall back to the default image provided when calling this function."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:49.661Z",
+    "hash": "ffe7956c3d8fb35b280527e09f1c990361d34082",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

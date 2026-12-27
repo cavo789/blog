@@ -14,5 +14,15 @@
     "42": "This extracts the HTML URL link to the workflow run so you can view it in a browser.",
     "67": "This is checking if the workflow's conclusion field equals the string 'failure', essentially asking 'did this CI run fail?'.",
     "88": "This schedules the workflow to run automatically at regular intervals defined by the 'hours' field — meaning it will check GitHub periodically rather than only when manually triggered."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:24.376Z",
+    "hash": "fe9594d0bca8ddb3a244b261b7eb8a4f370be82d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "59": "This picks a random index between 0 and the number of messages, then uses `Math.floor()` to round down to a whole number so we get a valid array index.",
     "63": "This builds the correct image URL based on the site's base path, so the image works whether you're visiting the site at the root or in a subdirectory.",
     "70": "The `useEffect` runs after the component renders and automatically opens the command palette (search tool) with the guessed search term from the failed URL."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:38.655Z",
+    "hash": "353ee78eb04dbab65ef9fe4fde236193a5f5b3d2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

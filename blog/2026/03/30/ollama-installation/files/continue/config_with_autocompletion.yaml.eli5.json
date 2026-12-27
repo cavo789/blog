@@ -11,5 +11,15 @@
     "6": "Provider is the service that runs the AI model — in this case, Ollama, which runs models locally on your machine rather than sending requests to the cloud.",
     "8": "The apiBase is the network address where the Ollama server is listening; 127.0.0.1 means localhost (your own computer) and 11434 is the port number it uses.",
     "9": "Roles define what tasks this model is available for — this model can handle both chat conversations and text editing operations."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:03.949Z",
+    "hash": "4ac8b090eb747c2d33d8876dc9b7491dce2d87fd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

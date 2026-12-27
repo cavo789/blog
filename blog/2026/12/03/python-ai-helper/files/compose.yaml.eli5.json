@@ -17,5 +17,16 @@
     "18": "The ':ro' suffix means 'read-only', so the container can read the source code but cannot modify it even if the application tries.",
     "21": "${MOUNT_SRC} is a variable you must define (like 'export MOUNT_SRC=/path/to/project') before running docker-compose, telling it which project directory to analyze.",
     "23": "This tells the application where to find the Ollama AI service; 'host.docker.internal' is Docker's special hostname for reaching services on your host machine."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:35.069Z",
+    "hash": "9d0bd4e2c7b67d38f103e86aab7e9457717f241e",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary claims the project is mounted as a read-only volume, but line 21 `${MOUNT_SRC}:/app/project` has no `:ro` suffix, so it is writable."
+    },
+    "explanations": {}
   }
 }

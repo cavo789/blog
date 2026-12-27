@@ -12,5 +12,15 @@
     "7": "Même vérification pour FOLDER_COMPARE_WITH : si le dossier n'existe pas, affichage d'un message d'erreur et sortie du script.",
     "9": "printf affiche un message informatif en bleu indiquant quels dossiers vont être comparés ; les séquences \\033 sont des codes ANSI pour la couleur du terminal.",
     "11": "pushd change le répertoire courant vers FOLDER_SOURCE (en masquant le résultat avec > /dev/null), lance diff pour comparer, puis popd revient au répertoire précédent ; LC_ALL=C force un tri cohérent indépendant de la locale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:09.377Z",
+    "hash": "40831a33d0acb7d5e70b6a9fe3313fc652dd28de",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

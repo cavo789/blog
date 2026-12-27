@@ -6,5 +6,15 @@
   "sourceHash": "88b442ccf2257c3a7e2cfdc9e45a2044aa08e224",
   "lang": "python",
   "summary": "This script simply prints two string messages to the console using Python's print function. It demonstrates basic output in Python.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:03.069Z",
+    "hash": "a863e18843c1919744f3f54c7ff47b32785c6138",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

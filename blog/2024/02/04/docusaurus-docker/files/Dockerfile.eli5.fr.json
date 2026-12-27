@@ -13,5 +13,15 @@
     "10": "yarn install télécharge et installe toutes les dépendances du projet listées dans package.json et yarn.lock.",
     "12": "COPY . . copie tous les fichiers du contexte de build (ton répertoire local) dans le répertoire /app du conteneur.",
     "14": "--host 0.0.0.0 expose le serveur de développement sur toutes les adresses IP disponibles du conteneur, ce qui le rend accessible de l'extérieur plutôt que seulement en local."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:41.371Z",
+    "hash": "63cfdd12275bbf6836446e33665149e72be218c3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

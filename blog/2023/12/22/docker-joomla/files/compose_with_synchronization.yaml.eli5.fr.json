@@ -16,5 +16,15 @@
     "28": "Ce test de santé utilise mysqladmin ping pour vérifier que MySQL est prêt ; Docker attend que cette vérification réussisse avant de démarrer Joomla.",
     "32": "${UID:-1000}:${GID:-1000} ici assure que MySQL s'exécute également avec tes permissions utilisateur pour éviter les problèmes d'accès aux fichiers.",
     "36": "./db:/var/lib/mysql mappe le dossier local db vers le répertoire MySQL, garantissant que ta base de données persiste même si le conteneur est arrêté."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:35.469Z",
+    "hash": "6e4b81cdb2404710afb29d3c665647662db90777",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "1": "FROM works like in Docker — it specifies which base model to start customizing; qwen2.5-coder:3b means the 3-billion-parameter version of Qwen's coding model.",
     "4": "PARAMETER num_ctx sets how many tokens the model can consider at once; 4096 is much smaller than typical defaults, trading some flexibility for lower memory usage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:16.706Z",
+    "hash": "e449661e4958e5d7443f916fb3b560f78057915a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

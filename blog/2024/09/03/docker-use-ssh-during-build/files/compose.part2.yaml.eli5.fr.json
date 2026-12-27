@@ -9,5 +9,15 @@
   "summary": "Ce fichier YAML définit un secret nommé a_secret_name qui sera chargé à partir du contenu d'un fichier existant appelé existing_file. C'est typiquement utilisé dans les orchestrateurs de conteneurs comme Docker Swarm ou Kubernetes pour gérer des données sensibles.",
   "explanations": {
     "3": "La clé file indique que la valeur du secret provient du fichier existing_file plutôt que d'être écrite directement dans la configuration."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:58.956Z",
+    "hash": "37006d52a0142e1435c131f13c76736ce15050d2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

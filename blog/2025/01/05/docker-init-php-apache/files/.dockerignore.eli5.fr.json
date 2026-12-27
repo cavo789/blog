@@ -7,5 +7,16 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce fichier .gitignore indique à Git d'ignorer complètement le répertoire .git et son contenu. C'est une configuration standard pour éviter que Git ne suive sa propre structure interne, ce qui causerait des problèmes de versioning.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:10.911Z",
+    "hash": "8acc946d8f9ceb929ec5f90e0be8b027be68d7b6",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file is a .dockerignore, not a .gitignore, so it instructs Docker to exclude **/.git from the build context, not Git to ignore its own directory."
+    },
+    "explanations": {}
+  }
 }

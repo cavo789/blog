@@ -9,5 +9,15 @@
   "summary": "Ce fichier de configuration Docker Compose définit un service nommé joomla. La ligne 2 contient un commentaire de highlight qui indique à l'outil de documentation de mettre en évidence la ligne suivante dans le rendu final.",
   "explanations": {
     "2": "Le commentaire // highlight-next-line est une directive spéciale utilisée par des outils comme Docusaurus pour mettre visuellement en avant la ligne joomla: dans la documentation générée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:25.271Z",
+    "hash": "15acbbf6adaea4889dc389ccac059630131dd5a3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

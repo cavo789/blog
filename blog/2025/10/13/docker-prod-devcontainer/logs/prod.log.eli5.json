@@ -15,5 +15,15 @@
     "18": "Setting 'default' to null means the service uses the default network but doesn't add any custom configuration to it.",
     "20": "The 'mode: ingress' means the port is published at the gateway level, making it accessible from outside the Docker host.",
     "26": "The 'user' specifies which user ID and group ID the container's processes will run as; '1001:1001' is a non-root user for security."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:40.034Z",
+    "hash": "6d6d82479fe2113f7c466478917a62a242666418",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

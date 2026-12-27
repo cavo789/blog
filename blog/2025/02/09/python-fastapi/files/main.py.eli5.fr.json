@@ -11,5 +11,15 @@
     "3": "FastAPI() crée une nouvelle instance d'application web — c'est le point de départ de tout serveur FastAPI.",
     "5": "@app.get(\"/\") est un décorateur qui dit à FastAPI que la fonction en dessous doit répondre aux requêtes GET sur le chemin /.",
     "7": "return {...} envoie automatiquement ce dictionnaire Python au client sous forme de JSON."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:42.930Z",
+    "hash": "5e532aae05095ecc2fa053cf8d81fef7690fd945",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

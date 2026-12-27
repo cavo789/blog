@@ -10,5 +10,15 @@
     "10": "Object.values() extracts all the icon collections from the object, then forEach() registers each one with Iconify's addCollection function so the icons are ready to use immediately.",
     "23": "This destructures the aria-label prop but renames it to ariaLabel (without the dash) because JavaScript variable names can't have hyphens.",
     "28": "The 'ssr' prop tells the Iconify component to render the SVG directly on the server instead of waiting to fetch it, preventing the mismatch between server and browser output."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:48.487Z",
+    "hash": "d208688ce5088f40d18349d3b212254634f66f67",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

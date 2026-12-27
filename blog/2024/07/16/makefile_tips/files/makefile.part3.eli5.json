@@ -9,5 +9,15 @@
   "explanations": {
     "1": "wildcard is a Makefile function that expands to the list of files matching a pattern—here it looks for .env. The ifneq checks if the result is not equal to an empty string, meaning the file exists.",
     "2": "include tells Make to read and process another file as if its contents were written here, making any variables defined in .env available in this Makefile."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:57.105Z",
+    "hash": "c9e67094f1807d3c92a4780dec5eeff44319db35",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

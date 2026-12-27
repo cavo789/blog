@@ -11,5 +11,20 @@
     "14": "We trim whitespace from the edges and convert everything to lowercase so 'The Best Thing' becomes 'the best thing'.",
     "18": "This regex replaces any sequence of one or more characters that aren't letters or digits with a single dash, so 'the best-thing!' becomes 'the-best-thing'.",
     "19": "We cast the result to a string (in case preg_replace returns null) and trim any dashes from the start and end, so 'the-best-thing' stays 'the-best-thing' but '-the-best-thing-' becomes 'the-best-thing'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:09.666Z",
+    "hash": "dc3e6d46e4a4fb6f19fe0a6416d2ba02436f8836",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "3": {
+        "verdict": "wrong",
+        "reason": "strict_types=1 affects type coercion for calls made from this file, not whether parameters and return types declared in this file must be strictly typed."
+      }
+    }
   }
 }

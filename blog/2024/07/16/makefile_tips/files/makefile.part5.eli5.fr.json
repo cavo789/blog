@@ -11,5 +11,15 @@
     "1": "$(shell ...) exécute une commande shell et retourne son résultat. Ici on teste si vendor/a/b/c existe avec test -e, et on affiche 'no' seulement si le test échoue (le dossier n'existe pas).",
     "2": "Le symbole @ supprime l'affichage de la commande elle-même dans le terminal, on ne voit que son output.",
     "5": "Semblable à la ligne 1, mais cette fois on affiche 'yes' si le test réussit (le dossier existe)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:33.992Z",
+    "hash": "0e1d5b8f2f909b643c9e08697807a537bb89f31e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

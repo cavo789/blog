@@ -13,5 +13,15 @@
     "8": "content définit le texte à afficher — \\1F9AB est le code Unicode de l'emoji suricate, et \\2014 crée un tiret cadratin.",
     "9": "position: fixed fait en sorte que le message reste toujours au même endroit sur chaque page imprimée, indépendamment du scroll.",
     "10": "bottom: 10px positionne le message à 10 pixels du bas de la page imprimée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:21.065Z",
+    "hash": "8a4011d4cd3ae4906b03b51ba5b2adeb8787a1b8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

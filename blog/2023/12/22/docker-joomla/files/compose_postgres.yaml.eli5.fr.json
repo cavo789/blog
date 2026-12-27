@@ -14,5 +14,15 @@
     "11": "JOOMLA_DB_HOST=joomladb pointe vers le nom du service de base de données ; Docker résout automatiquement ce nom en adresse IP interne.",
     "19": "depends_on assure que le service joomladb démarre avant joomla, même si cela ne garantit pas que la base de données est prête.",
     "24": "postgres:17-alpine utilise une image PostgreSQL optimisée et légère basée sur Alpine Linux."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:15.636Z",
+    "hash": "81a4d8a001f39d6948347edfec80a00851552e2d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -17,5 +17,15 @@
     "27": "assert_success affirme que la commande précédente a retourné un code de sortie 0 (succès).",
     "30": "assert_output vérifie que la sortie de la commande est exactement une chaîne vide.",
     "43": "assert_failure 1 affirme que la commande a échoué avec le code d'erreur 1."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:29.629Z",
+    "hash": "212cb00dcc21dd4738601494cbdac2cd4d409f16",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

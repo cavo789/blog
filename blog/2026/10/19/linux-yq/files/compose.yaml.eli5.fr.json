@@ -12,5 +12,15 @@
     "10": "Le suffixe ':ro' signifie 'read-only' : le répertoire ./html sera accessible dans le conteneur mais ne pourra pas être modifié depuis l'intérieur.",
     "11": "depends_on indique que le service web ne doit pas démarrer avant que db soit lancé, pour éviter les erreurs de connexion.",
     "21": "db_data est un volume nommé qui persiste les données PostgreSQL même si le conteneur s'arrête, contrairement aux fichiers temporaires qui disparaitraient."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:32.261Z",
+    "hash": "f28665caac27aa4c19b7aa018d8bd671b7e07f98",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

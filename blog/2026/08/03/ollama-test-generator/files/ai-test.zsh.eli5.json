@@ -28,5 +28,15 @@
     "372": "mkdir -p creates the directory and any missing parent directories silently, so the file can be saved even if 'tests/' doesn't exist yet.",
     "378": "${target:A} converts the target path to absolute form, then the parameter expansion removes the project root prefix to get a relative test path.",
     "379": "We pass the relative path to _ai_test_run so it knows where the test file is within the container's /code mount."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:51.363Z",
+    "hash": "b8c96950a1a74fa8c48a62decf4073f667b06342",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

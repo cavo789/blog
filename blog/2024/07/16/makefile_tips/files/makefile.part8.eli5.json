@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The colon creates a Make rule named 'concat'. The part after the colon (called 'prerequisites') lists what this rule depends on — here, it runs a shell command that finds all files ending in .md and feeds that list to Make as dependencies.",
     "2": "The tab character at the start is required by Make syntax; this is the actual command that runs when the rule executes, which calls the concat.sh shell script."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:03.544Z",
+    "hash": "3b54dae759bccdf2bba77a42cb4eaa8b4e73dae7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

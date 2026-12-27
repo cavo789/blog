@@ -15,5 +15,15 @@
     "9": "guid est un identifiant unique universal généré pour ce profil, utilisé en interne par Windows Terminal pour le reconnaître.",
     "10": "icon spécifie le chemin vers l'image affichée comme icône du profil dans les menus et onglets.",
     "12": "startingDirectory définit le répertoire initial où se trouve le shell au lancement, pointant ici vers le dossier du projet blog sur le système WSL."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:02.701Z",
+    "hash": "172f4b04a5d2b96a74bc1344d298f154a6962666",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

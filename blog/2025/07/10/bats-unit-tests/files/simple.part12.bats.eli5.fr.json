@@ -13,5 +13,21 @@
     "6": "Le >> ajoute une ligne à la fin du fichier existant au lieu de l'écraser, donc ici on ajoute une deuxième ligne vide.",
     "28": "cat --show-ends --show-tabs affiche chaque fin de ligne avec un $, puis tr \"\\n\" \"#\" remplace chaque retour à la ligne par un #, transformant le fichier en une seule chaîne de caractères où on peut voir la structure exacte.",
     "31": "Les échappements \\ devant $ sont nécessaires parce que assert_equal interprète les $ comme des variables, donc \\$ signifie un $ littéral à comparer dans la chaîne attendue."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:27.252Z",
+    "hash": "2816311197d27b358fd84a5bf6a0775d54c361fb",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary claims the function removes the empty lines surrounding the comment, but the test expects all five empty lines to be preserved and only the comment lines to be removed."
+    },
+    "explanations": {
+      "31": {
+        "verdict": "wrong",
+        "reason": "The \\$ escapes are needed because the shell, not assert_equal, would expand $ inside double quotes; assert_equal does not interpret $ as variables."
+      }
+    }
   }
 }

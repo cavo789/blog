@@ -16,5 +16,15 @@
     "15": "banner sert probablement à afficher un en-tête visuel ou un message d'accueil au démarrage du script.",
     "18": "printGreen affichera du texte en couleur verte, typiquement pour les messages de succès ou d'information positive.",
     "21": "printBlue affichera du texte en couleur bleue, souvent pour les messages informatifs ou les éléments distinctifs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:19.218Z",
+    "hash": "b8aec4b8cf14501a1d1da648e6b562514ca1146b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "4": "@printf affiche un message formaté avec les codes ANSI pour le texte jaune gras (\\e[1; rend le texte gras, ${COLOR_YELLOW} insère 33, \\e[0m réinitialise les couleurs); le @ au début empêche Makefile d'afficher la commande elle-même.",
     "5": "rm --recursive --force supprime les dossiers node_modules/ et vendor/ sans demander de confirmation, même s'ils n'existent pas.",
     "7": "rm --recursive --force efface tout le contenu des trois dossiers de cache et logs avec le wildcard *, sans demander de confirmation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:14.967Z",
+    "hash": "63294658a48ce7e16e34d6aad4ef24e1ed6f4c74",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

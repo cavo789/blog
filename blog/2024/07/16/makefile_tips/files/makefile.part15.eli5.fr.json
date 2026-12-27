@@ -9,5 +9,15 @@
   "summary": "Ce Makefile définit la variable SHELL pour utiliser bash au lieu du shell par défaut du système. Cela garantit que toutes les commandes exécutées dans les recettes Make utiliseront bash plutôt que sh, ce qui permet d'accéder à des fonctionnalités bash spécifiques.",
   "explanations": {
     "1": "La variable SHELL est une variable spéciale dans Make qui détermine quel interpréteur de commandes utiliser pour exécuter les lignes de recette. En la définissant sur bash, on force Make à utiliser bash plutôt que le shell par défaut du système (souvent sh sur certains systèmes)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:41.094Z",
+    "hash": "6a8cf918a58e4cd81d2527679f6a89f424a19f99",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

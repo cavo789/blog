@@ -9,5 +9,15 @@
   "summary": "Ce fichier configure PestPHP pour exécuter tous les tests situés dans le dossier Feature en les traitant comme des instances de la classe TestCase. Cela établit l'environnement de base et les fonctionnalités communes que tous ces tests vont utiliser.",
   "explanations": {
     "1": "uses() enregistre une classe de base (TestCase) que tous les tests du dossier Feature vont hériter ou utiliser, et in('Feature') spécifie que cette configuration s'applique uniquement aux fichiers de test trouvés dans ce dossier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:58.469Z",
+    "hash": "8420f26846b7f99964772426191684c6e62dc31b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

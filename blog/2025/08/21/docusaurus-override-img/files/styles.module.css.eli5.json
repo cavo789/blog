@@ -11,5 +11,15 @@
     "7": "backdrop-filter applies effects to what's *behind* the element, so the blur makes the background blurry and saturate makes colors more vivid, creating that frosted-glass effect.",
     "13": "This is a shorthand way to animate multiple properties at once—transform, box-shadow, and filter will all smoothly transition over 0.4 seconds when their values change.",
     "20": "scale(1.05) makes the image 5% bigger, and translateY(-4px) moves it up 4 pixels, so hovering lifts and enlarges the image slightly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:12.251Z",
+    "hash": "4df6b31c13450ab3cd094356f073fc43d135c0b1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

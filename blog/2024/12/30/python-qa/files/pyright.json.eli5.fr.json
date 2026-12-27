@@ -11,5 +11,16 @@
     "2": "include indique à Pyright les répertoires à analyser — le point \".\" signifie le répertoire courant et tous ses sous-répertoires.",
     "3": "pythonVersion fixe la version de Python que Pyright doit supposer lors de la vérification des types et de la syntaxe — ici Python 3.13.",
     "4": "pythonPlatform indique la plateforme système cible pour que Pyright puisse adapter ses vérifications aux spécificités de Linux."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:02.202Z",
+    "hash": "58760c59982589c76da3935965f6daadbaf397c6",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file is named pyright.json, not pyrightconfig.json as stated in the summary."
+    },
+    "explanations": {}
   }
 }

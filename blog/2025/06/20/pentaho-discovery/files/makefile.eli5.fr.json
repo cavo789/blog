@@ -11,5 +11,15 @@
     "1": ".PHONY déclare que start est un nom de cible fictive (pas un fichier réel) pour que make l'exécute toujours même si un fichier nommé start existe.",
     "3": "SWT_GTK3=1 force la bibliothèque SWT à utiliser GTK3, SKIP_WEBKITGTK_CHECK=1 ignore les vérifications de WebKit, et KETTLE_HOME=${PWD} définit le répertoire de travail courant comme répertoire d'installation de Kettle avant de lancer spoon.sh.",
     "5": ".PHONY déclare que up est une cible fictive pour qu'elle s'exécute toujours, de la même manière que start."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:25.624Z",
+    "hash": "056049c152dcb8819692687adf4c6dd280e87a31",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

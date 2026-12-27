@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The 'export default' means this object is the main thing other files will import from this file.",
     "5": "Setting hideOnScroll to true tells the navbar component to listen for scroll events and toggle its visibility accordingly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:01.665Z",
+    "hash": "6aeaf44da05189d0b5366f24bdef96dc81dea6e5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

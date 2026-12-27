@@ -28,5 +28,15 @@
     "266": "We slice the current line to show only the characters we've typed so far, or an empty string if we haven't reached this line yet.",
     "277": "During animation we show a pointer cursor to hint that the user can click to skip.",
     "310": "The ghost span renders the complete final content invisibly so the <pre> reserves the full height immediately, preventing the page from reflowing as each line animates in."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:05.103Z",
+    "hash": "5d72f3f03ea814fb5d3b7b38bd368f2a03659657",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "3": "FastAPI() instancie une nouvelle application web - c'est l'objet principal qui va gérer toutes les routes et requêtes HTTP.",
     "5": "@app.get(\"/\") est un décorateur qui associe la fonction suivante à la route GET sur le chemin racine (/) du serveur.",
     "6": "def read_root(): définit la fonction qui sera exécutée chaque fois qu'un client fait une requête GET sur /."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:32.625Z",
+    "hash": "0a6deba1e520e1177f3301827bcea78230e52d0b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

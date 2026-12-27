@@ -47,5 +47,28 @@
     "652": "The locale defaults to 'en' but is extracted from the --locale flag if provided; the next line validates that the locale is supported.",
     "665": "parseInt with base 10 ensures the limit is treated as a decimal number, not octal or hexadecimal.",
     "686": "We find the first argument that doesn't start with -- and isn't the value of a flag (like the path after --output), assuming it's the article file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:57:55.214Z",
+    "hash": "4a7199555d4bcc1b0f325f7492101302d74b60aa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "150": {
+        "verdict": "wrong",
+        "reason": "Line 150 strips bold `**text**` markers, not HTML tags; HTML-tag removal is line 149."
+      },
+      "256": {
+        "verdict": "wrong",
+        "reason": "The Set tracks normalized duplicates differing only in case, accents, or punctuation, not questions using different words."
+      },
+      "361": {
+        "verdict": "wrong",
+        "reason": "Line 361 is the callOllama call itself; the start timestamp is captured on line 360."
+      }
+    }
   }
 }

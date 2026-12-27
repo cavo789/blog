@@ -11,5 +11,15 @@
     "6": "new $dataobject() creates a new instance of a class whose name is stored in the $dataobject variable—this is called dynamic instantiation and lets you create different object types by passing different class names.",
     "7": "$object->$key = $val uses a variable variable name: $key contains the property name as a string, so $object->$key sets a property dynamically based on the array key.",
     "8": "$this->storage[] means we're appending the new object to an array called storage that belongs to this class instance."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:01.420Z",
+    "hash": "00a595837e7566274d8bae63fb885271924923a5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

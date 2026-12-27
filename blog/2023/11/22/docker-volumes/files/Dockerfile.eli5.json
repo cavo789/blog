@@ -12,5 +12,15 @@
     "3": "This copies the counter.sh file from your computer into the container's filesystem at the root directory.",
     "5": "By default, files copied into a container aren't executable; chmod +x gives the counter.sh script permission to run as a program.",
     "7": "ENTRYPOINT sets what command runs when the container starts. 'tail -f /dev/null' watches an empty file forever, keeping the container alive without doing anything, so you can exec into it or run commands manually."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:28.120Z",
+    "hash": "729d6fe6aeaf92e5424a354cb7f30133271f041a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

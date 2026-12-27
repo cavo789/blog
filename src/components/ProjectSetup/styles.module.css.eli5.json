@@ -17,5 +17,15 @@
     "48": "This sets the buttons to use the monospace font family from the design system, which is typical for code or technical interfaces.",
     "51": "The buttons use a soft ink color by default, making them less prominent until you interact with them.",
     "63": "On hover, the background changes to a subtle overlay color (likely a semi-transparent layer) and the text shifts to the primary brand color."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:55.989Z",
+    "hash": "820c4c1779a53f34c086a06d85546dd4d844d553",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

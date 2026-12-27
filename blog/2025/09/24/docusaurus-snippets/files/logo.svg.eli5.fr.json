@@ -7,5 +7,15 @@
   "lang": "svg",
   "textLang": "fr",
   "summary": "Ce fichier SVG crée un simple graphique vectoriel carré de 100×100 pixels contenant un cercle rouge centré. SVG permet de définir des formes géométriques en XML qui s'affichent nativement dans les navigateurs et se redimensionnent sans perte de qualité.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:23.660Z",
+    "hash": "97562d2224a9353d72ad5222245323c8a045b22c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

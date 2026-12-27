@@ -15,5 +15,15 @@
     "10": "printf écrit un message formaté avec la date courante, le contenu de la ligne, et un saut de ligne, puis l'ajoute au fichier avec >>.",
     "14": "eval exécute la chaîne stockée dans command (ls -alhR /tmp) et envoie sa sortie vers le pipe.",
     "15": "IFS= read -r line lit chaque ligne de l'entrée standard sans diviser sur les espaces (IFS vide) et sans interpréter les antislashs (option -r)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:20.318Z",
+    "hash": "eace20c8bba127bf448a93f6e3d302212240d40f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

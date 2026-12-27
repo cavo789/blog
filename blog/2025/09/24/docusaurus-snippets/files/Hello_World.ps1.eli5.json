@@ -6,5 +6,15 @@
   "sourceHash": "122207b3d616c106cb02db843ce18dadae2067e8",
   "lang": "powershell",
   "summary": "This script simply prints the message 'Hello, world!' to the console output. It's the classic first program people write when learning a new language.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:32.697Z",
+    "hash": "65ab533c966c8ad8f70867fcb0c0f8a1258505c0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

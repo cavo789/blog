@@ -10,5 +10,15 @@
     "2": "The @ symbol suppresses the command from being printed to the terminal before it runs, so you only see the result. ${GIT_URL_REPO} substitutes the variable value into the URL.",
     "5": "This appends /pipelines to the base repository URL to open the CI/CD pipelines page specifically.",
     "8": "This appends /-/wikis/home to open the repository's wiki home page; the /-/ is GitLab's internal path separator."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:45.292Z",
+    "hash": "049d66f8f17124dbc14d4fa1f315b8c9e65d1b49",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

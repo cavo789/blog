@@ -14,5 +14,15 @@
     "19": "The while loop calls Read() on each iteration, which grabs the next row from the results — when there are no more rows, Read() returns false and the loop exits.",
     "20": "SqlDataReader works like an array where you can access columns by name using brackets, just like a hash table.",
     "24": "Dispose() releases any unmanaged resources the connection was holding (like the actual network socket), which is important cleanup even after Close()."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:04.939Z",
+    "hash": "0da8f2af67608ace2ed038f131707172f29bbb8f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

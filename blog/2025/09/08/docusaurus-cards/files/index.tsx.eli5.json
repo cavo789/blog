@@ -16,5 +16,15 @@
     "97": "Setting flex: 1 makes this container expand to fill available vertical space, which pushes the footer button to the bottom of the card.",
     "104": "The description gets a purple color (#6c63ff) and bold weight to make it visually distinct from other text.",
     "131": "The aria-label is added for screen readers so they announce 'Read article: [title]' instead of just the arrow, improving accessibility."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:22.789Z",
+    "hash": "860c1a832392079f1db01be9ddac169a156b278d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

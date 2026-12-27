@@ -18,5 +18,15 @@
     "56": "Après que tous les processus soient terminés, on vide le tableau pids pour recommencer à accumuler les nouveaux PIDs.",
     "64": "Cette dernière boucle s'assure que tout processus restant en arrière-plan (ceux lancés lors de la dernière itération) se termine avant la fin du script.",
     "71": "date +%s retourne le timestamp Unix actuel (secondes écoulées depuis 1970) ; ce résultat est sauvegardé pour mesurer le temps d'exécution total."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:08.811Z",
+    "hash": "348b62ded1e7ea1b02fbb09d24f90fa0b49d4dfe",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

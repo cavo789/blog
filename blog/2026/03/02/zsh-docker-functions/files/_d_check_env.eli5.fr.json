@@ -12,5 +12,15 @@
     "6": "command -v vérifie si une commande existe dans le PATH du système, et >/dev/null 2>&1 supprime tous les messages de sortie pour ne garder que le code de retour.",
     "7": "echo >&2 redirige le message vers stderr (la sortie d'erreur) au lieu de stdout, et les codes \\033[0;31m...\\033[0m appliquent la couleur rouge au texte.",
     "13": "docker info est une commande rapide qui teste si le démon Docker est actif et peut répondre aux requêtes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:09.893Z",
+    "hash": "0b46d0bbae5e3495f7737c9b233e06f722ad16e9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

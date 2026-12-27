@@ -10,5 +10,15 @@
     "1": "node_modules/ is the folder where npm installs all third-party JavaScript packages your project depends on — it's huge and can be regenerated anytime, so we don't store it in Git.",
     "2": "dist/ is the compiled/bundled output folder created during the build process — we only keep the source code in Git and regenerate it when needed.",
     "3": ".env is a file that typically contains sensitive secrets like API keys and database passwords — you never want to commit this to a shared repository where others could see it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:15.904Z",
+    "hash": "28bc30b16f219b1971aced027687089113695213",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

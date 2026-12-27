@@ -13,5 +13,15 @@
     "9": "--no-install-recommends réduit la taille de l'image en installant uniquement les dépendances strictement nécessaires de graphviz, sans les paquets optionnels supplémentaires.",
     "11": "Les commandes apt-get clean et rm -rf nettoient les caches et fichiers temporaires laissés par apt-get pour réduire la taille finale de l'image Docker.",
     "14": "--no-cache-dir indique à pip de ne pas mettre en cache les roues et sources téléchargées, économisant de l'espace disque dans l'image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:38.283Z",
+    "hash": "2d4bd957e2625651bc3bd476183a70cea62f22ea",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

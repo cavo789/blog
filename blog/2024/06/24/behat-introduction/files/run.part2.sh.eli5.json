@@ -14,5 +14,15 @@
     "15": "This tells the shell linter to ignore warnings about unquoted variables on the next line — we're intentionally using them unquoted here.",
     "16": "Sets PHP's memory limit to unlimited (-1) and then runs Behat, which is a testing framework that will execute automated tests.",
     "18": "Checks if chromePID is greater than 0, meaning Chrome was actually started successfully."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:44.297Z",
+    "hash": "d67b6a2ae93ff7d61eb97662ac83aee75882fb4c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

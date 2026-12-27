@@ -16,5 +16,15 @@
     "53": "The `-webkit-line-clamp: 2` property truncates the text to exactly 2 lines with an ellipsis, but only works when combined with the `-webkit-box` display and `-webkit-box-orient: vertical`.",
     "82": "`font-variant-numeric: tabular-nums` makes numbers use fixed widths instead of proportional widths, so dates align vertically in a grid.",
     "124": "The border-radius syntax `var(--mk-radius-lg) var(--mk-radius-lg) 0 0` rounds only the top two corners (top-left and top-right) while keeping bottom corners sharp."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:10.601Z",
+    "hash": "ade677344f64681957201101e805b6c10fdc32a6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

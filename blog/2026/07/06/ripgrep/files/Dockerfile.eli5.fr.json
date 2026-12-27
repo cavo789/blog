@@ -22,5 +22,15 @@
     "79": "git -C /root/demo init -q initialise un dépôt Git dans le dossier /root/demo en mode silencieux.",
     "80": "-c user.email=demo@example.com -c user.name=Demo configure l'auteur du commit pour cette seule opération Git.",
     "90": "CMD [\"bin/zsh\", \"-i\", \"-l\"] définit la commande par défaut du conteneur : lancer zsh en mode interactif et login."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:51.964Z",
+    "hash": "3bed274cf76a9d3add14694ff45f6db477054e8d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

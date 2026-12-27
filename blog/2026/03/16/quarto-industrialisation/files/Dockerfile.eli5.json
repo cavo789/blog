@@ -12,5 +12,15 @@
     "7": "This downloads Quarto from GitHub's release page — curl fetches it and -o saves it as quarto.tar.gz. The next lines extract it into /opt/quarto and create a shortcut so you can run 'quarto' from anywhere in the terminal.",
     "14": "This tells Python not to create .pyc bytecode files, which saves disk space since those cached files aren't needed in a container.",
     "20": "pip3 install downloads Python packages, --no-cache-dir prevents pip from storing downloaded files after installation (another space-saving measure), and jupyter and PyYAML are the libraries Quarto needs to work with Python notebooks."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:38.853Z",
+    "hash": "31d8b5663ac561c70e5e93d64a0e26ff7c1d3e45",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

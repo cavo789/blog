@@ -32,5 +32,15 @@
     "141": "Ces lignes configurent l'historique bash pour persister et avoir une taille adéquate à travers les sessions du conteneur.",
     "147": "Cette commande ajoute une invitation de commande colorée avec un emoji bateau Docker et le nom d'utilisateur actuel.",
     "167": "Cette condition affiche une section 'Data quality checks' dans le message de bienvenue seulement si au moins un des outils optionnels est installé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:58.170Z",
+    "hash": "c214dcd7031922c3b3d96bc5a374aaf39693f215",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

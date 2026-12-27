@@ -11,5 +11,15 @@
     "3": "--no-sandbox désactive le mécanisme de isolation de sécurité du navigateur, nécessaire quand le processus s'exécute déjà avec des privilèges restreints.",
     "5": "--disable-dev-shm-usage évite l'utilisation de la mémoire partagée /dev/shm qui peut être limitée ou indisponible dans certains conteneurs.",
     "9": "--disable-gpu désactive l'accélération GPU pour éviter les problèmes de rendu dans les environnements sans affichage physique ou sans support GPU."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:58.334Z",
+    "hash": "dde5f49d736cf0bfcb13434e0070c0a5c4293cea",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

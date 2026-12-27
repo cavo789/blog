@@ -10,5 +10,15 @@
     "2": "The f-string (the f before the quotes) lets you embed the variable name directly into the string using curly braces instead of concatenating it.",
     "6": "The strip() method removes whitespace from the beginning and end of the string; then the if statement checks whether anything remains (a non-empty string is truthy in Python).",
     "11": "This condition checks if the script is being run directly (as opposed to being imported into another script), which is a standard Python idiom to control when code executes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:19.042Z",
+    "hash": "b2a64fb7837524db6aaf2e275a9c49a3706666a0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

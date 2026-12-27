@@ -7,5 +7,15 @@
   "lang": "part6",
   "textLang": "fr",
   "summary": "Ce fichier de configuration définit les paramètres utilisateur pour le système. Il spécifie l'adresse email et le nom associés au compte utilisateur.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:15.611Z",
+    "hash": "466e9b0a86c193d87ef61a2da9272cdaaf0b10bc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

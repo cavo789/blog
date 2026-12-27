@@ -10,5 +10,15 @@
     "5": "The double equals operator checks if the firstname parameter is an empty string.",
     "8": "The dot operator concatenates (joins together) two strings: the literal text 'Hello ' and whatever name was passed in.",
     "14": "The function is being called without any arguments, so $firstname will be undefined, which PHP treats as an empty string in the comparison."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:54.763Z",
+    "hash": "587f1dde3b88240794e9332a64a0a718b873e391",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

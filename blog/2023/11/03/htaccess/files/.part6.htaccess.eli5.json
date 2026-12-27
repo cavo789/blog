@@ -9,5 +9,15 @@
   "explanations": {
     "1": "FilesMatch uses a regular expression (the pattern in quotes) to identify which files this rule applies to—in this case, anything ending with .tex, .log, or .aux extensions.",
     "2": "Header set Content-Type text/plain tells the server to send an HTTP header declaring these files are plain text, overriding whatever type the server would normally guess from the file extension."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:50.655Z",
+    "hash": "d90a97c40ac6c20244861339dba1ef41b5ad4e87",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

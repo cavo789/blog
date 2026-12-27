@@ -26,5 +26,24 @@
     "139": "Échappe les guillemets simples en les doublant, convertissant ' en '', ce qui est la syntaxe SQL pour inclure un guillemet simple dans une chaîne entre guillemets simples.",
     "141": "printf construit une instruction SQL INSERT complète ; les %s sont remplacés par les valeurs interpolées.",
     "145": "Le bloc entier de commands (echo BEGIN, la boucle, echo COMMIT) est canalisé vers sqlite3, qui exécute toutes les instructions en une seule transaction pour plus d'efficacité."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:29.442Z",
+    "hash": "bdd53af8adce2371f041e573871fb33b76895671",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "121": {
+        "verdict": "wrong",
+        "reason": "The jitter is not random: it is deterministically increased by 7 each iteration, not generated randomly."
+      },
+      "126": {
+        "verdict": "wrong",
+        "reason": "The jitter subtracted here is not random; it is a deterministic counter incremented by 7 per row."
+      }
+    }
   }
 }

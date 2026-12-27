@@ -10,5 +10,15 @@
   "explanations": {
     "3": "Le paramètre $firstname a un type string et une valeur par défaut vide, ce qui signifie qu'on peut appeler la fonction sans argument et $firstname sera une chaîne vide.",
     "5": "L'opérateur ternaire ? : teste si $firstname est une chaîne vide et retourne « Hello World! » dans ce cas, sinon concatène « Hello » avec la valeur de $firstname."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:06.244Z",
+    "hash": "61dd8691fe6c9b42f4f1ff79fe5761d5f796925a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

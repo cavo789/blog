@@ -10,5 +10,15 @@
   "explanations": {
     "3": "This is Oracle's official container registry. The empty curly braces would normally contain login credentials like a username and password token.",
     "4": "This is Docker Hub, the default public registry where most Docker images live. Like the Oracle registry above, it has empty braces waiting for authentication credentials."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:35.331Z",
+    "hash": "47585a74fd02f51d420b6f7d3230fbb954fa52b3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

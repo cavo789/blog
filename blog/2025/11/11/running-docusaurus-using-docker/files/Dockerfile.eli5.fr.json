@@ -19,5 +19,15 @@
     "99": "Cette commande copie les node_modules compilés depuis l'étape dependencies plutôt que de les réinstaller, optimisant le temps de build pour l'étape development.",
     "110": "RUN yarn build exécute le script de compilation défini dans package.json, qui génère les fichiers HTML/CSS/JS statiques de Docusaurus.",
     "126": "COPY --from=build copie le dossier build compilé de l'étape build vers /usr/share/nginx/html, le répertoire de service par défaut de Nginx."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:45.351Z",
+    "hash": "27754f04729db18f6463d9940437f3ca8e249531",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

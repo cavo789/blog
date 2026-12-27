@@ -18,5 +18,20 @@
     "29": "Attention : il y a une typo ici (${MYSQL_PORT-:3306} au lieu de ${MYSQL_PORT:-3306}) qui rend cette variable toujours vide, utilisant 3306 par défaut.",
     "33": "MYSQL_RANDOM_ROOT_PASSWORD='1' génère un mot de passe aléatoire pour root au lieu d'en fournir un explicite, renforçant la sécurité.",
     "36": "Le test mysqladmin ping vérifie que MySQL répond ; Docker réutilisera ce résultat pour décider si le service est healthy."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:04.089Z",
+    "hash": "c225eb775bf1314808f721290f8fcf33eb561cb5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "29": {
+        "verdict": "wrong",
+        "reason": "The explanation claims ${MYSQL_PORT-:3306} always makes the variable empty, but the '-' form still uses 3306 when MYSQL_PORT is unset and only uses an empty value when it is set but empty."
+      }
+    }
   }
 }

@@ -12,5 +12,15 @@
     "5": "WORKDIR définit /app comme répertoire de travail par défaut dans le conteneur — tous les chemins relatifs ultérieurs seront relatifs à ce dossier.",
     "8": "Le flag --no-cache-dir supprime le cache pip après installation pour économiser de l'espace disque dans l'image finale.",
     "11": "COPY copie main.py de ta machine locale vers le dossier /app dans l'image Docker (le premier main.py est sur ta machine, le second est la destination)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:22.941Z",
+    "hash": "3872660f627799707c26d4f93eec15a80c0eab7c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "3": "declare(strict_types=1) force PHP à vérifier que tous les arguments et retours de fonction correspondent exactement aux types déclarés, sans conversion automatique.",
     "13": "withPhpSets(php82: true) configure Rector pour appliquer les transformations spécifiques à PHP 8.2, en utilisant les nouveautés de cette version.",
     "14": "withPreparedSets active trois ensemble de règles préconfigurées : codeQuality améliore le code existant, deadCode supprime le code inutilisé, et typeDeclarations ajoute les déclarations de type manquantes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:27.410Z",
+    "hash": "1999c49df352815bb9d7c36182a7660357fe44bc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

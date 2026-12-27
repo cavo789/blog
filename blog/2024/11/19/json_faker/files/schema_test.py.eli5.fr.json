@@ -13,5 +13,15 @@
     "17": "On vérifie si status_code égale 200, ce qui signifie que la requête a réussi et que le serveur a retourné les données sans erreur.",
     "19": "response.json() convertit le texte JSON reçu du serveur en objet Python (dictionnaire ou liste) qu'on peut utiliser directement.",
     "24": "Si la requête a échoué, response.text contient le message d'erreur envoyé par le serveur, qu'on affiche pour diagnostiquer le problème."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:30.642Z",
+    "hash": "de1a8c0f924b833d1f3cf11781e3edce62a75261",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

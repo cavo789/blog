@@ -8,5 +8,15 @@
   "summary": "This tells a testing framework (Pest PHP) to use the TestCase class from the Tests namespace for all test files in the Feature directory. It's a configuration line that sets up the foundation that every feature test will inherit from.",
   "explanations": {
     "1": "The uses() function registers a base class that will be automatically inherited by all tests in the specified directory, so you don't have to manually extend it in each test file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:00.372Z",
+    "hash": "baef168242d321c975cb2968c6c2d44dab953b5a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

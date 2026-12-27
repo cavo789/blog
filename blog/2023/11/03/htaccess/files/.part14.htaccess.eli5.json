@@ -9,5 +9,15 @@
   "explanations": {
     "2": "This line blocks all incoming requests to this directory and everything in it—think of it as putting up a 'no entry' sign for anyone trying to access these files.",
     "5": "This is the modern Apache 2.4 way to say the same thing as line 2; it's currently commented out (the # at the start) because it would conflict with the active rule above it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:37.259Z",
+    "hash": "55e954b2c6208fe220dd58f6d46bf14622c5d4b9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

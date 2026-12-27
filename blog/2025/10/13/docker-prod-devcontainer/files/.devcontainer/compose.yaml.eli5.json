@@ -15,5 +15,15 @@
     "19": "This creates a persistent named volume that stores VS Code extensions between container runs, so you don't have to reinstall them each time.",
     "20": "This mounts a bash history file from your .devcontainer folder into the container's home directory with read-write permissions, preserving your command history across container restarts.",
     "22": "The 'sleep infinity' command keeps the container running indefinitely instead of exiting, allowing you to attach and work inside it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:43.299Z",
+    "hash": "3ae9e1e2558c013179e6fe94821a327684f0ee34",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

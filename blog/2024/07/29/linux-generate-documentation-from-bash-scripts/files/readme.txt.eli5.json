@@ -10,5 +10,15 @@
     "1": "The `<!--` opens an HTML comment block so the text inside won't display in browsers.",
     "3": "This tells developers they need to run a shell script called generate_doc.sh if they make changes and want to regenerate this documentation.",
     "5": "This is a placeholder for when the documentation was last updated, though it shows 'xxx' meaning it hasn't been filled in yet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:00.038Z",
+    "hash": "c6041a09f574965a9766420cf070c62e5a459a00",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

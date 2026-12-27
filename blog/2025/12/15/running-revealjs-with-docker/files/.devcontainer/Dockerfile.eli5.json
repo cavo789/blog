@@ -25,5 +25,15 @@
     "135": "We're creating shell aliases that get printed every time the user opens a bash session, making commands easier to remember.",
     "141": "These lines configure bash history to persist across sessions and store more entries (10,000 instead of the default).",
     "167": "This checks if optional tools were installed, and if so, adds a section to the welcome message telling users how to use them."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:04.756Z",
+    "hash": "30067d54aa2dc3cfa5bb5d7e93443bf92af6d75d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

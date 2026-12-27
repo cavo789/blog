@@ -13,5 +13,20 @@
     "6": "Le premier nombre (80) est le port du conteneur, le second (80) est le port de la machine hôte — les requêtes HTTP externes arrivent sur le port 80 de l'hôte et sont transférées au port 80 du conteneur.",
     "7": "De même, le port 443 (HTTPS) du conteneur est exposé sur le port 443 de l'hôte.",
     "9": "volumes établit une liaison entre ./src sur la machine hôte et /usr/share/nginx/html dans le conteneur, permettant à nginx de servir les fichiers locaux en temps réel sans reconstruire l'image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:12.352Z",
+    "hash": "d38373bdd4a8402814124ed05556a0bdcd785995",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "6": {
+        "verdict": "wrong",
+        "reason": "The port mapping format is host:container, so the first number is the host port and the second is the container port, not the reverse."
+      }
+    }
   }
 }

@@ -19,5 +19,20 @@
     "78": "adduser creates a new Linux user with specific options: --system marks it as a system user, --disabled-password prevents password login, and other flags configure its home directory and ID.",
     "92": "This command appends a custom prompt to the user's .bashrc file so when they open a shell, they see a styled prompt showing the container name and current user.",
     "98": "SNIPPET stores a bash command as a variable that will be added to .bashrc; it configures bash history to save immediately after each command and store it in a persistent file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:28.385Z",
+    "hash": "7b674d9693b5e1ac0df53e450497a439ce7b6737",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "17": {
+        "verdict": "wrong",
+        "reason": "The explanation says 'FROM base AS base', but the code uses 'FROM python:${DOCKER_PYTHON_VERSION} AS base', so the base stage is built from the Python image, not from an image named 'base'."
+      }
+    }
   }
 }

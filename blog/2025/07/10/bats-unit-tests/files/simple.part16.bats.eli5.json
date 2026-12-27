@@ -13,5 +13,15 @@
     "11": "run executes the function we're testing and captures its output and exit code so we can check what happened.",
     "12": "assert_output --partial checks that the actual error message contains the expected text we provided.",
     "13": "assert_failure verifies that the function exited with a non-zero exit code, meaning it properly reported a failure."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:50.616Z",
+    "hash": "5b84e2b42329a19943b868e3feff3162342d45ae",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

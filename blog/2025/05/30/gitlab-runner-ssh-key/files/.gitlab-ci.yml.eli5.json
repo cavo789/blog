@@ -14,5 +14,16 @@
     "9": "The SSH_PRIVATE_KEY variable contains your private key in base64 (encoded) format, so this decodes it and saves it as the file SSH will look for.",
     "13": "ssh-keyscan connects to the GitLab server and retrieves its public host key, then appends it to known_hosts so SSH knows it's a trusted server and won't prompt you to verify it.",
     "16": "This comment explains the test: we're verifying SSH authentication works by connecting to GitLab and requesting server info (the -T flag means no command execution, just test the connection)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:46.852Z",
+    "hash": "9449ed1cd8bc8be2dc444ac88a2c91d8acfc9361",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The code starts ssh-agent but never runs ssh-add, so it does not register/add the private key to the agent."
+    },
+    "explanations": {}
   }
 }

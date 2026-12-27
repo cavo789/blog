@@ -11,5 +11,15 @@
     "5": "The backslashes at the end of lines let you continue a command across multiple lines for readability; Docker treats it as one long RUN command.",
     "7": "Deleting the apt package cache files (in /var/lib/apt/lists) shrinks the final image size since we won't need to reinstall packages.",
     "12": "ENTRYPOINT runs 'tail -f /dev/null', which outputs nothing and runs forever, keeping the container alive instead of immediately exiting."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:56.315Z",
+    "hash": "39763470e64d5fbfcdf92ecf028d9b7310a8f343",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

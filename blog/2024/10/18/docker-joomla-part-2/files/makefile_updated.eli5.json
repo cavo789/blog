@@ -13,5 +13,15 @@
     "13": "This removes the Docker volume directories (db_data and joomla_data) to completely wipe the database and application data, giving you a fresh start.",
     "17": "The ANSI escape codes (\\033[...m) are terminal color codes that make the text yellow and bold; this prints a message with a URL to access the website.",
     "52": "This creates the two directories where Docker will store persistent data, using -p to avoid errors if they already exist."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:00:46.704Z",
+    "hash": "206e4b395245d93caef10270b2c08a29cc6c5272",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

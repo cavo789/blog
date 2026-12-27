@@ -9,5 +9,15 @@
   "summary": "Ce snippet utilise la syntaxe de Pandoc pour appliquer une classe CSS nommée r-fit-text à un bloc de texte contenant « Big Text ». Cela permet au texte de s'adapter automatiquement à la taille de son conteneur, généralement utilisé dans les présentations pour que le texte soit lisible peu importe l'écran.",
   "explanations": {
     "3": "La syntaxe ::: {...} :::  est la syntaxe de bloc Pandoc qui permet d'appliquer des attributs CSS ou des classes à du contenu; ici on applique la classe r-fit-text au bloc de texte ci-dessous."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:41.387Z",
+    "hash": "a61197ebfc621aa20a20b2e506657f1df177dff2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

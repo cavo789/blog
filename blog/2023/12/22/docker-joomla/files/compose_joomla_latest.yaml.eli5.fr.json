@@ -12,5 +12,15 @@
     "8": "JOOMLA_DB_HOST=joomladb indique au conteneur Joomla de se connecter au service nommé joomladb, qui sera automatiquement accessible via ce nom de domaine grâce au réseau Docker.",
     "9": "Mot de passe que Joomla utilise pour se connecter à la base de données. Il doit être identique à celui défini dans le service de base de données ; remplacez example par un vrai mot de passe hors d'un test local.",
     "15": "MYSQL_ROOT_PASSWORD définit le mot de passe du compte administrateur root de MySQL, qui doit correspondre à celui utilisé par Joomla pour se connecter à la base de données."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:56.952Z",
+    "hash": "e23851b2c4dd5f6d9c5bcca1806394c8bc26adf9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

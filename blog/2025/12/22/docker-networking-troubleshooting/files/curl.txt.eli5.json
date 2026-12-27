@@ -12,5 +12,24 @@
     "8": "This is a diagnostic note from curl indicating the server doesn't support connection reuse (HTTP/2 multiplexing), so curl will close this connection after use.",
     "9": "The '<' prefix indicates an incoming response; the server successfully processed the request and returned status code 200 (OK).",
     "15": "After receiving the full response, curl closes the connection to the server since it's no longer needed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:37.272Z",
+    "hash": "0a97fe2df2f56c72ca35494037088af7dc90d2a8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "8": {
+        "verdict": "wrong",
+        "reason": "The code is an HTTP/1.1 exchange and line 15 shows the connection was left intact, not closed after use."
+      },
+      "15": {
+        "verdict": "wrong",
+        "reason": "The code says the connection was left intact, not closed."
+      }
+    }
   }
 }

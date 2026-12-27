@@ -16,5 +16,15 @@
     "20": "We're creating a system group and user named agentgroup and agentuser so the application can run without root privileges, which is a security best practice.",
     "24": "We copy the installed Python packages from the builder stage into the runtime stage's Python path, so they're available when the app runs.",
     "32": "We set PYTHONPATH to /app/src so Python knows where to find our application code, and PYTHONDONTWRITEBYTECODE=1 prevents Python from creating .pyc cache files in the container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:22.651Z",
+    "hash": "b6462109926d0f3dc40a78c677ffb8edc85aa0fc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

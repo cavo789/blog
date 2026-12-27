@@ -25,5 +25,20 @@
     "81": "yarn install --immutable --frozen-lockfile installe exactement les versions du fichier lock sans mise à jour ; --prefer-offline utilise d'abord le cache local.",
     "82": "yarn add sharp installe le plugin d'optimisation d'images Sharp pour la plateforme linux x64, requis par Docusaurus pour traiter les images.",
     "85": "USER bascule du contexte root vers OS_USERNAME pour les étapes suivantes, renforçant la sécurité en exécutant la plupart des opérations sans privilèges root."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:52.910Z",
+    "hash": "e2236066d305546d9a09702ddf56726ff9de1ec9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "25": {
+        "verdict": "wrong",
+        "reason": "A cache mount is not a path from the host system; it is a Docker build-cache volume persisted between builds and not committed to the image layer."
+      }
+    }
   }
 }

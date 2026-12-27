@@ -16,5 +16,15 @@
     "46": "The model might structure its JSON response differently sometimes, so we check two possible locations where tags could be—either at the top level or nested under a 'response' key.",
     "62": "This uses a list comprehension to filter the directory listing, keeping only files that end with '.md' to find all markdown articles.",
     "68": "We only add articles to our results if tags were successfully generated; if the function returned None (an error occurred), we skip that file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:35.538Z",
+    "hash": "586b932286f97aacd0585d70d7992d798eec2757",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

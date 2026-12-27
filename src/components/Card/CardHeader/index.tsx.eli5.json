@@ -12,5 +12,15 @@
     "27": "buildTextClasses is a helper function that takes all the text styling options and converts them into actual CSS class names that can be applied to elements.",
     "35": "We're passing the style configuration options to buildTextClasses along with styles.truncate, which is a reference to a CSS class from the imported stylesheet.",
     "41": "clsx is a utility that combines multiple class names conditionally, filtering out any undefined or false values so we only end up with valid class names."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:12.900Z",
+    "hash": "85a6eb249528933368942d18bb31793daaaef335",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

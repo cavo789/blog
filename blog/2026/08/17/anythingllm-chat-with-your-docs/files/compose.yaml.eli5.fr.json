@@ -16,5 +16,15 @@
     "19": "EMBEDDING_ENGINE=ollama configure l'application pour utiliser Ollama également pour générer les embeddings, c'est-à-dire les représentations vectorielles du texte.",
     "24": "EMBEDDING_MODEL_MAX_CHUNK_LENGTH=400 limite la taille des chunks de texte à 400 tokens pour éviter de dépasser la limite de contexte du modèle mxbai-embed-large.",
     "28": "anythingllm_storage:/app/server/storage crée un volume Docker nommé qui persiste les données de stockage du conteneur même après son redémarrage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:55.307Z",
+    "hash": "f5cc18fc054b7990244d9ef52c89c8da19ab956e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

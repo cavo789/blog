@@ -13,5 +13,15 @@
     "9": "This is the user account that VS Code itself will run as inside the container, separate from the system user.",
     "12": "This SSH command configuration ensures that when you use Git inside the container, it uses a specific SSH key stored at that path, with security settings to avoid prompting about unknown hosts.",
     "14": "This runs before the container even starts — it creates a persistent folder for bash history so your shell commands are saved across container restarts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:49.971Z",
+    "hash": "cd785b9f3427248303589b212358acfd8f9b2167",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

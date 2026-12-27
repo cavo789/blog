@@ -14,5 +14,15 @@
     "7": "PARAMETER top_k 20 limite les prochaines générations de tokens aux 20 meilleurs candidats selon leur probabilité.",
     "8": "PARAMETER top_p 0.8 utilise l'échantillonnage nucleus, gardant seulement les tokens les plus probables jusqu'à atteindre 80% de la probabilité totale.",
     "9": "PARAMETER num_ctx 16384 fixe la taille du contexte à 16384 tokens, déterminant combien de texte antérieur le modèle peut référencer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:06.482Z",
+    "hash": "65b1c73367812fed7e00074a1c717daa6ba0f8b1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

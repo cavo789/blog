@@ -20,5 +20,20 @@
     "75": "${$(...)...} exécute la commande entre parenthèses et substitue son résultat; le /// remplace tous les / par des - pour créer un nom de répertoire valide.",
     "86": "autoload -Uz gwt charge la fonction gwt depuis les fichiers du système de fonctions zsh chaque fois qu'elle est appelée, permettant sa modification sans redémarrage.",
     "87": ">> /root/.zshrc ajoute les lignes à la fin du fichier de configuration zsh (contrairement à > qui remplacerait le fichier)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:29.810Z",
+    "hash": "d26b982a74dd22525b672528ee86e0aebbc7cb9f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "86": {
+        "verdict": "wrong",
+        "reason": "autoload loads the function once, on first call, not every time it is called."
+      }
+    }
   }
 }

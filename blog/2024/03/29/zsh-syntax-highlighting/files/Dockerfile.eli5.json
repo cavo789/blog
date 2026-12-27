@@ -16,5 +16,15 @@
     "18": "The --depth=1 flag tells git to only download the latest commit history instead of the full history, making the clone much faster and smaller.",
     "20": "This uses sed to find the line that starts with 'plugins=(git)' and replace it to add zsh-syntax-highlighting to the list of active plugins.",
     "25": "The -i flag makes Zsh interactive and -l makes it a login shell, so it reads your configuration files when starting."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:44.009Z",
+    "hash": "c4f754d610a15a289896f2f45abebf7ea16c11f6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

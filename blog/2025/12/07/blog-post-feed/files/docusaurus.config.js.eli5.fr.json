@@ -16,5 +16,15 @@
     "14": "plugins est un tableau séparé de plugins additionnels à charger en plus de ceux fournis par le preset.",
     "17": "Le chemin ./plugins/blog-feed-plugin/index.js pointe vers un fichier de plugin personnalisé relatif à la racine du projet.",
     "18": "maxItems: 20 passe une option au plugin personnalisé pour limiter le nombre d'articles dans le flux à 20."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:48.169Z",
+    "hash": "15c2e1b126f40ef67fa3b6f739883a6c3737cc3e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

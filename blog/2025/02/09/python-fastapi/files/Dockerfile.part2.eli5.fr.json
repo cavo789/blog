@@ -13,5 +13,15 @@
     "8": "--no-cache-dir réduit la taille de l'image en supprimant les fichiers cache pip après l'installation.",
     "11": "Cette commande copie main.py de votre machine locale vers le dossier /app du conteneur, avec le même nom de fichier.",
     "16": "--reload active la recharge automatique du serveur quand le code change, --host 0.0.0.0 expose le serveur sur toutes les interfaces réseau, et --port 82 change le port d'écoute de 8000 à 82."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:28.571Z",
+    "hash": "27c00ba531c71ebd014fb6d61da02a0d7640c89f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

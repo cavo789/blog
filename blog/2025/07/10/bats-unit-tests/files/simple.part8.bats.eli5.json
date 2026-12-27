@@ -11,5 +11,15 @@
     "3": "This creates an array called arrArguments that holds the command-line arguments we want to pass to our function, simulating what a user would type.",
     "4": "The run command executes the helpers function with our test arguments and captures its output so we can check what it produced.",
     "5": "This asserts that the captured output matches a pattern — it should be an error message that mentions the input file and says it doesn't exist, where .* is a wildcard matching any characters."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:19.655Z",
+    "hash": "187ec6da995ea6286e1fd4bea3ae44a1a19cb94b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

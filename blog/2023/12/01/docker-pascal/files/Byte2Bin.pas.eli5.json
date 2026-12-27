@@ -12,5 +12,15 @@
     "11": "The expression (1 shl I) shifts the number 1 left by I positions, creating a mask with only one bit set at position I. Using 'and' with Chiffre isolates that single bit position.",
     "12": "If the bit at position I was 0, Temp will be 0, so we append '0' to the string; otherwise the bit was 1 and we append '1'.",
     "15": "The function returns the complete binary string that was built up in the loop."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:58.797Z",
+    "hash": "6361b357d261820bc43bfa7407a5b73be44c0412",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

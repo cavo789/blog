@@ -12,5 +12,15 @@
     "11": "La syntaxe {1..50} génère une série de nombres de 1 à 50 que la boucle for itère une par une.",
     "16": "source charge et exécute le fichier progress_bar.sh dans le contexte du script courant, ce qui rend disponibles les fonctions qu'il définit.",
     "18": ">() est un processus de substitution qui crée un tuyau vers la commande progress_bar::process ; tout ce que main affiche via echo est capturé et traité par cette fonction pour afficher une barre de progression."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:19.518Z",
+    "hash": "6a691a1cb7d608b6d91eec3329d369d7ddf57fcc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

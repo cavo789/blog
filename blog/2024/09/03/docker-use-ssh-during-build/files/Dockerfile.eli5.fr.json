@@ -15,5 +15,15 @@
     "17": "ssh -T git@github.com teste la connexion SSH; || true ignore l'erreur même si elle survient, pour que le build continue.",
     "19": "git clone utilise SSH (git@github.com:...) pour cloner le dépôt privé; cette commande fonctionne car la clé SSH est disponible via le mount secret.",
     "24": "tail -f /dev/null affiche un flux vide indéfiniment, gardant le conteneur en vie sans consommer de ressources significatives."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:54.968Z",
+    "hash": "e6b5bb0250c74b6745d83fcb73d2e674965ba7c5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

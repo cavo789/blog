@@ -23,5 +23,20 @@
     "79": "The --mount flag with uid and gid parameters mounts the Yarn cache folder with the correct ownership, so the node user can read and write to it without permission issues.",
     "81": "The --immutable and --frozen-lockfile flags ensure we install exact versions from the lock file; --prefer-offline uses cached packages when possible to speed things up.",
     "82": "We're installing Sharp, a native image processing library that Docusaurus needs to optimize images; the platform and arch flags ensure we get the Linux 64-bit version."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:00.055Z",
+    "hash": "1d94c2f510fd729626912e4cf5df82eaa61b7f29",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "8": {
+        "verdict": "wrong",
+        "reason": "OS_USERID is never used to create a user in this file; it is only used later as the uid for the Yarn cache mount on line 79."
+      }
+    }
   }
 }

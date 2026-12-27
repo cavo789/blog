@@ -11,5 +11,15 @@
     "1": "FilesMatch est une directive qui s'applique aux fichiers correspondant à un motif regex — ici, tous les fichiers finissant par .pdf.",
     "2": "ForceType remplace le type MIME détecté par application/octet-stream, ce qui indique au navigateur que c'est un flux binaire générique à télécharger.",
     "3": "Header set Content-Disposition attachment demande au navigateur d'afficher une boîte de dialogue de téléchargement au lieu de tenter d'afficher le fichier dans l'onglet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:52.693Z",
+    "hash": "623b38d95e5ab11dce17ca7a9a9dced88bd79669",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

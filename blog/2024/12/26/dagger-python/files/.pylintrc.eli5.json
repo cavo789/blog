@@ -14,5 +14,15 @@
     "35": "When 'suggestion-mode=yes', Pylint tries to be helpful by guessing what you meant instead of just reporting strict rule violations.",
     "38": "The 'py-version' setting tells Pylint what Python version your code targets, so it can warn about features that won't work in that version.",
     "41": "The 'fail-under=9.50' means the program will exit with an error if Pylint's code quality score drops below 9.50 out of 10."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:51.998Z",
+    "hash": "2844ee0eb081bec6f182ee5f3b06ec57bef8bf00",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "1": "This is a SCSS comment that marks the 'defaults' section — it tells the SCSS processor that color and style defaults are being defined here, often used in presentation frameworks like Quarto or Reveal.js.",
     "2": ".reveal is a CSS class selector that targets any HTML element with class='reveal' so you can apply styles to it.",
     "3": "rgb(224, 226, 98) is a way to specify a color using Red, Green, and Blue values (each from 0-255); these values create a pale yellow-green shade."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:08.793Z",
+    "hash": "67cecdb9c0bde4de630b8072a43fb0a0b2b3ad4d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

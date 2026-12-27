@@ -16,5 +16,15 @@
     "19": "awk '{print $1}' extrait le premier champ (le chemin du worktree) de la ligne sélectionnée.",
     "23": "$(git rev-parse --show-toplevel) obtient la racine du dépôt, et ${branch//\\/\\-} remplace tous les slashes du nom de branche par des tirets pour créer un nom de répertoire valide.",
     "24": "git worktree add -b crée et ajoute un nouveau worktree avec une branche basée sur main ; si l'opération échoue, la fonction s'arrête avec un code d'erreur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:38.041Z",
+    "hash": "ffba50284f95eb6a1842cf00f66d79ac8388a59d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

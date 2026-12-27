@@ -12,5 +12,15 @@
     "4": "mkdir -p crée les répertoires avec les parents nécessaires ; ${USERNAME} remplace la variable par sa valeur (node) ; les chemins sont créés avant tout montage pour éviter que Docker ne les initialise avec le mauvais propriétaire.",
     "5": "chmod 700 restreint les permissions à 7 (rwx pour propriétaire) pour .ssh, ce qui empêche les autres utilisateurs d'accéder aux clés ou fichiers sensibles.",
     "6": "chown -R transfère la propriété récursive de ces répertoires et leurs contenus à l'utilisateur node au lieu de root, ce qui est nécessaire pour que l'utilisateur node puisse les utiliser."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:47.968Z",
+    "hash": "14278115791db6523676681ac42f3e3c13d735ef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

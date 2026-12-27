@@ -12,5 +12,15 @@
     "4": "This tells Docker to connect to the host machine's Docker daemon instead of trying to start its own, so we can run containers from within a container.",
     "5": "This disables TLS certificate verification for Docker connections since we're using a local socket that doesn't need encryption.",
     "7": "The script pulls the jakzal/phpqa image (which contains phplint) and runs it on the project files; --rm cleans up after, --volume mounts our code, and --workdir sets where phplint looks."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:01.995Z",
+    "hash": "27b8f43968f6c08084cbb1bf651892b664be15dc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

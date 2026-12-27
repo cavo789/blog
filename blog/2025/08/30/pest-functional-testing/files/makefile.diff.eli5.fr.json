@@ -9,5 +9,15 @@
   "summary": "Cette modification ajoute le flag --parallel à la commande pest qui s'exécute dans un conteneur Docker. Cela permet aux tests de s'exécuter en parallèle au lieu de séquentiellement, ce qui accélère le temps d'exécution global de la suite de tests.",
   "explanations": {
     "2": "Le flag --parallel indique à pest de diviser les tests entre plusieurs processus et de les exécuter simultanément, plutôt que l'un après l'autre."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:43.573Z",
+    "hash": "2ef5d2ae30393338dc314f49ea2e370af067bd42",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

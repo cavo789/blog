@@ -10,5 +10,15 @@
   "explanations": {
     "6": "name.strip() supprime les espaces blancs au début et à la fin de la chaîne ; la condition teste si ce qui reste n'est pas vide, pour éviter les entrées contenant uniquement des espaces.",
     "11": "Cette vérification spéciale en Python s'évalue à True uniquement quand le fichier est exécuté directement (pas quand il est importé dans un autre script)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:17.098Z",
+    "hash": "52fbf138c4f831ee055846e749a727cf55ce62cf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

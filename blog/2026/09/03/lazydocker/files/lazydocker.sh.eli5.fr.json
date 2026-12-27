@@ -16,5 +16,15 @@
     "37": "Si le fichier config.yml existe, on l'ajoute au tableau sous forme d'argument -v pour le monter dans le conteneur.",
     "40": "docker run lance le conteneur; --rm le supprime après fermeture, -it active le mode interactif et attache le terminal.",
     "43": "L'expansion \"${config_mount[@]}\" insère les arguments de montage optionnel à la commande, ou rien si le tableau est vide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:04.199Z",
+    "hash": "932ce9ecb0563adb1401b996c40504d73f197e4a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

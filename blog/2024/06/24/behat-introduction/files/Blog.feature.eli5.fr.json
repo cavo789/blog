@@ -11,5 +11,15 @@
     "4": "Given établit l'état initial du test en naviguant vers l'URL spécifiée avant de commencer les actions.",
     "5": "Then exécute une action — le clic sur l'élément de menu — plutôt que de vérifier un résultat.",
     "6": "Then vérifie que l'URL actuelle a changé vers /blog, confirmant que la navigation a fonctionné."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:12.639Z",
+    "hash": "8b76e49b599d4e814133e53fc6b04ba14a65a44e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

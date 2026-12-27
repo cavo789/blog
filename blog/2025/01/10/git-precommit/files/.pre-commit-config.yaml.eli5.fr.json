@@ -10,5 +10,16 @@
   "explanations": {
     "3": "rev spécifie la version exacte du dépôt à utiliser — ici v2.3.0 des pre-commit-hooks standards.",
     "9": "rev indique la version de Black à utiliser, ici 24.10.0, pour que tous les développeurs appliquent le même formateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:31.049Z",
+    "hash": "27c0ce0307925a478b6bca64a76453860b21b874",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file defines two repos, not three."
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "15": "pod - sts - pvc crée des connexions visuelles bidirectionnelles dans le diagramme : le pod est connecté au StatefulSet et le StatefulSet au PVC.",
     "16": "svc >> pod >> pvc crée des connexions directionnelles (flèches) montrant le flux de données : service vers pod vers PVC, et cette connexion est ajoutée à la liste apps.",
     "18": "apps << PV(\"pv\") << StorageClass(\"sc\") connecte tous les éléments stockés dans apps au PV, qui lui-même reçoit une connexion du StorageClass."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:17.396Z",
+    "hash": "7886444d9a00ea549dabd04265bd69bbe7a4847a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

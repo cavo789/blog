@@ -10,5 +10,15 @@
     "1": "This creates a variable named COLOR_RED with the value 31, which is an ANSI color code that terminals use to display text in red.",
     "2": "This creates a variable named COLOR_YELLOW with the value 33, which is an ANSI color code for yellow text.",
     "5": "The ${SQL} checks if the SQL variable is set; if it is, the first part runs (showing yellow text), otherwise the second part runs after the || (showing red text and exiting with error code 1). The \\e[1;...m sequences are escape codes that tell the terminal to start coloring, and \\e[0m turns coloring off."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:18.590Z",
+    "hash": "8ef7bc01cbfdefb25ac19937cacd5bc88230f064",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

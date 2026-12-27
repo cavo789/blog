@@ -11,5 +11,15 @@
     "10": "We're destructuring 'isBlogPostPage' from the hook — it's a boolean that tells us if we're on a dedicated blog post page or just viewing it as an item in a list.",
     "11": "If we're NOT on a dedicated blog post page (meaning we're in a list view), add extra bottom margin to space it out; otherwise return undefined so no margin class is applied.",
     "16": "The 'clsx' utility merges the margin class we calculated with any additional className prop passed in, combining them into one string for the container's className."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:22.508Z",
+    "hash": "729b6a047bddf853d34b3cedde4c4e574bc9f1b1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

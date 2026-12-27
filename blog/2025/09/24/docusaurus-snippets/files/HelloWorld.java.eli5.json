@@ -9,5 +9,15 @@
   "explanations": {
     "2": "The main method is special in Java — it's the method that the Java runtime looks for and automatically runs when you start the program. The 'static' keyword means it belongs to the class itself rather than to individual objects, and String[] args is where command-line arguments would go if you passed any.",
     "3": "System.out.println sends text to the console (the standard output). The 'ln' at the end means it adds a newline after the text, so the next output starts on a fresh line."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:22.823Z",
+    "hash": "23e74bfbc7400b0382096022911eb3dd48ae8a73",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

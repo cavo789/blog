@@ -11,5 +11,15 @@
     "13": "When you connect with 'ssh MyAmazingApp_PROD', SSH will use this actual IP address (1.2.3.4) instead of looking up a DNS name.",
     "14": "This specifies which username to use when logging into this server; without it, SSH would use your local machine's username.",
     "26": "This starts a second host profile block for the test environment, separate configuration from the production one above."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:47.175Z",
+    "hash": "eb0eeaeeb05b73eb260dfcbe9290aec5f04d18e0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -8,5 +8,15 @@
   "summary": "This is a Git configuration file section that sets up sorting behavior for branches. It tells Git to sort branches in reverse chronological order by when they were committed to, so the most recently updated branches appear first.",
   "explanations": {
     "2": "The minus sign means 'sort in descending order' (newest first), and 'committerdate' is the field to sort by — the date when the last commit on each branch was made."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:06.606Z",
+    "hash": "3d7d9c531a68bb3bc52919d0a4a605f9cb81f9e5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

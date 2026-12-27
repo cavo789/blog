@@ -11,5 +11,15 @@
     "4": "We're creating an array with one element, the string \"--help\", to pass as arguments to our function.",
     "6": "The 'run' command executes the function and captures its output, allowing us to check what it produced in the assertion below.",
     "8": "This asserts that the output contains the substring \"Convert a revealJs slideshow to a PDF document\", confirming the help text is displayed correctly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:15.656Z",
+    "hash": "83fae4f51a1092f3bb5b229a83495b9b7f2011b2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "1": "FilesMatch utilise une expression régulière pour cibler les fichiers — le $ signifie « fin de nom de fichier » et l'échappement des points (\\.) les traite comme des caractères littéraux plutôt que comme des jokers.",
     "2": "Header set remplace complètement le type MIME déclaré pour ces fichiers, en disant au navigateur de les traiter comme du texte brut plutôt que selon leur extension."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:49.028Z",
+    "hash": "2257f937e49c23b17550dbafc815462a53145604",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

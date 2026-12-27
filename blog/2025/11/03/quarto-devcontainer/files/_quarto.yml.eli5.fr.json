@@ -12,5 +12,15 @@
     "4": "website: est une section distincte qui regroupe les paramètres spécifiques au site web, comme son titre et sa navigation.",
     "8": "tools: est une liste (indiquée par le tiret) d'outils ou de liens externes à afficher dans la navbar.",
     "9": "icon: github indique quel icône afficher pour ce lien — dans ce cas, l'icône GitHub standard."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:24.460Z",
+    "hash": "c143307bcce5884e2e7b03a78e37ba47559ff27b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

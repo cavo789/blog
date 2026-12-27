@@ -15,5 +15,15 @@
     "35": "suggestion-mode=yes active le mode où Pylint propose des corrections probables plutôt que de rapporter simplement des erreurs.",
     "38": "py-version = 3.13.0 spécifie que le code doit être compatible avec Python 3.13.0, ce qui affecte les avertissements sur la syntaxe obsolète.",
     "41": "fail-under=9.50 indique que Pylint doit retourner un code d'erreur si le score de qualité tombe sous 9.50 sur 10."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:49.095Z",
+    "hash": "6086d9cde9c1670658190eb5be2676d562c64f90",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

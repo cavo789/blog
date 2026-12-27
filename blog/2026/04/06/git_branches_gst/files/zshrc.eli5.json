@@ -15,5 +15,15 @@
     "23": "This formatting line uses conditional logic: if the branch name matches the current branch, print it in green with an asterisk; otherwise print it in yellow. Both show the relative time since the last commit in blue.",
     "30": "This removes any existing alias called 'gst' so our new function can use that name without conflicts.",
     "38": "This is a special zsh function that automatically runs whenever you change directories—it's a shell hook that will display your recent branches after every cd command."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:27.122Z",
+    "hash": "ebe4b0b005f3b24bb4bcc4f9fa3814e6eb66d50d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

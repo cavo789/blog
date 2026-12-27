@@ -12,5 +12,15 @@
     "10": "The constructor is a special method that runs automatically when you create a new Product. It accepts optional parameters with default values, so you can create a Product with or without initial data.",
     "16": "The colon after the parentheses and 'string' before the braces is a return type declaration — it tells PHP that this method must return a string, catching bugs if someone accidentally returns something else.",
     "28": "The 'void' return type means this method doesn't return anything; it just performs an action (setting the price) and that's all."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:31.657Z",
+    "hash": "1c96e4d62d7d042bb3c54f3af6dd37a8cb416399",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

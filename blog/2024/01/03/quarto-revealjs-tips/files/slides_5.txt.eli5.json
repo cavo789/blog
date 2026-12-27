@@ -11,5 +11,15 @@
     "2": "This line sets the document's title to 'Playing with slide-level' — it will be used by the markdown processor to identify the page.",
     "5": "The double hash creates a level-2 heading in markdown, making 'Technologies and tools' appear as a main section.",
     "7": "The triple hash creates a level-3 subheading, making 'Apache' a subsection under the technologies heading."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:33.637Z",
+    "hash": "cbfe5022dfe580f298757aa49726dece6f6c19b1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

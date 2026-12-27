@@ -9,5 +9,15 @@
   "summary": "Ce fichier de configuration Git définit un alias personnalisé appelé 'undo' qui permet d'annuler les changements en revenant à un état antérieur du dépôt. L'alias utilise une fonction shell pour récupérer la référence de la branche courante et la réinitialiser à un commit précédent dans l'historique de reflog, avec une valeur par défaut d'une étape en arrière si aucun paramètre n'est fourni.",
   "explanations": {
     "2": "git reset --hard restaure complètement le dépôt à un commit spécifique, éliminant tous les changements non validés. $(git rev-parse --abbrev-ref HEAD) récupère le nom de la branche actuelle, et @{${1-1}} accède à l'historique de reflog (l'historique des mouvements de la branche) — le paramètre ${1-1} utilise le premier argument passé ou 1 par défaut, permettant d'écrire 'git undo' pour annuler un changement ou 'git undo 2' pour en annuler deux."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:49.728Z",
+    "hash": "07d7dc8ea49c1c515e40bb96aa26685c92f25695",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

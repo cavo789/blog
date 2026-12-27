@@ -16,5 +16,15 @@
     "24": "php-cs-fixer.executablePath désigne l'emplacement exact du programme php-cs-fixer installé dans l'image Docker.",
     "26": "php-cs-fixer.onsave active php-cs-fixer à chaque sauvegarde de fichier PHP.",
     "28": "@PSR12 est un ensemble de règles de style de code reconnu ; ici on demande au formatter d'appliquer le standard PSR12."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:23.442Z",
+    "hash": "ba2ddc5371e8aa67b89af3c4d5b6bbee506d1ce0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

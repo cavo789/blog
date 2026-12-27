@@ -14,5 +14,15 @@
     "37": ":not(:disabled) means 'apply this hover style only if the button is not disabled,' so disabled buttons stay visually muted even if you hover over them.",
     "47": "This link is styled to look like a button on purpose—same padding, border, and font size as .copyBtn—so users see it as one control alongside the copy button, not as a regular link.",
     "58": "text-decoration: none removes the underline that links normally have, keeping it looking button-like instead of like a traditional hyperlink."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:30.782Z",
+    "hash": "045f12b5c7dd49cd8058dc1d26f4bce6f1ee45f3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

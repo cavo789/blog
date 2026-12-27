@@ -12,5 +12,15 @@
     "10": "This mounts a named volume called ollama_data to the path /root/.ollama inside the container, which means any data Ollama writes there will persist even if the container is stopped or deleted.",
     "11": "The restart: always policy tells Docker to automatically restart this container if it ever stops or crashes, ensuring the service stays running.",
     "21": "The volumes section at the top level defines a named volume called ollama_data that Docker will manage for you—it's the storage that gets mounted into the container on line 10."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:46.533Z",
+    "hash": "9c49df7c129c13ef4477073d3bff80965e8c88cd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

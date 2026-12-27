@@ -14,5 +14,15 @@
     "35": "We're checking if this is the first item in the sorted list (index 0), which means it's the most recent update.",
     "50": "We convert the date string into a JavaScript Date object, then format it as a readable string using the user's current locale and specifying which parts of the date to show.",
     "63": "We're using `dangerouslySetInnerHTML` to render the parsed markdown as actual HTML, which is necessary here because `parseMarkdown` returns HTML rather than React components."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:36.775Z",
+    "hash": "5f4f8ee537e96bd298f7dad4f5f7d97cfac8ca29",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

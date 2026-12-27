@@ -11,5 +11,15 @@
     "10": "The 'use Dispatchable' trait gives this event class special powers from Laravel, including the ability to be sent out as an event that listeners can respond to.",
     "12": "The constructor accepts an Employee object and stores it as a private property using PHP 8's constructor property promotion — this is shorthand for declaring and assigning in one line.",
     "16": "These methods (setFirstName, setLastName, setPseudo) return `$this`, which means the method returns the entire event object itself — this enables method chaining so you can call multiple setters in a row like `$event->setFirstName('John')->setLastName('Doe')->setPseudo('JD')`."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:04.357Z",
+    "hash": "9148436a316c542ad4d0d14d99114f90d2ff8f80",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

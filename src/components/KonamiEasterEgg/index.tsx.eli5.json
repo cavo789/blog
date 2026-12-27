@@ -16,5 +16,15 @@
     "71": "In rare cases (old browsers, event composition systems), event.key might be missing entirely, so we bail out rather than crash.",
     "77": "Arrow keys would normally scroll the page, so we call preventDefault() to stop that behavior while the user is typing the code sequence.",
     "87": "If the key doesn't match what we expected, we reset progress to 0 — but if it matches the first key of the code, we stay at progress 1 in case that key starts a new attempt."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:01:36.461Z",
+    "hash": "244321c9de38c218aa89d009b189b015f6f76894",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

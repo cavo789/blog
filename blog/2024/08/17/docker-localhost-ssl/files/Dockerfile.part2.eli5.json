@@ -22,5 +22,15 @@
     "37": "We enable the rewrite module, which lets Apache redirect or rewrite URLs based on rules.",
     "39": "a2dissite means 'Apache 2 disable site'—we're turning off the default Apache sites so only our custom site runs.",
     "41": "We enable our custom my-site configuration so Apache will actually serve it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:56.899Z",
+    "hash": "65f397fa540527f9defee0e78986b8c78d8a0be9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

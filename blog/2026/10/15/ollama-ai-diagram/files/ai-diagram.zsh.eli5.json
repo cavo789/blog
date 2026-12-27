@@ -20,5 +20,20 @@
     "101": "print -r -- outputs literally without interpreting escape sequences or adding newlines; this ensures the markdown fence prints exactly as written.",
     "110": "This creates a shareable preview link by converting the diagram code to base64 format that mermaid.live can read from its URL hash.",
     "111": "print -r -- ... >&2 sends the preview link to stderr (error stream) so it doesn't mix with the main markdown output if redirected to a file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:13.815Z",
+    "hash": "9c7fa4c8a6bb1ca0551a2d13d79522e61aedf045",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "101": {
+        "verdict": "wrong",
+        "reason": "print -r does not suppress newlines; print adds a trailing newline by default, -r only prevents backslash-escape interpretation."
+      }
+    }
   }
 }

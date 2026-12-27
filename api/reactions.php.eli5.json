@@ -25,5 +25,15 @@
     "128": "Check if the 'admin' query parameter exists in the URL (not just if it has a value).",
     "137": "Read raw POST body from php://input and decode it as JSON; if it fails, use an empty array.",
     "153": "If this article slug hasn't been voted on before, create its vote counter with both counts at zero."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:57.553Z",
+    "hash": "0346b8b54f99fdf61431750694f11e32e2ecf179",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

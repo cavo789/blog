@@ -18,5 +18,15 @@
     "21": "Le deb [...] déclare le dépôt APT avec architecture adaptée et clé de signature, permettant à apt-get de télécharger les paquets de Mozilla.",
     "24": "Cette configuration APT (preferences) force les paquets du dépôt Mozilla à avoir la priorité maximale (1000) pour être installés en priorité.",
     "27": "DEBIAN_FRONTEND=noninteractive est défini à nouveau ici pour garantir qu'aucune invite n'apparaît durant l'installation de Firefox."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:31.700Z",
+    "hash": "10c3841014230e8f44cc2c24f49994e8ce732bd0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

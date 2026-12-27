@@ -9,5 +9,15 @@
   "summary": "Ce script PHP affiche des informations détaillées sur la configuration et l'état du serveur PHP actuel, comme la version installée, les extensions chargées et les paramètres de configuration.",
   "explanations": {
     "3": "phpinfo() est une fonction intégrée à PHP qui génère une page HTML contenant toutes les informations de diagnostic sur l'environnement PHP en cours d'exécution."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:04.232Z",
+    "hash": "a24858a4d60c3cd9631cb4f22d997687ac47ceba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

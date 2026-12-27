@@ -11,5 +11,15 @@
     "6": "The 'system' language means pre-commit will run the command directly as a system executable (mypy) rather than trying to install it into a special environment.",
     "8": "This flag ensures mypy runs one file at a time instead of processing multiple files concurrently, which some tools need to function correctly.",
     "9": "This passes command-line arguments to mypy, specifically telling it to use the configuration file at .config/mypy.ini instead of looking for the default mypy.ini or setup.cfg."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:41.702Z",
+    "hash": "59cf08f2b346c0b77b0be134076105a14aba6b30",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

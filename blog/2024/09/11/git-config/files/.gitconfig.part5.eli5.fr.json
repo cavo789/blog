@@ -10,5 +10,15 @@
   "explanations": {
     "1": "[credential] est une section de configuration Git qui regroupe tous les paramètres relatifs à la gestion des identifiants et authentifications.",
     "2": "helper = indique quel programme Git doit utiliser pour stocker et récupérer les credentials ; ici c'est le gestionnaire de credentials officiel de Git, installé dans le répertoire Program Files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:09.024Z",
+    "hash": "55d72662619268febc69449b14c862ef13d5249f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

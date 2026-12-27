@@ -19,5 +19,15 @@
     "33": "COPY --chown=... copie le répertoire cypress/ entier vers ./cypress/ dans l'image avec les bons droits.",
     "37": "npx cypress verify valide que Cypress est correctement installé et télécharge les binaires navigateur nécessaires.",
     "40": "CMD define la commande par défaut exécutée quand le conteneur démarre; elle lance les tests Cypress en mode headless avec Chrome."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:05.745Z",
+    "hash": "002a1a6ef86f41894d8e1abad7acc206e19c9fb2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

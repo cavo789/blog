@@ -11,5 +11,15 @@
     "5": "On vérifie si la variable $firstname est une chaîne vide (aucun caractère du tout).",
     "8": "L'opérateur . sert à concaténer (fusionner) deux chaînes de caractères ensemble.",
     "14": "L'appel de sayHello() sans argument risque de générer un avertissement car la fonction s'attend à recevoir un paramètre $firstname."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:57.649Z",
+    "hash": "f77a32f0c9a925b59f7a4a64993d6fbb0ce49ec1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "3": "The function declaration has some messy spacing, but it's just defining a function named sayHello that takes no parameters (the empty parentheses mean no inputs needed).",
     "4": "We're creating a variable called $text and storing the string 'Hello World!' in it — the dollar sign is how PHP marks variables.",
     "8": "The echo command sends output to the screen; sayHello() runs our function and returns the string, which then gets printed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:13.807Z",
+    "hash": "5eb1360d774a14666517a0edef2d044f1934920d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

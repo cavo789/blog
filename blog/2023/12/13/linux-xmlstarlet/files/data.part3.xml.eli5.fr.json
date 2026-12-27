@@ -10,5 +10,15 @@
   "explanations": {
     "4": "L'attribut category=\"cooking\" est une paire clé-valeur attachée à l'élément book pour classifier le type de livre.",
     "6": "L'attribut lang=\"en\" sur l'élément title spécifie que le contenu est en anglais; c'est une façon standard en XML de marquer la langue du texte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:05.411Z",
+    "hash": "3fd9b34c5700b950f9b730c37966f8146bb9de4f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

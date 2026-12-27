@@ -11,5 +11,15 @@
     "9": "${#cmd_str} gives you the length of the string, so this checks if the command is longer than 200 characters.",
     "10": "The ${cmd_str:0:197} syntax means 'take the substring starting at position 0 for 197 characters', then append '...' to show it was truncated.",
     "13": "The -e flag in echo enables interpretation of backslash escape sequences like \\033[1;32m so the ANSI color codes actually work."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:21.455Z",
+    "hash": "76f039c642ddb41201ff2af42967fb4f62a96aca",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

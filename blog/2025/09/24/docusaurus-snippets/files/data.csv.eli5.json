@@ -6,5 +6,15 @@
   "sourceHash": "1594a66a3f71d07f7fcd5238e01f146befbd00e7",
   "lang": "csv",
   "summary": "This is a simple CSV (comma-separated values) file that stores information about people, with a header row defining the columns as 'name' and 'age', followed by two data rows for Alice and Bob.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:54.268Z",
+    "hash": "f895ddb3651089e397211c571e51ff2c6ff8f967",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

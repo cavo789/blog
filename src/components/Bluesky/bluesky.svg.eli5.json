@@ -9,5 +9,16 @@
   "explanations": {
     "2": "The viewBox attribute sets up a coordinate system for the SVG that is 600 units wide and 530 units tall, and xmlns declares this is SVG markup following the W3C standard.",
     "3": "The path element uses a 'd' attribute containing a series of move and curve commands (the 'm' and numbers) that trace out the outline of the star shape, then fill it with the specified blue color."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:26.917Z",
+    "hash": "9c8600007acd83360b5fa8c6efe18266a7275fff",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The path does not draw a star; it draws the Bluesky butterfly/bird-like logo shape."
+    },
+    "explanations": {}
   }
 }

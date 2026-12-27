@@ -17,5 +17,20 @@
     "22": "printf with '%s\\n' outputs each argument on its own line; this is a clever way to generate multi-line text without needing a separate file.",
     "52": "This customizes the shell prompt to show a whale emoji and the current user/directory; the echo >> appends it to the bashrc file so it runs every time you start a shell.",
     "54": "CMD with the -i flag launches an interactive bash shell when the container starts, so you can type commands directly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:29.383Z",
+    "hash": "55c811d7a21c0f0b1a7b6ae8d0ffea4736b5db16",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "16": {
+        "verdict": "wrong",
+        "reason": "The -s flag suppresses progress output (silent mode), it does not show progress; -S only shows errors when silent."
+      }
+    }
   }
 }

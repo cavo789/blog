@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce document explique comment exécuter une action en ligne de commande et liste les flags optionnels disponibles pour contrôler le comportement de la commande, notamment l'affichage du débogage, la couleur et le niveau de verbosité.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:38.125Z",
+    "hash": "8ef0683a9b7da55d30b3e5730e4f59a676657263",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

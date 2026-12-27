@@ -7,5 +7,15 @@
   "lang": "json",
   "textLang": "fr",
   "summary": "Ce fichier JSON contient un tableau vide. C'est probablement un fichier de configuration ou de données qui sera rempli dynamiquement par une application, ou un exemple de structure de base pour montrer qu'un tableau JSON doit commencer par des crochets ouvrants et fermants.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:11.472Z",
+    "hash": "7f5fc0b9dfd85dcd86e566486885b55d432c13e7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

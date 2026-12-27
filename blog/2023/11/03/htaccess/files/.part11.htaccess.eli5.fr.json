@@ -13,5 +13,15 @@
     "5": "ADD_YOUR_IP_HERE est un placeholder que tu dois remplacer par une véritable adresse IP pour exempler cette redirection de maintenance — c'est là qu'on ajoute les IPs des administrateurs qui doivent accéder au site normal.",
     "6": "Cette condition empêche maintenance.php lui-même d'être redirigé, sinon créerait une boucle infinie où le fichier de maintenance se redirigerait vers lui-même.",
     "7": "RewriteRule applique la redirection : chaque requête (.*) est envoyée vers /maintenance.php ; [L] arrête le traitement, [NC] ignore la casse, [QSA] préserve les paramètres de la requête originale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:11.542Z",
+    "hash": "43ca77ae3dbd1cc6ff64d148ea5a003f048f0f82",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,20 @@
     "11": "La boucle for i in {1..10} itère dix fois, de 1 à 10, exécutant le bloc de code à chaque itération.",
     "16": "$(date +%s) exécute la commande date et récupère son résultat en tant que valeur ; +%s demande à date d'afficher l'heure en secondes depuis l'époque Unix.",
     "19": "$((end_time - start_time)) effectue une arithmétique entière : on soustrait la valeur end_time de start_time pour obtenir la différence."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:59:14.602Z",
+    "hash": "ae7d9d1ebeaae21574a940e409f0fbea9517b82e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "19": {
+        "verdict": "wrong",
+        "reason": "The explanation reverses the subtraction, saying end_time is subtracted from start_time, while the code computes end_time - start_time."
+      }
+    }
   }
 }

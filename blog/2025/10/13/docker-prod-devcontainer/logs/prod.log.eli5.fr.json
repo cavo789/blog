@@ -14,5 +14,15 @@
     "18": "default: null utilise le réseau par défaut créé par Compose pour ce projet (défini dans la section networks ci-dessous).",
     "20": "mode: ingress signifie que le port est exposé sur l'interface réseau principale du conteneur pour être accessible de l'extérieur.",
     "26": "user: 1001:1001 exécute les processus du conteneur avec l'UID et GID 1001 au lieu de root, renforçant la sécurité."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:37.190Z",
+    "hash": "1ed7fef3984653f209f6dee8070cfcc33c78cf0a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -16,5 +16,15 @@
     "7": "The '🌶' emoji is slang indicating this is a spicy/strict rule; it checks that all classes use the 'final' keyword, preventing other classes from extending them.",
     "8": "This verifies that controllers don't extend any parent class—they should be standalone, or optionally you could change this to require extending a specific Controller class.",
     "9": "This ensures controllers don't implement any interfaces, or you could modify it to require specific interfaces like ShouldQueue."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:28.865Z",
+    "hash": "4ddff2661e8ecc32b0d65d8c2bb835b8279274fa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

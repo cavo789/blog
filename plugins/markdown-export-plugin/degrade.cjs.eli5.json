@@ -34,5 +34,28 @@
     "897": "HTML tags are always lowercase in the component name (because the JSX parser lowercases them), while custom React components start with uppercase — use this to distinguish them.",
     "950": "If the admonitions plugin is available, pre-process the source to convert Docasaurus's shorthand `:::tip Free text` into the remark-directive format `:::tip[Free text]` that the plugin expects.",
     "956": "The directive transformer is a separate processor that only applies Docasaurus's internal admonition metadata logic; run it as a second pass after parsing so it annotates the tree with type/title info."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:56:41.140Z",
+    "hash": "1f91cdc0153930cfc2d702e7a243df6aa3f91bf0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "338": {
+        "verdict": "wrong",
+        "reason": "The parser uses remarkParse, which parses full block-level Markdown; inline-only extraction happens later by filtering for paragraph nodes, not by the parser itself."
+      },
+      "766": {
+        "verdict": "wrong",
+        "reason": "degradeHtmlTag is only called for names whose first character is already lowercase, so <Div> is not treated the same as <div>; lowercasing here is for lookup, not to unify case variants."
+      },
+      "897": {
+        "verdict": "wrong",
+        "reason": "The JSX parser does not lowercase tag names; the code distinguishes HTML tags by checking whether the first character as written is lowercase."
+      }
+    }
   }
 }

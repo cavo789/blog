@@ -16,5 +16,20 @@
     "19": "--config=.config/.pydocstyle charge un fichier de configuration spécifique pour définir les règles de style des docstrings.",
     "25": "pyright --project .config/pyright.json charge la configuration TypeScript/Python depuis ce fichier JSON plutôt que de chercher la config par défaut.",
     "31": "prospector combine plusieurs outils d'analyse ; --profile charge une configuration YAML et --pylint-config-file pointe vers la config pylint à utiliser."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:44.856Z",
+    "hash": "9931374a59a92c56402a162849938d33945d4710",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "25": {
+        "verdict": "wrong",
+        "reason": "Pyright is a Python type checker, not a TypeScript/Python tool, so describing its configuration as TypeScript/Python is false."
+      }
+    }
   }
 }

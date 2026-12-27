@@ -9,5 +9,15 @@
   "summary": "Ce script PHP simple affiche un titre HTML avec le texte 'Hello world! I'm a shared script'. C'est un exemple basique montrant comment utiliser echo pour envoyer du contenu HTML au navigateur.",
   "explanations": {
     "3": "echo envoie la chaîne de caractères au navigateur, qui interprète les balises HTML <h1> pour afficher le texte en tant que titre de premier niveau."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:02.518Z",
+    "hash": "5655473aede55cbc0638479af2489e65f5b60675",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "1": "This creates a named host alias called 'my_app' that you can reference in SSH commands instead of typing the full hostname.",
     "2": "This tells SSH the actual server address to connect to when you reference 'my_app'.",
     "4": "This specifies which private key file to use for authentication — SSH will try this specific key instead of the default ones."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:00.174Z",
+    "hash": "4f39a017a23cc7cdf98af32a28fab3dbf5d9137d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

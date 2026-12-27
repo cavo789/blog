@@ -14,5 +14,20 @@
     "68": "We're creating a modified copy of the metadata object where we fill in the discovered record key, so downstream components can see whether a post was found.",
     "77": "We return null (render nothing) while still searching for a matching Bluesky post, to avoid showing a 'Share on Bluesky' button that would disappear once we find the post.",
     "97": "We only show the engagement UI (likes, comments, link to post) if the data loaded successfully; if the post was deleted or unreachable, we hide this entire section to avoid showing a broken link."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:39.436Z",
+    "hash": "c5dbd978c288f7b505597d0f2b157386c9c22e15",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "97": {
+        "verdict": "wrong",
+        "reason": "The conditional only wraps BlueskyPost and BlueskyLikes; BlueskyComments is rendered unconditionally outside it, so comments are not hidden when stats.unavailable is true."
+      }
+    }
   }
 }

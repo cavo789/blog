@@ -13,5 +13,15 @@
     "5": "[Makefile] crée une section de configuration spécifique aux fichiers nommés Makefile, qui surcharge les paramètres généraux.",
     "6": "indent_style = tab indique d'utiliser des caractères de tabulation pour l'indentation plutôt que des espaces.",
     "7": "indent_size = 4 définit la largeur d'affichage d'une tabulation à 4 espaces dans les éditeurs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:03.027Z",
+    "hash": "6eef361d50d327cec03224d32d8456bd9c06bcc9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "3": "SWT_GTK3=1 and SKIP_WEBKITGTK_CHECK=1 are environment variables being set for the spoon.sh command; KETTLE_HOME=${PWD} sets the application's home directory to the current working directory.",
     "5": ".PHONY marks 'up' as a command target rather than a file.",
     "6": "The colon after 'up' defines this as a Make target that can be invoked with 'make up'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:27.135Z",
+    "hash": "391c3927194fba2624dbe102295d542d0be38851",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

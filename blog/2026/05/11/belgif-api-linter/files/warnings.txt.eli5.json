@@ -11,5 +11,15 @@
     "2": "This check verifies if a content type is JSON, but it's doing so in an eval block rather than as part of the pattern filter—imagine checking if someone is tall after you've already gathered everyone in a room, rather than only inviting tall people in the first place.",
     "10": "$schema != null is a simple null check that should ideally be part of the pattern definition itself, rather than evaluated separately on already-matched results.",
     "11": "The system is suppressing further warnings about this same problem to avoid overwhelming the output with repetitive messages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:38.704Z",
+    "hash": "ea92ebdd9b2bdf1772c57cc5f08db25f9a668404",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

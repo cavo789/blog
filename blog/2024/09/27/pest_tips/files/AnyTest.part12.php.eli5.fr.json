@@ -11,5 +11,16 @@
     "2": "La méthode dd() affiche et arrête l'exécution pour déboguer la réponse — utile pour voir sa structure pendant le développement.",
     "3": "toHaveKey('data') vérifie que la réponse contient effectivement une clé nommée 'data'.",
     "4": "->data accède à la clé 'data' de l'objet de réponse, puis toBeEmpty() affirme qu'elle ne contient aucun élément."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:54.136Z",
+    "hash": "4e7f15877699012cc2ac0bd370338ceb62727c8a",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "dd() dumps and dies, so the chained toHaveKey and toBeEmpty assertions after it never execute."
+    },
+    "explanations": {}
   }
 }

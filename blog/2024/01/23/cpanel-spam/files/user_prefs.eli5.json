@@ -14,5 +14,15 @@
     "6": "This blocks all emails from anyone with an email address at the hair.com domain, regardless of the username part before the @.",
     "8": "This overrides the blocklist and allows emails from anyone at the avonture.be company domain.",
     "9": "This allows emails from anyone at the my-own-company.com domain, ensuring internal company emails get through even if they'd otherwise be blocked."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:52.663Z",
+    "hash": "fda3914edd2232332f183f69fedb4df8a05ea51e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

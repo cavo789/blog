@@ -14,5 +14,15 @@
     "26": "select = [...] indique à Ruff quelles catégories d'erreurs vérifier : E (erreurs de style PEP 8), F (erreurs de logique), I (import), N (nommage), UP (modernisation), B (bugs), C4 (optimisations).",
     "30": "strict = true active le mode strict de mypy, qui force à ajouter des annotations de type explicites partout et refuse les types imprécis.",
     "31": "ignore_missing_imports = true dit à mypy de ne pas se plaindre si une bibliothèque n'a pas de fichier de types disponible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:58.013Z",
+    "hash": "0823a00b438e6aad51f0691dc982af1a11f1d060",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

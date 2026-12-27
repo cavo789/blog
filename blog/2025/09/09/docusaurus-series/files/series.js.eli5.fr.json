@@ -10,5 +10,15 @@
   "explanations": {
     "1": "SERIES_DATA est une constante qui stocke un tableau d'objets — il ne peut pas être réassigné après sa création.",
     "29": "export default rend SERIES_DATA disponible pour l'import dans d'autres modules JavaScript du projet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:56.572Z",
+    "hash": "747b189723dab0e81a5ba9d71ddd32d344a6d89a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

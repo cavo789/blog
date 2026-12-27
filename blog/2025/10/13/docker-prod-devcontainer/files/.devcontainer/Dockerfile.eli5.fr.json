@@ -23,5 +23,15 @@
     "89": "RUN --mount=type=cache monte le répertoire cache pip de l'utilisateur afin que les paquets Python téléchargés soient réutilisés lors des reconstructions.",
     "91": "cat requirements.txt affiche le contenu du fichier dans les logs du build, utile pour déboguer ou vérifier quelles dépendances sont instalées.",
     "95": "WORKDIR définit le répertoire de travail par défaut dans le conteneur, où les prochaines commandes seront exécutées et où l'utilisateur arrivera au lancement du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:31.042Z",
+    "hash": "830706c0a1a4c1004b5fbd929535537fd52ac9f5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

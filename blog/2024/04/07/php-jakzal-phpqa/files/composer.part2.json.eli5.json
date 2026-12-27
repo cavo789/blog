@@ -10,5 +10,15 @@
   "explanations": {
     "4": "The 'type' field tells Composer that this isn't just a regular library — it's a special plugin that extends Composer's own functionality.",
     "5": "The 'name' field uses the format 'vendor/package-name', where 'ergebnis' is the organization and 'composer-normalize' is the specific tool."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:24.366Z",
+    "hash": "f1b7e3d3e3fc6788636306a78d44ed153cddde4b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

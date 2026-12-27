@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This line starts defining an array variable called 'plugins' in bash/zsh syntax using parentheses.",
     "4": "This adds a specific plugin name to the array — zsh-ssh-config-suggestions is a plugin that provides autocomplete suggestions based on your SSH config file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:48.276Z",
+    "hash": "389b0def4387e0bc4753fd3fa35ddae9ca3cf75d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

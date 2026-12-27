@@ -9,5 +9,15 @@
   "explanations": {
     "2": "The 'replace' key indicates this object contains pairs of old values (keys) and new values (values) meant for substitution throughout code.",
     "3": "Each line maps an original name like 'getRandomWord' to its replacement 'ppmx' — this will be used to find-and-replace that function name everywhere in the codebase."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:04.925Z",
+    "hash": "3580cac83026d1742daa5f53feececd0812976d3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

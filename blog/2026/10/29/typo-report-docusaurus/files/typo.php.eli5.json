@@ -49,5 +49,20 @@
     "222": "The nonce is required and must be valid; if missing or expired, reject the request.",
     "225": "If fields is empty, the honeypot was triggered, so we silently return success (fooling the bot into thinking we accepted it).",
     "231": "If this exact report already exists, pretend we accepted it but don't store a duplicate."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:04.628Z",
+    "hash": "b30ad7056d912d75d8f1574e3caf22494c15f2ca",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "107": {
+        "verdict": "wrong",
+        "reason": "flock() without LOCK_NB blocks waiting for the lock instead of giving up immediately; the code only returns if fopen fails or flock ultimately fails."
+      }
+    }
   }
 }

@@ -15,5 +15,15 @@
     "49": "We write the mind map code to a temporary file because the Mermaid CLI tool needs to read from a file rather than taking the content directly as an argument.",
     "63": "We check if the style config file actually exists before trying to use it, so we don't crash with a cryptic error if someone runs this without that file present.",
     "66": "`subprocess.run()` executes the external `mmdc` (Mermaid CLI) command as if you typed it in the terminal; `check=True` makes it raise an error if the command fails."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:16.676Z",
+    "hash": "63a0652fe639e1b6c1ecc1782878eb3c4f6cf0d6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

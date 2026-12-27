@@ -15,5 +15,15 @@
     "26": "This selects which code quality rules Ruff should enforce; for example 'E' means PEP 8 errors, 'F' means undefined names, 'I' means import sorting issues.",
     "30": "This tells mypy to enforce strict type-checking rules, meaning it will catch more potential type-related bugs.",
     "31": "This tells mypy not to complain when it can't find type information for external libraries, since not all packages provide type hints."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:00.124Z",
+    "hash": "40b9820f528e1bfd3f181c7211ca0bbac5dc042e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

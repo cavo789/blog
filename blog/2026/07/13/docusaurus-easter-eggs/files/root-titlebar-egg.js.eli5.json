@@ -14,5 +14,15 @@
     "22": "addEventListener() registers the handleVisibilityChange function to run whenever the browser fires a 'visibilitychange' event (when the tab becomes hidden or visible).",
     "23": "This return statement defines a cleanup function that runs when the component unmounts; it removes the event listener to prevent memory leaks.",
     "25": "The dependency array includes location and sleepingFaviconUrl so the effect re-runs if either of these values change, ensuring the listener stays in sync with any page navigation or favicon URL updates."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:42.656Z",
+    "hash": "1253863789a1470d702246c793e1f5a1e4807faf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

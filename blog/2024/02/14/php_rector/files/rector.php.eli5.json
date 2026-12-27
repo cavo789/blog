@@ -10,5 +10,15 @@
     "3": "This line enforces that all function arguments and return types in this file must match their declared types strictly, preventing PHP from silently converting incompatible types.",
     "7": "This starts building a Rector configuration object by calling the static configure() method, which returns an object that we can chain additional settings onto.",
     "13": "This tells Rector to apply upgrade rules for PHP 8.2, meaning it will modernize the code to use PHP 8.2 features and syntax."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:41.439Z",
+    "hash": "1353b9ac83ed8141680a3f8abe2bf2246052237f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

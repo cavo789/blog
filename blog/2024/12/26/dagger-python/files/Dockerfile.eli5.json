@@ -16,5 +16,15 @@
     "22": "wget downloads the Dagger release archive silently (--quiet) and saves it with the filename stored in the ARCHIVE variable.",
     "23": "This extracts the .tar.gz compressed file; the 'xvfz' flags mean extract, verbose (show what's being extracted), and handle gzip compression.",
     "29": "ENTRYPOINT makes it so when you run the container, it automatically executes Dagger instead of a shell, turning the container into a Dagger-running tool."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:58.207Z",
+    "hash": "dcc41e5c82d3170ea1d8fcc1fba8cce1adb1bfbc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

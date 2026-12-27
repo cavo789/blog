@@ -14,5 +14,15 @@
     "40": "$uri is the file path the user requested; this line says 'try to serve that exact file, then try it as a folder, and if neither exists, serve index.html instead'—this is how single-page apps like Docusaurus handle routing in the browser.",
     "44": "The ~* means 'match these file extensions case-insensitively'; this rule targets all common static files like stylesheets, scripts, images, and fonts.",
     "45": "Setting expires to 1 year tells browsers to cache these files locally for a very long time, so they don't need to download them again when revisiting the site."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:31.260Z",
+    "hash": "6533bb752f0265fdb4825485da1fd13c795c4fc8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "11": "in_array vérifie que le nom du dossier n'est pas '.' ou '..' (références spéciales qui désignent le dossier courant et parent).",
     "15": "$file->getPathname()!=__FILE__ assure qu'on ne supprime pas le script lui-même pendant la boucle.",
     "24": "unlink(__FILE__) supprime le script courant à la fin, après que tout le reste ait été nettoyé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:37.544Z",
+    "hash": "a849a24e209296032f196deeb12bbf275e3b9a08",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

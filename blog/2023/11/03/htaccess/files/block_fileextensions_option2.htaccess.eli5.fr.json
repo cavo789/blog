@@ -12,5 +12,15 @@
     "2": "Le groupe (?.*)?$ permet de matcher les fichiers JavaScript même s'ils ont une query string en paramètre (par exemple, script.js?v=123).",
     "3": "Idem pour les fichiers de police : cette condition accepte les polices web (eot, svg, ttf, woff, woff2) y compris quand elles ont des paramètres de version ou de cache en URL.",
     "5": "Le tiret - signifie « ne fais rien » (pas de réécriture), et [F] force une réponse 403 Forbidden, bloquant effectivement la requête."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:16.920Z",
+    "hash": "4e1645118cf974ed4281e658950191416e51a551",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

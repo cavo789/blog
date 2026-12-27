@@ -11,5 +11,15 @@
     "2": "This loads environment variables from a .env file into the current shell session, so sensitive config like database passwords don't need to be hardcoded.",
     "5": "This adds the ./scripts folder to PATH, which means any executable files in that folder can be run from anywhere without typing the full path.",
     "8": "The export keyword makes this variable available not just in this shell, but also to any child processes spawned from it, so your app can read APP_NAME as an environment variable."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:44.902Z",
+    "hash": "7f8509219ed78794c7b8047924431e7879fab3a2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -7,5 +7,15 @@
   "lang": "php",
   "textLang": "fr",
   "summary": "Ce script PHP affiche simplement le texte 'Hello, world!' à l'écran. C'est un exemple basique qui démontre la syntaxe minimale pour exécuter du code PHP.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:24.457Z",
+    "hash": "c31b3aebe93a97f4e4431d09d63900e74b9d3ddd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

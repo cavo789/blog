@@ -10,5 +10,16 @@
     "3": "set -o allexport tells bash to automatically export every variable that gets defined, so when we source the .env file, all its variables become available to any commands we run next.",
     "4": "source .env reads and executes the .env file in the current shell, loading all the variables defined in it.",
     "5": "set +o allexport turns off automatic exporting, so any new variables created after this point won't be exported — we're cleaning up after ourselves."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:27.076Z",
+    "hash": "1966d289f66ce22ecb90d2c551bb63ec8549a2be",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "Turning off allexport does not unexport the variables already loaded from .env, so they remain exported in the shell's environment."
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "13": "The 'ro' flag means read-only—the container can see these files but can't modify them, which prevents accidental changes to your source code.",
     "14": "This creates a persistent volume that stores Maven dependencies between container runs, so Maven doesn't re-download everything each time.",
     "16": "The '>' character allows the long command to be split across multiple lines for readability; Docker concatenates them back together."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:55.819Z",
+    "hash": "7dcecfe29a9674e32eba484fa1a663237c81ade4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

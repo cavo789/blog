@@ -10,5 +10,15 @@
     "3": "FastAPI() creates a new web application instance that will handle incoming HTTP requests and manage your API routes.",
     "5": "The @app.get(\"/\") decorator tells FastAPI that the function below should run whenever someone makes a GET request to the root path of your website (the home page).",
     "6": "This function is automatically called by FastAPI when the route is accessed, and whatever it returns becomes the response sent back to the user."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:44.717Z",
+    "hash": "79c1a4107dd4ed28c08b08955ea9ddac31dba7f8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "18": "Le hook useBlogPost() fournit ici les métadonnées de l'article (incluant le titre, la série, le permalien) et le flag isBlogPostPage.",
     "24": "Cet opérateur && affiche le composant SeriesPosts uniquement si isBlogPostPage est vrai, c'est-à-dire seulement quand tu consultes la page complète d'un article.",
     "26": "metadata.frontMatter.series accède à la propriété series définie dans les métadonnées frontmatter du fichier markdown de l'article."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:48.511Z",
+    "hash": "cd8ef2253b3b550c76d97f993a6645e4271f124e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

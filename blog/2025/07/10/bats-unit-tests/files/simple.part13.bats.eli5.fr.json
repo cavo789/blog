@@ -19,5 +19,15 @@
     "28": "On écrit le pattern attendu dans un fichier temporaire, probablement pour déboguer ou documenter le format qu'on teste.",
     "29": "assert_file_contains vérifie que le fichier journal contient la ligne attendue avec le pattern d'horodatage suivi du message.",
     "30": "assert_success vérifie que la commande write s'est exécutée avec un code de retour égal à zéro (succès)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:35.209Z",
+    "hash": "5d3789dc335b6486b147a2ac1e578a941f235162",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

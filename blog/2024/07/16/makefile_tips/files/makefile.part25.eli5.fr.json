@@ -11,5 +11,15 @@
     "1": "Le double deux-points :: permet de définir plusieurs recettes pour la même cible, contrairement à la syntaxe simple : qui ne permettrait qu'une seule recette.",
     "2": "Le @ avant echo supprime l'affichage de la commande elle-même, on voit uniquement la sortie du echo.",
     "4": "C'est une deuxième définition de la même cible hello avec ::, ce qui ajoute une recette supplémentaire au lieu de la remplacer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:33.887Z",
+    "hash": "c67a8cfb09e14a2f3940ec317ca06bb408d5fe40",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

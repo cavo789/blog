@@ -13,5 +13,15 @@
     "4": "touch creates an empty .bash_history file in that directory; bash needs this file to exist before it can write to it.",
     "5": "chown -R changes ownership of the directory and everything in it to the specified user, so they have permission to read and write the history file.",
     "6": "This line appends configuration to the user's .bashrc (which runs every time they open a shell) — it tells bash to save history immediately after each command and to use our mounted volume's history file instead of the default location."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:56.839Z",
+    "hash": "5d2e04cc0054b7db1e5903a3e83705a0316c48de",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

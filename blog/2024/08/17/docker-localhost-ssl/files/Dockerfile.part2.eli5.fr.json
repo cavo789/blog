@@ -21,5 +21,15 @@
     "37": "a2enmod rewrite active le module de réécriture d'URL.",
     "39": "a2dissite désactive les sites par défaut d'Apache pour éviter les conflits.",
     "41": "a2ensite active le site personnalisé my-site."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:53.534Z",
+    "hash": "45c90ffa37c3dcc1df71291b0b806da2d9a97222",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

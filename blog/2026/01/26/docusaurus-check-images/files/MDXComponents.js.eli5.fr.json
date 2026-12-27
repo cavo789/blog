@@ -12,5 +12,15 @@
     "9": "Cette destructuration sépare loading, decoding, className et style des autres propriétés (rest), pour pouvoir traiter spécialement les deux premiers attributs et passer le reste tel quel au vrai élément img.",
     "15": "L'expression loading || \"lazy\" utilise la valeur loading si elle existe, sinon applique \"lazy\" par défaut pour que les images se chargent seulement quand l'utilisateur les approche.",
     "17": "L'expression decoding || \"async\" force le décodage asynchrone par défaut, ce qui empêche le navigateur de bloquer l'affichage pendant qu'il traite l'image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:05.199Z",
+    "hash": "597fb37ffed79282ecf87fc710d7d644c8ed4551",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

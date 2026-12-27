@@ -16,5 +16,15 @@
     "19": "slide-number: c/t affiche le numéro de diapo actuelle et le total — par exemple '3/15' — en bas de l'écran.",
     "22": "data-background-image définit une image de fond pour la diapo de titre spécifiée en chemin relatif.",
     "23": "data-background-size: cover fait en sorte que l'image s'étire pour couvrir toute la diapo sans distorsion."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:29.339Z",
+    "hash": "a198eb3b1a89cd50e62107571fcef0eebbb68dd9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

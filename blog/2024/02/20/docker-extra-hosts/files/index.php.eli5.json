@@ -8,5 +8,15 @@
   "summary": "This is a simple PHP script that outputs detailed information about the PHP installation and its configuration. It's commonly used to diagnose PHP setup issues or verify that PHP is installed and working correctly.",
   "explanations": {
     "3": "phpinfo() is a built-in PHP function that generates and displays a large HTML table containing details about your PHP version, installed extensions, server information, and configuration settings."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:05.929Z",
+    "hash": "72ee63e627948095a19c61f0bcd3809f5288d001",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

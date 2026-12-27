@@ -21,5 +21,15 @@
     "130": "Le mount de cache pour Quarto tools évite de retélécharger Chromium à chaque construction du conteneur.",
     "139": "Ces lignes configurent l'historique Bash pour persister les commandes entre les sessions et utiliser un fichier d'historique spécifique à l'utilisateur.",
     "147": "Cette ligne ajoute un prompt shell personnalisé avec un emoji baleine, le nom d'utilisateur, et le répertoire courant."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:12.658Z",
+    "hash": "f2954cb5279e6fc9bf7115be235a2c2f96c25d91",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

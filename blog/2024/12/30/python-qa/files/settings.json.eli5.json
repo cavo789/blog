@@ -13,5 +13,15 @@
     "4": "reportUnusedImport is about import statements you've written but never actually use in your code.",
     "5": "reportUnusedVariable tracks variables you create but then never reference, which often indicates dead code or a typo.",
     "6": "The closing brace ends this configuration object."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:08.589Z",
+    "hash": "2f2289216b342d042dc1364a250c2f7758e9b953",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

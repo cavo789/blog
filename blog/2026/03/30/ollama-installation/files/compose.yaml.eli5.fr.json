@@ -11,5 +11,15 @@
     "6": "Donne au conteneur le nom fixe ollama, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
     "8": "Relie le port 11434 de votre machine au port 11434 du conteneur : c'est le port sur lequel l'API d'Ollama répond. Les deux nombres ne doivent pas forcément être identiques.",
     "10": "ollama_data:/root/.ollama monte un volume Docker nommé ollama_data sur le répertoire /root/.ollama du conteneur pour persister les données entre les redémarrages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:44.179Z",
+    "hash": "a5d6be2fa01bea452e2c7c98c1386d5726b73dfa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

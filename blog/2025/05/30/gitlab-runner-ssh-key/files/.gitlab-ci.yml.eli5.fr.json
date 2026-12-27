@@ -13,5 +13,15 @@
     "9": "La variable SSH_PRIVATE_KEY contient la clé privée en base64, donc on la décode avec base64 -d et la redirige vers le fichier de clé SSH standard pour ed25519.",
     "11": "On change les permissions à 400 (lecture seule pour le propriétaire) car SSH refuse de fonctionner si la clé privée a des permissions trop permissives.",
     "13": "ssh-keyscan récupère la clé d'hôte publique du serveur GitLab et l'ajoute au fichier known_hosts pour éviter le message d'acceptation interactif lors de la première connexion."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:42.452Z",
+    "hash": "b04a9186dac770122949787a75eb3962e466723f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

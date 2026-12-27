@@ -15,5 +15,15 @@
     "34": "La boucle while itère sur chaque ligne retournée par la requête ; reader.Read() retourne true s'il y a une ligne suivante.",
     "36": "reader.GetInt32(0) récupère la valeur du premier colonne (index 0) comme entier ; les index 1, 2, 3 correspondent aux colonnes suivantes.",
     "41": "La mise en forme avec {employeeId,-12} aligne le texte à gauche dans une largeur de 12 caractères, créant ainsi un tableau aligné."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:27.426Z",
+    "hash": "4944d2b559a5890450559d9ba35e974c63f88e6d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
     "3": "The 'format' key tells Quarto what output format to generate — in this case, revealjs means it will create an interactive HTML slideshow.",
     "5": "This points to a custom CSS file named 'custom.css' that will style how the entire presentation looks instead of using one of Quarto's built-in themes.",
     "9": "The curly braces at the end with 'style=' is Pandoc's attribute syntax that lets you add inline CSS to this specific image, making it exactly 400 pixels wide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:43.182Z",
+    "hash": "73e612881b910220e95bf404576752ae871ef46b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

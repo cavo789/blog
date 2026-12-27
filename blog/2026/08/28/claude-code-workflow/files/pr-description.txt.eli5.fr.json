@@ -11,5 +11,15 @@
     "3": "Le paramètre optionnel entre crochets indique que l'utilisateur peut spécifier une branche de base différente, mais si rien n'est fourni, main sera utilisée par défaut.",
     "4": "Cette ligne énumère les outils autorisés : on peut exécuter des commandes git diff et git log, ainsi que lire des fichiers.",
     "9": "La variable $ARGUMENTS contient ce que l'utilisateur a fourni (ou main si rien n'a été fourni), et HEAD désigne le commit actuel; on compare donc la branche de base avec le code en cours de travail pour déterminer les changements à documenter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:27.527Z",
+    "hash": "11beebe5142e2f7aef3797eced76dab6d8b6ff58",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

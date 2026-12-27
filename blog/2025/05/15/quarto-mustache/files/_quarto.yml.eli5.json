@@ -11,5 +11,20 @@
     "12": "The sidebar will be permanently docked (always visible on the side) rather than collapsible or hidden.",
     "14": "The table of contents will automatically include headings up to 4 levels deep in your pages.",
     "19": "The 'partials' filter is a Quarto extension that lets you reuse snippets of content across multiple pages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:06.276Z",
+    "hash": "a674c1213f6d79a397d30bf43d2ba8d74f798768",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "14": {
+        "verdict": "wrong",
+        "reason": "contents: auto controls automatic sidebar contents generation, not heading depth; the 4-level depth comes from toc-depth on line 13."
+      }
+    }
   }
 }

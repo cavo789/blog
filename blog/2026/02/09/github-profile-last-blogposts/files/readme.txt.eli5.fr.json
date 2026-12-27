@@ -12,5 +12,15 @@
     "7": "C'est une image générée dynamiquement par vercel.app qui affiche les statistiques GitHub de l'utilisateur cavo789 (nombre de commits, repositories, etc.) avec un thème visuel appelé radical.",
     "9": "Cette image affiche un graphique des langages de programmation que cavo789 utilise le plus souvent dans ses repositories publics.",
     "17": "Ces balises HTML commentées servent de marqueurs pour un script automatisé qui injectera la liste des derniers articles de blog entre START et END à chaque mise à jour."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:24.089Z",
+    "hash": "6e13003d1e107c0324a4320872524905b43f8784",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -23,5 +23,15 @@
     "62": "git init -q -b main crée un nouveau dépôt avec main comme branche par défaut, sans afficher de message (-q pour quiet).",
     "63": "GIT_AUTHOR_DATE et GIT_COMMITTER_DATE permettent de backdater les commits à des dates précises pour simuler l'historique voulu.",
     "88": "Les drapeaux -i et -l lancent zsh en mode interactif et shell de connexion, ce qui charge les fichiers de configuration comme .zshrc."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:16.090Z",
+    "hash": "c82d406fddac31bd11eef341fe42cfe175847073",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

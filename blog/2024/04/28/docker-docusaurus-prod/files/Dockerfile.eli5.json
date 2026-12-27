@@ -20,5 +20,15 @@
     "37": "Now that dependencies are installed and cached, the actual source code is copied over so the build command can compile the site.",
     "46": "This starts the final stage using nginx on Alpine Linux with Perl support; previous stages are discarded, so the final image only contains nginx and the built website.",
     "49": "This copies only the compiled website output from the building_production stage into nginx's default directory, without including Node.js or build artifacts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:40.088Z",
+    "hash": "aec1bae49cc6ad80a7561f640c0ac1cec14dbeae",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

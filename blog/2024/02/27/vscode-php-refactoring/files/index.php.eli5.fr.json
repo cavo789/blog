@@ -12,5 +12,15 @@
     "5": "require_once charge le fichier Product.php une seule fois, même si cette ligne est exécutée plusieurs fois, pour rendre la classe Product disponible.",
     "7": "new Product() crée une nouvelle instance (un objet concret) de la classe Product et la stocke dans la variable $product.",
     "13": "PHP_EOL est une constante PHP qui représente le caractère de fin de ligne approprié au système d'exploitation (\\n sur Linux, \\r\\n sur Windows)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:38.036Z",
+    "hash": "80f63051969ae86b5fccb50cec933d2f16ae3bda",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

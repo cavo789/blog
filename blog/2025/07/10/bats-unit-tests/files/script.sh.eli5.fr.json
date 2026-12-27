@@ -11,5 +11,15 @@
     "1": "__RED=31 assigne le code couleur ANSI pour rouge (31) à une variable que la fonction réutilisera.",
     "4": "La boucle for itère sur chaque argument passé à la fonction (\"$@\" représente tous les paramètres).",
     "5": "printf utilise une séquence d'échappement ANSI (\\e[1;${__RED}m) pour appliquer le gras et la couleur rouge au texte, puis \\e[0m réinitialise le formatage après."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:04.129Z",
+    "hash": "92e9b594903aa99ec3ccaed7b27778d3d8a0764d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

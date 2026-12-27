@@ -18,5 +18,15 @@
     "53": "tempfile.TemporaryDirectory crée un dossier temporaire qui sera automatiquement supprimé après le bloc, servant d'espace de travail sécurisé pour pytest.",
     "59": "cwd=work_dir change le répertoire courant de pytest pour qu'il s'exécute dans le dossier temporaire au lieu du conteneur en lecture seule.",
     "64": "On extrait la dernière ligne de la sortie pytest (le résumé comme '5 passed in 0.02s'), puis on enlève les caractères '=' pour nettoyer l'affichage."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:36.667Z",
+    "hash": "89afe2d74e381ecdbb0c8d104d3459569ccf26e8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

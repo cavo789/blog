@@ -14,5 +14,15 @@
     "8": "GENERIC_TIMEZONE définit le fuseau horaire utilisé par l'application à l'intérieur du conteneur pour ses opérations de programmation et les logs.",
     "10": "n8n_data:/home/node/.n8n monte un volume persistent nommé n8n_data au chemin /home/node/.n8n du conteneur, préservant les données entre les redémarrages.",
     "13": "La section volumes crée le volume nommé n8n_data que le service référence — sans cette déclaration, le volume nommé n'existerait pas."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:14.795Z",
+    "hash": "7f1d506d25fd57d923fca624c8a09c2048481a18",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

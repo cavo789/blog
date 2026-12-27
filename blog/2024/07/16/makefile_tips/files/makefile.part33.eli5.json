@@ -8,5 +8,20 @@
   "summary": "This line outputs a directory path, using a variable called DOCKER_APP_HOME if it's set, otherwise falling back to the default path /var/www/html. It's a common pattern for allowing configuration while providing a sensible default.",
   "explanations": {
     "1": "The ${DOCKER_APP_HOME} syntax retrieves the value of the DOCKER_APP_HOME variable; the 'or' operator means 'if that's empty or unset, use /var/www/html instead'. The outer $(…) runs the command and echo prints the result."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:16.320Z",
+    "hash": "1b6dcd8f50e128faeab9624452da09040c99814c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "$(or ...) is a Make function evaluated by Make before the shell runs, not a command execution by $(...)."
+      }
+    }
   }
 }

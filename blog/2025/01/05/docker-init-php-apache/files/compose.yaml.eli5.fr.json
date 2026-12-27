@@ -9,5 +9,15 @@
   "summary": "Ce fichier Docker Compose définit un service appelé 'server' qui construit une image Docker à partir du contexte courant et expose le port 8080 de la machine hôte sur le port 80 du conteneur.",
   "explanations": {
     "6": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:27.060Z",
+    "hash": "b753e0a4c83be4150a64e4db91153ff74260db58",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

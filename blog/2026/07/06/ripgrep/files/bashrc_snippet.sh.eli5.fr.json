@@ -11,5 +11,15 @@
     "1": "RIPGREP_CONFIG_PATH indique à ripgrep où trouver son fichier de configuration personnalisé dans le répertoire home de l'utilisateur.",
     "5": "La boucle parcourt tous les fichiers .sh présents dans ~/.bash/fns/ pour les charger comme fonctions réutilisables.",
     "6": "[[ -r \"${fn_file}\" ]] vérifie que le fichier est lisible avant de le sourcer, évitant les erreurs si un fichier n'est pas accessible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:00.178Z",
+    "hash": "33bedf0bfef8c989a6b18c5d67e0b7506d0923ab",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

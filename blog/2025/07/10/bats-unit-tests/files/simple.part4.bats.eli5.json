@@ -12,5 +12,15 @@
     "9": "The run command executes the echo command and captures its exit code and output so we can assert against them afterward.",
     "16": "The --regexp flag tells assert_output to treat the expected string as a regular expression pattern rather than an exact match, so [Ss] matches either uppercase or lowercase S.",
     "23": "assert_failure checks that the previous command (rm) exited with a non-zero exit code, meaning it failed as expected."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:04.050Z",
+    "hash": "ec381c0937fa53db6aa66c576ed7da0a940c6327",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

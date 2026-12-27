@@ -16,5 +16,20 @@
     "74": "The f-string (the f prefix) means we're interpolating the variable mypy_cache path directly into the command string.",
     "98": "anyio.create_task_group() sets up a context where multiple async functions can run at the same time; it waits for all of them to finish before moving on.",
     "99": "tg.start_soon schedules a task to run concurrently without waiting for it to finish immediately—all four start_soon calls queue up, then the task group runs them all in parallel."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:41.183Z",
+    "hash": "bd6b2b1476e3369fa24c1bebdb330d5be5d78125",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "74": {
+        "verdict": "wrong",
+        "reason": "The f-string contains no interpolated variable; it is the literal path \"/app/config/mypy.ini\", and mypy_cache is not used in this line."
+      }
+    }
   }
 }

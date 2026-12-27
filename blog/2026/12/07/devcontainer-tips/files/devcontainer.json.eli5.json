@@ -22,5 +22,15 @@
     "48": "Setting init to true makes the container use tini as the main process (PID 1), which properly handles signals and prevents zombie processes.",
     "49": "Instead of stopping the container when you close VS Code, it stays running so you don't lose state.",
     "57": "This ensures the forwarded port number stays the same on your computer, so you can reliably access http://localhost:3000."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:09.796Z",
+    "hash": "9a06b23ce198c04310aa7381ad1df1093fd47fe6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

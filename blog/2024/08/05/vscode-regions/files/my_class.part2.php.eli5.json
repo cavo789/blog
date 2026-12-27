@@ -10,5 +10,20 @@
     "8": "getQuery(true) creates a new database query object; the 'true' parameter tells it to use the database driver's quote character for escaping SQL identifiers safely.",
     "10": "The '#__' prefix is a Joomla convention that gets automatically replaced with the actual database table prefix at runtime, so the table name adapts to different installations.",
     "16": "loadColumn() executes the query and returns just a single column of results as a flat array, rather than returning full row objects."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:32.719Z",
+    "hash": "58667fa2f0f10dcf5e40c7de264deab56125380a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "8": {
+        "verdict": "wrong",
+        "reason": "getQuery(true) creates a new query object; the 'true' argument means 'new', not that it uses the driver's quote character for escaping identifiers."
+      }
+    }
   }
 }

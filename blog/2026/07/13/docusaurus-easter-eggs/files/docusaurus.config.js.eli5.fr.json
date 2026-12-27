@@ -10,5 +10,15 @@
   "explanations": {
     "4": "La syntaxe avec crochets imbriqués crée un tableau à deux éléments : le premier élément est lui-même un tableau contenant le chemin du plugin et son objet de configuration.",
     "6": "bannerPath est une clé d'option passée au plugin ascii-injector pour lui indiquer où trouver le fichier banner.txt à utiliser."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:16.793Z",
+    "hash": "d633dae4e59c8b5f32c31af3d91debe6feaab585",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

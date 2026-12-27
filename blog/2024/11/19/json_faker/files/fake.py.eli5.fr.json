@@ -12,5 +12,15 @@
     "7": "La boucle range(1) signifie qu'on itère exactement une fois — on génère un seul utilisateur. Le _ indique qu'on ne se soucie pas de la valeur du compteur.",
     "14": "random_element choisit aléatoirement une valeur parmi celles données dans la liste elements, ici un genre parmi trois options.",
     "20": "indent=4 formate le JSON avec une indentation de 4 espaces pour la lisibilité, et ensure_ascii=False permet l'affichage correct des caractères accentués français."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:25.471Z",
+    "hash": "3ed1937c97860fe0003eae9ca8a3b419e07a1562",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

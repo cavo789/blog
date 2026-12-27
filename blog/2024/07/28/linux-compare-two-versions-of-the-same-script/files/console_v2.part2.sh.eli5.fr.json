@@ -11,5 +11,15 @@
     "1": "Le shebang indique que ce script doit être exécuté avec bash, peu importe quel shell appelle le fichier.",
     "3": "Cette fonction est déclarée avec la syntaxe console::printCyan, où les deux points doubles sont juste une convention de nommage pour regrouper les fonctions par « namespace » logique.",
     "6": "La fonction console::askYesNo est probablement destinée à poser une question à l'utilisateur et attendre une réponse oui ou non, mais le corps est vide ici."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:08.368Z",
+    "hash": "aa18f6fc674ed7d21743a855056a31a859ef5ed5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

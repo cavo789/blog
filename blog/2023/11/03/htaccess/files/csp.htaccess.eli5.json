@@ -16,5 +16,15 @@
     "25": "This enables the browser's built-in XSS detection and stops page rendering if an attack is found, rather than trying to fix the page.",
     "29": "This hides information about where a user came from when they click a link, protecting user privacy.",
     "40": "This is a commented-out Content Security Policy that strictly controls where your site can load scripts, fonts, images, and other resources from; it's powerful but can break your site if misconfigured, so it needs thorough testing first."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:42.861Z",
+    "hash": "2de2dcc588cf6c90b69370d13ef16eb2d55b55b3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

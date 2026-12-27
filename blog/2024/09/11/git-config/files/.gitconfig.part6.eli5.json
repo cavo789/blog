@@ -10,5 +10,15 @@
     "1": "The square brackets denote a section header, grouping related settings together — everything below it belongs to the 'user' section until the next header appears.",
     "2": "This assigns the email address 'me@work.be' to a variable or setting called 'email' so the application knows how to contact or identify this user.",
     "3": "This assigns the full name 'Christophe Avonture' to a setting called 'name' for display purposes throughout the application."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:17.170Z",
+    "hash": "9acb70db16d564190ba84a942a529b36f6f89c37",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

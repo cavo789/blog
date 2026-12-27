@@ -10,5 +10,15 @@
   "explanations": {
     "1": "La propriété $listen est protégée, ce qui signifie qu'elle ne peut être accédée que depuis cette classe ou ses sous-classes, pas de l'extérieur.",
     "2": "SampleEvent::class retourne le nom complet de la classe SampleEvent sous forme de chaîne, servant de clé pour associer un événement à ses listeners."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:54.368Z",
+    "hash": "ce1d7b2aa953b02e258155c7ec2e8a09a37dba3b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

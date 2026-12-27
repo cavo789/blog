@@ -11,5 +11,15 @@
     "6": "This creates a shorthand command so you can type 'npm run cypress:open' instead of typing out 'cypress open' every time.",
     "7": "Similarly, this lets you run 'npm run cypress:run' as a quick way to execute Cypress tests without opening the interactive interface.",
     "10": "The caret (^) means npm will accept any version of Cypress from 16.7.0 up to (but not including) 17.0.0, allowing patch and minor updates but not major breaking changes."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:31.065Z",
+    "hash": "199daa2f51f8b701a99c93fa10db49e63e71e1a3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

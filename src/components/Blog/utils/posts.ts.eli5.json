@@ -18,5 +18,15 @@
     "215": "We call `useTranslationState()` to find out which locale we're rendering and whether posts have been translated into that locale.",
     "217": "The `filterTranslated()` helper keeps only posts that exist in the current locale's translated corpus, so French pages don't show untranslated articles.",
     "227": "We look up the translated title and description using the post's slug, and if they exist, we use them instead of the English versions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:46.580Z",
+    "hash": "1e990d1125e25aa62fe8c3acf7a123dc5f27ebc1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

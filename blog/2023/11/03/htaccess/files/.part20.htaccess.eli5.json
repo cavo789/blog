@@ -8,5 +8,15 @@
   "summary": "This Apache configuration file blocks access to all files except image files with specific extensions (.png, .jpg, .jpeg, .gif, .svg, .ico). The actual denial rules are commented out, showing examples for both older Apache 2.2 syntax and newer Apache 2.4 syntax.",
   "explanations": {
     "3": "FilesMatch uses a regular expression to identify which files this rule applies to. The negative lookbehind pattern (?<!...) means 'match files that do NOT end with any of these image extensions', so only non-image files would be affected."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:04.417Z",
+    "hash": "36af277c06361edd4688e93a1eeae14d99480040",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

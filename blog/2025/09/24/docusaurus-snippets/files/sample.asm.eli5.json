@@ -10,5 +10,15 @@
     "2": "This declares a string 'Hello, world!' followed by a newline character (0Ah). The 'db' means 'define byte' — it's telling the assembler to store these characters as raw bytes in memory.",
     "4": "The 'global' keyword exports the _start label so the operating system can find and jump to it as the program entry point.",
     "6": "This moves the number 13 into the edx register — it's counting the bytes in 'Hello, world!' plus the newline, preparing it for a write system call that will need to know how many bytes to output."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:45.568Z",
+    "hash": "80cece89e4db3999c9dc8a0606885746d8b66238",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

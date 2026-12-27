@@ -9,5 +9,15 @@
   "summary": "Cette ligne de configuration définit une action de démarrage qui ouvre automatiquement un nouvel onglet avec le profil nommé 'DOS Command Prompt'. C'est une instruction pour un terminal ou une application similaire qui interprète ces directives lors du lancement.",
   "explanations": {
     "1": "La syntaxe new-tab crée un nouvel onglet, et l'option --profile spécifie quel profil de terminal utiliser — ici 'DOS Command Prompt' est le nom du profil à charger dans cet onglet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:11.360Z",
+    "hash": "0a688eba07322a4183332ddb5011ae1b0191f87b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

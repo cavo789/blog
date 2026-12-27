@@ -29,5 +29,15 @@
     "120": "The `>>` operator appends to the file instead of overwriting it, so we're adding the autoload configuration to the existing `.zshrc`.",
     "126": "This creates a `.env` file containing a deliberately exposed database password—a real-world example of a secret that the rgf function could help you find.",
     "141": "This adds a custom zsh prompt that displays a whale emoji and colored user/path info to make it visually obvious you're inside a container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:59.219Z",
+    "hash": "8d29ca7982b5b84a5c771cc4183420e0e12e9e8f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,20 @@
     "5": "Le format 8080:80 signifie que le port 80 du conteneur (port interne) est accessible via le port 8080 de ta machine (port externe).",
     "6": "depends_on indique que Joomla ne doit démarrer que après joomladb, ce qui garantit que la base de données est prête avant que l'application essaie de se connecter.",
     "10": "postgres:17-alpine utilise PostgreSQL version 17 avec Alpine Linux, une distribution Linux très légère, pour réduire la taille de l'image Docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:52.218Z",
+    "hash": "9c12328c8e4b8b4a05f829b5fe1fa6514f340f1c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "6": {
+        "verdict": "wrong",
+        "reason": "depends_on only orders container startup; without a condition it does not guarantee the database is ready to accept connections."
+      }
+    }
   }
 }

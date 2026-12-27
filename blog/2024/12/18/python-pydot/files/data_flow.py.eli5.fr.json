@@ -14,5 +14,15 @@
     "16": "shape='cylinder' représente le stockage de données avec une forme de cylindre, symbolisant une base de données.",
     "20": "pydot.Edge() crée une connexion directionnelle du premier nœud vers le second, et graph.add_edge() l'ajoute au graphe pour montrer le flux de données.",
     "27": "write_png() génère et sauvegarde le graphe complet sous forme d'image PNG dans le fichier 'data_flow_diagram.png'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:48.506Z",
+    "hash": "c9ea4979a7fb5ee0ab26987e2506634a215806f0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

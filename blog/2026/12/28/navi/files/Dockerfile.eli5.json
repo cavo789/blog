@@ -15,5 +15,15 @@
     "22": "WORKDIR changes the default directory for all future commands in the container, so subsequent RUN and CMD commands start in /root/demo.",
     "27": "This appends a custom prompt string to the shell's startup file; it displays a whale emoji, the username, and current path with custom colors when you open a shell in this container.",
     "29": "CMD sets the default command to run when the container starts; the -i flag makes it an interactive shell so you can type commands."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:22.277Z",
+    "hash": "9f4c44c1a8bc3fc1589e7b55d4fd8abefb282f45",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

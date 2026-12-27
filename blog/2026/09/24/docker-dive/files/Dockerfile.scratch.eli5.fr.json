@@ -14,5 +14,15 @@
     "11": "FROM scratch démarre une nouvelle étape avec une image complètement vide — aucun système d'exploitation, juste le strict minimum pour exécuter le binaire.",
     "13": "COPY --from=builder copie l'exécutable compilé de l'étape 'builder' précédente vers la nouvelle image finale.",
     "15": "EXPOSE 8080 documente que le conteneur écoute sur le port 8080, sans l'ouvrir réellement (c'est informatif pour le déploiement)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:04.299Z",
+    "hash": "a723a6fd57943de7a78b589eb675c9f48165c75f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

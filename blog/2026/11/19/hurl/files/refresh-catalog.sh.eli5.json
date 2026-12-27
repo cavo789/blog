@@ -14,5 +14,15 @@
     "15": "Hurl is an API testing tool that runs the HTTP requests defined in products.hurl; the --test flag makes it validate responses, and if any check fails, it exits with an error (which triggers the set -e from line 4).",
     "21": "Docker runs the DuckDB command-line tool in a container, with --rm cleaning up after, -v mounting the current directory, and -u running as your user so you own the output files.",
     "25": "This feeds the SQL commands from load.sql into DuckDB to insert the validated products.json data into the catalog.duckdb file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:06.505Z",
+    "hash": "5401b92d072d648448bf8132e1e74fe77464fe58",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

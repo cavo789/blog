@@ -12,5 +12,15 @@
     "2": "HostName spécifie l'adresse IP ou le nom de domaine réel du serveur auquel tu vas te connecter.",
     "4": "Port 5022 indique que le serveur SSH écoute sur le port 5022 au lieu du port 22 par défaut, une pratique courante pour renforcer la sécurité.",
     "5": "IdentityFile pointe vers ta clé privée ED25519 ; SSH l'utilisera automatiquement pour s'authentifier au lieu de demander un mot de passe."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:46.275Z",
+    "hash": "2dd800989cae3df9b0fa512522299a8c67e1855b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

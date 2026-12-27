@@ -6,5 +6,15 @@
   "sourceHash": "a8b1f8034315a3b79ea485a45f9cbda33928c773",
   "lang": "plaintext",
   "summary": "This is an introductory section explaining what Docker is and its core benefits. It describes Docker as a platform that lets you package applications separately from the systems they run on, making software delivery faster and more consistent. The section also previews that the article will cover containers, images, and Docker Compose.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:55.800Z",
+    "hash": "bccf386f9024e9bc80c5920cbee067ee3c8a5f23",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

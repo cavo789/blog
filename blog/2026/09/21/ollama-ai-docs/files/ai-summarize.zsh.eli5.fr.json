@@ -11,5 +11,20 @@
     "57": "points=\"${2:-5}\" utilise la syntaxe d'expansion de paramètre bash : prend le deuxième argument de la fonction, ou 5 s'il n'existe pas.",
     "70": "text=$(...) || return 1 exécute la commande, stocke le résultat dans text, et quitte la fonction avec un code d'erreur si la commande échoue.",
     "72": "Le prompt contient une chaîne multi-ligne (délimitée par les guillemets) qui sera ensuite concaténée avec le contenu du texte à la ligne 22."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:39.434Z",
+    "hash": "1a42212de1cb8939faa7a64a34b7d52cebe3a7ea",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "72": {
+        "verdict": "wrong",
+        "reason": "The text is not concatenated at line 22 (which is `return 0`); `$text` is interpolated inside the same multi-line string at line 74."
+      }
+    }
   }
 }

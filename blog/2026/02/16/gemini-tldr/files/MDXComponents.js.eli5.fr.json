@@ -11,5 +11,15 @@
     "4": "import TLDR depuis le chemin @site/src/components/TLDR récupère le composant TLDR défini ailleurs dans le projet.",
     "8": "...MDXComponents utilise la syntaxe spread pour copier tous les composants par défaut déjà définis dans MDXComponents dans ce nouvel objet.",
     "11": "TLDR ajoute le composant TLDR importé à la liste des composants disponibles, ce qui le rend utilisable dans les fichiers MDX."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:33.053Z",
+    "hash": "3afa54600cdb273a12afe42b77eadb5dc9df2814",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

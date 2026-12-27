@@ -9,5 +9,15 @@
   "summary": "Cette section documente comment personnaliser l'apparence et le comportement du terminal. Elle commence par une note optionnelle indiquant que les lecteurs peuvent sauter cette partie s'ils ne veulent pas faire de personnalisation immédiatement.",
   "explanations": {
     "3": ":::{.callout-note} est une syntaxe Markdown spéciale qui crée une boîte de note visuelle — le texte qui suit apparaîtra dans un encadré distinctif dans le document rendu."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:45.701Z",
+    "hash": "98c376d6d03cc352a2c59c03594455478b8a98af",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

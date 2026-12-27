@@ -17,5 +17,15 @@
     "46": "This normalizes the extension format so whether someone passes 'txt' or '.txt', we always work with '.txt' internally.",
     "47": "This builds a list by iterating through the directory, checking each item is a file and has the matching extension; suffix is the file extension part like '.txt'.",
     "52": "We check exists() first to avoid raising an error if the file is already gone — this way safe_delete returns False instead of crashing."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:42.554Z",
+    "hash": "ef878d07b50d07b6a4eec656c926f0c88418bbf2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

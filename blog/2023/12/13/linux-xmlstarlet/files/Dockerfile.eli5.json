@@ -14,5 +14,15 @@
     "12": "The printf command writes the XML content directly to a file; using printf instead of echo ensures we don't accidentally add a newline at the end.",
     "18": "This customizes the bash prompt so when you connect to the container, you see a whale emoji and other helpful information instead of the default prompt.",
     "20": "The -i flag tells bash to run in interactive mode, meaning it will accept commands you type in rather than just running a script and exiting."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:59.565Z",
+    "hash": "28936e1ac4dc9e25cebcf575ed809817ab521cfd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

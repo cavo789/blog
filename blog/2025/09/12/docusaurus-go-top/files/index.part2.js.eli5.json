@@ -11,5 +11,15 @@
     "12": "This custom hook determines what CSS class to apply to the container — it checks if we're in list view and returns a bottom margin class if we are, otherwise returns nothing.",
     "14": "The exclamation mark means 'not' — so this returns the margin class only when we're NOT on the individual blog post page (i.e., when we're in the list view).",
     "19": "The clsx function merges multiple class names together, combining the spacing class from our hook with any additional classes passed in from the parent component."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:07.722Z",
+    "hash": "f30dd5b1301b487eb0bb2eb9b6670acf215e4ab8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

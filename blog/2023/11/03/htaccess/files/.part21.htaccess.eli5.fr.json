@@ -9,5 +9,15 @@
   "summary": "Cette directive redirige de manière permanente (code 301) toutes les demandes du domaine actuel vers un nouveau site. Le code 301 indique aux moteurs de recherche et aux navigateurs que ce changement est permanent, ce qui préserve le référencement.",
   "explanations": {
     "1": "Redirect 301 signifie une redirection permanente ; le / représente toutes les URL du domaine actuel, et https://www.newsite.com/ est la nouvelle destination où les utilisateurs seront redirigés."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:07.055Z",
+    "hash": "ecad4a3e0a6c834e3ed5c6ca5389c740f5a9da36",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

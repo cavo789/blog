@@ -11,5 +11,15 @@
     "5": "serversTransports is a section where you define reusable connection settings that can be referenced by multiple services, rather than repeating the same settings everywhere.",
     "6": "portainer-insecure is the name of this particular transport configuration — services will refer to it by this name when they need to connect to Portainer.",
     "8": "insecureSkipVerify: true means 'don't check if the certificate is valid or trusted' — normally this is risky, but it's necessary here because Portainer's certificate isn't signed by a trusted authority."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:52.041Z",
+    "hash": "546be7954b7e94ca6ac449f9b6a1636cd483b050",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

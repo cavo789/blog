@@ -15,5 +15,15 @@
     "18": "Setting the database type to 'pgsql' tells Joomla it should expect to talk to a PostgreSQL database, not MySQL or another type.",
     "24": "The 'alpine' variant means this is a lightweight version of PostgreSQL, using less disk space and memory than the full version.",
     "29": "This creates a PostgreSQL database named 'joomla_db' that will store all of Joomla's content and configuration."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:18.873Z",
+    "hash": "b7cdf10461cedccbe6540b0155488d43be16ec50",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

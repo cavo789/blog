@@ -10,5 +10,15 @@
   "explanations": {
     "1": "La syntaxe [[runners]] crée un nouvel élément dans un tableau appelé runners — c'est là qu'on définit les propriétés d'un runner spécifique.",
     "2": "Le champ executor définit la technologie que ce runner utilisera pour exécuter les jobs — en l'occurrence Docker, qui lancera les jobs dans des conteneurs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:11.023Z",
+    "hash": "4619c7c7a3052659beaf2e8972c106852c53c304",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

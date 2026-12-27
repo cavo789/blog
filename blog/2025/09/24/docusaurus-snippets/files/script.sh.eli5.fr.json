@@ -7,5 +7,15 @@
   "lang": "bash",
   "textLang": "fr",
   "summary": "Ce script bash simple affiche le message « Hello, world! » sur la sortie standard. C'est un exemple classique de premier programme.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:55.213Z",
+    "hash": "568336a07c4a145eb1d15cda84d52116c340c33b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

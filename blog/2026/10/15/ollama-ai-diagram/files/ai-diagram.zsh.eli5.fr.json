@@ -17,5 +17,20 @@
     "99": "_ai_strip_fences extrait le bloc de code Mermaid depuis le texte en retirant les barrières Markdown (```) et tout ce qui pourrait traîner autour.",
     "110": "Cela crée un objet JSON contenant le code Mermaid, l'encode en base64 URL-safe (en remplaçant + par - et / par _), puis construit une URL mermaid.live avec cet état encodé.",
     "111": "L'URL d'aperçu est envoyée sur stderr pour ne pas polluer stdout — c'est utile si la sortie est redirigée vers un fichier Markdown."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:08.480Z",
+    "hash": "ac9b00b31cf3467966f6fd08005337f1dd6429ad",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "110": {
+        "verdict": "wrong",
+        "reason": "Line 110 only builds the base64-encoded JSON state in $state; the mermaid.live URL is constructed and printed on line 111."
+      }
+    }
   }
 }

@@ -13,5 +13,15 @@
     "5": "foldEndRegex est une expression régulière qui reconnaît le motif de fin de région, avec des caractères d'espacement optionnels et du contenu après le commentaire.",
     "6": "foldStart définit la chaîne exacte marquant le début d'une région repliable, où [NAME] sera remplacé par le nom de la région.",
     "7": "foldStartRegex est une expression régulière qui détecte le motif de début de région, capturant le nom de la région dans un groupe de capture."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:41.505Z",
+    "hash": "119bee21eeb1f9aa663c2d79321efd6d4d69c82e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

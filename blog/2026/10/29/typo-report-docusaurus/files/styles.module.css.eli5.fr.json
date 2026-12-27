@@ -25,5 +25,15 @@
     "158": "pointer-events: none fait en sorte que cet élément ne capture pas les clics de souris.",
     "265": "rgb(var(...) / 0.15) utilise une variable CSS contenant les composantes RGB et ajoute une transparence de 15% avec la syntaxe slash.",
     "276": "Ces couleurs hexadécimales en mode sombre sont ajustées manuellement pour obtenir un meilleur contraste que les jetons standard du thème."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:16.313Z",
+    "hash": "70af6293e280d66403398fdf191b301d516b94df",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

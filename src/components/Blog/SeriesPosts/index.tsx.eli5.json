@@ -13,5 +13,15 @@
     "69": "We check if this post's permalink matches the one we were told to exclude (the current article being viewed), so we can render it differently.",
     "73": "If this is the current post, we show it as plain text in a styled span instead of a clickable link, since the user is already reading this article.",
     "89": "createSlug(series) converts the series name into a URL-safe slug so we can link to the series overview page."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:23.279Z",
+    "hash": "3a032319e8c99e01b8db26ab7f04d2b28dd6df02",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

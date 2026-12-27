@@ -8,5 +8,15 @@
   "summary": "This line configures a test suite to use the TestCase class from the Tests namespace and apply it to all test files in the 'Features' directory. It's a setup instruction that tells the testing framework how to run feature tests.",
   "explanations": {
     "1": "The uses() function registers a base class for multiple tests, and the ->in('Features') method tells it to apply this configuration only to test files in that specific directory."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:49.641Z",
+    "hash": "046dae398722e98660489c04d80880d15e5d6c2d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

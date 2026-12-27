@@ -11,5 +11,15 @@
     "2": "La variable $PHP_INI_DIR pointe vers le répertoire de configuration PHP ; cette ligne renomme le fichier de configuration de production (php.ini-production) en php.ini actif pour que Apache l'utilise.",
     "3": "Le point (.) référence tous les fichiers du répertoire courant sur la machine hôte, qui sont copiés dans /var/www/html — le répertoire par défaut où Apache cherche les fichiers web à servir.",
     "4": "Tous les processus suivants dans le conteneur s'exécuteront en tant qu'utilisateur www-data au lieu de root, ce qui limite les dégâts en cas de compromission de sécurité."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:37.552Z",
+    "hash": "9ef517502718edfa2d9e295c3c061055e22ac97d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

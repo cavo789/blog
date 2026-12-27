@@ -15,5 +15,15 @@
     "13": "\\e[1;${COLOR_YELLOW}m...\\e[0m applique un formatage ANSI pour afficher le texte en jaune gras, ${COLOR_YELLOW} remplace 33, et \\e[0m réinitialise la couleur après.",
     "24": "build après deploy signifie que la cible build doit s'exécuter en premier avant que deploy ne s'exécute — c'est une dépendance de cible.",
     "28": "Le commentaire ## après install décrit l'objectif de cette cible ; Make l'extrait et l'affiche dans le message d'aide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:24.765Z",
+    "hash": "ce7eed767b361ef8ac7c284967253a30a85069fc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

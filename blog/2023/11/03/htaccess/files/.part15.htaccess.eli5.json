@@ -12,5 +12,15 @@
     "4": "This exception allows traffic from one specific IP address to get through, despite the blanket denial on line 3. You'd replace the x's with an actual IP like 192.168.1.1.",
     "7": "This is the Apache 2.4 way of saying 'deny everyone'—it replaces the Order and Deny lines from the older syntax.",
     "8": "This is the Apache 2.4 way of whitelisting a specific IP address, replacing the Allow line from the older syntax."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:41.718Z",
+    "hash": "866c4e4d741c8d7c81f6a23fedf328b717efc7c2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

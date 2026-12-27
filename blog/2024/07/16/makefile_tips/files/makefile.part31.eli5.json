@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This defines a target name in a Makefile — it's like a named recipe you can run with 'make composer-update'.",
     "2": "${CMD} is a variable reference that likely contains the shell or environment prefix needed to run the command; 'composer update' fetches the latest versions of PHP dependencies, and '--no-interaction' tells it to proceed automatically without asking questions."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:04.274Z",
+    "hash": "28504ef5f1af730a1f0a1b264a2bb214ab413186",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

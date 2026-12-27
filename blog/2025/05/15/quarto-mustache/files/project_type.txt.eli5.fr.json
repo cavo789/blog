@@ -12,5 +12,15 @@
     "4": "{{ type }} insère la valeur de la variable type directement dans le texte rendu.",
     "9": "{{^type}} est l'inverse du bloc précédent: ce bloc s'exécute uniquement si type est vide ou n'existe pas.",
     "11": "Ce message s'affichera quand type n'a pas été défini, indiquant que l'étape concerne tous les types de projets."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:13:34.921Z",
+    "hash": "bdaea95f70a0a91d2880a2ab20b9dadee298273c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

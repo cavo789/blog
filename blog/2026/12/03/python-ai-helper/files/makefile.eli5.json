@@ -23,5 +23,15 @@
     "36": "Allows the container to reach services on your host machine via the special hostname `host.docker.internal`.",
     "44": "Same logic as line 29—determine whether to mount a file's parent directory or the directory itself.",
     "47": "Passes environment variables to the `docker compose` command, which the compose configuration will use to populate the service definition."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:53.638Z",
+    "hash": "a554d8057482046ae2ec788d302165db0f5435ec",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

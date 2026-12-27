@@ -39,5 +39,15 @@
     "628": "Similar to tags, we group posts by series (if they belong to a multi-part sequence), then create a feed for each series so readers can follow just that story arc.",
     "649": "Each topic feed is capped at topicMaxItems (default 10, vs. 20 for the main feed), keeping per-topic feeds smaller since they're one of many copies.",
     "660": "Topic feeds omit the full article body (includeContent: false) to save space, since the reader's job is to discover posts and click through, not read everything in the feed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:56:05.038Z",
+    "hash": "797824e3c99973702a132180a2b76d2816761634",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

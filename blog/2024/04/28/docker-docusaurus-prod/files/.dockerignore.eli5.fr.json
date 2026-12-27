@@ -12,5 +12,15 @@
     "2": "node_modules/ contient des milliers de petits fichiers de dépendances JavaScript — on les réinstalle à partir de package.json ou package-lock.json dans le conteneur plutôt que de les copier.",
     "3": ".git/ est l'historique et les métadonnées du dépôt Git — complètement inutile dans une image de production.",
     "9": "*.log capture tous les fichiers journaux qui traînent, ce qui évite d'empiler des logs inutiles dans l'image finale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:44:28.643Z",
+    "hash": "921de666dabf90561736c8abc01aaffa18b0b4eb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

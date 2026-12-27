@@ -9,5 +9,15 @@
   "summary": "Ce fichier composer.json décrit un plugin Composer qui normalise les fichiers composer.json. Le plugin est distribué sous licence MIT et s'intègre directement dans l'écosystème Composer.",
   "explanations": {
     "5": "type composer-plugin indique à Composer que ce paquet est un plugin spécial qui étend les fonctionnalités de Composer lui-même, plutôt qu'une simple bibliothèque."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:19.210Z",
+    "hash": "2d34d27756f429e83eb28639313af6ce93c01e05",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

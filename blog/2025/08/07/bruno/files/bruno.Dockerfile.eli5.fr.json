@@ -12,5 +12,15 @@
     "3": "RUN npm install -g installe le package npm @usebruno/cli en version 2.8.0 globalement, le rendant disponible comme commande système dans le conteneur.",
     "4": "ENTRYPOINT [\"bru\"] définit le point d'entrée du conteneur : la commande bru s'exécutera toujours au démarrage du conteneur.",
     "5": "CMD [\"run\"] fournit l'argument par défaut \"run\" à la commande bru si aucun argument n'est fourni au lancement du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:10.191Z",
+    "hash": "bd6bee39d40377db1817b6c500320becf623966d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

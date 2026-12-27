@@ -13,5 +13,15 @@
     "15": "This section tells VS Code to hide certain files and folders from the file explorer on the left—in this case, automatically generated Quarto output files.",
     "19": "This automatically renders Quarto documents (a documentation format) whenever you save a file, so you see updates without manually running a command.",
     "20": "This automatically formats your code according to standard rules whenever you save, keeping formatting consistent without extra work."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:33.287Z",
+    "hash": "d9943cd7350de2c82e41b526a8c0bc7f1451ecc8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

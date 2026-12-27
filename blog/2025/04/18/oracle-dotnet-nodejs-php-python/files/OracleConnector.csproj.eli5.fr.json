@@ -13,5 +13,15 @@
     "6": "ImplicitUsings enable permet d'utiliser les types courants (comme System) sans écrire explicitement les directives using en haut de chaque fichier.",
     "7": "Nullable enable active les avertissements du compilateur pour les types nullables, t'aidant à attraper les erreurs null à la compilation.",
     "11": "PackageReference déclare que ce projet dépend du package Oracle.ManagedDataAccess.Core version 3.21.121, qui sera automatiquement téléchargé à la compilation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:21.424Z",
+    "hash": "167a55d9860db3bac9fec4f7e7272796ed3e8404",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,20 @@
     "3": "Options -ExecCGI désactive l'exécution des scripts CGI dans ce répertoire et ses sous-répertoires.",
     "6": "FilesMatch utilise une expression régulière pour cibler les fichiers dont le nom se termine par l'une des extensions listées (asp, aspx, cgi, php, pl, py).",
     "7": "Deny from all refuse l'accès HTTP à tous les fichiers correspondant au motif ci-dessus, empêchant même la lecture de ces fichiers."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:54.026Z",
+    "hash": "fbda5baaae0a9fe1b38cc96f52dec21d07abdc34",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "6": {
+        "verdict": "wrong",
+        "reason": "The pattern `asp?x` matches `asx` and `aspx`, not `asp` as claimed."
+      }
+    }
   }
 }

@@ -12,5 +12,15 @@
     "4": "This specifies that an 'Agent' tool (likely an AI assistant) is allowed to run this command.",
     "9": "The $ARGUMENTS part is a placeholder that will be replaced with whatever path the user provides, or will default to checking everything if nothing is given.",
     "13": "This clarifies that the tool is safe to run — it will tell you about problems but won't automatically modify your files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:12.711Z",
+    "hash": "ef579113dc557768c4e4517eacdbf59ba9eda883",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

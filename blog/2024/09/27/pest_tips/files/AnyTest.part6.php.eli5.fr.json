@@ -18,5 +18,15 @@
     "18": "not->toBeUsed() impose que ces fonctions globales ne doivent pas apparaître dans le code source.",
     "22": "not->toBeUsed() interdit l'utilisation des facades du framework Illuminate.",
     "23": "ignoring() exempte le namespace 'App\\Providers' de cette règle, il peut donc utiliser les facades."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:18.269Z",
+    "hash": "5531b5f6756e3399142b509de6ca8f024a1c0cce",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

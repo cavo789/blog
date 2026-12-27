@@ -16,5 +16,15 @@
     "10": "wslpath convertit le chemin Windows en chemin reconnaissable par le sous-système Linux pour Windows.",
     "13": "du -BG affiche la taille en gigabytes, cut -f1 extrait juste le nombre, et tr -d 'G' enlève la lettre 'G' pour qu'on ait un nombre pur.",
     "14": "Si la taille dépasse 150 GB, on affiche un avertissement avec la taille actuelle et un conseil pour nettoyer Docker."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:07.076Z",
+    "hash": "9fb26656b34fe34dacdfa065a2b8ee8bd71a4355",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

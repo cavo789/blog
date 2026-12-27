@@ -11,5 +11,15 @@
     "3": "namespace Cavo déclare que cette classe appartient à l'espace de noms Cavo, ce qui permet de l'appeler plus tard en tant que Cavo\\Product et évite les conflits de noms.",
     "7": "private string $name = '' crée une propriété name accessible uniquement à l'intérieur de la classe, avec le type string déclaré explicitement et une valeur par défaut vide.",
     "8": "private float $price = 0 fait la même chose pour le prix, mais avec le type float (nombre décimal) et une valeur par défaut de 0."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:56.806Z",
+    "hash": "b121851ef17b69c398ba3691a003bd27739cbcfe",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

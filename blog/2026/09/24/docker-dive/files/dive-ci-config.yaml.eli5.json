@@ -10,5 +10,15 @@
   "explanations": {
     "3": "The value is a string with a unit suffix ('30mb') rather than just a number, so the parsing code will need to convert it to actual bytes for comparison.",
     "4": "This is a decimal representing a percentage as a fraction — 0.10 means 10% — which is a common way to store percentages in configuration files."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:28.281Z",
+    "hash": "825c75aa7b2d89d6afbb5d399e3ac14bdd2c1aa7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

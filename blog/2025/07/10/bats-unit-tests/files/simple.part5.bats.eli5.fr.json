@@ -10,5 +10,15 @@
   "explanations": {
     "8": "local -n crée une référence de nom vers le paramètre passé, permettant à la fonction d'accéder au tableau original sans le copier.",
     "9": "${#array_length[@]} est la syntaxe bash pour obtenir le nombre d'éléments dans un tableau; le # compte et [@] signifie tous les éléments."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:05.729Z",
+    "hash": "cf307d75eafd7aff54b3de7c4375eff3c8521d6a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

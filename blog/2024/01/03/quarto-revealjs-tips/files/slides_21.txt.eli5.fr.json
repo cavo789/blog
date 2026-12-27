@@ -12,5 +12,15 @@
     "4": "::: {.column width=\"70%\"} crée une colonne qui occupe 70% de la largeur disponible.",
     "8": "::: {.column width=\"30%\"} crée une seconde colonne occupant les 30% restants.",
     "15": "::: notes démarre une section de notes de présentation qui ne s'affichent que pour le présentateur, pas dans la diapositive publique."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:17.939Z",
+    "hash": "66dd47107e7e6cce770dd2dc1a31523770587a2f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

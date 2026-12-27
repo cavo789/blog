@@ -12,5 +12,15 @@
     "21": "exit 1 exits with status code 1, which tells the system this command failed.",
     "22": "else starts the section that runs only if ARGS was provided (not empty).",
     "24": "This runs a Docker container that installs two Python packages silently, then executes the tags-manager Python script, passing along whatever arguments were given in ARGS."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:21.654Z",
+    "hash": "13bab5aeca54d857f68ee0bf45c42e2d8b5502e8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

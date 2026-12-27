@@ -9,5 +9,21 @@
   "explanations": {
     "1": "In Makefiles, a target name followed by a colon defines a recipe that can be run by typing 'make' followed by that name.",
     "3": "The --no-verify flag tells git to skip any pre-commit hooks (automated checks that might otherwise block the commit), which is common when you just want to save rough work quickly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:53.674Z",
+    "hash": "18fcde566bcf2896f99f5a3e120a09b20f11e13c",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The --no-verify text is inside the quoted commit message on line 3, not a git flag, so the commit does not skip pre-commit hooks."
+    },
+    "explanations": {
+      "3": {
+        "verdict": "wrong",
+        "reason": "--no-verify is inside the quoted -m message, so it is part of the commit message text, not a flag that skips pre-commit hooks."
+      }
+    }
   }
 }

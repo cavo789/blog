@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This starts the definition of an array variable called 'plugins' in zsh syntax — the parenthesis creates a list that can hold multiple items.",
     "4": "zsh-syntax-highlighting is a plugin that colors shell commands in real-time as you type, showing valid commands in one color and invalid ones in another."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:39.248Z",
+    "hash": "9eeb699c40a78670e0a44421da3d17790afc2bf8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

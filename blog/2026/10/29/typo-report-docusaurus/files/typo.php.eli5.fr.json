@@ -40,5 +40,15 @@
     "206": "array_key_exists vérifie si la clé 'nonce' existe dans $_GET (même si sa valeur est vide), contrairement à isset qui retournerait false pour les valeurs vides.",
     "220": "php://input est un flux de lecture spécial qui contient le corps brut de la requête HTTP, utilisé ici pour lire les données POST/PUT.",
     "225": "Si validateAndSanitize retourne un tableau vide (nope honeypot), on répond avec succès pour ne pas révéler au bot qu'il a été détecté."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:48:51.784Z",
+    "hash": "4186e99171b860464e3bcac590b42683229e31e0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

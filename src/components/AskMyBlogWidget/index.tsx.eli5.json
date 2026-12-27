@@ -24,5 +24,15 @@
     "74": "The selector excludes elements with tabindex=\"-1\" because those are intentionally removed from keyboard navigation.",
     "79": "If the user is Shift+Tabbing (going backwards) and they're already on the first focusable element, we wrap them to the last element instead.",
     "82": "If the user is Tab-ing (going forwards) and they're on the last focusable element, we wrap them to the first element."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:36.435Z",
+    "hash": "ce82cad553d3eaf373f7d67ecfbecfde9a34e417",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

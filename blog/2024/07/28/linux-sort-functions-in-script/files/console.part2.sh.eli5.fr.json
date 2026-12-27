@@ -12,5 +12,15 @@
     "3": "La syntaxe function console::askYesNo() déclare une fonction nommée avec des doubles deux-points (::) pour créer un namespace, ce qui aide à éviter les conflits de noms dans les gros scripts.",
     "6": "console::banner() est une fonction qui affichera probablement un en-tête ou une décoration visuelle, mais son corps n'est pas implémenté ici.",
     "9": "console::printBlue() est une fonction destinée à afficher du texte en couleur bleue, utile pour mettre en évidence certains messages dans la console."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:15.504Z",
+    "hash": "fd2223bdbd36d910e20bc7802d70ca00f753c772",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

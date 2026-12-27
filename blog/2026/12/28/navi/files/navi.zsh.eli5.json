@@ -15,5 +15,15 @@
     "9": "This refreshes the display so you can see the new command line text.",
     "11": "This registers _navi_widget as a valid zsh widget so it can be called by keybindings.",
     "12": "This binds the Ctrl+G key combination to trigger the _navi_widget function."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:42.920Z",
+    "hash": "cc1c8ffd9ca62228507502d2e3cabf8925899eb1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "12": "COPY transfère le fichier main.py depuis ta machine locale vers le chemin /code/main.py à l'intérieur du conteneur.",
     "15": "EXPOSE informe Docker que le conteneur écoute sur le port 80, mais cela ne publie pas automatiquement le port — tu dois le faire lors du lancement du conteneur.",
     "18": "CMD spécifie la commande par défaut qui s'exécute au démarrage du conteneur : uvicorn lance le serveur avec l'application FastAPI stockée dans la variable 'app' du module main, accessible sur toutes les interfaces réseau (0.0.0.0) au port 80."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:45.859Z",
+    "hash": "8528751df6e043a54ef2f21445f81691dd9beb17",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -7,5 +7,15 @@
   "lang": "feature",
   "textLang": "fr",
   "summary": "Ce fichier décrit un scénario de test pour la fonctionnalité de connexion utilisateur. Il teste le parcours complet : l'utilisateur accède à la page de connexion, saisit des identifiants valides, et doit être redirigé vers le tableau de bord. C'est un test de comportement écrit en langage Gherkin qui vérifie le flux de connexion standard.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:19.971Z",
+    "hash": "cfd14c31056a46f25b369a49e4d4419e3e410e51",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

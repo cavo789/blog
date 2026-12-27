@@ -10,5 +10,15 @@
   "explanations": {
     "2": "Le commentaire // highlight-next-line est une directive pour un outil de documentation ou de présentation qui met en évidence la ligne suivante.",
     "5": "Ce deuxième commentaire highlight-next-line marque de la même façon le service joomladb pour le différencier visuellement du service joomla."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:40.113Z",
+    "hash": "dfef25c817b3f69714ecd750c3e25ff36463ff72",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

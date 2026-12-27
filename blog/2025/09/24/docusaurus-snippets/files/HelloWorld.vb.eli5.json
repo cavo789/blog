@@ -6,5 +6,15 @@
   "sourceHash": "25b331b8a6fc711572a14da3b7341095448e8558",
   "lang": "vb",
   "summary": "This is a minimal VB.NET program that prints \"Hello, world!\" to the console when run. It's the classic first program people write to verify their development environment is working correctly.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:29.687Z",
+    "hash": "696895a204d7f2df2b121bc0b85768a774548d90",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

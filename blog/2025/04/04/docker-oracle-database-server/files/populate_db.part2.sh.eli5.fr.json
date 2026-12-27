@@ -13,5 +13,15 @@
     "6": "CONNECT reconnecte à la base de données avec des identifiants différents (utilisateur system au lieu de sys), ce qui change les droits disponibles pour les opérations suivantes.",
     "7": "@ est la commande SQL*Plus qui exécute le fichier SQL donné ; c'est un raccourci pour START.",
     "10": "EXIT termine la session SQL*Plus et retourne le contrôle au shell après avoir fermé la connexion."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:38.191Z",
+    "hash": "a5659c81d17ccaf3719634f94cf5371e087ef85c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

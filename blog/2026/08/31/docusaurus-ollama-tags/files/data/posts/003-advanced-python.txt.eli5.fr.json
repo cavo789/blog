@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Ce document introduit des concepts avancés de Python comme les décorateurs, générateurs et gestionnaires de contexte pour améliorer l'efficacité et la lisibilité du code. Il couvre aussi l'interaction avec des API REST en utilisant la bibliothèque `requests`, une compétence essentielle pour les développeurs modernes.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:01.886Z",
+    "hash": "373157dfa9b8d44f8c3a9358b0416faf2608e737",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

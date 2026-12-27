@@ -18,5 +18,15 @@
     "29": "Cette ligne affiche simplement la version de phan pour vérifier que l'outil est disponible dans le conteneur avant d'exécuter la véritable commande.",
     "37": "Le drapeau --dry-run sera ajouté à cette commande php-cs-fixer à la ligne 40, ce qui lance l'outil en mode simulation sans modifier les fichiers.",
     "64": "Cette commande cherche les fichiers yaml avec des patterns spécifiques (.*.yml au début du répertoire, *.yml à la racine, et fichiers yml dans .install/CI/) car yaml-lint ne supporte pas une recherche récursive globale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:06.970Z",
+    "hash": "d015e9b1a7948504ef64c58951f06b1218c82eea",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

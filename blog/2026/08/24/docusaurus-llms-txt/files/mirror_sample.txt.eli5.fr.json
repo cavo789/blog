@@ -11,5 +11,15 @@
     "2": "canonical-url indique l'adresse web officielle de cet article en version pleinement rendue, avec images et composants interactifs.",
     "4": "generated-at horodatise le moment où ce fichier statique a été créé automatiquement lors de la construction du site.",
     "5": "Ce commentaire explique que le fichier actuel est une copie en Markdown pur créée au moment du build, différente de la version interactive originale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:13.335Z",
+    "hash": "28f519392255ef3d6f815f58c9d96bbc72dc1856",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

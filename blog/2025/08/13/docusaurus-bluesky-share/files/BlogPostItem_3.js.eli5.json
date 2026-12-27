@@ -11,5 +11,15 @@
     "16": "useBlogPost() is a Docusaurus hook that gives us information about the current blog context, including a flag telling us whether we're on a full post page or just viewing the blog list.",
     "24": "We're extracting two things from the blog context: metadata (information about the post like title, date, author) and isBlogPostPage (a flag telling us if we're on the full post page).",
     "34": "The && operator here means 'only render the Bluesky component if isBlogPostPage is true'—this shows Bluesky only when viewing a single post, not when browsing the blog list."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:32.793Z",
+    "hash": "7b9aae822ed4180fa77bcc217152330054c7d4ef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

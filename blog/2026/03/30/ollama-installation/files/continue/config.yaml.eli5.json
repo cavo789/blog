@@ -11,5 +11,15 @@
     "6": "provider: ollama means we're using Ollama as the service that will run and manage the AI model, rather than a cloud service.",
     "8": "apiBase specifies the network address and port where the Ollama service is listening for requests — 127.0.0.1 means 'this local machine' and 11434 is the standard port Ollama uses.",
     "9": "roles defines which types of tasks this model is capable of handling; chat is conversation, and edit means it can modify or rewrite text."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:59.717Z",
+    "hash": "9011fafdd97cecf2892b2673380e2f0353c7087a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

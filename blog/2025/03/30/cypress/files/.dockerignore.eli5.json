@@ -10,5 +10,21 @@
     "1": "node_modules is the directory where npm installs all JavaScript dependencies; it's huge and can be recreated by running npm install, so we don't want to commit it to Git.",
     "2": "Dockerfile is the blueprint for building a Docker container image; we exclude it from the Docker build context so the build tool doesn't copy it into the image itself.",
     "3": ".dockerignore is a configuration file that tells Docker which files to skip when building an image, similar to how .gitignore works for Git; we exclude it from Docker so it doesn't end up in the final container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:55.869Z",
+    "hash": "3a8baa35dc2a61ca6414750c1f2e4c0cd74175bb",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "A .dockerignore file is only for Docker build context, not for Git version control, so it does not tell Git to ignore these items."
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "This file is .dockerignore, not .gitignore, so the entry excludes node_modules from the Docker build context, not from Git commits."
+      }
+    }
   }
 }

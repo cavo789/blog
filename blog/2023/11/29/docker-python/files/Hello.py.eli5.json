@@ -6,5 +6,15 @@
   "sourceHash": "e343a35cf2fa04782749dab102d45129cdb0b644",
   "lang": "python",
   "summary": "This program prints the text 'Hello World!' to the screen. It's the simplest possible Python program, often used as a first test to verify that Python is working correctly.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:50.067Z",
+    "hash": "ebd1753219c50ecedaad072e02d10c63aa8126ce",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "2": "ignore liste les codes d'erreur pydocstyle à ignorer — chaque code représente une règle de docstring (par exemple D100 = module docstring missing, D203 = blank line before class docstring). L'outil ne signalera pas ces violations.",
     "3": "match = .*\\.py indique à pydocstyle de vérifier tous les fichiers correspondant à ce motif regex — en l'occurrence, tous les fichiers dont le nom se termine par .py."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:30.237Z",
+    "hash": "84ecb35cb3625cf8a423769da5c430397f791f63",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

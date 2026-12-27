@@ -16,5 +16,20 @@
     "19": "atuin-*/atuin utilise un glob pour trouver le binaire peu importe le répertoire exact du dossier extrait (par exemple atuin-18.22.0/atuin).",
     "33": "printf '%s\\n' crée une liste de lignes qui sont redirigées avec >> pour ajouter du texte au fichier .bashrc existant, ligne par ligne.",
     "39": "CMD avec -i lance bash en mode interactif, ce qui active les invites et la coloration syntaxique même si le conteneur n'a pas de terminal TTY alloué."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:43:18.014Z",
+    "hash": "ce3acce174411bdcb57761e7e2b08982afcde9c9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "16": {
+        "verdict": "wrong",
+        "reason": "-S does not disable a progress bar; it is --show-error, which shows error messages despite -s."
+      }
+    }
   }
 }

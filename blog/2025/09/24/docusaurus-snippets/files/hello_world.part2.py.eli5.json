@@ -6,5 +6,15 @@
   "sourceHash": "59d78d310007f3492e454f254a10c8f43b677b63",
   "lang": "python",
   "summary": "This program prints the phrase 'Hello, world!' to the console. It's the classic first program people write when learning a new programming language.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:09.552Z",
+    "hash": "16c32be6dd3b20df5242b0a8b801b7f61fd142a2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

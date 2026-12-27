@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The colon after 'helloWorld' marks this as a target name in a Makefile — it's a label for a task that can be executed.",
     "2": "The 'echo' command prints text to the screen, and the tab character at the beginning is required by Makefiles to indicate this is an actual command to run (not just a comment or label)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:06.311Z",
+    "hash": "df926bc38f70cdb2b8d11e9f99fb4871e1339e0b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

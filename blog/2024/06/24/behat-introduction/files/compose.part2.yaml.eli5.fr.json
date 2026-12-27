@@ -11,5 +11,15 @@
     "7": "Le commentaire explique que DOCKER_UID et DOCKER_GID doivent correspondre à vos identifiants d'utilisateur Linux pour que les permissions de fichiers fonctionnent correctement entre votre machine et le conteneur.",
     "12": "Donne au conteneur le nom fixe php-app, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
     "15": "Ce volume monte le répertoire courant (.) de ta machine locale dans le chemin /opt/behat du conteneur, permettant au conteneur d'accéder et modifier tes fichiers de projet en temps réel."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:25.277Z",
+    "hash": "18d81e1272d3f7eeda0ebab006fe7e799c8ae50a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

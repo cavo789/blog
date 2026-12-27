@@ -12,5 +12,15 @@
     "8": "The `--no-cache-dir` flag tells pip not to store downloaded packages locally, which saves disk space in the container since we won't need to reinstall them.",
     "11": "This copies your local `main.py` file from your computer into the container's `/app` folder (which we set as WORKDIR earlier).",
     "16": "The `--reload` flag makes Uvicorn watch for file changes and restart automatically; `--host 0.0.0.0` makes the server accessible from outside the container; `--port 82` runs it on port 82 instead of the default 8000."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:30.755Z",
+    "hash": "9756d95f263539dcf6516da8e00551bfb6a20d0b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

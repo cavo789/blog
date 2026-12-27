@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This creates a named alias called 'planethoster' that you can use as shorthand when connecting with SSH (instead of typing the full hostname).",
     "5": "This tells SSH which private key file to use for authentication when connecting to this host. The tilde (~) means your home directory."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:47.843Z",
+    "hash": "adc9ad0b4acedd542f1518e34a91acf2c49629ef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

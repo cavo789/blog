@@ -20,5 +20,15 @@
     "48": "If the user pressed Ctrl-E, print -z puts the command into the shell's input buffer so they can edit it before running it.",
     "51": "This prints the command in a cyan color so the user can see what's about to run.",
     "52": "This executes the assembled Docker command, actually running the shell inside the container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:29.413Z",
+    "hash": "9a4a619cbc568d50172946043d0d3e7ea215f400",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

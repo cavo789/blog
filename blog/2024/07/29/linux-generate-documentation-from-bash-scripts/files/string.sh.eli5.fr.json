@@ -9,5 +9,15 @@
   "summary": "Cette fonction bash prend une chaîne de caractères en entrée (via stdin) et la convertit entièrement en majuscules en utilisant la commande tr, qui traduit tous les caractères minuscules en majuscules.",
   "explanations": {
     "30": "tr '[:lower:]' '[:upper:]' est une commande qui remplace chaque caractère appartenant à la classe [:lower:] (minuscules) par le caractère correspondant dans [:upper:] (majuscules) — c'est le mécanisme standard Unix pour transformer la casse du texte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:01.547Z",
+    "hash": "e69efcfae779e9394f3c7292127ed53e304bc919",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

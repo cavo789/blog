@@ -14,5 +14,15 @@
     "12": "COPY takes the main.py file from your computer and places it into the /code directory inside the container.",
     "15": "EXPOSE tells Docker (and whoever uses this image) that the app listens on port 80, though it doesn't actually open the port—you do that when running the container.",
     "18": "CMD sets the default command to run when the container starts; it launches uvicorn (the web server) pointing to the 'app' object in main.py, listening on all network interfaces (0.0.0.0) at port 80."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:47.810Z",
+    "hash": "c2cece5c3440736e70d767b3e822f1e0f6a276f6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

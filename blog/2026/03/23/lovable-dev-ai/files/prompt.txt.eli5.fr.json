@@ -32,5 +32,15 @@
     "68": "Les dépendances de services garantissent que Redis et Meilisearch sont disponibles avant que le backend ne démarre.",
     "70": "Le volume en lecture seule (`:ro`) protège la documentation originale contre les modifications accidentelles depuis le conteneur.",
     "71": "Le dossier config en lecture-écriture permet aux utilisateurs de personnaliser l'application sans modifier les conteneurs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:23.711Z",
+    "hash": "142b375f1d8088e06dfcc52fd18fa6252dcef5dd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

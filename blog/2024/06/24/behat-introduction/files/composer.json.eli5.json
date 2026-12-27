@@ -10,5 +10,15 @@
     "6": "PSR-4 is a PHP standard that tells composer how to automatically find and load classes based on their namespace — so a class named Johndoe\\Behat\\Something will be looked for in src/Something.php.",
     "15": "require-dev means these packages are only needed when developing or testing the project, not when running it in production.",
     "16": "The ^3 means 'version 3 or any newer version up to (but not including) version 4' — this gives flexibility while ensuring major breaking changes don't sneak in."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:36.474Z",
+    "hash": "370e861fd2a798db433990f2c1193f60f23506c5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

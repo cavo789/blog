@@ -12,5 +12,15 @@
     "4": "pydot.Node() crée un nœud représentant une entité (ici 'Person'); shape='box' le dessine comme une boîte rectangulaire au lieu de la forme par défaut.",
     "14": "pydot.Edge() crée une flèche de connexion entre deux nœuds; ici elle va de Person vers Student, indiquant que Student hérite de Person.",
     "18": "write_png() exporte le graphe visualisé en fichier image PNG nommé 'class_diagram.png' que tu peux ouvrir et consulter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:43.279Z",
+    "hash": "cc0ada0d6e44c931217bd6db5eea8bd8e431a2b1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

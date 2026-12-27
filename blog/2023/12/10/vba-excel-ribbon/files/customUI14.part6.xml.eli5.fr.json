@@ -9,5 +9,15 @@
   "summary": "Cet extrait définit un élément XML nommé group avec un identifiant unique customGroup et un libellé affiché Group. C'est probablement la déclaration d'un conteneur ou d'une catégorie dans une structure de configuration ou d'interface utilisateur.",
   "explanations": {
     "1": "L'attribut id=\"customGroup\" assigne un identifiant unique à cet élément pour pouvoir le référencer ailleurs dans le code, tandis que label=\"Group\" définit le texte qui sera affiché à l'utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:17.559Z",
+    "hash": "2a5788404bedfe918e85bc59b8c6551dfb49dd0b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

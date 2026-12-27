@@ -12,5 +12,21 @@
     "4": "This ensures the app container won't start until the db and cache services are running and ready.",
     "8": "The first number is the port on your computer, the second is the port inside the container — so visiting localhost:8080 reaches port 80 inside the app.",
     "13": "This mounts a named volume into the database container so that data written to /var/lib/postgresql/data on the container is actually stored on your computer and persists between restarts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:21.651Z",
+    "hash": "cf72947f0577a49416df4e641ccf5a79c331cdda",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "depends_on without a condition only orders container startup; it does not wait for the db and cache to be ready."
+    },
+    "explanations": {
+      "4": {
+        "verdict": "wrong",
+        "reason": "depends_on without a condition only ensures the db and cache containers are started first, not that they are running and ready."
+      }
+    }
   }
 }

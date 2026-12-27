@@ -14,5 +14,15 @@
     "14": "phpsab.snifferShowSources affiche les sources de chaque violation détectée, utile pour comprendre pourquoi une règle s'applique.",
     "16": "Le fichier phpcs.xml définit les règles et standards de codage spécifiques au projet, plutôt que d'utiliser les defaults.",
     "22": "L'extension ValeryanM.vscode-phpsab est l'extension VS Code qui intègre phpcbf et phpcs dans l'éditeur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:28.130Z",
+    "hash": "80e52e05e9af55abc429a908fb67fdddd6d6177d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "46": "os.path.abspath() convertit un chemin relatif en chemin absolu, utile si l'utilisateur passe './' ou un chemin partiel.",
     "49": "On écrit le code Mermaid dans un fichier temporaire en UTF-8 avant de le transmettre à mmdc.",
     "54": "subprocess.run() exécute la commande mmdc (Mermaid CLI) avec les options de configuration ; check=True lève une exception si la commande échoue."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:33:19.144Z",
+    "hash": "513106c232d6eafba0ce670b7d4787db69bda70d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

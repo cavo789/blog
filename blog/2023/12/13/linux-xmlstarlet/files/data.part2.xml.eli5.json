@@ -11,5 +11,15 @@
     "3": "The category attribute on the book element is a way to tag or classify this book—in this case as 'cooking'—without creating a separate XML element for it.",
     "4": "The lang attribute on the title element specifies that the title text is written in English, allowing the document to potentially include titles in other languages elsewhere.",
     "18": "This book has multiple author elements instead of just one, which is valid XML because you can repeat the same element type multiple times to represent a list of values."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:32:03.625Z",
+    "hash": "433da9d78903a52b17f52872617b3377b79172f0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

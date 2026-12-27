@@ -12,5 +12,15 @@
     "5": "This tells Mink to use Chrome as the browser for running tests.",
     "6": "This sets the base URL that the browser will navigate to when tests run.",
     "10": "This points to the Chrome DevTools Protocol API server running on localhost port 9222, which is how Behat communicates with and controls the Chrome browser."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:21.614Z",
+    "hash": "97d21eba268acf9d2e4b32c2b01a399a494d18b8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

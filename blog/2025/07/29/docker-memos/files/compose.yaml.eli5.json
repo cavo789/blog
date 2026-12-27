@@ -11,5 +11,15 @@
     "8": "This sets the user ID and group ID that the container runs as; it uses environment variables UID and GID if available, otherwise defaults to 1000 for both, which is a common unprivileged user ID.",
     "10": "Maps port 5230 on your computer to port 5230 inside the container, so you can open the application at http://localhost:5230.",
     "13": "The 'unless-stopped' restart policy means the container will automatically restart if it crashes, but won't restart if you explicitly stop it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:00.207Z",
+    "hash": "a68f5ed9c3cd50f87f93efe03e2ec6b955309cec",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

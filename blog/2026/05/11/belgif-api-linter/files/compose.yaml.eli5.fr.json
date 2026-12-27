@@ -11,5 +11,15 @@
     "3": "build: . indique à Docker Compose de construire l'image Docker en utilisant le Dockerfile présent dans le répertoire courant (le point).",
     "5": "Relie le port 8000 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8000.",
     "7": "volumes monte le fichier main.py de la machine hôte vers /code/main.py dans le conteneur, ce qui permet de modifier le code sans reconstruire l'image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:49.864Z",
+    "hash": "587ed5c3a4b62371c840b826ee2f2643fc2023ee",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

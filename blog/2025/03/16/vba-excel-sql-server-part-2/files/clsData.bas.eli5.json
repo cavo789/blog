@@ -10,5 +10,15 @@
     "1": "This defines the location of the SQL Server: 'localhost' means the database is on your own computer, and '1433' is the port number where SQL Server listens for connections.",
     "2": "This names the specific database within the SQL Server instance that you want to connect to—think of it as selecting which filing cabinet to open.",
     "3": "This stores the actual SQL query that will be executed; in this case, it retrieves all columns and rows from the Customers table in the dbo schema."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:17.525Z",
+    "hash": "bbc54958825a1e2a72dd21fdde9bb8b16c07653c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

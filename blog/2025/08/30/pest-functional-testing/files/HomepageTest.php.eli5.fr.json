@@ -16,5 +16,15 @@
     "37": "click('.DocSearch-Button') cible un élément HTML avec la classe CSS 'DocSearch-Button' et simule un clic dessus.",
     "38": "type() simule la saisie de texte dans un champ d'entrée identifié par le sélecteur CSS '.DocSearch-Input'.",
     "50": "On teste la gestion des erreurs en visitant une URL inexistante pour vérifier que le site affiche correctement une page 404."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:39.424Z",
+    "hash": "dbe6842ff6d6b018ce7d3963ead9b1e505e36ee0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

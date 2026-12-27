@@ -21,5 +21,15 @@
     "77": "We change into the selected directory and return with an error code if the cd command fails (perhaps the directory was deleted).",
     "85": "The '-k 1' flag means read exactly one character from the keyboard without waiting for Enter — this lets us detect single-key responses like 'y' or 'n'.",
     "88": "We check if the user either pressed Enter (which in zsh is represented as a newline character) or typed 'Y' or 'y' — anything else means don't open the editor."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:48.117Z",
+    "hash": "fb68810b1da6dff06b9a961788cdbfa78cf33eba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

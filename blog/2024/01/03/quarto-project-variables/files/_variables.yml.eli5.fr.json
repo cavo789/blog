@@ -10,5 +10,15 @@
   "explanations": {
     "3": "email est une clé de section qui regroupe les différentes adresses email utilisées par l'application.",
     "7": "engine est une autre section qui liste les outils de rendu ou d'exécution disponibles, associés à leurs liens de documentation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:00.485Z",
+    "hash": "a828b50646284f2af767d98f6f331cf24d454ba6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

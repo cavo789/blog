@@ -10,5 +10,15 @@
   "explanations": {
     "5": "Nom du service. Les autres commandes Docker Compose s'en servent pour le désigner, comme docker compose logs counter.",
     "12": "Cette ligne monte le répertoire ./data de ta machine hôte dans le répertoire /data du conteneur, ce qui permet au conteneur de lire et écrire des données qui persisteront même après son arrêt."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:29.989Z",
+    "hash": "297b54c0c45dec6a65fd3913c1ac137d8ec0a315",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

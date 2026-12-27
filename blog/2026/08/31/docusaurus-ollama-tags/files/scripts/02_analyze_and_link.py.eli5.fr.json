@@ -17,5 +17,15 @@
     "75": "sorted() ordonne la liste de façon cohérente et list() la convertit d'un set en liste (les sets ne sont pas sérialisables en JSON).",
     "87": "encoding=\"utf-8\" garantit que le fichier est lu avec le bon jeu de caractères, nécessaire pour les caractères spéciaux ou accentués.",
     "93": "JSONDecodeError est capturé séparément pour distinguer les fichiers manquants des fichiers corrompus ou vides, permettant des messages d'erreur plus précis."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:39.056Z",
+    "hash": "9d8bd1ae372e63765fb86e24e8021009e00d0034",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

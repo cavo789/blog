@@ -17,5 +17,15 @@
     "99": "COPY --from=dependencies pulls the node_modules folder built in the previous stage rather than rebuilding it, saving time by reusing work that's already done.",
     "110": "yarn build runs the Docusaurus build command, which compiles the documentation source files into static HTML, CSS, and JavaScript files.",
     "126": "COPY --from=build pulls only the finished build output (the static files) from the build stage, leaving behind all the source code and build tools so the production image stays small."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:25:49.124Z",
+    "hash": "35497cc0014b85ac67f420fc19976cdad2ee7098",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

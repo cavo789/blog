@@ -24,5 +24,15 @@
     "68": "docker-php-ext-install est un script fourni par l'image PHP pour installer les extensions PHP compilées ; ici l'extension zip.",
     "69": "docker-php-source delete nettoie les sources PHP pour réduire la taille de l'image après l'installation d'extensions.",
     "71": "rm -rf /tmp/* /var/list/apt/* supprime les caches temporaires et apt pour réduire la taille de l'image finale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:03.602Z",
+    "hash": "d8aa434953fa2d4607870a2ae81d8bb5db2639b8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

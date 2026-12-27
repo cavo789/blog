@@ -10,5 +10,15 @@
     "2": "The 'run' keyword executes the echo command and captures its output and exit status so we can make assertions about it afterwards.",
     "3": "This asserts that the captured output from the previous 'run' command matches exactly 'hello'.",
     "4": "This asserts that the previous command exited with a success status (exit code 0), meaning no errors occurred."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:54.574Z",
+    "hash": "3d160658420f22312bbe13bfeebefca0edd94f7e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

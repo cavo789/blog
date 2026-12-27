@@ -9,5 +9,15 @@
   "explanations": {
     "6": "The three dots (...) spread operator copies all the properties from MDXComponents into this new object, so we inherit all the default markdown components.",
     "7": "This shorthand (Image instead of Image: Image) assigns the custom Image component to the export, which will override any default Image component from MDXComponents if one existed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:42.909Z",
+    "hash": "2e91fbfe0194df8b096c120efbea0702b5f31b75",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

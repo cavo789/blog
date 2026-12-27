@@ -8,5 +8,15 @@
   "summary": "This script randomly picks either 0 or 1, then prints a greeting in English if it gets 0, or French if it gets 1. It's a simple coin-flip program that demonstrates conditional logic.",
   "explanations": {
     "5": "random.randint(0, 1) generates a random integer that's either 0 or 1, then we check if it equals 0 to decide which greeting to print."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:26.181Z",
+    "hash": "01ff6c43c493557381e9b4545bb1a811c273fb4c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "38": "Long blocks of text (like help messages or templates) defined inline as heredocs make scripts hard to read and maintain; they should live in separate template files instead.",
     "40": "The default soft limit is around 300 lines per script; anything longer should be considered for splitting into smaller functions, though this isn't a hard error.",
     "45": "Some projects define their own strict rules about how scripts should behave (like always returning specific exit codes or following a loader pattern); those custom rules should be checked too if the project has them."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:10.676Z",
+    "hash": "e2eb4792be3b2778a2cf345bb9926ddf1a32b60a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

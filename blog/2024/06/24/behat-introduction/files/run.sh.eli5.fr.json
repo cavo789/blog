@@ -15,5 +15,20 @@
     "15": "shellcheck disable=SC2048,SC2086 désactive temporairement certains avertissements du linter pour les deux lignes suivantes parce que les variables sans guillemets y sont intentionnelles.",
     "16": "-d memory_limit=-1 enlève la limite de mémoire PHP pour que Behat ait assez de ressources pour exécuter les tests.",
     "18": "Cette vérification s'assure que chromePID est un nombre positif valide avant de tenter de tuer le processus, pour éviter une erreur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:49.718Z",
+    "hash": "1f554c7ffe68cd331c3a69c876cbc7afc6ef8fc3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "15": {
+        "verdict": "wrong",
+        "reason": "The disable comment applies only to the next line, not two lines, and line 16 contains no unquoted variables."
+      }
+    }
   }
 }

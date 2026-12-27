@@ -12,5 +12,15 @@
     "50": "If you don't specify `typewriterSpeed`, the component automatically picks a speed based on how many lines you have—fewer lines get slower typing (more dramatic), many lines get faster typing (less tedious).",
     "97": "Lines beginning with `$` or `>` are recognized as shell commands and get a visual prompt marker to make them stand out from regular output.",
     "121": "When you use template literals (backticks) in JSX, you need to escape the `$` with a backslash so JavaScript doesn't try to interpret `${something}` as a variable placeholder instead of literal text."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:09.211Z",
+    "hash": "e97fc68df8fe0d96ab2c548d809220d0297ccb95",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

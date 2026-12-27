@@ -11,5 +11,15 @@
     "6": "working_dir sets the default directory where commands will run inside the container, like cd'ing into /src automatically.",
     "8": "The volumes section is commented out, meaning these configuration lines won't take effect right now.",
     "10": "This commented line would share the host machine's Docker socket with the container, a technique called Docker-out-of-Docker that lets the container run Docker commands against the host's Docker daemon."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:20.896Z",
+    "hash": "8a28fce672aebca828334222878c0d9f4f6acc6c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

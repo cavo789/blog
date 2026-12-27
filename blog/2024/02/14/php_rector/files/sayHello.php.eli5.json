@@ -10,5 +10,15 @@
     "3": "The $firstname = '' part means this parameter is optional—if you don't pass a name when calling the function, it defaults to an empty string.",
     "8": "The dot (.) is PHP's string concatenation operator, which joins two strings together, so 'Hello ' . $firstname becomes 'Hello Christophe'.",
     "14": "This line actually runs the function with 'Christophe' as the argument and prints the result to the screen."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:45.255Z",
+    "hash": "9594464210f9c344805a96291aef231e918cfee2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

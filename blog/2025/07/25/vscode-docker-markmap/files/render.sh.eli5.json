@@ -16,5 +16,15 @@
     "13": "Tells Deno (a JavaScript runtime) to store its cache in /container_cache/deno instead of the default location.",
     "15": "Sets the HOME environment variable inside the container to /public, which is where your project files are mounted — some tools look for config files relative to HOME.",
     "19": "After rendering completes, changes into the .build directory and opens the resulting HTML file using Windows Explorer (the .exe suggests this runs on Windows)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:55.673Z",
+    "hash": "46db6c3b6e1db64a99c667dff9843a7600013377",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

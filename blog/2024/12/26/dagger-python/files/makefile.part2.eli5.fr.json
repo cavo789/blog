@@ -20,5 +20,20 @@
     "30": "docker rmi supprime forcément l'image Docker du conteneur (--force ignore les erreurs si l'image est en cours d'utilisation).",
     "34": "On lance ruff, un linter Python rapide, via dagger pour analyser le code source.",
     "38": "Cette cible exécute 'run-all' via dagger, qui lance probablement tous les vérificateurs et outils en une seule commande."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:08.195Z",
+    "hash": "a950daa7ef1ea2c0be625bfd9c928336fdf37a6e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "1": {
+        "verdict": "wrong",
+        "reason": "DAEMON_NAME is the Docker image name/tag used for build and run, not the name of a container."
+      }
+    }
   }
 }

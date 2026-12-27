@@ -15,5 +15,15 @@
     "18": "Cette commande supprime les listes de paquets, mais trop tard : elles sont déjà enregistrées dans une couche précédente, donc l'image ne maigrit pas. C'est ce gaspillage que dive signale.",
     "24": "WORKDIR définit le répertoire courant pour toutes les commandes suivantes dans le conteneur.",
     "26": "CMD spécifie la commande à exécuter par défaut au démarrage du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:51.523Z",
+    "hash": "1085c2f74ee845b03205120cbc308887dcb29887",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

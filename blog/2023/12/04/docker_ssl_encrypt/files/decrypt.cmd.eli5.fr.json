@@ -11,5 +11,20 @@
     "1": "@echo off supprime l'affichage des commandes exécutées dans la fenêtre de commande, pour une sortie plus propre.",
     "3": "cls efface l'écran de la console avant d'exécuter la commande suivante.",
     "5": "docker run crée et lance un conteneur ; --rm le supprime automatiquement après son exécution ; -it permet l'interaction en terminal ; -v C:\\temp:/data mappe le dossier Windows C:\\temp vers /data dans le conteneur ; -w /data définit le répertoire de travail du conteneur ; alpine/openssl est l'image utilisée ; enc -aes-256-cbc -salt -pbkdf2 -a -d lance le déchiffrement AES-256-CBC avec salt aléatoire, dérivation de clé PBKDF2, et sortie en base64 ; -in /data/secrets.encrypted spécifie le fichier à déchiffrer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:05.684Z",
+    "hash": "b9d71217f40ae0f4e6be0ddeeb9e857852bccdac",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "The explanation says -a gives base64 output, but in this decrypt command -a means the input file is base64-encoded and must be decoded."
+      }
+    }
   }
 }

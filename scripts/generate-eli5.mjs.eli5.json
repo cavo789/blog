@@ -29,5 +29,15 @@
     "396": "This checks if the script was run directly (as an entry point) or imported as a module; we only run CLI parsing if it was run directly.",
     "462": "These are the array indices of the values that follow a flag (like the path after `--output`), so we don't mistake those values for positional arguments.",
     "467": "After filtering out flags and their consumed values, what remains are the actual positional arguments — the filenames or article paths the user wants to process."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:57:36.831Z",
+    "hash": "fedf1e2e26dc3475e41f1016c909c87812f0030f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

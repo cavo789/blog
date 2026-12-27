@@ -12,5 +12,15 @@
     "7": "ExampleTest hérite de TestCase, ce qui lui donne accès aux méthodes d'assertion comme assertTrue() nécessaires pour écrire des tests.",
     "9": "La méthode test_that_true_is_true() suit la convention de nommage de PHPUnit où chaque méthode de test commence par test_ afin que le framework la découvre et l'exécute automatiquement.",
     "11": "$this->assertTrue(true) appelle la méthode d'assertion qui vérifie que l'argument passé est true ; si ce n'est pas le cas, le test échoue."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:54.206Z",
+    "hash": "e6e6c1156987d1d7fc76c64c5337d39949d49fa9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,24 @@
     "27": "This tells the container how to reach the host machine from inside Docker—it's needed so Open WebUI can communicate with Ollama.",
     "29": "This environment variable tells Open WebUI where to find the Ollama service; it uses the container name and port number to construct the URL.",
     "34": "This ensures Ollama starts and is ready before Open WebUI starts, preventing connection failures during startup."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:31:55.296Z",
+    "hash": "4a0bf843b5255e765e64ce5922b97f573d22ebd4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "27": {
+        "verdict": "wrong",
+        "reason": "host.docker.internal:host-gateway lets the container reach the host machine, not Ollama; Open WebUI reaches Ollama via the service name 'ollama' in OLLAMA_BASE_URL."
+      },
+      "34": {
+        "verdict": "wrong",
+        "reason": "depends_on only ensures Ollama is started before Open WebUI, not that it is ready/available, so it does not prevent connection failures during startup."
+      }
+    }
   }
 }

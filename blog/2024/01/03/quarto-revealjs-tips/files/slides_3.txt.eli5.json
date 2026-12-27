@@ -8,5 +8,15 @@
   "summary": "This is a markdown heading with embedded styling attributes for a Christmas-themed page section. It sets up a centered title with a winter background image, a semi-transparent purple background color, and dark purple text.",
   "explanations": {
     "1": "The curly braces contain inline styling directives — background-image points to an image file, style applies CSS properties like centering and colors, and the hex code #cfb0f399 includes an alpha channel (the last two digits '99') making the background color semi-transparent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:25.995Z",
+    "hash": "6fedb7e491e5d4629198f3995585e750ed92ff79",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

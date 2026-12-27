@@ -13,5 +13,15 @@
     "3": "COPY . . copies all files from your local machine (the first dot) into the container's /app folder (the second dot).",
     "4": "RUN npm install executes the npm install command inside the container to download and install all the packages your app needs, based on package.json.",
     "5": "CMD specifies the default command that runs when the container starts—in this case, it launches your Node.js app by running the index.js file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:19.276Z",
+    "hash": "91d76c67d37c013a9def626df3e514c3f9acb1b0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "6": "Ce script npm permet de lancer la commande 'npm run cypress:open' pour ouvrir l'interface graphique de Cypress.",
     "7": "Ce script npm permet de lancer la commande 'npm run cypress:run' pour exécuter les tests Cypress en mode headless (sans interface graphique).",
     "10": "Le symbole ^ signifie que npm peut installer les versions mineures et correctifs supérieures à 16.7.0, mais pas la prochaine version majeure."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:28.894Z",
+    "hash": "26925af5f32ae0c71b7629f825aff7c322c53000",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

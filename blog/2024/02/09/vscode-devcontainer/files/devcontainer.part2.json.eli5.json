@@ -16,5 +16,15 @@
     "26": "This enables the php-cs-fixer extension to automatically format your code when you save.",
     "28": "This sets which coding standard the formatter should follow—PSR12 is a widely-used PHP coding standard that defines things like spacing and naming conventions.",
     "34": "This installs the junstyle.php-cs-fixer extension into VSCode so it's available to use for formatting."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:25.893Z",
+    "hash": "71918d32e64fed1647818627159c02f84ccc7a91",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

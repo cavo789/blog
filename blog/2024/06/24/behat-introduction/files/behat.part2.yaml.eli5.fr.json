@@ -10,5 +10,15 @@
   "explanations": {
     "3": "Le tilde (~) signifie que l'extension ChromeExtension est activée avec sa configuration par défaut, sans paramètres supplémentaires.",
     "10": "api_url spécifie l'adresse où Behat peut communiquer avec le navigateur Chrome; 0.0.0.0:9222 est l'adresse standard du protocole de débogage Chrome sur la machine locale."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:12.449Z",
+    "hash": "836b8e7586aeff2e2c2b458e2bfa95264a6311c4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

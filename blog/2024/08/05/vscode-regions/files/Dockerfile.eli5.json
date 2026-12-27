@@ -32,5 +32,21 @@
     "94": "FROM nginx:stable-alpine-perl AS production starts the final stage using a lightweight nginx image to serve the built site.",
     "97": "apk update and apk add install bash in the Alpine image, then rm removes the package cache to keep the image small.",
     "107": "COPY --from=building_production copies just the built static files from the previous build stage into nginx's default HTML directory."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:24.594Z",
+    "hash": "eb7960b94d17f197b7f6dceb6993fd6e40dfd4e2",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The file has four stages (base, development, building_production, and production), not three, and building and serving are separate stages."
+    },
+    "explanations": {
+      "79": {
+        "verdict": "wrong",
+        "reason": "The glob package.* matches package.json and package-lock.json, but not yarn.lock."
+      }
+    }
   }
 }

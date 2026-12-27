@@ -11,5 +11,15 @@
     "3": "exclude=[] signifie qu'aucun fichier ou dossier n'est explicitement exclu de l'analyse Ruff ; le linter vérifiera tout par défaut.",
     "6": "line-length = 120 indique que Ruff permet des lignes de code jusqu'à 120 caractères avant de signaler une violation de longueur excessive.",
     "7": "indent-width = 4 définit que l'indentation standard est de 4 espaces, ce qui est la convention Python habituelle."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:55.833Z",
+    "hash": "ec181134f794f6fcd3ed4697ef07d18299c6e0ef",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

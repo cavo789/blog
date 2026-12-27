@@ -16,5 +16,15 @@
     "84": "This configures custom code folding for Dockerfiles using region markers (lines with `# region` and `# endregion` comments), making it easier to collapse sections of the file.",
     "109": "This associates specific YAML files with JSON schema files so VS Code can provide autocomplete and validation tailored to Quarto and GitHub workflow configuration formats.",
     "116": "This customizes the VS Code window title to show the project name, whether it has unsaved changes, and remind you that you're working in a development container."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:40.952Z",
+    "hash": "40cf1f1779d7a202588d2c280b0349d04908733a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

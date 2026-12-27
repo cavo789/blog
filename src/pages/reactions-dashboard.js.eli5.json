@@ -24,5 +24,15 @@
     "219": "This effect acts as a listener — whenever token changes (from login, storage restore, or a hash link), it automatically fetches fresh data using that token.",
     "224": "We call fetchData directly here in addition to setToken because setToken is asynchronous and won't take effect immediately, so we fetch with the new token right away.",
     "234": "We only compute statistics (totals, percentages, sorting) if data exists; otherwise stats is null and we won't try to render the dashboard content."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:28.926Z",
+    "hash": "b581e39a8184cbe360ba41ed624073fbdfa1d324",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

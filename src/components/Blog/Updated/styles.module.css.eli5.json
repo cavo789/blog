@@ -17,5 +17,15 @@
     "62": "The 'box-shadow' with 0 offset creates a glowing ring around the dot without moving it — the 4px spread makes the halo visible.",
     "66": "Setting 'flex: 1' makes the content area grow to fill remaining space in the flex container, pushing it to the right of the timeline dot.",
     "80": "The 'tabular-nums' variant makes all numbers the same width so dates line up nicely when stacked."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:40.500Z",
+    "hash": "8ebd05e43836d595fd3b3503a3b8610afb81b151",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

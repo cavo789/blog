@@ -9,5 +9,15 @@
   "summary": "Ce fichier CSS définit les styles pour deux éléments : une description avec une police petite et une date avec une couleur grise, une taille légèrement réduite, un espacement en bas et un style italique.",
   "explanations": {
     "8": "margin-bottom: 8 sans unité n'appliquera aucun espacement — il faut ajouter une unité comme px, em ou rem pour que la propriété fonctionne correctement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:33.053Z",
+    "hash": "a2045c790bce83d5e6124506755116fdb6709e6b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

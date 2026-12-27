@@ -14,5 +14,15 @@
     "21": "->assertPathIs('/blog') vérifie que l'URL actuelle est bien '/blog' après avoir cliqué.",
     "37": "->click('.DocSearch-Button') clique sur un élément HTML avec la classe CSS 'DocSearch-Button' — c'est un bouton de recherche.",
     "38": "->type('.DocSearch-Input', 'Bluesky') trouve le champ de saisie avec la classe 'DocSearch-Input' et y tape le texte 'Bluesky'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:33.932Z",
+    "hash": "bc0ccb6263061fc0fa625f1a4c3719e0b7fcd686",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

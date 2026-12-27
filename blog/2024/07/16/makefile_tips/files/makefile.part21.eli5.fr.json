@@ -11,5 +11,16 @@
     "1": "COLOR_RED:=31 assigne la valeur 31 (le code ANSI pour le rouge) à la variable COLOR_RED en Makefile.",
     "2": "COLOR_YELLOW:=33 assigne la valeur 33 (le code ANSI pour le jaune) à la variable COLOR_YELLOW en Makefile.",
     "5": "Cette ligne vérifie si la variable SQL est définie avec [ \"${SQL}\" ]; si oui, elle affiche le message \"Running ${SQL}\" en jaune avec printf, sinon elle affiche un message d'erreur en rouge et quitte avec le code 1. Les codes \\e[1;...m et \\e[0m sont des séquences ANSI pour colorer et réinitialiser la couleur du texte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:16.017Z",
+    "hash": "6e8b6b667c2f9bee7c3dd5144bba8f1f9ee5f0bb",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The code only prints \"Running ${SQL}\" and does not execute any SQL command."
+    },
+    "explanations": {}
   }
 }

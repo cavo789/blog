@@ -17,5 +17,15 @@
     "23": "tar xvfz ${ARCHIVE} extrait l'archive compressée en gzip (-z), affichant les fichiers traités (-v) pour la visibilité dans les logs.",
     "27": "WORKDIR /app/src définit le répertoire de travail par défaut pour les commandes RUN, CMD ou ENTRYPOINT qui suivent.",
     "29": "ENTRYPOINT [ \"/usr/local/bin/dagger\" ] configure le conteneur pour exécuter directement l'outil dagger quand il démarre, sans pouvoir l'écraser facilement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:55.431Z",
+    "hash": "9427d4aa87b2415d8f62b1444d10172a90d40bcd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

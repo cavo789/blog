@@ -21,5 +21,20 @@
     "125": "This clears the terminal screen; it uses 'cls' on Windows or 'clear' on Unix-based systems.",
     "144": "random.choice() picks one word at random from the list for each new game.",
     "152": "This Python idiom ensures play_hangman() only runs if this file is executed directly, not if it's imported elsewhere."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:46.574Z",
+    "hash": "f80a0cac0d61a8d8b045e772940dd8c4c700ba76",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "35": {
+        "verdict": "wrong",
+        "reason": "The letters list is not used later to detect completion; completion is detected by comparing display == word on line 113."
+      }
+    }
   }
 }

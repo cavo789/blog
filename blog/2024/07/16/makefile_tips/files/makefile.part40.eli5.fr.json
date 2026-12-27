@@ -12,5 +12,15 @@
     "2": "composer update télécharge les dernières versions des dépendances autorisées par composer.json et met à jour composer.lock; --no-interaction évite les prompts interactifs.",
     "4": "vendor est une cible qui dépend de composer.lock — elle s'exécute seulement si composer.lock a changé.",
     "5": "composer install lit composer.lock et installe exactement les versions spécifiées, sans modification de composer.lock."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:51:01.907Z",
+    "hash": "79f72cdadfcadf5f0614624957b9f4e296f312ba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

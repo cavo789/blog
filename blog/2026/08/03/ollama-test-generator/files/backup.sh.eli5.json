@@ -14,5 +14,15 @@
     "19": "This runs the date command with a format string to generate a timestamp like 20231215-143022, then stores the result in the timestamp variable.",
     "21": "basename extracts just the folder name (no parent path), so /home/user/myfiles becomes myfiles; we append the timestamp to create a unique archive name.",
     "25": "The tar -czf command compresses and archives files; the -C flag changes directory first so the archive doesn't include the full path hierarchy. The 2>/dev/null redirects error messages to nowhere so the function decides success/failure silently."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:56.484Z",
+    "hash": "5dd73a52c61404b88963eda0e81117435204e808",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

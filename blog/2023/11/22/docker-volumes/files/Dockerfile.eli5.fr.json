@@ -11,5 +11,15 @@
     "3": "COPY transfère le fichier counter.sh depuis la machine hôte (où tu construis l'image) vers le répertoire racine du conteneur.",
     "5": "chmod +x rend le fichier counter.sh exécutable, c'est-à-dire qu'on peut le lancer comme un programme.",
     "7": "ENTRYPOINT définit la commande par défaut que le conteneur exécute au démarrage ; tail -f /dev/null affiche un flux vide qui ne se termine jamais, gardant ainsi le conteneur vivant."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:25.030Z",
+    "hash": "27d940f1bc4814bf5885db8376da1394a92e5773",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

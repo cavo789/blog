@@ -31,5 +31,15 @@
     "275": "${(ok)AI_COMMANDS} développe les clés du dictionnaire en ordre de tri alphabétique (o=ordre, k=clés).",
     "286": "fzf --with-nth=2 affiche la colonne 2 (description) aux utilisateurs mais retourne la ligne complète, que cut -f1 réduit à la colonne 1 (commande).",
     "294": "${(s: :)${AI_PARAMS[$picked]:-none}} divise la valeur de AI_PARAMS sur chaque espace (s: :=split sur espace); elle défaut à none si la clé manque."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:49.414Z",
+    "hash": "fe4c87db57200e9f11c0f95a145880601a2c8794",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

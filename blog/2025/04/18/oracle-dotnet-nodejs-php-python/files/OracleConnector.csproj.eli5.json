@@ -14,5 +14,15 @@
     "6": "ImplicitUsings automatically includes common namespaces at the top of every file, so you don't have to write 'using System;' manually.",
     "7": "Nullable enables strict null safety checking, which catches bugs where you might accidentally use a null value.",
     "11": "PackageReference is how you declare external libraries your project needs; this pulls the Oracle database library from the package repository."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:23.592Z",
+    "hash": "f891cf3a0a0337a43cdbddc811190c49a2fe3328",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

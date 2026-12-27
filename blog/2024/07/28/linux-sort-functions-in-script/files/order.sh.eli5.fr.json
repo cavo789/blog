@@ -16,5 +16,15 @@
     "24": "grep -P \"^(function\\s+.*\\)\\(\\)\" extrait les déclarations de fonctions qui commencent par le mot-clé function, et awk '{print $2}' récupère le nom de la fonction.",
     "25": "La deuxième grep et awk font la même extraction, mais | sort trie ensuite les noms alphabétiquement pour montrer l'ordre idéal.",
     "31": "set -e réactive le comportement normal où le script s'arrête à la première erreur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:25.861Z",
+    "hash": "fb57589fa336acf0db1114b49219e83541a48e12",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

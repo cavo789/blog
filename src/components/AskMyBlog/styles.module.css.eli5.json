@@ -17,5 +17,15 @@
     "42": "The `:focus` pseudo-class targets the input when it's actively selected, removing the browser's default outline and replacing it with custom border and shadow styling.",
     "56": "The `list-style: none` removes the default bullet points from a list, and the flex layout with `column` direction stacks the items vertically.",
     "96": "The `flex: 0 0 auto` tells the flexbox not to shrink or grow this image, keeping it at exactly 56x56 pixels even if there's space pressure."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:23.477Z",
+    "hash": "7cd31eb6d7f6729c415e49e31051f944e77f4c87",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

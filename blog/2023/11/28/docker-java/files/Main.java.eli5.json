@@ -10,5 +10,15 @@
     "1": "A class is a blueprint for creating objects in Java. Every Java program must have at least one class, and the code we want to run goes inside it.",
     "2": "The main method is Java's entry point—it's the first method the computer looks for and runs when you execute a program. It must always be written exactly this way (public static void main(String[] args)) for the program to start.",
     "3": "System.out.println() sends text to the console (your terminal or output window). The text in quotes is what gets printed, and println adds a line break at the end."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:37.040Z",
+    "hash": "7995c1306fe71b591205d14edcd17441dce82fe7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

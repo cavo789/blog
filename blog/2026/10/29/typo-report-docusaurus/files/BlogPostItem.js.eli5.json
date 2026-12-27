@@ -11,5 +11,15 @@
     "4": "This function accepts children (the content between the tags) and className (extra styling) as props.",
     "5": "useBlogPost() is a custom hook that fetches blog-related data; we're extracting metadata and a boolean flag that tells us if we're on the actual blog post page.",
     "15": "The && operator means 'only render TypoReport if isBlogPostPage is true'; this prevents showing the typo report on blog listing pages."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:43.425Z",
+    "hash": "8c20948e82adc9d8e5e66e7e765d07a87f8fa744",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

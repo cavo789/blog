@@ -22,5 +22,15 @@
     "155": "[data-theme=\"dark\"] is a CSS selector that applies these styles only when the page has the dark theme attribute.",
     "172": "margin-left: -1rem uses negative margin to overlap elements, pulling them 1rem to the left relative to normal spacing.",
     "215": "transition: ... defines which CSS properties animate smoothly over 0.2 seconds when changed, like on hover."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:52.013Z",
+    "hash": "e99b3d9413805e693c6119b0f2a7deaa82ee6b63",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

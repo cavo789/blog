@@ -19,5 +19,15 @@
     "46": "This converts the multi-line string of container IDs into a proper Zsh array so we can pass them safely to the docker command.",
     "59": "This calls a helper function to print the command in a user-friendly way before executing it, using the appropriate color for the action.",
     "60": "This executes the actual docker command (either `docker stop` or `docker kill`) on all selected container IDs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:19.657Z",
+    "hash": "00abca51c54ca768582ad69a69cb3bca5e7c3b41",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

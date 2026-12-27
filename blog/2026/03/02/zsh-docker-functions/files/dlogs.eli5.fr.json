@@ -20,5 +20,15 @@
     "50": "lnav est un lecteur de logs avancé avec recherche et filtrage; il a la priorité sur bat car il offre plus de fonctionnalités.",
     "59": "Si l'utilisateur pressait Ctrl-E, print -z place la commande dans le buffer zsh pour édition manuelle au lieu de l'exécuter.",
     "62": "_d_print_cmd affiche la commande en cyan avant exécution; eval exécute la chaîne comme une commande shell."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:29:36.602Z",
+    "hash": "a85ab444efd784f15d0f8553ba4c12bab0f7f109",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

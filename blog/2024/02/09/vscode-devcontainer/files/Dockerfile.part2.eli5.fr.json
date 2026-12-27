@@ -18,5 +18,15 @@
     "28": "printf avec \\e[0;105m%s\\e[0;0m affiche du texte coloré dans la sortie du build (couleur magenta de fond ici) pour mieux voir l'étape d'installation.",
     "30": "curl -L télécharge le fichier php-cs-fixer.phar depuis GitHub et le sauvegarde avec -o dans /usr/local/bin où les outils exécutables sont généralement stockés.",
     "32": "chmod +x rend le fichier téléchargé exécutable directement depuis le terminal, sinon tu devrais utiliser php /usr/local/bin/php-cs-fixer.phar."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:10.974Z",
+    "hash": "6e98f16928add353acaac5a7395d365986dc80e3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

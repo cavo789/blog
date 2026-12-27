@@ -13,5 +13,15 @@
     "27": "Setting `min-width: 0` overrides a browser default that can cause flex children to overflow; it lets the content shrink as needed.",
     "47": "This selector targets only the last child element inside `.tldrContent` and removes its bottom margin to prevent extra spacing at the end.",
     "52": "This uses a CSS custom property (variable) called `--tone-line` to color the link, making it easy to change the link color across the whole site in one place."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:02:55.792Z",
+    "hash": "22fa33f2b08a1eddbbb991e45ec77b439e091b04",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

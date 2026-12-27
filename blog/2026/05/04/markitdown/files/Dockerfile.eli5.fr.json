@@ -23,5 +23,15 @@
     "32": "COPY --from=builder copie uniquement le répertoire /python installé depuis l'étape builder, laissant derrière tous les fichiers temporaires du build.",
     "36": "USER developer bascule tous les processus suivants pour s'exécuter sous l'utilisateur unprivileged developer au lieu de root.",
     "39": "ENTRYPOINT configure le conteneur pour exécuter directement python -m markitdown avec les arguments fournis à docker run."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:27.116Z",
+    "hash": "50957c43929e950ba1681a9514eaf4cc1bea20b0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

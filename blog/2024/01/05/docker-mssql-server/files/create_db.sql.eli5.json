@@ -15,5 +15,15 @@
     "16": "[dbo].[Person] creates a table in the dbo schema; brackets protect reserved words and special characters in names.",
     "19": "ON [PRIMARY] explicitly assigns this table to the primary filegroup we defined earlier.",
     "22": "The INSERT statement adds two complete rows at once using the VALUES clause with multiple row sets separated by commas."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:11.229Z",
+    "hash": "dbd981015d7cbefa6b22e34756df3ca5d9580465",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "19": "This maps port 8080 on your host machine to port 8080 inside the container, so you can access the survey app from your browser.",
     "21": "This makes the app wait until the database container is healthy (passes its health check) before trying to start, preventing connection errors.",
     "33": "This health check command runs inside the database container every few seconds to verify MySQL is responding; if it fails repeatedly, Docker marks the service as unhealthy."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:38:28.621Z",
+    "hash": "2e0e733f1b3b52d1f0204ce7ffc656419cd59285",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

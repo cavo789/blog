@@ -11,5 +11,15 @@
     "4": "pydot.Node() creates a visual box on the diagram labeled 'Person' — this represents a class in the inheritance hierarchy.",
     "14": "pydot.Edge() draws an arrow from Person to Student, showing that Student is a child class that inherits from Person.",
     "18": "write_png() renders the graph as an actual PNG image file on disk that you can open and view."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:46.475Z",
+    "hash": "6af8ccd6a48ede4e55fd6ed3817e5447d67afe87",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

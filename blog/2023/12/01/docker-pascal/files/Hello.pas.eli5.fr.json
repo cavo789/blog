@@ -9,5 +9,15 @@
   "summary": "Ce programme Pascal affiche simplement un message texte à l'écran. C'est un exemple minimal qui démontre la structure de base d'un programme Pascal exécutable.",
   "explanations": {
     "2": "writeln affiche du texte suivi d'un saut de ligne. Les deux apostrophes consécutives '' représentent une seule apostrophe littérale dans la chaîne de caractères."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:00.640Z",
+    "hash": "57a38a8f924c1401fcdceb6edf966fd6089ecd1e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

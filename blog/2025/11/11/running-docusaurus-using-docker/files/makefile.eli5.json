@@ -25,5 +25,15 @@
     "97": "@docker stop blog > /dev/null 2>&1 || true stops the container, redirects all output to /dev/null to hide it, and the || true ensures Make continues even if the container doesn't exist.",
     "127": "@-docker stops on failure (-prefix) and suppresses output (@ prefix); the || true makes the command always succeed so the next line runs.",
     "129": "-d runs the container in the background (detached mode), --publish maps port 443 on the host to 443 in the container, and --name gives the container a label."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:24.978Z",
+    "hash": "a1b9116681145fdbeaeaa118d76418cc3bcd63c3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

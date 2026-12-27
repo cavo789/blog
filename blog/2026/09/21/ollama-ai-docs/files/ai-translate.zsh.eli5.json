@@ -12,5 +12,15 @@
     "71": "This calls a helper function to extract plain text from the file (whether it's a PDF, Word doc, or plain text), and returns early if extraction fails.",
     "73": "This builds the instruction string that will be sent to the AI model; it includes the target language and specific directions to keep formatting intact.",
     "77": "_ollama_query sends the prompt to the local AI model and prints the translated result."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:47.872Z",
+    "hash": "1a7b6c23e170518a31264017af185397b62e0638",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

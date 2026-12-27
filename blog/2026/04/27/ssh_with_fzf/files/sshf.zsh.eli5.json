@@ -22,5 +22,15 @@
     "86": "Extract just the first column (the alias name) from fzf's output, since that's what we need to pass to ssh.",
     "91": "Run 'ssh -G' which asks SSH to show us the computed configuration values for this alias, including the real username, real hostname, and which key file to use.",
     "99": "Actually establish the SSH connection using the alias name, which will pick up all the configuration we just looked up."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:34:07.174Z",
+    "hash": "cb9bdf83e63b9d32815ae4d4fceddbc45638aaf1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

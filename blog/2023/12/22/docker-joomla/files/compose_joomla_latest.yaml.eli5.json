@@ -12,5 +12,15 @@
     "8": "JOOMLA_DB_HOST tells the Joomla application where to find its database—in this case, it uses 'joomladb' which is the name of the other service defined below, and Docker's networking automatically routes that name to the correct container.",
     "9": "The password Joomla uses to connect to the database. It must match the one set in the database service; replace example with a real password outside a local test.",
     "15": "Sets the password of MySQL's admin account (root). It must be the same value as JOOMLA_DB_PASSWORD above, otherwise Joomla cannot connect."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:00.854Z",
+    "hash": "1bd553f81a094550a409fd31cc0f71cbe82964db",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

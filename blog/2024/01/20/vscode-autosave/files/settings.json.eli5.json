@@ -8,5 +8,15 @@
   "summary": "This is a VS Code settings configuration that tells the editor to automatically save files whenever the editor window loses focus—that is, when you switch to a different application or window.",
   "explanations": {
     "2": "The 'onFocusChange' value means the file will be saved automatically when you click away from VS Code or switch to another window, rather than requiring a manual save."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:44.138Z",
+    "hash": "b0632e270071a1ef9dffb7d075efdb84a9ed3aac",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

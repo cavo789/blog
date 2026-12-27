@@ -9,5 +9,15 @@
   "explanations": {
     "4": "This names the service 'joomladb' — it's how other containers in the Docker Compose file will refer to and connect to this database service.",
     "8": "Sets the password of MySQL's admin account (root). The value example is fine for a local test, not for a real site."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:12.762Z",
+    "hash": "a62693f448d04425ab0580279a58520871bdcf83",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

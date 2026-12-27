@@ -12,5 +12,15 @@
     "9": "customFields est une section de la configuration dédiée aux champs personnalisés, où tu ajoutes tes propres identifiants pour différents services.",
     "10": "bluesky est une clé qui regroupe tous les paramètres spécifiques au service Bluesky.",
     "12": "Tu dois remplacer your-bluesky-handle par ton vrai identifiant Bluesky (celui que tu vois sur ta page de profil)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:38.849Z",
+    "hash": "46e96329d263dbd5306f13aea624fc6d8695abe8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

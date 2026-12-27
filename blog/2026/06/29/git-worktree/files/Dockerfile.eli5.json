@@ -21,5 +21,15 @@
     "75": "This constructs a directory name by taking the top-level git repository path and appending the branch name with slashes converted to hyphens.",
     "87": "The `>>` appends these lines to the zshrc file (instead of `>` which would overwrite), adding the function to the shell's autoload path so it's available as a command.",
     "94": "The `-i` flag makes the shell interactive (so you can type commands), and `-l` makes it a login shell (so it loads all configuration files)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:35.012Z",
+    "hash": "cd6bd016112b86f429fcef9a160ab960b60613e7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

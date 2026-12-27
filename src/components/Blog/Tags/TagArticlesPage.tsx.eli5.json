@@ -18,5 +18,15 @@
     "75": "tagLabel is a function that takes the tag key and returns its display name with any translations applied—so 'ai' might become 'Artificial Intelligence (AI)'.",
     "82": "We sort posts by date in descending order—the `.getTime()` on dates and subtracting b from a puts most recent posts first.",
     "142": "If we're not on the default locale (meaning we're viewing a translated version), we add a second RSS link pointing back to the source language's full blog feed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:32.873Z",
+    "hash": "4e0851997af2e889abdf983bc0f47c853153d22e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

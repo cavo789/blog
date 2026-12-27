@@ -7,5 +7,15 @@
   "lang": "css",
   "textLang": "fr",
   "summary": "Ce fichier CSS définit le style de base pour l'élément body en lui appliquant une couleur de fond gris clair. C'est un exemple minimal de feuille de style qui s'exécute au chargement de la page pour donner une apparence visuelle à l'arrière-plan du document HTML.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:59.482Z",
+    "hash": "da433562b997079275d8e440617863c3ddf4215a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

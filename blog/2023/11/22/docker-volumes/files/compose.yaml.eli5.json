@@ -10,5 +10,20 @@
     "5": "The name of the service. Docker Compose commands use it to point at this container, as in docker compose logs counter.",
     "6": "The 'build: .' instruction tells Docker Compose to build the image by running the Dockerfile in the current directory (the dot means 'here').",
     "8": "The 'image' line sets the name and tag for the resulting Docker image — 'demo' is like the repository name and 'counter' is the version tag."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:44.611Z",
+    "hash": "c93ee64bff864b3333e692bb9455a8020414d5d9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "8": {
+        "verdict": "wrong",
+        "reason": "'counter' is the image name, not a version tag; a tag would follow a colon, e.g. demo/counter:latest."
+      }
+    }
   }
 }

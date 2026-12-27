@@ -13,5 +13,15 @@
     "6": "new $dataobject() crée dynamiquement une instance en utilisant le nom de classe stocké dans la variable $dataobject — c'est ce qu'on appelle l'instanciation dynamique.",
     "7": "$object->$key = $val utilise une variable comme nom de propriété, donc si $key vaut 'name', cela équivaut à $object->name = $val — c'est de l'assignation dynamique de propriétés.",
     "8": "$this->storage[] ajoute l'objet nouvellement créé au tableau storage de l'instance courante."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:59.252Z",
+    "hash": "dbf87f843bf4c22357ed65356e85a6acce1355cd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

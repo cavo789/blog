@@ -10,5 +10,15 @@
   "explanations": {
     "5": "private string $firstName déclare une propriété d'instance privée typée comme string — seules les méthodes de cette classe peuvent la lire ou la modifier.",
     "7": "Le commentaire indique que Tabnine complèterait automatiquement 'set' en 'setFirstName(string $firstname)' en se basant sur la propriété firstName définie plus haut."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:42.001Z",
+    "hash": "e5685756561b9dcf4253e8f0bd6f4e5fa3563390",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

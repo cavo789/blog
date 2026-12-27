@@ -21,5 +21,15 @@
     "205": "This media query respects users who've told their OS they prefer reduced motion, disabling the blinking animation for them.",
     "213": "The :is() selector matches any of these heading tags (h1 through h6) so they all get reset rules applied at once instead of writing six separate rules.",
     "224": "The ::before pseudo-element adds the '#' symbols before headings so they display like shell comments even though they're actually HTML heading tags."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:15.359Z",
+    "hash": "c9595b2ba2710ac9f934e0c57552de7d0950fa81",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

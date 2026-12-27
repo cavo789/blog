@@ -13,5 +13,15 @@
     "17": "GO executes the CREATE TABLE statement so the table actually exists in the database before we try to insert data into it.",
     "31": "GO executes all the INSERT statements above it, adding all ten customer rows to the table in one batch.",
     "35": "GO ensures the SELECT query runs after all previous statements are complete, so you see the final populated table."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:22.052Z",
+    "hash": "7547d3241dab22599d1fc417a0882ff71beadb4d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

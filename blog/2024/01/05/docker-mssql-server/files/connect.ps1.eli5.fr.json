@@ -14,5 +14,15 @@
     "13": "ExecuteReader() exécute la requête et retourne un SqlDataReader, un objet spécialisé pour lire les résultats ligne par ligne de façon efficace.",
     "19": "La boucle while appelle Read() à chaque itération pour charger la ligne suivante du résultat jusqu'à épuisement des données.",
     "20": "Les crochets ['LastName'] accèdent à la colonne par son nom dans la ligne courante du SqlDataReader."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:02.701Z",
+    "hash": "d0853f688c21b6d050e39ffadcfabdea0bdf7868",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

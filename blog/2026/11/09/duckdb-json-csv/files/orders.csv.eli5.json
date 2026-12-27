@@ -9,5 +9,15 @@
   "summary": "This is a CSV file containing order records with three columns: a unique order identifier, the geographic region where the order was placed, and the monetary amount of each order. It's a simple dataset that tracks sales across three regions: EMEA (Europe, Middle East, Africa), APAC (Asia-Pacific), and AMER (Americas).",
   "explanations": {
     "1": "The header row defines the three columns: order_id is a unique identifier for each order, region is the geographic area, and amount is the sale value in currency units."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:49:40.221Z",
+    "hash": "b2ffdf5e10d05ccc6544a8a7b29923c5ed952485",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

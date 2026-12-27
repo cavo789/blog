@@ -14,5 +14,15 @@
     "10": "Les arguments --build-arg passent UID et GID au Dockerfile pour que le conteneur s'exécute avec les mêmes permissions que l'utilisateur hôte, évitant les problèmes de droits d'accès aux fichiers.",
     "18": "-v ./tests:/var/www/html/tests monte le répertoire tests local à l'intérieur du conteneur pour que les fichiers de test soient accessibles.",
     "26": "WEBSITE=$(WEBSITE) injecte la valeur de la variable WEBSITE du Makefile dans l'environnement de la commande shell exécutée dans le conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:46.445Z",
+    "hash": "dde27993d374ebc3db75fe9835ad9f54f7b59251",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "3": "FROM python:slim utilise une image de base Python optimisée pour la taille, sans les outils de développement inutiles pour une exécution en production.",
     "5": "WORKDIR /app définit le répertoire de travail à l'intérieur du conteneur — tous les chemins relatifs suivants seront relatifs à /app.",
     "7": "Le flag --no-cache-dir évite de stocker les fichiers de cache pip dans l'image finale, ce qui réduit significativement sa taille."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:12:16.341Z",
+    "hash": "79e59cacacc58bb703ead741727186879f45598a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

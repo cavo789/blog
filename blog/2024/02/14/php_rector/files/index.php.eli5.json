@@ -9,5 +9,15 @@
   "explanations": {
     "3": "The function parameter has a default value of an empty string, so you can call sayHello() without passing any arguments. The type hint 'string' means this parameter must be a string, and the return type ': string' means the function always returns a string.",
     "5": "This uses a ternary operator (the ? and :) which is a shorthand if-else. It checks if firstname is empty; if yes, use 'World!', otherwise use the firstname value passed in."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:37.936Z",
+    "hash": "7d074f13911d38f9c744e4ad52af20e1ed3239d7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

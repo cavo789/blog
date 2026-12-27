@@ -12,5 +12,15 @@
     "15": "On soustrait la réduction du prix en multipliant par (1 - percent / 100) — par exemple, une réduction de 20% multiplie par 0.8 — puis round(x, 2) arrondit au centième.",
     "23": "On teste si le dictionnaire est vide en booléen : un dict vide est évalué à False, donc `not offers` déclenche l'erreur si aucune offre n'existe.",
     "26": "sorted(offers) trie les clés du dictionnaire alphabétiquement, puis min(..., key=offers.__getitem__) retourne le nom (clé) dont la valeur de prix est minimale — le tri garanti que les égalités se règlent alphabétiquement."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:39:05.917Z",
+    "hash": "9980a12a24c04ce460c0f9b74f6520962d7d1806",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

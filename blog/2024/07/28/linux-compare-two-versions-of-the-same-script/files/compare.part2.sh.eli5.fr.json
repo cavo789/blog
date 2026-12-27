@@ -16,5 +16,15 @@
     "41": "diff compare deux flux de données ; les <(...) sont des substitutions de processus qui exécutent les commandes et les passent comme fichiers temporaires à diff.",
     "42": "grep -P utilise les regex Perl pour chercher les lignes commençant par 'function' ; awk '{print $2}' extrait le deuxième mot (le nom de la fonction) ; sort ordonne la liste.",
     "43": "Le dernier grep -E -v \"<$\" filtre les résultats pour ne garder que les différences pertinentes, en excluant les lignes marquées par < (qui signifieraient une fonction uniquement à gauche)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:41.392Z",
+    "hash": "9b72aa1dda80131a40e27739b7ca82bfe6518e62",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

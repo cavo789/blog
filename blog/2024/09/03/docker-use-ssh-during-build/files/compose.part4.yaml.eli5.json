@@ -9,5 +9,15 @@
   "explanations": {
     "5": "The 'volumes' section defines file/folder mappings between your computer and the running container.",
     "7": "The syntax 'source:destination' mounts your local SSH folder (${HOME}/.ssh expands to your home directory's .ssh folder) into the container at /root/.ssh so the root user inside can access your SSH keys."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:12.162Z",
+    "hash": "498d7f833023f3dab8eda5045e36d770ce112bac",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

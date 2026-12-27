@@ -10,5 +10,15 @@
   "explanations": {
     "2": "total_unique_tags dénombre le nombre distinct de catégories (tags) qui existent dans l'ensemble des données, indépendamment de leur fréquence d'apparition.",
     "3": "top_tags est un tableau qui liste les tags ordonnés par importance, généralement du plus au moins fréquent, permettant de voir rapidement quels sujets dominent la collection."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:19.599Z",
+    "hash": "38ed00f5ec86c2b793861f8567b1d2e5a96d4cc1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

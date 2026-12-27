@@ -14,5 +14,15 @@
     "10": "La comparaison $schema != null est une vérification triviale de non-nullité qu'on pourrait exprimer directement dans le pattern pour améliorer la performance.",
     "11": "Le compilateur indique qu'il y a trop d'avertissements eval similaires et qu'il supprime les messages supplémentaires pour ne pas surcharger la sortie.",
     "12": "Le compilateur n'a pas pu trouver de numéro de ligne valide pour la position /servers/0 dans le fichier source, ce qui peut indiquer un problème de mapping ou une référence mal formée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:35.453Z",
+    "hash": "261fbf2088a38d10ca3ff5ca765c554bf5f67ba9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

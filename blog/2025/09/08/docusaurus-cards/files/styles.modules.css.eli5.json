@@ -8,5 +8,15 @@
   "summary": "These are two CSS style classes that format text elements—one for descriptions and one for dates. The date class makes text smaller, gray, italicized, and adds a bottom margin, while the description class just sets a small font size.",
   "explanations": {
     "8": "This sets spacing below the date element, but it's missing a unit like 'px' so it won't actually work—should be '8px' or '0.5em'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:19:36.454Z",
+    "hash": "6d2eac30a3ee9bb28acdc0aa596fad1bba7fcbb3",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

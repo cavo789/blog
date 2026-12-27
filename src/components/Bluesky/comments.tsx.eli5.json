@@ -26,5 +26,15 @@
     "237": "This recursive function walks the nested reply tree, adding each reply to our flat array with its depth level, then recursively processes any replies to that comment.",
     "243": "We skip rendering blocked users but still recurse into their replies, so legitimate responses to spam comments remain visible.",
     "270": "We return null (render nothing) if there's no Bluesky record key configured or if an error occurred during fetch."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:32.824Z",
+    "hash": "f1519c069b96d3adf43f705ec03d0a4d81e0fb8c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

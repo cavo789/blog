@@ -14,5 +14,15 @@
     "23": "The :t syntax gets just the filename without the directory path, like turning '/path/to/file.pdf' into 'file.pdf'.",
     "24": "The %.*  pattern removes the last dot and everything after it (the extension), so 'file.pdf' becomes 'file'.",
     "27": "The ( cd \"$dir\" && ... ) runs the command in a subshell after changing to the file's directory, so docling-convert writes its output files in the right place. The || { ... } catches if the conversion fails."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:16.565Z",
+    "hash": "49ad253a1562556af0b6b72c4c51cf7d895023fa",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

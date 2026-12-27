@@ -11,5 +11,15 @@
     "4": "xmlns:xsi declares the XML Schema Instance namespace, which allows us to reference XML schema validation rules.",
     "6": "xsi:noNamespaceSchemaLocation points to the official schema file that defines what elements and attributes are valid in this configuration file.",
     "14": "dsn=\".\" means the data source is the current directory, so paths like src/ are resolved relative to wherever this config file is located."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:47.055Z",
+    "hash": "b4b1d36b0279d0dbd14e746702af82fef564f23a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -10,5 +10,15 @@
   "explanations": {
     "7": "Cette expression régulière /==([^=]*)==/ capture tout ce qui se trouve entre deux paires de signes égales — les parenthèses mémorisent la partie qu'on veut garder (le [^=]* signifie « n'importe quel caractère sauf un égal »).",
     "8": "On crée une nouvelle RegExp avec le flag \"g\" pour remplacer toutes les occurrences du motif dans le contenu HTML, pas juste la première — puis on remplace chaque match par <mark>$1</mark>, où $1 représente ce qui était capturé entre les égales."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:19.938Z",
+    "hash": "c68cbf63bdbf4209b4f6a181c3e55f7ac4f3e5f0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

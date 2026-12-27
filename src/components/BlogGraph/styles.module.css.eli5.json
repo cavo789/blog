@@ -19,5 +19,15 @@
     "131": "In the mobile media query, `flex-direction: column` stacks the controls vertically instead of horizontally.",
     "141": "`white-space: normal` allows text to wrap on mobile, undoing the `white-space: nowrap` set earlier for desktop.",
     "147": "This removes the `transition` animation for users who've enabled reduced motion in their accessibility settings, respecting their preference."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:00:16.920Z",
+    "hash": "92bfb7f5e148b0b420ef650928c0c1ffe1b2a4bf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

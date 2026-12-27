@@ -10,5 +10,15 @@
   "explanations": {
     "1": "Le commentaire # highlight-next-line est une directive pour les outils de documentation ou de présentation qui demande de mettre en évidence la ligne suivante.",
     "2": "Cette ligne crée une cible Makefile appelée help avec une description ; le texte après ## est affiché quand on exécute make help ou make sans arguments."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:20.098Z",
+    "hash": "4cd2532cde57dac323d63ccdcaa062d49562afc8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

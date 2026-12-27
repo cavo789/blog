@@ -8,5 +8,15 @@
   "summary": "This XML snippet defines a custom tab element that will be inserted into a UI framework (likely Microsoft Office). The tab is given a unique identifier, positioned after an existing component called 'TabView', and labeled with the text 'Tab' for users to see.",
   "explanations": {
     "1": "The 'insertAfterMso' attribute tells the system to place this custom tab immediately after a built-in component named 'TabView' rather than at the beginning or end of the tab list."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:16.690Z",
+    "hash": "7a0c9b5eb180e32a962d89ad8ae299308b23cec2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

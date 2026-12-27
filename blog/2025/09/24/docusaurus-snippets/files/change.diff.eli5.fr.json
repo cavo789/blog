@@ -10,5 +10,15 @@
   "explanations": {
     "1": "Le tiret (-) indique que cette ligne existait dans la version précédente et a été supprimée.",
     "2": "Le plus (+) indique que cette ligne est nouvelle et a été ajoutée dans la version actuelle."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:44.522Z",
+    "hash": "ec54d8ef893421743e76c631c77a5a81216d0558",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

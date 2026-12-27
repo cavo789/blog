@@ -11,5 +11,15 @@
     "6": "Le surlignage avec == indique que 'user feedback' est un terme important à mettre en évidence visuellement dans le rendu final du document.",
     "11": "Les backticks autour de Next.js et Tailwind les formatent comme du code ou des identifiants techniques distincts du texte normal.",
     "25": "L'emoji 🚢 est une façon visuelle et informelle de marquer le jalon MVP, indiquant que c'est un moment clé du projet."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:46.613Z",
+    "hash": "0b54b80304172f0054007fc8fcf97c276d47bfda",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "6": "Maps port 80 on your computer to port 80 inside the container, so plain http:// addresses reach the web server.",
     "8": "This line maps your local ./src directory into the container at /usr/local/apache2/htdocs, which is where Apache looks for website files to serve."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:22.525Z",
+    "hash": "cad533b653430b0bd21f96b43d5aafb52a5eb972",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

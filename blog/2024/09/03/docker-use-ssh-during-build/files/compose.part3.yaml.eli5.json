@@ -11,5 +11,15 @@
     "9": "This passes the SSH key filename as a build argument, which the Dockerfile can reference via ARG KEY_NAME to know which key to use.",
     "13": "This mounts the host machine's SSH directory into the container's root user's home directory, making any SSH keys and configuration from your local machine available inside the running container.",
     "16": "This defines where the secret file actually lives on your host machine—in this case, pointing to your Ed25519 SSH private key file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:56:07.523Z",
+    "hash": "6b28d3dc3437a22f1fdc453bcc1e3183d0dc9104",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

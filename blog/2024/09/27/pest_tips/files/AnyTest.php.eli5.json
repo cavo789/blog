@@ -12,5 +12,15 @@
     "5": "This fails because `toBe()` requires both the value AND type to match—4 is a number but '4' is a string, so they're not strictly equal.",
     "7": "`toEqual()` does a loose comparison checking only the value, so the number 4 equals the number 4 and passes.",
     "8": "This passes because `toEqual()` only cares about the value being 4, not whether it's a number or string—it treats them as equivalent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:58:41.748Z",
+    "hash": "1a3014c40e9332a13e84d9c2cdc2f0167fab14df",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

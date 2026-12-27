@@ -7,5 +7,15 @@
   "lang": "python",
   "textLang": "fr",
   "summary": "Ce programme affiche simplement le message « Hello, world! » sur la sortie standard. C'est un exemple classique de premier programme pour vérifier que l'environnement fonctionne correctement.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:21:07.703Z",
+    "hash": "322c92dce4373c79c69bd07ed56dfae51f8491cf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

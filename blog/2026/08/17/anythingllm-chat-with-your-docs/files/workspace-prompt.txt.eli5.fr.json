@@ -13,5 +13,15 @@
     "9": "Le champ source contient l'adresse web réelle de l'article que tu dois utiliser tel quel sans la modifier ou la reconstruire.",
     "11": "Quand tu fournis une date, utilise le format jour/mois/année (par exemple 25/12/2023) plutôt que d'autres formats.",
     "14": "Si les extraits fournis ne contiennent pas la réponse à la question posée, il faut le dire directement au lieu de faire une supposition ou d'inventer une réponse."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:06.574Z",
+    "hash": "1dedac5c6bed145c079dbb95d0c32a0f9757cb3b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

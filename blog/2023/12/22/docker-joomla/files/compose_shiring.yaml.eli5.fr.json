@@ -10,5 +10,16 @@
   "explanations": {
     "1": "La directive highlight-next-line est un marqueur de syntaxe pour mettre en évidence visuellement la ligne suivante dans la documentation ou l'interface.",
     "9": "La notation '8081:80' signifie que le port 8081 sur ta machine locale sera redirigé vers le port 80 à l'intérieur du conteneur Joomla, où tourne le serveur web."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:30.176Z",
+    "hash": "5919f542b2746891da1c1d8879ab62fb45987920",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The top-level 'name: shiring' is the Compose project name, not a service; the service defined is 'joomla'."
+    },
+    "explanations": {}
   }
 }

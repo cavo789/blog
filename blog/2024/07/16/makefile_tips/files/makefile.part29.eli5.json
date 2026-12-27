@@ -9,5 +9,15 @@
   "explanations": {
     "1": "The 'include' directive tells Make to load variables and rules from the .env file, making them available throughout this Makefile.",
     "4": "The '@' symbol suppresses Make from echoing the command itself before running it, so only the echo output shows up; '${DOCKER_IMAGE}' substitutes the value of that variable into the string."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:49:53.822Z",
+    "hash": "d571cf4949605a3ed68befd990650f9be762c72e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

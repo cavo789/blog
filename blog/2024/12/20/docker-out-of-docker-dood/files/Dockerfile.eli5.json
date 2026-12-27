@@ -14,5 +14,15 @@
     "7": "The '--no-cache' flag tells apk to skip caching downloaded packages, which keeps the final image smaller since we won't need those files again.",
     "9": "This tells hadolint to ignore a warning about running as the root user, which is being explicitly set in the next line despite security best practices.",
     "10": "This explicitly sets the container to run as the root user, overriding any previous USER instruction."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:08.831Z",
+    "hash": "0cdd694b9ffe0660fd5b948727fc131be94aee4c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "31": "printf écrit du contenu JavaScript multi-lignes dans le fichier auth.js ; les caractères \n représentent les sauts de ligne.",
     "34": "sed modifie la ligne de code auth.js après le commit, ce qui crée une différence non staged que git diff affichera avec les capacités d'affichage améliorées de delta.",
     "39": "echo ajoute une variable PS1 customisée au fichier .bashrc pour afficher une invite de commande avec un emoji bateau (🐳), le nom d'utilisateur en couleur cyan et le répertoire courant."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:36:13.119Z",
+    "hash": "99ea4718e98696fff55d1af681ab19c46b526050",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

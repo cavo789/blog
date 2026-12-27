@@ -13,5 +13,15 @@
     "3": "upload_max_filesize = 500M définit la taille maximale d'un fichier qu'on peut envoyer via upload.",
     "4": "post_max_size = 500M limite la taille des données POST ; elle doit être au moins égale à upload_max_filesize.",
     "5": "max_execution_time = 600 permet aux scripts de s'exécuter jusqu'à 600 secondes (10 minutes) au lieu de 30 secondes par défaut."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:58.263Z",
+    "hash": "52e0d2f960d2acf494fb644f0219bf57febf0045",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

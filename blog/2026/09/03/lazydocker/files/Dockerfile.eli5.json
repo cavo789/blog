@@ -15,5 +15,15 @@
     "15": "tar extracts the downloaded archive, with -x for extract, -z for gzip decompression, -f specifying the file, and -C changing to /tmp as the destination directory.",
     "16": "install copies the lazydocker binary to /usr/local/bin (a standard location for user programs), and -m 0755 sets permissions so it's executable by everyone.",
     "19": "ENTRYPOINT sets lazydocker as the default command that runs when the container starts, so users don't have to type it explicitly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:48.743Z",
+    "hash": "9d8d0ece21d67be7102d63c1ee1903ce3262adba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

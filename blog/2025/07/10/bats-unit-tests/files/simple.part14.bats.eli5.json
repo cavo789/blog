@@ -15,5 +15,15 @@
     "15": "This sets the filename the function will look for, using a unique name (.env.bats.testing) so it doesn't interfere with real .env files.",
     "16": "This creates an empty file at that location so the function will actually find something when it runs.",
     "17": "Now that the file exists and the variables are set, we run the function again to verify it handles the success case correctly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:42.637Z",
+    "hash": "d744019bff5100b614452d173922f8ea3c5bb1d0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

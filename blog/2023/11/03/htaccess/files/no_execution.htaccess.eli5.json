@@ -10,5 +10,15 @@
     "2": "This line tells Apache to treat PHP, Perl, Python, and other script files as CGI scripts, which is a setup step needed before you can disable them in the next line.",
     "6": "The FilesMatch directive uses a regular expression pattern (the stuff in quotes) to match filenames ending in .asp, .aspx, .cgi, .php, .pl, or .py — basically all the common script file types you want to block.",
     "7": "This denies access to anyone (from all) trying to request those matched files, so even if someone uploads a malicious PHP file, the web server won't serve it to them."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:58.204Z",
+    "hash": "ea4fc834dd271141224f6d2d394f455c811cd7bb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

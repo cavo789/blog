@@ -10,5 +10,15 @@
   "explanations": {
     "3": "Le commentaire indique qu'il faut exécuter un script de génération (identifié par 'true') pour mettre à jour cette documentation si elle devient obsolète.",
     "5": "Ce commentaire marque la date de la dernière actualisation de ce fichier de documentation."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:54:05.292Z",
+    "hash": "dffdc030fb742ca7590263d13abe2977241a50c1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

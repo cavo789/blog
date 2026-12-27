@@ -12,5 +12,15 @@
     "12": "This tells mypy where to store its cache files (temporary data it uses to speed up future checks), set to the /tmp directory which gets cleaned up by the system.",
     "15": "This requires that every function must have type hints for its parameters and return value; mypy will error if any are missing or incomplete.",
     "23": "This tells mypy to assume the code is being run on Python version 3.13, so it can check for compatibility and use features available in that version."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:16.634Z",
+    "hash": "2c76c7fd591561e1f99f783b56f99d1a4a491d04",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

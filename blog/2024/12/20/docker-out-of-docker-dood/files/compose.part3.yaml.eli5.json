@@ -12,5 +12,15 @@
     "9": "This passes the username for the unprivileged user; it defaults to 'johndoe' if the environment variable isn't set.",
     "10": "This sets which user account the container runs as, using the same ID variables from the build arguments so the user inside matches the one we configured.",
     "13": "This mounts the host machine's Docker socket into the container, allowing the container to communicate with and control Docker on the host system."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:26.284Z",
+    "hash": "5330844bdfc487ebd85ddc7d41d287ebbcda9020",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

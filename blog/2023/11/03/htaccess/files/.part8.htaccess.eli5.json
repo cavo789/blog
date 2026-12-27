@@ -13,5 +13,15 @@
     "8": "If the condition above is true, this rule rewrites the URL to use HTTPS while keeping the rest of the address the same; [L,R=301] means 'stop processing rules here (L) and send a permanent redirect (301)'.",
     "12": "This condition checks if the domain does NOT already start with 'www.'",
     "13": "If the condition above is true, this rule rewrites the URL to add 'www.' to the front of the domain."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:59.364Z",
+    "hash": "d536e4666ab3430e4dd4ae9533a418c395190b97",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

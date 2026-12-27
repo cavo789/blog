@@ -14,5 +14,15 @@
     "17": "This deletes temporary files and apt's package lists to further reduce the image size.",
     "18": "The find commands delete .pyc compiled Python files and __pycache__ folders which Python creates but doesn't need; 2>/dev/null silently ignores any errors.",
     "19": "The final 'true' command ensures this line succeeds even if the find commands found nothing, so the build doesn't fail."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:20.801Z",
+    "hash": "8f190b9d9f888fb05e3466d56d52556bbab81111",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

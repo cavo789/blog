@@ -12,5 +12,15 @@
     "5": "cy.contains('a', 'Tags') trouve un élément lien (<a>) contenant le texte 'Tags', et .click() simule un clic de souris dessus.",
     "7": "cy.url() récupère l'adresse URL actuelle, et .should('include', '/tags') vérifie que cette URL contient bien le segment '/tags'.",
     "9": "cy.get('h1') sélectionne le premier titre de niveau 1 sur la page, et .should('contain', 'Tags') confirme qu'il contient le texte 'Tags'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:25.503Z",
+    "hash": "ad66b32cbe6282f3f8d8d03fd8c90a0e7fbb3e12",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

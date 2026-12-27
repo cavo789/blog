@@ -16,5 +16,15 @@
     "11": "FROM with AS final starts a completely new, smaller image based on just the runtime (no SDK), so the final container won't include build tools.",
     "15": "COPY --from=build pulls the compiled 'out' folder from the build stage into this new, smaller image.",
     "17": "ENTRYPOINT sets the default command that runs when the container starts — in this case, running the compiled .dll file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:11:59.576Z",
+    "hash": "ec25ee8b1870359750179b6b13cec33e98b9f32e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

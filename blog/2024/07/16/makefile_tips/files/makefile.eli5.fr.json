@@ -10,5 +10,15 @@
   "explanations": {
     "1": "test -s vérifie que le fichier existe ET n'est pas vide; || signifie « sinon exécute la commande suivante » (ici afficher un message).",
     "3": "test -s vérifie les mêmes conditions; && signifie « si le test réussit, alors exécute la commande suivante » (ici afficher un message de confirmation)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:13.434Z",
+    "hash": "c11cee99f7cd53cb1321a7cb056d1bed6e37dc0c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

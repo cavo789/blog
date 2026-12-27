@@ -15,5 +15,15 @@
     "16": "APP_IMAGE=\"$tag\" exporte la variable d'environnement pour que docker compose puisse l'utiliser; --no-deps redémarre seulement le service 'app' sans recréer ses dépendances.",
     "18": "$(seq 1 12) génère les nombres de 1 à 12, créant ainsi une boucle qui s'exécute 12 fois avec un délai de 5 secondes entre chaque itération (60 secondes au total).",
     "19": "curl -s -o /dev/null -w '%{http_code}' envoie une requête silencieuse et retourne uniquement le code HTTP de la réponse (200 = succès)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:17.028Z",
+    "hash": "824c815e3495e15a328cd38490ad68dd6e9f7466",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

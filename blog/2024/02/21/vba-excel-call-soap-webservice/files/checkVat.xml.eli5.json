@@ -11,5 +11,15 @@
     "4": "This specifies which web service method we're calling (checkVat) and which namespace it belongs to, so the remote server knows exactly what we're asking for.",
     "5": "The %COUNTRY% is a placeholder that will be replaced with an actual two-letter country code (like 'DE' for Germany) before the request is sent.",
     "6": "The %VATNUMBER% is a placeholder that will be replaced with the actual VAT identification number we want to validate."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:13.208Z",
+    "hash": "9a70523fb715a731ff614670ebff4eeb49d8d347",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

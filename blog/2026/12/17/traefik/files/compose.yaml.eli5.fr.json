@@ -24,5 +24,15 @@
     "34": "Applique le middleware 'dashboard-auth' pour protéger l'accès au tableau de bord avec une authentification basique.",
     "36": "Définit les identifiants pour l'authentification basique ; ici un utilisateur 'admin' avec un hash bcrypt — il faut remplacer la valeur par votre propre hash.",
     "40": "Indique que le réseau 'proxy' est externe, c'est-à-dire créé en dehors de ce fichier compose (généralement en préalable)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:54:38.711Z",
+    "hash": "14d5b32064ca62b5b98f872ea7a228670caa5b23",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

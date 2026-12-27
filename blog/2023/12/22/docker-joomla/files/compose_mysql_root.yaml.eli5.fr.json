@@ -10,5 +10,15 @@
   "explanations": {
     "3": "La directive highlight-next-line est un marqueur pour la documentation ou l'affichage du code, indiquant que la ligne suivante doit être mise en évidence visuellement.",
     "8": "Définit le mot de passe du compte administrateur (root) de MySQL. La valeur example convient pour un test local, pas pour un vrai site."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:10.757Z",
+    "hash": "1754b0aa55c01ec45c6646103c1573d8fec27474",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

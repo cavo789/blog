@@ -9,5 +9,15 @@
   "explanations": {
     "4": "line-length = 120 means Black will try to keep lines of code at or below 120 characters wide before wrapping them to the next line.",
     "8": "target-version = ['py313'] tells Black to format the code using Python 3.13 syntax and features; you can include multiple versions in the list if you need to support older Python versions too."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:07:40.852Z",
+    "hash": "f00648676e1be53fc8048b7c648759c9813c767b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

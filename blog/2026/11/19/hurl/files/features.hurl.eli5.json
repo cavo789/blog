@@ -16,5 +16,15 @@
     "34": "The 'header' assertion extracts a specific response header and checks it; 'contains' means the value just needs to include that substring, not be an exact match.",
     "35": "xpath is for querying HTML/XML documents; this extracts the text inside the first h1 tag and asserts it equals that exact string.",
     "41": "The 'location: true' option tells Hurl to automatically follow HTTP redirects instead of stopping at the first response."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:41.580Z",
+    "hash": "3ce19498fbc1165a2933f531252538b392a41b1e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

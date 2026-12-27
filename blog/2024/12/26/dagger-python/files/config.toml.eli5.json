@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This creates a configuration section specifically for Docker runners, which are execution environments that use Docker containers to run CI jobs.",
     "5": "The volumes array mounts two paths: '/cache' is a temporary storage area for the job, and '/var/run/docker.sock:/var/run/docker.sock' maps the host's Docker socket into the container so it can communicate with Docker running on the host."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:12.373Z",
+    "hash": "a81a1a3ed18b7d9aeec5803f20c85746417f31cf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

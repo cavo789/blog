@@ -15,5 +15,15 @@
     "20": "This mounts the local folder ./site_joomla into the container at /var/www/html, so changes you make to files locally are immediately reflected inside the container and persist when it stops.",
     "32": "Same user permission setup as line 16 — ensures the MySQL process runs with appropriate file access permissions for the mounted database files.",
     "36": "This mounts the local ./db folder into the container's MySQL data directory, so your database files are saved on your computer and survive container restarts."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:38.128Z",
+    "hash": "22aeb5422c23cf1cc59d143c9783055e8b171b1f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

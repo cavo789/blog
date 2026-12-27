@@ -11,5 +11,15 @@
     "2": "unnest() aplatit les structures imbriquées du JSON, et recursive := true indique de continuer à dénester tous les niveaux d'imbrication, pas seulement le premier.",
     "3": "read_json_auto() lit le fichier JSON et détecte automatiquement le schéma des colonnes sans avoir à les déclarer manuellement.",
     "5": "count(*) compte le nombre de produits par catégorie, tandis que sum(stock) additionne les quantités en stock."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:43.962Z",
+    "hash": "801791cfc25cb43f0f5bc95effa045805b7d6d5f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

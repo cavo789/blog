@@ -13,5 +13,20 @@
     "4": "Given établit l'état initial du test — l'utilisateur commence déjà sur la page d'accueil du site.",
     "5": "Then est l'action que l'utilisateur effectue — cliquer sur le lien ou bouton « Blog » dans le menu.",
     "6": "Then vérifie le résultat attendu — après le clic, l'URL de la page doit être /blog."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:21.362Z",
+    "hash": "a6c11c0fe0fe44999264efb61a942db610747525",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "5": {
+        "verdict": "wrong",
+        "reason": "Then is the Gherkin keyword for an expected outcome/assertion, not for the user's action, which would normally be When."
+      }
+    }
   }
 }

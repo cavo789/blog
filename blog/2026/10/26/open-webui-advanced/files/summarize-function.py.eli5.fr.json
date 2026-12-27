@@ -14,5 +14,15 @@
     "18": "Une instance de Valves est créée et stockée dans self.valves pour que les paramètres configurables soient accessibles à toutes les méthodes.",
     "20": "Le paramètre __user__ est un dictionnaire optionnel contenant les informations de l'utilisateur qui peut être utilisé pour des traitements spécifiques à l'utilisateur.",
     "26": "Une f-string construit dynamiquement l'invite en injectant les valeurs de langue et de limite de mots depuis self.valves, puis ajoute le texte à résumer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:23.981Z",
+    "hash": "5f8de04579d43a73054a26ef8310873acefcc8b0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

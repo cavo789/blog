@@ -10,5 +10,15 @@
     "2": "This line makes the script exit immediately if any command fails, treats undefined variables as errors, and prevents pipes from silently failing — basically defensive programming to catch mistakes early.",
     "4": "The parentheses create a subshell, which is a separate environment where the password variable only exists temporarily and won't leak into your main shell session after the script ends.",
     "6": "This runs OpenSSL inside a Docker container; the `-v` flag shares your current directory with the container, `-w` sets the working directory inside the container, and `-u` runs it with your same user permissions so files aren't owned by root; the `enc` command encrypts the file using AES-256 with a salt and password-based key derivation for extra security, and `-a` outputs it in base64 so it's text-readable."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:22.504Z",
+    "hash": "137f153dea590b2547178b21078a9a5de32f9c83",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

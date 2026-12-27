@@ -31,5 +31,32 @@
     "275": "${(ok)AI_COMMANDS} récupère les clés du dictionnaire AI_COMMANDS triées alphabétiquement (o = ordered, k = keys).",
     "283": "for key in ${(ok)AI_COMMANDS} boucle sur chaque commande enregistrée dans le registre.",
     "294": "${(s: :)${AI_PARAMS[$picked]:-none}} découpe la chaîne AI_PARAMS[$picked] par des espaces (s: :), ou utilise \"none\" si absent."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:46:52.140Z",
+    "hash": "3f00907b31f3d051523b74f16f58e7e4994bcd8b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "75": {
+        "verdict": "wrong",
+        "reason": "The `if` is jq code producing a JSON boolean `false`, not a zsh boolean."
+      },
+      "176": {
+        "verdict": "wrong",
+        "reason": "The quotes are not missing; the assignment spans lines 176-179 and the blank lines are intentional separators inside the string."
+      },
+      "197": {
+        "verdict": "wrong",
+        "reason": "Line 197 only declares `bat_bin` and `preview='cat {}'`; the `bat_bin=$(_ai_bat)` call described is on line 198."
+      },
+      "209": {
+        "verdict": "vague",
+        "reason": "It does not explain that this prints the list of language names, one per line, for the fzf picker."
+      }
+    }
   }
 }

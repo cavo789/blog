@@ -13,5 +13,15 @@
     "16": "Relie le port 8000 de votre machine au port 8000 du conteneur : l'application s'ouvre sur http://localhost:8000.",
     "17": "user: \"1001:1001\" fait tourner le conteneur avec l'utilisateur et le groupe ayant l'ID 1001, plutôt que root pour des raisons de sécurité.",
     "19": "no-new-privileges:true empêche le conteneur d'acquérir de nouveaux privilèges, même via les bits setuid/setgid."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:14.428Z",
+    "hash": "7388ad9db4647c24f95b84522ee8d4d8bcc1a0b0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

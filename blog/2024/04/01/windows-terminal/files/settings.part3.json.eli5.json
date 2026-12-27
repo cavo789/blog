@@ -9,5 +9,15 @@
   "explanations": {
     "6": "The source field specifies which terminal type or system should be used—in this case, WSL (Windows Subsystem for Linux), which lets you run Linux inside Windows.",
     "7": "The startingDirectory uses escaped backslashes (\\\\) because JSON requires backslashes to be escaped, and it points to the Ubuntu home directory through WSL's network path (\\\\wsl$\\)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:09.163Z",
+    "hash": "c4360a306659458df623a341d4640a46fd237183",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

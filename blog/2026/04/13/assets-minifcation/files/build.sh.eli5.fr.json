@@ -17,5 +17,15 @@
     "49": "mkdir -p \"$(dirname \"$OUTPUT\")\" crée tous les répertoires parents manquants pour le chemin de sortie, garantissant que le fichier minifié peut être écrit sans erreur.",
     "51": "docker run --rm lance un conteneur Docker qui sera automatiquement supprimé après son exécution, avec -v montant le répertoire courant à /src pour permettre au conteneur d'accéder aux fichiers.",
     "66": "La condition vérifie si build_failed a été défini à 1, indiquant qu'au moins une erreur s'est produite, et sort le script avec un code d'erreur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:32:30.900Z",
+    "hash": "012e9da1057323384d2adacfb1994643ccb95efc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

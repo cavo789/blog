@@ -12,5 +12,15 @@
     "16": "This sets a default error message if no message was provided as the second argument — it uses the function name and binary name to create a helpful default.",
     "18": "This checks if `which` returns nothing (meaning the binary wasn't found), and if so, prints the error message and exits with status 1 to signal failure; the `|| true` prevents `which` failing from crashing the whole script.",
     "20": "This returns success status (0) only if the binary was actually found by the previous check, so the function succeeds when it should."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:12.083Z",
+    "hash": "4de782530a7f56282d87c6b1f3ce0c5bc6537ca6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

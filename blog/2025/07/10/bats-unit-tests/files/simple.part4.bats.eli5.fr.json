@@ -18,5 +18,15 @@
     "16": "assert_output --regexp vérifie que la sortie correspond à l'expression régulière [Ss]imple\\.bats (le backslash échappe le point pour qu'il corresponde à un point littéral).",
     "22": "run rm INEXISTENT_FILE exécute rm sur un fichier qui n'existe pas et capture l'erreur.",
     "23": "assert_failure vérifie que la commande rm a échoué (code de sortie non zéro) comme prévu."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:02.317Z",
+    "hash": "5bd4da7c1482455a9495b58e2538a41680f6b875",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

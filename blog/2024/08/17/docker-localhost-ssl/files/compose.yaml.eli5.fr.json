@@ -9,5 +9,15 @@
   "summary": "Ce fichier Docker Compose définit un service Apache qui construit une image à partir du répertoire courant, expose le port 80 sur la machine hôte, et monte le dossier src local dans le répertoire de documents web du conteneur Apache.",
   "explanations": {
     "6": "Relie le port 80 de votre machine au port 80 du conteneur : c'est le port HTTP standard, utilisé par les adresses en http://."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:55:20.851Z",
+    "hash": "738950c6e7cecf3f040a571bae587510ab2bbdd5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

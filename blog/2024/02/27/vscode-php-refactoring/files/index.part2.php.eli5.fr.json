@@ -12,5 +12,15 @@
     "5": "require_once charge le fichier Product.php une seule fois, peu importe combien de fois cette ligne est exécutée.",
     "13": "PHP_EOL est une constante PHP qui représente le caractère de fin de ligne approprié au système d'exploitation (\\n sur Linux, \\r\\n sur Windows).",
     "14": "getName() retourne la valeur stockée du nom du produit pour l'afficher à la place du placeholder %s dans la chaîne printf."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:33.497Z",
+    "hash": "4b3dfbf368341f4cb725c30fa9680e5a64ae4ce5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

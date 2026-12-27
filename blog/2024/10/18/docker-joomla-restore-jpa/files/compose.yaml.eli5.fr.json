@@ -17,5 +17,20 @@
     "36": "MYSQL_PORT utilise une syntaxe avec un tiret au lieu de deux-points, ce qui est une syntaxe obsolète qui peut ne pas fonctionner correctement.",
     "43": "Le healthcheck exécute mysqladmin ping pour vérifier que MySQL répond ; le conteneur est considéré comme sain seulement après ce test.",
     "58": "Comme pour le service joomla, phpMyAdmin attend que joomladb soit sain avant de démarrer pour éviter les erreurs de connexion."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:01:07.046Z",
+    "hash": "a3fa1b1ade05299a1c9fa0be5034dea7eb1d15ba",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "36": {
+        "verdict": "wrong",
+        "reason": "The `${MYSQL_PORT-:3306}` syntax is valid Compose syntax (default when unset, unlike `:-` which also covers empty), not obsolete or broken."
+      }
+    }
   }
 }

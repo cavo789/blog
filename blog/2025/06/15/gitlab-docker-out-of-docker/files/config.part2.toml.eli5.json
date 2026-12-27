@@ -10,5 +10,15 @@
     "1": "The double brackets [[runners]] create an array of runner configurations; this is the first entry in that array.",
     "5": "The double brackets [[runners.docker]] create a nested array under the current runner, allowing you to define multiple Docker configurations for this runner.",
     "7": "This specifies which Docker image to pull and use as the container for running CI jobs — in this case, php8.4."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:05.209Z",
+    "hash": "0ed6e18700ca83a18f492259b784e77b99faab33",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

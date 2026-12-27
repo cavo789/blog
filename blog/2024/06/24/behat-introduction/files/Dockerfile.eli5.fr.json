@@ -24,5 +24,15 @@
     "49": "unzip -j extrait les fichiers du ZIP sans créer de sous-dossier, les plaçant directement dans /usr/local/bin/chrome.",
     "54": "Cette ligne répète le processus curl et jq pour trouver l'URL du driver (chromedriver) correspondant à la version Chrome spécifiée.",
     "65": "COPY --from=composer:latest copie le binaire Composer depuis une image Docker distincte dans l'image actuelle, une technique appelée multi-stage build pour éviter d'inclure l'image entière de Composer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:46:31.842Z",
+    "hash": "6d99c068c946ad3c65564d6b08219c240c083b7a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

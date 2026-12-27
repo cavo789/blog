@@ -15,5 +15,20 @@
     "15": "shellcheck disable=SC2048,SC2086 demande à l'outil de contrôle de style bash d'ignorer deux avertissements spécifiques sur cette ligne.",
     "16": "-d memory_limit=-1 dit à PHP de ne pas limiter la quantité de mémoire que behat peut utiliser.",
     "18": "Cette condition vérifie que chromePID est un nombre positif, ce qui confirme que Chrome a bien démarré."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:47:41.226Z",
+    "hash": "bf242cf0bdd7acc90c6a4893f5c7453733488f32",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "15": {
+        "verdict": "wrong",
+        "reason": "The shellcheck disable directive on line 15 applies to the following line (line 16), not to line 15 itself."
+      }
+    }
   }
 }

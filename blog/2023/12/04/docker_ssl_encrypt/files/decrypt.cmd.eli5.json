@@ -10,5 +10,15 @@
     "1": "This disables the echo of commands themselves, so only the command output appears on screen rather than both the commands and their results.",
     "3": "This clears all text from the command prompt window, giving a fresh blank screen.",
     "5": "The --rm flag deletes the container after it finishes running; -it lets you interact with it; -v C:\\temp:/data mounts your C:\\temp folder inside the container as /data; -w /data sets /data as the working directory. The openssl enc command decrypts the file using a password you'll be prompted to enter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:08.012Z",
+    "hash": "5544826513a9f64e83765b62695f17f2146a40f2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

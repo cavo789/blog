@@ -9,5 +9,15 @@
   "explanations": {
     "2": "This long string contains CSS rules that style the markmap visualization—defining colors and sizes for connection lines, node circles, and link text to create a dark-themed appearance.",
     "3": "This is a stringified JSON object with options that control markmap's behavior: the color function uses a rainbow gradient, sets the font size to 20px, controls spacing between nodes, and sets animations to take 1000 milliseconds."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:44.762Z",
+    "hash": "bbf8cb0d8cf95a7c22da340e2e2eb0c9abf89ce8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

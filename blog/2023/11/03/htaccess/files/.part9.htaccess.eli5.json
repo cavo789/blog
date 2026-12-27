@@ -12,5 +12,15 @@
     "3": "This tells PHP to write errors to a log file instead of just displaying them, so you have a record of what went wrong.",
     "4": "This enables error tracking, which stores details about the last error that occurred so it can be logged more completely.",
     "5": "This specifies the filename and location where PHP errors should be written—in this case, a file called 'error.log' in the web root."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:27:06.638Z",
+    "hash": "4c4b6c16feb963f1b7ce98f70a2a3887dfaedc28",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

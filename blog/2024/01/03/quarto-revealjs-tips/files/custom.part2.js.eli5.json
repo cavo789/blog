@@ -9,5 +9,15 @@
   "explanations": {
     "7": "This creates a regular expression pattern that matches text between two pairs of equal signs. The [^=]* part means 'any characters except equals signs', and the parentheses capture just the text inside so we can reuse it later.",
     "8": "We're replacing all instances of the pattern in the slide's HTML using a global RegExp. The $1 in the replacement string refers back to the captured text from the parentheses in our pattern, so we keep the text but wrap it in mark tags instead of equal signs."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:21.452Z",
+    "hash": "0087129f39286788bcffebe70493a40251fcfed0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

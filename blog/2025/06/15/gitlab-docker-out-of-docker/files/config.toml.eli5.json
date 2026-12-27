@@ -8,5 +8,15 @@
   "summary": "This TOML configuration defines a runner — a worker that executes jobs — and specifies that it should use Docker as its execution environment. Runners are typically used in CI/CD systems to perform tasks in isolated containers.",
   "explanations": {
     "1": "The double brackets [[runners]] create an array of runner configurations; each [[runners]] block adds a new runner to the list rather than replacing the previous one."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:12.795Z",
+    "hash": "6da214505314ff5144a140caa68a649bdc774cdb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

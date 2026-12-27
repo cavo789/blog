@@ -11,5 +11,20 @@
     "5": "Les doubles accolades {{ }} sont une syntaxe de templating qui remplacent .Container.ID par l'identifiant réel du conteneur au moment de l'exécution.",
     "6": "serviceNames: [] est une liste vide indiquant que cette commande s'applique à tous les services, pas seulement à certains spécifiques.",
     "14": "Les trois sections {{ .Image.Name }}, {{ .Image.Tag }} et bash sont des variables de template qui seront remplacées par le nom de l'image, son tag et l'interpréteur de commandes utilisé."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:57.582Z",
+    "hash": "b55411cfa2ef1e0410fa3877fab4fc213608cad6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "14": {
+        "verdict": "wrong",
+        "reason": "bash is a literal shell command, not a template variable, while only {{ .Image.Name }} and {{ .Image.Tag }} are placeholders."
+      }
+    }
   }
 }

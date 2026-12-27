@@ -13,5 +13,21 @@
     "8": "Le serveur indique que cette connexion ne supporte pas le mécanisme HTTP/1.1 de réutilisation de connexion (keep-alive).",
     "9": "Le serveur répond avec un code de statut 200, signifiant que la requête a réussi sans erreur.",
     "11": "Le serveur exécutant la requête est uvicorn, un serveur ASGI utilisé couramment pour les applications Python asynchrones."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:34.953Z",
+    "hash": "4954a09084f9ded328e3659a592bbcaac47d0b27",
+    "summary": {
+      "verdict": "wrong",
+      "reason": "The summary says the connection is closed, but line 15 says \"Connection #0 to host 127.0.0.1 left intact\"."
+    },
+    "explanations": {
+      "8": {
+        "verdict": "wrong",
+        "reason": "The message is printed by curl itself (marked with *), not indicated by the server."
+      }
+    }
   }
 }

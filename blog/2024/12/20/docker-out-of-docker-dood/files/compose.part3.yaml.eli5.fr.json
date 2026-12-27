@@ -11,5 +11,15 @@
     "7": "La syntaxe ${VAR:-1000} signifie : utilise la variable VAR si elle existe, sinon utilise 1000 comme valeur par défaut — ici, l'ID de groupe Docker de l'hôte.",
     "10": "Le format 'utilisateur:groupe' spécifie à la fois l'ID utilisateur et l'ID groupe sous lesquels le conteneur s'exécutera, au lieu du root par défaut.",
     "13": "Le socket Docker /var/run/docker.sock est monté du système hôte vers le conteneur, ce qui permet au conteneur d'invoquer des commandes Docker sur l'hôte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:23.460Z",
+    "hash": "f03e8f3cb70f7c4094faa985e33816b8a71ad02c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

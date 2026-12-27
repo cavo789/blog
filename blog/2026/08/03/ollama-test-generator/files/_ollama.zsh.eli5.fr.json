@@ -29,5 +29,15 @@
     "275": "${(ok)AI_COMMANDS} récupère les clés du dictionnaire triées (o) en ordre (k pour keys), l'ordre alphabétique par défaut.",
     "294": "${(s: :)${AI_PARAMS[$picked]:-none}} divise la valeur de AI_PARAMS[$picked] par des espaces (s: :), ou utilise \"none\" si la clé n'existe pas.",
     "309": "[[ -n \"$n\" ]] teste si n n'est pas vide avant de l'ajouter, ce qui permet à l'utilisateur d'appuyer sur Entrée pour garder le défaut de la commande."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:38:17.777Z",
+    "hash": "32b89ef3b7fadff203d1eb55e330b610697d4465",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "6": "Maps port 8080 on your computer to port 80 inside the container, so you can open the application at http://localhost:8080.",
     "8": "JOOMLA_DB_HOST tells Joomla where to find its database—in this case, it uses the service name 'joomladb' which Docker automatically resolves to the database container's IP.",
     "13": "The volume mount makes the php.ini file from your computer available inside the container at that path, so Joomla uses your custom PHP settings instead of the default ones."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:52.606Z",
+    "hash": "e771850602342160a8cfd7c4a67196dd21526f79",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

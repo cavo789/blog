@@ -25,5 +25,15 @@
     "130": "We cache Quarto's tools directory so if Chromium is already installed, we don't re-download it.",
     "139": "We're appending multiple lines to the user's .bashrc file to configure bash history and set up useful aliases.",
     "151": "The 'cat <<EOF' syntax is a heredoc, which lets us append a multi-line block of text into the file in one command."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:24:22.051Z",
+    "hash": "c312aae505a22570d8dd9b298aa2a346df9590f1",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

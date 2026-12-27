@@ -16,5 +16,15 @@
     "25": "On construit le chemin complet du fichier markdown qui sera généré par docling-convert.",
     "27": "On change de répertoire dans le dossier source, puis lance la conversion en silence (les outputs standards et erreurs sont jetés).",
     "31": "Après conversion réussie, on affiche le contenu du fichier markdown généré."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:44:14.336Z",
+    "hash": "677ab091f59d56a79724d3cedd92358fb386e488",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

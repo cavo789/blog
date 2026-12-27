@@ -10,5 +10,15 @@
   "explanations": {
     "1": "helloWorld est le nom de la cible dans ce Makefile — c'est ce qu'on appellera avec 'make helloWorld' pour exécuter les commandes qui suivent.",
     "2": "La ligne doit commencer par une tabulation (pas des espaces) car c'est une règle syntaxique stricte de Make ; cette tabulation indique à Make que c'est une commande à exécuter."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:59.624Z",
+    "hash": "94f1894bebea322280c13c6f636eff33bc4e8402",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

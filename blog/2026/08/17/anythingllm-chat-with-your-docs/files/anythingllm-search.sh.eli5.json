@@ -28,5 +28,20 @@
     "126": "This searches blog article metadata files for each keyword, counting how many articles mention it; if a word appears in too many articles (beyond the ceiling), it's skipped as too common.",
     "141": "sed extracts the 'slug' field from the YAML frontmatter (the URL-friendly name of the article), then removes surrounding quotes if present.",
     "143": "This prints the constructed blog URL using the slug, making another clickable link to the matched article."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:52.526Z",
+    "hash": "88bee9d02d5ad733f37a9306d674f922bb56f942",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "114": {
+        "verdict": "wrong",
+        "reason": "The explanation lists 'the' and 'docker' as stopwords, but neither appears in the stopwords list; 'docker' is filtered later by frequency, not by this grep."
+      }
+    }
   }
 }

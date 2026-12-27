@@ -11,5 +11,15 @@
     "7": "The constructor parameters use PHP 8's promoted properties feature — declaring them as 'private' here automatically creates and assigns the class properties, so you don't need to write '$this->firstname = $firstname' separately.",
     "8": "The equals sign provides a default value; if someone creates an Employee without arguments, firstname will be 'John'.",
     "22": "Returning '$this' (the Employee object itself) allows you to chain setter calls like $emp->setFirstName('Jane')->setLastName('Smith')."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:28:52.703Z",
+    "hash": "5d36ea5632c10695093f8a3ec56c914eda5c76e6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

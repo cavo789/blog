@@ -17,5 +17,20 @@
     "80": "The replace with a function lets us insert the banner right after the matched doctype — the function receives the matched text (m) and returns it plus the banner.",
     "88": "We write to a temporary file first, then rename it to the real filename — this prevents other processes from reading a partially-written file if they check at the wrong moment.",
     "98": "We're filtering the results to count how many succeeded; the nested check (r.status === 'fulfilled' && r.value && r.value.status === 'ok') confirms both that the promise settled without crashing and that our code inside returned an ok status."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:55:51.166Z",
+    "hash": "68792c76ec0da453a2b89fd98a61d6fdcb09f30a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "78": {
+        "verdict": "wrong",
+        "reason": "The regex /<!doctype[^>]*>/i has no ^ anchor, so it matches a doctype anywhere in the file, not specifically at the beginning."
+      }
+    }
   }
 }

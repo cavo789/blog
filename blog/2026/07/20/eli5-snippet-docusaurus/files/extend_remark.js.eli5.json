@@ -14,5 +14,15 @@
     "7": "We're checking two things: that eli5Data actually has an 'explanations' property, and that property is an object (not a string, number, or something else).",
     "8": "We're adding a new attribute to the MDX node, which is like adding a property that the renderer will see later.",
     "11": "We convert the explanations object back to a JSON string before storing it, since MDX attributes need to be stringified."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:37:48.800Z",
+    "hash": "bd337540c0584a9051fd01182e92e2da0b0c0f2e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

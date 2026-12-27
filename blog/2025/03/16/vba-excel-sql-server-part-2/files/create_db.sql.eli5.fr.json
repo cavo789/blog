@@ -13,5 +13,15 @@
     "6": "USE bascule le contexte de la session courante vers la base de données SampleDB, de sorte que toutes les commandes suivantes s'y appliqueront.",
     "11": "IDENTITY(1,1) génère automatiquement un identifiant unique pour chaque nouvelle ligne, en commençant à 1 et en augmentant de 1 à chaque insertion.",
     "34": "SELECT * récupère et affiche tous les enregistrements et toutes les colonnes de la table Customers pour confirmer que les données ont été correctement insérées."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:19.804Z",
+    "hash": "2d48f09f82b85826fa815dd190ff1825f562e895",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

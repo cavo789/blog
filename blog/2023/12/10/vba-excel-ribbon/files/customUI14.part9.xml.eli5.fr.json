@@ -12,5 +12,15 @@
     "4": "insertAfterMso=\"TabView\" positionne l'onglet personnalisé juste après l'onglet Affichage standard d'Office dans le ruban.",
     "11": "onAction=\"OnButtonClicked\" indique que quand l'utilisateur clique sur ce bouton, une fonction nommée OnButtonClicked doit s'exécuter (définie ailleurs, probablement dans du code VBA ou .NET).",
     "19": "onChange=\"OnEditBoxTextChanged\" déclenche la fonction OnEditBoxTextChanged chaque fois que l'utilisateur modifie le texte dans cette zone de texte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:30.154Z",
+    "hash": "0e2994651b25e4b162be22df7dbc88441444a20d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

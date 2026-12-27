@@ -16,5 +16,15 @@
     "67": "This regex pattern matches the <urlset> opening tag with any attributes, using the 'i' flag to ignore capitalization.",
     "68": "We test if the regex finds a match; if not, the file doesn't look like a valid sitemap so we bail out.",
     "73": "We use the regex match handler to insert the comment right after the closing '>' of the urlset tag."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:57:14.528Z",
+    "hash": "9256ef846ef80874272a2981f110943c1c224914",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

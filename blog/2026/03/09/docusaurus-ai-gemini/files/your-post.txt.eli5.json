@@ -10,5 +10,15 @@
     "1": "The three dashes mark the beginning of YAML front matter, a structured metadata block that many static site generators and markdown processors use.",
     "4": "The square brackets create a list in YAML, so this post has one author named 'christophe' (even though it's just one item, the bracket syntax is how you define a list here).",
     "5": "This is a boolean flag set to true, meaning this post was assisted by or created using AI tools."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:28.963Z",
+    "hash": "df2b0b2bc883c2410e3bf389fc9ffe04d835b010",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

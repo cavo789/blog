@@ -17,5 +17,15 @@
     "39": "If the user pressed Ctrl-R, this sets a flag to add --user root to the docker run command, making the container run as the root user instead of the default.",
     "42": "This builds a command that will start a shell inside the container, trying zsh first, then bash, then falling back to sh if neither exists.",
     "43": "This assembles the full docker run command with all the pieces (the image ID, user flag, and smart shell), then collapses any extra spaces so the command looks clean."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:10.281Z",
+    "hash": "d91443fbb152225455509bfb089d64de28b723c6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

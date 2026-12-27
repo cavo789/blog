@@ -38,5 +38,20 @@
     "129": "Ajoute le mot à la liste finale seulement s'il correspond à au moins un fichier ET n'apparaît pas dans trop de fichiers.",
     "141": "Extrait la valeur du champ 'slug' en utilisant sed pour rechercher et éliminer les guillemets.",
     "143": "Affiche le lien formaté vers l'article complet en construisant l'URL avec le domaine du site et le slug."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:44.175Z",
+    "hash": "7717f0bb74609c05ebd89b69e610fc1cddfb552b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "65": {
+        "verdict": "wrong",
+        "reason": "The first %s is the URL used as the OSC 8 target and the second %s, the title, is the displayed link text, not the URL."
+      }
+    }
   }
 }

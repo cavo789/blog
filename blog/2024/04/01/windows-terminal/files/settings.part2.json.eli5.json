@@ -12,5 +12,15 @@
     "7": "This number between 0 and 1 controls how transparent the background image is; 0.3 means it's 30% opaque (70% transparent), so you can still see text clearly over it.",
     "9": "This is a unique identifier for this profile; Windows Terminal uses it internally to track and remember settings for this specific configuration.",
     "12": "This sets the folder that opens by default when you launch this profile; the path points to a blog repository inside the Ubuntu WSL filesystem."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:43:05.748Z",
+    "hash": "f2c2b6df1da259f373ecdcc059bc4837abe9336a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

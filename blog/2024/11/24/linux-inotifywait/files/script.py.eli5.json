@@ -12,5 +12,15 @@
     "10": "mkdir creates the directory if it doesn't exist; parents=True creates any missing parent directories, and exist_ok=True means it won't error if the directory already exists.",
     "15": "This creates a unique temporary filename (using tempfile.mktemp()), extracts just the filename part (os.path.basename), and joins it to the folder path to create a full file path.",
     "18": "The 'with' statement opens the file for writing and automatically closes it when done, even if an error occurs; the 'pass' means we're not actually writing anything, just creating an empty file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:02:55.928Z",
+    "hash": "daa8cf50cc0451f15dc92e9cef3f92d6619b5dbe",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

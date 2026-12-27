@@ -9,5 +9,15 @@
   "summary": "Ce fichier configure un document Quarto/Pandoc pour générer une présentation Reveal.js. Il définit le niveau de titre qui crée des diapositives individuelles (ici, les titres de niveau 3 avec ### créeront chacun une nouvelle diapositive), ce qui permet de contrôler la granularité de la présentation.",
   "explanations": {
     "8": "slide-level: 3 signifie que les titres markdown de niveau 3 (###) marqueront le début d'une nouvelle diapositive dans la présentation générée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:35.881Z",
+    "hash": "29bc6fa53fbc25da48371095cd274f837d4ddd80",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

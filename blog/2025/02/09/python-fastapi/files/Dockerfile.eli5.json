@@ -12,5 +12,15 @@
     "8": "The --no-cache-dir flag tells pip not to store downloaded package files after installation, which saves space in the final image since we won't need to reinstall these packages.",
     "11": "This copies main.py from your computer into the container at the /app directory (which we set as WORKDIR), so the container can access your application code.",
     "14": "CMD specifies the default command that runs when the container starts — in this case, it launches FastAPI with your main.py script and makes it listen on port 82 instead of the default port 8000."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:09:25.276Z",
+    "hash": "1439409c4ddc1853f000496e43b2456ac1555a1a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

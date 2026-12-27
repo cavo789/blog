@@ -11,5 +11,15 @@
     "1": "Importe la fonction configure_custom_openapi depuis le module helpers.openapi, qui contient la logique de personnalisation.",
     "5": "Crée une instance FastAPI qui sera le point d'entrée de l'application web.",
     "11": "Appelle la fonction helper en passant l'application FastAPI pour que celle-ci applique les configurations OpenAPI personnalisées."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:07.536Z",
+    "hash": "a2dc659a3e59bf69fd97dda1fd78d29baf77b405",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "3": "namespace App\\Listeners; permet d'organiser ce listener dans un dossier logique de l'application et évite les conflits de noms avec d'autres classes.",
     "9": "La signature public function handle(SampleEvent $event): void indique que cette méthode reçoit un SampleEvent et ne retourne rien (void).",
     "11": "Les deux appels successifs setFirstName()->setLastName() fonctionnent grâce au chaînage de méthodes : chaque setter retourne l'objet $event pour permettre l'appel suivant."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:06.840Z",
+    "hash": "4ae268a480fba65b4e972026662da63d2ccc0836",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

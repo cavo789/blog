@@ -15,5 +15,15 @@
     "33": "This is the cosine similarity formula: dot product divided by the product of the magnitudes (lengths) of both vectors, giving a score between -1 and 1 where 1 means identical direction.",
     "36": "sys.argv[1:] gets command-line arguments after the script name; 'or [\"mxbai-embed-large\"]' means if no models are specified, default to this one.",
     "41": "The f-string formats the output with fixed widths and precision: model name left-aligned in 20 chars, dimensions in 5 chars, and similarity scores rounded to 4 decimal places."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:41:04.131Z",
+    "hash": "42e992ea41769c5662ae3413229005ea8aff1fa0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

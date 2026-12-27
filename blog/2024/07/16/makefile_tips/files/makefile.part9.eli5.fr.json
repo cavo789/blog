@@ -7,5 +7,15 @@
   "lang": "part9",
   "textLang": "fr",
   "summary": "Ce snippet définit une cible Makefile appelée helloWorld qui exécute une commande echo pour afficher le texte 'Hello world' dans le terminal. C'est une simple démonstration d'une tâche Makefile basique.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:52:04.587Z",
+    "hash": "31fee6286ba9f4b62abcbbd59c0a01794625ba4a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

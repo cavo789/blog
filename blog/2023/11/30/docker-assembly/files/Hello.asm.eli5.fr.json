@@ -15,5 +15,15 @@
     "14": "eax = 4 est le numéro d'appel système pour sys_write sur les vieux noyaux Linux x86 32-bit.",
     "15": "int 0x80 déclenche une interruption logicielle qui transfère le contrôle au noyau pour exécuter l'appel système dont le numéro est dans eax.",
     "18": "eax = 1 est le numéro d'appel système pour exit sur x86 32-bit ; on exécute cet appel après avoir écrit le message."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:52.485Z",
+    "hash": "0f1dc22b2162ba500599f086ee1a2fc6926c845e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

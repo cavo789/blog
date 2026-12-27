@@ -17,5 +17,20 @@
     "62": "Cette compréhension de liste filtre le répertoire POSTS_DIRECTORY pour ne conserver que les fichiers se terminant par l'extension .md.",
     "65": "tqdm enveloppe la boucle pour afficher une barre de progression visuelle montrant l'avancement du traitement des fichiers.",
     "68": "Cette condition vérifie que tags n'est pas None (aucune erreur) avant d'ajouter l'article aux données — on ignore les articles qui ont déclenché une exception lors de l'extraction."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:31.365Z",
+    "hash": "76a1165feabe8967db99dc0a14f0bbd38b84b91b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "23": {
+        "verdict": "wrong",
+        "reason": "The code uses double braces {{ and }}, not three braces, to escape literal braces in the f-string."
+      }
+    }
   }
 }

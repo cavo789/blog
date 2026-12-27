@@ -15,5 +15,15 @@
     "14": "convex is the type of animation transition that plays between slides when you move to the next one.",
     "18": "slide-level: 6 means that heading level 6 (######) in your markdown will be treated as the start of a new slide.",
     "19": "slide-number: c/t displays the current slide number and total slides (like '5/20') on each slide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:27:31.578Z",
+    "hash": "12df746083e36c9d1b6d725a5bc82852694ec6cc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -30,5 +30,24 @@
     "92": "USER switches the container to run commands as the non-root user from now on — this is a security measure.",
     "95": "npx (Node Package Executor) runs Playwright's install script to download the Chromium browser binary for testing.",
     "98": "ENTRYPOINT keeps the container running indefinitely by tailing /dev/null, useful for a dev container you can shell into."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:18:31.596Z",
+    "hash": "6caf378e110ad5e677ccbded0a514c7311f685eb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "26": {
+        "verdict": "wrong",
+        "reason": "A type=cache mount persists between builds to reuse cached data; it is not discarded after the build."
+      },
+      "48": {
+        "verdict": "wrong",
+        "reason": "The mount target is /root/.composer, Composer's cache directory, not the vendor directory."
+      }
+    }
   }
 }

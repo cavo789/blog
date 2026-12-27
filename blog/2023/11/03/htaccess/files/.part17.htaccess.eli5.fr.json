@@ -12,5 +12,15 @@
     "2": "IfModule vérifie que le module mod_headers est disponible avant d'appliquer les directives Header, ce qui évite les erreurs si le module n'est pas installé.",
     "4": "X-Frame-Options DENY indique aux navigateurs que ce contenu ne doit jamais être affiché à l'intérieur d'une balise iframe, frame ou object, ce qui prévient le clickjacking.",
     "5": "X-XSS-Protection active le filtre XSS intégré du navigateur et le configure pour bloquer la page (plutôt que de simplement nettoyer) si une attaque XSS est détectée."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:25:47.847Z",
+    "hash": "0a40834e4cf46d814df646ab261a1359f2997b50",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

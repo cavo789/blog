@@ -10,5 +10,15 @@
     "7": "useBlogPost() is a custom hook that gives us information about the current blog post context, including isBlogPostPage which tells us if we're on the full post page or just viewing a preview.",
     "11": "We only add the special ID when viewing the full blog post page; if it's just a preview or list view, we pass undefined so the ID won't appear in the DOM at all.",
     "12": "clsx combines multiple CSS class names together — here we're always applying 'markdown' class and optionally adding any extra classes passed in through the className prop."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:22:10.488Z",
+    "hash": "ac8722ae93781b03f031c31513dcdad6445d2934",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

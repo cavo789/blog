@@ -11,5 +11,15 @@
     "4": "The 'vscode' key indicates that the settings nested under it apply specifically to Visual Studio Code.",
     "5": "The 'extensions' array lists the VS Code extensions that should be automatically installed in this environment.",
     "8": "This is the unique identifier for the SonarLint extension published by SonarSource; it will be looked up and installed from the VS Code marketplace."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:34.349Z",
+    "hash": "8d1500a0b9343c09b5051f750915bccb25dec59d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

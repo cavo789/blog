@@ -9,5 +9,15 @@
   "summary": "Ce fichier Makefile inclut conditionnellement un fichier .env qui contient probablement des variables d'environnement ou de configuration. Le tiret au début signifie que make ne s'arrêtera pas si le fichier .env n'existe pas, ce qui permet au Makefile de fonctionner même sans ce fichier de configuration optionnel.",
   "explanations": {
     "1": "Le tiret `-` avant include indique à make de continuer sans erreur si le fichier .env est absent. Sans ce tiret, make échouerait s'il ne trouvait pas le fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:56.267Z",
+    "hash": "e3fde8bbb4966c9ef804af2b5c9c22d89db0c6e2",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

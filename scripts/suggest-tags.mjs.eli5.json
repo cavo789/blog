@@ -22,5 +22,15 @@
     "178": "Splits the results into three buckets: tags the model confirmed (already set and relevant), new tags to suggest (relevant but missing), and questionable tags (set but not relevant).",
     "181": "Limits suggestions to at most 5 items, even if the model found more, to avoid overwhelming the user.",
     "191": "Checks if this script is being run directly (not imported as a module) by comparing the script path with the actual entry point."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:01.021Z",
+    "hash": "90aacef729becfa775b670d5f42387a5c6a79e40",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -18,5 +18,15 @@
     "25": "Les lignes 25-27 sont des entrées d'historique zsh au format interne : timestamp, durée, et la commande tapée.",
     "31": "PROMPT définit le format du prompt shell avec des codes couleur et des symboles — %B gras, %F{couleur} couleur, %n nom utilisateur, %~ répertoire courant.",
     "33": "CMD définit la commande par défaut : /bin/zsh avec -i pour mode interactif et -l pour profil de connexion."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:31.826Z",
+    "hash": "598a7ebf6d7cacaadfdb53d9eb2f0cc1267278c5",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

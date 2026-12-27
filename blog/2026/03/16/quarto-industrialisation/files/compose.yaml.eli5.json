@@ -13,5 +13,15 @@
     "9": "This tells Python where to look for importable modules — in this case, the /workspace/scripts folder.",
     "10": "The '>' character means the command continues on the next line(s) as a single multi-line string.",
     "11": "The script makes preview.sh executable with chmod, then 'sleep infinity' keeps the container running indefinitely so you can interact with it."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:44.453Z",
+    "hash": "73e67d4ef2a18609bd3286ba88beeb79f0f0b4c6",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

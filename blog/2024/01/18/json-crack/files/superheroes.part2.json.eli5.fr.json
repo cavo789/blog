@@ -11,5 +11,15 @@
     "7": "members est un tableau qui contient plusieurs objets, chaque objet représentant un membre distinct de l'équipe.",
     "12": "powers est un tableau de chaînes de caractères énumérant les capacités spéciales d'un personnage.",
     "18": "Les tableaux peuvent s'étendre sur plusieurs lignes en JSON pour améliorer la lisibilité quand il y a beaucoup d'éléments."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:37:37.647Z",
+    "hash": "0815b7a0f29816a5f99d18426bd8b048918f2d4e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

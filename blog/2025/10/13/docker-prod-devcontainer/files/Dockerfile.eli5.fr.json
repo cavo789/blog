@@ -19,5 +19,15 @@
     "47": "ENTRYPOINT définit tini comme processus PID 1 — c'est un petit programme qui gère correctement les signaux de terminaison pour l'application qui suit.",
     "49": "ENV PYTHONPATH ajoute le répertoire src au chemin de recherche Python, ce qui permet d'importer les modules du projet sans chemins relatifs complexes.",
     "51": "CMD spécifie la commande par défaut : gunicorn lance le serveur web avec uvicorn comme worker pour exécuter l'application asynchrone main:app sur le port 8000."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:06.973Z",
+    "hash": "83489d96f7897efc5f10407c1278d434bda98849",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -9,5 +9,15 @@
   "explanations": {
     "1": "This imports a specific function called configure_custom_openapi from a helpers module that presumably contains code to modify how FastAPI generates its API documentation.",
     "11": "This actually runs the configure_custom_openapi function, passing in the app object so the function can modify the FastAPI application's OpenAPI behavior."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:09.035Z",
+    "hash": "4af24b283bb1a0dd9ba719013a777e78f71aa445",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

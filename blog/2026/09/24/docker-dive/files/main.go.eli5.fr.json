@@ -11,5 +11,15 @@
     "10": "http.HandleFunc enregistre une fonction qui sera appelée chaque fois qu'une requête HTTP arrive sur la route /. La fonction reçoit w pour écrire la réponse et r qui contient les infos de la requête.",
     "11": "fmt.Fprintln écrit du texte suivi d'une nouvelle ligne directement dans la réponse HTTP (w), ce qui sera envoyé au client.",
     "15": "http.ListenAndServe démarre le serveur sur le port 8080 et bloque indéfiniment pour accepter les connexions. log.Fatal affiche un message d'erreur et arrête le programme si le serveur échoue à démarrer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:45:30.889Z",
+    "hash": "cd94a4eaa4bf7359336eb29c2b8696d4be52c595",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

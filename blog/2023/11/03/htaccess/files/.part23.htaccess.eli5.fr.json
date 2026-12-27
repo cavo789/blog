@@ -9,5 +9,15 @@
   "summary": "Ce fichier contient une directive de redirection permanente qui envoie les visiteurs accédant à /old.php vers http://www.yoursite.com/new.php. Le code 301 indique au navigateur et aux moteurs de recherche que cette redirection est permanente, ce qui aide à préserver le classement SEO de l'ancienne page.",
   "explanations": {
     "1": "Redirect 301 signifie une redirection HTTP permanente — les navigateurs et moteurs de recherche sauront que l'ancienne URL ne reviendra pas et mettront à jour leurs enregistrements en conséquence."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:26:19.575Z",
+    "hash": "d824d7c44655cee06f97a52202916b9a1c55ee20",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

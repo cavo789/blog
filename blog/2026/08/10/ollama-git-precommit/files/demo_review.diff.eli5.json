@@ -14,5 +14,15 @@
     "20": "This creates a direct database connection using PDO with hardcoded credentials—this is a security risk in production code because passwords shouldn't be in source files.",
     "21": "We're using a prepared statement with question marks as placeholders to safely insert the invoice values into the database.",
     "26": "The mail function sends an email to the customer's address with the invoice total, notifying them of what they owe."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:40:00.020Z",
+    "hash": "d01bb5938ccd4cdd51d6fb884a156a746d508f2a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

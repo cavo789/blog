@@ -14,5 +14,15 @@
     "12": "@clear exécute la commande clear sans l'afficher (le @ supprime l'affichage de la commande elle-même), vidant l'écran avant d'afficher l'aide.",
     "14": "@awk scanne le Makefile lui-même via $(MAKEFILE_LIST) et extrait les cibles et descriptions (texte après ##) pour les afficher formatées avec couleurs ANSI — les $$ sont échappés pour devenir $ dans awk.",
     "16": "@echo \"\" ajoute une ligne vide à la fin pour l'esthétique, sans afficher la commande echo elle-même."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:34:14.070Z",
+    "hash": "a95d4e9eef0680fb8380622c4f32930dbac7c4fb",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

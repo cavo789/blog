@@ -12,5 +12,15 @@
     "10": "The constructor is a special method that runs automatically when you create a new Product object; the '=' signs set default values so you don't have to provide arguments if you don't want to.",
     "20": "The 'void' return type means this method doesn't return anything—it just performs an action (setting the name) and then stops.",
     "24": "The ': float' is a return type declaration that guarantees this method will always return a number, not a string or something else."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:41:27.875Z",
+    "hash": "68e83ce71400a718869ea79b6a97f4ee6cb87a34",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

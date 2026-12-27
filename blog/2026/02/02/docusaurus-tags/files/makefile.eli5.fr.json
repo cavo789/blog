@@ -12,5 +12,15 @@
     "4": "ifeq teste si ARGS (après suppression des espaces) est vide — c'est une condition Make qui branché le comportement selon que l'utilisateur a passé des arguments.",
     "21": "@exit 1 termine le script avec un code d'erreur pour indiquer que quelque chose n'a pas fonctionné comme prévu.",
     "24": "Cette ligne démarre un conteneur Docker temporaire, monte le répertoire courant dedans, installe les dépendances Python silencieusement, puis exécute le script tags-manager.py avec les arguments fournis."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:28:19.853Z",
+    "hash": "1cbf8148ba36c0e19a78081a69403b97640cb10c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

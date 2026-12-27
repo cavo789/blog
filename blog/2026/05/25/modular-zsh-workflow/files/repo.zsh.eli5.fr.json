@@ -22,5 +22,15 @@
     "74": "Après la sélection, on s'assure de nettoyer tout suffixe /.git qui aurait pu rester du path retourné par fzf, au cas où la version de sed n'aurait pas fonctionné parfaitement.",
     "85": "read -k 1 REPLY lit exactement un caractère (clavier) sans attendre Enter, ce qui permet une réponse rapide Y/n.",
     "88": "On teste si REPLY est un newline (l'utilisateur a juste appuyé sur Enter, acceptant le défaut) ou s'il correspond à Y ou y ; dans les deux cas, on ouvre l'éditeur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:43.304Z",
+    "hash": "cd4a4dbf9244a09e62515b924bdf3379ef20c43c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

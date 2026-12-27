@@ -20,5 +20,20 @@
     "154": "printf envoie le message formaté avec horodatage et trace de la pile d'appels vers le descripteur 3 (le fichier log).",
     "185": "sed supprime tous les codes de couleur ANSI du fichier log pour afficher du texte brut.",
     "195": "La sous-shell (return 0 2> /dev/null) teste si le script est sourcé : elle retourne 0 si sourcé, échoue sinon."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:45:00.269Z",
+    "hash": "f3e0793bcf42afeeb3652a18659e1aa850ae2458",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "19": {
+        "verdict": "wrong",
+        "reason": "nounset only fails on unset variables; failing on non-zero command exit is errexit, not nounset."
+      }
+    }
   }
 }

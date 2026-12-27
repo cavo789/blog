@@ -8,5 +8,15 @@
   "summary": "This is a Makefile snippet that includes a .env file if it exists. The minus sign tells Make to ignore errors if the file isn't found, so the build won't fail just because there's no .env file.",
   "explanations": {
     "1": "The minus sign before 'include' means 'try to include this file, but don't error out if it doesn't exist'. Without it, a missing .env file would stop the entire build."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:50:58.950Z",
+    "hash": "3ef2ea16cdfe5b1aff2798ddcb7606b064823e80",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

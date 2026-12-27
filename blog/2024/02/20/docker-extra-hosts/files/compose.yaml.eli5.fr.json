@@ -11,5 +11,15 @@
     "1": "services: indique le début de la section où on déclare les conteneurs qu'on veut créer et gérer avec Docker Compose.",
     "3": "build: signifie qu'on va créer une image personnalisée plutôt que d'utiliser une image existante du registre Docker.",
     "4": "context: . spécifie que Docker doit chercher le Dockerfile dans le répertoire courant (le point . représente le dossier actuel)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:59.868Z",
+    "hash": "a4e2b79d6caa27015574df226df5b61fb3281013",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

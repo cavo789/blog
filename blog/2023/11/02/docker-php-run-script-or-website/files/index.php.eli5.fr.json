@@ -10,5 +10,15 @@
   "explanations": {
     "5": "utf8_decode convertit une chaîne depuis UTF-8 vers ISO-8859-1, puis json_decode essaie de parser le résultat comme JSON — mais \"Ipso lorem\" n'est pas du JSON valide, donc la fonction retourne null sans avertir.",
     "9": "JSON_THROW_ON_ERROR est un flag qui force json_decode à lever une exception (erreur) au lieu de retourner silencieusement null quand le JSON est invalide, ce qui rend le problème plus visible."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:24:59.559Z",
+    "hash": "4b447ce070b84e04066b3f5554058d03db582a10",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

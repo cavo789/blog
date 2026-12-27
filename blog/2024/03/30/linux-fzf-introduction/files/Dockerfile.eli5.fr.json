@@ -17,5 +17,20 @@
     "22": "printf avec %s et \"$i\" substitue le numéro de boucle dans le nom de fichier, générant run1.sh.log, run2.sh.log, etc.",
     "30": "printf '%s\n' combine plusieurs chaînes avec des retours à la ligne entre elles, créant un historique bash formaté ligne par ligne.",
     "41": "La substitution \\e[0;33m etc. produit des codes ANSI pour colorier le prompt : jaune pour l'emoji, cyan pour le nom d'utilisateur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:42:50.131Z",
+    "hash": "e742deb5e1f615c5f25705f53ed437469720eff7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "22": {
+        "verdict": "wrong",
+        "reason": "The %s in the printf format substitutes $i in the file's first line of content, not in the filename; the filename is built separately by the redirection run\"$i\".sh.log."
+      }
+    }
   }
 }

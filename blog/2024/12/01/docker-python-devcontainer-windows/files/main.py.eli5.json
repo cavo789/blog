@@ -6,5 +6,15 @@
   "sourceHash": "ec73ccb9499e3bc6fd14864eaf08e9fb4019c3ad",
   "lang": "python",
   "summary": "This is a simple Python script that prints a single line of text to the console. It's a basic program that demonstrates the print function.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:03:48.991Z",
+    "hash": "e8025c2137655e26645daaa9efb630187aeb8937",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

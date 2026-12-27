@@ -25,5 +25,20 @@
     "326": "This removes the trailing '#' delimiter from the end of the concatenated string.",
     "345": "This splits the string 'file1.xlsx#file2.xlsx#file3.xlsx' into an array using '#' as the separator.",
     "355": "UBound returns the highest index in the array, so this loop processes every file from index 0 to the last one."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:58.996Z",
+    "hash": "554bc8b54d2cb0741e20705ad28e3062f911ebb4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "280": {
+        "verdict": "wrong",
+        "reason": "VBScript keywords are case-insensitive, so 'THen' is valid and not a typo requiring correction to 'Then'."
+      }
+    }
   }
 }

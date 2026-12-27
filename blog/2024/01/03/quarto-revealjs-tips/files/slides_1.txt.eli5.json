@@ -11,5 +11,15 @@
     "4": "This specifies the file path to the background image that should appear behind the title slide.",
     "5": "This makes the background image stretch to fill the entire slide area without distortion.",
     "6": "This sets how transparent the background image should be — 0.9 means it's 90% opaque, letting a bit of whatever's behind it show through."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:35:30.331Z",
+    "hash": "fdd738ac269008cd2ad9d3efebb4b0b7a9a65151",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

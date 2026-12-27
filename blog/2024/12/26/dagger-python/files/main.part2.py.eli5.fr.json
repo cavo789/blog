@@ -11,5 +11,15 @@
     "1": "@function est un décorateur qui marque cette méthode comme une fonction exposée ou exécutable, probablement dans le contexte du framework Dagger.",
     "2": "async def signifie que cette fonction est asynchrone — elle peut être mise en pause et reprise, ce qui permet d'autres tâches de s'exécuter pendant qu'elle attend.",
     "6": "Les séquences \\033[33m et \\033[0m sont des codes ANSI : la première active la couleur jaune et la seconde réinitialise les couleurs du texte pour le reste de la sortie."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:06:14.605Z",
+    "hash": "6c9958a5c316ee658f9116cd0d7f9471fcfc3fb0",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -11,5 +11,15 @@
     "4": "La fonction composant reçoit children en paramètre, qui représente le contenu enfant passé à ce composant par ses parents.",
     "6": "useBlogPost est un hook personnalisé qui retourne un objet contenant metadata (les infos de l'article) et isBlogPostPage (un booléen indiquant si on affiche la page complète ou juste un aperçu).",
     "12": "Cette condition vérifie que isBlogPostPage est vrai avant de rendre le composant Updated, pour évicher de l'afficher sur les listes ou aperçus d'articles."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:33.664Z",
+    "hash": "ce9b25c22ff5c676d4cb79b3d8249da9f6916d49",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

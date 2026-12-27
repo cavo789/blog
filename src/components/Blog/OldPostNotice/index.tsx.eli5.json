@@ -17,5 +17,15 @@
     "59": "We compare the post date against one year ago; if the post is older, isOld becomes true.",
     "67": "If a review_date was provided and it's within the last year, we consider the post recently reviewed and show a positive notice instead of a warning.",
     "75": "role=\"status\" tells screen readers this is a live status message that users should be aware of, rather than just decorative content."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:52.570Z",
+    "hash": "9c88706d683a52e5f5bad40115b8b35cf26402d4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "15": "This calls the assert::notEmpty function we defined earlier, passing the binary name and a custom error message, using backslash to continue the command onto the next line.",
     "18": "command -v returns the path to a binary if it exists, or nothing if it doesn't. The || true ensures the command doesn't fail if the binary isn't found (which would normally cause the script to exit). The [[ -z ... ]] checks if the result is empty.",
     "20": "exit 1 stops the entire script and signals that an error occurred (non-zero exit code)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:14:49.596Z",
+    "hash": "d7ff910b7c185abe4bfb46f96afa2a8b6ae45538",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

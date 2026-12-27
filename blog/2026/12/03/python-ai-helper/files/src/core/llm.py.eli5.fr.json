@@ -20,5 +20,15 @@
     "48": "On utilise une regex avec le flag DOTALL pour capturer tout contenu entre des délimiteurs de bloc de code (incluant les sauts de ligne).",
     "50": "On retourne le contenu du bloc de code capturé (group(1)) après suppression des espaces blanks en début/fin.",
     "54": "On filtre les lignes qui contiennent des phrases conversationnelles courantes que les LLMs rajoutent avant leur réponse technique."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:53:13.081Z",
+    "hash": "ef01368c4753c863b07ab73effcf9a9e88186c2f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -15,5 +15,15 @@
     "15": "files.exclude permet de masquer certains fichiers et dossiers de l'explorateur de fichiers VS Code pour réduire le désordre.",
     "19": "quarto.renderOnSave active la compilation automatique des documents Quarto chaque fois qu'on sauvegarde.",
     "20": "editor.formatOnSave formate automatiquement le code selon les règles définies quand on sauvegarde le fichier."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:30:31.347Z",
+    "hash": "2691909b2fe5ed486e9092630cdbb779c3efb040",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

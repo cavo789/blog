@@ -10,5 +10,20 @@
   "explanations": {
     "2": "markmap.customCSS contient du CSS brut qui stylise les éléments visuels : les traits en gris (#505050), les cercles des nœuds en gris foncé (#242424), les liens de texte en gris clair (#bbbbbb), et les boîtes de surbrillance avec une transformation d'échelle et transparence.",
     "3": "markmap.defaultOptions configure le rendu de la carte : la fonction color utilise un gradient d'arc-en-ciel d3, nodeFont définit la police à 20px, spacingVertical et spacingHorizontal contrôlent l'écart entre éléments, initialExpandLevel à -1 signifie tout fermé au départ, duration règle la durée des animations à 1000ms, et paddingX/Y ajoute de l'espace interne."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:16:42.591Z",
+    "hash": "52825925578bb157cc6edc5944bf951b280c8022",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "3": {
+        "verdict": "wrong",
+        "reason": "initialExpandLevel à -1 signifie tout déplié au départ, pas tout fermé."
+      }
+    }
   }
 }

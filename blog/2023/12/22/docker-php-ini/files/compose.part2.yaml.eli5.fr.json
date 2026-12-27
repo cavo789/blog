@@ -10,5 +10,15 @@
   "explanations": {
     "6": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "13": "Ce volume monte le fichier php.ini de votre machine locale dans le conteneur pour personnaliser la configuration PHP sans modifier l'image."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:33:50.604Z",
+    "hash": "9ba1d89a8d45f0aa2564734f1d628248e2d7b8ff",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

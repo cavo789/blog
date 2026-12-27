@@ -11,5 +11,20 @@
     "5": "L'opérateur == compare si la variable $firstname est égale à une chaîne vide (aucun caractère).",
     "8": "L'opérateur . en PHP concatène (joint) deux chaînes de caractères ensemble.",
     "14": "sayHello() est appelée sans passer d'argument, donc $firstname prendra la valeur par défaut (undefined), ce qui causera un avertissement PHP."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:39:49.723Z",
+    "hash": "63ae02c1976742ca1da49f468e81750677991107",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "14": {
+        "verdict": "wrong",
+        "reason": "The parameter $firstname has no default value in the function definition, so it does not take a default (undefined) value when called without an argument."
+      }
+    }
   }
 }

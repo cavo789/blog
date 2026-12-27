@@ -36,5 +36,15 @@
     "468": "os.sys.argv contains the command-line arguments; checking its length tells us if the user ran the script with no arguments.",
     "476": "This intercepts the 'review' action before argparse processes it, because 'review' uses free-form flags that argparse handles poorly.",
     "490": "This splits the comma-separated tag string, strips whitespace from each one, and filters out any empty strings."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:58:13.459Z",
+    "hash": "2831cbf722a1e52cbccb64610e41c9c620ce7804",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

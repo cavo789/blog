@@ -14,5 +14,15 @@
     "22": "The type hint `: int` tells FastAPI to only accept whole numbers for joke_id and automatically reject requests with invalid types.",
     "27": "This tries to access a joke at the given index, like accessing jokes[0] or jokes[2].",
     "28": "The except block catches the error that happens when someone requests an index that doesn't exist (like joke ID 99 when there are only 5 jokes)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:17:17.707Z",
+    "hash": "062befcde7d0ee2260900baeece939e09e0130a7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

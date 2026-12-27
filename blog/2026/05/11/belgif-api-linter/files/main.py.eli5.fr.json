@@ -11,5 +11,15 @@
     "2": "Union[str, None] signifie que le paramètre q peut être soit une chaîne de caractères, soit None (c'est-à-dire absent ou pas fourni).",
     "11": "item_id: int dans la signature indique que FastAPI extraira automatiquement cet identifiant du chemin de l'URL et le convertira en entier.",
     "15": "skip et limit sont des paramètres de requête avec des valeurs par défaut (0 et 10) — ils peuvent être passés dans l'URL mais ne sont pas obligatoires."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:03.645Z",
+    "hash": "53c366b0bf2e1bdf555a9a645ed416b046e89d11",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

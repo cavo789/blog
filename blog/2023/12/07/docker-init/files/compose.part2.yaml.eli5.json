@@ -8,5 +8,15 @@
   "summary": "This is a YAML configuration file that defines services, with a special comment on line 2 marking that the next line (the 'server' service definition) should be highlighted, likely for documentation or UI purposes.",
   "explanations": {
     "2": "The 'highlight-next-line' comment is a directive used by documentation tools to visually emphasize the following line in rendered output."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:30:43.768Z",
+    "hash": "ed7a0757b8e3da45a19938a4936e39f17e66ced4",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -14,5 +14,15 @@
     "14": "eax = 4 is the system call number for 'write' on 32-bit Linux — we're telling the kernel which operation we want to perform.",
     "15": "int 0x80 triggers interrupt 80, which tells the CPU 'stop what you're doing and let the kernel handle the system call I just set up'.",
     "18": "eax = 1 is the system call number for 'exit' — after we write our message, we need to tell the kernel to terminate the program."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:29:54.779Z",
+    "hash": "eb6e7440c53b1c47bba7469282e499450bd45acf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

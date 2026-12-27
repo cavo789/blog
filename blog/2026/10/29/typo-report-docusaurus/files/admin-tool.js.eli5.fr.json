@@ -11,5 +11,15 @@
     "2": "icon est une propriété qui stocke un caractère émoji (🔤) utilisé pour afficher visuellement cet élément dans l'interface",
     "4": "description explique en détail ce que fait cette fonctionnalité — permettre aux lecteurs de signaler des problèmes de contenu",
     "6": "accent définit une couleur hexadécimale (#e07b00, un orange) qui sera appliquée pour mettre en évidence visuellement cet élément à l'écran"
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:47:44.911Z",
+    "hash": "fca85ff4efdd3fd5a0a24b67c05898bbb1f8191d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

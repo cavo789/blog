@@ -11,5 +11,15 @@
     "3": "Le paramètre $firstname = '' signifie que la fonction accepte un argument optionnel ; si rien n'est passé, $firstname vaudra une chaîne vide par défaut.",
     "5": "La condition vérifie si $firstname est une chaîne vide — c'est la manière de tester si aucun prénom n'a été fourni.",
     "8": "L'opérateur . concatène (joint) deux chaînes ensemble, donc 'Hello ' . $firstname produit par exemple 'Hello Christophe'."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:40:43.351Z",
+    "hash": "062331924f516ac332b2a8166524df14eb194c01",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

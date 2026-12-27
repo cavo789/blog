@@ -8,5 +8,15 @@
   "summary": "This XML snippet defines a group element with a unique identifier and a display label. It's the opening tag for a container that will likely hold other XML elements inside it.",
   "explanations": {
     "1": "The 'id' attribute gives this group a unique name so other parts of the code can refer to it, while 'label' is the human-readable text that will probably show up in the UI when this group is displayed."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:31:18.896Z",
+    "hash": "af0a5da487c560a4a64bdcda3ca748af7335c651",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -13,5 +13,15 @@
     "7": "shape='ellipse' fait que ce nœud s'affiche sous forme d'ovale au lieu de boîte, pour distinguer visuellement les feuilles des nœuds internes.",
     "22": "pydot.Edge() crée une connexion orientée entre deux nœuds; le label ajoute du texte sur la flèche pour indiquer la condition de décision.",
     "30": "write_png() génère le fichier PNG final en calculant la disposition du graphe et en le rastérisant."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:04:57.932Z",
+    "hash": "067e96c1ea79c3e5f10b59f8d1f5c081a8f261ed",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

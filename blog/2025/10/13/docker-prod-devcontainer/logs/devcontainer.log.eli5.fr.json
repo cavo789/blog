@@ -16,5 +16,15 @@
     "36": "user définit l'utilisateur Linux et le groupe (UID:GID) sous lesquels le processus du conteneur s'exécutera, ici l'utilisateur avec l'ID 1001.",
     "38": "type: bind crée un montage direct du système de fichiers hôte dans le conteneur — les changements côté hôte se reflètent immédiatement dans le conteneur.",
     "43": "type: volume utilise un volume Docker persistant — contrairement à bind, il est géré par Docker et survit à la suppression du conteneur."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:23:29.659Z",
+    "hash": "72717a0d689f226009c6a4c3fb7d54e56fd04fe9",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

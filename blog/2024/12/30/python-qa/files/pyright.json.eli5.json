@@ -10,5 +10,15 @@
     "2": "The \"include\" array tells Pyrightd which directories to analyze for type errors; the dot (\".\") means the current directory and everything in it.",
     "3": "This explicitly sets the Python version to 3.13, so Pyrightd will check your code as if it's being run on Python 3.13 and warn about features that don't exist in that version.",
     "4": "This specifies Linux as the target platform, which matters because some type stubs and platform-specific code behave differently on Windows, macOS, and Linux."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:08:04.864Z",
+    "hash": "c0680c763058235d05e79e34e2fe94bbdbfad03a",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

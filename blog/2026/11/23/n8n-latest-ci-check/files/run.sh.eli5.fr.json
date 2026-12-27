@@ -16,5 +16,15 @@
     "21": "n8n execute --id=\"${id}\" --rawOutput exécute le workflow et renvoie la sortie brute en JSON ; 2>/dev/null masque les messages d'erreur stderr.",
     "22": "sed -n '/^{/,$p' trouve la première ligne commençant par '{' et affiche tout depuis ce point jusqu'à la fin, supprimant ainsi les lignes de log avant le JSON.",
     "23": "jq --arg node \"${node}\" passe le nom du nœud comme variable et l'utilise pour parcourir la structure JSON imbriquée jusqu'aux données finales."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:51:26.200Z",
+    "hash": "1bc8f9fe2f9c78a556c25aaf9aa814662d7f7453",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

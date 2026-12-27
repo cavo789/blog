@@ -15,5 +15,15 @@
     "19": "Similar to lint, but this time running Dagger's 'format' job which likely auto-formats the code.",
     "23": "This runs mypy through Dagger, which performs static type checking on Python code.",
     "27": "This runs ruff through Dagger, which is a fast Python linter that checks for style and code quality issues."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:40.965Z",
+    "hash": "c34d1f66a7fae50b1cce2b530929ec885da2ff69",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

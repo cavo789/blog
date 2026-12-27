@@ -11,5 +11,15 @@
     "3": "test() est une fonction qui définit un cas de test nommé 'assert true is true', suivi d'une fonction anonyme contenant les assertions à exécuter.",
     "5": "$this->assertTrue(true) est l'ancienne syntaxe pour affirmer qu'une valeur est true — elle appelle une méthode de la classe de test.",
     "6": "expect(true)->toBeTrue() est la syntaxe moderne et plus lisible pour la même assertion — elle utilise une API fluide."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:57:59.420Z",
+    "hash": "549c60760909fc29e93f14a54b9194d9b7b44988",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

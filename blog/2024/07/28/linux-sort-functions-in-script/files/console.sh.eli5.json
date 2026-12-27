@@ -12,5 +12,15 @@
     "6": "This function appears designed to prompt the user with a yes/no question and wait for their response, based on its descriptive name.",
     "12": "This function is likely meant to print error messages, probably in a way that's visually distinct (like red text or with an 'ERROR:' prefix).",
     "15": "A banner is typically a large decorative text display, so this function probably formats and prints eye-catching headers or section dividers."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:21.578Z",
+    "hash": "092ddddc4630c1488e816be29c1a769d8c96d42c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

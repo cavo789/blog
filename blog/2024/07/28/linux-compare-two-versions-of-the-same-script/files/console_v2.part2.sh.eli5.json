@@ -10,5 +10,15 @@
     "1": "This shebang line tells the system to execute this script using bash, found via the PATH environment variable, rather than assuming a specific location.",
     "3": "The 'function' keyword declares a named function in bash; 'console::printCyan' uses double colons as a naming convention to simulate namespacing and indicate this function belongs to a console utility module.",
     "6": "This function would typically prompt the user with a yes/no question and wait for their response, returning some indicator of which option they chose."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:53:09.701Z",
+    "hash": "dd140d488bfb76d037b9baf3de6b6389ac526962",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

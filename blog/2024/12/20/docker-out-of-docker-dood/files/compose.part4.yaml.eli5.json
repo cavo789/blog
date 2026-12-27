@@ -11,5 +11,15 @@
     "10": "The user field sets which user account runs the container, using the same default pattern. The format is userid:groupid.",
     "13": "group_add lets you add the container to additional groups beyond its primary group, which allows access to resources owned by those groups.",
     "15": "This adds the container to a Docker group (usually GID 1001 by default) so the unprivileged user inside can communicate with the Docker daemon socket mounted on line 17."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:05:31.706Z",
+    "hash": "5e6f1f5615e8474d068d773bda88e12fd7117807",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

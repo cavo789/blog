@@ -10,5 +10,15 @@
     "1": "The 'default' target specifies which target should run if you just type 'make' with no arguments — in this case, it will run the 'hello' target.",
     "3": "This line defines a target named 'hello' that can be invoked by running 'make hello'.",
     "4": "The '@' symbol suppresses echoing the command itself to the console, so only the output 'Hello World' is shown, not the echo command. The indentation must be a tab character, not spaces, because that's how Makefiles distinguish commands from other lines."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:48:48.141Z",
+    "hash": "69305415f68bef664e64cf323afe71da3d49cecf",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

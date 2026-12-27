@@ -7,5 +7,15 @@
   "lang": "plaintext",
   "textLang": "fr",
   "summary": "Cet article présente les avantages d'exécuter des modèles de langage volumineux sur sa propre machine plutôt que sur des serveurs distants. Il explique comment des outils comme Ollama facilitent cette approche locale, et compare cette stratégie avec les solutions basées sur le cloud en examinant les besoins matériels et les cas d'usage appropriés.",
-  "explanations": {}
+  "explanations": {},
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:42:06.402Z",
+    "hash": "5531ca0244253acd7d58d06397575f57fe7d3ebd",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
+  }
 }

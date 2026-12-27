@@ -12,5 +12,15 @@
     "8": "The feedOptions object tells the blog plugin what kind of feed format to generate; in this case, Atom feeds (similar to RSS).",
     "17": "This string path tells Docusaurus to load a custom JavaScript plugin file from your project's plugins folder.",
     "18": "This object passes configuration options to the custom plugin — specifically, it limits the feed to a maximum of 20 items."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:26:51.158Z",
+    "hash": "acfa9924be980cd95244c9a7e658a32e4fd4087e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

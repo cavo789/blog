@@ -10,5 +10,15 @@
   "explanations": {
     "1": "Les tirets délimitent une section de métadonnées YAML au début du fichier Markdown, contenant des informations comme le titre du document.",
     "9": "Les crochets carrés et parenthèses créent un lien hypertexte Markdown : le texte entre crochets s'affiche, et l'URL entre parenthèses est la cible du lien."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T21:36:31.736Z",
+    "hash": "08e613a432d1d38793d40269babce76ba1711839",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

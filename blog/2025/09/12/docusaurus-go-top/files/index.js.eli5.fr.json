@@ -12,5 +12,15 @@
     "10": "isBlogPostPage indique si on est actuellement en train de visualiser un article seul ou dans une liste d'articles.",
     "11": "Si ce n'est pas une page d'article seul (donc une liste), on retourne une classe CSS pour ajouter une marge; sinon undefined pour ne pas ajouter d'espacement supplémentaire.",
     "16": "clsx() fusionne les noms de classes CSS conditionnels avec ceux passés en prop, en ignorant les valeurs undefined."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:20:01.006Z",
+    "hash": "07688fb6b559dd67e61c0f78139fb43dc2e3c730",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

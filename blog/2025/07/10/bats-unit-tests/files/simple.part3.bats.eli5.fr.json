@@ -11,5 +11,15 @@
     "2": "run exécute la commande ls simple.bats et capture son résultat (code de sortie et texte affiché) pour que les assertions suivantes puissent le vérifier.",
     "3": "assert_output --regexp vérifie que le texte affiché correspond à l'expression régulière donnée ; [Ss]imple\\.bats accepte Simple ou simple, avec un point littéral.",
     "4": "assert_success vérifie que la commande exécutée à la ligne 2 a réussi (code de sortie zéro)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:15:56.509Z",
+    "hash": "e92c6fdde88b32b295b71c362cf382e576ec415f",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

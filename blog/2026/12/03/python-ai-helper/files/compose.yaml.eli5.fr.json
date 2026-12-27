@@ -15,5 +15,15 @@
     "21": "${MOUNT_SRC} est une variable d'environnement qui sera remplacée au moment de l'exécution pour monter le répertoire du projet à analyser dans le conteneur.",
     "23": "OLLAMA_URL pointe vers host.docker.internal:11434, ce qui permet au conteneur d'accéder au service Ollama tournant sur la machine hôte.",
     "26": "extra_hosts ajoute une entrée DNS dans le conteneur qui associe host.docker.internal à la passerelle réseau de l'hôte, facilitant la communication avec les services s'exécutant sur le système hôte."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:52:30.930Z",
+    "hash": "b2f5b7ab343c4f02e3b63338d10fa45b176c348c",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

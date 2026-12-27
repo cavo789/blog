@@ -22,5 +22,15 @@
     "50": "The server URL doesn't follow the required format structure for Belgian APIs — it should be something like /apiName/v1 with specific naming rules.",
     "52": "Trailing slashes on path definitions (like /paths/) should be removed — paths should be /paths not /paths/.",
     "55": "The API should expose a standard GET /health endpoint so clients can check if the service is running."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:35:29.160Z",
+    "hash": "38d5de9482900464a6a1d21e87804c5461ad52d8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

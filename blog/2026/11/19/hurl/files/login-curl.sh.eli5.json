@@ -13,5 +13,15 @@
     "7": "The curly braces and backslashes construct a JSON string with the username and password variables substituted in; the backslashes escape the inner quotes so bash doesn't get confused.",
     "8": "jq is a tool that parses JSON; --raw-output strips the quotes off the string so TOKEN contains just the token text, not quoted text.",
     "13": "The jq filter '{username, email}' is shorthand that means \"extract and display only the username and email fields from the response object.\""
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:51.691Z",
+    "hash": "bafc8f450ce157373bb6864592a6bdbbb9f8c367",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

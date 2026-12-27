@@ -14,5 +14,15 @@
     "12": "npx cypress verify télécharge les binaires Cypress nécessaires et vérifie que l'installation est complète et fonctionnelle.",
     "14": "USER node bascule vers l'utilisateur non-root node pour exécuter les commandes suivantes, ce qui améliore la sécurité du conteneur.",
     "16": "CMD définit la commande par défaut qui s'exécutera quand le conteneur démarre — ici, lancer Cypress en mode headless sur le navigateur Chrome."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:10:59.672Z",
+    "hash": "9c49bfd82cd42ec5c3b40026fe1c7ef59467aa3e",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -12,5 +12,15 @@
     "20": "The Unicode range \\u0300-\\u036f contains all the accent marks (diacritics) that were separated out by the normalize() call, so this removes them entirely.",
     "21": "This removes any character that isn't a lowercase letter, digit, space, or hyphen — essentially stripping out punctuation and symbols.",
     "23": "After replacing spaces with hyphens, you might end up with multiple hyphens in a row (like 'hello--world'), so this collapses them back down to single hyphens."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:59:52.081Z",
+    "hash": "6e069a3c72975e94f857df1548b753d20e65ad37",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

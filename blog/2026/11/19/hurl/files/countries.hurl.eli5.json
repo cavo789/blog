@@ -16,5 +16,15 @@
     "9": "This checks that the file starts with 'Name,Code', confirming it's a properly formatted CSV with the expected header row.",
     "10": "This searches the entire file content to verify it contains 'Belgium,BE', ensuring the data we expect is actually in there.",
     "11": "This splits the file by newline characters and counts the resulting lines to verify there are more than 200 rows of data."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T22:50:35.868Z",
+    "hash": "0b06d29c17d90f9e389a4b6634609da34eeda68b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }
