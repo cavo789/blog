@@ -3,7 +3,7 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-09-01T18:29:55.440Z",
   "source": "hangman_minify.php",
-  "sourceHash": "b896b3b2a10cbb336977563180ede73ec7ce5a0a",
+  "sourceHash": "cb596efa0880488d438d855e5fb0ce486d893dac",
   "lang": "php",
   "summary": "This is a hangman game implementation. It picks a random word from a list, then lets the player guess letters one at a time until they either guess the word correctly or run out of guesses. As the player makes wrong guesses, it displays a stick figure drawing progressively, and it shows the word with blanks for unguessed letters.",
   "explanations": {
@@ -14,5 +14,20 @@
     "22": "This is the main game loop that sets up the word, initializes an empty list of guessed letters, and starts with 6 wrong guesses remaining.",
     "24": "This reads the player's input, validates it's a single letter, checks if it's been guessed before, adds it to the guessed list if new, and decrements the wrong guess counter if the letter isn't in the word.",
     "25": "This checks if the player has won by removing spaces from the display and comparing it to the actual word—if they match, the player guessed all the letters correctly."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:04:15.835Z",
+    "hash": "0234db9baf545767d7dc7dc4f61a9b43e74afce8",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "11": {
+        "verdict": "wrong",
+        "reason": "Wrong guesses decrement $ppnc from 6, so lower numbers display the figure parts; higher number 6 displays only 'Wrong guess: '. The explanation reverses this relationship."
+      }
+    }
   }
 }

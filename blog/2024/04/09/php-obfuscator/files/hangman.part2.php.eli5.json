@@ -3,19 +3,29 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-09-01T18:29:59.535Z",
   "source": "hangman.part2.php",
-  "sourceHash": "5e536271d0a66c94e5d1eceb9b51c28a9bbc96d7",
+  "sourceHash": "0ab8d3e6c4242d89715ffd020b3770d52bce14be",
   "lang": "php",
   "summary": "This is a hangman game implementation in PHP. It picks a random word, then loops asking the player to guess letters one at a time, revealing correct guesses and drawing hangman stages for wrong ones. The game ends when either the player guesses the full word or runs out of incorrect guesses.",
   "explanations": {
     "12": "array_rand() picks a random index from the words array, so we get a random word each time.",
-    "26": "PHP_EOL is a constant that prints a newline character in a way that works on any operating system.",
-    "33": "str_split() breaks the word into individual letters so we can check each one separately.",
-    "40": "trim() removes the extra spaces we added after the last letter.",
-    "54": "fgets(STDIN) reads a line of text that the player types into the terminal.",
-    "56": "strlen() counts characters (should be exactly 1), and ctype_alpha() checks that it's a letter.",
-    "61": "strtolower() converts the guess to lowercase so 'A' and 'a' are treated the same.",
-    "70": "strpos() returns false if the guessed letter is not found anywhere in the word.",
-    "74": "This line has a bug — it calls displayWord() which outputs text, making it impossible to check if the word is fully guessed. It should compare the revealed letters differently.",
-    "80": "This checks if we've lost by running out of guesses (incorrectGuesses reaches 0)."
+    "27": "PHP_EOL is a constant that prints a newline character in a way that works on any operating system.",
+    "34": "str_split() breaks the word into individual letters so we can check each one separately.",
+    "41": "trim() removes the extra spaces we added after the last letter.",
+    "56": "fgets(STDIN) reads a line of text that the player types into the terminal.",
+    "58": "strlen() counts characters (should be exactly 1), and ctype_alpha() checks that it's a letter.",
+    "63": "strtolower() converts the guess to lowercase so 'A' and 'a' are treated the same.",
+    "72": "strpos() returns false if the guessed letter is not found anywhere in the word.",
+    "76": "displayWord() prints the word and also returns it, so we can remove the spaces and compare it with the original: if they match, every letter has been guessed.",
+    "82": "This checks if we've lost by running out of guesses (incorrectGuesses reaches 0)."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:54.284Z",
+    "hash": "83eb3431a97aff62ced098038abd81cfe491f1c7",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

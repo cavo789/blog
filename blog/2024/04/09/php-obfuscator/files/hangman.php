@@ -40,6 +40,7 @@ function displayWord($word, $guessedLetters) {
     }
   }
   echo trim($displayedWord) . PHP_EOL;
+  return $displayedWord;
 }
 
 function playHangman() {

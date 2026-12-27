@@ -3,7 +3,7 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-09-18T12:35:52.947Z",
   "source": "hangman.php",
-  "sourceHash": "6f0d1ee8b5344f230a67ca63547f8ae933b70bbc",
+  "sourceHash": "a302822fb3be7871663e19142e860ebadc2ef43d",
   "lang": "php",
   "textLang": "fr",
   "summary": "Ce script implémente le jeu du pendu en PHP. Il génère une liste de mots, en choisit un au hasard, puis demande au joueur de deviner des lettres jusqu'à trouver le mot ou épuiser ses essais. Le jeu affiche l'état du pendu et les lettres devinées correctement, et termine quand le joueur gagne ou perd.",
@@ -13,11 +13,21 @@
     "34": "La boucle parcourt chaque caractère du mot en utilisant strlen() pour obtenir la longueur.",
     "36": "in_array() vérifie si la lettre figure dans le tableau des lettres devinées.",
     "42": "trim() supprime les espaces inutiles à la fin de la chaîne affichée.",
-    "56": "fgets(STDIN) lit l'entrée de l'utilisateur depuis le terminal, trim() enlève les espaces et sauts de ligne.",
-    "58": "strlen($guess) !== 1 vérifie qu'on a exactement un caractère, ctype_alpha() vérifie que c'est une lettre.",
-    "63": "strtolower() convertit la lettre en minuscule pour uniformiser les comparaisons.",
-    "72": "strpos() cherche la position de la lettre dans le mot; il retourne false si elle n'existe pas.",
-    "76": "On compare le mot affiché (avec str_replace qui enlève les espaces) au mot original pour voir si tout est deviné.",
-    "82": "On vérifie si le joueur a perdu en ayant épuisé ses 6 essais."
+    "57": "fgets(STDIN) lit l'entrée de l'utilisateur depuis le terminal, trim() enlève les espaces et sauts de ligne.",
+    "59": "strlen($guess) !== 1 vérifie qu'on a exactement un caractère, ctype_alpha() vérifie que c'est une lettre.",
+    "64": "strtolower() convertit la lettre en minuscule pour uniformiser les comparaisons.",
+    "73": "strpos() cherche la position de la lettre dans le mot; il retourne false si elle n'existe pas.",
+    "77": "displayWord() affiche le mot et le renvoie aussi : on enlève les espaces et on le compare au mot original. S'ils sont identiques, toutes les lettres ont été devinées.",
+    "83": "On vérifie si le joueur a perdu en ayant épuisé ses 6 essais."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:03:58.402Z",
+    "hash": "71ab625112e6ccc66a8ee85258c0bab4bae2f274",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

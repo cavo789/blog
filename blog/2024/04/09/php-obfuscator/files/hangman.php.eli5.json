@@ -3,7 +3,7 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-09-01T18:29:48.515Z",
   "source": "hangman.php",
-  "sourceHash": "6f0d1ee8b5344f230a67ca63547f8ae933b70bbc",
+  "sourceHash": "a302822fb3be7871663e19142e860ebadc2ef43d",
   "lang": "php",
   "summary": "This is a complete Hangman game implementation. It picks a random word from a list, then repeatedly prompts the player to guess letters, tracking which letters have been guessed and how many wrong guesses remain. The game ends when the player either guesses the word correctly or runs out of guesses.",
   "explanations": {
@@ -11,11 +11,21 @@
     "29": "This uses the number of guesses left as an index into the $stages array to show the appropriate hangman drawing for that stage.",
     "34": "We loop through each character in the word by its position so we can check if that character has been guessed.",
     "42": "trim() removes the extra space we added after the last letter in our display string.",
-    "56": "fgets(STDIN) reads a line of input directly from the keyboard that the player types.",
-    "58": "We check that the input is exactly one character long and that it's actually a letter (not a number or symbol).",
-    "63": "We convert the letter to lowercase so our comparison works even if the player types uppercase.",
-    "72": "strpos() returns false if the guessed letter isn't found anywhere in the word, so we know it's a wrong guess.",
-    "76": "We're comparing the revealed word (with spaces removed) to the original word to check if all letters have been guessed — this is a bit awkward because displayWord() outputs to the screen rather than returning a value, so we're capturing and processing that output.",
-    "82": "We check if guesses ran out (hit zero) after the loop ends to display the loss message with the correct answer."
+    "57": "fgets(STDIN) reads a line of input directly from the keyboard that the player types.",
+    "59": "We check that the input is exactly one character long and that it's actually a letter (not a number or symbol).",
+    "64": "We convert the letter to lowercase so our comparison works even if the player types uppercase.",
+    "73": "strpos() returns false if the guessed letter isn't found anywhere in the word, so we know it's a wrong guess.",
+    "77": "displayWord() prints the word and also returns it, so we can remove the spaces and compare it with the original: if they match, every letter has been guessed.",
+    "83": "We check if guesses ran out (hit zero) after the loop ends to display the loss message with the correct answer."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:04:01.045Z",
+    "hash": "62aed16a65e12548d5e6bdf0b73d500eaeac6efc",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

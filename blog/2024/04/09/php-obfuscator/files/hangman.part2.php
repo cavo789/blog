@@ -22,6 +22,7 @@ function displayHangman($incorrectGuesses)
         "[  /|\\   ]",
         "[   |    ]",
         "[  /     ]",
+        "[        ]",
     ];
     echo $hangmanArt[$incorrectGuesses] . PHP_EOL;
 }
@@ -38,6 +39,7 @@ function displayWord($word, $guessedLetters)
         }
     }
     echo trim($displayedWord) . PHP_EOL;
+    return $displayedWord;
 }
 
 // Main game loop

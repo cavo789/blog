@@ -3,7 +3,7 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-09-18T12:35:58.594Z",
   "source": "hangman_minify.php",
-  "sourceHash": "b896b3b2a10cbb336977563180ede73ec7ce5a0a",
+  "sourceHash": "cb596efa0880488d438d855e5fb0ce486d893dac",
   "lang": "php",
   "textLang": "fr",
   "summary": "Ce script implémente un jeu du pendu en ligne de commande. Le joueur doit deviner les lettres d'un mot caché, en disposant d'un nombre limité de tentatives avant que le jeu ne se termine. Le programme affiche l'état du pendu, les lettres devinées et demande continuellement au joueur d'entrer une lettre jusqu'à la victoire ou la défaite.",
@@ -17,5 +17,24 @@
     "24": "Cette ligne longue gère l'entrée du joueur : elle vérifie qu'une seule lettre alphabétique a été entrée, qu'elle n'a pas déjà été devinée, l'ajoute à la liste et décrémente le compteur si la lettre n'existe pas dans le mot.",
     "25": "On supprime les espaces du résultat affiché pour comparer uniquement les lettres, et si le mot complet est deviné, le joueur gagne et la boucle s'arrête.",
     "26": "Cette condition vérifie si le compteur d'erreurs a atteint zéro, ce qui signifie que le joueur a perdu toutes ses tentatives."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:04:10.019Z",
+    "hash": "fe644c343129ad44299e36755efff66d819a2f1b",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {
+      "22": {
+        "verdict": "wrong",
+        "reason": "$ppnc is initialized to 6 as the number of remaining attempts, not as a count of errors."
+      },
+      "26": {
+        "verdict": "wrong",
+        "reason": "$ppnc is the number of remaining attempts, so reaching 0 means no attempts remain, not that an error counter reached zero."
+      }
+    }
   }
 }

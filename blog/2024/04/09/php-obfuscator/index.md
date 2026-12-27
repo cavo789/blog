@@ -14,6 +14,8 @@ language: en
 updates:
   - date: 2026-07-30
     note: "Updated PHP Docker image from php:7.4-fpm (EOL Nov 2022) to php:8.3-fpm in all examples."
+  - date: 2026-12-27
+    note: "Fixed the hangman game: displayWord() now returns the word, so guessing every letter is detected as a win. The Copilot version no longer raises a PHP warning on the first turn."
 ---
 <!-- cspell:ignore ctype, fgets, ppmb, ppmc, ppms, ppmu, ppmw, ppmx, ppnc, ppnt, ppnx, ppny, ppnz, strlen, strpos, strtolower -->
 
