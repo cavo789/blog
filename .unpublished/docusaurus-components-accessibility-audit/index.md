@@ -2,7 +2,7 @@
 slug: docusaurus-components-accessibility-audit
 title: "I Audited My Docusaurus Components for Accessibility, and the Report Stings"
 authors: [christophe, claude]
-image: /img/v2/docusaurus_react.webp
+image: /img/v2/docusaurus-components-accessibility-audit.webp
 mainTag: component
 tags: [docusaurus, component, react, docker, tests]
 date: 2026-11-07
@@ -12,7 +12,7 @@ ai_assisted: true
 draft: true
 ---
 
-![I Audited My Docusaurus Components for Accessibility, and the Report Stings](/img/v2/docusaurus_react.webp)
+![I Audited My Docusaurus Components for Accessibility, and the Report Stings](/img/v2/docusaurus-components-accessibility-audit.webp)
 
 <TLDR>
 Custom components look good on your screen, but that says nothing about a reader using a keyboard, a screen reader or a dim monitor. A small Docker image combining Chromium and axe-core audits any URL against WCAG rules with nothing to install. Run on this blog, it found failing contrast on every `Terminal` title, nested controls in the series list and invalid ARIA in the command palette.

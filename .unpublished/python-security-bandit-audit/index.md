@@ -2,7 +2,7 @@
 slug: python-security-bandit-audit
 title: "Python Security Tooling in Docker: Bandit + pip-audit"
 authors: [christophe, claude]
-image: /img/v2/viruses.webp
+image: /img/v2/python-security-bandit-audit.webp
 mainTag: security
 tags: [security, python, docker, code-quality]
 date: 2026-12-31
@@ -12,7 +12,7 @@ ai_assisted: true
 draft: true
 ---
 
-![Python Security Tooling in Docker: Bandit + pip-audit](/img/v2/viruses.webp)
+![Python Security Tooling in Docker: Bandit + pip-audit](/img/v2/python-security-bandit-audit.webp)
 
 <!-- cspell:ignoreCase bandit hunter2 -->
 

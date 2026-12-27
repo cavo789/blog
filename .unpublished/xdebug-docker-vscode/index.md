@@ -2,7 +2,7 @@
 slug: xdebug-docker-vscode
 title: "Step-Through PHP Debugging in a Docker Container From VSCode"
 authors: [christophe, claude]
-image: /img/v2/php_tips.webp
+image: /img/v2/xdebug-docker-vscode.webp
 mainTag: php
 tags: [php, docker, vscode]
 date: 2026-12-31
@@ -12,7 +12,7 @@ ai_assisted: true
 draft: true
 ---
 
-![Step-Through PHP Debugging in a Docker Container From VSCode](/img/v2/php_tips.webp)
+![Step-Through PHP Debugging in a Docker Container From VSCode](/img/v2/xdebug-docker-vscode.webp)
 
 <!-- cspell:ignoreCase xdebug pecl -->
 

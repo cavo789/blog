@@ -2,7 +2,7 @@
 slug: ollama-ai-ci
 title: "ai-ci: Ask a Local LLM Why Your GitLab Pipeline Failed"
 authors: [christophe, claude]
-image: /img/v2/gitlab.webp
+image: /img/v2/ollama-ai-ci.webp
 mainTag: ai
 tags: [gitlab, git, ai, ollama, zsh]
 date: 2026-12-31
@@ -13,7 +13,7 @@ draft: true
 series: "Ollama daily use"
 ---
 
-![ai-ci: Ask a Local LLM Why Your GitLab Pipeline Failed](/img/v2/gitlab.webp)
+![ai-ci: Ask a Local LLM Why Your GitLab Pipeline Failed](/img/v2/ollama-ai-ci.webp)
 
 <!-- cspell:ignoreCase ai-test ai-commit ai-ci qwen ollama zshrc phpstan gitlab -->
 

@@ -2,7 +2,7 @@
 slug: vscode-multi-root-git-worktree
 title: "One VSCode Window, Every Worktree: Multi-Root Workspaces"
 authors: [christophe, claude]
-image: /img/v2/project_setup.webp
+image: /img/v2/vscode-multi-root-git-worktree.webp
 mainTag: git
 tags: [git, vscode]
 date: 2026-12-31
@@ -12,7 +12,7 @@ ai_assisted: true
 draft: true
 ---
 
-![One VSCode Window, Every Worktree: Multi-Root Workspaces](/img/v2/project_setup.webp)
+![One VSCode Window, Every Worktree: Multi-Root Workspaces](/img/v2/vscode-multi-root-git-worktree.webp)
 
 <TLDR>
 <Link to="/blog/git-worktree">My git worktree article</Link> ended with "open a worktree folder in a new VS Code window" — one window per worktree. That works, but it means N windows to keep track of on the taskbar, each one indistinguishable from the others until you actually click into it. A multi-root `.code-workspace` file solves that: every active worktree, as a separate labeled folder, inside one single window.
