@@ -32,7 +32,7 @@
  * no plain-English annotation" — a different refusal from "this snippet cannot be linted". A
  * fragment can deserve one and not the other.
  *
- * The single file also closes the 2026-09-18 trap recorded in CLAUDE.md: *a sidecar that does
+ * The single file also closes the 2026-09-18 trap recorded in .claude/rules/scripts.md: *a sidecar that does
  * not exist appears in no `git ls-files` listing*, which is how two articles shipped
  * un-annotated through every pre-commit run. Coverage here is a set difference between this
  * file's keys and the corpus scan, so a file that was never analysed cannot hide.

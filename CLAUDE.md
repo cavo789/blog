@@ -35,51 +35,11 @@ yarn translate:terms    # cross-article terminology audit of the FR corpus — l
 yarn eli5               # generate ELI5 summaries (prefer the `eli5` cheatsheet function)
 ```
 
-### Translating articles — use `translate`, not `yarn translate`
+### Translating articles
 
-`translate` is a shell function in `.devcontainer/scripts/helpers/translation.sh`, loaded by
-`interactive.sh` (category `Translation` in the startup cheatsheet). It is what the author uses;
-`yarn translate` is the single-article script underneath it.
-
-```bash
-translate blog/2026/09/17/docling      # one article — folder or index.md, both work
-translate blog/2026/09                 # every article in a month
-translate blog/2026                    # every article in a year
-translate <path> --force               # redo a translation that is already up to date
-translate <path> --repair              # fix a BAD translation (see below)
-```
-
-It resolves a path to every `index.md`/`index.mdx` underneath it, then asks
-`scripts/translate-plan.mjs` what that run would **actually** do — and **prompts with that count
-and its cost before spending anything** whenever more than one article needs an API call. Articles
-already up to date never reach the prompt: `translate blog/2024` on a fully translated year prints
-`✅ Nothing to do — 108 article(s) already up to date` and exits 0, instead of quoting 17.28 $ for
-work that would not happen. When exactly one article needs work — the everyday case, right after
-publishing — it runs straight through.
-
-The plan is pure filesystem work (hashes, drift, and under `--repair` the validator): it never
-constructs the Anthropic client, so `yarn translate:plan blog` is free and is the honest answer to
-"what is left to translate?". `yarn translate:check` answers the neighbouring question — how stale
-each existing translation is.
-
-Three cost behaviours worth knowing, because they decide what a command actually bills, and which
-the plan mirrors state by state (`NEW`, `PATCH`, `FULL`, `UP_TO_DATE`, `REPAIR`/`CLEAN`):
-
-- **Unchanged article → no API call at all.** The sidecar's hash is compared first; the Anthropic
-  client is never even constructed.
-- **Changed article → incremental patch, not a retranslation.** Under 15% drift, the script sends
-  a locally computed diff plus the current French and asks for a list of edits. Measured: 0.055 $
-  against 0.263 $ for a full retranslation. Every edit is anchor-verified and revalidated, and any
-  failure falls back to a full translation — a patch can only ever save money.
-- **`--repair` covers what the hash cannot see**: the English never changed but the translation is
-  wrong (headings left in English, say). It runs the validator on the stored file and turns its
-  findings into a work order. Costs about half a `--force`, and exits free when nothing is wrong.
-
-Only `title` and `description` count as translatable front matter. Changing `tags`, `date`,
-`image`, `mainTag` or `review_date` does **not** trigger anything.
-
-**Quality gate before every commit:** `yarn lint && yarn format:check && yarn build`.
-There is no automated test suite for components — testing components means building and reviewing them visually.
+Use the `translate` shell function (`translate <article or folder>`, `--force`, `--repair`), not
+`yarn translate`. It calls the paid API: `yarn translate:plan <path>` is free and says what a run
+would do and cost. Details: `.claude/rules/translation.md`.
 
 ### Dev server — never manage it directly
 
@@ -126,48 +86,10 @@ Tags must exist in `blog/tags.yml`; authors must exist in `blog/authors.yml`.
 
 ### Internationalization (`i18n/`)
 
-```text
-i18n/fr/
-  code.json                              # 194 UI strings, extracted by `yarn write-translations`
-  docusaurus-theme-classic/              # footer.json + navbar.json — these OVERRIDE the config
-  docusaurus-plugin-content-blog/        # mirrors blog/ — the translated articles
-    YYYY/MM/DD/<slug>/index.md
-    YYYY/MM/DD/<slug>/index.md.translation.json   # source hash + the English text at that time
-  docusaurus-plugin-content-pages/       # mirrors src/pages/
-```
-
-The six pieces that carry it, and the invariant each protects:
-
-- **`plugins/translations-manifest-plugin/`** — the single source of truth for "is this article
-  translated?". Docusaurus's i18n **falls back to the English source** when a translation is
-  missing, so a `/fr/` route existing proves nothing. Never infer the answer another way.
-- **`plugins/i18n-seo-guard/`** — `noindex` + `canonical` + `data-pagefind-ignore` on untranslated
-  `/fr/` pages, and strips the `hreflang=fr` alternate from their English counterparts. Without it
-  the locale publishes 256 English pages under French URLs.
-- **`plugins/remark-i18n-assets/`** — **must stay first** in `beforeDefaultRemarkPlugins`, for both
-  `blog` and `pages`. `files/` and `images/` (84 MB) are never duplicated under `i18n/`.
-- **`src/components/Blog/utils/translations.ts`** — `isTranslated()` ("readable here", always true
-  on `en`) and `hasTranslationIn()` ("a translation exists") are **different questions**.
-  Conflating them put a French flag on all 257 English articles.
-- **`src/components/Blog/utils/posts.ts`** — `useBlogMetadata()`, not `getBlogMetadata()`, in any
-  rendering component. It filters the corpus **and** overlays the translated title/description.
-- **`static/.htaccess` + `src/theme/NavbarItem/LocaleDropdownNavbarItem/`** — a browser announcing
-  French **first** is 302'd from `/page` to `/fr/page`; the dropdown writes a `locale` cookie on an
-  explicit choice, and that cookie switches the rule off. The rule excludes `/fr/`, every path with
-  a file extension (feeds, `.md` mirrors, `llms.txt`, sitemap) and the asset trees. Posed once the
-  corpus was 257/257 translated — never before, see TODO 0124. `deploy.yml` asserts the `!^/fr/`
-  loop guard survives in **both** `.htaccess` copies; without it the French copy self-redirects
-  forever. Verified against a real Apache, not by reading: `docker run httpd:alpine` + a fixture.
-
-Assets stay with the English source; only `title`, `description` and `language` differ in a
-translation's front matter — `slug`, `series`, `tags` and `date` are copied byte for byte, because
-translating a `slug` breaks the URL and translating a `series` orphans the article.
-
-Translation tooling: `scripts/translate-post.mjs` + `lib/translate-{contract,validate,hash,anchors}.mjs`.
-The validator (10 checks) is what makes it trustworthy — prompt discipline alone lands around 90%.
-
-**Build one locale at a time**: use `.claude/scripts/safe_build.sh <logfile>`. Two concurrent
-builds wipe each other's output and the failure looks exactly like a code bug.
+`i18n/fr/` mirrors `blog/` and `src/pages/`; assets stay with the English source. A missing
+translation **falls back to English**, so a `/fr/` route existing proves nothing. Never translate
+`slug`, `series`, `tags` or `date`. Build one locale at a time, with
+`.claude/scripts/safe_build.sh <logfile>`. Details: `.claude/rules/i18n-architecture.md`.
 
 ### Components
 
@@ -189,114 +111,15 @@ Governance rules in `AGENTS.md` — treat as binding.
 
 ### Scripts
 
-`scripts/` holds Node.js utilities:
+`scripts/` holds the Node.js and Bash utilities behind the yarn scripts and shell functions (links,
+ELI5, questions, snippet lint, image library, AnythingLLM search). What each does, and its traps:
+`.claude/rules/scripts.md` — read it before running or editing one.
 
-- `internal-link-opportunities.mjs` — powers `yarn links:audit` / `yarn links:check`.
-- `generate-eli5.mjs` / `bulk-eli5.mjs` / `check-eli5-freshness.mjs` — ELI5 snippet annotations,
-  generated through the **Anthropic API** (`ANTHROPIC_API_KEY`) by default. `--backend ollama`
-  swaps in the local model (`lib/eli5-backend.mjs`, the only place that differs between the two):
-  free, no key, grammar-constrained, and — measured on 30 snippets × 2 locales — factually
-  accurate, at the same volume and coverage. What it does not do is obey the prompt's *skip*
-  list: it annotates self-evident imports, explains to a peer rather than to a junior, and its
-  coverage swings run to run (4 runs on one 22-line file: 2, 2, 3 and 5 annotations). So it is
-  for iterating on the prompt, never for publishing (bench in TODO 0131). It writes the real
-  sidecar, exactly like the paid backend — the safety net is **provenance, not refusal**:
-  `check-eli5-freshness.mjs` has a third pass that lists every published sidecar whose `model` is
-  not a `claude-*` one, and fails `--strict` on it. That pass is what makes the local backend safe
-  to use, because `sourceHash` cannot see the problem: the source never changed, so a locally
-  regenerated sidecar reads as perfectly fresh. Regenerating one properly is `eli5 <file> --force`,
-  the command the checker prints.
-  `hashSource()` is backend-independent, so switching never invalidates an existing sidecar.
-  Bare `eli5` prints its help — the corpus-wide run is `eli5 --all`. The checker answers
-  two questions: **freshness** (walk the sidecars, compare each recorded hash to its source) and
-  **coverage** (walk the published `<Snippet source>` and report the ones with no sidecar at all).
-  Only the first half existed until 2026-09-18, which is why two articles shipped un-annotated
-  through every pre-commit run — a sidecar that does not exist appears in no `git ls-files`
-  listing. A snippet deliberately left unannotated carries `{"excluded": true}` as its sidecar;
-  `lib/i18n-eligibility.mjs` honours that marker too, so the refusal is never resurrected in `fr`.
-- `lint-snippets.mjs` + `lib/snippet-lint-{normalize,dispatch,judge}.mjs` — the two-pass lint of
-  the ~1000 published `blog/**/files/`. **Pass 1** (`snippets`) runs 6 linters in containers fed by
-  stdin — never a bind mount, because of the DooD trap — and is blocking on `error`. **Pass 2**
-  (`snippets judge`, TODO 0137) is an Ollama judge for the class no linter sees: a file that is
-  perfectly valid and simply obsolete (`docker-compose` v1, `apt-key add`, `MAINTAINER`). It is
-  opt-in, ~1.4 h over the corpus, `severity: "suggestion"`, and **never affects the exit code** —
-  a verdict is a proposal to read. The two passes are independent: each carries its own hash in
-  `scripts/.snippet-lint.json`, and pass 2 additionally re-runs on a `JUDGE_PROMPT_VERSION` bump, so
-  editing the prompt costs a judge sweep and never a 447-container one. Absent Ollama, `CI` or
-  `OLLAMA_DISABLE=1` → pass 2 skips and pass 1 continues.
-- `lib/snippet-scan.mjs` — the single implementation of "find every `<Snippet>`/`<Terminal>`
-  `source=` in the corpus", shared by `check-snippet-sources.mjs` and the coverage pass above.
-  The part that must not be re-hand-rolled is `blankOutCodeSpans`: several articles **document**
-  the component inside backticks, and a scan that counts those reports 15 dangling references on
-  a corpus that has zero.
-- `library-sort.mjs` + `lib/library-{index,vision}.mjs` — the `library` command. Sorts the image
-  library with **local AI only**: Ollama vision (`code-quality`, ~8 s/image) names, tags (EN+FR)
-  and files each image under `static/img/library/<category>/`, rembg (container, stdin) cuts
-  `sticker`s out to transparent PNG. Sources: `.library/inbox/`, unindexed `library/` files, and
-  the unreferenced subfolders of `static/img/meerkat/` — whose **root and `emojis/` stay put**
-  (`/map` reads `emojis/` whole). Duplicates = dHash pre-selection **and** a local pixel-diff
-  test, because a variant (same scene, other score) is not a duplicate. Moves from `meerkat/`
-  get 301s in `static/img/meerkat/.htaccess`. The search lives in `static/img/index.php`
-  (client-side over `index.json`; GET/HEAD only, `q` whitelisted to 30 chars); test it with
-  `gallery`, since the dev server never runs PHP.
-- `generate-icon-bundle.mjs` — icon bundle.
-- `lib/anythingllm.mjs` — vector search against the local AnythingLLM workspaces (`blog`,
-  `blog-fr`), **no chat model involved**. Three optional consumers: the specificity marks of
-  `questions review` (●/◐/○, `g`, `--generic`), the *meaning* signal of `links:check`, and
-  `ai-related.mjs` (used by `/suggestions:add`). `connect()` returns null under `CI`, with the
-  container stopped or with `ANYTHINGLLM_DISABLE=1` — every consumer must then behave exactly as
-  without it. The indexer's state file is not proof an article is searchable (a failed
-  vectorization is still recorded): check that it comes up for its own title. The embedder
-  (`mxbai-embed-large`) is English-trained — French marks run about 2.5× noisier.
-- `generate-questions.mjs` — "Ask my blog" questions through **Ollama directly**, not AnythingLLM:
-  `code-quality` (muse-glimmer-1.5:30b since 2026-12-23, thinking, ≈ 45 s/article) for both
-  locales — the tier was chosen, on the previous model (qwen3.8:27b, ≈ 30-36 s), by a blind
-  bench on 2026-09-23 over `code-fast`, `think: false` and `task-tiny` (which collapses on long
-  articles).
-- `lib/cheatsheet-hint.mjs` — every "fix it with…" line a script prints goes through its `cmd()`,
-  so the hint names the cheatsheet function (`questions --force <file>`) rather than the yarn
-  script underneath it. It falls back to `yarn <script>` when no **exactly equivalent** function
-  exists, and reads availability from the helpers' own `# @cmd` annotations — renaming a function
-  restores the yarn wording instead of advertising a command that is gone. Under `CI` it always
-  prints the yarn form: `helpers/` is in the checkout there too, but no runner sources it.
+### Devcontainer shell commands
 
-### Devcontainer shell commands (`interactive.sh`)
-
-The 23 shell commands of the startup cheatsheet (`start`, `translate`, `run_ci`, …) are **not** in
-`interactive.sh` itself — that file is only a launcher. One module per cheatsheet category:
-
-```text
-.devcontainer/scripts/
-  interactive.sh          # launcher: resolves helpers/ relative to itself, sources it, exports, calls welcome
-  helpers/
-    _cheatsheet.sh        # welcome() + the double awk that parses the @cat/@cmd/@desc annotations
-    server.sh             # start, start_fr, static
-    maintenance.sh        # build, upgrade, check, format
-    metadata.sh           # tags, yaml, links
-    ollama.sh             # eli5, faq, questions
-    anythingllm.sh        # ai-index, ai-search, ai-related, ai-index-fr, ai-search-fr
-    ci.sh                 # run_ci, _run_ci_build_sanity, _run_ci_links
-    translation.sh        # translate
-    library.sh            # library, gallery
-```
-
-A function that duplicates a yarn script should also be declared in `scripts/lib/cheatsheet-hint.mjs`,
-so the scripts' own hints point at it.
-
-Adding a command means adding it to the matching module with its three `# @cat` / `# @cmd` /
-`# @desc` annotation lines — `welcome` scans every module, so it appears in the cheatsheet on its
-own — plus one `export -f` line in the launcher, which is the deliberate single list of the public
-surface.
-
-Two things break silently if forgotten, because **the file is loaded from two different paths**
-(`/usr/local/bin/interactive.sh`, copied into the image, sourced by `docker-entrypoint.sh`; and the
-bind-mounted `.devcontainer/scripts/interactive.sh`, sourced from `.bashrc` by `postCreateCommand`):
-
-- the `COPY` in `Dockerfile` takes the **folder** `.devcontainer/scripts/`, never the single file;
-- `.dockerignore` excludes `.devcontainer/`, so `helpers/` needs its own `!` re-inclusion line.
-
-Get either wrong and the image ships a launcher with no modules — every shell in it starts on an
-empty cheatsheet. `welcome` listing 23 commands in 8 categories is the fastest check.
+One module per category in `.devcontainer/scripts/helpers/`, loaded by `interactive.sh`. `welcome`
+prints the everyday commands, `welcome all` every one. Adding or renaming one:
+`.claude/rules/devcontainer-shell.md`.
 
 ### TODO backlog
 
@@ -317,61 +140,14 @@ These files are loaded at conversation start; run `/refresh` to update them afte
 
 ## Agents, commands, skills, rules — how they connect
 
-- **Agents** (`./claude/agents/`) are read-only reviewers run as isolated subagents. Each is only
-  reachable through a matching slash command — there is no other discovery path.
-- **Commands** (`./claude/commands/`) are the only self-discoverable layer (`/` autocompletes them).
-  Review commands wrap the matching agent; workflow commands (`/todos:run`, `/todos:add`, `/todos:plan`,
-  `/suggestions:add`, `/suggestions:write`, `/suggestions:iterate`, `/freshness`, `/links`, `/refresh`, `/review:reader`,
-  `/review:blog`, `/review:components`, `/review:tags`) drive direct implementation or batch processing.
-- **Skills** (`./claude/skills/`) are methodologies Claude loads by contextual trigger or because a
-  command/agent explicitly binds one. Never typed directly.
-- **Rules** (`./claude/rules/`) load deterministically off a `paths:` glob — every time a matching
-  file is touched. Each is a short DO/DON'T extract of its sibling skill, kept in context while
-  code is being written.
+- **Agents** (`.claude/agents/`): read-only reviewers, reached through a `/review:*` command.
+- **Commands** (`.claude/commands/`): what the author types; a review command wraps its agent.
+- **Skills** (`.claude/skills/`): methodologies, loaded by context or by a command/agent.
+- **Rules** (`.claude/rules/`): loaded when a file matching their `paths:` is read. Each names its
+  sibling skill, if any. Reference detail belongs here, not in this file, which every request pays for.
 
-### Command → agent → skill map
-
-| Command                         | Agent                                | Skill(s)                                                              |
-| ------------------------------- | ------------------------------------ | --------------------------------------------------------------------- |
-| `/review:bash`                  | `bash-best-practices-reviewer`       | `bash-best-practices`                                                 |
-| `/review:python`                | `python-best-practices-reviewer`     | `python-best-practices`                                               |
-| `/review:docker`                | `dockerfile-best-practices-reviewer` | `dockerfile-best-practices`, `devcontainer-dockerfile-best-practices` |
-| `/docker-dive-optimization`     | *(none)*                             | `docker-image-slimming`                                               |
-| `/review:components`            | *(none)*                             | *(inline, see command)*                                               |
-| `/review:blog`                  | *(none)*                             | *(inline, see command)*                                               |
-| `/review:reader`                | *(none)*                             | `reader-first-docs`, `blog-post-structure`                            |
-| `/freshness`                    | *(none)*                             | *(inline, see command)*                                               |
-| `/links`                        | *(none)*                             | *(inline, see command)*                                               |
-| `/refresh`                      | *(none)*                             | *(inline, see command)*                                               |
-| `/todos:run`                    | *(none)*                             | `todo-authoring` (via lock scripts)                                   |
-| `/todos:add`                    | *(none)*                             | `todo-authoring`                                                      |
-| `/todos:plan`                   | *(none)*                             | *(inline, via `todo_parse_backlog.sh`)*                               |
-| `/suggestions:add`              | *(none)*                             | *(inline, see command)*                                               |
-| `/suggestions:write`            | *(none)*                             | `blog-post-structure`                                                 |
-| `/suggestions:iterate`          | *(none)*                             | `blog-post-structure`, `safe-install-commands`                        |
-| *(no command — loaded by rule)* | *(none)*                             | `safe-install-commands`                                               |
-| *(no command — contextual)*    | *(none)*                             | `shell-function-install`                                              |
-| `/review:tags`                  | *(none)*                             | *(inline, see command)*                                               |
-
-### Rule → skill map
-
-| Rule                                  | Paths                                                                          | Skill                     |
-| ------------------------------------- | ------------------------------------------------------------------------------ | ------------------------- |
-| `.claude/rules/markdown.md`           | `**/*.md`, `**/*.mdx`                                                          | `markdown-style`          |
-| `.claude/rules/bash.md`               | `**/*.sh`, `**/*.bash`, `**/.bash_aliases`                                     | `bash-best-practices`     |
-| `.claude/rules/python.md`             | `**/*.py`                                                                      | `python-best-practices`   |
-| `.claude/rules/install-commands.md`   | `**/*.md`, `**/*.mdx`                                                          | `safe-install-commands`   |
-| `.claude/rules/blog-prose.md`         | `blog/**`, `.unpublished/**`                                                   | `blog-post-structure`     |
-| `.claude/rules/i18n-locale-safety.md` | `plugins/**`, `src/theme/**`, `src/components/Blog/**`, `docusaurus.config.js` | *(none — self-contained)* |
-| `.claude/rules/build-verification.md` | `plugins/**`, `scripts/**`, `docusaurus.config.js`                             | *(none — self-contained)* |
-
-### Known gap
-
-`agents/reader-first-docs-reviewer.md` audits long-form docs (README, CONTRIBUTING) and uses the
-`reader-first-docs` skill, but has no corresponding command — it cannot be triggered via `/`.
-Note: `/review:reader` already handles *blog articles* via the same skill; this agent would
-cover *project docs*, a different scope. To activate it, add a `review/docs.md` (`/review:docs`)
-command.
+`agents/reader-first-docs-reviewer.md` (README, CONTRIBUTING) has no command yet; `/review:reader`
+covers blog articles only.
 
 ## OCI image labels (for `/review:docker`)
 
