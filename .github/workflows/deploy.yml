@@ -125,6 +125,8 @@ jobs:
 
       # A broken sitemap or feed is worse than a late deploy, and far more
       # annoying to undo once 3000 files have landed on the server.
+      # Mirrored by _run_ci_build_sanity in .devcontainer/scripts/helpers/ci.sh, so
+      # that `run_ci build` applies the same gate locally: change both together.
       - name: Sanity-check the build
         run: |
           set -euo pipefail

@@ -274,7 +274,7 @@ The 23 shell commands of the startup cheatsheet (`start`, `translate`, `run_ci`,
     metadata.sh           # tags, yaml, links
     ollama.sh             # eli5, faq, questions
     anythingllm.sh        # ai-index, ai-search, ai-related, ai-index-fr, ai-search-fr
-    ci.sh                 # run_ci, _run_ci_links
+    ci.sh                 # run_ci, _run_ci_build_sanity, _run_ci_links
     translation.sh        # translate
     library.sh            # library, gallery
 ```

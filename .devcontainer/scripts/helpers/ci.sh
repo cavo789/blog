@@ -18,7 +18,7 @@ function run_ci() {
     local -a opt_names=(all build e2e format hooks links lint)
     local -a opt_descs=(
         "run every check below, in order (stops at first failure)"
-        "deploy.yml — production build (yarn clear && yarn build)"
+        "deploy.yml — production build (yarn clear && yarn build) + sanity-check of build/"
         "quality.yml — Playwright smoke/hydration test against build/ (needs 'build' first)"
         "local-only — yarn format:check (Prettier)"
         "pre-commit — trailing-whitespace, typos, markdownlint, eslint, prettier, snippets, freshness"
@@ -85,7 +85,7 @@ function run_ci() {
             printf '\033[1;34m▶ deploy.yml — production build\033[0m\n'
             # `yarn clear` (not `yarn docusaurus clear`): the package.json script also
             # wipes .docusaurus-dev/, so a stale MDX cache can't mask a regression here.
-            yarn clear && yarn build
+            yarn clear && yarn build && _run_ci_build_sanity
             ;;
         e2e)
             # No auto-build here: `run_ci build` is a distinct, explicit step (and
@@ -107,6 +107,58 @@ function run_ci() {
             return 1
             ;;
     esac
+}
+
+# Internal helper for `run_ci build`. Mirrors the "Sanity-check the build" step
+# of deploy.yml, messages included — keep the two in sync. The reasons behind each
+# check are documented there. The optional argument is the build folder to inspect.
+function _run_ci_build_sanity() {
+    local build_dir="${1:-build}"
+
+    printf '\033[1;34m▶ deploy.yml — sanity-check of %s/\033[0m\n' "${build_dir}"
+
+    # Every directory under i18n/ is a locale built into build/<locale>/.
+    local -a locales=()
+    local dir
+    for dir in i18n/*/; do
+        locales+=("$(basename "${dir}")")
+    done
+
+    local out file
+    for out in "${build_dir}" "${locales[@]/#/${build_dir}/}"; do
+        for file in index.html 404.html sitemap.xml blog/rss.xml; do
+            if [[ ! -s "${out}/${file}" ]]; then
+                printf "❌ %s is missing or empty — refusing to deploy\n" "${out}/${file}" >&2
+                return 1
+            fi
+        done
+
+        if command -v xmllint >/dev/null 2>&1; then
+            xmllint --noout "${out}/sitemap.xml" "${out}/blog/rss.xml" || return 1
+        else
+            python3 -c 'import sys, xml.dom.minidom; [xml.dom.minidom.parse(p) for p in sys.argv[1:]]' \
+                "${out}/sitemap.xml" "${out}/blog/rss.xml" || return 1
+        fi
+    done
+
+    local locale htaccess
+    for locale in "${locales[@]}"; do
+        if ! grep -q "^ErrorDocument 404 /${locale}/404.html" "${build_dir}/${locale}/.htaccess"; then
+            printf "❌ %s does not point at /%s/404.html — refusing to deploy\n" \
+                "${build_dir}/${locale}/.htaccess" "${locale}" >&2
+            return 1
+        fi
+
+        for htaccess in "${build_dir}/.htaccess" "${build_dir}/${locale}/.htaccess"; do
+            if ! grep -qF "RewriteCond %{REQUEST_URI} !^/${locale}(/|\$)" "${htaccess}"; then
+                printf "❌ %s carries no /%s/ loop guard for the language redirect — refusing to deploy\n" \
+                    "${htaccess}" "${locale}" >&2
+                return 1
+            fi
+        done
+    done
+
+    printf "✅ %s/ passes the deploy.yml sanity-check\n" "${build_dir}"
 }
 
 # Internal helper for `run_ci links`. Mirrors the internal-links job in

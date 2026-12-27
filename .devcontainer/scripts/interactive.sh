@@ -73,6 +73,7 @@ export -f ai-related
 export -f ai-index-fr
 export -f ai-search-fr
 export -f run_ci
+export -f _run_ci_build_sanity
 export -f _run_ci_links
 export -f welcome
 

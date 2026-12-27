@@ -3,7 +3,7 @@
 - **Priority**: Low
 - **Batch**: deploy-pipeline
 - **Depends**: —
-- **Files**: `.devcontainer/scripts/interactive.sh`, `.github/workflows/deploy.yml`
+- **Files**: `.devcontainer/scripts/helpers/ci.sh`, `.github/workflows/deploy.yml`
 
 ## Problème
 
@@ -19,7 +19,7 @@ vert localement, puis échouerait (ou pire, réussirait à moitié) une fois pou
 
 ## Solution
 
-Ajouter dans `.devcontainer/scripts/interactive.sh` une fonction `_run_ci_build_sanity` (ou
+Ajouter dans `.devcontainer/scripts/helpers/ci.sh` une fonction `_run_ci_build_sanity` (ou
 inline dans le case `build` de `run_ci`), copiant la logique du step `deploy.yml` :
 
 ```bash
@@ -42,6 +42,9 @@ donc pas reproductible localement).
 
 `xmllint` n'est pas listé dans le Dockerfile devcontainer — vérifier s'il est déjà présent via
 une dépendance transitive avant d'envisager de l'ajouter ; sinon le fallback Python suffit.
+
+**À jour au 2026-12-27** : `deploy.yml` contrôle désormais chaque locale (`build/` et
+`build/<locale>/`) et vérifie aussi `404.html`. Partir du step actuel, pas de l'extrait ci-dessus.
 
 ## Risque
 
