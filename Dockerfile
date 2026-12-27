@@ -19,7 +19,7 @@ ARG APP_HOME="/opt/docusaurus"
 # ─────────────────────────────────────────────────────────────
 # 🧱 Base Image: Devcontainer Node.js environment
 # ─────────────────────────────────────────────────────────────
-FROM node:20-bookworm-slim AS base
+FROM node:24-bookworm-slim AS base
 
 # Install bash and bash-completion (required for Devcontainer shell features)
 ENV DEBIAN_FRONTEND=noninteractive
