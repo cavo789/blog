@@ -1,26 +1,24 @@
 #!/usr/bin/env bash
 set -o nounset -o errexit -o pipefail
 
-# Load helper functions from the Docker image (so if you change
-# the interactive.sh, you'll need to rebuild the Docker image)
-source "/usr/local/bin/interactive.sh"
-
-# Use the project-committed mkcert CA so certs survive container rebuilds.
-# The CA lives in .devcontainer/mkcert-ca/ and is mounted from the host.
-CAROOT="${APP_HOME:-/opt/docusaurus}/.devcontainer/mkcert-ca"
+# Local mkcert CA: generated on first boot in .devcontainer/mkcert-ca/ (bind mount, so it survives
+# container rebuilds). Never commit it: whoever holds rootCA-key.pem can forge a certificate for any
+# site on every machine that trusts this CA.
+APP_DIR="${APP_HOME:-/opt/docusaurus}"
+CAROOT="${APP_DIR}/.devcontainer/mkcert-ca"
 export CAROOT
+CERT_DIR="${APP_DIR}/.config/certs"
 
-if [[ -f "${CAROOT}/rootCA.pem" ]]; then
-    mkcert -install 2>/dev/null || true
+mkdir -p "${CAROOT}" "${CERT_DIR}"
+mkcert -install 2>/dev/null || true
 
-    # Regenerate SSL certs if missing or if they don't cover 127.0.0.1
-    if [[ ! -f "${APP_HOME:-/opt/docusaurus}/.config/certs/localhost.pem" ]] || \
-       ! openssl x509 -in "${APP_HOME:-/opt/docusaurus}/.config/certs/localhost.pem" -noout -text 2>/dev/null | grep -q "127.0.0.1"; then
-        mkdir -p "${APP_HOME:-/opt/docusaurus}/.config/certs"
-        cd "${APP_HOME:-/opt/docusaurus}/.config/certs"
-        mkcert -key-file localhost-key.pem -cert-file localhost.pem localhost 127.0.0.1
-    fi
+# (Re)generate the certificate if it is missing, not signed by this CA, or lacks 127.0.0.1
+if ! openssl verify -CAfile "${CAROOT}/rootCA.pem" "${CERT_DIR}/localhost.pem" >/dev/null 2>&1 ||
+    ! openssl x509 -in "${CERT_DIR}/localhost.pem" -noout -text 2>/dev/null | grep -q "127.0.0.1"; then
+    mkcert -key-file "${CERT_DIR}/localhost-key.pem" -cert-file "${CERT_DIR}/localhost.pem" localhost 127.0.0.1
 fi
+
+cd "${APP_DIR}"
 
 # Run Docusaurus in the background
 HTTPS=true \
