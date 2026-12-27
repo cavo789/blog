@@ -12,7 +12,6 @@
   "workspaceFolder": "/opt/docusaurus",
   "mounts": [
     "source=../.devcontainer/history/.bash_history,target=/home/node/.bash_history,type=bind",
-    "source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind",
     "source=${localEnv:HOME}/.zsh/fns,target=/home/node/.zsh/fns,type=bind",
     "source=${localEnv:HOME}/tools,target=/home/node/tools,type=bind"
   ],
