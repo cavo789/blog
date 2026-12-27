@@ -135,6 +135,7 @@ RUN set -eux && \
         "${HOME_FOLDER}/.vscode-server/extensions" \
         "${HOME_FOLDER}/.vscode-server/data/Machine" \
         "${HOME_FOLDER}/.cache/yarn/v6" \
+        "${HOME_FOLDER}/.cache/pre-commit" \
         "${HOME_FOLDER}/.claude" && \
     mkdir -p -m 700 "${HOME_FOLDER}/.ssh"
 

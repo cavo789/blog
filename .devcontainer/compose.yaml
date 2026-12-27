@@ -19,6 +19,7 @@ services:
       - vscode-server:/home/node/.vscode-server
       - vscode-extensions:/home/node/.vscode-server/extensions
       - yarn-cache:/home/node/.cache/yarn/v6
+      - pre-commit-cache:/home/node/.cache/pre-commit
       - claude-config:/home/node/.claude
       # Never the whole ~/.ssh: private keys stay on the host, VS Code forwards the SSH agent.
       # Declared here and not in devcontainer.json, whose `readonly` is dropped with Compose.
@@ -71,4 +72,5 @@ volumes:
   vscode-server:
   vscode-extensions:
   yarn-cache:
+  pre-commit-cache:
   claude-config:

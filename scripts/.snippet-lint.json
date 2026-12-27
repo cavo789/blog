@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T21:53:11.937Z",
+  "generatedAt": "2026-12-27T17:23:28.805Z",
   "excluded": {
     "blog/2024/03/02/vscode-tabnine/files/customer.php": "deliberately unfinished: the article's subject is what Tabnine predicts next",
     "blog/2024/07/28/linux-compare-two-versions-of-the-same-script/files/console_v2.part2.sh": "outline: empty function bodies, the article shows the structure not the implementation",
@@ -508,50 +508,6 @@
         }
       ]
     },
-    ".unpublished/navi/files/docker.cheat": {
-      "hash": "5652048a4db67705a2834f610ed361c8ea0b89cf",
-      "language": null,
-      "linter": null,
-      "unsupportedReason": ".cheat — no linter wired",
-      "diagnostics": []
-    },
-    ".unpublished/navi/files/Dockerfile": {
-      "hash": "a08d3525160ec055592c35029a39b8ff2b4106d0",
-      "language": "dockerfile",
-      "linter": "hadolint",
-      "diagnostics": [
-        {
-          "severity": "warning",
-          "line": 5,
-          "code": "DL3008",
-          "message": "Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`"
-        },
-        {
-          "severity": "warning",
-          "line": 5,
-          "code": "DL3015",
-          "message": "Avoid additional packages by specifying `--no-install-recommends`"
-        },
-        {
-          "severity": "warning",
-          "line": 17,
-          "code": "DL4006",
-          "message": "Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
-        },
-        {
-          "severity": "warning",
-          "line": 24,
-          "code": "DL3059",
-          "message": "Multiple consecutive `RUN` instructions. Consider consolidation."
-        },
-        {
-          "severity": "warning",
-          "line": 91,
-          "code": "SC2028",
-          "message": "echo may not expand escape sequences. Use printf."
-        }
-      ]
-    },
     ".unpublished/oha-http-load-testing/files/compose.yaml": {
       "hash": "ec814de69ee87ddc57218cef79fbbd62734efe2d",
       "language": "yaml",
@@ -591,7 +547,7 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-ask/files/ai-ask.zsh": {
-      "hash": "fd0464bf4b30f430caab2f9bc7a83668c46fb128",
+      "hash": "0072ba6e0e48a86560ff479c05c4db71328cecc4",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -612,7 +568,7 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-ci/files/ai-ci.zsh": {
-      "hash": "fe133f04c08fd3b30ca2db4c6d263490ff98fe8f",
+      "hash": "c65d4cd14f188811c12c3868fdde962b9f0642d4",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -640,7 +596,7 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-diff/files/ai-diff.zsh": {
-      "hash": "797eb4c32f131cd0318fa58bdc7780f20e472905",
+      "hash": "184ea44a82008b6041628a161c8e67d1e0bc4a43",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -680,14 +636,14 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-fix/files/ai-fix.zsh": {
-      "hash": "becf5fb55c84b296d7553236def8753efc9340f2",
+      "hash": "36beb001c35a33e677c03f9c5c50fd333af812e1",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-fix/files/terminal_fix.txt": {
-      "hash": "ee789788c97184b63055b97d36c650244baa81fd",
+      "hash": "51ca9b6195f0911da12fabf320dd28682c884ab4",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -701,14 +657,14 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-standup/files/ai-standup.zsh": {
-      "hash": "53a5eb6ee5e2c6966e8bb3bde46dedea07f896af",
+      "hash": "d59afacd320d88e87214fe3d4e79f2dfcc47ce2b",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
       "diagnostics": []
     },
     ".unpublished/ollama-ai-standup/files/terminal_standup.txt": {
-      "hash": "97f5094ebafa7dc32369e64e05a3726a63a5a188",
+      "hash": "fb713c8d0a53c7a73b5e2d0e5de3887d4cd560b9",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -722,7 +678,7 @@
       "diagnostics": []
     },
     ".unpublished/ollama-ai-translate/files/ai-translate.zsh": {
-      "hash": "780b4c20efa2a1ea654345c7bff8eb59672c2be3",
+      "hash": "4045b74ff0d83215ec80fe429209fd3efde51e88",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -5154,6 +5110,13 @@
       "unsupportedReason": "makefile — no linter wired",
       "diagnostics": []
     },
+    "blog/2024/10/18/docker-joomla-restore-jpa/files/terminal_import_powershell.txt": {
+      "hash": "2a739fd5c09f1d0627749858f79f6bea80ce4306",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
     "blog/2024/10/18/docker-joomla-restore-jpa/files/terminal-1.txt": {
       "hash": "cae0a02cb016c9d953bc0560b72e79836b84647a",
       "language": null,
@@ -5169,7 +5132,7 @@
       "diagnostics": []
     },
     "blog/2024/10/18/docker-joomla-restore-jpa/files/terminal-3.txt": {
-      "hash": "747b63112cf765716a2eb676710f2de439a99284",
+      "hash": "ede8b42f7d4559d9220915bf9ad04f5805b0a1aa",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -6199,6 +6162,13 @@
       "language": null,
       "linter": null,
       "unsupportedReason": ".cs — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2025/04/18/oracle-dotnet-nodejs-php-python/files/main.js": {
+      "hash": "347bcd059a1ee6f1b0bf824f916a7a41e20da09c",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".js — no linter wired",
       "diagnostics": []
     },
     "blog/2025/04/18/oracle-dotnet-nodejs-php-python/files/main.php": {
@@ -8774,7 +8744,7 @@
       "diagnostics": []
     },
     "blog/2026/08/03/ollama-test-generator/files/ai-test.zsh": {
-      "hash": "4a9a45d7a0fc604dc663a9df37b71bac81bcdcc0",
+      "hash": "8e853b765d9e4b4026c00372d20908eab0a71159",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -8840,21 +8810,21 @@
       "diagnostics": []
     },
     "blog/2026/08/10/ollama-git-precommit/files/ai-commit.zsh": {
-      "hash": "6b82688883eaed3e5c0badd2fb8d54776c1054c4",
+      "hash": "02cc601ab09a3d6fbf6d75dea3d126fac2247272",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
       "diagnostics": []
     },
     "blog/2026/08/10/ollama-git-precommit/files/ai-review.zsh": {
-      "hash": "3b230a2a16ca82a6cd9fb525427d05c5c18d1f9c",
+      "hash": "e1ef8e1107c1824247e4b1a6276fef938bfa6b26",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
       "diagnostics": []
     },
     "blog/2026/08/10/ollama-git-precommit/files/ai-secrets.zsh": {
-      "hash": "1c17872e610f17b153924d9137186f548dfd25fa",
+      "hash": "0c0515d71df2dba6920d119ad1d162a6434a503a",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -8903,7 +8873,7 @@
       "diagnostics": []
     },
     "blog/2026/08/17/anythingllm-chat-with-your-docs/files/ai-blog-search.zsh": {
-      "hash": "1cb1a0736a0af97e6becd6ed8a5875f7e4687ef8",
+      "hash": "6d381f5f3bc2196c54f87650caacde09e9dc0ec2",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -9018,7 +8988,7 @@
       "diagnostics": []
     },
     "blog/2026/08/28/claude-code-workflow/files/settings-hooks-example.json": {
-      "hash": "36d834bff8eb3fae24135c1686895c4d001db706",
+      "hash": "6fa57fa58d15ed67212a0751afc2298f00fdeb99",
       "language": "json",
       "linter": "json-parse",
       "diagnostics": []
@@ -9114,7 +9084,7 @@
       "diagnostics": []
     },
     "blog/2026/09/03/lazydocker/files/build.txt": {
-      "hash": "3747403c4356f5c69623c89c9b08379046576892",
+      "hash": "09d36f3ee5980fe11c2caefc6ce930c93509e978",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9133,7 +9103,7 @@
       "diagnostics": []
     },
     "blog/2026/09/03/lazydocker/files/Dockerfile": {
-      "hash": "d4752e84368934bfea0c345caa5a80ed20b9c1d6",
+      "hash": "dccad61bd6b1ae34cf92f57843ed1c0323c26b06",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -9224,19 +9194,19 @@
       "diagnostics": []
     },
     "blog/2026/09/17/docling/files/Dockerfile": {
-      "hash": "ea321bef9656088e00a19473df206479d8f5534c",
+      "hash": "3dad807cf267d57709f18d9104af819e99fa5c65",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
         {
           "severity": "warning",
-          "line": 21,
+          "line": 22,
           "code": "DL3008",
           "message": "Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`"
         },
         {
           "severity": "warning",
-          "line": 63,
+          "line": 66,
           "code": "DL3066",
           "message": "Non-numeric user-id may not be resolvable by host system"
         }
@@ -9249,7 +9219,7 @@
       "diagnostics": []
     },
     "blog/2026/09/17/docling/files/docling-convert.sh": {
-      "hash": "3b379edbb12320307ad51713856b5c80e731c8a3",
+      "hash": "d136a909b13269f9c8b37b3c3f8bc6b68f8c1f97",
       "language": "shell",
       "linter": "shellcheck",
       "diagnostics": []
@@ -9304,14 +9274,14 @@
       "diagnostics": []
     },
     "blog/2026/09/21/ollama-ai-docs/files/ai-summarize.zsh": {
-      "hash": "8e8ede8d268fe44269555bf522443b06df777e99",
+      "hash": "cc631e71c10e8976547a4869c71c27d6dc340d70",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
       "diagnostics": []
     },
     "blog/2026/09/21/ollama-ai-docs/files/ai-translate.zsh": {
-      "hash": "2bc3ab09ca65fe116a652edd6787d32ac707ea78",
+      "hash": "992d44d10b58da0de755d0d0cf1ed72b6b60d371",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -9345,7 +9315,7 @@
       "diagnostics": []
     },
     "blog/2026/09/24/docker-dive/files/dive-ci-config.yaml": {
-      "hash": "b49da73d6e163d7d868991307702265c3d0071c9",
+      "hash": "a6fba440903de3183fc6e60537c762b8af83c8f5",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -9412,7 +9382,7 @@
       "diagnostics": []
     },
     "blog/2026/09/24/docker-dive/files/Dockerfile.scratch": {
-      "hash": "05eeb6bd48f6f240320405bffd7b652d8be89942",
+      "hash": "c214e7189d7829b5c1e70c1ae5ce27c1ac230b2c",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": []
@@ -9492,29 +9462,64 @@
       "unsupportedReason": ".go — no linter wired",
       "diagnostics": []
     },
+    "blog/2026/09/24/docker-dive/files/terminal_build_bad.txt": {
+      "hash": "3b6fa03d8a2bcf0478b9b90e56ecb8bbfd2a52f5",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/09/24/docker-dive/files/terminal_build_multistage.txt": {
+      "hash": "76699ac689348055d2ba35fdbf3e72082f71455d",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/09/24/docker-dive/files/terminal_build_scratch.txt": {
+      "hash": "d77fabbdc01e3d557e813b785d3a656201af7947",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/09/24/docker-dive/files/terminal_build_v2.txt": {
+      "hash": "98c961fc5dc5f1fe2ec4aa81cbf557b401e30bbb",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/09/24/docker-dive/files/terminal_build_v3.txt": {
+      "hash": "ef53e4455a47783945c23e5d2ccbbc0d6ccd5828",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
     "blog/2026/09/24/docker-dive/files/terminal_dive_bad.txt": {
-      "hash": "ce2c6bebdccf97c5c56aab3b6e3114ddef5eb913",
+      "hash": "6e006c5ad67b24aa3ed3ff3dcabdfd7c027ed07e",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/09/24/docker-dive/files/terminal_dive_multistage.txt": {
-      "hash": "f3245ab7e381a76a2b5618bab98cd14bfeeb04cb",
+      "hash": "97a8d6ec7a0ec48eace28ec8e6ca55020520c202",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/09/24/docker-dive/files/terminal_dive_scratch.txt": {
-      "hash": "e613de402e5228a3247490a77500c3b3a5150d2c",
+      "hash": "a3a2556908306816ba43cfc78f758c0880acd785",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/09/24/docker-dive/files/terminal_dive_v2.txt": {
-      "hash": "a3a6d0454ae329a14647c2af43de61c4e6739e6e",
+      "hash": "4876f6ab701c7328a8f249b74c8d07cd08a631f3",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9527,7 +9532,7 @@
       "diagnostics": []
     },
     "blog/2026/09/28/docusaurus-ask-my-blog/files/generate_demo.txt": {
-      "hash": "0b77b7974d02cab645e5ab01676ebd6f34f8938d",
+      "hash": "cc2aa0f4b0f0cc48bb8949fd5fa60770eef2bc6e",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9583,7 +9588,7 @@
       "diagnostics": []
     },
     "blog/2026/10/15/ollama-ai-diagram/files/ai-diagram.zsh": {
-      "hash": "95e63378a79b54ac7126a4525575e07de6c86f14",
+      "hash": "55dbfbb8b3319be9292a79439550f77418c8831d",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -9616,7 +9621,7 @@
       "diagnostics": []
     },
     "blog/2026/10/19/linux-yq/files/Dockerfile": {
-      "hash": "1d6c2060ad0d8f816e29efbd31ac8b12a3ab463d",
+      "hash": "679d97fe4752af1d7614640bcb9e26b9b32f0cad",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -9660,7 +9665,7 @@
       "diagnostics": []
     },
     "blog/2026/10/22/ollama-ai-data/files/ai-data.zsh": {
-      "hash": "f57e763a69b43532d6cc9d92c4004ee72d8d5740",
+      "hash": "c11ecc697fdab18db934155997e672c28b43f45f",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -9687,7 +9692,7 @@
       "diagnostics": []
     },
     "blog/2026/10/26/open-webui-advanced/files/summarize-function.py": {
-      "hash": "c1fcbc01e8924fe06e85b99decd551de7f7996a1",
+      "hash": "cee069ac44340232562839538fb5e25dd59bf728",
       "language": "python",
       "linter": "ruff",
       "diagnostics": []
@@ -9837,7 +9842,7 @@
       "diagnostics": []
     },
     "blog/2026/11/09/duckdb-json-csv/files/Dockerfile": {
-      "hash": "83b6e18d8856318e9e010fe5c602492b0eb3e025",
+      "hash": "e6a8e883b4e332aabfbc04b3e6aeffb3d760f878",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [
@@ -9887,7 +9892,7 @@
       "diagnostics": []
     },
     "blog/2026/11/09/duckdb-json-csv/files/terminal_console.txt": {
-      "hash": "3b8fa9785a5d501a5b7ed96ee57ac0ca8b619331",
+      "hash": "7de72e124914e60227a3c313a7a40492fa699198",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -9921,7 +9926,7 @@
       "diagnostics": []
     },
     "blog/2026/11/12/ai-explain/files/ai-explain.zsh": {
-      "hash": "09eb59439e0a5a080c6e92dd6207990128ebb926",
+      "hash": "9453970c62773d0f3a4a3d4669a04895b37c12bc",
       "language": null,
       "linter": null,
       "unsupportedReason": "zsh — shellcheck has no zsh dialect",
@@ -10135,7 +10140,7 @@
       "diagnostics": []
     },
     "blog/2026/11/23/n8n-latest-ci-check/files/compose.yaml": {
-      "hash": "cc187929fe8f070c5ac101f65eef90eddbe3e1a2",
+      "hash": "63a471559bba4c2f4c4c2b6d0e1b921165ed1331",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -10649,28 +10654,198 @@
       "diagnostics": []
     },
     "blog/2026/12/24/ollama-modelfiles/files/terminal_create.txt": {
-      "hash": "a48cd03b9bead2029025558e887eed1f5c067459",
+      "hash": "811fbd1feca111d052ad3979a34daa7c1a791917",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
-    "blog/2026/12/24/ollama-modelfiles/files/terminal_docker_create.txt": {
-      "hash": "bfa9c0766d27bc99bfbd2e2637f072a1b6e128ec",
+    "blog/2026/12/24/ollama-modelfiles/files/terminal_demo_diff.txt": {
+      "hash": "fd092d5cc050700840ff6de7a3376892c82fd5fd",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/24/ollama-modelfiles/files/terminal_review.txt": {
+      "hash": "e57abf482081f0e2c4901732a71ce1cc9c8b41ec",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/12/24/ollama-modelfiles/files/terminal_update.txt": {
-      "hash": "ac41495f386e17fbd9c28a7ccd59728607b5880c",
+      "hash": "e5339b96611605c4d4a9a0fcb19c6ef677bc21bc",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2026/12/24/ollama-modelfiles/files/terminal_use.txt": {
-      "hash": "2ebe0cfdeb01644af3415e550a3a84ce1b33a8ab",
+      "hash": "bb6bd869d34aa3f4710a27f73f2ecd4194a6468c",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/config.yaml": {
+      "hash": "c053decfb501d7d82aa3bfaba1a35bbc27fe1f82",
+      "language": "yaml",
+      "linter": "yamllint",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/demo.cheat": {
+      "hash": "64b27ab59f87eec1fa01aee0ab310ea5788a6bc9",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".cheat — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/docker.cheat": {
+      "hash": "36832d1c3924a820b3c2bce8aea5e6595527a6ff",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".cheat — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/Dockerfile": {
+      "hash": "6502c8f6f566d42a728cda3464716e238bb57e05",
+      "language": "dockerfile",
+      "linter": "hadolint",
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "line": 5,
+          "code": "DL3008",
+          "message": "Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`"
+        },
+        {
+          "severity": "warning",
+          "line": 5,
+          "code": "DL3015",
+          "message": "Avoid additional packages by specifying `--no-install-recommends`"
+        },
+        {
+          "severity": "warning",
+          "line": 14,
+          "code": "DL4006",
+          "message": "Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+        },
+        {
+          "severity": "warning",
+          "line": 27,
+          "code": "SC2028",
+          "message": "echo may not expand escape sequences. Use printf."
+        }
+      ]
+    },
+    "blog/2026/12/28/navi/files/navi.zsh": {
+      "hash": "2c8c025ab322e912ecec9177ada92f3a78239422",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": "zsh — shellcheck has no zsh dialect",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_demo_repo_add.txt": {
+      "hash": "455d6166216439ee331dcd8cff61cb484d26d2f6",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_docker.txt": {
+      "hash": "e6fe6f92978baf5513e4ca0f067812ba87fb5b76",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_find_cheat.txt": {
+      "hash": "3611f68242902cb9f3020ee0d69d4f5d770ba4af",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_first_look.txt": {
+      "hash": "18d5661310ad563f39c18a4eb962c74571852cdc",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_install_binary.txt": {
+      "hash": "5c4b9638e5efb4a1679c5ba1544f066707229e50",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_install_brew.txt": {
+      "hash": "0daa4811a4e04fe33adb07deba01693d42a6b35f",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_install_cargo.txt": {
+      "hash": "04db34735bc0ce9f4695b68d88fa4f7d79d3c43d",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_install_fzf.txt": {
+      "hash": "a8297edac0a65b306db39fb261063b1765822f6d",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_navi_list.txt": {
+      "hash": "4c79ad32ac723767bc0352262017d9469f0fc6bf",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_navi_result.txt": {
+      "hash": "d4ac63a71e9bc322f07cc3adecceeb4511f18523",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_remove_cheats.txt": {
+      "hash": "edcf05aa57378b5baf32c179ebef09da85abf2ac",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_repo_add.txt": {
+      "hash": "ca40e5e192f53652044fa7d4a9b6b791f928aa18",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_repo_browse.txt": {
+      "hash": "65aadcc2bf721ab0eb9496874a3e916a75663029",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_verbose.txt": {
+      "hash": "4e62402f9f65bf02ce8fbf4a7be5315b6a85c25a",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": ".txt — no linter wired",
+      "diagnostics": []
+    },
+    "blog/2026/12/28/navi/files/terminal_version.txt": {
+      "hash": "b37546eb95ef1aa7143a4604c3096ec54a38f6ed",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",

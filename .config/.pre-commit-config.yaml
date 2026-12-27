@@ -57,29 +57,30 @@ repos:
       - id: markdownlint-cli2
         args: [--config, .config/.markdownlint-cli2.jsonc]
         types: [markdown]
-        # Run once with all files instead of being split into one process per
-        # CPU core (pre-commit's default) — avoids the banner/summary being
-        # repeated once per batch, which is what made the output so verbose.
-        require_serial: true
+        # Deliberately no `require_serial`: one process per CPU core is ~3x faster on --all-files,
+        # and noBanner/noProgress in .markdownlint-cli2.jsonc keep the output from repeating.
         # Internal files: memory, readmes, script docs, GitHub config, root README
         exclude: '^(\.claude/|\.github/|\.todos/|\.unpublished/|api|src/components/.+/readme\.md|plugins/.+/readme\.md|\scripts/|README\.md$|\.unpublished/.+/files/)'
 
-  # ── JS/JSX linting and formatting ────────────────────────────────────────
+  # ── JS/TS linting and formatting ─────────────────────────────────────────
+  # Both check the whole tree, with a cache in node_modules/.cache (a persistent volume).
+  # The cache name carries a hash of yarn.lock: eslint-plugin-react does not expose its version,
+  # so ESLint alone would keep serving stale verdicts after an upgrade of that plugin.
   - repo: local
     hooks:
       - id: eslint
-        name: ESLint (JS/JSX/MJS)
-        entry: yarn lint:js
+        name: ESLint (JS/TS)
+        entry: bash -c 'yarn --silent lint:js --cache --cache-strategy content --cache-location "node_modules/.cache/eslint/$(sha1sum < yarn.lock | cut -c1-12)/"'
         language: system
         pass_filenames: false
-        files: '\.(js|jsx|mjs|cjs)$'
+        files: '\.(js|jsx|mjs|cjs|ts|tsx)$'
 
       - id: prettier
         name: Prettier (format check)
-        entry: yarn format:check
+        entry: bash -c 'yarn --silent format:check --cache --cache-strategy content --cache-location "node_modules/.cache/prettier/$(sha1sum < yarn.lock | cut -c1-12)"'
         language: system
         pass_filenames: false
-        files: '\.(js|jsx|mjs|cjs|css|json)$'
+        files: '\.(js|jsx|mjs|cjs|ts|tsx|css|json)$'
 
   # ── Published snippets (same command as the quality.yml job, blocking) ───
   - repo: local
