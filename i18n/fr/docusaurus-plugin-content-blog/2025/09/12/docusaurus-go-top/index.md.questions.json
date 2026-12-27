@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:37:36.835Z",
+  "generated": "2026-12-27T16:47:37.131Z",
+  "durationMs": 50397,
   "source": "index.md",
-  "sourceHash": "60eafcea52e42bb93c7c76726cf416e1e71b6e2f",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:49:54.369Z",
-    "articleHash": "d245519519bc2c89aa5fcbb7980a7617da60a8be",
-    "questionsHash": "764c737164442078",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "becb1f7330774556bd0d9a71e31ffb71b2f04216",
   "questions": [
     {
-      "question": "comment ajouter un bouton retour en haut sur un blog Docusaurus",
+      "question": "Comment ajouter un bouton « retour en haut » à tous les articles de mon blog Docusaurus avec un composant React personnalisé ?",
       "anchor": ""
     },
     {
-      "question": "bouton qui apparaît après 300 pixels de défilement",
+      "question": "Le bouton retour en haut s'affiche-t-il en bas à droite, en forme de bouton rond flottant ?",
       "anchor": "what-it-looks-like"
     },
     {
-      "question": "créer les deux fichiers du composant React et du CSS custom",
+      "question": "bouton retour en haut Docusaurus invisible avant 300 px de défilement",
+      "anchor": "what-it-looks-like"
+    },
+    {
+      "question": "Combien de fichiers créer pour le composant retour en haut, et de quoi il est constitué ?",
       "anchor": "how-it-works"
     },
     {
-      "question": "où importer l'image carrée de l'icône dans le code",
+      "question": "Comment remplacer l'icône importée du composant par ma propre image carrée ?",
       "anchor": "how-it-works"
     },
     {
-      "question": "comment swizzler BlogPostItem pour injecter le bouton dans les articles",
+      "question": "Comment surcharger BlogPostItem et y ajouter les deux lignes pour injecter le bouton en bas de chaque article ?",
       "anchor": "overriding-the-blogpostitem-page"
     },
     {
-      "question": "relancer le serveur de dev après une surcharge de thème Docusaurus",
+      "question": "Pourquoi faut-il redémarrer Docusaurus après la surcharge BlogPostItem, et que faire si je l'utilise via Docker ?",
       "anchor": "overriding-the-blogpostitem-page"
     },
     {
-      "question": "ajouter le bouton retour en haut à la page blog-archive",
+      "question": "Comment ajouter le bouton retour en haut à l'archive du blog ou à une page personnalisée en swizzlant la page ?",
       "anchor": "you-can-do-this-for-other-pages-for-sure"
     },
     {
-      "question": "éditer directement les fichiers dans src/pages sans swizzler",
+      "question": "ajouter bouton retour en haut sur page déjà swizzlée sans reswizzler",
       "anchor": "you-can-do-this-for-other-pages-for-sure"
     },
     {
-      "question": "réutiliser le même fichier de surcharge pour les articles liés",
+      "question": "Quel composant Docusaurus ajouter après le bouton retour en haut en réutilisant la même surcharge BlogPostItem ?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "comment redémarrer le container docker après une surcharge de thème",
-      "anchor": "overriding-the-blogpostitem-page"
     }
   ]
 }

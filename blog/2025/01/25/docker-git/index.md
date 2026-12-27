@@ -45,19 +45,15 @@ Let's see how to improve this process and be able to run `git` commands from ins
 
 Like always, we'll build a fully working example.
 
-Please create a dummy folder and jump in it:
+We need two files, a `Dockerfile` and a `compose.yaml`, in a temporary folder:
 
-<Terminal>
-$ mkdir /tmp/git && cd $_
-</Terminal>
-
-We need a `Dockerfile`, let's create it:
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-We'll also use a `compose.yaml` one, please create this file too:
-
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+<ProjectSetup folderName="/tmp/git">
+  <Guideline>
+    Now, please run 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+</ProjectSetup>
 
 <AlertBox variant="caution" title="I assume your current ssh key is called id_ed25519">
 Please run `ls -alh ${HOME}/.ssh/` on your host and check if you've a file `id_ed25519` there. It's your SSH private key. Perhaps you aren't using that file but another one called `id_rsa`. If so, please update the `compose.yaml` file and replace there `id_ed25519` by `id_rsa`.

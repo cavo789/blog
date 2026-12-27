@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:17:29.741Z",
+  "generated": "2026-12-27T16:51:36.341Z",
+  "durationMs": 31594,
   "source": "index.mdx",
-  "sourceHash": "a7344b0ca4fe524ea3ee37fc92a5900fe4c7e722",
-  "durationMs": 20778,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:15:18.329Z",
-    "articleHash": "48c082c786705bdb49c8170a03065f96462ab277",
-    "questionsHash": "afdb19d26cf47294",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "ba708e8ec65732ea13361237dcf3670d3e14cd61",
   "questions": [
     {
-      "question": "docusaurus blog posts as cards instead of list",
+      "question": "How to display Docusaurus blog posts as cards instead of the default list layout?",
       "anchor": ""
     },
     {
-      "question": "Docux reusable Card component for docusaurus blog",
+      "question": "Docux reusable Card component - six files setup",
       "anchor": "using-the-reusable-card-component-of-docux"
     },
     {
-      "question": "how to replace docusaurus tag page list with card grid",
+      "question": "How to test the Docux Card component with a new .mdx blog post?",
+      "anchor": "using-the-reusable-card-component-of-docux"
+    },
+    {
+      "question": "How to show posts for a tag as cards instead of a long scrollable list on /blog/tags?",
       "anchor": "nice-it-works-lets-continue-with-a-practical-sample"
     },
     {
-      "question": "docusaurus plugin to override /blog/tags/:tag route",
+      "question": "How to override the /blog/tags/[tag] page by creating a custom Docusaurus plugin?",
       "anchor": "overriding-the-blogtagstag-page-by-creating-a-plugin"
     },
     {
-      "question": "docusaurus TagArticlesPage component render posts",
+      "question": "How to create the TagArticlesPage component that renders cards for a specific tag?",
       "anchor": "creating-the-tagarticlespage"
     },
     {
-      "question": "docusaurus blog post slug generator function",
+      "question": "slug generator for blog post cards in a Docusaurus plugin",
       "anchor": "the-slug-generator"
     },
     {
-      "question": "getBlogMetaData docusaurus fetch all post metadata",
+      "question": "How does getBlogMetaData loop through .md and .mdx files to collect title, image and slug?",
       "anchor": "the-getblogmetadata-function"
     },
     {
-      "question": "PostCard react component docusaurus blog post",
+      "question": "How to build a customizable PostCard component using parts of Docux?",
       "anchor": "our-postcard-component"
     },
     {
-      "question": "docusaurus.config.js register custom plugin",
+      "question": "How to load the local plugin in my Docusaurus configuration file?",
       "anchor": "we-need-to-load-our-plugin"
-    },
-    {
-      "question": "docusaurus blog card CSS customization styles",
-      "anchor": "our-postcard-component"
     }
   ]
 }

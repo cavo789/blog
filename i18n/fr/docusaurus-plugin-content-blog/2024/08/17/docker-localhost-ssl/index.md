@@ -82,21 +82,18 @@ Comme nous l'avons vu, nous pouvons lancer `docker run -d --name` <Var name="nam
 
 Nous ne pouvons pas utiliser cette seule ligne pour https car, entre autres, nous avons besoin d'un certificat SSL et nous devons configurer Apache pour l'utiliser.
 
-Pour rester propre et maintenable, créons quelques fichiers.
+Pour rester propre et maintenable, créons trois fichiers dans notre dossier `/tmp/https_localhost` : un `Dockerfile`, un `compose.yaml` et, dans un dossier `httpd`, `my-site.conf` :
 
-Assurez-vous d'être dans le dossier `/tmp/https_localhost` et créez les fichiers suivants.
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-Le deuxième fichier dont nous aurons besoin s'appelle `compose.yaml` avec le contenu suivant :
-
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+<ProjectSetup folderName="/tmp/https_localhost">
+  <Guideline>
+    Maintenant, veuillez lancer 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+  <Snippet filename="httpd/my-site.conf" source="./files/my-site.conf" />
+</ProjectSetup>
 
 <AlertBox variant="info" title="compose.yaml est strictement équivalent à docker-compose.yml" />
-
-Le troisième fichier dont nous aurons besoin doit être créé dans un dossier `httpd` et doit s'appeler `my-site.conf` avec le contenu suivant :
-
-<Snippet filename="httpd/my-site.conf" source="./files/my-site.conf" />
 
 <AlertBox variant="note" title="Pour un container basé sur Apache, le site doit être copié dans le dossier /usr/local/apache2/htdocs et non /var/www/html ; ce dernier est pour une image PHP." />
 
@@ -263,17 +260,18 @@ Si vous ne voulez pas Apache mais nginx, utilisez plutôt les fichiers ci-dessou
 
 C'est globalement la même chose mais vous remarquerez quelques différences, comme dans les chemins et le fait que nous n'avons pas besoin d'installer de dépendances supplémentaires pour PHP.
 
-<Snippet filename="Dockerfile" source="./files/Dockerfile.part3" />
+Ces trois fichiers remplacent ceux que vous avez déjà dans le dossier `/tmp/https_localhost` ; les dossiers `src` et `ssl` restent tels quels :
 
-Le deuxième fichier dont nous aurons besoin s'appelle `compose.yaml` avec le contenu suivant :
-
-<Snippet filename="compose.yaml" source="./files/compose.part3.yaml" />
+<ProjectSetup folderName="/tmp/https_localhost">
+  <Guideline>
+    Maintenant, veuillez lancer 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile.part3" />
+  <Snippet filename="compose.yaml" source="./files/compose.part3.yaml" />
+  <Snippet filename="httpd/my-site.conf" source="./files/my-site.part3.conf" />
+</ProjectSetup>
 
 <AlertBox variant="info" title="compose.yaml est strictement équivalent à docker-compose.yml" />
-
-Le troisième fichier dont nous aurons besoin doit être créé dans un dossier `httpd` et doit s'appeler `my-site.conf` avec le contenu suivant :
-
-<Snippet filename="httpd/my-site.conf" source="./files/my-site.part3.conf" />
 
 ## Bonus - Configurer PHP pour utiliser SSL {#bonus---configure-php-to-use-ssl}
 
@@ -281,19 +279,18 @@ Si vous ne voulez pas Apache mais PHP (parce que vous devez exécuter du code PH
 
 C'est globalement la même chose mais vous remarquerez quelques différences, comme dans les chemins et le fait que nous n'avons pas besoin d'installer de dépendances supplémentaires pour PHP.
 
-Créez un fichier appelé `Dockerfile` avec le contenu suivant :
+Ces trois fichiers remplacent ceux que vous avez déjà dans le dossier `/tmp/https_localhost` ; les dossiers `src` et `ssl` restent tels quels :
 
-<Snippet filename="Dockerfile" source="./files/Dockerfile.part4" />
-
-Le deuxième fichier dont nous aurons besoin s'appelle `compose.yaml` avec le contenu suivant :
-
-<Snippet filename="compose.yaml" source="./files/compose.part4.yaml" />
+<ProjectSetup folderName="/tmp/https_localhost">
+  <Guideline>
+    Maintenant, veuillez lancer 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile.part4" />
+  <Snippet filename="compose.yaml" source="./files/compose.part4.yaml" />
+  <Snippet filename="httpd/my-site.conf" source="./files/my-site.part4.conf" />
+</ProjectSetup>
 
 <AlertBox variant="info" title="compose.yaml est strictement équivalent à docker-compose.yml" />
-
-Le troisième fichier dont nous aurons besoin doit être créé dans un dossier `httpd` et doit s'appeler `my-site.conf` avec le contenu suivant :
-
-<Snippet filename="httpd/my-site.conf" source="./files/my-site.part4.conf" />
 
 ## Bonus - Installer la CA racine mkcert dans votre navigateur {#bonus---install-the-mkcert-root-ca-in-your-browser}
 

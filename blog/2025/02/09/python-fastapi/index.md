@@ -54,23 +54,16 @@ Here's the result: surf to `http://127.0.0.1:`<Var name="port">82</Var> and get 
 
 Like always, we'll build a fully working example. It couldn't be simpler; you'll see.
 
-Please create a dummy folder and jump in it:
+We need two files, a `Dockerfile` and our `main.py` script, in a temporary folder:
 
-<Terminal>
-$ mkdir /tmp/fastapi && cd $_
-</Terminal>
-
-In that folder, please create a new file called `Dockerfile` with the following content:
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
+<ProjectSetup folderName="/tmp/fastapi">
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="main.py" source="./files/main.py" />
+</ProjectSetup>
 
 The final image size will be about 184MB i.e. almost nothing.
 
-As you've seen, we need a file called `main.py`; let's create it:
-
-<Snippet filename="main.py" source="./files/main.py" />
-
-This very straightforward code defines a route called `/`. It's a `GET` method and we'll return a JSON object:
+The very straightforward code in `main.py` defines a route called `/`. It's a `GET` method and we'll return a JSON object:
 
 ```json
 {

@@ -1,56 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:05:48.013Z",
+  "generated": "2026-12-27T16:48:36.102Z",
+  "durationMs": 58870,
   "source": "index.md",
-  "sourceHash": "e45190ac03ae607da027989c261cea27d747653f",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:59:59.805Z",
-    "articleHash": "4c22269959a4f59b324b120119becbbd1ff5bd0a",
-    "questionsHash": "35ebce160fdf99d7",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "74650db68b8623ddcba0e6f2341ca6c0e1e37a66",
   "questions": [
     {
-      "question": "docusaurus afficher plusieurs dates de mise à jour dans un article blog",
+      "question": "changelog Docusaurus blog, plusieurs entrées datées dans le frontmatter",
       "anchor": ""
     },
     {
-      "question": "Comment afficher automatiquement la liste des modifications en haut d'un article ?",
+      "question": "à quoi ressemble le résultat une fois le composant Updated branché ?",
+      "anchor": "the-result"
+    },
+    {
+      "question": "pourquoi lire un tableau dans le frontmatter évite un fichier de changelog séparé et un appel manuel par article ?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "quelles sont les étapes d'installation pour un changelog affiché automatiquement ?",
       "anchor": "installation"
     },
     {
-      "question": "lecture du tableau updated dans le frontmatter yaml",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "Étapes pour swizzler BlogPostPage et brancher le composant dans docusaurus",
-      "anchor": "override-the-blogpostpage-template"
-    },
-    {
-      "question": "code react pour parser le champ updated du frontmatter",
+      "question": "comment créer le composant Updated qui vérifie le frontmatter YAML de l'article ?",
       "anchor": "create-the-updated-component"
     },
     {
-      "question": "Comment injecter le composant updated dans le template swizzlé BlogPostPage ?",
-      "anchor": "override-the-blogpostpage-template"
-    },
-    {
-      "question": "personnaliser le style du bloc changelog dans docusaurus",
+      "question": "format du tableau dans le frontmatter : une date et une description par entrée",
       "anchor": "create-the-updated-component"
     },
     {
-      "question": "Quelle est la syntaxe exacte du tableau updated dans le frontmatter yaml ?",
+      "question": "comment swizzler BlogPostPage quand le fichier n'a pas encore été personnalisé ?",
+      "anchor": "override-the-blogpostpage-template"
+    },
+    {
+      "question": "où ajouter les lignes minimales pour injecter Updated dans BlogPostPage ?",
+      "anchor": "override-the-blogpostpage-template"
+    },
+    {
+      "question": "comment ajouter une entrée dans le frontmatter d'un article existant pour voir le changelog ?",
       "anchor": "use-the-component"
     },
     {
-      "question": "Pourquoi préférer un tableau updated au champ natif dans docusaurus ?",
-      "anchor": "why-it-works"
+      "question": "comment le changelog Updated complète l'avertissement sur les articles de plus d'un an ?",
+      "anchor": "conclusion"
     }
   ]
 }

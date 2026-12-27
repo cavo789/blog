@@ -67,20 +67,23 @@ Parmi les outils bâtis sur ce principe ([husky](https://github.com/typicode/hus
 
 On va créer un nouveau dossier temporaire, lancer `git init` pour initialiser un projet, puis créer une image Docker et lancer un container pour notre démo.
 
-D'abord, créez un dossier temporaire et placez-vous dedans, puis initialisez-le comme repository git (on va travailler hors ligne mais, oui, pour utiliser les hooks git pre-commit, il faut un projet git).
-
-<Terminal>
-$ mkdir /tmp/hooks && cd $_
-$ git init
-</Terminal>
-
 Il nous faut trois fichiers : un `Dockerfile` pour créer notre image Docker Python, un `compose.yaml` pour définir quelques paramètres et `main.py` comme exemple de script Python.
 
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
+<ProjectSetup folderName="/tmp/hooks">
+  <Guideline>
+    Maintenant, lancez 'git init' puis 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+  <Snippet filename="main.py" source="./files/main.py" />
+</ProjectSetup>
 
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+Ensuite, depuis le dossier `/tmp/hooks`, initialisez un repository git (on va travailler hors ligne mais, oui, pour utiliser les hooks git pre-commit, il faut un projet git) :
 
-<Snippet filename="main.py" source="./files/main.py" />
+<Terminal>
+$ cd /tmp/hooks
+$ git init
+</Terminal>
 
 On va créer notre image Docker et un container avec cette seule commande : `docker compose up --detach --build`.
 

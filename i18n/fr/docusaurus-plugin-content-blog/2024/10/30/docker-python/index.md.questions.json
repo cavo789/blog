@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:00:09.222Z",
+  "generated": "2026-12-27T16:34:26.472Z",
+  "durationMs": 67882,
   "source": "index.md",
-  "sourceHash": "706bd1c9b41e4811df41c83c1d1993c56599030b",
-  "durationMs": 186181,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:56:02.575Z",
-    "articleHash": "d4f0ba059c8fdcf0c9dbd8a57cde9c308613b549",
-    "questionsHash": "17d7c7946793aa1a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "24fdcdef6452357b0f1e59f728e05525671288f6",
   "questions": [
     {
-      "question": "Comment configurer un devcontainer Python pour VSCode avec Docker ?",
+      "question": "Alternative gratuite à PyCharm pour développer en Python avec VSCode et Docker ?",
       "anchor": ""
     },
     {
-      "question": "make up",
-      "anchor": "makefile"
+      "question": "Pourquoi le premier démarrage du container échoue-t-il parce qu'un fichier est manquant ?",
+      "anchor": "lets-see-it-running"
     },
     {
-      "question": "requirements.txt vide Python",
+      "question": "Comment créer un `src/requirements.txt` vide et vérifier ensuite la version de Python installée dans le container ?",
       "anchor": "srcrequirementstxt"
     },
     {
-      "question": "Comment exécuter un script Python dans le container ?",
+      "question": "Comment exécuter un script Python depuis le dossier `src` en entrant dans le container, sans avoir à utiliser le chemin absolu ?",
       "anchor": "lets-start-creating-our-first-script"
     },
     {
-      "question": "Dockerfile Python 3.13",
+      "question": "Une fois les fichiers créés, comment réutiliser ce même devcontainer pour tous mes projets Python ?",
+      "anchor": "lets-create-the-files-for-our-docker-environment"
+    },
+    {
+      "question": "Dockerfile complet du devcontainer Python à copier-coller",
       "anchor": "dockerfile"
     },
     {
-      "question": "Comment mapper les dossiers host et container avec compose.yaml ?",
+      "question": "Que doit contenir le `compose.yaml` pour construire l'image et créer le container du devcontainer Python ?",
       "anchor": "composeyaml"
     },
     {
-      "question": ".docker.env version Python",
+      "question": "Python 3.13 dans le container : quelle variable modifier dans `.docker.env` pour changer de version ?",
       "anchor": "dockerenv"
     },
     {
-      "question": "Makefile make up make down",
+      "question": "`makefile` devcontainer Python : commandes pour construire, démarrer et entrer dans le container",
       "anchor": "makefile"
     },
     {
-      "question": "Comment configurer les extensions devcontainer VSCode pour Python ?",
+      "question": "Comment créer un environnement devcontainer préconfiguré avec l'extension Python et les bons settings pour VSCode ?",
       "anchor": "now-lets-create-our-devcontainer-environment"
     },
     {
-      "question": "VSCode ouvre devcontainer fichiers synchronisés",
+      "question": "Comment démarrer le projet dans le devcontainer et travailler dans VSCode ouvert entièrement dans le container ?",
       "anchor": "start-the-project-in-a-devcontainer"
     }
   ]

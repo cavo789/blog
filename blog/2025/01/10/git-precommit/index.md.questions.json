@@ -1,69 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:32:03.860Z",
+  "generated": "2026-12-27T16:22:29.297Z",
+  "durationMs": 35513,
   "source": "index.md",
-  "sourceHash": "72e0f762a0a5f652297f80f2f0de61b527419c8f",
-  "durationMs": 61263,
-  "rejected": [
-    {
-      "question": ".pre-commit-config.yaml python black flake8 example",
-      "anchor": "adding-a-configuration-file",
-      "reason": "not answered: Article shows black config but never mentions flake8.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "add isort black flake8 multiple hooks to pre-commit config",
-      "anchor": "a-few-more-hooks",
-      "reason": "not answered: Config shows isort and black but flake8 is absent.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:42:38.331Z",
-    "articleHash": "807200e471ba182a90779ac428ec67ce58d7e656",
-    "questionsHash": "3e4686c502a6c2d8",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "fd73d3596aa98690826ba20139f08b3020e180ed",
   "questions": [
     {
-      "question": "stop CI failing on trailing whitespace and quote style before I push",
+      "question": "CI failing on formatting two hours after push — catch errors locally before commit",
       "anchor": ""
     },
     {
-      "question": "pre-commit hook auto-fixes single vs double quotes in python file",
+      "question": "pre-commit run --all-files reformatted main.py — how does it auto-fix single vs double quotes?",
       "anchor": "the-result-a-commit-reformatted-before-it-even-happens"
     },
     {
-      "question": "how does git pre-commit hook abort the commit if linting fails",
+      "question": "Why use pre-commit instead of manually running linters before every commit?",
       "anchor": "why-it-works"
     },
     {
-      "question": "pip install pre-commit python",
+      "question": "Set up /tmp/hooks demo: git init + docker compose up --detach --build",
+      "anchor": "installation"
+    },
+    {
+      "question": "How do I install pre-commit for a Python project?",
       "anchor": "installing-pre-commit"
     },
     {
-      "question": "pre-commit run --all-files manually trigger hooks",
+      "question": ".pre-commit-config.yaml example for Python formatting checks",
+      "anchor": "adding-a-configuration-file"
+    },
+    {
+      "question": "How to manually fire pre-commit on staged files before committing?",
       "anchor": "manually-fire-the-hook"
     },
     {
-      "question": "make pre-commit run automatically on every git commit",
+      "question": "pre-commit install — make hooks run automatically on every git commit",
       "anchor": "install-hooks"
     },
     {
-      "question": "ready made pre-commit config for python 3.13 project",
+      "question": "Where can I get a ready-made .pre-commit-config.yaml for Python 3.13?",
       "anchor": "a-ready-made-python-313-config"
     },
     {
-      "question": "write your own custom pre-commit hook",
+      "question": "How to search for existing pre-commit hooks and write my own custom hook?",
       "anchor": "search-for-hooks-and-write-your-own"
     },
     {
-      "question": "git commit --no-verify skip pre-commit hooks",
+      "question": "When is it okay to use --no-verify to bypass pre-commit hooks?",
       "anchor": "tip---no-verify"
     }
   ]

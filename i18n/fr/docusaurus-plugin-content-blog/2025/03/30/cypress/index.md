@@ -55,33 +55,26 @@ Si on prend quelques secondes pour y réfléchir, nous avons déjà créé un pr
 
 ## Créons quelques fichiers et lançons un premier test {#lets-create-some-files-and-run-a-first-test}
 
-Créez un répertoire temporaire :
+Nous avons besoin de cinq fichiers, dans un répertoire temporaire :
 
-<Terminal>
-$ mkdir -p /tmp/cypress && cd $_
-</Terminal>
+<ProjectSetup folderName="/tmp/cypress">
+  <Guideline>
+    Now, please run 'docker build -t cypress-test . && docker run --rm cypress-test'.
+  </Guideline>
+  <Snippet filename="package.json" source="./files/package.json" />
+  <Snippet filename="cypress.config.js" source="./files/cypress.config.js" />
+  <Snippet filename="cypress/e2e/example.cy.js" source="./files/example.cy.js" />
+  <Snippet filename=".dockerignore" source="./files/.dockerignore" />
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+</ProjectSetup>
 
-Créez le fichier `package.json` avec le contenu suivant. L'objectif est d'indiquer que nous avons besoin de la dépendance `cypress` et de définir deux commandes, `open` et `run`.
+Voici le rôle de chacun d'eux :
 
-<Snippet filename="package.json" source="./files/package.json" />
-
-Nous avons aussi besoin d'un fichier de configuration, qui doit s'appeler `cypress.config.js`. Créez ce fichier avec le contenu ci-dessous.
-
-En résumé, nous définissons l'URL de notre moteur Cypress local à `http://localhost:3100`, nous remplaçons le port par défaut `3000` par `3100` et nous précisons que nous n'utilisons pas de fichier de configuration de support Cypress.
-
-<Snippet filename="cypress.config.js" source="./files/cypress.config.js" />
-
-Créons un premier test tout bête : nous allons visiter mon blog et vérifier que, quelque part, mon nom complet apparaît :
-
-<Snippet filename="cypress/e2e/example.cy.js" source="./files/example.cy.js" />
-
-Un fichier optionnel à créer est `.dockerignore` : il indique à Docker de ne pas copier certains fichiers dans notre image Docker. Dans ce tutoriel, nous n'en avons pas vraiment besoin, mais c'est toujours une bonne idée d'avoir ce fichier comme pense-bête : Docker peut ignorer des fichiers lors de la copie des fichiers et répertoires pendant la construction d'une image.
-
-<Snippet filename=".dockerignore" source="./files/.dockerignore" />
-
-Enfin, dernier fichier à créer : notre propre image Docker.
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
+- `package.json` : nous avons besoin de la dépendance `cypress` et nous définissons deux commandes, `open` et `run`,
+- `cypress.config.js` : nous définissons l'URL de notre moteur Cypress local à `http://localhost:3100`, nous remplaçons le port par défaut `3000` par `3100` et nous précisons que nous n'utilisons pas de fichier de configuration de support Cypress,
+- `cypress/e2e/example.cy.js` : un premier test tout bête ; nous visitons mon blog et vérifions que, quelque part, mon nom complet apparaît,
+- `.dockerignore` : celui-ci est optionnel, il indique à Docker de ne pas copier certains fichiers dans notre image Docker. Dans ce tutoriel, nous n'en avons pas vraiment besoin, mais c'est toujours une bonne idée d'avoir ce fichier comme pense-bête : Docker peut ignorer des fichiers et des répertoires lors de la construction d'une image et
+- `Dockerfile` : notre propre image Docker.
 
 Si nous regardons notre projet actuel dans VSCode, cela ressemble à ceci :
 

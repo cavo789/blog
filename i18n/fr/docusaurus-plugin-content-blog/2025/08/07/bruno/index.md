@@ -77,17 +77,16 @@ Bruno a besoin de quelque chose à interroger. Si vous n'avez pas d'API sous la 
 <StepsCard
   variant="steps"
   steps={[
-    "Lancez `mkdir /tmp/fastapi && cd $_` pour créer un dossier temporaire et vous y placer",
-    "Créez un `Dockerfile` avec le contenu ci-dessous",
-    "Créez un `main.py` avec le contenu ci-dessous",
-    "Lancez la commande `docker build -t python-fastapi . && docker run --detach -v .:/app -p 82:82 python-fastapi` pour démarrer le serveur",
+    "Créez les deux fichiers ci-dessous dans un dossier temporaire : le bouton `Generate install script` vous donne les commandes à coller dans votre console",
+    "Depuis ce dossier `/tmp/fastapi`, lancez la commande `docker build -t python-fastapi . && docker run --detach -v .:/app -p 82:82 python-fastapi` pour démarrer le serveur",
     "Ouvrez un navigateur sur `http://127.0.0.1:82/jokes` pour voir une première blague (F5 pour en obtenir une nouvelle ; au hasard)"
   ]}
 />
 
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-<Snippet filename="main.py" source="./files/main.py" />
+<ProjectSetup folderName="/tmp/fastapi">
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="main.py" source="./files/main.py" />
+</ProjectSetup>
 
 </Details>
 
@@ -181,3 +180,5 @@ Mettons à jour le fichier `Get a random joke.bru` comme ceci :
 Bruno vous offre un workflow à la Postman — collections, environnements, assertions — sans quitter votre repository : chaque requête est un fichier `.bru` que vous pouvez differ, relire et versionner comme le reste de votre code. La GUI sert à explorer et à construire une collection ; le CLI, emballé dans votre propre image Docker, transforme cette même collection en vérification reproductible.
 
 Cette reproductibilité, c'est exactement ce qu'attend un pipeline de CI. Voir <Link to="/blog/gitlab-docker-out-of-docker">GitLab - Running Docker-out-of-Docker in your CI</Link> pour lancer cette image CLI comme job, et <Link to="/blog/belgif-api-linter">Validate your OpenAPI schema against the Belgif REST standards</Link> pour vérifier le contrat de l'API, pas seulement ses réponses.
+
+Et si vous préférez vous passer complètement de la GUI, <Link to="/blog/hurl">Hurl</Link> écrit les mêmes appels chaînés et assertés dans un simple fichier texte.

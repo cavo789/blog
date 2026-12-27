@@ -1,61 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:09:34.195Z",
+  "generated": "2026-12-27T16:32:35.297Z",
+  "durationMs": 39662,
   "source": "index.md",
-  "sourceHash": "324c4f4f6706f430a0e0676817d9c53cdf47b19b",
-  "durationMs": 166584,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:41:55.535Z",
-    "articleHash": "d05272572836181834372b42b649c905be3d62c7",
-    "questionsHash": "49e8f05c6f4ba8d1",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "eb45430193534d5a0c529ebc7e7c4aee1688d837",
   "questions": [
     {
-      "question": "comment configurer localhost Docker pour utiliser SSL sans avertissement navigateur",
+      "question": "Comment avoir HTTPS sur localhost avec Docker sans avertissement du navigateur ?",
       "anchor": ""
     },
     {
-      "question": "télécharger et décompresser le template Sedna pour tester en local",
+      "question": "docker run httpd:2.4 -p 80:80 avec le site Sedna dans /tmp/https_localhost",
       "anchor": "create-a-temporary-folder-and-download-a-sample-static-site"
     },
     {
-      "question": "passer de http à https dans un container Apache Dockerisé",
+      "question": "Pourquoi utiliser mkcert plutôt qu'un certificat auto-signé OpenSSL pour un localhost Docker ?",
       "anchor": "lets-begin-the-journey-to-https"
     },
     {
-      "question": "comment générer un certificat SSL local approuvé avec mkcert",
+      "question": "Comment créer un certificat SSL avec mkcert pour localhost ?",
       "anchor": "create-the-ssl-certificate"
     },
     {
-      "question": "mettre à jour compose.yaml pour exposer le port 443 et monter les certificats",
+      "question": "Comment configurer Apache dans Docker pour utiliser le certificat mkcert en HTTPS ?",
+      "anchor": "updating-our-apache-configuration-file"
+    },
+    {
+      "question": "Que faut-il changer dans compose.yaml pour ajouter https au site qui tourne déjà en http ?",
       "anchor": "updating-our-composeyaml-file"
     },
     {
-      "question": "copier les fichiers ssl dans le Dockerfile Apache",
+      "question": "Comment mettre à jour le Dockerfile Apache pour activer https ?",
       "anchor": "and-finally-updating-our-dockerfile-file"
     },
     {
-      "question": "comment lancer le site sur http et https simultanément",
-      "anchor": "run-the-site"
+      "question": "tester le site https en local avec curl",
+      "anchor": "using-curl"
     },
     {
-      "question": "configurer nginx pour utiliser SSL dans un container",
+      "question": "Comment configurer nginx pour utiliser SSL avec mkcert dans Docker ?",
       "anchor": "bonus---configure-nginx-to-use-ssl"
     },
     {
-      "question": "importer la CA racine mkcert dans Windows depuis WSL2",
-      "anchor": "import-into-windows-from-wsl2-or-powershell"
+      "question": "Comment installer la CA racine mkcert dans ton navigateur pour faire disparaître l'avertissement ?",
+      "anchor": "bonus---install-the-mkcert-root-ca-in-your-browser"
     },
     {
-      "question": "comment ajouter la CA racine au magasin de confiance système Linux",
-      "anchor": "linux-system-trust-store-only"
+      "question": "Comment importer la CA racine mkcert dans Windows depuis WSL2 ou PowerShell ?",
+      "anchor": "import-into-windows-from-wsl2-or-powershell"
     }
   ]
 }

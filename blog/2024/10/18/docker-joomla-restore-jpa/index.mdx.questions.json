@@ -1,67 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:07:00.737Z",
+  "generated": "2026-12-27T16:20:16.140Z",
+  "durationMs": 35044,
   "source": "index.mdx",
-  "sourceHash": "1602c76a88e3a678348f4f5946cfd5ab97c7ccb2",
-  "durationMs": 22283,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:24:49.341Z",
-    "articleHash": "d972d015846b5c1f92fd61d4b76b57559b547f96",
-    "questionsHash": "9f0e8de49e97fadd",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "7717934717de21ed76c0c4683b8916971af66124",
   "questions": [
     {
-      "question": "restore joomla backup locally docker akeeba",
+      "question": "restore joomla .jpa backup locally using docker compose and akeeba kickstart",
       "anchor": ""
     },
     {
-      "question": "akeeba kickstart restore joomla site from .jpk file in browser",
-      "anchor": "run-the-importation-process"
+      "question": "Once the containers are up, where do I fill in the database info to let Kickstart finish restoring the site?",
+      "anchor": "result"
     },
     {
-      "question": "why php and apache containers instead of joomla image for backup restore",
+      "question": "Why can a Joomla backup be restored with just PHP and Apache containers, without a Joomla image?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker compose joomla restore file structure setup",
+      "question": "Can I download the ready-made compose.yaml, .env, Makefile and Dockerfile instead of creating them myself?",
       "anchor": "creating-required-files"
     },
     {
-      "question": "compose.yaml php apache for joomla akeeba restore",
+      "question": "What changes in compose.yaml when restoring a backup compared to setting up a fresh Joomla site?",
       "anchor": "the-orchestration-file-composeyaml"
     },
     {
-      "question": "php version env variable docker joomla restore",
+      "question": "Which PHP version should I set in the .env file for an existing Joomla site restore?",
       "anchor": "the-env-file"
     },
     {
-      "question": "make import command joomla docker akeeba kickstart",
+      "question": "How do I check if make is installed, and install it with apt-get if it isn't?",
       "anchor": "our-makefile"
     },
     {
-      "question": "dockerfile php pdo drivers joomla restore",
+      "question": "Why does this setup use a build: Dockerfile instead of pulling a Joomla image, and what does that Dockerfile add to PHP?",
       "anchor": "we-also-need-a-file-called-dockerfile"
     },
     {
-      "question": "akeeba backup filename requirement docker restore",
+      "question": "Akeeba Backup restore with Docker: what format should the backup be, and what exact filename should I rename it to?",
       "anchor": "we-need-a-backup-for-sure"
     },
     {
-      "question": "akeeba kickstart docker container joomla",
+      "question": "Where do I download the two Akeeba Kickstart files that go next to backup.jpa?",
       "anchor": "and-finally-we-need-akeeba-kickstart"
     },
     {
-      "question": "prerequisites before joomla docker akeeba restore",
-      "anchor": "before-starting"
-    },
-    {
-      "question": "make import akeeba kickstart database wizard",
+      "question": "make import joomla backup — what do I run after copying backup.jpa and Kickstart into the folder?",
       "anchor": "run-the-importation-process"
     }
   ]

@@ -64,35 +64,29 @@ Pas de Node.js installé, pas de `npm`, pas de `yarn`, aucun conflit de version 
 
 ## Créez votre propre image Docusaurus {#create-your-own-docusaurus-image}
 
-Créez un répertoire temporaire en lançant `mkdir /tmp/docusaurus && cd $_`.
+Il nous faut trois fichiers, dans un répertoire temporaire :
 
-Ceci fait, démarrez votre éditeur préféré et ouvrez le dossier. De mon côté, j'utilise Visual Studio Code donc je lance simplement `code .` dans ma console Linux.
+<ProjectSetup folderName="/tmp/docusaurus">
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename=".dockerignore" source="./files/.dockerignore" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+</ProjectSetup>
+
+Ceci fait, démarrez votre éditeur préféré et ouvrez le dossier. De mon côté, j'utilise Visual Studio Code donc je lance simplement `code .` dans ma console Linux, depuis le dossier `/tmp/docusaurus`.
 
 ### Créer un fichier Dockerfile {#create-a-dockerfile-file}
-
-Dans le répertoire de votre projet (donc `/tmp/docusaurus`), créez un fichier nommé `Dockerfile` avec ce contenu :
-
-<Snippet filename="/tmp/docusaurus/Dockerfile" source="./files/Dockerfile" />
 
 Sept lignes, et chacune mérite sa place — si vous voulez le détail ligne par ligne, une section dédiée se trouve à la fin de cet article.
 
 ### Créer un fichier .dockerignore {#create-a-dockerignore-file}
 
-Nous avons vu ci-dessus la commande `COPY . .` qui demande de copier tout le répertoire du projet depuis notre machine locale vers l'image Docker mais, en fait, non, nous n'avons pas besoin de tout copier.
+La commande `COPY . .` du `Dockerfile` demande de copier tout le répertoire du projet depuis notre machine locale vers l'image Docker mais, en fait, non, nous n'avons pas besoin de tout copier.
 
 Dans l'image Docker, nous n'avons pas besoin de dossiers comme `build` ou `node_modules`, ni de fichiers comme `.gitignore` et quelques autres. Nous n'en avons pas besoin parce qu'ils seront créés dans Docker (`node_modules` est créé par la commande `yarn install`, donc inutile de perdre du temps à copier ce dossier).
 
 Mais nous n'avons pas non plus besoin de copier des dossiers comme `blog`, `pages`, `static`, ... puisque ces dossiers doivent rester sur notre machine et simplement être *synchronisés* avec le container Docker en cours d'exécution (donc inutile de les mettre dans l'image à ce stade).
 
-Créez donc un fichier `.dockerignore` avec ce contenu :
-
-<Snippet filename=".dockerignore" source="./files/.dockerignore" />
-
 ### Créer un fichier compose.yaml {#create-a-composeyaml-file}
-
-Le troisième fichier à créer est `compose.yaml` avec ce contenu :
-
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
 
 Comme vous le voyez, nous devons avoir un dossier nommé `blog` sur notre machine et nous allons synchroniser ce dossier dans le container Docker. Notre dossier `blog` sera *monté* dans le dossier `/app/blog` du container (si la notion de volumes est nouvelle pour vous, lisez <Link to="/blog/docker-volume">Share data between your running Docker container and your computer</Link>).
 

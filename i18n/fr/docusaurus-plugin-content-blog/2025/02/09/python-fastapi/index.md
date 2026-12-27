@@ -54,23 +54,16 @@ Voici le résultat : rendez-vous sur `http://127.0.0.1:`<Var name="port">82</Var
 
 Comme toujours, nous allons construire un exemple complètement fonctionnel. Ça ne pourrait pas être plus simple ; vous allez voir.
 
-Créez un dossier bidon et placez-vous dedans :
+Il nous faut deux fichiers, un `Dockerfile` et notre script `main.py`, dans un dossier temporaire :
 
-<Terminal>
-$ mkdir /tmp/fastapi && cd $_
-</Terminal>
-
-Dans ce dossier, créez un nouveau fichier appelé `Dockerfile` avec le contenu suivant :
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
+<ProjectSetup folderName="/tmp/fastapi">
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="main.py" source="./files/main.py" />
+</ProjectSetup>
 
 La taille finale de l'image sera d'environ 184 Mo, c'est-à-dire presque rien.
 
-Comme vous l'avez vu, il nous faut un fichier appelé `main.py` ; créons-le :
-
-<Snippet filename="main.py" source="./files/main.py" />
-
-Ce code très simple définit une route appelée `/`. C'est une méthode `GET` et nous allons retourner un objet JSON :
+Le code très simple de `main.py` définit une route appelée `/`. C'est une méthode `GET` et nous allons retourner un objet JSON :
 
 ```json
 {

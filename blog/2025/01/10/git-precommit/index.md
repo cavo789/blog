@@ -67,20 +67,23 @@ Among the tools that build on this ([husky](https://github.com/typicode/husky), 
 
 We'll create a new temporary folder, run `git init` to initialise a project and create a Docker image and run a container for our demo.
 
-First, create a temporary folder and jump into it, then initialise it as a git repository (we'll work offline but, yes, to use git pre-commit hooks, we need a git project).
-
-<Terminal>
-$ mkdir /tmp/hooks && cd $_
-$ git init
-</Terminal>
-
 We'll need three files, a `Dockerfile` to create our Python Docker image, a `compose.yaml` to set some settings and `main.py` as a Python example script.
 
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
+<ProjectSetup folderName="/tmp/hooks">
+  <Guideline>
+    Now, please run 'git init' then 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+  <Snippet filename="main.py" source="./files/main.py" />
+</ProjectSetup>
 
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+Then, from the `/tmp/hooks` folder, initialise a git repository (we'll work offline but, yes, to use git pre-commit hooks, we need a git project):
 
-<Snippet filename="main.py" source="./files/main.py" />
+<Terminal>
+$ cd /tmp/hooks
+$ git init
+</Terminal>
 
 We'll create our Docker image and create a container with this single command: `docker compose up --detach --build`.
 

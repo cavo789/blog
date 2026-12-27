@@ -1,55 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:23:35.287Z",
+  "generated": "2026-12-27T16:42:56.507Z",
+  "durationMs": 82340,
   "source": "index.md",
-  "sourceHash": "e4024f64a7c41b126bf3347bdd7e31c748322e35",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "comment utiliser Oracle REST Data Services pour exposer Oracle en API REST",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article; no ORDS explanation given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:25:27.166Z",
-    "articleHash": "889836b5cd9cff7f3d3677ddaab2488f8250e2bd",
-    "questionsHash": "aff14703c8f0fdc4",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "70ac8e1fe109f0d1e3177302e7ae86b386150c7e",
   "questions": [
     {
-      "question": "comment se connecter à une base Oracle dans un container Docker depuis .NET NodeJS PHP et Python",
+      "question": "Comment afficher la table employees d'un container Oracle Human Resources depuis .Net, NodeJS, PHP ou Python ?",
       "anchor": ""
     },
     {
-      "question": "prérequis container Oracle Human Resources article précédent",
+      "question": "Peut-on éviter d'écrire un connecteur Oracle en exposant les tables via Oracle REST Data Services ?",
+      "anchor": ""
+    },
+    {
+      "question": "Quel container Docker Oracle faut-il déjà avoir en cours d'exécution avant de suivre ce guide ?",
       "anchor": "some-prerequisites"
     },
     {
-      "question": "pourquoi l'auteur a utilisé Google Gemini pour générer les exemples de code",
+      "question": "Pourquoi l'exemple PHP généré avec Google Gemini demande plus de bricolage que celui .Net ?",
       "anchor": "the-code-samples-were-largely-created-using-ai"
     },
     {
-      "question": "Dockerfile et Oracle Instant Client pour connecter .NET à Oracle DB",
+      "question": "docker build -t oracle-dotnet . && docker run --rm -it --network oracle oracle-dotnet",
       "anchor": "access-our-oracle-db-container-using-net"
     },
     {
-      "question": "comment structurer le projet NodeJS et construire l'image Docker pour interroger Oracle",
+      "question": "Comment installer Oracle Instant Client dans l'image Docker .Net pour se connecter à Oracle ?",
+      "anchor": "access-our-oracle-db-container-using-net"
+    },
+    {
+      "question": "docker build -t oracle-nodejs . && docker run --rm -it --network oracle oracle-nodejs afficher employees",
       "anchor": "access-our-oracle-db-container-using-nodejs"
     },
     {
-      "question": "exemple de code PHP et configuration Docker pour accéder à Oracle",
+      "question": "Comment écrire le script NodeJS qui se connecte au container Oracle et affiche les enregistrements ?",
+      "anchor": "access-our-oracle-db-container-using-nodejs"
+    },
+    {
+      "question": "Dockerfile PHP Oracle Instant Client + script PHP pour afficher la table employees",
       "anchor": "access-our-oracle-db-container-using-php"
     },
     {
-      "question": "script Python et Dockerfile pour afficher les enregistrements d'Oracle",
+      "question": "Exemple complet Python en Docker pour se connecter à Oracle DB et faire un SELECT sur employees ?",
       "anchor": "access-our-oracle-db-container-using-python"
     }
   ]

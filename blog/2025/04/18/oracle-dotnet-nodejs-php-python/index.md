@@ -63,27 +63,18 @@ Nevertheless the objective of this article was to provide the minimum set of fil
 
 ## Access our Oracle DB container using .Net
 
-First language by alphabetical order; let's play with a .Net container:
+First language by alphabetical order; let's play with a .Net container.
 
-<Terminal typewriter>
-$ mkdir -p /tmp/oracle/dotnet && cd $_
-</Terminal>
+We need a `Dockerfile` and, for the DotNet part, two files: `OracleConnector/OracleConnector.csproj` and `OracleConnector/main.cs`.
 
-Also create this directory:
-
-<Terminal typewriter>
-$ mkdir -p /tmp/oracle/dotnet/OracleConnector
-</Terminal>
-
-Let's create a Dockerfile:
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-Now, the DotNet part. We need two files: `OracleConnector/OracleConnector.csproj` and `OracleConnector/main.cs`.
-
-<Snippet filename="OracleConnector/OracleConnector.csproj" source="./files/OracleConnector.csproj" />
-
-<Snippet filename="OracleConnector/main.cs" source="./files/main.cs" />
+<ProjectSetup folderName="/tmp/oracle/dotnet">
+  <Guideline>
+    Now, please run 'docker build -t oracle-dotnet . && docker run --rm -it --network oracle oracle-dotnet'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="OracleConnector/OracleConnector.csproj" source="./files/OracleConnector.csproj" />
+  <Snippet filename="OracleConnector/main.cs" source="./files/main.cs" />
+</ProjectSetup>
 
 This is what your project looks like in VSCode:
 
@@ -95,86 +86,18 @@ Job done — the same result already shown at the top of this article, our .Net 
 
 ## Access our Oracle DB container using NodeJS
 
-Second in the alphabetical order, let's play with a NodeJS container:
+Second in the alphabetical order, let's play with a NodeJS container.
 
-<Terminal typewriter>
-$ mkdir -p /tmp/oracle/nodejs && cd $_
-</Terminal>
+We need a `Dockerfile`, a `package.json` and our `main.js` script:
 
-Let's create a Dockerfile:
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile.part2" />
-
-We also need these files:
-
-<Snippet filename="package.json" source="./files/package.json" />
-
-<Snippet filename="main.js" variant="js">
-
-<!-- cspell:disable -->
-
-```js
-// cspell:ignore orclpdb1, oracledb
-
-const oracledb = require("oracledb");
-
-async function run() {
-  let connection;
-
-  try {
-    const dbHost = process.env.ORACLE_HOST || "oracle-db";
-    const dbPort = process.env.ORACLE_PORT || "1521";
-    const dbService = process.env.ORACLE_SERVICE || "orclpdb1";
-    const dbUser = process.env.ORACLE_USER || "SYSTEM";
-    const dbPassword = process.env.ORACLE_PASSWORD || "admin";
-
-    const connectConfig = {
-      user: dbUser,
-      password: dbPassword,
-      connectString: `${dbHost}:${dbPort}/${dbService}`,
-    };
-
-    connection = await oracledb.getConnection(connectConfig);
-
-    const result = await connection.execute(
-      `SELECT employee_id, first_name, last_name, email FROM employees WHERE ROWNUM <= 25`, // Assuming your table is named 'EMPLOYEES'
-    );
-
-    console.log(
-      "\nEmployee ID | First Name           | Last Name             | Email",
-    );
-    console.log(
-      "------------|----------------------|-----------------------|-------------------------",
-    );
-
-    for (const row of result.rows) {
-      const employeeId = row[0];
-      const firstName = row[1];
-      const lastName = row[2];
-      const email = row[3];
-      console.log(
-        `${employeeId.toString().padEnd(12)}| ${firstName.padEnd(21)}| ${lastName.padEnd(21)}| ${email}`,
-      );
-    }
-  } catch (err) {
-    console.error("Error connecting to or querying Oracle:", err);
-  } finally {
-    if (connection) {
-      try {
-        await connection.close();
-      } catch (err) {
-        console.error("Error closing connection:", err);
-      }
-    }
-  }
-}
-
-run();
-```
-
-<!-- cspell:enable -->
-
-</Snippet>
+<ProjectSetup folderName="/tmp/oracle/nodejs">
+  <Guideline>
+    Now, please run 'docker build -t oracle-nodejs . && docker run --rm -it --network oracle oracle-nodejs'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile.part2" />
+  <Snippet filename="package.json" source="./files/package.json" />
+  <Snippet filename="main.js" source="./files/main.js" />
+</ProjectSetup>
 
 Still in the console, located in folder `/tmp/oracle/nodejs`, create the Docker image and run the container (and thus the script): `clear ; docker build -t oracle-nodejs . && docker run --rm -it --network oracle oracle-nodejs`.
 
@@ -184,21 +107,19 @@ Nice! As you can see, we can quite easily access our Oracle database using NodeJ
 
 ## Access our Oracle DB container using PHP
 
-And, last in the alphabetical order; let's finish with a PHP container:
+And, last in the alphabetical order; let's finish with a PHP container.
 
-<Terminal typewriter>
-$ mkdir -p /tmp/oracle/php && cd $_
-</Terminal>
-
-And there, let's create a Dockerfile:
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile.part3" />
-
-Then let's create a PHP script (*generated using AI*)
+We need a `Dockerfile` and a PHP script (*generated using AI*):
 
 <!-- cspell:disable -->
 
-<Snippet filename="main.php" source="./files/main.php" />
+<ProjectSetup folderName="/tmp/oracle/php">
+  <Guideline>
+    Now, please run 'docker build -t oracle-php . && docker run --rm -it --network oracle oracle-php'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile.part3" />
+  <Snippet filename="main.php" source="./files/main.php" />
+</ProjectSetup>
 
 Still in the console, located in folder `/tmp/oracle/php`, create the Docker image and run the container (and thus the script): `clear ; docker build -t oracle-php . && docker run --rm -it --network oracle oracle-php`.
 
@@ -206,21 +127,17 @@ Still in the console, located in folder `/tmp/oracle/php`, create the Docker ima
 
 ## Access our Oracle DB container using Python
 
-Let's create a Python script now:
-
-<Terminal typewriter>
-$ mkdir -p /tmp/oracle/python && cd $_
-</Terminal>
-
-And its Dockerfile; the only thing we need (except Python) is to install the `oracledb` dependency. Quite straightforward.
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile.part4" />
-
-Then let's create a Python script (*generated using AI*)
+Let's create a Python script now (*generated using AI*) and its `Dockerfile`; the only thing we need (except Python) is to install the `oracledb` dependency. Quite straightforward.
 
 <!-- cspell:disable -->
 
-<Snippet filename="main.py" source="./files/main.py" />
+<ProjectSetup folderName="/tmp/oracle/python">
+  <Guideline>
+    Now, please run 'docker build -t oracle-python . && docker run --rm -it --network oracle oracle-python'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile.part4" />
+  <Snippet filename="main.py" source="./files/main.py" />
+</ProjectSetup>
 
 Still in the console, located in folder `/tmp/oracle/python`, create the Docker image and run the container (and thus the script): `clear ; docker build -t oracle-python . && docker run --rm -it --network oracle oracle-python`.
 

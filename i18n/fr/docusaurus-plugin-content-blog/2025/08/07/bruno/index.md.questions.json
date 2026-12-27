@@ -1,68 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:12:37.665Z",
+  "generated": "2026-12-27T16:44:30.826Z",
+  "durationMs": 94227,
   "source": "index.md",
-  "sourceHash": "5b0eac9f98276e6c4030247de10ec5a49a2a8404",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "fonctionnement interne du parsing des collections Bruno",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it",
-      "reason": "not answered: Explains network namespace issue, not internal collection parsing mechanism.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "ajouter des assertions pour vérifier le schéma OpenAPI dans Bruno",
-      "anchor": "adding-some-assertions",
-      "reason": "not answered: Shows basic assertions only; OpenAPI schema validation is a linked external article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "intégrer les tests Bruno dans un pipeline CI GitLab avec Docker-out-of-Docker",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article; no CI integration steps given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:40:59.790Z",
-    "articleHash": "b552d1f214f39db8cbb18744ab0431bea67430b9",
-    "questionsHash": "f8ade84e7cfd9e5d",
-    "status": "applied",
-    "rejected": 3,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f7b861a397e149d27cb957c6b2225f45fdf06cf1",
   "questions": [
     {
-      "question": "Bruno alternative libre à Postman : stockage local et fichiers texte",
+      "question": "Quelle alternative libre et gratuite à Postman stocke ses collections en fichiers dans le repo ?",
       "anchor": ""
     },
     {
-      "question": "Comment démarrer l'interface graphique de Bruno et initialiser une collection ?",
+      "question": "comment lancer l'interface Bruno depuis la ligne de commande ?",
       "anchor": "run-bruno"
     },
     {
-      "question": "Pourquoi la structure de Bruno est-elle nativement diffable et compatible Git ?",
+      "question": "comment créer un environnement Bruno pour ne définir l'URL racine qu'une seule fois ?",
+      "anchor": "run-bruno"
+    },
+    {
+      "question": "pourquoi une collection Bruno se diff et se relit comme du code, sans base de données ni compte cloud ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "installer Bruno sur Ubuntu et préparer l'API FastAPI de test",
+      "question": "installer la GUI de Bruno sur Ubuntu",
       "anchor": "installation"
     },
     {
-      "question": "Comment s'affiche l'arborescence des fichiers .bru dans VSCode ?",
+      "question": "comment créer une API FastAPI de test en une minute pour essayer Bruno ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "quels fichiers trouve-t-on dans le dossier d'une collection Bruno quand on ouvre le projet dans VSCode ?",
       "anchor": "opening-the-project-with-vscode"
     },
     {
-      "question": "exécution des requêtes Bruno CLI sous Docker et gestion des erreurs headers undefined",
+      "question": "Bruno CLI Docker : Cannot read properties of undefined (reading 'headers')",
       "anchor": "running-requests-from-the-command-line"
     },
     {
-      "question": "comment créer un Dockerfile personnalisé pour Bruno CLI 2.8",
+      "question": "comment exécuter des requêtes Bruno en CLI avec Docker quand le container ne peut pas joindre l'API sur le host ?",
+      "anchor": "running-requests-from-the-command-line"
+    },
+    {
+      "question": "comment créer sa propre image Docker pour le Bruno CLI à partir d'un Dockerfile, avec la version 2.8 ?",
       "anchor": "create-our-own-bruno-cli-image"
+    },
+    {
+      "question": "comment ajouter des assertions pour valider des requêtes Bruno ?",
+      "anchor": "adding-some-assertions"
     }
   ]
 }

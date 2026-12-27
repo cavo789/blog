@@ -56,9 +56,10 @@ Nous allons devoir créer un nouveau composant et swizzler le BlogPostPage, afin
 
 Créez un nouveau dossier `src/components/Blog/Updated` dans lequel vous allez créer deux fichiers : `index.tsx` et `styles.module.css`.
 
-<Snippet filename="src/components/Blog/Updated/index.tsx" source="src/components/Blog/Updated/index.tsx" />
-
-<Snippet filename="src/components/Blog/Updated/styles.module.css" source="src/components/Blog/Updated/styles.module.css" />
+<ProjectSetup folderName="/your_docusaurus_site" createFolder={false}>
+  <Snippet filename="src/components/Blog/Updated/index.tsx" source="src/components/Blog/Updated/index.tsx" />
+  <Snippet filename="src/components/Blog/Updated/styles.module.css" source="src/components/Blog/Updated/styles.module.css" />
+</ProjectSetup>
 
 En résumé, le composant vérifie si le frontmatter YAML de votre article de blog contient une entrée `updates`. Si c'est le cas, il la lit. Ce doit être un tableau avec deux informations : une `date` et une `note`.
 

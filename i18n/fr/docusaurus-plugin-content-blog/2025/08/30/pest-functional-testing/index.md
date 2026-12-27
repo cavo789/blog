@@ -49,27 +49,20 @@ Pas de screenshot manuel, pas d'étape de débogage séparée : l'échec et la p
 
 ## Créons un projet temporaire {#lets-create-a-temporary-project}
 
-D'abord, créons un dossier temporaire et allons-y :
-
-<Terminal typewriter>
-$ mkdir /tmp/pestphp && cd $_
-</Terminal>
-
-Pour l'instant, il n'existe pas d'image Docker prête à l'emploi pour Pest v4, alors créons la nôtre.
-
-Créez un fichier appelé `Dockerfile` dans votre dossier temporaire avec ce contenu :
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
+Pour l'instant, il n'existe pas d'image Docker prête à l'emploi pour Pest v4, alors créons la nôtre, grâce à un `Dockerfile`.
 
 Pour nous faciliter la vie, créons aussi un <Link to="/blog/makefile_tips">`makefile`</Link> afin de pouvoir lancer des commandes très simples comme `make build`, `make up`, ...
 
-Créez un fichier appelé `makefile` dans votre projet avec ce contenu :
+Et le dernier fichier dont nous avons besoin est un script de test Pest, `tests/Browser/HomepageTest.php` :
 
-<Snippet filename="makefile" source="./files/makefile" />
-
-Et ... on y est presque. Il ne reste plus qu'à créer un script de test Pest. Créez un fichier appelé `tests/Browser/HomepageTest.php` avec ce contenu :
-
-<Snippet filename="HomepageTest.php" source="./files/HomepageTest.php" />
+<ProjectSetup folderName="/tmp/pestphp">
+  <Guideline>
+    Maintenant, lancez 'make build', 'make up' puis 'make start'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="makefile" source="./files/makefile" />
+  <Snippet filename="tests/Browser/HomepageTest.php" source="./files/HomepageTest.php" />
+</ProjectSetup>
 
 <StepsCard
   title="Notre situation actuelle"

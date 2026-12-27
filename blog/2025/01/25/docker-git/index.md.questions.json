@@ -1,68 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:35:44.736Z",
+  "generated": "2026-12-27T16:24:21.410Z",
+  "durationMs": 112030,
   "source": "index.md",
-  "sourceHash": "91d108f11f0f3bc41a3998eafa97254f0984bd72",
-  "durationMs": 84708,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:44:19.034Z",
-    "articleHash": "e578e90f100f1a9fcb7019f7860ee213f87e5e47",
-    "questionsHash": "876f999573046884",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "4b75824625e395f4267def1fa76228445b32f690",
   "questions": [
     {
-      "question": "run git push from inside docker container without exiting to host",
+      "question": "How can I run `git commit` and `git push` from inside my devcontainer without exiting to my host?",
       "anchor": ""
     },
     {
-      "question": "why does mounting ssh key into container work for git auth instead of baking into image",
+      "question": "ssh key with running container vs during docker build — same problem?",
+      "anchor": ""
+    },
+    {
+      "question": "Why does git inside the container commit and authenticate exactly like on my host when I mount my .gitconfig and SSH key?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker compose yaml git container ssh key mount example",
+      "question": "Should I mount or copy my .gitconfig and SSH key into the container, and why mount the key read-only?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "What Dockerfile and docker-compose.yml files do I need for a demo container with git installed?",
       "anchor": "creating-a-demo-container"
     },
     {
-      "question": "docker exec into container verify git installed",
+      "question": "check host ssh private key: id_rsa or id_ed25519?",
+      "anchor": "creating-a-demo-container"
+    },
+    {
+      "question": "How do I build and start the container with `docker compose up --detach --build`, jump inside it, and verify git with `git --version`?",
       "anchor": "running-it"
     },
     {
-      "question": "mount .gitconfig into docker container running as root path",
+      "question": "How do I mount my host ~/.gitconfig into a container running as root in docker-compose.yml?",
       "anchor": "sharing-your-configuration"
     },
     {
-      "question": "share host git user.name and user.email with devcontainer",
+      "question": "docker-compose .gitconfig mount target when container runs as non-root user?",
       "anchor": "sharing-your-configuration"
     },
     {
-      "question": "mount ssh private key read-only into running docker container",
+      "question": "How do I mount my host SSH private key read-only into the container so `git push` works from inside?",
       "anchor": "share-your-credentials"
     },
     {
-      "question": "git push from container using host ssh key github",
+      "question": "replace id_rsa with id_ed25519 in compose file and adjust ssh key target to container user's home?",
+      "anchor": "share-your-credentials"
+    },
+    {
+      "question": "After sharing my .gitconfig and SSH key, do I still need to use git on my host at all?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "devcontainer git workflow stay inside container",
-      "anchor": ""
-    },
-    {
-      "question": "docker container git pull push commit without host terminal",
-      "anchor": "conclusion"
-    },
-    {
-      "question": "alpine dockerfile install git apk",
-      "anchor": "creating-a-demo-container"
-    },
-    {
-      "question": "no need to sync git config between host and container",
-      "anchor": "why-it-works"
     }
   ]
 }

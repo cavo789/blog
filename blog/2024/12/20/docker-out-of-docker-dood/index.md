@@ -58,15 +58,15 @@ Once the host's Docker socket is mounted into a container, `docker` commands run
 
 Like always, we'll build a fully working example.
 
-Please create a dummy folder and jump in it: `mkdir /tmp/dood && cd $_`.
+We need two files, a `Dockerfile` and a `compose.yaml`, in a temporary folder:
 
-We need a `Dockerfile`, let's create it.
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-We'll also use a `compose.yaml` one, please create this file too:
-
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+<ProjectSetup folderName="/tmp/dood">
+  <Guideline>
+    Now, please run 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+</ProjectSetup>
 
 We'll create our Docker image and create a container with this single command: `docker compose up --detach --build`.
 

@@ -82,21 +82,18 @@ As we've seen, we can run `docker run -d --name` <Var name="name">static-site</V
 
 We can't use this single line for https because, among other things, we need to use an SSL certificate and we need to configure Apache to use it.
 
-To make things clean and maintainable, let's create some files.
+To make things clean and maintainable, let's create three files in our `/tmp/https_localhost` folder: a `Dockerfile`, a `compose.yaml` and, in a `httpd` directory, `my-site.conf`:
 
-Make sure you're in the `/tmp/https_localhost` folder and create the following files.
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-The second file we'll need should be called `compose.yaml` with the following content:
-
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+<ProjectSetup folderName="/tmp/https_localhost">
+  <Guideline>
+    Now, please run 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+  <Snippet filename="httpd/my-site.conf" source="./files/my-site.conf" />
+</ProjectSetup>
 
 <AlertBox variant="info" title="compose.yaml is strictly equivalent to docker-compose.yml" />
-
-The third file we'll need should be created in a `httpd` directory and has to be called `my-site.conf` with the following content:
-
-<Snippet filename="httpd/my-site.conf" source="./files/my-site.conf" />
 
 <AlertBox variant="note" title="For a container based on Apache, the website should be copied in folder /usr/local/apache2/htdocs and not, /var/www/html; that one is for a PHP image." />
 
@@ -263,17 +260,18 @@ If you don't want Apache but nginx, please use files below instead.
 
 It's basically the same but you'll notice some differences like in paths and the fact we don't need to install extra dependencies for PHP.
 
-<Snippet filename="Dockerfile" source="./files/Dockerfile.part3" />
+These three files replace the ones you already have in the `/tmp/https_localhost` folder; the `src` and `ssl` folders stay as they are:
 
-The second file we'll need should be called `compose.yaml` with the following content:
-
-<Snippet filename="compose.yaml" source="./files/compose.part3.yaml" />
+<ProjectSetup folderName="/tmp/https_localhost">
+  <Guideline>
+    Now, please run 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile.part3" />
+  <Snippet filename="compose.yaml" source="./files/compose.part3.yaml" />
+  <Snippet filename="httpd/my-site.conf" source="./files/my-site.part3.conf" />
+</ProjectSetup>
 
 <AlertBox variant="info" title="compose.yaml is strictly equivalent to docker-compose.yml" />
-
-The third file we'll need should be created in a `httpd` directory and has to be called `my-site.conf` with the following content:
-
-<Snippet filename="httpd/my-site.conf" source="./files/my-site.part3.conf" />
 
 ## Bonus - Configure PHP to use SSL
 
@@ -281,19 +279,18 @@ If you don't want Apache but PHP (because you've to execute some PHP code), plea
 
 It's basically the same but you'll notice some differences like in paths and the fact we don't need to install extra dependencies for PHP.
 
-Please create a file called `Dockerfile` with the following content:
+These three files replace the ones you already have in the `/tmp/https_localhost` folder; the `src` and `ssl` folders stay as they are:
 
-<Snippet filename="Dockerfile" source="./files/Dockerfile.part4" />
-
-The second file we'll need should be called `compose.yaml` with the following content:
-
-<Snippet filename="compose.yaml" source="./files/compose.part4.yaml" />
+<ProjectSetup folderName="/tmp/https_localhost">
+  <Guideline>
+    Now, please run 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile.part4" />
+  <Snippet filename="compose.yaml" source="./files/compose.part4.yaml" />
+  <Snippet filename="httpd/my-site.conf" source="./files/my-site.part4.conf" />
+</ProjectSetup>
 
 <AlertBox variant="info" title="compose.yaml is strictly equivalent to docker-compose.yml" />
-
-The third file we'll need should be created in a `httpd` directory and has to be called `my-site.conf` with the following content:
-
-<Snippet filename="httpd/my-site.conf" source="./files/my-site.part4.conf" />
 
 ## Bonus - Install the mkcert root CA in your browser
 

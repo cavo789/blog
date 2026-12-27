@@ -50,9 +50,10 @@ Docux a créé un [composant Docusaurus ScrollToTopButton](https://github.com/Ju
 
 Créez les deux fichiers ci-dessous dans l'arborescence de votre blog :
 
-<Snippet filename="src/components/ScrollToTopButton/index.tsx" source="src/components/ScrollToTopButton/index.tsx" />
-
-<Snippet filename="src/components/ScrollToTopButton/styles.module.css" source="src/components/ScrollToTopButton/styles.module.css" />
+<ProjectSetup folderName="/your_docusaurus_site" createFolder={false}>
+  <Snippet filename="src/components/ScrollToTopButton/index.tsx" source="src/components/ScrollToTopButton/index.tsx" />
+  <Snippet filename="src/components/ScrollToTopButton/styles.module.css" source="src/components/ScrollToTopButton/styles.module.css" />
+</ProjectSetup>
 
 Ensuite, vous devez injecter `<ScrollToTopButton />` dans vos pages. *Cette injection se fait en swizzlant `BlogPostItem`, exactement comme dans <Link to="/blog/docusaurus-relatedposts">Displaying related posts below our Docusaurus article</Link> et <Link to="/blog/docusaurus-reactions">Adding Reader Reactions to Your Docusaurus Blog</Link> ; si vous avez déjà fait l'un des deux, vous avez déjà le fichier.*
 

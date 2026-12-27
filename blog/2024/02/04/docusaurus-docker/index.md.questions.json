@@ -1,67 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:58:59.428Z",
+  "generated": "2026-12-27T16:19:08.282Z",
+  "durationMs": 37616,
   "source": "index.md",
-  "sourceHash": "e8c688ef6da07a74f3bc1e8c8a6dc16654021d6d",
-  "durationMs": 21277,
-  "rejected": [
-    {
-      "question": "docusaurus dockerfile multi-stage build",
-      "anchor": "create-a-dockerfile-file",
-      "reason": "not answered: Article shows a single-stage Dockerfile; no multi-stage build explained.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:23:33.336Z",
-    "articleHash": "5c14d2a2597bc3265ac439b4cd6c3215fdb84fea",
-    "questionsHash": "ab879b9927a1e731",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "02639e187a2090805027875aea7ee8ad3dab56bc",
   "questions": [
     {
-      "question": "run docusaurus without node installed",
+      "question": "How can I run Docusaurus with Docker instead of installing Node.js, npm, and yarn on my machine?",
       "anchor": ""
     },
     {
-      "question": "docusaurus docker three files one command",
+      "question": "docker compose up --detach --build with Dockerfile, .dockerignore and compose.yaml for Docusaurus",
       "anchor": "three-files-one-command"
     },
     {
-      "question": "how does docusaurus hot reload work inside a docker container",
+      "question": "Why does saving a Markdown file in my editor refresh the Docusaurus page when it's running in Docker?",
       "anchor": "why-it-works"
     },
     {
-      "question": "build custom docusaurus docker image from scratch",
-      "anchor": "create-your-own-docusaurus-image"
+      "question": "What does a minimal seven-line Dockerfile for a Docusaurus image need to contain?",
+      "anchor": "create-a-dockerfile-file"
     },
     {
-      "question": "what to put in .dockerignore for docusaurus project",
+      "question": "Which folders like node_modules should be excluded in the .dockerignore file for a Docusaurus Docker build?",
       "anchor": "create-a-dockerignore-file"
     },
     {
-      "question": "docker compose yaml for docusaurus dev server with volume mount",
+      "question": "compose.yaml volume: mount local blog folder inside Docusaurus container",
       "anchor": "create-a-composeyaml-file"
     },
     {
-      "question": "add markdown blog posts to docusaurus docker setup",
+      "question": "How do I automatically create three sample Markdown blog posts in the blog folder to test the setup?",
       "anchor": "create-simple-blog-items"
     },
     {
-      "question": "docusaurus docker port 3000 change to 8080",
+      "question": "How do I change the Docusaurus site port from 3000 to another port in compose.yaml?",
       "anchor": "run-docusaurus"
     },
     {
-      "question": "docusaurus dockerfile explained line by line",
+      "question": "Can you explain the Docusaurus Dockerfile line by line, what is each line for?",
       "anchor": "under-the-hood--the-dockerfile-line-by-line-skip-this-if-you-just-want-it-running"
     },
     {
-      "question": "stop and restart docusaurus docker compose container",
+      "question": "How do I stop and restart the Docusaurus container started with docker compose?",
       "anchor": "stop-and-restart"
     }
   ]

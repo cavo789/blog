@@ -101,30 +101,30 @@ Once the files have been created, you can reuse the devcontainer for all your Py
 
 *Two natural extensions: add the tools from <Link to="/blog/python-qa">Python - Code Quality tools</Link> to the image so every project inherits them, and read <Link to="/blog/docker-prod-devcontainer">One Docker Image for Production and Devcontainers - The Clean Way</Link> to keep that tooling out of the image you deploy.*
 
-Like always, we'll create a new folder and create files there. Please run `mkdir /tmp/python && cd $_` to create that folder and jump in it.
-
-Start VSCode from there i.e. run `code .` in the console when you're located in the folder. This will open VSCode and you'll be able to create as many files you want.
-
-### Dockerfile
-
-The first file to create will be used to build our Docker image. Please create a file called `Dockerfile` with the following content:
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-### compose.yaml
-
-Next to the `Dockerfile`, we'll create our `compose.yaml` one. Please create that file with the following content:
+Like always, we'll create a new folder and create files there. We need four files:
 
 <Vars name="app_python" labels={{ name: "Container name" }} />
 
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+<ProjectSetup folderName="/tmp/python">
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+  <Snippet filename=".docker.env" source="./files/.docker.env" />
+  <Snippet filename="makefile" source="./files/makefile" />
+</ProjectSetup>
+
+Start VSCode from there i.e. run `code .` in the console when you're located in the `/tmp/python` folder. This will open VSCode and you'll be able to create as many files you want.
+
+### Dockerfile
+
+This file will be used to build our Docker image.
+
+### compose.yaml
+
+Next to the `Dockerfile`, this one tells Docker how to use our image.
 
 ### .docker.env
 
-The third file to create will be called `.docker.env` where we'll initialize some values. Please create that file with the content below:
-
-
-<Snippet filename=".docker.env" source="./files/.docker.env" />
+This is where we initialize some values.
 
 <AlertBox variant="info">
 All you have to do is duplicate the other files we've created for each of your projects and the settings for your project will be made here, in the `.docker.env` file.
@@ -133,9 +133,7 @@ All you have to do is duplicate the other files we've created for each of your p
 
 ### makefile
 
-To make life easier, we're going to group together a set of commands in a file called `makefile`. Please create a `makefile` file with the contents below:
-
-<Snippet filename="makefile" source="./files/makefile" />
+To make life easier, we group together a set of commands in a file called `makefile`.
 
 <AlertBox variant="caution">
 If you don't know if you already have `GNU make`, just run `which make` in the console. If you see `make not found` then please run `sudo apt-get update && sudo apt-get install make` to proceed with the installation.
@@ -152,9 +150,11 @@ All these files can be used across all your Python projects.
 
 ## Now, let's create our devcontainer environment
 
-We have to create an additional file. Please create a new folder called `.devcontainer` and, there, a file called `devcontainer.json`. Copy/paste the content below:
+We have to create an additional file, called `devcontainer.json`, in a new folder called `.devcontainer`:
 
-<Snippet filename=".devcontainer/devcontainer.json" source="./files/devcontainer.json" />
+<ProjectSetup folderName="/tmp/python">
+  <Snippet filename=".devcontainer/devcontainer.json" source="./files/devcontainer.json" />
+</ProjectSetup>
 
 This file is very long; it can be shorter, but the idea is to configure VSCode, so we've specified all the extensions we want in our coding environment, along with a bunch of settings.
 

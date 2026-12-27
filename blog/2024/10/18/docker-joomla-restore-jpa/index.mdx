@@ -61,7 +61,7 @@ from a raw `.jpa` backup to a browsable site:
 ## Creating required files
 
 <AlertBox variant="info" title="Skipping the files creation process">
-In the next chapters, you'll need to create several files using copy/paste. If you wish to go faster, just run the following commands to retrieve files from my [Github repo](https://github.com/cavo789/docker_joomla_restore) so you don't need to create them.
+In the next chapters, you'll need to create several files. If you wish to skip that part, just run the following commands to retrieve files from my [Github repo](https://github.com/cavo789/docker_joomla_restore) so you don't need to create them.
 
 <Terminal typewriter source="./files/terminal-3.txt" />
 
@@ -69,29 +69,31 @@ By following the instructions below, you'll create a xxx folder where you can co
 
 </AlertBox>
 
-_If you prefer to understand what you do and create files manually, please continue reading below._
+*If you prefer to understand what you do, please continue reading below.*
 
-Please create a new folder on your computer like f.i. `mkdir /tmp/joomla_restore && cd $_`.
+We need four files (please refer to [Part 2](/blog/docker-joomla-part-2) if you need more explanations about these files):
 
-<Terminal typewriter>$ mkdir /tmp/joomla_restore && cd $_</Terminal>
-
-In that folder, you'll need to create several files (please refer to [Part 2](/blog/docker-joomla-part-2)) if you need more explanations about these files.
+<ProjectSetup folderName="/tmp/joomla_restore">
+  <Guideline>
+    Now, please copy your backup.jpa file and the two Akeeba Kickstart files in this folder then run 'make import'.
+  </Guideline>
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+  <Snippet filename=".env" source="./files/.env" />
+  <Snippet filename="makefile" source="./files/makefile" />
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+</ProjectSetup>
 
 ### The orchestration file: compose.yaml
 
-Below, highlighted, small differences from the `compose.yaml` file we saw in [Part 2](/blog/docker-joomla-part-2#updated-composeyaml).
+Highlighted in the file, small differences from the `compose.yaml` file we saw in [Part 2](/blog/docker-joomla-part-2#updated-composeyaml).
 
 Here is why: this time we don't need to download a fresh copy of Joomla since **we already have a Joomla site** (our backup). What we need is **PHP** and **Apache**. We don't need Joomla, so this time we'll use a custom Docker image, not an already existing one.
 
 Except for the highlighted lines, everything else is the same as in [Part 2](/blog/docker-joomla-part-2).
 
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
-
 ### The .env file
 
-As introduced above, we don't need Joomla anymore, just PHP and Apache. We'll then define a `PHP_VERSION` variable and initialize it to the desired version.
-
-<Snippet filename=".env" source="./files/.env" />
+As introduced above, we don't need Joomla anymore, just PHP and Apache. We then define a `PHP_VERSION` variable and initialize it to the desired version.
 
 <AlertBox variant="caution">
 Since we need to restore an existing site, make sure to use the same PHP version as the one used by your site.
@@ -100,9 +102,7 @@ Since we need to restore an existing site, make sure to use the same PHP version
 
 ### Our makefile
 
-We'll need a new action called `import`:
-
-<Snippet filename="makefile" source="./files/makefile" />
+We have a new action called `import`.
 
 <AlertBox variant="caution">
 If you don't know if you already have `GNU make`, just run `which make` in the console. If you see `make not found` then please run `sudo apt-get update && sudo apt-get install make` to proceed with the installation.
@@ -120,10 +120,6 @@ In the very first lines of the `compose.yaml` file we've this portion:
 <Snippet filename="compose.yaml" source="./files/compose_dockerfile.yaml" />
 
 We don't see here an `image:` statement but a `build:` one. This means that we need a special file called `Dockerfile`.
-
-Please create a new file called `Dockerfile` in your folder with this content:
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
 
 That file is quite simple right now: it tells us we need a PHP Docker image, and we also need to install the `mysqli` drivers.
 
@@ -179,7 +175,7 @@ When finished, just start your browser and surf to `http://127.0.0.1:8080/kickst
 
 Once you need to fill in the database information, please refer to what was displayed in your console.
 
-Continue the restoration as you always have; close the window once Akeeba Kickstart asks for it, then click on the _Clean Up_ button; then on _Visit your site's frontend_ and enjoy.
+Continue the restoration as you always have; close the window once Akeeba Kickstart asks for it, then click on the *Clean Up* button; then on *Visit your site's frontend* and enjoy.
 
 <AlertBox variant="info">
 If you've used the provided demo site, the admin account is **joomla** and its password is **joomla@secured**.

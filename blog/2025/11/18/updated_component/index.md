@@ -56,9 +56,10 @@ We'll have to create a new component, and to swizzle the BlogPostPage, so the co
 
 Please create a new folder called `src/components/Blog/Updated` where you'll create two files: `index.tsx` and `styles.module.css`.
 
-<Snippet filename="src/components/Blog/Updated/index.tsx" source="src/components/Blog/Updated/index.tsx" />
-
-<Snippet filename="src/components/Blog/Updated/styles.module.css" source="src/components/Blog/Updated/styles.module.css" />
+<ProjectSetup folderName="/your_docusaurus_site" createFolder={false}>
+  <Snippet filename="src/components/Blog/Updated/index.tsx" source="src/components/Blog/Updated/index.tsx" />
+  <Snippet filename="src/components/Blog/Updated/styles.module.css" source="src/components/Blog/Updated/styles.module.css" />
+</ProjectSetup>
 
 Shortly, the component will check if the YAML frontmatter of your blog post contains an `updates` entry. If this is the case, it will parse it. It has to be an array with two pieces of information: a `date` and a `note`.
 

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-27T16:19:04.263Z",
+  "source": "main.js",
+  "sourceHash": "347bcd059a1ee6f1b0bf824f916a7a41e20da09c",
+  "lang": "javascript",
+  "textLang": "fr",
+  "summary": "Ce script établit une connexion à une base de données Oracle, récupère les 25 premiers employés avec leurs informations de contact, les affiche dans un tableau formaté sur la console, puis ferme la connexion de manière sécurisée en gérant les erreurs à chaque étape.",
+  "explanations": {
+    "9": "On récupère la variable d'environnement ORACLE_HOST si elle existe, sinon on utilise 'oracle-db' comme valeur par défaut — c'est l'adresse du serveur Oracle.",
+    "10": "On récupère le port de connexion à Oracle depuis les variables d'environnement (1521 est le port standard).",
+    "11": "Le service Oracle est un identifiant logique de la base de données, fourni par les variables d'environnement ou défini à 'orclpdb1' par défaut.",
+    "15": "On crée un objet de configuration qui regroupe les identifiants de connexion et l'adresse complète du serveur.",
+    "21": "On attend que la connexion asynchrone s'établisse — await signifie qu'on pause l'exécution jusqu'à ce que oracledb.getConnection() retourne la connexion établie.",
+    "23": "On exécute la requête SQL de manière asynchrone et on attend le résultat complet (result contient les lignes retournées).",
+    "34": "On boucle sur chaque ligne du résultat retourné par la requête.",
+    "35": "result.rows[i] est un tableau, donc row[0] accède à la première colonne (employee_id), row[1] à la deuxième (first_name), etc.",
+    "40": "On formate l'affichage en convertissant les valeurs en texte et en les alignant avec padEnd() pour que toutes les colonnes aient une largeur fixe.",
+    "46": "On vérifie que connection existe avant de tenter de la fermer, sinon on obtiendrait une erreur si la connexion n'avait jamais été établie.",
+    "48": "On ferme la connexion de manière asynchrone avec await pour s'assurer qu'elle est complètement fermée avant de terminer."
+  }
+}

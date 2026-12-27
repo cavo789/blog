@@ -1,63 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:30:55.011Z",
+  "generated": "2026-12-27T16:46:46.659Z",
+  "durationMs": 35426,
   "source": "index.mdx",
-  "sourceHash": "758aec2e5b877382b2e40278c92f668cb7d5e797",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "bonus : quelles options pour peaufiner le design des cartes ?",
-      "anchor": "extra",
-      "reason": "not answered: Bonus covers sorting posts, not card design options.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:47:49.285Z",
-    "articleHash": "4568442a5162c26c70d55f2bd120b8eeab0e67f5",
-    "questionsHash": "e0f787092f50ba14",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "3cebb98249b0d0dae97579d06e567c0b62b10616",
   "questions": [
     {
-      "question": "Comment passer d'une liste classique à des cartes pour le blog Docusaurus ?",
+      "question": "afficher les articles de blog Docusaurus en cartes plutôt qu'en liste",
       "anchor": ""
     },
     {
-      "question": "configurer le composant Card de Docux dans son site",
+      "question": "quels sont les six fichiers à créer pour le composant Card de Docux ?",
       "anchor": "using-the-reusable-card-component-of-docux"
     },
     {
-      "question": "vérifier le rendu des cartes avec un fichier .mdx",
+      "question": "comment tester le composant Card avec un article en .mdx ?",
       "anchor": "using-the-reusable-card-component-of-docux"
     },
     {
-      "question": "surcharger /blog/tags/tag avec un plugin local",
+      "question": "comment remplacer la liste verticale des articles d'un tag par des cartes ?",
+      "anchor": "nice-it-works-lets-continue-with-a-practical-sample"
+    },
+    {
+      "question": "comment surcharger la page /blog/tags/tag avec un plugin local ?",
       "anchor": "overriding-the-blogtagstag-page-by-creating-a-plugin"
     },
     {
-      "question": "implémenter TagArticlesPage pour afficher les posts d'un tag",
+      "question": "comment créer TagArticlesPage pour afficher les cartes d'un tag précis ?",
       "anchor": "creating-the-tagarticlespage"
     },
     {
-      "question": "script utilitaire pour générer les slugs des articles",
+      "question": "générateur de slug pour les articles de blog Docusaurus",
       "anchor": "the-slug-generator"
     },
     {
-      "question": "extraire les métadonnées via getBlogMetaData",
+      "question": "comment récupérer les métadonnées d'un article avec getBlogMetaData ?",
       "anchor": "the-getblogmetadata-function"
     },
     {
-      "question": "structurer le composant PostCard avec les données du post",
+      "question": "comment créer le composant PostCard pour afficher les infos d'un article ?",
       "anchor": "our-postcard-component"
     },
     {
-      "question": "enregistrer le plugin personnalisé dans docusaurus.config.js",
+      "question": "comment charger notre plugin dans la configuration du site ?",
       "anchor": "we-need-to-load-our-plugin"
     }
   ]

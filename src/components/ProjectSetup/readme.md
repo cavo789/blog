@@ -8,6 +8,7 @@ A powerful Docusaurus component that allows readers to view, copy, or download a
 - 🚀 **One-Liner Script**: Generates a Bash script to create the folder structure and files instantly.
 - 💾 **ZIP Download**: Allows users to download the entire project as a `.zip` archive.
 - 📝 **Guidelines**: Supports post-install instructions (e.g., "Run docker compose up").
+- 🎛️ **`<Vars>` aware**: `%%name=default%%` markers are resolved in the script and the ZIP, with the values the reader typed.
 - 🌍 **i18n Ready**: Fully translatable using Docusaurus `<Translate>`.
 
 ## Usage

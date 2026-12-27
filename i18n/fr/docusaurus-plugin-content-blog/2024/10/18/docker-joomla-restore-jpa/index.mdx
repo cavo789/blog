@@ -37,15 +37,15 @@ Dans les articles précédents ([Partie 1](/blog/docker-joomla) et [Partie 2](/b
 
 Dans cet article, nous allons voir comment restaurer sur notre machine une sauvegarde créée grâce à l'excellent composant **[Akeeba Backup](https://www.akeeba.com/products/akeeba-backup.html)**.
 
-Nous allons réutiliser certains fichiers de la [Partie 2](/blog/docker-joomla-part-2) et les adapter.
+Nous allons réutiliser certains fichiers de la [Partie 2](/blog/docker-joomla-part-2) et y apporter quelques modifications.
 
-À la fin, nous aurons une commande `make import` qui démarrera **[Akeeba Kickstart](https://www.akeeba.com/download.html#kickstart)**.
+Au final, nous aurons une commande `make import` qui démarrera **[Akeeba Kickstart](https://www.akeeba.com/download.html#kickstart)**.
 
 <!-- truncate -->
 
 ## Résultat {#result}
 
-Renseignez les informations de base de données affichées dans votre console, et Akeeba Kickstart s'occupe du reste —
+Remplissez les informations de base de données affichées dans votre console, et Akeeba Kickstart s'occupe du reste —
 d'une sauvegarde `.jpa` brute à un site consultable :
 
 ![Akeeba Kickstart](./images/kickstart.webp)
@@ -56,54 +56,54 @@ d'une sauvegarde `.jpa` brute à un site consultable :
 
 ## Pourquoi ça fonctionne {#why-it-works}
 
-- Nous réutilisons le même trio `compose.yaml`/`.env`/`makefile` que dans la [Partie 2](/blog/docker-joomla-part-2), donc rien de neuf à apprendre là-dessus.
-- Le seul vrai changement : comme la sauvegarde **est** déjà un site Joomla complet, les containers n'ont besoin que de PHP et Apache, pas d'une image Joomla fraîche — la base de données est reconstruite depuis la sauvegarde par Akeeba Kickstart, et non par l'installateur de Joomla.
+- Nous réutilisons le même trio `compose.yaml`/`.env`/`makefile` que dans la [Partie 2](/blog/docker-joomla-part-2), donc rien de neuf à apprendre de ce côté-là.
+- Le seul vrai changement : comme la sauvegarde **est** déjà un site Joomla complet, les containers n'ont besoin que de PHP et Apache, pas d'une image Joomla fraîche — la base de données est reconstruite à partir de la sauvegarde par Akeeba Kickstart, et non par l'installateur de Joomla.
 
-## Créer les fichiers nécessaires {#creating-required-files}
+## Création des fichiers nécessaires {#creating-required-files}
 
 <AlertBox variant="info" title="Passer l'étape de création des fichiers">
-Dans les chapitres suivants, vous devrez créer plusieurs fichiers par copier/coller. Si vous voulez aller plus vite, lancez simplement les commandes ci-dessous pour récupérer les fichiers depuis mon [repo Github](https://github.com/cavo789/docker_joomla_restore), vous n'aurez ainsi pas à les créer.
+Dans les chapitres suivants, vous devrez créer plusieurs fichiers. Si vous souhaitez sauter cette partie, lancez simplement les commandes ci-dessous pour récupérer les fichiers depuis mon [repo Github](https://github.com/cavo789/docker_joomla_restore) : vous n'aurez pas à les créer.
 
 <Terminal typewriter source="./files/terminal-3.txt" />
 
-En suivant les instructions ci-dessous, vous créerez un dossier xxx dans lequel copier tous les fichiers nécessaires à la restauration d'un site Joomla avec Docker. Vous pouvez alors passer directement au chapitre « Lancer le processus d'importation », les fichiers étant déjà en place.
+En suivant les instructions ci-dessous, vous créerez un dossier xxx dans lequel copier tous les fichiers nécessaires à la restauration d'un site Joomla avec Docker. Vous pouvez alors passer directement au chapitre « Lancer le processus d'importation », puisque les fichiers sont déjà en place.
 
 </AlertBox>
 
-_Si vous préférez comprendre ce que vous faites et créer les fichiers à la main, poursuivez la lecture ci-dessous._
+*Si vous préférez comprendre ce que vous faites, continuez la lecture ci-dessous.*
 
-Créez un nouveau dossier sur votre machine, par exemple `mkdir /tmp/joomla_restore && cd $_`.
+Nous avons besoin de quatre fichiers (reportez-vous à la [Partie 2](/blog/docker-joomla-part-2) si vous voulez plus d'explications sur ces fichiers) :
 
-<Terminal typewriter>$ mkdir /tmp/joomla_restore && cd $_</Terminal>
-
-Dans ce dossier, vous devrez créer plusieurs fichiers (référez-vous à la [Partie 2](/blog/docker-joomla-part-2) si vous avez besoin de plus d'explications sur ces fichiers).
+<ProjectSetup folderName="/tmp/joomla_restore">
+  <Guideline>
+    Maintenant, copiez votre fichier backup.jpa et les deux fichiers Akeeba Kickstart dans ce dossier, puis lancez 'make import'.
+  </Guideline>
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+  <Snippet filename=".env" source="./files/.env" />
+  <Snippet filename="makefile" source="./files/makefile" />
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+</ProjectSetup>
 
 ### Le fichier d'orchestration : compose.yaml {#the-orchestration-file-composeyaml}
 
-Ci-dessous, en surbrillance, les petites différences par rapport au fichier `compose.yaml` vu dans la [Partie 2](/blog/docker-joomla-part-2#updated-composeyaml).
+Mises en évidence dans le fichier, de petites différences par rapport au `compose.yaml` vu dans la [Partie 2](/blog/docker-joomla-part-2#updated-composeyaml).
 
-Voici pourquoi : cette fois, nous n'avons pas besoin de télécharger une copie fraîche de Joomla puisque **nous avons déjà un site Joomla** (notre sauvegarde). Ce dont nous avons besoin, c'est de **PHP** et **Apache**. Pas de Joomla, donc nous utiliserons cette fois une image Docker sur mesure, pas une image existante.
+Voici pourquoi : cette fois, nous n'avons pas besoin de télécharger une copie fraîche de Joomla puisque **nous avons déjà un site Joomla** (notre sauvegarde). Ce dont nous avons besoin, c'est de **PHP** et **Apache**. Joomla n'est pas nécessaire, donc nous allons utiliser une image Docker sur mesure, et non une image existante.
 
-À part les lignes en surbrillance, tout le reste est identique à la [Partie 2](/blog/docker-joomla-part-2).
-
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+À part les lignes mises en évidence, tout le reste est identique à la [Partie 2](/blog/docker-joomla-part-2).
 
 ### Le fichier .env {#the-env-file}
 
-Comme indiqué plus haut, nous n'avons plus besoin de Joomla, juste de PHP et Apache. Nous allons donc définir une variable `PHP_VERSION` et l'initialiser à la version voulue.
-
-<Snippet filename=".env" source="./files/.env" />
+Comme expliqué plus haut, nous n'avons plus besoin de Joomla, juste de PHP et Apache. Nous définissons donc une variable `PHP_VERSION` et l'initialisons à la version souhaitée.
 
 <AlertBox variant="caution">
-Comme nous devons restaurer un site existant, veillez à utiliser la même version de PHP que celle utilisée par votre site.
+Puisque nous devons restaurer un site existant, veillez à utiliser la même version de PHP que celle utilisée par votre site.
 
 </AlertBox>
 
 ### Notre makefile {#our-makefile}
 
-Il nous faut une nouvelle action appelée `import` :
-
-<Snippet filename="makefile" source="./files/makefile" />
+Nous avons une nouvelle action appelée `import`.
 
 <AlertBox variant="caution">
 Si vous ne savez pas si vous avez déjà `GNU make`, lancez simplement `which make` dans la console. Si vous voyez `make not found`, lancez `sudo apt-get update && sudo apt-get install make` pour procéder à l'installation.
@@ -116,45 +116,41 @@ Si vous ne savez pas si vous avez déjà `GNU make`, lancez simplement `which ma
 
 ### Il nous faut aussi un fichier appelé Dockerfile {#we-also-need-a-file-called-dockerfile}
 
-Dans les toutes premières lignes du fichier `compose.yaml`, nous avons ce passage :
+Dans les toutes premières lignes du fichier `compose.yaml`, nous avons cette portion :
 
 <Snippet filename="compose.yaml" source="./files/compose_dockerfile.yaml" />
 
-On n'y voit pas d'instruction `image:` mais un `build:`. Cela signifie qu'il nous faut un fichier spécial appelé `Dockerfile`.
+On ne voit pas ici d'instruction `image:` mais une instruction `build:`. Cela signifie qu'il nous faut un fichier spécial appelé `Dockerfile`.
 
-Créez un nouveau fichier appelé `Dockerfile` dans votre dossier avec ce contenu :
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-Ce fichier est assez simple pour l'instant : il indique qu'il nous faut une image Docker PHP, et qu'il faut aussi installer les drivers `mysqli`.
+Ce fichier est assez simple pour l'instant : il indique qu'il nous faut une image Docker PHP, et que nous devons aussi installer les pilotes `mysqli`.
 
 ### Il nous faut une sauvegarde, évidemment {#we-need-a-backup-for-sure}
 
 Placez également une sauvegarde de votre site existant dans le même dossier. Par souci de standardisation, nommez ce fichier `backup.jpa`.
 
-Pour être plus explicite : rendez-vous sur votre site Joomla existant et, avec Akeeba Backup, créez une sauvegarde (format de fichier : `.jpa`) puis téléchargez-la. Renommez le fichier de sauvegarde ainsi : `backup.jpa`.
+Pour être plus explicite : rendez-vous sur votre site Joomla existant et, avec Akeeba Backup, créez une sauvegarde (format de fichier : `.jpa`) puis téléchargez-la. Renommez ensuite le fichier de sauvegarde ainsi : `backup.jpa`.
 
 ### Et enfin, il nous faut Akeeba Kickstart {#and-finally-we-need-akeeba-kickstart}
 
-Enfin, il nous faut aussi deux fichiers provenant d'**[Akeeba Kickstart](https://www.akeeba.com/download.html#kickstart)**.
+Pour finir, nous avons aussi besoin de deux fichiers provenant d'**[Akeeba Kickstart](https://www.akeeba.com/download.html#kickstart)**.
 
-En suivant le lien [Akeeba Kickstart](https://www.akeeba.com/download.html#kickstart), nous pourrons télécharger un fichier `.zip` (appelé `kickstart-core-xxx.zip` où `xxx` est un numéro de version). Téléchargez-le et ouvrez l'archive : elle contient deux fichiers. Copiez-les dans votre dossier.
+En suivant le lien [Akeeba Kickstart](https://www.akeeba.com/download.html#kickstart), nous pourrons télécharger un fichier `.zip` (nommé `kickstart-core-xxx.zip` où `xxx` est un numéro de version). Téléchargez-le et ouvrez l'archive : elle contient deux fichiers. Copiez-les dans votre dossier.
 
 Les deux fichiers dont nous avons besoin s'appellent `en-GB.kickstart.ini` et `kickstart.php`.
 
-## Avant de démarrer {#before-starting}
+## Avant de commencer {#before-starting}
 
-Nous sommes prêts. Juste avant de commencer, vérifiez que vous avez bien tous les fichiers nécessaires (lancez `ls -alh`) :
+Nous sommes prêts. Juste avant de démarrer, vérifiez que vous avez bien tous les fichiers requis (lancez `ls -alh`) :
 
 <Terminal typewriter source="./files/terminal-2.txt" />
 
 <AlertBox variant="info" title="Passer l'étape de création des fichiers">
-Si vous avez sauté l'étape de création des fichiers plus haut en les téléchargeant depuis mon repo, vous aurez tous les fichiers listés ci-dessus.
+Si vous avez sauté l'étape de création des fichiers plus haut en les téléchargeant depuis mon repo, vous disposez de tous les fichiers listés ci-dessus.
 
 </AlertBox>
 
 <AlertBox variant="caution">
-Rappel : pour les utilisateurs Linux, nous avons besoin de `GNU make` pour pouvoir lancer des commandes comme `make import` ou `make up`. Si vous voyez `make not found`, lancez `sudo apt-get update && sudo apt-get install make` pour procéder à l'installation.
+Rappel : pour les utilisateurs Linux, il nous faut `GNU make` pour pouvoir lancer des commandes comme `make import` ou `make up`. Si vous voyez `make not found`, lancez `sudo apt-get update && sudo apt-get install make` pour procéder à l'installation.
 
 </AlertBox>
 
@@ -172,15 +168,15 @@ Pour Windows (Powershell ou DOS), lancez ces commandes :
   --detach
 </Terminal>
 
-Dans les deux cas (Linux et Windows), vous obtiendrez une sortie de ce genre dans la console :
+Dans les deux cas (Linux et Windows), vous obtiendrez une sortie de ce type dans la console :
 
 <Terminal typewriter source="./files/terminal-1.txt" />
 
-Une fois terminé, ouvrez votre navigateur et rendez-vous sur `http://127.0.0.1:8080/kickstart.php` pour démarrer la restauration de votre site avec l'assistant **Akeeba Kickstart** — les écrans montrés en haut de cet article.
+Une fois terminé, démarrez votre navigateur et rendez-vous sur `http://127.0.0.1:8080/kickstart.php` pour lancer la restauration de votre site avec l'assistant **Akeeba Kickstart** — les écrans montrés en début d'article.
 
-Lorsque vous devez renseigner les informations de base de données, référez-vous à ce qui s'est affiché dans votre console.
+Lorsque vous devrez remplir les informations de base de données, reportez-vous à ce qui a été affiché dans votre console.
 
-Poursuivez la restauration comme d'habitude ; fermez la fenêtre quand Akeeba Kickstart le demande, puis cliquez sur le bouton _Clean Up_ ; ensuite sur _Visit your site's frontend_ et profitez.
+Poursuivez la restauration comme d'habitude ; fermez la fenêtre quand Akeeba Kickstart vous le demande, puis cliquez sur le bouton *Clean Up* ; ensuite sur *Visit your site's frontend* et profitez.
 
 <AlertBox variant="info">
 Si vous avez utilisé le site de démo fourni, le compte admin est **joomla** et son mot de passe est **joomla@secured**.
@@ -191,7 +187,7 @@ Si vous avez utilisé le site de démo fourni, le compte admin est **joomla** et
 
 Comme nous venons de le voir, restaurer un site Joomla en local est devenu vraiment simple.
 
-Il suffit de récupérer quelques fichiers de configuration, et seul celui nommé `.env` doit être mis à jour avec les versions de PHP et MySQL utilisées sur votre site de production.
+Il suffit de récupérer quelques fichiers de configuration, et seul celui nommé `.env` doit être adapté aux versions de PHP et MySQL utilisées sur votre site de production.
 
 Vous téléchargez la sauvegarde locale de votre site et, avec une seule commande (`make import`), votre site est restauré.
 

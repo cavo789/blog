@@ -77,17 +77,16 @@ Bruno needs something to talk to. If you don't already have an API handy, here's
 <StepsCard
   variant="steps"
   steps={[
-    "Run `mkdir /tmp/fastapi && cd $_` to create a temporary folder and jump in it",
-    "Create a `Dockerfile` with the content below",
-    "Create a `main.py` with the content below",
-    "Run the `docker build -t python-fastapi . && docker run --detach -v .:/app -p 82:82 python-fastapi` command to run the server",
+    "Create the two files below in a temporary folder: the `Generate install script` button gives you the commands to paste in your console",
+    "From that `/tmp/fastapi` folder, run the `docker build -t python-fastapi . && docker run --detach -v .:/app -p 82:82 python-fastapi` command to run the server",
     "Start a browser and open the `http://127.0.0.1:82/jokes` site to see a first joke (press F5 to get a new one; random)"
   ]}
 />
 
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-<Snippet filename="main.py" source="./files/main.py" />
+<ProjectSetup folderName="/tmp/fastapi">
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="main.py" source="./files/main.py" />
+</ProjectSetup>
 
 </Details>
 

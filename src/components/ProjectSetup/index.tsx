@@ -12,6 +12,8 @@ import React, {
 import CodeBlock from "@theme/CodeBlock";
 import Snippet from "@site/src/components/Snippet";
 import Translate, { translate } from "@docusaurus/Translate";
+import { useVarResolver } from "@site/src/components/Vars/store";
+import { substitutePlainText } from "@site/src/components/Vars/substitute";
 import JSZip from "jszip";
 import styles from "./styles.module.css";
 
@@ -151,6 +153,31 @@ export default function ProjectSetup({
     return { fileList, guidelines, folders };
   }, [files, children]);
 
+  // The displayed <Snippet>s resolve their own `%%name=default%%` markers (see Vars/readme.md);
+  // the script and the ZIP are built from the raw text, so they must do it too or the reader
+  // ends up with a literal `%%port=8080%%` in their compose.yaml.
+  const resolveVar = useVarResolver();
+  const outputFiles = useMemo(
+    () =>
+      fileList.map(({ fileName, content }) => ({
+        fileName,
+        content: substitutePlainText(content, resolveVar).trim(),
+      })),
+    [fileList, resolveVar],
+  );
+  const guidelineTexts = useMemo(
+    () =>
+      guidelines.map((g) =>
+        substitutePlainText(
+          getGuidelineText((g.props as ChildProps).children),
+          resolveVar,
+        )
+          .trim()
+          .replace(/\s+/g, " "),
+      ),
+    [guidelines, resolveVar],
+  );
+
   // Memoize the generated script so it isn't rebuilt on every UI state change
   const shellScript = useMemo(() => {
     // ~ is not expanded inside double quotes in bash; replace with $HOME so
@@ -167,22 +194,19 @@ export default function ProjectSetup({
       script += `\nmkdir -p "${shellPath(f)}"\n`;
     });
 
-    fileList.forEach(({ fileName, content }) => {
+    outputFiles.forEach(({ fileName, content }) => {
       const delimiter = "PROJECT_SETUP_EOF";
-      script += `\nmkdir -p "$(dirname "${fileName}")" && cat <<'${delimiter}' > "${fileName}"\n${content.trim()}\n${delimiter}\n`;
+      script += `\nmkdir -p "$(dirname "${fileName}")" && cat <<'${delimiter}' > "${fileName}"\n${content}\n${delimiter}\n`;
     });
 
     script += `\necho "✅ Setup completed in folder: ${shellFolder}"`;
 
-    guidelines.forEach((g) => {
-      const text = getGuidelineText((g.props as ChildProps).children)
-        .trim()
-        .replace(/\s+/g, " ");
+    guidelineTexts.forEach((text) => {
       script += `\necho "🚀 ${text}"`;
     });
 
     return script;
-  }, [createFolder, folderName, folders, fileList, guidelines]);
+  }, [createFolder, folderName, folders, outputFiles, guidelineTexts]);
 
   const handleCopyScript = useCallback(() => {
     navigator.clipboard.writeText(shellScript);
@@ -192,7 +216,7 @@ export default function ProjectSetup({
   }, [shellScript]);
 
   const downloadZip = useCallback(async () => {
-    if (fileList.length === 0 && folders.length === 0) {
+    if (outputFiles.length === 0 && folders.length === 0) {
       setZipError(
         translate({
           id: "projectSetup.zipEmpty",
@@ -216,14 +240,11 @@ export default function ProjectSetup({
       }
 
       folders.forEach((f) => folder.folder(f));
-      fileList.forEach(({ fileName, content }) => folder.file(fileName, content.trim()));
+      outputFiles.forEach(({ fileName, content }) => folder.file(fileName, content));
 
-      if (guidelines.length > 0) {
+      if (guidelineTexts.length > 0) {
         let readme = `# Project Setup: ${folderName}\n\n## Next Steps:\n\n`;
-        guidelines.forEach((g) => {
-          const text = getGuidelineText((g.props as ChildProps).children)
-            .trim()
-            .replace(/\s+/g, " ");
+        guidelineTexts.forEach((text) => {
           readme += `- ${text}\n`;
         });
         folder.file("README.md", readme);
@@ -242,7 +263,7 @@ export default function ProjectSetup({
     } finally {
       setIsDownloading(false);
     }
-  }, [fileList, folders, folderName, guidelines]);
+  }, [outputFiles, folders, folderName, guidelineTexts]);
 
   return (
     <div className={styles.projectSetupContainer}>

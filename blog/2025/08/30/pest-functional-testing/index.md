@@ -49,27 +49,20 @@ No manual screenshot, no separate debugging step: the failure and the evidence a
 
 ## Let's create a temporary project
 
-First, let's create a temporary folder and jump in it:
-
-<Terminal typewriter>
-$ mkdir /tmp/pestphp && cd $_
-</Terminal>
-
-Right now, there is no ready-to-use Docker image for Pest v4 so let's create ours.
-
-Please create a file called `Dockerfile` in your temporary folder with this content:
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
+Right now, there is no ready-to-use Docker image for Pest v4 so let's create ours, thanks to a `Dockerfile`.
 
 For our easiness, let's also create a <Link to="/blog/makefile_tips">`makefile`</Link> to be able to run very easy command like `make build`, `make up`, ...
 
-Create a file called `makefile` in your project with this content:
+And the last file we need is a Pest test script, `tests/Browser/HomepageTest.php`:
 
-<Snippet filename="makefile" source="./files/makefile" />
-
-And ... we're almost there. We just need to create a Pest test script. Please create a file called `tests/Browser/HomepageTest.php` with content:
-
-<Snippet filename="HomepageTest.php" source="./files/HomepageTest.php" />
+<ProjectSetup folderName="/tmp/pestphp">
+  <Guideline>
+    Now, please run 'make build', 'make up' then 'make start'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="makefile" source="./files/makefile" />
+  <Snippet filename="tests/Browser/HomepageTest.php" source="./files/HomepageTest.php" />
+</ProjectSetup>
 
 <StepsCard
   title="Our current situation"

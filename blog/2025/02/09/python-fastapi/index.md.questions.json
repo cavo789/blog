@@ -1,62 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:38:01.488Z",
+  "generated": "2026-12-27T16:25:28.506Z",
+  "durationMs": 67005,
   "source": "index.md",
-  "sourceHash": "884855311afcf0e05ef76b37f31e1240803244d7",
-  "durationMs": 29539,
-  "rejected": [
-    {
-      "question": "fastapi query parameter to fetch a specific item by index from a list",
-      "anchor": "our-joke-generator",
-      "reason": "not answered: Article shows path parameter, not query parameter",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "what can fastapi do beyond basic route definitions openapi linting validation",
-      "anchor": "discover-fastapi",
-      "reason": "not answered: Only mentions linting with a link to another page",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:45:59.714Z",
-    "articleHash": "aaf4687cf370005618f65a8707941dd083ff9225",
-    "questionsHash": "6f7df7adafdc110c",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "495be72e6e72288f4fbb845a43d32fc1948ed1bd",
   "questions": [
     {
-      "question": "python json api docker no install fastapi one minute",
+      "question": "Is it really possible to create a FastAPI REST API with just two files and Docker in one minute?",
       "anchor": ""
     },
     {
-      "question": "how does fastapi turn a plain python function into an http endpoint without flask or django boilerplate",
+      "question": "FastAPI Docker image size ~184MB Python bundled, no host install needed",
       "anchor": "why-it-works"
     },
     {
-      "question": "fastapi dockerfile main.py two files minimal setup",
+      "question": "What two files do I need for the first FastAPI Docker API, and what JSON does its GET route return?",
       "anchor": "creating-our-first-api"
     },
     {
-      "question": "docker build and run fastapi container expose port 82 locally",
+      "question": "How do I build the python-fastapi Docker image and run it on port 82?",
       "anchor": "running-our-api"
     },
     {
-      "question": "fastapi automatic swagger /docs and /redoc endpoints no manual openapi spec",
+      "question": "How do I open FastAPI's automatic interactive documentation at /docs on 127.0.0.1:82?",
       "anchor": "automated-documentation-of-your-api"
     },
     {
-      "question": "build a random joke generator api endpoint with fastapi",
+      "question": "FastAPI ReDoc URL /redoc alternative to Swagger /docs",
+      "anchor": "automated-documentation-of-your-api"
+    },
+    {
+      "question": "How do I mount my host folder into the container with -v .:/app to edit the joke generator script?",
+      "anchor": "lets-play---creating-a-joke-generator"
+    },
+    {
+      "question": "Why does editing the script with a volume mount still serve the old version, and how does Uvicorn hot reload fix it?",
+      "anchor": "recreating-the-docker-image-for-hot-reload-skip-this-if-docker-run--v-app-already-refreshed-for-you"
+    },
+    {
+      "question": "How do I stop the container and remove the python-fastapi container and image before rebuilding for hot reload?",
+      "anchor": "recreating-the-docker-image-for-hot-reload-skip-this-if-docker-run--v-app-already-refreshed-for-you"
+    },
+    {
+      "question": "In the finished joke generator, how do I get a random joke versus a specific numbered joke like the third one?",
       "anchor": "our-joke-generator"
     },
     {
-      "question": "uvicorn not picking up file changes in docker volume mount hot reload stuck on old code",
-      "anchor": "recreating-the-docker-image-for-hot-reload-skip-this-if-docker-run--v-app-already-refreshed-for-you"
+      "question": "Where should I go next to discover more FastAPI features after this basic Docker example?",
+      "anchor": "discover-fastapi"
     }
   ]
 }

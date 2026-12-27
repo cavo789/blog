@@ -58,15 +58,15 @@ Une fois le socket Docker de l'host monté dans un container, les commandes `doc
 
 Comme toujours, nous allons construire un exemple pleinement fonctionnel.
 
-Créez un dossier bidon et placez-vous dedans : `mkdir /tmp/dood && cd $_`.
+Il nous faut deux fichiers, un `Dockerfile` et un `compose.yaml`, dans un dossier temporaire :
 
-Il nous faut un `Dockerfile`, créons-le.
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-Nous allons aussi utiliser un `compose.yaml`, créez ce fichier également :
-
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+<ProjectSetup folderName="/tmp/dood">
+  <Guideline>
+    Lancez maintenant 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+</ProjectSetup>
 
 Nous allons créer notre image Docker et un container avec cette seule commande : `docker compose up --detach --build`.
 

@@ -45,19 +45,15 @@ Voyons comment améliorer ce processus et pouvoir lancer les commandes `git` dep
 
 Comme toujours, nous allons construire un exemple pleinement fonctionnel.
 
-Créez un dossier bidon et allez dedans :
+Il nous faut deux fichiers, un `Dockerfile` et un `compose.yaml`, dans un dossier temporaire :
 
-<Terminal>
-$ mkdir /tmp/git && cd $_
-</Terminal>
-
-Il nous faut un `Dockerfile`, créons-le :
-
-<Snippet filename="Dockerfile" source="./files/Dockerfile" />
-
-Nous allons aussi utiliser un `compose.yaml`, créez également ce fichier :
-
-<Snippet filename="compose.yaml" source="./files/compose.yaml" />
+<ProjectSetup folderName="/tmp/git">
+  <Guideline>
+    Maintenant, lancez 'docker compose up --detach --build'.
+  </Guideline>
+  <Snippet filename="Dockerfile" source="./files/Dockerfile" />
+  <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+</ProjectSetup>
 
 <AlertBox variant="caution" title="Je suppose que votre clé ssh actuelle s'appelle id_ed25519">
 Lancez `ls -alh ${HOME}/.ssh/` sur votre host et vérifiez si vous y avez un fichier `id_ed25519`. C'est votre clé privée SSH. Peut-être n'utilisez-vous pas ce fichier mais un autre appelé `id_rsa`. Si c'est le cas, modifiez le fichier `compose.yaml` et remplacez-y `id_ed25519` par `id_rsa`.

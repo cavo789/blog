@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:30:56.651Z",
+  "generated": "2026-12-27T16:30:49.307Z",
+  "durationMs": 45564,
   "source": "index.md",
-  "sourceHash": "e34c7969985a7044cba01957188dc9ce9d7ca3d5",
-  "durationMs": 49859,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:27:12.524Z",
-    "articleHash": "2ded42e6530676e9925bf765966f5f4640298e64",
-    "questionsHash": "4323832503fbdbcb",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "710f08c3d8afc28c28f209c0ed2d1b0f6a69a0f5",
   "questions": [
     {
-      "question": "docusaurus blog post changelog multiple updates",
+      "question": "Docusaurus blog changelog with multiple dated updates and notes",
       "anchor": ""
     },
     {
-      "question": "show edit history with dates and descriptions on docusaurus blog post",
-      "anchor": "use-the-component"
+      "question": "What will readers see on a post once the Updated component is wired in?",
+      "anchor": "the-result"
     },
     {
-      "question": "docusaurus updated field only allows one date how to extend",
+      "question": "Why can't Docusaurus's built-in `updated` field show multiple changes with descriptions?",
       "anchor": "why-it-works"
     },
     {
-      "question": "how to install custom component docusaurus blog swizzle",
-      "anchor": "override-the-blogpostpage-template"
+      "question": "Does the changelog display automatically on every post with an `updated` entry, or do I have to add it manually each time?",
+      "anchor": "why-it-works"
     },
     {
-      "question": "react component parse frontmatter array docusaurus blog",
+      "question": "Docusaurus changelog component installation — what to create and swizzle",
+      "anchor": "installation"
+    },
+    {
+      "question": "Updated component folder and files for Docusaurus",
       "anchor": "create-the-updated-component"
     },
     {
-      "question": "BlogPostPage.js override docusaurus theme inject code",
-      "anchor": "override-the-blogpostpage-template"
-    },
-    {
-      "question": "docusaurus blog post update history custom styling",
+      "question": "How does the Updated component parse the `updated` array's date and note from YAML frontmatter?",
       "anchor": "create-the-updated-component"
     },
     {
-      "question": "add updates array to blog post frontmatter docusaurus",
+      "question": "How do I inject the Updated component into the swizzled BlogPostPage template?",
+      "anchor": "override-the-blogpostpage-template"
+    },
+    {
+      "question": "How do I add an `updated` array to an existing post's frontmatter and see it render?",
       "anchor": "use-the-component"
     },
     {
-      "question": "docusaurus blog changelog frontmatter only no extra file",
-      "anchor": "why-it-works"
+      "question": "How can I customize the styling of the rendered changelog?",
+      "anchor": "use-the-component"
     },
     {
-      "question": "docusaurus updated vs updates frontmatter difference",
-      "anchor": "why-it-works"
+      "question": "How does this changelog complement the 'over a year old' banner in showing what changed and when?",
+      "anchor": "conclusion"
     }
   ]
 }
