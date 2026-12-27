@@ -1,9 +1,9 @@
----
-Priority: medium
-Batch: content-quality
-Depends: —
-Files: scripts/generate-questions.mjs
----
+# 0149 — Questions FR : imposer le verbe canonique (« installer », « configurer »…)
+
+- **Priority**: Medium
+- **Batch**: content-quality
+- **Depends**: —
+- **Files**: `scripts/generate-questions.mjs`
 
 ## Problème
 

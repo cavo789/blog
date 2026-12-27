@@ -1,0 +1,6 @@
+$ docker build -t myapp:bad -f Dockerfile.bad .
+
+$ docker images --format "table {{.Repository}}\t{{.Tag}}\t{{.Size}}" myapp:bad
+
+REPOSITORY   TAG          SIZE
+myapp        bad          1.06GB

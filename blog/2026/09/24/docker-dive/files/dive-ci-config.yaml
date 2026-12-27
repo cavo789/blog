@@ -1,4 +1,4 @@
 rules:
   lowestEfficiency: 0.95
-  highestWastedBytes: "20mb"
-  highestUserWastedPercent: 0.05
+  highestWastedBytes: "30mb"
+  highestUserWastedPercent: 0.10

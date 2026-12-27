@@ -1,9 +1,9 @@
----
-Priority: low
-Batch: maintenance
-Depends: —
-Files: scripts/translate-post.mjs
----
+# 0148 — `translate <dossier>` échoue avec EISDIR quand l'article contient un dossier `images/`
+
+- **Priority**: Low
+- **Batch**: maintenance
+- **Depends**: —
+- **Files**: `scripts/translate-post.mjs`
 
 ## Problème
 

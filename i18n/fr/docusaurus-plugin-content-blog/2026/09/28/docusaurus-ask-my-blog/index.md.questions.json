@@ -1,54 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:36:38.560Z",
-  "durationMs": 45421,
+  "generated": "2026-12-27T16:49:48.216Z",
+  "durationMs": 35886,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "917101e2e1764f01564c9cc11787430e534fc03d",
+  "sourceHash": "0cf53d6301b2b93958d4509e47612dcd09c112f1",
   "questions": [
     {
-      "question": "recherche blog statique sans embeddings, sans clé d'API, sans base vectorielle — BM25 au build suffit ?",
+      "question": "index de questions généré au build, interrogé en BM25 dans le navigateur sans embeddings ni base vectorielle",
       "anchor": ""
     },
     {
-      "question": "qu'est-ce que j'obtiens avec un hub de questions par tag qui affiche le nombre de questions classées pour Docker, AI, Bash ou WSL ?",
+      "question": "hub Ask My Blog : cartes par tag Docker, AI, Bash, WSL et nombre de questions par sujet",
       "anchor": "what-you-get"
     },
     {
-      "question": "si la génération prend environ 11 secondes par article au build, pourquoi la recherche reste instantanée sans modèle dans le navigateur ?",
+      "question": "pourquoi peux-tu faire la recherche sans modèle dans le navigateur alors que le lecteur ne tape pas les mêmes mots que dans l'article ?",
       "anchor": "why-this-works-without-a-model-in-the-browser"
     },
     {
-      "question": "comment faire générer à Ollama local 8 à 12 questions par article et les écrire dans un sidecar JSON committé à côté de l'article ?",
+      "question": "comment générer 8 à 12 questions par article avec Ollama local et les écrire dans un sidecar JSON à côté de l'article ?",
       "anchor": "generating-the-questions"
     },
     {
-      "question": "servir 2 160 questions de trois manières différentes dans Docusaurus",
+      "question": "de quelles trois manières l'index de 2 160 questions est-il servi ?",
       "anchor": "serving-2160-questions-three-different-ways"
     },
     {
-      "question": "comment interroger l'index de questions depuis la ligne de commande ?",
+      "question": "interroger l'index de questions depuis la ligne de commande",
       "anchor": "querying-the-index-from-the-command-line"
     },
     {
-      "question": "BM25 en 40 lignes pour scorer les questions dans le navigateur",
+      "question": "implémenter BM25 en quarante lignes pour scorer les questions dans le navigateur",
       "anchor": "bm25-in-forty-lines"
     },
     {
-      "question": "comment gérer les doublons quand un LLM rédige les questions pour 259 articles ?",
+      "question": "comment le problème des doublons est-il traité dans les questions générées ?",
       "anchor": "the-duplicate-problem"
     },
     {
-      "question": "je peux modifier à la main les sidecars JSON générés, ou faut-il tout régénérer avec Ollama ?",
+      "question": "je peux modifier les fichiers sidecar à la main après leur génération ?",
       "anchor": "sidecars-are-meant-to-be-hand-edited"
     },
     {
-      "question": "comment détecter la dérive entre les articles et leurs questions générées ?",
+      "question": "comment détecter la dérive des questions générées par rapport aux articles ?",
       "anchor": "detecting-drift"
     },
     {
-      "question": "comment embarquer des données structurées FAQ dans les pages de sujet de l'index ?",
+      "question": "les pages de sujet embarquent-elles des données structurées FAQ basées sur les questions générées ?",
       "anchor": "the-topic-pages-carry-faq-structured-data"
     }
   ]

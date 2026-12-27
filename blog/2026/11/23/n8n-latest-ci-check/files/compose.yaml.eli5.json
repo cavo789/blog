@@ -1,15 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-11-21T19:50:42.024Z",
+  "generated": "2026-12-27T16:31:29.303Z",
   "source": "compose.yaml",
-  "sourceHash": "cc187929fe8f070c5ac101f65eef90eddbe3e1a2",
+  "sourceHash": "63a471559bba4c2f4c4c2b6d0e1b921165ed1331",
   "lang": "yaml",
   "textLang": "en",
-  "summary": "This Docker Compose configuration sets up a single n8n service (a workflow automation tool) that runs continuously, exposes itself on localhost port 5678, stores its data in a persistent volume, and uses Brussels timezone. It's a minimal setup for running n8n locally.",
+  "summary": "This Docker Compose configuration sets up a single n8n service (a workflow automation tool) that starts automatically when the system boots. It binds the service to localhost port 5678, sets the timezone to Brussels, and stores persistent data in a named volume so workflows aren't lost when the container restarts.",
   "explanations": {
-    "4": "The 'unless-stopped' policy means Docker will automatically restart the container if it crashes, but won't restart it if you explicitly stopped it.",
-    "6": "This binds port 5678 inside the container to 127.0.0.1:5678 on your machine, so only your local computer can access it (not from other machines on your network).",
-    "10": "Instead of storing data inside the container where it'd be lost when the container stops, this mounts a named volume so n8n's configuration persists between restarts."
+    "4": "The 'unless-stopped' policy means the container automatically restarts if it crashes, but won't restart if you manually stopped it.",
+    "6": "The port mapping '127.0.0.1:5678:5678' means only your local machine can access n8n on port 5678—it's not exposed to the network.",
+    "10": "The volume mount persists n8n's data to a Docker volume named 'n8n_data' so your workflows and configuration survive container restarts.",
+    "12": "The 'volumes' section at the bottom defines the named volume 'n8n_data' that Docker will create and manage for you."
   }
 }

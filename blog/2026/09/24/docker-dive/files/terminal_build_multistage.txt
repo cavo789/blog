@@ -1,0 +1,9 @@
+$ docker build -t myapp:multistage -f Dockerfile.multistage .
+
+$ docker images --format "table {{.Repository}}\t{{.Tag}}\t{{.Size}}" myapp
+
+REPOSITORY   TAG          SIZE
+myapp        bad          1.06GB
+myapp        v2           999MB
+myapp        v3           881MB
+myapp        multistage   483MB

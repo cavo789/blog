@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-21T19:54:02.934Z",
-  "durationMs": 37420,
+  "generated": "2026-12-27T16:43:50.186Z",
+  "durationMs": 90575,
   "source": "index.md",
-  "sourceHash": "a8d73164c8ccbfe63129c68f19baaeb5b186cb31",
+  "sourceHash": "9152d29834d5bc0c11228a67bee44dd4a4ed12ff",
   "questions": [
     {
-      "question": "self-hosted tool that watches CI pipeline and alerts me automatically",
+      "question": "How can a self-hosted automation check my latest CI run on its own, instead of waiting for me to type a command?",
       "anchor": ""
     },
     {
-      "question": "n8n visual editor how nodes chain data between steps",
+      "question": "n8n workflow nodes explained: start, fetch, transform and deliver",
       "anchor": "what-n8n-does-for-you"
     },
     {
-      "question": "why use n8n instead of a bash script with cron",
+      "question": "When is n8n worth it over a cron job and a few lines of Bash?",
       "anchor": "why-not-just-a-script"
     },
     {
-      "question": "install n8n docker named volume restart policy",
+      "question": "n8n Docker install with named volume so workflows and account persist across restarts",
       "anchor": "install-n8n"
     },
     {
-      "question": "n8n workflow check latest CI run github no code",
-      "anchor": "build-your-first-workflow-in-the-editor"
+      "question": "What should I check in Settings > Migration Report in n8n 2.x before changing the Docker image to v3?",
+      "anchor": "install-n8n"
     },
     {
-      "question": "n8n create new workflow add trigger node in editor",
+      "question": "How do I create a new workflow and add its first trigger in the n8n editor?",
       "anchor": "1-create-the-workflow-and-its-trigger"
     },
     {
-      "question": "n8n HTTP request node fetch github CI status API",
+      "question": "fetch latest GitHub CI run status with n8n node",
       "anchor": "2-fetch-the-latest-run"
     },
     {
-      "question": "n8n edit fields node keep only specific columns from response",
+      "question": "How do I keep only three fields out of a hundred from the latest CI run in n8n?",
       "anchor": "3-keep-only-what-matters"
     },
     {
-      "question": "n8n if node route success vs failure to different outputs",
+      "question": "How do I split an n8n workflow into separate success and failure paths for a CI run?",
       "anchor": "4-split-success-and-failure"
     },
     {
-      "question": "n8n schedule workflow run every 30 minutes",
+      "question": "schedule n8n workflow to check latest CI run automatically",
       "anchor": "run-it-on-a-schedule"
     },
     {
-      "question": "n8n CLI execute workflow from terminal",
-      "anchor": "run-it-from-the-terminal"
+      "question": "How do I find the ID of an n8n workflow I want to run from the terminal?",
+      "anchor": "1-find-the-workflow-id"
     },
     {
-      "question": "export n8n workflow as a JSON file",
+      "question": "export n8n workflow as a file from the terminal",
       "anchor": "3-export-it-as-a-file"
     }
   ]

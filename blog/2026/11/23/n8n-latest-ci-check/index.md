@@ -9,6 +9,9 @@ date: 2026-11-23
 description: "n8n connects web APIs, databases, files and messaging services in a visual editor, mostly without code. Install it with Docker and build a first workflow that checks your latest CI run on a schedule."
 ai_assisted: true
 series: Automate your tasks with n8n
+updates:
+  - date: 2026-12-27
+    note: "Moved from n8n 2.46.6 to 3.7.6: new welcome screens, publish dialog and import menu, two new screenshots."
 ---
 
 ![n8n: Check Your Latest CI Run Without Writing Code](/img/v2/n8n_github_pipelines.webp)
@@ -71,6 +74,10 @@ Then start it:
 Because of `restart: unless-stopped`, Docker brings it back on its own after a reboot.
 </AlertBox>
 
+<AlertBox variant="warning" title="Already running n8n 2.x?">
+Open **Settings > Migration Report** in your 2.x instance before you change the image version: it lists the workflows and settings that n8n 3 breaks. Instances on a recent 3.x no longer show that report.
+</AlertBox>
+
 Open [http://localhost:5678](http://localhost:5678). On first launch, n8n asks you to create a local owner account. Nothing leaves your machine: any e-mail address and a password with 8+ characters, a digit and a capital letter will do.
 
 <BrowserWindow url="http://localhost:5678">
@@ -83,7 +90,7 @@ The question: *is the latest CI run of my repository green?* Four nodes answer i
 
 ### 1. Create the workflow and its trigger
 
-On the welcome screen, click **Build a workflow**. You get an empty canvas, with the **Editor** and **Executions** tabs at the top and the **Publish** button on the right:
+After the account form, n8n asks a few questions about you (**Get started** skips them) and offers a free license key (**Skip**). You land on the page of its AI assistant, which this article doesn't use: click **Overview** in the left menu, then **Build a workflow**. You get an empty canvas, with the **Editor** and **Executions** tabs at the top and the **Publish** button on the right:
 
 <BrowserWindow url="http://localhost:5678">
   ![An empty workflow in the n8n editor](./images/editor-empty.png)
@@ -161,7 +168,7 @@ The manual trigger only fires when you click. To check GitHub every hour without
 
 1. Click the **+** at the top right of the canvas (not the **+** on the right of a node: that one inserts the new node *into* the chain, after the manual trigger). Search for *Schedule*, pick **Schedule Trigger** and set it to every hour. It lands on the canvas on its own, linked to nothing.
 2. Drag from its output dot (the small circle on its right) to the input dot of **HTTP Request** (the circle on its left).
-3. Click **Publish**.
+3. Click **Publish**, then **Publish** again in the dialog that asks for a version name.
 
 A node can receive more than one arrow: whichever trigger fires, the same chain runs. Clicking keeps working for your tests, and the schedule runs it every hour. From now on the **Executions** tab fills up on its own, one line per hour.
 
@@ -169,7 +176,7 @@ A node can receive more than one arrow: whichever trigger fires, the same chain 
   ![Two triggers side by side, the Schedule Trigger and the manual one, both connected to the same HTTP Request node](./images/two-triggers.png)
 </BrowserWindow>
 
-Lost along the way? Import the finished workflow and compare: create a new workflow (the **+** at the top left), open the **…** menu next to its name, then **Import from File**.
+Lost along the way? Import the finished workflow and compare: create a new workflow (the **+** at the top left, then **New workflow**), open the **…** menu next to its name and pick **Import JSON**. If n8n offers to connect an AI tool, click **Skip**.
 
 <Snippet filename="latest-ci.json" source="./files/latest-ci.json" defaultOpen={false} />
 
@@ -207,7 +214,7 @@ A workflow is a JSON document. Export it to keep it next to your code, in Git:
 {`$ docker compose exec -T n8n n8n export:workflow --id=%%workflowId=yqIwJNvGEziTd6jW%% --pretty > latest-ci.json`}
 </Terminal>
 
-The file holds the nodes, their settings and the links between them. `n8n import:workflow` loads it back on another machine, and the editor's **Import from File** reads it too.
+The file holds the nodes, their settings and the links between them. `n8n import:workflow` loads it back on another machine, and the editor's **Import JSON** reads it too.
 
 ## Where to Go Next
 

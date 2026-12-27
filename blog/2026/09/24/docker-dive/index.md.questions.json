@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T08:58:12.209Z",
-  "durationMs": 36389,
+  "generated": "2026-12-27T16:36:40.584Z",
+  "durationMs": 78220,
   "source": "index.md",
-  "sourceHash": "ccab5e975f6865aaa9f412e67f7632441c7abd5a",
+  "sourceHash": "4c9da4bc1e4e065c92a49dfb2b6445babebf88a4",
   "questions": [
     {
-      "question": "walkthrough: shrinking a 1 GB bloated Docker image to a tight build with dive",
+      "question": "Why is my one-file Flask app's Docker image 1.06 GB, and how do I X-ray its layers to find the wasted megabytes?",
       "anchor": ""
     },
     {
-      "question": "why do files deleted in a later Docker layer still take up space in the final image?",
+      "question": "dive wasted bytes — files deleted in a later layer but still baked into the image",
       "anchor": "what-is-dive"
     },
     {
-      "question": "run dive without installing it — docker run wagoodman/dive with /var/run/docker.sock mount",
+      "question": "How do I run dive without installing anything, using the wagoodman/dive image and mounting /var/run/docker.sock?",
       "anchor": "running-dive--no-installation-needed"
     },
     {
-      "question": "what does a deliberately terrible Dockerfile for a tiny Flask API look like?",
+      "question": "Example of a deliberately terrible Dockerfile for a tiny Flask API — what makes it so wasteful?",
       "anchor": "the-patient-a-deliberately-terrible-dockerfile"
     },
     {
-      "question": "dive diagnosis: how to read the layer list, file tree, and efficiency score for myapp:bad?",
+      "question": "Why does dive show a 0 B cleanup layer while /var/lib/apt/lists still occupies 57 MB underneath?",
       "anchor": "the-diagnosis-what-dive-reveals"
     },
     {
-      "question": "apt-get install bloats image — clean apt cache in the same layer / RUN",
+      "question": "How do I remove the apt cache in the same RUN layer where I installed packages so it doesn't stay in the image?",
       "anchor": "fix-1--clean-up-the-apt-mess-in-the-same-layer"
     },
     {
-      "question": "does merging multiple RUN instructions into one actually reduce layers and overhead?",
+      "question": "collapsing multiple RUN statements into one layer to reduce Docker image overhead",
       "anchor": "fix-2--fewer-layers-less-overhead"
     },
     {
-      "question": "multi-stage build that cuts a Docker image by 80% — how does it work?",
+      "question": "How does switching to a multi-stage build cut this Python image by more than half?",
       "anchor": "fix-3--the-multi-stage-build"
     },
     {
-      "question": "FROM scratch: Docker image with a single binary and nothing else?",
+      "question": "FROM scratch Docker image with a single binary and nothing else",
       "anchor": "bonus--from-scratch-the-absolute-minimum"
     },
     {
-      "question": "use dive efficiency score as a CI quality gate for Docker builds",
+      "question": "How do I use dive's efficiency score as a CI quality gate before shipping an image?",
       "anchor": "dive-as-a-ci-quality-gate"
     },
     {
-      "question": "automate the whole dive inspect-and-fix Dockerfile loop with Claude Code",
+      "question": "Can Claude Code automate the entire loop of inspecting with dive and fixing the Dockerfile?",
       "anchor": "claude-code--automate-the-entire-loop"
     }
   ]

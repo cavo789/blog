@@ -4,9 +4,21 @@ $ docker run --rm -e CI=true \
 
   Using default CI config
 Image Source: docker://myapp:bad
-Fetching image... (this can take a while for large images)
+Extracting image from docker-engine... (this can take a while for large images)
 Analyzing image...
-  efficiency: 0.6341 (63.41%)
-  wastedBytes: 438071296 bytes (438 MB)
-  userWastedPercent: 36.59%
-Result:FAIL [Total:3] [Passed:0] [Failed:3] [Warn:0] [Skipped:0]
+  efficiency: 91.1229 %
+  wastedBytes: 129630792 bytes (130 MB)
+  userWastedPercent: 13.2618 %
+Inefficient Files:
+Count  Wasted Space  File Path
+    2         31 MB  /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_noble_universe_binary-amd64_Packages.lz4
+    2         11 MB  /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+    2        8.0 MB  /usr/bin/perl
+    2        5.2 MB  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+    2        4.5 MB  /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_noble-updates_restricted_binary-amd64_Packages.lz4
+  [...]
+Results:
+  FAIL: highestUserWastedPercent: too many bytes wasted, relative to the user bytes added (%-user-wasted-bytes=0.13261811896978148 > threshold=0.1)
+  SKIP: highestWastedBytes: rule disabled
+  PASS: lowestEfficiency
+Result:FAIL [Total:3] [Passed:1] [Failed:1] [Warn:0] [Skipped:1]

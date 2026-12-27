@@ -10,6 +10,9 @@ date: 2026-09-28
 description: A local LLM reads every article on your blog and writes the questions a developer would actually type into a search bar, each one mapped to the exact heading that answers it. The result is a build-time question index searched with plain BM25 in the browser — no embeddings, no API key, no vector database. Full pipeline, plugin and component included.
 language: en
 ai_assisted: true
+updates:
+  - date: 2026-12-27
+    note: "The generator now uses a larger model: new advice on the model choice and new timings. Google no longer shows FAQ rich results for any site."
 ---
 <!-- cspell:ignore BM25 Okapi tokenize tokenizes docfreq sidecar sidecars maintag -->
 
@@ -52,7 +55,7 @@ The same index also powers a search box on that page. Type a problem in your own
 
 </BrowserWindow>
 
-That is the whole idea, and the rest of this article is how it is built.
+That is the whole idea, and the rest of this article is how it is built. The counts and sizes quoted here are those of the day it was published; the index grows with every new article.
 
 ## Why This Works Without a Model in the Browser
 
@@ -63,7 +66,7 @@ The insight is small and it is the whole article: **the semantic work does not h
 - Once a model has already phrased "how do I stop my Docker image being enormous?" and filed it next to the right heading, matching a reader's query against **that** sentence is a plain string-similarity problem. Twenty-year-old lexical ranking handles it perfectly.
 - What ships to the browser is therefore a list of sentences and a scoring function — not a model, not a vector index, not a network call.
 
-The build gets slower (about 11 seconds per article, once). Every reader after that gets an instant answer.
+The build gets slower (30 to 45 seconds per article, once). Every reader after that gets an instant answer.
 
 ## Generating the Questions
 
@@ -96,8 +99,8 @@ Here is the whole generator:
 
 <Snippet filename="scripts/generate-questions.mjs" source="scripts/generate-questions.mjs" defaultOpen={false} />
 
-<AlertBox variant="tip" title="Pick a small model on purpose">
-This runs on `task-tiny`, a 3B instruct model. Bigger local models produced no better questions in side-by-side comparison and ran roughly ten times slower. Writing search questions from a title, a description and a heading list is an *extraction* task, not a reasoning one — and 259 articles at 11 seconds each is a coffee break, while 259 at two minutes each is an afternoon.
+<AlertBox variant="tip" title="Pick a model that reads to the end">
+This runs on `code-quality`, my local name for the largest model my GPU can hold (around 30B), with thinking turned on. In a blind comparison of 16 outputs, a 27B model scored 4.5 out of 5, against 1.9 for `task-tiny`, a 3B model. The small model writes plausible questions but maps them badly: on an article with 31 headings, it attached every question to the introduction. The larger one takes 30 to 45 seconds per article, so 259 articles need two to three hours. That happens once, and a night is long enough. To try another model, set the `OLLAMA_MODEL` environment variable.
 </AlertBox>
 
 ## Serving 2,160 Questions Three Different Ways
@@ -184,7 +187,7 @@ A generated question can silently rot: rename a heading and its anchor breaks; r
 
 ### The topic pages carry FAQ structured data
 
-Each `/faq/<topic>` page emits `FAQPage` JSON-LD. Worth being honest about the payoff: Google restricted FAQ rich results in August 2023 to a narrow set of authoritative government and health sites, so a personal blog will not get the expandable snippet UI out of it. It is still correct, standards-compliant markup that other consumers read — just not a guaranteed win in the search results page.
+Each `/faq/<topic>` page emits `FAQPage` JSON-LD. Don't expect a visual gain from it in Google: FAQ rich results, the expandable questions under a search result, stopped appearing for every site on May 7, 2026. The markup itself is still valid schema.org, and other consumers can read it.
 
 ## Conclusion
 

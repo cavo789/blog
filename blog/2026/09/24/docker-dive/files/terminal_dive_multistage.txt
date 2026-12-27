@@ -4,9 +4,21 @@ $ docker run --rm -e CI=true \
 
   Using default CI config
 Image Source: docker://myapp:multistage
-Fetching image... (this can take a while for large images)
+Extracting image from docker-engine... (this can take a while for large images)
 Analyzing image...
-  efficiency: 0.9971 (99.71%)
-  wastedBytes: 4096 bytes (4.1 kB)
-  userWastedPercent: 0.29%
-Result:PASS [Total:3] [Passed:3] [Failed:0] [Warn:0] [Skipped:0]
+  efficiency: 97.5001 %
+  wastedBytes: 21957412 bytes (22 MB)
+  userWastedPercent: 5.4294 %
+Inefficient Files:
+Count  Wasted Space  File Path
+    2         13 MB  /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+    3        2.4 MB  /var/cache/debconf/templates.dat-old
+    3        2.4 MB  /var/cache/debconf/templates.dat
+    2        2.2 MB  /usr/lib/x86_64-linux-gnu/libssl.so.3
+    2        549 kB  /var/lib/dpkg/info/libssl3t64:amd64.symbols
+  [...]
+Results:
+  PASS: highestUserWastedPercent
+  SKIP: highestWastedBytes: rule disabled
+  PASS: lowestEfficiency
+Result:PASS [Total:3] [Passed:2] [Failed:0] [Warn:0] [Skipped:1]

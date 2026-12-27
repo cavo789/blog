@@ -10,6 +10,9 @@ date: 2026-09-28
 description: Un LLM local lit chaque article du blog et rédige les questions qu'un développeur taperait vraiment dans une barre de recherche, chacune reliée au titre exact qui y répond. Le résultat est un index de questions généré au build et interrogé dans le navigateur avec un simple BM25 — pas d'embeddings, pas de clé d'API, pas de base vectorielle. Pipeline, plugin et composant complets inclus.
 language: fr
 ai_assisted: true
+updates:
+  - date: 2026-12-27
+    note: "The generator now uses a larger model: new advice on the model choice and new timings. Google no longer shows FAQ rich results for any site."
 ---
 <!-- cspell:ignore BM25 Okapi tokenize tokenizes docfreq sidecar sidecars maintag -->
 
@@ -52,7 +55,7 @@ Le même index alimente aussi une boîte de recherche sur cette page. Tapez un p
 
 </BrowserWindow>
 
-C'est toute l'idée, et le reste de cet article explique comment c'est construit.
+C'est toute l'idée, et le reste de cet article explique comment c'est construit. Les nombres et tailles cités ici sont ceux du jour de la publication ; l'index grossit à chaque nouvel article.
 
 ## Pourquoi ça marche sans modèle dans le navigateur {#why-this-works-without-a-model-in-the-browser}
 
@@ -63,7 +66,7 @@ L'idée est minuscule et c'est tout l'article : **le travail sémantique n'a pas
 - Une fois qu'un modèle a déjà formulé « comment empêcher mon image Docker d'être énorme ? » et l'a classée à côté du bon titre, comparer la requête d'un lecteur à **cette** phrase devient un simple problème de similarité de chaînes. Un classement lexical vieux de vingt ans s'en sort parfaitement.
 - Ce qui part vers le navigateur, c'est donc une liste de phrases et une fonction de scoring — pas un modèle, pas un index vectoriel, pas un appel réseau.
 
-Le build devient plus lent (environ 11 secondes par article, une seule fois). Chaque lecteur ensuite obtient une réponse instantanée.
+Le build devient plus lent (30 à 45 secondes par article, une seule fois). Chaque lecteur ensuite obtient une réponse instantanée.
 
 ## Générer les questions {#generating-the-questions}
 
@@ -96,8 +99,8 @@ Voici le générateur complet :
 
 <Snippet filename="scripts/generate-questions.mjs" source="scripts/generate-questions.mjs" defaultOpen={false} />
 
-<AlertBox variant="tip" title="Choisir un petit modèle, volontairement">
-Ça tourne sur `task-tiny`, un modèle instruct de 3B. Les modèles locaux plus gros ne produisaient pas de meilleures questions en comparaison directe et tournaient environ dix fois plus lentement. Écrire des questions de recherche à partir d'un titre, d'une description et d'une liste de titres est une tâche d'*extraction*, pas de raisonnement — et 259 articles à 11 secondes chacun, c'est une pause café, alors que 259 à deux minutes chacun, c'est un après-midi.
+<AlertBox variant="tip" title="Choisir un modèle qui lit jusqu'au bout">
+Ça tourne sur `code-quality`, mon nom local pour le plus gros modèle que mon GPU peut contenir (environ 30B), avec le thinking activé. Dans une comparaison à l'aveugle de 16 sorties, un modèle 27B a obtenu 4,5 sur 5, contre 1,9 pour `task-tiny`, un modèle 3B. Le petit modèle écrit des questions plausibles mais les rattache mal : sur un article de 31 titres, il a accroché toutes les questions à l'introduction. Le plus gros prend 30 à 45 secondes par article, donc 259 articles demandent deux à trois heures. Ça n'arrive qu'une fois, et une nuit suffit. Pour essayer un autre modèle, définissez la variable d'environnement `OLLAMA_MODEL`.
 </AlertBox>
 
 ## Servir 2 160 questions de trois manières différentes {#serving-2160-questions-three-different-ways}
@@ -184,7 +187,7 @@ Une question générée peut pourrir en silence : renommez un titre et son ancre
 
 ### Les pages de sujet embarquent des données structurées FAQ {#the-topic-pages-carry-faq-structured-data}
 
-Chaque page `/faq/<topic>` émet du JSON-LD `FAQPage`. Autant être honnête sur le retour : Google a restreint les rich results FAQ en août 2023 à un ensemble étroit de sites gouvernementaux et de santé faisant autorité, donc un blog personnel n'obtiendra pas l'affichage dépliable. Ça reste du balisage correct et conforme aux standards, que d'autres consommateurs lisent — mais pas un gain garanti dans la page de résultats.
+Chaque page `/faq/<topic>` émet du JSON-LD `FAQPage`. N'en attendez aucun gain visuel dans Google : les rich results FAQ, les questions dépliables sous un résultat de recherche, ont cessé d'apparaître pour tous les sites le 7 mai 2026. Le balisage lui-même reste du schema.org valide, et d'autres consommateurs peuvent le lire.
 
 ## Conclusion {#conclusion}
 

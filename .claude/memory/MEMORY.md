@@ -53,7 +53,7 @@
 - [No Real Email](feedback_no_real_email.md) — jamais l'email réel dans le repo ; placeholder no-reply@gmail.com (labels OCI, git log d'exemple)
 - [OpenHands Article](project_openhands_article.md) — 2 drafts (openhands-agents : 3 leçons Python + finale PHP ; openhands-laravel-upgrade) ; LLM réglé dans l UI, Dockerfile requis (UID), marqueurs AUTHOR-CHECK + /suggestions:review
 - [Minimal Host Tools](feedback_minimal_host_tools.md) — pas de npm/Node sur l hôte ; proposer d abord la commande VS Code / un container
-- [n8n Series](project_n8n_series.md) — article n8n réécrit 2026-11-21 (n°1 de la série), draft:true, reste : translate, eli5, commit ; libellés UI n8n 2.46.6 vérifiés
+- [n8n Series](project_n8n_series.md) — article n°1 publié, passé à n8n 3.7.6 le 2026-12-27 ; libellés UI 3.x vérifiés ; la suite de la série part de la 3.x
 - [Terminal From Files](feedback_terminal_from_files.md) — jamais de `<Terminal>` inline ; toujours `files/terminal_*.txt` + `source=`
 - [Image Library](project_image_library.md) — `library` (Ollama vision + rembg, 100 % local) trie meerkat/ → static/img/library ; `gallery` teste le PHP ; racine meerkat/ + emojis/ intouchables
 - [ProjectSetup Preferred](feedback_project_setup.md) — fichiers à créer chez le lecteur → `<ProjectSetup>` + `<Guideline>`, pas de Snippet + mkdir

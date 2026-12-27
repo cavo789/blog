@@ -4,9 +4,16 @@ $ docker run --rm -e CI=true \
 
   Using default CI config
 Image Source: docker://myserver:scratch
-Fetching image... (this can take a while for large images)
+Extracting image from docker-engine... (this can take a while for large images)
 Analyzing image...
-  efficiency: 1.0000 (100.00%)
+  efficiency: 100.0000 %
   wastedBytes: 0 bytes (0 B)
-  userWastedPercent: 0.00%
-Result:PASS [Total:3] [Passed:3] [Failed:0] [Warn:0] [Skipped:0]
+  userWastedPercent: NaN %
+Inefficient Files:
+Count  Wasted Space  File Path
+None
+Results:
+  PASS: highestUserWastedPercent
+  SKIP: highestWastedBytes: rule disabled
+  PASS: lowestEfficiency
+Result:PASS [Total:3] [Passed:2] [Failed:0] [Warn:0] [Skipped:1]

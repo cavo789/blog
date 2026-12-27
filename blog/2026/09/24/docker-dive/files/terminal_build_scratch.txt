@@ -1,0 +1,6 @@
+$ docker build -t myserver:scratch -f Dockerfile.scratch .
+
+$ docker images --format "table {{.Repository}}\t{{.Tag}}\t{{.Size}}" myserver:scratch
+
+REPOSITORY   TAG          SIZE
+myserver     scratch      5.8MB

@@ -1,54 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:35:48.135Z",
-  "durationMs": 46151,
+  "generated": "2026-12-27T16:49:12.253Z",
+  "durationMs": 36073,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "46d3d0f05989d5062810144db86d8db941974091",
   "questions": [
     {
-      "question": "image Docker de plus de 1 Go pour une petite API Flask, d'où vient le surpoids ?",
+      "question": "Comment passer d'une image Docker de plus de 1 Go pour une simple API Flask à un build compact et efficace ?",
       "anchor": ""
     },
     {
-      "question": "Pourquoi un fichier supprimé dans un layer supérieur reste-t-il toujours dans l'image finale ?",
+      "question": "Pourquoi supprimer un fichier dans un layer supérieur ne fait-il pas baisser la taille de l'image finale ?",
       "anchor": "what-is-dive"
     },
     {
-      "question": "docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock wagoodman/dive:latest myapp:latest sans rien installer",
+      "question": "lancer dive sans installation : docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock wagoodman/dive:latest",
       "anchor": "running-dive--no-installation-needed"
     },
     {
-      "question": "exemple de Dockerfile volontairement désastreux pour une API Flask qui dépasse le gigaoctet",
-      "anchor": "the-patient-a-deliberately-terrible-dockerfile"
-    },
-    {
-      "question": "Dans dive, que signifient les fichiers affichés en jaune et en rouge dans l'arborescence d'un layer ?",
+      "question": "Dans dive, que signifient les fichiers affichés en rouge et pourquoi sont-ils considérés comme de l'espace gaspillé ?",
       "anchor": "the-diagnosis-what-dive-reveals"
     },
     {
-      "question": "nettoyer le cache apt dans le même RUN que l'installation pour éviter de garder 400 Mo dans l'image",
+      "question": "Comment nettoyer le cache apt dans le même layer que l'installation pour ne pas conserver les mégaoctets téléchargés ?",
       "anchor": "fix-1--clean-up-the-apt-mess-in-the-same-layer"
     },
     {
-      "question": "Comment regrouper plusieurs instructions en un seul layer réduit-il la surcharge d'une image Docker ?",
+      "question": "Comment regrouper plusieurs instructions RUN en une seule pour réduire le nombre de layers et leur surcharge ?",
       "anchor": "fix-2--fewer-layers-less-overhead"
     },
     {
-      "question": "Comment un build multi-stage réduit-il la taille d'une image Docker de 80 % ?",
+      "question": "Comment un build multi-stage permet-il de réduire la taille d'une image Docker de 80 % ?",
       "anchor": "fix-3--the-multi-stage-build"
     },
     {
-      "question": "FROM scratch, c'est quoi une image avec un seul binaire et rien d'autre ?",
+      "question": "FROM scratch, comment obtenir une image qui ne contient qu'un seul binaire et rien d'autre ?",
       "anchor": "bonus--from-scratch-the-absolute-minimum"
     },
     {
-      "question": "dive comme garde-fou qualité en CI, comment l'utiliser dans un pipeline ?",
+      "question": "Comment intégrer dive dans une pipeline CI comme garde-fou qualité pour les images Docker ?",
       "anchor": "dive-as-a-ci-quality-gate"
     },
     {
-      "question": "Comment Claude Code peut-il automatiser toute la boucle d'analyse dive et de correction du Dockerfile ?",
+      "question": "Comment utiliser Claude Code pour automatiser toute la boucle d'analyse et de correction avec dive ?",
       "anchor": "claude-code--automate-the-entire-loop"
     }
   ]

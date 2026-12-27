@@ -9,6 +9,9 @@ date: 2026-11-23
 description: "n8n connecte des APIs web, des bases de données, des fichiers et des services de messagerie dans un éditeur visuel, presque sans code. Installez-le avec Docker et construisez un premier workflow qui vérifie votre dernier run CI, de façon planifiée."
 ai_assisted: true
 series: Automate your tasks with n8n
+updates:
+  - date: 2026-12-27
+    note: "Moved from n8n 2.46.6 to 3.7.6: new welcome screens, publish dialog and import menu, two new screenshots."
 ---
 
 ![n8n : vérifier votre dernier run CI sans écrire de code](/img/v2/n8n_github_pipelines.webp)
@@ -71,6 +74,10 @@ Ensuite, démarrez-le :
 Grâce à `restart: unless-stopped`, Docker le relance tout seul après un reboot.
 </AlertBox>
 
+<AlertBox variant="warning" title="Déjà sur n8n 2.x ?">
+Ouvrez **Settings > Migration Report** dans votre instance 2.x avant de changer la version de l'image : il liste les workflows et les réglages que n8n 3 casse. Les instances déjà sur une 3.x récente n'affichent plus ce rapport.
+</AlertBox>
+
 Ouvrez [http://localhost:5678](http://localhost:5678). Au premier lancement, n8n vous demande de créer un compte propriétaire local. Rien ne quitte votre machine : n'importe quelle adresse e-mail et un mot de passe de 8 caractères minimum, avec un chiffre et une majuscule, feront l'affaire.
 
 <BrowserWindow url="http://localhost:5678">
@@ -83,7 +90,7 @@ La question : *est-ce que le dernier run CI de mon repository est vert ?* Quatre
 
 ### 1. Créer le workflow et son trigger {#1-create-the-workflow-and-its-trigger}
 
-Sur l'écran d'accueil, cliquez sur **Build a workflow**. Vous obtenez un canvas vide, avec les onglets **Editor** et **Executions** en haut et le bouton **Publish** à droite :
+Après le formulaire de compte, n8n vous pose quelques questions sur vous (**Get started** les passe) et propose une clé de licence gratuite (**Skip**). Vous arrivez sur la page de son assistant IA, dont cet article ne se sert pas : cliquez sur **Overview** dans le menu de gauche, puis sur **Build a workflow**. Vous obtenez un canvas vide, avec les onglets **Editor** et **Executions** en haut et le bouton **Publish** à droite :
 
 <BrowserWindow url="http://localhost:5678">
   ![Un workflow vide dans l'éditeur n8n](./images/editor-empty.png)
@@ -161,7 +168,7 @@ Le trigger manuel ne se déclenche que lorsque vous cliquez. Pour interroger Git
 
 1. Cliquez sur le **+** en haut à droite du canvas (pas le **+** à droite d'un node : celui-là insère le nouveau node *dans* la chaîne, après le trigger manuel). Cherchez *Schedule*, choisissez **Schedule Trigger** et réglez-le sur toutes les heures. Il arrive sur le canvas tout seul, relié à rien.
 2. Tirez depuis son point de sortie (le petit cercle à sa droite) vers le point d'entrée de **HTTP Request** (le cercle à sa gauche).
-3. Cliquez sur **Publish**.
+3. Cliquez sur **Publish**, puis de nouveau sur **Publish** dans la boîte de dialogue qui demande un nom de version.
 
 Un node peut recevoir plusieurs flèches : quel que soit le trigger qui se déclenche, la même chaîne s'exécute. Le clic continue à fonctionner pour vos tests, et la planification la lance toutes les heures. À partir de maintenant, l'onglet **Executions** se remplit tout seul, une ligne par heure.
 
@@ -169,7 +176,7 @@ Un node peut recevoir plusieurs flèches : quel que soit le trigger qui se décl
   ![Deux triggers côte à côte, le Schedule Trigger et le manuel, tous deux connectés au même node HTTP Request](./images/two-triggers.png)
 </BrowserWindow>
 
-Perdu en chemin ? Importez le workflow terminé et comparez : créez un nouveau workflow (le **+** en haut à gauche), ouvrez le menu **…** à côté de son nom, puis **Import from File**.
+Perdu en chemin ? Importez le workflow terminé et comparez : créez un nouveau workflow (le **+** en haut à gauche, puis **New workflow**), ouvrez le menu **…** à côté de son nom et choisissez **Import JSON**. Si n8n propose de connecter un outil IA, cliquez sur **Skip**.
 
 <Snippet filename="latest-ci.json" source="./files/latest-ci.json" defaultOpen={false} />
 
@@ -207,7 +214,7 @@ Un workflow est un document JSON. Exportez-le pour le garder à côté de votre 
 {`$ docker compose exec -T n8n n8n export:workflow --id=%%workflowId=yqIwJNvGEziTd6jW%% --pretty > latest-ci.json`}
 </Terminal>
 
-Le fichier contient les nodes, leurs réglages et les liens entre eux. `n8n import:workflow` le recharge sur une autre machine, et le **Import from File** de l'éditeur le lit aussi.
+Le fichier contient les nodes, leurs réglages et les liens entre eux. `n8n import:workflow` le recharge sur une autre machine, et le **Import JSON** de l'éditeur le lit aussi.
 
 ## La suite {#where-to-go-next}
 

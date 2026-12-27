@@ -4,9 +4,21 @@ $ docker run --rm -e CI=true \
 
   Using default CI config
 Image Source: docker://myapp:v2
-Fetching image... (this can take a while for large images)
+Extracting image from docker-engine... (this can take a while for large images)
 Analyzing image...
-  efficiency: 0.9823 (98.23%)
-  wastedBytes: 8192 bytes (8.2 kB)
-  userWastedPercent: 1.77%
-Result:PASS [Total:3] [Passed:3] [Failed:0] [Warn:0] [Skipped:0]
+  efficiency: 96.3361 %
+  wastedBytes: 72505567 bytes (72 MB)
+  userWastedPercent: 7.8781 %
+Inefficient Files:
+Count  Wasted Space  File Path
+    2         11 MB  /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+    2        8.0 MB  /usr/bin/perl
+    2        5.2 MB  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+    2        4.3 MB  /usr/lib/x86_64-linux-gnu/libc.so.6
+    2        2.1 MB  /usr/sbin/ldconfig.real
+  [...]
+Results:
+  PASS: highestUserWastedPercent
+  SKIP: highestWastedBytes: rule disabled
+  PASS: lowestEfficiency
+Result:PASS [Total:3] [Passed:2] [Failed:0] [Warn:0] [Skipped:1]

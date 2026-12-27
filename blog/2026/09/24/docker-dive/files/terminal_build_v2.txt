@@ -1,0 +1,6 @@
+$ docker build -t myapp:v2 -f Dockerfile.v2 .
+
+$ docker images --format "table {{.Repository}}\t{{.Tag}}\t{{.Size}}" myapp:v2
+
+REPOSITORY   TAG          SIZE
+myapp        v2           999MB
