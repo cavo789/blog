@@ -24,19 +24,26 @@ id_ecdsa*
 *.pfx
 **/localhost.pem
 **/localhost-key.pem
+# Sample certificate and key shown by an article
+!blog/**/files/localhost.pem
+!blog/**/files/localhost-key.pem
 
 .config/
-!.config/nginx.conf
+!.config/nginx.conf*
 .devcontainer/
 !.devcontainer/docker-entrypoint.sh
-!.devcontainer/scripts/interactive.sh
-# …and the command modules it sources — see the COPY in the Dockerfile.
-!.devcontainer/scripts/helpers
-!.devcontainer/scripts/helpers/*.sh
+# Below, the "!" lines re-include files that articles display through <Snippet source="…">.
 .vscode/
+!.vscode/tasks.json
 .editorconfig
 .github/
+!.github/workflows/
 .claude/
+!.claude/agents/
+!.claude/commands/
+!.claude/rules/
+!.claude/scripts/
+!.claude/skills/
 .todos/
 .tools/
 .unpublished/

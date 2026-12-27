@@ -33,15 +33,10 @@ Adding a command means adding it to the matching module with its three `# @cat` 
 own — plus one `export -f` line in the launcher, which is the deliberate single list of the public
 surface.
 
-Two things break silently if forgotten, because **the file is loaded from two different paths**
-(`/usr/local/bin/interactive.sh`, copied into the image, sourced by `docker-entrypoint.sh`; and the
-bind-mounted `.devcontainer/scripts/interactive.sh`, sourced from `.bashrc` by `postCreateCommand`):
-
-- the `COPY` in `Dockerfile` takes the **folder** `.devcontainer/scripts/`, never the single file;
-- `.dockerignore` excludes `.devcontainer/`, so `helpers/` needs its own `!` re-inclusion line.
-
-Get either wrong and the image ships a launcher with no modules — every shell in it starts on an
-empty cheatsheet. `welcome all` listing 25 commands in 8 categories is the fastest check.
+The file is sourced from `.bashrc` through the bind mount (`postCreateCommand`), so an edit is live
+in the next shell. Nothing under `scripts/` is copied into the image: that would invalidate the
+apt/gh/pip/Playwright layers on every edit. Fastest check after a change: `welcome all` lists every
+command.
 
 A new shell prints the everyday commands only. `# @level advanced`, between `@cmd` and `@desc`,
 moves a command to `welcome all`; never drop its `@cmd` instead, `cheatsheet-hint.mjs` reads it.

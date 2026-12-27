@@ -12,19 +12,15 @@
 
 # --- MODULE LOADING ---
 
-# This exact file is loaded from two different places, and they are not the same
-# directory: docker-entrypoint.sh sources /usr/local/bin/interactive.sh (copied into
-# the image by the Dockerfile), while devcontainer.json's postCreateCommand sources
-# /opt/docusaurus/.devcontainer/scripts/interactive.sh (the bind-mounted file, so an
-# edit is live without a rebuild). Resolving helpers/ relative to THIS file is what
-# makes both work; a hardcoded path would break whichever one it doesn't name.
+# Sourced from ~/.bashrc (see postCreateCommand in devcontainer.json) through the bind mount, so
+# an edit is live without a rebuild. helpers/ is resolved relative to THIS file, so the current
+# directory of the calling shell does not matter.
 INTERACTIVE_SCRIPTS_DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
 export INTERACTIVE_SCRIPTS_DIR
 
 # The modules have no load-time dependency on each other — they only define
 # functions — so alphabetical glob order is fine. The `-r` guard keeps a shell
-# from dying on an unmatched glob, which matters because docker-entrypoint.sh
-# sources this file under `set -o errexit`.
+# from failing on an unmatched glob.
 for _module in "${INTERACTIVE_SCRIPTS_DIR}"/helpers/*.sh; do
     [[ -r "${_module}" ]] || continue
     # shellcheck source=/dev/null

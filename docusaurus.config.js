@@ -9,6 +9,7 @@
 // So on local host, isProd will be set to false ("yarn start" will initialize NODE_ENV to "development").
 const isProd = process.env.NODE_ENV === "production";
 
+import { existsSync } from "node:fs";
 import { themes as prismThemes } from "prism-react-renderer";
 
 import pluginSeriesRoute from "./plugins/docusaurus-plugin-series-route/index.cjs";
@@ -181,6 +182,9 @@ const config = {
 
   // https://github.com/facebook/docusaurus/issues/10556
   future: {
+    // The "last updated" dates come from Git. The production Docker image is built without .git,
+    // where asking for them fails the whole build: leave them out there.
+    experimental_vcs: existsSync(".git"),
     v4: {
       removeLegacyPostBuildHeadAttribute: true,
       useCssCascadeLayers: true,

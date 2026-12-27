@@ -139,16 +139,10 @@ RUN set -eux && \
         "${HOME_FOLDER}/.claude" && \
     mkdir -p -m 700 "${HOME_FOLDER}/.ssh"
 
-# Copy package manifests from dependencies stage (node_modules are supplied at runtime via named volume)
-COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" --from=dependencies "${APP_HOME}"/package.json "${APP_HOME}"/package-*.* "${APP_HOME}"/yarn*.* ./
-
-# Switch to root to install global scripts
+# Neither the package manifests nor .devcontainer/scripts/ are copied here: both come from the
+# bind mount at runtime, and copying them would invalidate every layer of the devcontainer stage
+# (apt, gh, pip, Playwright) each time a dependency or a shell helper changes.
 USER root
-# The whole scripts/ folder, not just interactive.sh: the launcher sources its commands from
-# a sibling helpers/ folder, so copying the file alone gives an image whose every shell dies
-# on startup with an empty cheatsheet. Lands as /usr/local/bin/interactive.sh + helpers/*.sh,
-# which is what docker-entrypoint.sh sources.
-COPY --chmod=755 .devcontainer/scripts/ /usr/local/bin/
 COPY --chmod=755 .devcontainer/docker-entrypoint.sh /usr/local/bin/
 USER "${OS_USERNAME}"
 
@@ -232,10 +226,13 @@ RUN --mount=type=cache,target=/home/${OS_USERNAME}/.cache/pip,uid=${OS_USERID},g
 # Pre-install Playwright's Chromium browser + OS-level deps, so the "run" skill /
 # verification scripts can render pages in a headless browser without a slow,
 # repeated first-use download inside the running devcontainer.
+# No cache mount on ~/.cache/ms-playwright: what is written to a cache mount never reaches the image.
+# Keep the version equal to playwright's in yarn.lock, each release expects its own browser build
+# (postCreateCommand downloads the right one if the two ever differ).
+ARG PLAYWRIGHT_VERSION="1.61.1"
 RUN --mount=type=cache,target=/var/lib/apt/lists \
     --mount=type=cache,target=/var/cache/apt \
-    --mount=type=cache,target=/home/${OS_USERNAME}/.cache/ms-playwright,uid=${OS_USERID},gid=${OS_GROUPID} \
-    npx playwright install --with-deps chromium
+    npx --yes "playwright@${PLAYWRIGHT_VERSION}" install --with-deps chromium
 
 # ─────────────────────────────────────────────────────────────
 # 🏗️ Stage 4: Static Site Build
@@ -251,11 +248,23 @@ ARG OS_USERNAME
 # restore them here explicitly so yarn build has its full dependency tree.
 COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" --from=dependencies "${APP_HOME}"/node_modules ./node_modules
 
-# Copy only what yarn build needs — not api/, scripts/, nginx.conf, certs, .unpublished/, etc.
+COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" --from=dependencies "${APP_HOME}"/package.json "${APP_HOME}"/yarn.lock ./
+
+# Copy only what yarn build needs — not certs, .unpublished/, tests/, etc.
 COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" blog/              ./blog/
 COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" src/               ./src/
 COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" static/            ./static/
 COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" plugins/           ./plugins/
+COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" i18n/              ./i18n/
+# Imported by plugins/ (scripts/lib/blog-corpus.mjs)
+COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" scripts/           ./scripts/
+# Files that articles display through <Snippet source="…">: the build fails when one is missing.
+# api/ is copied file by file so a local api/.env can never enter a layer.
+COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" .claude/           ./.claude/
+COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" .config/nginx.conf* ./.config/
+COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" .github/workflows/ ./.github/workflows/
+COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" .vscode/tasks.json ./.vscode/
+COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" api/.env.example api/reactions.php ./api/
 COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" docusaurus.config.js ./
 
 # Build the Docusaurus site into static HTML/CSS/JS

@@ -42,8 +42,9 @@ services:
       - traefik.http.services.blog.loadbalancer.server.scheme=https
       - traefik.http.services.blog.loadbalancer.serverstransport=blog-insecure@file
     depends_on:
+      # Only the editor extension uses it: do not hold the container back until it is healthy
       languagetool:
-        condition: service_healthy
+        condition: service_started
 
   languagetool:
     image: erikvl87/languagetool

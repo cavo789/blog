@@ -41,7 +41,7 @@
     "HOST_PROJECT_DIR": "${localWorkspaceFolder}"
   },
   "initializeCommand": "mkdir -p .docusaurus .docusaurus-dev .devcontainer/history \"$HOME/.zsh/fns\" \"$HOME/tools\" && mkdir -p -m 700 \"$HOME/.ssh\" && touch \"$HOME/.ssh/config\" \"$HOME/.ssh/known_hosts\" .devcontainer/history/.bash_history && echo '.bash_history' > .devcontainer/history/.gitignore && { docker network inspect avonture >/dev/null 2>&1 || docker network create avonture; }",
-  "postCreateCommand": "yarn install && mkdir -p /home/node/.claude/projects/-opt-docusaurus && ln -sfn /opt/docusaurus/.claude/memory /home/node/.claude/projects/-opt-docusaurus/memory && pre-commit install --install-hooks --config .config/.pre-commit-config.yaml && echo 'source /opt/docusaurus/.devcontainer/scripts/interactive.sh' >> /home/node/.bashrc",
+  "postCreateCommand": "yarn install && { yarn --silent playwright install chromium || true; } && mkdir -p /home/node/.claude/projects/-opt-docusaurus && ln -sfn /opt/docusaurus/.claude/memory /home/node/.claude/projects/-opt-docusaurus/memory && pre-commit install --install-hooks --config .config/.pre-commit-config.yaml && echo 'source /opt/docusaurus/.devcontainer/scripts/interactive.sh' >> /home/node/.bashrc",
   "remoteUser": "node",
   "updateRemoteUserUID": true,
   "overrideCommand": false,
