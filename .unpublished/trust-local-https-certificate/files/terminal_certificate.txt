@@ -1,0 +1,9 @@
+$ mkcert -cert-file certs/localhost.pem -key-file certs/localhost-key.pem localhost 127.0.0.1
+
+Created a new certificate valid for the following names 📜
+ - "localhost"
+ - "127.0.0.1"
+
+The certificate is at "certs/localhost.pem" and the key at "certs/localhost-key.pem" ✅
+
+It will expire on 27 March 2029 🗓

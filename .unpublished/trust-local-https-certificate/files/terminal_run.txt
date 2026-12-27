@@ -1,0 +1,3 @@
+$ docker compose up --detach
+$ curl https://localhost:8443
+Hello over HTTPS

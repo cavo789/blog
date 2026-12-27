@@ -1,0 +1,7 @@
+$ mkcert -uninstall
+The local CA is now uninstalled from the system trust store(s)! 👋
+
+$ rm "$(mkcert -CAROOT)"/rootCA*.pem
+$ mkcert -install
+Created a new local CA 💥
+The local CA is now installed in the system trust store! ⚡️

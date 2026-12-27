@@ -1,0 +1,8 @@
+$ curl https://localhost:8443
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+
+$ mkcert -install
+The local CA is now installed in the system trust store! ⚡️
+
+$ curl https://localhost:8443
+Hello over HTTPS

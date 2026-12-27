@@ -1,0 +1,1 @@
+$ certutil.exe -user -addstore Root "$(wslpath -w "$(mkcert -CAROOT)/rootCA.pem")"

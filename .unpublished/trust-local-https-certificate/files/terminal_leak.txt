@@ -1,0 +1,1 @@
+$ git ls-files | grep -E 'rootCA|key\.pem$'

@@ -1,0 +1,4 @@
+$ openssl x509 -in certs/localhost.pem -noout -issuer -ext subjectAltName
+issuer=O = mkcert development CA, OU = christophe@laptop, CN = mkcert christophe@laptop
+X509v3 Subject Alternative Name:
+    DNS:localhost, IP Address:127.0.0.1
