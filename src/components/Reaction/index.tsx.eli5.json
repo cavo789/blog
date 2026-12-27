@@ -1,20 +1,19 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-20T16:31:01.962Z",
+  "generated": "2026-12-27T16:29:44.436Z",
   "source": "index.tsx",
-  "sourceHash": "779da4b0fc8f7d64cec2e60d90775b5769aba831",
+  "sourceHash": "d356237bc813dbb1084a42bea09fa63bba7b0c92",
   "lang": "typescript",
   "textLang": "en",
-  "summary": "This component renders a feedback widget that lets users vote on whether a blog article was helpful. It fetches vote counts from an API, stores the user's vote in localStorage to prevent duplicate voting, and displays a thank-you message with updated counts after they vote.",
+  "summary": "This component lets readers vote on whether an article was helpful. It shows two buttons initially, tracks the vote in local storage and on a backend server, then displays a thank-you message with live vote counts. It handles SSR safely by not reading localStorage during initial render, only after the component mounts on the client.",
   "explanations": {
-    "20": "The permalink is cleaned by removing leading and trailing slashes, then converted to an empty string if it doesn't exist — this creates a unique identifier for each page.",
-    "28": "The voted state starts as null instead of reading from localStorage immediately, because server-side rendering (which runs without localStorage) would differ from the client, causing React to complain about a mismatch.",
-    "36": "This tries to read the user's previous vote from localStorage so we can show them they already voted; the try-catch prevents errors in private browsing modes where localStorage isn't available.",
-    "44": "The component fetches the current vote counts by passing the page identifier to the API, using encodeURIComponent to safely handle any special characters in the slug.",
-    "45": "This checks if the response was successful (r.ok) before trying to parse the JSON; if it failed, it returns null instead of throwing an error.",
-    "56": "This sends the user's vote to the API as a POST request with both the page slug and their vote choice in the body.",
-    "69": "After successfully voting, the vote is stored in localStorage so on the next visit we know this user already voted and can skip showing the buttons.",
-    "78": "If there's no valid page identifier, the component returns null so nothing renders — this prevents the widget from appearing on pages where it shouldn't."
+    "21": "useId() generates a unique ID that's the same on server and client, so we can link the question text to the button group for accessibility without hydration mismatches.",
+    "22": "This extracts the page path from the URL (removes leading/trailing slashes) to use as a unique key for storing which article was voted on.",
+    "30": "We start voted as null instead of reading localStorage immediately, because the server has no localStorage: the browser could then render different HTML than the server sent, which React reports as a hydration mismatch.",
+    "40": "We only update the voted state after the component mounts on the client, which safely reads localStorage without causing SSR mismatches.",
+    "46": "We're asking the backend server for the current vote counts for this specific article slug.",
+    "54": "useCallback memoizes this vote function so it doesn't get recreated on every render, which prevents unnecessary re-renders of child components.",
+    "71": "We try to save the vote to localStorage but silently ignore errors—on some browsers or in private mode, localStorage might be unavailable or throw an exception."
   }
 }

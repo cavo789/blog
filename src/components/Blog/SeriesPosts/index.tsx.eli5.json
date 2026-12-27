@@ -1,18 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-19T14:22:31.798Z",
+  "generated": "2026-12-27T16:29:44.430Z",
   "source": "index.tsx",
-  "sourceHash": "77f922f64c46d62a4c195750bfd2fdf3daced77c",
+  "sourceHash": "6a11339446d9f53e59afa704384294253e12bfc5",
   "lang": "typescript",
   "textLang": "en",
-  "summary": "This component displays a list of blog posts that belong to the same series, fetching and filtering them by series name, then sorting chronologically. It wraps the list in a collapsible details section with a link to the series page, and marks the current post (if any) differently from the others so readers can see where they are in the series.",
+  "summary": "This component displays a collapsible list of blog posts belonging to the same series, filtering and sorting them chronologically. It highlights the current post (if viewing from within that series) and provides a link to the full series page, while handling localization for different languages.",
   "explanations": {
-    "45": "useBlogMetadata() returns all blog posts; we then chain .filter() and .sort() to get only posts in this series, ordered from oldest to newest by date.",
-    "47": "new Date(a.date).getTime() converts the date string to milliseconds, so subtracting the two gives us a number we can use to sort in ascending order.",
-    "51": "useSeriesLocalizer() looks up a translated label for the series name; the ?? series part means if no translation exists, fall back to using the series name itself.",
-    "53": "If there are no posts in this series, return null so nothing renders — this keeps the component from showing an empty list.",
-    "74": "We check if this post's permalink matches the excludePermalink prop, which tells us if this is the post the user is currently reading.",
-    "80": "clsx() combines multiple CSS class names conditionally — it adds currentPostDimmed only if highlightCurrent is true, so we can apply different styles based on that prop."
+    "45": "useBlogMetadata() returns all blog posts; we then filter to keep only posts tagged with the matching series name, then sort them by date from oldest to newest.",
+    "51": "useSeriesLocalizer() returns a function that translates series names; we call it with the series key and extract the label, falling back to the original series name if no translation exists.",
+    "69": "We check if this post's permalink matches the one we were told to exclude (the current article being viewed), so we can render it differently.",
+    "73": "If this is the current post, we show it as plain text in a styled span instead of a clickable link, since the user is already reading this article.",
+    "89": "createSlug(series) converts the series name into a URL-safe slug so we can link to the series overview page."
   }
 }

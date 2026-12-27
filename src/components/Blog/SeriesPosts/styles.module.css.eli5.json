@@ -1,19 +1,18 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-19T14:47:17.684Z",
+  "generated": "2026-12-27T16:29:43.859Z",
   "source": "styles.module.css",
-  "sourceHash": "8979d35d8116f105432aeae2c355990a52491f98",
+  "sourceHash": "2a6fc78e18849316cf43c32b32debb4131bc9cc1",
   "lang": "css",
   "textLang": "en",
-  "summary": "This stylesheet styles a 'series box' that shows which post in a series the reader is currently viewing. Instead of using a background color (which would look washed out on the cream-colored page), it uses a left border as a visual accent, similar to a rail used elsewhere on the site. The list inside uses custom numbering, and the current post is highlighted in bold.",
+  "summary": "This CSS styles a 'series box' that displays a list of related blog posts. The box uses a left border (called a rail) instead of a background color to avoid looking washed out on the cream-colored page, and it numbers the list items automatically with styled counters while keeping the current post visually distinct.",
   "explanations": {
-    "19": "The border-left property creates a colored line on the left edge; var(--mk-rail) sets the width and var(--mk-primary) sets the color.",
-    "30": "The 'composes' keyword pulls in styles from a global CSS class called mk-eyebrow, applying those styles to this element as well.",
-    "41": "counter-reset starts a named counter called 'post-counter' at zero so it can count list items automatically.",
-    "46": "counter-increment increases the post-counter by 1 for each list item, so we can display 1, 2, 3, etc.",
-    "58": "The content property inserts the current value of the post-counter before each list item (this only works in ::before and ::after pseudo-elements).",
-    "64": "font-variant-numeric: tabular-nums makes all numbers the same width so lists align neatly instead of shifting when numbers like '9' change to '10'.",
-    "70": "color: inherit makes both links and spans use whatever text color their parent has, instead of the browser's default link color."
+    "19": "The border-left property creates a vertical line on the left side using CSS variables for thickness (--mk-rail) and color (--mk-primary).",
+    "30": "The 'composes' keyword pulls in typography styles from a global 'mk-eyebrow' class, letting this class reuse those pre-defined text styles.",
+    "41": "counter-reset initializes a named counter called 'post-counter' to 0, so when list items increment it, they'll produce numbers 1, 2, 3, etc.",
+    "46": "counter-increment adds 1 to the post-counter each time a list item appears, so each item gets the next number in sequence.",
+    "58": "The content property with counter() displays the current value of post-counter as text in the ::before pseudo-element (the generated content before each list item).",
+    "64": "font-variant-numeric: tabular-nums makes all digits the same width, so the numbers don't jiggle around as the counter goes from single to double digits."
   }
 }

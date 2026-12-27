@@ -1,17 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-17T09:32:46.785Z",
+  "generated": "2026-12-27T16:29:43.468Z",
   "source": "share.tsx",
-  "sourceHash": "aec44dc30c9032b04696c41cee8f1cf2410805fc",
+  "sourceHash": "ae2d34635e14b35cac7dc8e9348834b938116529",
   "lang": "typescript",
-  "summary": "This React component renders a share button that lets users post the current article to Bluesky social media. It checks that the article has required metadata (title and URL) before generating a share link, and returns nothing if those details are missing or if the article already has a Bluesky record.",
+  "textLang": "en",
+  "summary": "This component renders a shareable link button for Bluesky social media. It takes article metadata, checks that required fields exist and that the article hasn't already been shared, then builds a compose URL with the article's title and link pre-filled so users can share it with a single click.",
   "explanations": {
-    "3": "This imports two translation utilities from Docusaurus — the Translate component for wrapping text that needs internationalization, and the translate function for programmatically generating translated strings like the button's accessibility label.",
-    "4": "This hook gives the component access to the Docusaurus site configuration, which includes the site's base URL needed to construct the full share link.",
-    "20": "This safely extracts the Bluesky record key from nested metadata using optional chaining, returning undefined if any level doesn't exist rather than throwing an error.",
-    "22": "This returns early with nothing rendered if a Bluesky record key already exists, meaning the article has already been shared to Bluesky so we don't need to show the share button.",
-    "29": "This constructs a Bluesky share intent URL by concatenating the base compose URL with URL-encoded versions of the article title and permalink, separated by a space.",
-    "31": "The siteConfig.url provides the domain (like 'example.com'), and encodeURIComponent ensures that special characters in the title and permalink don't break the URL."
+    "22": "The logic is inverted — if a blueskyRecordKey exists, it means the article was already shared to Bluesky, so we return null to hide the button.",
+    "29": "This builds a Bluesky compose URL by concatenating the base intent URL with the article title and permalink, using encodeURIComponent to safely escape special characters so they work in a URL.",
+    "31": "The siteConfig.url provides the domain part of the article's full URL, which then gets combined with the metadata.permalink to create the complete shareable link."
   }
 }
