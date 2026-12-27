@@ -60,6 +60,11 @@
   color: var(--ifm-color-primary);
 }
 
+/* Links inside a sentence: not recognizable by their color alone. */
+.help a {
+  text-decoration: underline;
+}
+
 .help {
   margin: 0;
   font-size: 0.78rem;
@@ -71,7 +76,7 @@
 .card {
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
-  background: var(--ifm-color-emphasis-0);
+  background: var(--mk-surface);
   border: 1px solid var(--ifm-color-emphasis-300);
   border-left: 4px solid var(--ifm-color-primary);
   border-radius: var(--ifm-global-radius);

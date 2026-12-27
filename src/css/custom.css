@@ -49,9 +49,12 @@
    * .todos/DONE/DONE_0101-*.md). Base hue H23° S52%, lightness varies per
    * shade; verified >= 4.5:1 text contrast on white for
    * primary/dark/darker/light (darkest/lighter/lightest are used for borders
-   * and decorative gradients only). Left untouched by the harmonisation: this
-   * ramp was already mascot-derived and contrast-checked. */
-  --ifm-color-primary: #9b5a31;
+   * and decorative gradients only).
+   *
+   * The primary went from #9b5a31 to #96562f: the navbar, the footer and the
+   * TOC put it as text on --mk-sunken, where the former measured 4.41:1. It is
+   * now 4.70:1 there, for a difference nobody can see. */
+  --ifm-color-primary: #96562f;
   --ifm-color-primary-dark: #8e522d;
   --ifm-color-primary-darker: #864e2a;
   --ifm-color-primary-darkest: #724224;
@@ -60,7 +63,7 @@
   --ifm-color-primary-lightest: #c37240;
 
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgb(155, 90, 49, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgb(150, 86, 47, 0.1);
   --ifm-container-width: 100%;
 }
 
@@ -82,8 +85,8 @@
 }
 
 [data-theme="light"] {
-  --pagefind-mark-bg: rgb(155, 90, 49, 0.15);
-  --pagefind-section-icon-bg: rgb(155, 90, 49, 0.12);
+  --pagefind-mark-bg: rgb(150, 86, 47, 0.15);
+  --pagefind-section-icon-bg: rgb(150, 86, 47, 0.12);
 }
 /* stylelint-enable color-no-hex */
 
@@ -564,6 +567,21 @@ article h4 {
 .prism-code {
   overflow-wrap: break-word;
   white-space: pre-wrap;
+}
+
+/* --- LINKS IN RUNNING TEXT --- */
+
+/*
+ * A link inside a sentence must not be recognizable by its color alone (WCAG
+ * 1.4.1). `:where()` keeps the specificity at a bare `a`, so any component
+ * that styles its own links still wins without having to fight this rule.
+ * `.main-wrapper` because neither the swizzled BlogPostItem nor the standalone pages
+ * have a `.markdown` wrapper.
+ */
+:where(.main-wrapper p, .footer__copyright) a:where(:not(.button)) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 
 /* --- FOOTER --- */

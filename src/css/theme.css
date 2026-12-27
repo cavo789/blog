@@ -156,6 +156,10 @@
   --mk-term-border: #3f352a;
   --mk-term-prompt: #93b764;
   --mk-term-comment: #8a9e6b;
+  /* Title, icon and copy button. Not --mk-n-500: that one flips with the theme
+   * while the shell stays dark in both, and it measured 4.12:1 / 3.46:1 on
+   * --mk-term-head. This is 5.65:1 / 6.76:1. */
+  --mk-term-muted: #b0a28f;
   --mk-term-dot-red: #c4614a;
   --mk-term-dot-amber: #d69a3c;
   --mk-term-dot-green: #7c9e51;
@@ -246,21 +250,26 @@
   --ifm-global-shadow-md: var(--mk-shadow-2);
   --ifm-global-shadow-tl: var(--mk-shadow-3);
 
-  /* Warm equivalents of Infima's grey ramp. emphasis-600 is #7e6f5c rather
+  /* Text on a filled button, resting or hovered. Infima derives it from the
+   * page colours, which in dark mode put cream on orange (2.38:1). */
+  --ifm-font-color-base-inverse: var(--mk-on-line);
+
+  /* Warm equivalents of Infima's grey ramp. emphasis-600 is #6f614f rather
    * than a lighter tan on purpose: it is used as body text in several places
-   * and needs 4.5:1 on the page background (measured 4.8:1). */
+   * and needs 4.5:1 down to the sunken surface (measured 4.93:1 there, 5.29:1
+   * on the page background). */
   --ifm-color-emphasis-100: var(--mk-n-50);
   --ifm-color-emphasis-200: var(--mk-n-100);
   --ifm-color-emphasis-300: var(--mk-n-200);
   --ifm-color-emphasis-400: var(--mk-n-300);
   --ifm-color-emphasis-500: var(--mk-n-500);
-  --ifm-color-emphasis-600: #7e6f5c;
+  --ifm-color-emphasis-600: #6f614f;
   --ifm-color-emphasis-700: var(--mk-n-700);
   --ifm-color-emphasis-800: #453b30;
   --ifm-color-emphasis-900: var(--mk-n-900);
 
   --ifm-code-background: var(--mk-key-bg);
-  --ifm-hover-overlay: rgb(155, 90, 49, 0.06);
+  --ifm-hover-overlay: rgb(150, 86, 47, 0.06);
 
   --ifm-toc-border-color: var(--mk-border);
   --ifm-table-border-color: var(--mk-border);
@@ -293,10 +302,10 @@
   /*
    * Links move to the -dark shade in light mode.
    *
-   * --ifm-color-primary (#9b5a31) measured 5.27:1 on the old near-white page.
-   * On the deepened page ground that becomes 4.75:1 — still AA, but the
-   * margin is thin enough that any future darkening would break it silently.
-   * --ifm-color-primary-dark (#8e522d) restores the headroom at 5.13:1 and is
+   * --ifm-color-primary (#96562f) measures 5.05:1 on the page ground and
+   * 4.70:1 on the sunken surface — AA, but the margin is thin enough that any
+   * future darkening would break it silently.
+   * --ifm-color-primary-dark (#8e522d) adds headroom at 5.45:1 and is
    * visually indistinguishable at text size. Infima defaults --ifm-link-color
    * to --ifm-color-primary, so this one line redirects every link in the site.
    *
@@ -329,7 +338,7 @@
   --ifm-color-gray-300: var(--mk-n-200);
   --ifm-color-gray-400: var(--mk-n-300);
   --ifm-color-gray-500: var(--mk-n-500);
-  --ifm-color-gray-600: #7e6f5c;
+  --ifm-color-gray-600: #6f614f;
   --ifm-color-gray-700: var(--mk-n-700);
   --ifm-color-gray-800: #453b30;
   --ifm-color-gray-900: var(--mk-n-900);
@@ -384,7 +393,7 @@
 }
 
 [data-theme="dark"] {
-  --ifm-color-emphasis-600: #8e8170;
+  --ifm-color-emphasis-600: #9b8d7b;
   --ifm-color-emphasis-800: #cfc3b1;
   --ifm-hover-overlay: rgb(221, 127, 60, 0.1);
 
@@ -395,7 +404,7 @@
    * #221c15 surface). */
   --ifm-link-color: var(--ifm-color-primary);
 
-  --ifm-color-gray-600: #8e8170;
+  --ifm-color-gray-600: #9b8d7b;
   --ifm-color-gray-800: #cfc3b1;
 
   /* In dark mode the secondary ramp must invert, or "secondary-lightest"

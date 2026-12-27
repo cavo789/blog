@@ -220,5 +220,5 @@ img.blueskyCommentEmbedThumb {
 .blueskyButton:hover {
   background-color: var(--ifm-color-primary);
   border-color: var(--ifm-color-primary);
-  color: white;
+  color: var(--mk-on-line);
 }

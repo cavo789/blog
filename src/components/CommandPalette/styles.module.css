@@ -54,7 +54,7 @@
 }
 
 .input::placeholder {
-  color: var(--mk-n-500);
+  color: var(--mk-ink-soft);
 }
 
 .input:focus {
@@ -133,10 +133,8 @@
 .crossLocale {
   color: var(--mk-primary);
   font-weight: 600;
-}
-
-.crossLocale:hover {
   text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .emptyState {
@@ -219,7 +217,7 @@
   justify-content: space-between;
   padding: 0.4rem 1.25rem;
   font-size: 0.75rem;
-  color: var(--mk-n-500);
+  color: var(--mk-ink-soft);
   border-top: 1px solid var(--mk-border);
 }
 

@@ -51,13 +51,13 @@
   width: 16px;
   height: 16px;
   flex-shrink: 0;
-  color: var(--mk-n-500);
+  color: var(--mk-term-muted);
 }
 
 .terminal_title {
   composes: mk-eyebrow from global;
   overflow: hidden;
-  color: var(--mk-n-500);
+  color: var(--mk-term-muted);
   text-overflow: ellipsis;
 }
 
@@ -131,7 +131,7 @@
   right: 0.5rem;
   z-index: 10;
   padding: 0.35rem;
-  color: var(--mk-n-500);
+  color: var(--mk-term-muted);
   cursor: pointer;
   background: transparent;
   border: none;
