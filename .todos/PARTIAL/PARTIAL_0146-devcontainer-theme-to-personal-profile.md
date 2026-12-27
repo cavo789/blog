@@ -16,3 +16,14 @@ Aucun en solo ; incohérence entre ce que l'article prône et ce que le blog fai
 ## Solution
 
 Créer le profil VS Code `Devcontainer` sur le poste (thème clair, extensions de confort), l'associer au workspace, puis retirer `workbench.colorTheme` (et trier les extensions : équipe vs confort) du `devcontainer.json`. Garder `window.title` avec `[DevContainer]`, qui n'impose aucun goût.
+
+## Status — PARTIAL (2026-12-27)
+
+### Done
+- `workbench.colorTheme` et `Tyriar.luna-paint` retirés de `devcontainer.json`. `window.title` est conservé.
+
+### Not done
+- Créer le profil VS Code `Devcontainer` (thème clair, Luna Paint) et l'associer au workspace.
+  **Reason:** un profil est stocké sur le poste, hors du dépôt.
+- Trier les autres extensions entre équipe et confort (`usernamehw.errorlens` par exemple).
+  **Reason:** choix de l'auteur ; seule Luna Paint était nommée par le TODO.

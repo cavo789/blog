@@ -99,7 +99,6 @@
         "terminal.integrated.defaultLocation": "editor",
         "terminal.integrated.defaultProfile.linux": "bash",
         "window.title": "${dirty}${rootName} ${separator} [DevContainer]",
-        "workbench.colorTheme": "Light Modern",
         "workbench.startupEditor": "terminal"
       },
       "extensions": [
@@ -114,7 +113,6 @@
         "shd101wyy.markdown-preview-enhanced",
         "streetsidesoftware.code-spell-checker",
         "TomasDahlqvist.markdown-admonitions",
-        "Tyriar.luna-paint",
         "usernamehw.errorlens",
         "yzhang.markdown-all-in-one"
       ]
