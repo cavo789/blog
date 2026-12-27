@@ -1,64 +1,64 @@
 # Memory Index
 
-- [Design Harmonization 2026-09](project_design_harmonization_2026_09.md) — theme.css token layer + mk-* primitives (callout/surface/toolbar/dot/eyebrow), Bricolage Grotesque/Source Sans 3/JetBrains Mono, what's migrated vs. still pending
-- [User Profile](user_profile.md) — Christophe Avonture, technical blogger, Docker/WSL/Markdown, cavo789
-- [Reply Language](feedback_reply_language.md) — reply in French by default (chat/summaries), not just tolerate French input; code/content stays English
-- [Project Overview](project_overview.md) — Docusaurus 3.x blog, stack, URLs, commands, Docker-first infra
-- [Blog Conventions](project_blog_conventions.md) — Post structure, all frontmatter fields, co-location, authors, series, .unpublished (draft:true)
-- [Writing Style](writing_style.md) — Openings, recurring phrases, TLDR, section titles, AlertBox, Conclusion, transitions ; **jamais de récit d'essais-erreurs** (enforcé par `.claude/rules/blog-prose.md`)
-- [Components & Plugins](project_components.md) — All MDX components with props, AlertBox variants, Terminal/Snippet/StepsCard usage, plugins
-- [Images & Tags](project_images_tags.md) — All banner images (/img/v2/, 131 as of 2026-07-27) and all valid tag slugs (tags.yml)
-- [Coding Style](feedback_coding_style.md) — React/CSS/Docker rules from AGENTS.md, American English everywhere
-- [Blog Map](project_blog_map.md) — Catalogue exhaustif des 247 posts + 43 drafts : slug, titre, date, mainTag, tags, séries (25 séries actives, 165 posts en série) — source de vérité
-- [Blog Coverage Map](project_blog_coverage.md) — Gaps et opportunités par tech (WSL2/ZSH/Git/Docker/FZF/SSH/Bash/Ollama)
-- [Article Proposals](project_article_proposals.md) — Pending article ideas across all series, incl. "Ollama daily use"
-- [Post Creation Feedback](feedback_post_creation.md) — draft:true for .unpublished, image selection, frontmatter ordering
-- [Challenge Me](feedback_challenge_me.md) — challenger ses affirmations, contredire à voix haute plutôt qu'exécuter ; se corriger soi-même aussi
-- [Verification Discipline](feedback_verification_discipline.md) — vérifier l'artefact pas le exit code ; compter trouve le faux, relire trouve l'absence ; mécanisme > discipline
-- [Overcorrection](feedback_overcorrection.md) — un incident unique ne justifie pas une règle d'architecture ; « rendre visible » avant « empêcher » ; relire la correction contre l'exigence d'origine
-- [Quality Over Speed](feedback_quality_over_speed.md) — arbitre pour la fidélité de sortie, pas la vitesse ; proposer le réglage le plus fidèle par défaut
-- [Continuous Improvement](feedback_continuous_improvement.md) — carte blanche permanente : enrichir mémoire/rules/skills/agents à tout moment, sans demander
-- [Article Weight](feedback_article_weight.md) — pas d'empilement de post-mortems ni de setup non-standard ; un article doit donner envie de tester
-- [YAML Date Parsing](feedback_yaml_date_parsing.md) — frontmatter dates arrive as ISO strings after SSR; always use new Date(value), never concatenate
-- [TODO Folder Convention](project_todos_convention.md) — .todos/ est privé : écrire en français, format NNN-slug.md, sections Problème/Risque/Solution
-- [TODO Triage Feedback](feedback_todo_triage.md) — rejects reader-engagement TODOs (polls/Q&A/share/bookmarks/counters, page « Profil » + localStorage global) as WONT_DO, low traffic ; chiffres des refus 2026-09-23 et 2026-09-25 (0136/0122/0134) ; **workflow clé : écrire → traduire → ne plus modifier** ; ne pas outiller la défiance envers le traducteur Claude
-- [Unpublished Plan Maintenance](feedback_unpublished_plan.md) — always keep .unpublished/plan.md in sync with drafts, written in French, never published
-- [Internal Linking Rule (new posts)](feedback_internal_linking.md) — tout nouveau post embarque 2-4 `<Link>` inline + lien réciproque ; jamais d'orphelin ; **jamais vers un draft**
-- [Internal Links Audit](project_internal_links.md) — run `internal-link-opportunities.mjs --stats`; verified baseline + the 4 traps that break naive greps
-- [DooD Bind-Mount Trap](project_dood_bind_mount_trap.md) — `docker run -v` résout les chemins sur l'HÔTE ; tester une image via un volume nommé alimenté par stdin
-- [i18n Architecture](project_i18n_architecture.md) — locale fr, les 5 plugins maison qui la portent, et l'invariant posts.ts qui lit blog/ et pas i18n/
-- [Devcontainer Structure](project_devcontainer_structure.md) — scripts/, COPY paths, bind-mounts, wiring points — tout ce qui doit rester synchronisé
-- [File Rename Completeness](feedback_file_rename_completeness.md) — grep exhaustif avant tout rename ; "terminé" = docker build passe, pas juste le fichier déplacé
-- [AnythingLLM Instance](project_anythingllm_instance.md) — 172.17.0.1:**3200**, workspaces `blog`/`blog-fr` ; vector-search consommé par questions review (●◐○), links:check (meaning), ai-related ; embedder EN-only
-- [llms.txt Discoverability](project_llms_txt_discoverability.md) — head links + series-bundle link built 2026-08-11 ; directory submissions: llmstxt.site ✅, directory.llmstxt.cloud ✅, llmstxthub.com ❌ retry
-- [Dev Server Restart Authorization](feedback_dev_server_restart.md) — restart allowed for content verification IF ListAgents+broadcast to peer sessions first; curl can't verify dev-mode content, use Playwright
-- [Build Verification Trigger Gap](feedback_build_verification_trigger_gap.md) — build-verification.md rule doesn't auto-load on src/** edits ; default to isolated `.docusaurus-verify` build over safe_build.sh, which wipes the live dev server's `.docusaurus-dev/`
-- [i18n Translation (reopened)](feedback_i18n_translation_rejected.md) — rouverte 2026-09-16 ; **traducteur déjà écrit et éprouvé** (`scripts/translate-post.mjs`) ; plan `.todos/DONE/DONE_0119` (clos 2026-09-17, suite `.todos/0124`) ; 3 pièges vérifiés par build ; coût mesuré ≈ 41 $
-- [Translation Rejects Workflow](project_translation_rejects.md) — rejouer le validateur hors-ligne (gratuit) avant toute relance ; un dump propre s'installe sans API
-- [Validator False Positives](feedback_validator_false_positives.md) — homographes FR/EN et match par préfixe ; lire le contexte avant d'accuser le modèle
-- [run_ci e2e Known Issue](project_run_ci_e2e_known_issue.md) — React error #418 hydration warning is a known, permanently allowlisted Docusaurus upstream bug (wontfix); check exact message before re-investigating a failure
-- [Flex Column Basis Trap](feedback_flex_column_basis.md) — flex-basis devient min-height dans un conteneur colonne ; toujours override avec flex: 0 0 auto dans les panels/popups
-- [Infima Secondary Color Trap](feedback_infima_secondary_dark.md) — --ifm-color-content-secondary = blanc pur en dark ; utiliser --ifm-color-emphasis-700
-- [Infima Dark Band Contrast](feedback_infima_dark_band_contrast.md) — en dark, aucun headroom entre les fonds Infima ; séparer par la bordure (emphasis-200), token déclaré sur le conteneur pas sur la carte
-- [Snippet Relative Paths](feedback_snippet_relative_paths.md) — `source=` toujours relatif à l'article (`./…`) ; le préfixe `.unpublished/<slug>` ou `blog/YYYY/MM/DD/` ne doit JAMAIS apparaître ; exception : sources du repo (src/, plugins/, .claude/)
-- [Navbar Width Budget](project_navbar_width_budget.md) — saturée entre 997-1260px ; repli de la recherche, dropdown « Plus » écarté, pas de nouvelle entrée prévue
-- [Ollama questions bench](project_ollama_code_quality_speed.md) — `code-quality` = muse-glimmer-1.5:30b depuis 2026-12-23 (~45 s/article) ; bench 2026-09-23 fait sur qwen3.8:27b : code-quality+thinking meilleur en FR ET EN ; = qualité de l'ancien 36B ; task-tiny inutilisable ; code-fast pire en FR
-- [Slug/Folder Seam](project_slug_folder_seam.md) — 27 dossiers ≠ slug front-matter ; dériver un slug d'un chemin casse en silence, utiliser slugFor()
-- [Build vs Dev Server Clear](project_build_devserver_clear_clash.md) — safe_build.sh et `start` font tous deux `yarn clear` : chacun détruit le codegen de l'autre
-- [Webpack Inline Image Trap](project_webpack_inline_image_trap.md) — importer une petite image de static/ l'inline en base64 (502 KB de chunk) ; withBaseUrl + require.context "weak"
-- [Webpack Prod Cache Isolation](project_webpack_prod_cache_isolation.md) — purger `node_modules/.cache/webpack/*-production-*` pour un build froid sans tuer le cache du serveur de dev ; un sidecar lu par un plugin remark n'invalide jamais le cache
-- [SSH Config Tips Publication](project_ssh_config_tips_publication.md) — article ssh-config-tips prévu 2026-10-02, 5 sections après fix devcontainer ProxyJump (`code.bosa.fgov.be` manquait des exceptions)
-- [Questions Triage](project_questions_triage.md) — `questions triage` : juge Ollama au lieu de la relecture manuelle, rejette sans supprimer, idempotent par tampon ; 1er run EN prévu 2026-09-24
-- [MDX Terminal Braces](feedback_mdx_terminal_braces.md) — `${VAR}` dans un `<Terminal>` inline = crash « VAR is not defined » ; `source=` ; compile OK ≠ rendu OK
-- [No Real Email](feedback_no_real_email.md) — jamais l'email réel dans le repo ; placeholder no-reply@gmail.com (labels OCI, git log d'exemple)
-- [OpenHands Article](project_openhands_article.md) — 2 drafts (openhands-agents : 3 leçons Python + finale PHP ; openhands-laravel-upgrade) ; LLM réglé dans l UI, Dockerfile requis (UID), marqueurs AUTHOR-CHECK + /suggestions:review
-- [Minimal Host Tools](feedback_minimal_host_tools.md) — pas de npm/Node sur l hôte ; proposer d abord la commande VS Code / un container
-- [n8n Series](project_n8n_series.md) — article n°1 publié, passé à n8n 3.7.6 le 2026-12-27 ; libellés UI 3.x vérifiés ; la suite de la série part de la 3.x
-- [Terminal From Files](feedback_terminal_from_files.md) — jamais de `<Terminal>` inline ; toujours `files/terminal_*.txt` + `source=`
-- [Image Library](project_image_library.md) — `library` (Ollama vision + rembg, 100 % local) trie meerkat/ → static/img/library ; `gallery` teste le PHP ; racine meerkat/ + emojis/ intouchables
-- [ProjectSetup Preferred](feedback_project_setup.md) — fichiers à créer chez le lecteur → `<ProjectSetup>` + `<Guideline>`, pas de Snippet + mkdir
-- [Article Review Workflow](feedback_article_review_workflow.md) — « relis l'article » = /review:reader + fraîcheur + maillage interne vers articles publiés uniquement
-- [Host Folders Mounted](project_host_folders_mounted.md) — `~/tools` et `~/.zsh/fns` de l'hôte = `/home/node/tools` et `/home/node/.zsh/fns` ; lire les vrais fichiers cités dans les articles
-- [Shell Help](feedback_shell_help.md) — fonctions ai-* : `--help` pédagogique + aide courte à nu ; synchroniser article ET ~/.zsh/fns
-- [Commit On Main](feedback_commit_on_main.md) — committer directement sur `main`, jamais de branche ; ne stager que ses propres fichiers
-- [Updates Entry](feedback_updates_entry.md) — toute modification d un article publié ajoute une entrée `updates:` (date + note), même si seul `files/` change
+- [Design Harmonization 2026-09](project_design_harmonization_2026_09.md) — theme.css tokens, primitives mk-*, polices ; ce qui reste à migrer
+- [User Profile](user_profile.md) — Christophe Avonture (cavo789), blogueur technique Docker/WSL/Markdown
+- [Reply Language](feedback_reply_language.md) — répondre en français ; code et contenu en anglais
+- [Project Overview](project_overview.md) — Docusaurus 3.x, URLs, commandes, infra Docker-first
+- [Blog Conventions](project_blog_conventions.md) — structure d'un post, frontmatter, co-location, séries, drafts
+- [Writing Style](writing_style.md) — ton, TLDR, titres, conclusion ; jamais de récit d'essais-erreurs
+- [Components & Plugins](project_components.md) — composants MDX et leurs props, plugins
+- [Images & Tags](project_images_tags.md) — bannières /img/v2/ et tags valides (tags.yml)
+- [Coding Style](feedback_coding_style.md) — règles React/CSS/Docker, anglais américain
+- [Blog Map](project_blog_map.md) — catalogue des articles = `yarn --silent posts` (--tag, --series, --search, --drafts), jamais une liste en mémoire
+- [Blog Coverage Map](project_blog_coverage.md) — couverture et manques par technologie ; à lire avant de proposer un sujet
+- [Article Proposals](project_article_proposals.md) — idées d'articles et leur statut
+- [Post Creation Feedback](feedback_post_creation.md) — draft:true, choix d'image, ordre du frontmatter
+- [Challenge Me](feedback_challenge_me.md) — contredire à voix haute plutôt qu'exécuter ; se corriger aussi
+- [Verification Discipline](feedback_verification_discipline.md) — vérifier l'artefact, pas le exit code ; mécanisme > discipline
+- [Overcorrection](feedback_overcorrection.md) — un incident unique ne justifie pas une règle d'architecture
+- [Quality Over Speed](feedback_quality_over_speed.md) — préférer la fidélité de sortie à la vitesse
+- [Continuous Improvement](feedback_continuous_improvement.md) — carte blanche pour enrichir mémoire/rules/skills/agents
+- [Article Weight](feedback_article_weight.md) — pas de post-mortems empilés ni de setup non standard
+- [YAML Date Parsing](feedback_yaml_date_parsing.md) — dates du frontmatter = chaînes ISO après SSR ; `new Date(value)`
+- [TODO Folder Convention](project_todos_convention.md) — .todos/ privé, en français
+- [TODO Triage Feedback](feedback_todo_triage.md) — refuser les TODO d'engagement lecteur (WONT_DO) ; écrire → traduire → ne plus modifier
+- [Unpublished Plan Maintenance](feedback_unpublished_plan.md) — garder .unpublished/plan.md synchronisé, en français
+- [Internal Linking Rule (new posts)](feedback_internal_linking.md) — 2-4 `<Link>` inline + lien réciproque ; jamais vers un draft
+- [Internal Links Audit](project_internal_links.md) — mesurer avec `internal-link-opportunities.mjs --stats` ; 4 pièges des greps naïfs
+- [DooD Bind-Mount Trap](project_dood_bind_mount_trap.md) — `docker run -v` résout les chemins sur l'HÔTE ; passer par un volume nommé
+- [i18n Architecture](project_i18n_architecture.md) — locale fr, 5 plugins maison, posts.ts lit blog/ et pas i18n/
+- [Devcontainer Structure](project_devcontainer_structure.md) — scripts/, bind-mounts, wiring ; seul docker-entrypoint.sh est copié dans l'image
+- [File Rename Completeness](feedback_file_rename_completeness.md) — grep exhaustif avant un renommage ; fini = le docker build passe
+- [AnythingLLM Instance](project_anythingllm_instance.md) — 172.17.0.1:3200, workspaces blog/blog-fr ; qui consomme la recherche vectorielle
+- [llms.txt Discoverability](project_llms_txt_discoverability.md) — liens llms.txt et état des soumissions aux annuaires
+- [Dev Server Restart Authorization](feedback_dev_server_restart.md) — redémarrage permis SI ListAgents + prévenir les autres sessions ; vérifier le mode dev avec Playwright, pas curl
+- [Build Verification Trigger Gap](feedback_build_verification_trigger_gap.md) — vérifier un build avec safe_build.sh (isolé du serveur de dev, sortie `build-verify/`), jamais `yarn clear` à la main
+- [i18n Translation (reopened)](feedback_i18n_translation_rejected.md) — traduction FR rouverte : traducteur existant, 3 pièges, coût
+- [Translation Rejects Workflow](project_translation_rejects.md) — rejouer le validateur hors ligne (gratuit) avant toute relance
+- [Validator False Positives](feedback_validator_false_positives.md) — homographes FR/EN ; lire le contexte avant d'accuser le modèle
+- [run_ci e2e Known Issue](project_run_ci_e2e_known_issue.md) — React #418 = bug amont connu et allowlisté ; comparer le message exact
+- [Flex Column Basis Trap](feedback_flex_column_basis.md) — flex-basis devient une hauteur en colonne ; `flex: 0 0 auto`
+- [Infima Secondary Color Trap](feedback_infima_secondary_dark.md) — content-secondary = blanc pur en dark ; utiliser emphasis-700
+- [Infima Dark Band Contrast](feedback_infima_dark_band_contrast.md) — en dark, séparer par la bordure (emphasis-200), pas par le fond
+- [Snippet Relative Paths](feedback_snippet_relative_paths.md) — `source=` relatif (`./…`) sauf fichiers du repo (src/, plugins/, .claude/)
+- [Navbar Width Budget](project_navbar_width_budget.md) — saturée entre 997 et 1260px ; pas de nouvelle entrée
+- [Ollama questions bench](project_ollama_code_quality_speed.md) — `code-quality` = muse-glimmer-1.5:30b (~45 s/article) ; éviter task-tiny et code-fast
+- [Slug/Folder Seam](project_slug_folder_seam.md) — 27 dossiers ≠ slug ; utiliser slugFor(), jamais le chemin
+- [Build vs Dev Server Clear](project_build_devserver_clear_clash.md) — `yarn clear` (`start`, `run_ci build`) détruit les fichiers du serveur de dev ; safe_build.sh ne l'appelle plus
+- [Webpack Inline Image Trap](project_webpack_inline_image_trap.md) — petite image de static/ importée = inline base64 ; withBaseUrl + require.context weak
+- [Webpack Prod Cache Isolation](project_webpack_prod_cache_isolation.md) — purger `*-production-*` pour un build froid ; un sidecar n'invalide jamais le cache
+- [SSH Config Tips Publication](project_ssh_config_tips_publication.md) — article ssh-config-tips (2026-10-02) : sections et exceptions ProxyJump
+- [Questions Triage](project_questions_triage.md) — `questions triage` : juge Ollama, rejette sans supprimer, idempotent
+- [MDX Terminal Braces](feedback_mdx_terminal_braces.md) — `${VAR}` dans un `<Terminal>` inline plante au rendu ; `source=`
+- [No Real Email](feedback_no_real_email.md) — jamais l'email réel dans le repo ; no-reply@gmail.com
+- [OpenHands Article](project_openhands_article.md) — 2 drafts OpenHands, marqueurs AUTHOR-CHECK
+- [Minimal Host Tools](feedback_minimal_host_tools.md) — pas de npm/Node sur l'hôte ; VS Code ou container
+- [n8n Series](project_n8n_series.md) — article n°1 publié ; série sur n8n 3.x
+- [Terminal From Files](feedback_terminal_from_files.md) — jamais de `<Terminal>` inline ; `files/terminal_*.txt` + `source=`
+- [Image Library](project_image_library.md) — `library` trie meerkat/ → static/img/library ; racines meerkat/ et emojis/ intouchables
+- [ProjectSetup Preferred](feedback_project_setup.md) — fichiers à créer par le lecteur → `<ProjectSetup>` + `<Guideline>`
+- [Article Review Workflow](feedback_article_review_workflow.md) — « relis l'article » = /review:reader + fraîcheur + maillage vers articles publiés
+- [Host Folders Mounted](project_host_folders_mounted.md) — `~/tools` et `~/.zsh/fns` de l'hôte montés ; lire les vrais fichiers cités
+- [Shell Help](feedback_shell_help.md) — fonctions ai-* : `--help` pédagogique ; synchroniser article ET ~/.zsh/fns
+- [Commit On Main](feedback_commit_on_main.md) — committer sur `main` ; ne stager que ses propres fichiers
+- [Updates Entry](feedback_updates_entry.md) — modifier un article publié (même `files/`) = ajouter une entrée `updates:`

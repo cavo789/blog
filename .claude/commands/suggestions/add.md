@@ -24,7 +24,7 @@ Capture the idea described in **$ARGUMENTS** as one new entry in
      `.unpublished/` below is what finds them.
    - `grep -rliI` the topic's keywords across `blog/` and `.unpublished/` (`--include="index.md*"`)
      to check whether it is already published, already drafted, or already proposed. Watch for the
-     known false-positive traps documented in the blog-map memory (e.g. the Bluesky share-widget
+     known false-positive traps documented in the internal-links memory (`project_internal_links.md`) (e.g. the Bluesky share-widget
      footer matching on "bluesky" everywhere) — a keyword hit inside unrelated boilerplate is not a
      duplicate.
    - Search by **meaning** too — a grep only finds the words the idea happens to use, not an

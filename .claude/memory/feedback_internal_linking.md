@@ -19,7 +19,7 @@ silently.
 
 How to do it while writing:
 
-1. Before writing, look up related posts in [[project-blog-map]] (slug + tags catalogue) —
+1. Before writing, look up related posts with `yarn --silent posts --tag <tag>` ([[project-blog-map]]) —
    same `mainTag` and same series first.
 2. Place links **inline, where the term is named in the prose** — the first time the post
    mentions a tool, a prerequisite, or a follow-up topic already covered elsewhere.

@@ -9,6 +9,8 @@ paths:
 
 `scripts/` holds Node.js utilities:
 
+- `list-posts.mjs` — powers `yarn posts`: the live article catalog, filterable. Use it instead of
+  scanning `blog/` or keeping a list by hand.
 - `internal-link-opportunities.mjs` — powers `yarn links:audit` / `yarn links:check`.
 - `generate-eli5.mjs` / `bulk-eli5.mjs` / `check-eli5-freshness.mjs` — ELI5 snippet annotations,
   generated through the **Anthropic API** (`ANTHROPIC_API_KEY`) by default. `--backend ollama`

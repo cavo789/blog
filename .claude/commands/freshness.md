@@ -70,9 +70,7 @@ Build a **reviewed set** from it: `{ slug → review-date }`.
 
 ## 2. Select the batch
 
-Read the blog map at
-`/home/node/.claude/projects/-opt-docusaurus/memory/project_blog_map.md`
-to get the full list of published articles with their `date` and `mainTag`.
+Run `yarn --silent posts | cut -f1-3` to get every published article: `date`, `slug`, `mainTag`.
 
 **Volatility score per mainTag** (higher = changes faster, review first):
 

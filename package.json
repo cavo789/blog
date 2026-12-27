@@ -33,6 +33,7 @@
     "icons:bundle": "node scripts/generate-icon-bundle.mjs",
     "pwa:icons": "node scripts/generate-pwa-icons.mjs",
     "colors:bundle": "node scripts/generate-post-colors.mjs",
+    "posts": "node scripts/list-posts.mjs",
     "links:audit": "node scripts/internal-link-opportunities.mjs --stats",
     "links:check": "node scripts/internal-link-opportunities.mjs --post",
     "lint:js": "eslint .",

@@ -59,7 +59,7 @@ is begging for. The meaning signal narrows that gap; it does not close it. So:
 
 - Read the article. Look for the moments where it *names* something covered elsewhere: a tool, a
   prerequisite, a concept explained in an earlier post, a natural follow-up.
-- Cross-check the memory blog map (`/home/node/.claude/projects/-opt-docusaurus/memory/project_blog_map.md`)
+- Cross-check `yarn --silent posts --tag <mainTag>` and `yarn --silent posts --series "<series>"`
   for same-`mainTag` and same-series posts the script may have scored too low.
 - Aim for 2 to 4 links. Prefer few and relevant over many and weak — a link the reader does not
   need is noise, and this rule exists to help readers, not to satisfy a counter.
