@@ -7,7 +7,6 @@ image: /img/v2/navi.webp
 mainTag: linux
 tags: [bash, fzf, linux, zsh]
 date: 2026-12-28
-draft: true
 ai_assisted: true
 ---
 

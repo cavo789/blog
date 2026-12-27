@@ -68,3 +68,9 @@ declare module "*.yml" {
   const data: Record<string, unknown>;
   export default data;
 }
+
+// The browser build of Handlebars ships without typings; it exposes the same API as the package.
+declare module "handlebars/dist/cjs/handlebars" {
+  import Handlebars from "handlebars";
+  export default Handlebars;
+}

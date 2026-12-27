@@ -8,7 +8,9 @@ import {
   useSyncExternalStore,
   type JSX,
 } from "react";
-import Handlebars from "handlebars";
+// Browser build on purpose: the package's Node entry (`lib/index.js`), which webpack picks for the
+// server bundle, touches `require.extensions` and makes every build print three warnings.
+import Handlebars from "handlebars/dist/cjs/handlebars";
 import clsx from "clsx";
 
 // Generic utility helpers — not domain-specific.
