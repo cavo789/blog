@@ -78,3 +78,26 @@ fonctionnement stable derrière lui.**
 - Le transfert incrémental reste de l'ordre de quelques Mo par déploiement.
 - La clé de déploiement ne permet toujours ni shell, ni lecture, ni écriture hors périmètre
   (les trois tests du 2026-08-18 doivent continuer à échouer).
+
+## Status — BLOCKED (2026-12-27)
+
+### Not done
+
+- All items remain open.
+  **Reason:** décision de l'auteur, faute de prérequis côté hébergeur. Pour débloquer, l'auteur doit :
+  - tester sur le serveur qu'une racine web en symlink est acceptée (test décrit plus haut) ;
+  - relever le quota disque : les 166 Mo par release datent d'avant la locale française ;
+  - choisir le mécanisme de bascule (seconde clé à commande forcée, ou script côté serveur) et
+    l'installer, puisque la clé `rrsync` ne peut pas basculer un lien.
+
+### À savoir avant de reprendre
+
+- **La solution décrite perdrait des données.** La racine web contient des fichiers que le build ne
+  produit pas : `api/.env`, les JSON écrits par `reactions.php`, `tried-it.php` et `typo.php` (lus
+  via `__DIR__`), et `.well-known/`. Il faut un dossier persistant hors de `releases/`, sinon une
+  release neuve démarre sans eux et un rollback restaure d'anciennes données.
+- **Le premier problème est largement traité.** Depuis le 2026-09-17, `deploy.yml` envoie les assets
+  avant le HTML et ne purge qu'à la fin. Il reste surtout l'absence de rollback.
+- **Alternative sans toucher au serveur** : conserver les derniers `build/` en artefacts GitHub et en
+  redéployer un par `workflow_dispatch`, sans rebuild. Limites : plus lent que les 5 s visées, et les
+  pages ajoutées par le mauvais déploiement restent en ligne (pas de `--delete` sur le site).
