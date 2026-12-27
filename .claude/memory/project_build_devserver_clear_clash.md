@@ -1,6 +1,6 @@
 ---
 name: project-build-devserver-clear-clash
-description: "safe_build.sh et la fonction start commencent tous deux par yarn clear, qui efface .docusaurus/ ET .docusaurus-dev/ — chacun tue le travail de l'autre"
+description: "yarn clear (start, run_ci build) efface .docusaurus/ ET .docusaurus-dev/ ; safe_build.sh ne l'appelle plus depuis le 2026-12-27"
 metadata:
   node_type: memory
   type: project
@@ -9,16 +9,12 @@ metadata:
 ---
 
 `yarn clear` efface **les deux** dossiers de codegen : `.docusaurus/` (les builds) et
-`.docusaurus-dev/` (le serveur de dev toujours actif). Or `.claude/scripts/safe_build.sh` et la
-fonction `start` de `.devcontainer/scripts/helpers/server.sh` commencent chacun par un `yarn clear`.
+`.docusaurus-dev/` (le serveur de dev toujours actif), plus `node_modules/.cache`. La fonction
+`start` et `run_ci build` l'appellent encore. `.claude/scripts/safe_build.sh` ne l'appelle plus
+depuis le 2026-12-27 : il est isolé (`.docusaurus-verify`, `build-verify/`).
 
-Conséquences vérifiées le 2026-09-18 :
-
-- lancer `safe_build.sh` pendant que le serveur de dev tourne **tue le serveur** (plus rien sur le
-  port 3000) — la séparation `.docusaurus-dev/` protège d'un build concurrent, pas du `clear` ;
-- lancer `start` pendant qu'un build tourne effacerait le `.docusaurus/` de ce build ;
-- `safe_build.sh` refuse de démarrer si un autre build tourne (`REFUS : un build tourne déjà`), mais
-  rien ne protège le serveur de dev.
+- lancer `run_ci build` pendant que le serveur de dev tourne **tue le serveur** ;
+- lancer `start` pendant un build efface les caches webpack que ce build utilise.
 
 **Why:** les deux symptômes ressemblent à un bug de code (« site ne répond plus », erreurs ENOENT en
 plein build) alors que c'est une collision de `yarn clear`.

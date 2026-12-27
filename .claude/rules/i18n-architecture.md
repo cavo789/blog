@@ -52,5 +52,5 @@ translating a `slug` breaks the URL and translating a `series` orphans the artic
 Translation tooling: `scripts/translate-post.mjs` + `lib/translate-{contract,validate,hash,anchors}.mjs`.
 The validator (10 checks) is what makes it trustworthy — prompt discipline alone lands around 90%.
 
-**Build one locale at a time**: use `.claude/scripts/safe_build.sh <logfile>`. Two concurrent
+**One build at a time**: use `.claude/scripts/safe_build.sh <logfile>`. Two concurrent
 builds wipe each other's output and the failure looks exactly like a code bug.

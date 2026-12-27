@@ -19,7 +19,7 @@ function run_ci() {
     local -a opt_descs=(
         "run every check below, in order (stops at first failure)"
         "deploy.yml — production build (yarn clear && yarn build) + sanity-check of build/"
-        "quality.yml — Playwright smoke/hydration test against build/ (needs 'build' first)"
+        "deploy.yml/quality.yml (PR) — Playwright smoke/hydration test against build/ (needs 'build' first)"
         "local-only — yarn format:check (Prettier)"
         "pre-commit — trailing-whitespace, typos, markdownlint, eslint, prettier, snippets, freshness"
         "quality.yml — internal links on changed/new articles"
@@ -95,7 +95,7 @@ function run_ci() {
                 printf "❌ No build/ found — run 'run_ci build' first.\n" >&2
                 return 1
             fi
-            printf '\033[1;34m▶ quality.yml — Playwright smoke/hydration (build/)\033[0m\n'
+            printf '\033[1;34m▶ deploy.yml/quality.yml — Playwright smoke/hydration (build/)\033[0m\n'
             yarn test:e2e
             ;;
         all | --all)
@@ -162,11 +162,11 @@ function _run_ci_build_sanity() {
 }
 
 # Internal helper for `run_ci links`. Mirrors the internal-links job in
-# quality.yml, but diffs against local `main` instead of a PR base sha — there
-# is no PR context to read outside of CI.
+# quality.yml, but diffs against `origin/main`, i.e. checks the commits not pushed yet.
+# Not local `main`: work is committed directly on it, so the diff would always be empty.
 function _run_ci_links() {
     local base
-    base=$(git merge-base HEAD main 2>/dev/null) || true
+    base=$(git merge-base HEAD origin/main 2>/dev/null) || true
     if [[ -z "${base}" ]]; then
         base=$(git rev-parse HEAD~1 2>/dev/null) || true
         [[ -z "${base}" ]] && base=$(git rev-parse HEAD)

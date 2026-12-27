@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# One build at a time. Refuses to start if another docusaurus build is already running —
-# a concurrent `yarn clear` wipes the output the other process is still writing, producing
-# ENOENT errors that look like code bugs. Happened three times in one session.
+# Cold verification build of both locales into build-verify/, safe while the dev server runs.
+# One build at a time: refuses to start if another docusaurus build is already running, because
+# two builds overwrite each other's output and caches, producing ENOENT errors that look like
+# code bugs. Happened three times in one session.
 set -uo pipefail
 
 # Match the real build process, not any shell whose command line happens to contain the words
@@ -22,12 +23,16 @@ if [[ -n "${running// /}" ]]; then
     exit 2
 fi
 
-log="${1:?usage: safebuild.sh <logfile>}"
+log="${1:?usage: safe_build.sh <logfile>}"
 cd /opt/docusaurus || exit 1
 
-yarn clear > /dev/null 2>&1
+# Isolated from the running dev server: own generated dir, own output dir. Never `yarn clear`, which
+# deletes .docusaurus-dev/ and the dev server's webpack cache. Purging only the production caches
+# still gives a cold build, so no MDX compiled for another locale can be served again.
+rm -rf .docusaurus-verify build-verify node_modules/.cache/webpack/*-production-*
 start=$(date +%s)
-yarn build > "${log}" 2>&1
+DOCUSAURUS_GENERATED_FILES_DIR_NAME=.docusaurus-verify \
+    yarn docusaurus build --locale en --locale fr --out-dir build-verify > "${log}" 2>&1
 rc=$?
-printf "BUILD_EXIT=%d SECONDS=%d\n" "${rc}" "$(( $(date +%s) - start ))"
+printf "BUILD_EXIT=%d SECONDS=%d OUTPUT=build-verify\n" "${rc}" "$(( $(date +%s) - start ))"
 exit "${rc}"

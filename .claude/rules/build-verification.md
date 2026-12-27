@@ -17,10 +17,11 @@ English content under French URLs, and pages rendering a stale locale.
   on disk, the `<loc>` in the sitemap, and `grep` the rendered HTML for the expected text.
 - ✅ DO: write acceptance criteria that name a file and a number ("`build/fr/blog/rss.xml`
   contains exactly N `<item>`"), not "the build passes".
-- ✅ DO: run `yarn clear` before concluding anything about a build. `rm -rf .docusaurus build`
-  leaves `node_modules/.cache`, which re-serves the previous locale's MDX compilations and makes
-  a correct setup look broken. This cost three false diagnoses in one session.
-- ❌ DON'T: run two builds concurrently. A `yarn clear` in one wipes the output the other is
+- ✅ DO: start from a cold cache before concluding anything about a build (`safe_build.sh` does it).
+  `rm -rf .docusaurus build` leaves `node_modules/.cache`, which re-serves the previous locale's
+  MDX compilations and makes a correct setup look broken. This cost three false diagnoses in one
+  session. ❌ Not with `yarn clear`: it also deletes the running dev server's files.
+- ❌ DON'T: run two builds concurrently. One wipes the output the other is
   writing — `ENOENT: rename '…/0.pack_'` or `ENOENT: …/build/fr/__server/assets/js/…` — and the
   failure looks exactly like a code bug. **Use `.claude/scripts/safe_build.sh <logfile>`**, which
   refuses to start when a `docusaurus build` is already running. This rule was written after the
@@ -32,11 +33,9 @@ English content under French URLs, and pages rendering a stale locale.
   (`node_modules/@docusaurus/core/lib/commands/build/buildUtils.js`, for multi-domain deploys), so
   every href in the output comes out unprefixed and a correct site looks broken. Pass both:
   `--locale en --locale fr`. Content-only checks (is this string French?) are still valid with one.
-- ✅ DO: verify against a running dev server with a **fully isolated** build rather than
-  `safe_build.sh`, whose `yarn clear` does `rm -rf .docusaurus-dev` and wipes the cache of the
-  server the author's browser is pointed at:
-  `DOCUSAURUS_GENERATED_FILES_DIR_NAME=.docusaurus-verify npx docusaurus build --locale en --locale fr --out-dir build-verify`.
-  A separate `--out-dir` alone is not enough — the generated-files dir must be separate too.
+- ✅ DO: use `safe_build.sh` even while the dev server runs. It builds both locales cold into
+  `build-verify/` with its own generated dir (`.docusaurus-verify`), so it never touches
+  `.docusaurus-dev/`. Inspect `build-verify/`, not `build/`.
 - ⚠️ NOTE: `safe_build.sh` refuses on `pgrep -f 'node_modules/\.bin/docusaurus build'`, which also
   matches any **shell whose command line contains that string** — including a
   `while pgrep …; do sleep 5; done` wait-loop, which therefore matches itself and never exits. A
