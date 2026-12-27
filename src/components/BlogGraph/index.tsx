@@ -33,7 +33,6 @@ import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import { useTagLabel } from "@site/src/components/Blog/utils/tagsI18n";
 import GroupedList from "./GroupedList";
 import {
-  DEFAULT_TOP_N,
   MEERKAT_MIN_DRAWN_RADIUS,
   PERMANENT_LABEL_COUNT,
   computeCanvasHeight,
@@ -41,6 +40,7 @@ import {
   fitTransform,
   neighborsOf,
   pickOrphanNodes,
+  selectDefaultNodes,
   selectVisibleEdges,
   selectVisibleNodes,
   toCanvasSpace,
@@ -227,13 +227,17 @@ export default function BlogGraph() {
     );
   }, [graph, tagLabel, i18n.currentLocale]);
 
+  // Kept apart from `visibleNodes`: the dropdown announces this view's size even while a topic
+  // is selected.
+  const defaultNodes = useMemo(
+    () => (graph ? selectDefaultNodes(graph.nodes, graph.edges) : []),
+    [graph],
+  );
+
   const visibleNodes = useMemo(() => {
     if (!graph) return [];
-    return selectVisibleNodes(graph.nodes, {
-      mainTag: mainTag || null,
-      topN: DEFAULT_TOP_N,
-    });
-  }, [graph, mainTag]);
+    return mainTag ? selectVisibleNodes(graph.nodes, { mainTag }) : defaultNodes;
+  }, [graph, mainTag, defaultNodes]);
 
   // Height fits the *currently visible* nodes, not a constant tuned for the full 120-node
   // view — see computeCanvasHeight() for why a two-node mainTag filter needs two independent
@@ -543,9 +547,8 @@ export default function BlogGraph() {
               {translate(
                 { id: "blog.graph.topN", message: "Top {count} most-linked articles" },
                 // The real number of nodes this option draws, not the ceiling. `DEFAULT_TOP_N` is
-                // a cap; `meta.articleCount` is the corpus AFTER the plugin's locale filter, so
-                // /fr/map/ was advertising "Top 120" over a canvas holding 4.
-                { count: Math.min(DEFAULT_TOP_N, graph.meta.articleCount) },
+                // a cap: the corpus can be smaller, and isolated articles are left out.
+                { count: defaultNodes.length },
               )}
             </option>
             {mainTags.map((tag) => (

@@ -266,6 +266,25 @@ export function pickOrphanNodes(
   );
 }
 
+/**
+ * The default view: the top `topN` articles, minus those whose every neighbor fell below the
+ * cutoff. Their links exist but cannot be drawn, and on a map of links a lone node reads as
+ * "nobody links here", which is false. One pass is enough: an orphan has no visible edge, so
+ * dropping it never isolates another node. A corpus too small to have any edge keeps its nodes
+ * rather than showing an empty canvas. Topic filters do not go through here.
+ */
+export function selectDefaultNodes(
+  nodes: BlogGraphNode[],
+  edges: BlogGraphEdge[],
+  topN: number = DEFAULT_TOP_N,
+): BlogGraphNode[] {
+  const top = selectVisibleNodes(nodes, { topN });
+  const topEdges = selectVisibleEdges(edges, new Set(top.map((node) => node.permalink)));
+  const orphans = pickOrphanNodes(top, topEdges);
+  const connected = top.filter((node) => !orphans.has(node.permalink));
+  return connected.length > 0 ? connected : top;
+}
+
 /** The on-canvas radius for a node, floored for orphans only (see MEERKAT_MIN_RADIUS). */
 export function displayRadius(
   node: BlogGraphNode,
