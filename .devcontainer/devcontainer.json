@@ -23,13 +23,13 @@
       "label": "Docusaurus Blog",
       "requireLocalPort": true,
       "protocol": "https",
-      "onAutoForwardAction": "openBrowser"
+      "onAutoForward": "openBrowser"
     },
     "3001": {
       "label": "Docusaurus Blog (static build)",
       "requireLocalPort": true,
       "protocol": "http",
-      "onAutoForwardAction": "silent"
+      "onAutoForward": "silent"
     },
     "8010": {
       "label": "LanguageTool"

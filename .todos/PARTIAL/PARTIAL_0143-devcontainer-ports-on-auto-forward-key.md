@@ -16,3 +16,12 @@ Le navigateur ne s'ouvre pas tout seul sur le blog, et le port 3001 notifie au l
 ## Solution
 
 Vérifier d'abord : Rebuild Container et observer si le navigateur s'ouvre sur 3000. Si non, renommer en `onAutoForward` dans les deux entrées et revérifier.
+
+## Status — PARTIAL (2026-12-27)
+
+### Done
+- Clé renommée en `onAutoForward` pour les ports 3000 (`openBrowser`) et 3001 (`silent`). La référence containers.dev ne connaît que ce nom, et les deux valeurs y sont listées.
+
+### Not done
+- Observer le résultat : le navigateur s'ouvre sur 3000, aucune notification sur 3001.
+  **Reason:** demande un Rebuild Container, à lancer depuis VS Code sur le poste.
