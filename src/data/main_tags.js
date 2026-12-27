@@ -1,3 +1,10 @@
+/**
+ * Featured topics, shown on the homepage (MainTags) and on /blog/tags (BlogTagsListPage).
+ *
+ * Hand-curated, roughly by article count. `component` and `react` are left out on purpose: they
+ * mostly overlap with Docusaurus. Keep a multiple of 3, both grids have three columns, and
+ * mirror any change in main_tags.fr.js.
+ */
 const MAIN_CARDS = [
   {
     title: "Docker",
@@ -30,6 +37,12 @@ const MAIN_CARDS = [
     icon: "📝",
   },
   {
+    title: "Bash",
+    description: "Scripting, shell commands, and automation techniques.",
+    url: "/blog/tags/bash",
+    icon: "⚙️",
+  },
+  {
     title: "PHP",
     description: "Backend development, framework guides, and language features.",
     url: "/blog/tags/php",
@@ -42,22 +55,29 @@ const MAIN_CARDS = [
     icon: "✅",
   },
   {
-    title: "Bash",
-    description: "Scripting, shell commands, and automation techniques.",
-    url: "/blog/tags/bash",
-    icon: "⚙️",
+    title: "Artificial Intelligence",
+    description:
+      "Local models with Ollama, coding assistants, and AI in daily workflows.",
+    url: "/blog/tags/ai",
+    icon: "🤖",
+  },
+  {
+    title: "Python",
+    description: "Scripting, APIs, and data processing, with a clean Docker-based setup.",
+    url: "/blog/tags/python",
+    icon: "🐍",
+  },
+  {
+    title: "Zsh",
+    description: "Plugins, functions, and productivity tips for a better terminal.",
+    url: "/blog/tags/zsh",
+    icon: "🚀",
   },
   {
     title: "WSL",
     description: "Guides for Windows Subsystem for Linux (WSL 2) setup and usage.",
     url: "/blog/tags/wsl",
     icon: "🪟",
-  },
-  {
-    title: "Quarto",
-    description: "Creating dynamic reports, presentations, and scientific publishing.",
-    url: "/blog/tags/quarto",
-    icon: "📊",
   },
 ];
 

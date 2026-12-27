@@ -51,10 +51,18 @@ const MAIN_CARDS_FR = {
     description:
       "Guides d'installation et d'utilisation du sous-système Windows pour Linux (WSL 2).",
   },
-  "/blog/tags/quarto": {
-    title: "Quarto",
+  "/blog/tags/ai": {
+    title: "Intelligence artificielle",
+    description: "Modèles locaux avec Ollama, assistants de code et IA au quotidien.",
+  },
+  "/blog/tags/python": {
+    title: "Python",
     description:
-      "Créer des rapports dynamiques, des présentations et de la publication scientifique.",
+      "Scripts, API et traitement de données, avec un environnement Docker propre.",
+  },
+  "/blog/tags/zsh": {
+    title: "Zsh",
+    description: "Plugins, fonctions et astuces pour un terminal plus productif.",
   },
 };
 
