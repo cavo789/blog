@@ -69,3 +69,27 @@ Le verdict se stocke dans le sidecar lui-même — il y est déjà à sa place, 
 - Ne pas se servir de ce juge pour **régénérer automatiquement** : un modèle local qui décide seul
   de remplacer une annotation payée chez Haiku est une régression déguisée en optimisation.
 - Les sidecars marqués `{"excluded": true}` sont hors périmètre, ici comme partout ailleurs.
+
+## Résultat — 2026-12-27
+
+Le corpus compte 1902 sidecars, et non 1611 : 1899 jugés, plus 1 périmé, 1 vide et 1 exclu.
+Passage complet : 1 h 39, `code-quality:latest`, sans réflexion, aucun échec.
+
+| Locale | Sidecars avec un texte faux | Explications fausses | Résumés faux |
+| --- | --- | --- | --- |
+| EN | 112 / 1000 (11,2 %) | 111 / 5808 (1,9 %) | 24 / 1000 (2,4 %) |
+| FR | 123 / 899 (13,7 %) | 114 / 4826 (2,4 %) | 39 / 899 (4,3 %) |
+
+**La dette est réelle** : 235 sidecars suspects, soit environ 2,35 $ pour tous les régénérer.
+
+- **Contrôle manuel** (critère 4) : 20 verdicts `wrong` tirés au hasard parmi les 450 premiers
+  sidecars, 17 sont de vrais problèmes. Le taux réel est donc un peu plus bas que le tableau.
+- **Rappel** : sur 24 sidecars, dont 12 avec deux explications échangées exprès, les 24 lignes ont
+  été retrouvées. Un échange est une erreur grossière : le rappel sur une erreur subtile n'est pas
+  mesuré.
+- **`vague` ne sort presque jamais** (1 fois sur 1899 sidecars). Le juge détecte les contresens, pas
+  les explications creuses.
+- Les verdicts s'appellent `ok` / `wrong` / `vague` dans les sidecars, le code étant en anglais.
+
+La régénération des suspects reste à décider : `eli5 judge --report` les liste avec la raison et la
+commande.

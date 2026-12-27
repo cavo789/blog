@@ -7,7 +7,7 @@
 
 # @cat Ollama
 # @cmd eli5
-# @desc Generate ELI5 tips for code snippets
+# @desc Generate and judge ELI5 tips for code snippets
 function eli5() {
     local target="" all=0 backend="claude" extra=()
 
@@ -17,6 +17,18 @@ function eli5() {
     if [[ $# -eq 0 ]]; then
         _eli5_help
         return 0
+    fi
+
+    # Same lifecycle as `questions`: generate, judge, then decide. Reading the stored verdicts
+    # and listing the queue call no model, so only a real run needs the daemon.
+    if [[ "$1" == "judge" ]]; then
+        shift
+        case " $* " in
+            *" --report "* | *" --dry-run "* | *" --help "* | *" -h "*) ;;
+            *) _eli5_ollama_up || return 1 ;;
+        esac
+        node scripts/eli5-judge.mjs "$@"
+        return
     fi
 
     # `--output`, `--locale` and `--backend` carry a value and must be listed here, not left to
@@ -129,6 +141,11 @@ function _eli5_help() {
 
     printf "\n\033[1;33m── Check ─────────────────────────────────\033[0m\n"
     printf "${fmt}" "yarn eli5:check" "which sidecars are stale, and which snippets have none"
+    printf "${fmt}" "eli5 judge" "is each text true of its code? Ollama, free, resumable"
+    printf "${fmt}" "eli5 judge <path> --limit <n>" "only that file or folder, stop after n sidecars"
+    printf "${fmt}" "eli5 judge --report" "the suspects found so far, and the rate per locale"
+    printf "  \033[2mThe judge only lists suspects, it never rewrites a text. Both locales are judged,\033[0m\n"
+    printf "  \033[2meach on its own: --locale en or --locale fr restricts the run.\033[0m\n"
 
     printf "\n💡 \033[1;36mTip:\033[0m reworking the prompt? \033[4meli5 blog/2026/07 --backend ollama --force\033[0m costs nothing.\n\n"
 }

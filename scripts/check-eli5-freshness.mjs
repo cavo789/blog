@@ -21,6 +21,10 @@
  *    that does not exist appears in no `git ls-files` listing, so there was nothing to
  *    compare. Enumerating from the ARTICLES instead of from the sidecars is what closes it.
  *
+ * Whether the text is TRUE of the code is a fourth question, answered by eli5-judge.mjs. This
+ * script only counts its stored verdicts in the full report: a verdict comes from a local model,
+ * so it never fails --strict and never shows up in the pre-commit hook.
+ *
  * An annotation stays opt-in per snippet: write `{"excluded": true}` as the sidecar to
  * declare one deliberately unannotated, exactly as scripts/questions-review.mjs does for
  * articles. Coverage then counts it as answered and freshness leaves it alone, so editing
@@ -51,6 +55,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { execFileSync } from "child_process";
 import { hashSource } from "./lib/eli5-hash.mjs";
+import { isJudged, suspectsOf } from "./lib/eli5-verdict.mjs";
 import { cmd } from "./lib/cheatsheet-hint.mjs";
 import { scanSnippetTags } from "./lib/snippet-scan.mjs";
 import { parseFrontMatter } from "./lib/blog-corpus.mjs";
@@ -100,7 +105,9 @@ let fresh = 0,
   stale = 0,
   orphaned = 0,
   legacy = 0,
-  excluded = 0;
+  excluded = 0,
+  judged = 0,
+  suspectFiles = 0;
 // Sidecars in the published corpus that a non-Anthropic model wrote — see PROVENANCE above.
 const foreignModel = [];
 // Sources the author declared deliberately unannotated — the coverage pass below must not
@@ -160,7 +167,13 @@ for (const jsonPath of files) {
     continue;
   }
 
-  const currentHash = hashSource(fs.readFileSync(sourcePath, "utf-8"));
+  const sourceContent = fs.readFileSync(sourcePath, "utf-8");
+  if (isJudged(sourceContent, record)) {
+    judged++;
+    if (suspectsOf(record).some(({ verdict }) => verdict === "wrong")) suspectFiles++;
+  }
+
+  const currentHash = hashSource(sourceContent);
   if (currentHash !== record.sourceHash) {
     // No per-file warning here — staleSourcesByLocale feeds the single batched command printed
     // below, so nothing tempts a one-by-one regeneration per file.
@@ -321,6 +334,13 @@ if (missingLocalized.length > 0) {
       `   node scripts/generate-eli5.mjs --locale ${locale} --articles ${articles.join(" ")}`,
     );
   }
+}
+
+if (!quiet) {
+  console.log(
+    `⚖️  Content: ${judged} sidecar(s) judged, ${suspectFiles} with a text reported as wrong` +
+      ` (${cmd("eli5:judge", "--report")}).`,
+  );
 }
 
 if (legacy > 0 && !quiet) {

@@ -16,6 +16,7 @@
     "library:sort": "node scripts/library-sort.mjs",
     "eli5:bulk": "node scripts/bulk-eli5.mjs",
     "eli5:check": "node scripts/check-eli5-freshness.mjs",
+    "eli5:judge": "node scripts/eli5-judge.mjs",
     "questions": "node scripts/generate-questions.mjs",
     "questions:bulk": "node scripts/generate-questions.mjs --all",
     "questions:check": "node scripts/check-questions-freshness.mjs",

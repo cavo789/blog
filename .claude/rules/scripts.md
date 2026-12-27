@@ -34,6 +34,12 @@ paths:
   through every pre-commit run — a sidecar that does not exist appears in no `git ls-files`
   listing. A snippet deliberately left unannotated carries `{"excluded": true}` as its sidecar;
   `lib/i18n-eligibility.mjs` honours that marker too, so the refusal is never resurrected in `fr`.
+- `eli5-judge.mjs` + `lib/eli5-verdict.mjs` — `eli5 judge` (TODO 0133): asks Ollama whether each
+  ELI5 text is **true of its code** (`ok` / `wrong` / `vague`), summary and lines separately, both
+  locales. The verdict is stored in the sidecar's `judge` field, the only one it writes; its hash
+  covers code + texts, so an unchanged sidecar is never judged twice and a regenerated one loses
+  its verdict. It lists suspects (`eli5 judge --report`) and **never regenerates**: read the reason
+  first, the judge can be wrong. Bumping `JUDGE_PROMPT_VERSION` re-judges the whole corpus (1 h 40).
 - `lint-snippets.mjs` + `lib/snippet-lint-{normalize,dispatch,judge}.mjs` — the two-pass lint of
   the ~1000 published `blog/**/files/`. **Pass 1** (`snippets`) runs 6 linters in containers fed by
   stdin — never a bind mount, because of the DooD trap — and is blocking on `error`. **Pass 2**

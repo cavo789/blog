@@ -47,6 +47,7 @@ const EQUIVALENTS = new Map([
   ["questions", { fn: "questions" }],
   // `eli5` routes on its argument: a file goes to generate-eli5.mjs, a folder to bulk-eli5.mjs.
   ["eli5", { fn: "eli5" }],
+  ["eli5:judge", { fn: "eli5", args: (a) => ["judge", ...a] }],
   ["questions:bulk", { fn: "questions", args: (a) => ["--all", ...a] }],
   ["questions:review", { fn: "questions", args: (a) => ["review", ...a] }],
   ["questions:list", { fn: "questions", args: (a) => ["list", ...a] }],
