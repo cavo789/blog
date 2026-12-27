@@ -98,6 +98,27 @@
   border-left: var(--mk-rail) solid transparent;
 }
 
+/* The same row as a real <button>, for the empty state: those entries sit
+   outside the listbox, so they need their own place in the tab order. */
+.itemButton {
+  width: 100%;
+  font: inherit;
+  text-align: left;
+  background: none;
+  border-width: 0 0 0 var(--mk-rail);
+}
+
+.itemButton:hover,
+.itemButton:focus-visible {
+  background: var(--mk-key-bg);
+  border-left-color: var(--mk-primary);
+}
+
+.itemButton:focus-visible {
+  outline: 2px solid var(--mk-primary);
+  outline-offset: -2px;
+}
+
 /* The selected row in a 20-item list must be unmistakable at a glance; the old
    emphasis-100 fill was a ~2% step against the surface. */
 .itemActive {

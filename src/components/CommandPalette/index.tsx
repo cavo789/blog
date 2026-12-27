@@ -901,19 +901,30 @@ export default function CommandPalette() {
                 message: "Command palette",
               })}
               aria-activedescendant={activeItem ? `cmdk-${activeItem.id}` : undefined}
-              aria-controls="cmdk-listbox"
-              aria-expanded="true"
+              aria-controls={flatItems.length > 0 ? "cmdk-listbox" : undefined}
+              aria-expanded={flatItems.length > 0}
+              aria-autocomplete="list"
               role="combobox"
               autoComplete="off"
               autoCorrect="off"
               spellCheck="false"
             />
             <div className={styles.body}>
+              {/*
+                The scroll container IS the listbox (a combobox popup may scroll without being
+                focusable itself), but only while it holds options: the empty state and the
+                "no results" copy are not content a listbox is allowed to contain.
+              */}
               <div
-                id="cmdk-listbox"
-                role="listbox"
-                aria-label={translate({ id: "palette.resultsLabel", message: "Results" })}
                 className={styles.results}
+                {...(flatItems.length > 0 && {
+                  id: "cmdk-listbox",
+                  role: "listbox",
+                  "aria-label": translate({
+                    id: "palette.resultsLabel",
+                    message: "Results",
+                  }),
+                })}
               >
                 {!query.trim() ? (
                   <EmptyState
@@ -1061,31 +1072,41 @@ function ResultGroups({
 
   const indexByItem = new Map(flatItems.map((item, index) => [item, index]));
 
+  // APG grouped listbox: listbox (the scroll container above) > group > option.
   return groups.map((group) => (
-    <div key={group.key} className={styles.group}>
-      {group.items.length > 0 && <div className={styles.groupLabel}>{group.label}</div>}
-      <ul className={styles.groupList}>
-        {group.items.map((item) => {
-          const index = indexByItem.get(item) ?? -1;
-          const isActive = index === activeIndex;
-          return (
-            <li
-              key={`${group.key}-${item.id}`}
-              id={`cmdk-${item.id}`}
-              role="option"
-              aria-selected={isActive}
-              className={isActive ? `${styles.item} ${styles.itemActive}` : styles.item}
-              onMouseEnter={() => onHover(index)}
-              onClick={() => onSelect(flatItems[index])}
-            >
-              <span className={styles.itemTitle}>{item.title}</span>
-              {item.subtitle ? (
-                <span className={styles.itemSubtitle}>{item.subtitle}</span>
-              ) : null}
-            </li>
-          );
-        })}
-      </ul>
+    <div
+      key={group.key}
+      role="group"
+      aria-labelledby={`cmdk-group-${group.key}`}
+      className={styles.group}
+    >
+      <div
+        id={`cmdk-group-${group.key}`}
+        role="presentation"
+        className={styles.groupLabel}
+      >
+        {group.label}
+      </div>
+      {group.items.map((item) => {
+        const index = indexByItem.get(item) ?? -1;
+        const isActive = index === activeIndex;
+        return (
+          <div
+            key={`${group.key}-${item.id}`}
+            id={`cmdk-${item.id}`}
+            role="option"
+            aria-selected={isActive}
+            className={isActive ? `${styles.item} ${styles.itemActive}` : styles.item}
+            onMouseEnter={() => onHover(index)}
+            onClick={() => onSelect(flatItems[index])}
+          >
+            <span className={styles.itemTitle}>{item.title}</span>
+            {item.subtitle ? (
+              <span className={styles.itemSubtitle}>{item.subtitle}</span>
+            ) : null}
+          </div>
+        );
+      })}
     </div>
   ));
 }
@@ -1142,11 +1163,14 @@ function EmptyState({
             <Translate id="palette.continueSeries">Continue this series</Translate>
           </div>
           <ul className={styles.groupList}>
-            <li
-              className={styles.item}
-              onClick={() => onSelect(continueSeries.permalink)}
-            >
-              <span className={styles.itemTitle}>{continueSeries.title}</span>
+            <li>
+              <button
+                type="button"
+                className={`${styles.item} ${styles.itemButton}`}
+                onClick={() => onSelect(continueSeries.permalink)}
+              >
+                <span className={styles.itemTitle}>{continueSeries.title}</span>
+              </button>
             </li>
           </ul>
         </div>
@@ -1158,12 +1182,14 @@ function EmptyState({
           </div>
           <ul className={styles.groupList}>
             {recentlyViewed.map((article) => (
-              <li
-                key={article.permalink}
-                className={styles.item}
-                onClick={() => onSelect(article.permalink)}
-              >
-                <span className={styles.itemTitle}>{article.title}</span>
+              <li key={article.permalink}>
+                <button
+                  type="button"
+                  className={`${styles.item} ${styles.itemButton}`}
+                  onClick={() => onSelect(article.permalink)}
+                >
+                  <span className={styles.itemTitle}>{article.title}</span>
+                </button>
               </li>
             ))}
           </ul>
