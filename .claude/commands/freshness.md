@@ -42,13 +42,16 @@ Facts come from the registries, GitHub, PyPI and endoflife.date; `--judge` lets 
 model order them, and is skipped without harm when Ollama is absent. The model may take several
 minutes on a first run: use a long timeout or run it in the background.
 
-Keep three things from the output:
+Keep four things from the output:
 
 - **Flagged articles**: the slugs under that heading, in the order printed. They come first in
   the batch (section 2). An article leaves the list once the journal records a review dated on or
   after the day its alert was first seen.
 - **NOT CHECKED**: sources that did not answer. Report them in the session summary: they mean
   "unknown", never "nothing to report".
+- **Ignored on purpose**: accepted old versions, from `scripts/version-watch-ignore.json`. When the
+  author decides to keep an outdated version, add a rule there with its reason. When the output
+  lists rules matching no alert, remove them.
 - **REBUILD DUE**: when printed, ask the author whether to rebuild the published Dockerfiles now,
   saying that it is long and downloads a lot. **Never start it without a yes.** If they agree, run
   `yarn versions:build --judge` in the background, then `yarn versions:check` again so that the

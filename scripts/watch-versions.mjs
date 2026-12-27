@@ -12,6 +12,8 @@
  * versions found per file, the last build of each Dockerfile. Deleting it is harmless, every
  * open alert simply counts as new again. No file under blog/ is ever written to.
  *
+ * `scripts/version-watch-ignore.json` lists the alerts accepted on purpose, each with its reason.
+ *
  * Exit code: 0 when the run completed, whatever it found; 1 when it could not run. With
  * `--strict`, 1 also means "new alerts". Neither depends on Ollama.
  */
@@ -22,6 +24,7 @@ import path from "node:path";
 import { parseArgs } from "node:util";
 import { judgeDisabled, judgeReachable } from "./lib/snippet-lint-judge.mjs";
 import { buildAll, notBuildable } from "./lib/version-build.mjs";
+import { IGNORE_FILE, applyIgnores, loadIgnores } from "./lib/version-ignore.mjs";
 import { syncIssue } from "./lib/version-issue.mjs";
 import { VERSION_PROMPT_VERSION, judgeAlert } from "./lib/version-judge.mjs";
 import { articleOf, checkVersions, collectFiles } from "./lib/version-scan.mjs";
@@ -154,8 +157,12 @@ function printFlagged(state) {
 }
 
 async function check(options, today) {
-  const result = await checkVersions(options.root, today);
-  const { alerts, failures, unresolved, counts, floating } = result;
+  // Read first: a malformed rule must stop the run before anything is published.
+  const rules = loadIgnores();
+  const found = await checkVersions(options.root, today);
+  const { kept: alerts, ignored, unused } = applyIgnores(found.alerts, rules);
+  const result = { ...found, alerts, ignored };
+  const { failures, unresolved, counts, floating } = result;
 
   console.log(
     `${counts.files} files, ${counts.pins} distinct pinned versions, ${floating} moving or local tags not compared.`,
@@ -164,6 +171,17 @@ async function check(options, today) {
   for (const u of unresolved) console.log(`  ${u.what} - ${u.file}`);
   console.log(`\nNOT CHECKED, the source did not answer: ${failures.length}`);
   for (const f of failures) console.log(`  ${f.id.replace("|", ":")} - ${f.reason}`);
+  console.log(`\nIgnored on purpose (${IGNORE_FILE}): ${ignored.length}`);
+  for (const a of ignored) {
+    console.log(`  [${a.kind}] ${a.subject} ${a.version} - ${a.reason}`);
+  }
+  // A source that did not answer raises no alert, so its rule only looks unused.
+  const silent = new Set(failures.map((f) => f.id));
+  const stale = unused.filter((r) => !silent.has(`${r.subject}|${r.version}`));
+  if (stale.length) {
+    console.log(`\nRules matching no alert, to remove: ${stale.length}`);
+    for (const r of stale) console.log(`  ${r.subject} ${r.version}`);
+  }
   // Every source down is an outage here, not a quiet week.
   if (counts.pins && failures.length === counts.pins)
     throw new Error("no source answered");

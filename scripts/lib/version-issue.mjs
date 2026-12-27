@@ -26,7 +26,7 @@ function lineFor(alert) {
 }
 
 /** Pure decision: what the issue should become, and what is new enough to notify. */
-export function planIssue(previousBody, { alerts, failures }) {
+export function planIssue(previousBody, { alerts, failures, ignored = [] }) {
   const previous = new Map();
   for (const line of (previousBody ?? "").split("\n")) {
     const m = line.match(MARKER);
@@ -51,6 +51,9 @@ export function planIssue(previousBody, { alerts, failures }) {
   ].join("\n");
   if (failures.length) {
     body += `\n\n### Not checked: the source did not answer\n\n${failures.map((f) => `- \`${f.id.replace("|", ":")}\`: ${f.reason}`).join("\n")}`;
+  }
+  if (ignored.length) {
+    body += `\n\n${ignored.length} alert(s) ignored on purpose, see \`scripts/version-watch-ignore.json\`.`;
   }
   if (body.length > MAX_BODY) throw new Error(`issue body too long: ${body.length}`);
   return {

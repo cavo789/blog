@@ -1,0 +1,83 @@
+[
+  {
+    "subject": "github dagger/dagger",
+    "version": "0.21.12",
+    "kinds": ["major"],
+    "files": [
+      "blog/2024/12/26/dagger-python/files/Dockerfile",
+      "blog/2024/12/26/dagger-python/files/Dockerfile.part2"
+    ],
+    "reason": "Dagger 1.0 changes `dagger init`; the article warns about it."
+  },
+  {
+    "subject": "image library/mysql",
+    "version": "5.7",
+    "kinds": ["eol"],
+    "files": ["blog/2024/02/01/docker-limesurvey/files/compose.part3.yaml"],
+    "reason": "Reproduces an old production environment; the article warns about it."
+  },
+  {
+    "subject": "image library/mysql",
+    "version": "8.2",
+    "kinds": ["eol"],
+    "files": ["blog/2023/11/21/frankenphp/files/compose.yaml"],
+    "reason": "The FrankenPHP image no longer exists; the article warns that the setup is broken."
+  },
+  {
+    "subject": "image getmeili/meilisearch",
+    "version": "1.55.0",
+    "kinds": ["eol"],
+    "files": ["blog/2025/07/18/docker-karakeep/files/compose.yaml"],
+    "reason": "Version pinned by karakeep's own compose file, the one it is tested with."
+  },
+  {
+    "subject": "image library/node",
+    "version": "18",
+    "kinds": ["eol"],
+    "files": ["blog/2026/04/20/docker-python-mermaid/files/samples/compose.yaml"],
+    "reason": "Sample input of a diagram script, never started."
+  },
+  {
+    "subject": "image library/postgres",
+    "version": "15",
+    "kinds": ["major"],
+    "files": ["blog/2026/04/20/docker-python-mermaid/files/samples/compose.yaml"],
+    "reason": "Sample input of a diagram script, never started."
+  },
+  {
+    "subject": "image library/postgres",
+    "version": "16",
+    "kinds": ["major"],
+    "files": [
+      "blog/2026/10/15/ollama-ai-diagram/files/compose.yaml",
+      "blog/2026/10/19/linux-yq/files/compose.yaml"
+    ],
+    "reason": "Shown in the outputs of the articles; supported until November 2028."
+  },
+  {
+    "subject": "image library/redis",
+    "version": "7",
+    "kinds": ["major"],
+    "files": ["blog/2026/10/15/ollama-ai-diagram/files/compose.yaml"],
+    "reason": "Shown in the diagram of the article."
+  },
+  {
+    "subject": "image library/joomla",
+    "version": "5.2.0",
+    "kinds": ["major"],
+    "files": ["blog/2024/10/18/docker-joomla-part-2/files/make_config.yaml"],
+    "reason": "Matches the captured outputs; Joomla 5 is supported until October 2027."
+  },
+  {
+    "subject": "image library/postgres",
+    "version": "17",
+    "kinds": ["major"],
+    "files": [
+      "blog/2023/12/22/docker-joomla/files/compose_postgres.yaml",
+      "blog/2024/06/08/docker-compose-viz/files/compose.part2.yaml",
+      "blog/2024/06/08/docker-compose-viz/files/compose.yaml",
+      "blog/2025/06/20/pentaho-discovery/files/compose.yaml"
+    ],
+    "reason": "Supported until November 2029."
+  }
+]

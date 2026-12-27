@@ -51,7 +51,9 @@ paths:
   dependency break a pinned tool. **No cheatsheet command, on purpose**: `/freshness` runs the
   check, proposes the rebuild every 30 days and adds `--judge` (Ollama: orders the alerts, never
   hides one, never changes the exit code). The weekly `version-watch.yml` Action keeps one issue up
-  to date. `scripts/.version-watch.json` is local and git-ignored. An `ARG *_VERSION` the script
+  to date. `scripts/.version-watch.json` is local and git-ignored. An old version kept on
+  purpose goes in `scripts/version-watch-ignore.json` (subject, version, kinds, files, reason): the
+  rule covers those files and kinds only, and the count stays visible in the issue. An `ARG *_VERSION` the script
   cannot tie to a project is listed as not resolved: add it to `ARG_PROJECTS` in `version-scan.mjs`.
 - `lib/snippet-scan.mjs` — the single implementation of "find every `<Snippet>`/`<Terminal>`
   `source=` in the corpus", shared by `check-snippet-sources.mjs` and the coverage pass above.
