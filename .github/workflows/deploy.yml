@@ -50,7 +50,7 @@ jobs:
   deploy:
     name: Deploy blog on avonture.be
     runs-on: ubuntu-latest
-    # The build is ~1 min and rsync is seconds; 20 min is generous headroom
+    # The build is ~3 min and rsync is seconds; 20 min is generous headroom
     # without letting a hung transfer burn hours of runner time.
     timeout-minutes: 20
     # Escape hatch. GitHub natively suppresses a run only for the exact string
@@ -499,3 +499,17 @@ jobs:
             echo "::error::/fr/ answers 404 with a page that is not French — check build/fr/.htaccess"
             exit 1
           fi
+
+      # Runs here, on the build/ that was just deployed, rather than in quality.yml, which
+      # would build the same commit a second time (~4 min of runner). Placed last and
+      # non-blocking: informational while the test's stability is observed (TODO 0107), so
+      # it must neither delay nor fail a deploy. Pull requests keep quality.yml's e2e job.
+      - name: Install Playwright's Chromium browser
+        if: github.event.inputs.dry_run != 'true'
+        continue-on-error: true
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Playwright smoke/hydration tests (same script as `run_ci e2e`)
+        if: github.event.inputs.dry_run != 'true'
+        continue-on-error: true
+        run: yarn test:e2e

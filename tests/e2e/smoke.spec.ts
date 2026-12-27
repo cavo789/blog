@@ -65,6 +65,11 @@ for (const route of loadRoutes()) {
       problems.push(`pageerror: ${error.message}`);
     });
 
+    // Matomo answers 403 to a visit from localhost, and a test run is not a visit anyway.
+    await page.route("https://matomo.avonture.be/**", (route) =>
+      route.fulfill({ status: 204 }),
+    );
+
     const response = await page.goto(route, { waitUntil: "networkidle" });
     expect(response?.ok(), `${route} did not respond with a 2xx status`).toBeTruthy();
 
