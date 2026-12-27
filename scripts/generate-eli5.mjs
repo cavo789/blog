@@ -227,7 +227,9 @@ async function generateEli5(
   const raw = await callEli5Backend({
     backend,
     systemPrompt: systemPromptFor(locale),
-    userContent: `Language: ${lang}\n\n${numberedCode}`,
+    // The name, because the language is not enough: without it, a `.dockerignore` was explained
+    // as a `.gitignore`.
+    userContent: `File: ${path.basename(absSource)}\nLanguage: ${lang}\n\n${numberedCode}`,
     maxTokens,
   });
 

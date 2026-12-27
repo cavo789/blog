@@ -3,7 +3,7 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-27T19:46:24.176Z",
   "source": "bulk-eli5.mjs",
-  "sourceHash": "0edc50766547c8cd73b7cf456889153a8bbd92b3",
+  "sourceHash": "ce4663eac89f6464c1528f0e1508b531b14ed281",
   "lang": "javascript",
   "textLang": "en",
   "summary": "This script automatically generates 'Explain Like I'm Five' annotations for source code files referenced in blog posts. It scans markdown files for code snippet references, extracts the source file paths, calls an AI backend (Claude or local Ollama) to generate beginner-friendly explanations, and saves the results as JSON sidecar files alongside each source file.",
@@ -29,8 +29,8 @@
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:57:21.376Z",
-    "hash": "3b86906a105af74402c64e6fbd75181c972ac9e8",
+    "judged": "2026-12-27T23:38:03.176Z",
+    "hash": "0d4c4b39bb535591c75e51556f505fe8b3158227",
     "summary": {
       "verdict": "ok"
     },

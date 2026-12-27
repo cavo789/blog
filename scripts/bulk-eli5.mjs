@@ -126,7 +126,7 @@ async function generateForFile(
   const raw = await callEli5Backend({
     backend,
     systemPrompt: SYSTEM_PROMPT,
-    userContent: `Language: ${lang}\n\n${numberedCode}`,
+    userContent: `File: ${path.basename(absSource)}\nLanguage: ${lang}\n\n${numberedCode}`,
     maxTokens: lines.length > 50 ? 2048 : 1024,
   });
 
