@@ -148,3 +148,7 @@ Le module lit le dossier avec `require.context(dir, false, /\.webp$/, "weak")`. 
 le point à ne pas perdre : `keys()` reste peuplé, donc la liste vient bien du dossier, mais webpack
 n'embarque aucun module — c'est ce qui a ramené le chunk de `/map` de 502 KB (363 KB gzip) à 32 KB
 (10 KB gzip). Reprendre le même import, jamais un `require.context` classique (cf. Risque 3).
+
+## Status — WONT_DO (2026-12-27)
+
+Refusé par l'auteur, non convaincu par la proposition. Rien n'a été implémenté.

@@ -78,3 +78,7 @@ Points d'attention :
       possédant un `review_date` récent, et le doublon visuel est tranché
 - [ ] Au moins 3 articles récents sont réellement renseignés à la main pour valider le rendu
 - [ ] `yarn lint && yarn format:check && yarn build` passent
+
+## Status — WONT_DO (2026-12-27)
+
+Refusé par l'auteur, non convaincu par la proposition. Rien n'a été implémenté.
