@@ -42,6 +42,17 @@ paths:
   `scripts/.snippet-lint.json`, and pass 2 additionally re-runs on a `JUDGE_PROMPT_VERSION` bump, so
   editing the prompt costs a judge sweep and never a 447-container one. Absent Ollama, `CI` or
   `OLLAMA_DISABLE=1` → pass 2 skips and pass 1 continues.
+- `watch-versions.mjs` + `lib/version-{scan,build,judge,issue}.mjs` — the version watch (TODO 0147):
+  what broke **around** a published article since it was written. `yarn versions:check` compares the
+  pinned versions of `blog/**/files/` with upstream (a few seconds, no model) and reports new
+  majors, vulnerabilities, ends of support and archived repositories, never a minor.
+  `yarn versions:build` rebuilds the published Dockerfiles in a throwaway buildx builder, so no
+  image is created and only its own cache is removed; it is the only pass that sees an unpinned
+  dependency break a pinned tool. **No cheatsheet command, on purpose**: `/freshness` runs the
+  check, proposes the rebuild every 30 days and adds `--judge` (Ollama: orders the alerts, never
+  hides one, never changes the exit code). The weekly `version-watch.yml` Action keeps one issue up
+  to date. `scripts/.version-watch.json` is local and git-ignored. An `ARG *_VERSION` the script
+  cannot tie to a project is listed as not resolved: add it to `ARG_PROJECTS` in `version-scan.mjs`.
 - `lib/snippet-scan.mjs` — the single implementation of "find every `<Snippet>`/`<Terminal>`
   `source=` in the corpus", shared by `check-snippet-sources.mjs` and the coverage pass above.
   The part that must not be re-hand-rolled is `blankOutCodeSpans`: several articles **document**

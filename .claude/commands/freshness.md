@@ -30,6 +30,33 @@ Then: /clear
 Then: /freshness 10  (for the next batch — the journal remembers your progress)
 ```
 
+## 0b. Version watch
+
+Before choosing the articles, compare the pinned versions with upstream:
+
+```bash
+yarn versions:check --judge
+```
+
+Facts come from the registries, GitHub, PyPI and endoflife.date; `--judge` lets the local Ollama
+model order them, and is skipped without harm when Ollama is absent. The model may take several
+minutes on a first run: use a long timeout or run it in the background.
+
+Keep three things from the output:
+
+- **Flagged articles**: the slugs under that heading, in the order printed. They come first in
+  the batch (section 2). An article leaves the list once the journal records a review dated on or
+  after the day its alert was first seen.
+- **NOT CHECKED**: sources that did not answer. Report them in the session summary: they mean
+  "unknown", never "nothing to report".
+- **REBUILD DUE**: when printed, ask the author whether to rebuild the published Dockerfiles now,
+  saying that it is long and downloads a lot. **Never start it without a yes.** If they agree, run
+  `yarn versions:build --judge` in the background, then `yarn versions:check` again so that the
+  Dockerfiles that no longer build join the flagged articles.
+
+A model verdict (`breaking`, `review`, `none`) is a reading order, not a conclusion: check the
+quoted source before editing an article, and never skip an alert because it says `none`.
+
 ## 1. Load the journal
 
 Read `.todos/0000-freshness-journal.md` (create it if absent — see format below).
@@ -67,9 +94,11 @@ days_unreviewed = today − max(review-date, publish-date)
 priority = days_unreviewed × volatility_score
 ```
 
-Sort descending by priority. Take the top `BATCH_SIZE` articles.
+Sort descending by priority. The **flagged articles** of section 0b go first, in the order printed
+and whatever their review date; fill the rest of the batch by priority, up to `BATCH_SIZE`.
 
-**Tell the user upfront:** list the selected articles (slug, mainTag, days unreviewed) before
+**Tell the user upfront:** list the selected articles (slug, mainTag, days unreviewed,
+and the alert when flagged) before
 starting any checks.
 
 ## 3. For each article — mechanical pass

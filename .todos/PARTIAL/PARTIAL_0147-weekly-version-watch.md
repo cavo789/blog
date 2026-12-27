@@ -3,7 +3,7 @@
 - **Priority**: High
 - **Batch**: freshness-tooling
 - **Depends**: —
-- **Files**: `scripts/watch-versions.mjs` (à créer), `scripts/lib/version-scan.mjs` (à créer), `scripts/lib/version-judge.mjs` (à créer), `scripts/.version-watch.json` (à créer), `package.json`, `.devcontainer/scripts/helpers/maintenance.sh`, `.devcontainer/scripts/interactive.sh`, `scripts/lib/cheatsheet-hint.mjs`, `.claude/commands/freshness.md`, `CLAUDE.md`
+- **Files**: `scripts/watch-versions.mjs` (à créer), `scripts/lib/version-scan.mjs` (à créer), `scripts/lib/version-judge.mjs` (à créer), `scripts/.version-watch.json` (à créer), `.github/workflows/version-watch.yml` (à créer), `package.json`, `.claude/commands/freshness.md`, `CLAUDE.md`
 
 ## Problème
 
@@ -22,7 +22,15 @@ Un lecteur suit l'article et bloque dès l'installation, ou installe une version
 
 Trois passes indépendantes. Les faits viennent toujours d'une API ou d'un build ; l'IA locale ne fait que trier.
 
-### Passe 1 — Versions et failles (hebdomadaire, sans IA)
+**Aucune nouvelle commande dans la cheatsheet** (décision de l'auteur, 2026-12-27) : elle est déjà trop fournie pour être lue, une commande à taper chaque semaine serait oubliée. Le seul point d'entrée manuel est `/freshness`.
+
+| Passe | Déclenchement |
+| --- | --- |
+| 1. Versions et failles | GitHub Action hebdomadaire, et au début de chaque `/freshness` |
+| 2. Reconstruction | proposée par `/freshness` si la dernière date de plus de 30 jours |
+| 3. Tri Ollama | `/freshness`, en local, sur les alertes des passes 1 et 2 |
+
+### Passe 1 — Versions et failles (GitHub Action hebdomadaire, sans IA)
 
 Relever les versions épinglées : `FROM image:tag`, `ARG *_VERSION=`, `image:` dans les fichiers Compose, `pip install paquet==x`. Puis interroger :
 
@@ -32,7 +40,11 @@ Relever les versions épinglées : `FROM image:tag`, `ARG *_VERSION=`, `image:` 
 
 Un `ARG` ne dit pas toujours de quel projet il parle : prévoir une petite table `ARG` → dépôt, et classer le reste en **non résolu**, compté et affiché, jamais ignoré en silence.
 
-### Passe 2 — Reconstruction des Dockerfiles (mensuelle, sans IA)
+Ne signaler que les versions majeures, les failles et les fins de support. Une version mineure n'est pas une alerte.
+
+L'Action tient à jour **une seule issue** GitHub, retrouvée par un label dédié : créée à la première alerte, modifiée seulement si la liste change, avec un commentaire pour les nouveautés (une simple modification du corps n'envoie pas de notification). Elle ne commite rien : l'issue est son seul état. Permissions limitées à `contents: read` et `issues: write`. Une API injoignable est signalée comme telle, jamais comptée comme « rien à signaler ».
+
+### Passe 2 — Reconstruction des Dockerfiles (mensuelle, proposée par `/freshness`, sans IA)
 
 Construire chaque Dockerfile publié et complet, sans cache. C'est la **seule** passe qui aurait détecté la panne de docling : la version épinglée, elle, n'avait pas bougé.
 
@@ -42,7 +54,7 @@ Construire chaque Dockerfile publié et complet, sans cache. C'est la **seule** 
 - Limiter le parallélisme et le temps par image, vérifier l'espace disque avant de commencer, et ne supprimer que les images créées par le script (nom préfixé).
 - Un premier échec est rejoué une fois, pour écarter une panne réseau.
 
-### Passe 3 — Tri par l'IA locale (Ollama, facultative)
+### Passe 3 — Tri par l'IA locale (Ollama, lancée par `/freshness`, facultative)
 
 Pour chaque alerte des passes 1 et 2, donner au modèle les notes de version ou le journal d'erreur, **avec** l'extrait de l'article, et demander un JSON contraint par schéma :
 
@@ -58,14 +70,9 @@ Partir de `scripts/lib/snippet-lint-judge.mjs` (TODO 0137), qui gère déjà le 
 
 ### Résultat
 
-- `scripts/.version-watch.json` : état par fichier (version vue, dernière version, date et résultat du dernier build), pour n'afficher que ce qui est **nouveau** depuis la dernière exécution.
-- Une commande `versions` dans la cheatsheet : `versions` (passe 1 + tri), `versions build` (passe 2 + tri).
-- `/freshness` lit ce fichier et place les articles signalés en tête du lot, quel que soit leur âge.
-
-## À décider
-
-- **Où l'exécuter ?** Une GitHub Action se lance seule chaque semaine mais n'a pas accès à Ollama. Proposition : commencer en local ; ajouter ensuite la passe 1 en Action si la commande est oubliée.
-- **Seuil de bruit.** Ne signaler que les versions majeures, les failles et les fins de support. Une version mineure n'est pas une alerte.
+- `scripts/.version-watch.json` : état **local** par fichier (version vue, dernière version, date et résultat du dernier build), pour distinguer ce qui est **nouveau** et savoir quand reproposer la passe 2.
+- `/freshness` relance la passe 1 en local (gratuite, et sans dépendre de l'issue), propose la passe 2 si elle est due, trie avec Ollama, puis place les articles signalés en tête du lot, quel que soit leur âge.
+- Deux scripts yarn pour l'Action et le dépannage : `yarn versions:check` (passe 1) et `yarn versions:build` (passe 2). Mentionnés dans `CLAUDE.md`, sans fonction shell ni annotation `@cmd`.
 
 ## Articulation avec l'existant
 
@@ -79,8 +86,35 @@ Partir de `scripts/lib/snippet-lint-judge.mjs` (TODO 0137), qui gère déjà le 
 - [ ] La passe 2 échoue sur le Dockerfile docling d'avant correction et réussit sur la version actuelle
 - [ ] Les versions non résolues et les Dockerfiles non constructibles sont comptés et listés
 - [ ] Deux exécutions de suite sans changement n'affichent aucune nouvelle alerte
+- [ ] L'Action, lancée à la main (`workflow_dispatch`), crée l'issue ; relancée sans changement, elle ne crée ni doublon ni commentaire
+- [ ] `/freshness` propose la passe 2 si la dernière date de plus de 30 jours, et ne la lance pas sans accord
+- [ ] La cheatsheet (`welcome`) affiche le même nombre de commandes qu'avant
 - [ ] Avec `OLLAMA_DISABLE=1`, les passes 1 et 2 donnent les mêmes alertes et le même code de sortie
 - [ ] Une citation inventée par le modèle est rejetée
 - [ ] Aucun fichier sous `blog/` n'est modifié, et seules les images créées par le script sont supprimées
 - [ ] `/freshness` place un article signalé en tête du lot
 - [ ] `yarn lint && yarn format:check && yarn build` passent
+
+## Status — PARTIAL (2026-12-27)
+
+### Done
+
+- Passe 1 : `yarn versions:check`. Sur les fichiers d'avant correction, `n8nio/n8n:2.46.6` (majeure) et `docling==2.127.0` (failles) sont signalés ; une seconde exécution n'affiche aucune nouvelle alerte.
+- Passe 2 : `yarn versions:build`. Le Dockerfile docling d'avant correction échoue, l'actuel se construit. Les builds passent par un builder buildx temporaire, supprimé à la fin : aucune image n'est créée.
+- Passe 3 : `--judge`. Une citation absente du texte est rejetée, ainsi qu'un verdict « sans impact » rendu sur un texte tronqué. Avec `OLLAMA_DISABLE=1`, mêmes alertes et même code de sortie.
+- Issue unique (`scripts/lib/version-issue.mjs`, module ajouté) testée contre une fausse API GitHub : création, aucun doublon, commentaire pour les nouveautés, alertes conservées si une source ne répond pas, réouverture seulement s'il y a du nouveau.
+- `/freshness` et `.claude/rules/scripts.md` mis à jour (les références des scripts ont quitté `CLAUDE.md` le même jour). Aucune commande ajoutée à la cheatsheet.
+
+### Not done
+
+- Lancer l'Action `Version watch` à la main (`workflow_dispatch`), deux fois : la première crée l'issue, la seconde ne change rien.
+  **Reason:** GitHub ne propose le workflow qu'une fois poussé sur `main`.
+- Constater sur une vraie session que `/freshness` place les articles signalés en tête du lot et demande l'accord avant la passe 2.
+  **Reason:** la consigne est écrite, mais aucune session `/freshness` n'a été lancée depuis.
+- Première reconstruction complète des Dockerfiles publiés (45 sont constructibles seuls).
+  **Reason:** longue ; `/freshness` la proposera à la prochaine session.
+
+### Écarts avec le TODO
+
+- Une version LTS encore supportée (Ubuntu 24.04, MySQL 8.4) ne déclenche pas d'alerte de version majeure.
+- Une version en fin de support ne produit qu'une alerte, pas une seconde pour la majeure.

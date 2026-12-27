@@ -1,0 +1,38 @@
+name: Version watch
+
+# Once a week, compares the versions pinned in the published article files with upstream, and
+# keeps a single issue (label `version-watch`) up to date. Only facts, no model: Ollama runs on
+# the author's machine, and `/freshness` does the triage there.
+#
+# Nothing is committed and no package is installed: the script only uses Node's built-ins.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: version-watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Compare pinned versions with upstream
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Check versions and update the issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/watch-versions.mjs check --issue

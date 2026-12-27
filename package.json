@@ -43,6 +43,8 @@
     "snippets:lint": "node scripts/lint-snippets.mjs",
     "snippets:stats": "node scripts/lint-snippets.mjs --stats",
     "snippets:judge": "node scripts/lint-snippets.mjs --judge-only",
+    "versions:check": "node scripts/watch-versions.mjs check",
+    "versions:build": "node scripts/watch-versions.mjs build",
     "lint": "yarn lint:js && yarn lint:css && yarn lint:types && yarn lint:snippets && yarn lint:templates",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
