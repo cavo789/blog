@@ -58,6 +58,11 @@ function from `.devcontainer/scripts/interactive.sh` — it kills whatever holds
 the cache, and restores the exact `HTTPS`/`SSL_CRT_FILE`/`SSL_KEY_FILE`/`--host 0.0.0.0`
 invocation: `bash -c 'source .devcontainer/scripts/interactive.sh; start'`.
 
+## Git workflow
+
+Work and commit directly on `main`: never create a feature branch or a pull request unless asked.
+This does not change when to commit or push: only on request.
+
 ## Architecture
 
 ### Blog content
