@@ -54,6 +54,8 @@ Donc, si vous lancez `docker run [something]`, il vous faudra convertir la ligne
 
 Simple et vraiment pratique.
 
+*Pas de `compose.yaml` non plus parce que le container est un devcontainer VS Code ? Deux `runArgs` suffisent pour obtenir le même regroupement : voir <Link to="/blog/devcontainer-container-name">Devcontainer - Name Your Container and Group It in Docker Desktop</Link>.*
+
 ## Les outils peuvent se trouver dans des dossiers différents {#tools-can-be-located-in-different-folders}
 
 Juste pour préciser : vous pouvez placer vos fichiers, volumes, etc. dans des dossiers différents, ça n'a aucune importance. Sur mon disque, j'ai un dossier `~/tools` avec un répertoire par outil (un pour Heimdall, un pour Memos, un pour Karakeep, ...) et ça ne pose aucun problème.

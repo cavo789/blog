@@ -99,6 +99,24 @@ Appuyez sur `Esc` pour quitter navi sans rien exécuter. Votre terminal affiche 
 
 ![La sortie de navi repo add : le repository est cloné, puis les fichiers .cheat importés sont listés, comme crontab, systemctl, kubernetes, docker et apt](./images/navi_repo_add.webp)
 
+### 6. Ne garder que les cheatsheets dont vous avez besoin {#6-keep-only-the-cheatsheets-you-need}
+
+Vous n'utiliserez jamais les 600 commandes : celles pour macOS ne servent à rien sur Linux, par exemple. Le plus simple est de choisir au moment de l'import. Lancez `navi repo add denisidoro/cheats`, mais répondez `No` cette fois. navi liste alors les fichiers :
+
+1. Tapez quelques lettres pour filtrer la liste, comme `docker`.
+2. Appuyez sur `Tab` pour sélectionner le fichier. Répétez pour chaque fichier voulu.
+3. Appuyez sur `Enter` pour n'importer que votre sélection.
+
+Vous avez déjà tout importé ? Chaque sujet est un simple fichier texte : supprimez ceux dont vous ne voulez pas :
+
+<Terminal title="user@machine: ~" source="./files/terminal_remove_cheats.txt" />
+
+Le nom du fichier ne correspond pas toujours à ce que vous voyez dans navi. La première colonne de la liste vient de la ligne commençant par `%` dans le fichier : cherchez ce texte pour savoir quel fichier supprimer :
+
+<Terminal title="user@machine: ~" source="./files/terminal_find_cheat.txt" />
+
+Vous ne risquez rien : pour récupérer un fichier, relancez `navi repo add`.
+
 Tapez `exit` pour quitter le container.
 
 ## Install {#install}

@@ -10,6 +10,8 @@ date: 2026-10-19
 series: Modern CLI tools for your terminal
 ai_assisted: true
 updates:
+  - date: 2026-12-27
+    note: "Updated nginx from 1.25 to 1.30 in the sample compose.yaml."
   - date: 2026-11-08
     note: "The Docker alias is now a yq shell function for zsh and bash, in its own file (~/.zsh/fns or ~/.bash/fns)."
   - date: 2026-12-26
@@ -61,7 +63,7 @@ $ docker build -t yq-demo .
 
 $ docker run --rm -it yq-demo
 🐳 root ~/demo # yq '.services.web.image' compose.yaml
-nginx:1.25
+nginx:1.30
 </Terminal>
 
 Même fichier, même query, même résultat — testez directement dessus le reste des sections « Lire des valeurs »
@@ -140,7 +142,7 @@ yq '.services.web.image' compose.yaml
 </Terminal>
 
 ```bash
-nginx:1.25
+nginx:1.30
 ```
 
 Lire une valeur imbriquée :
@@ -171,7 +173,7 @@ yq '.services.*.image' compose.yaml
 </Terminal>
 
 ```bash
-nginx:1.25
+nginx:1.30
 postgres:16
 ```
 
@@ -185,7 +187,7 @@ yq '.services | with_entries(select(.value | has("ports")))' compose.yaml
 
 ```yaml
 web:
-  image: nginx:1.25
+  image: nginx:1.30
   ports:
     - "8080:80"
   ...
@@ -207,7 +209,7 @@ yq '.services.web.environment | keys' compose.yaml
 Mettre à jour la version de l'image `web`. Le flag `-i` modifie le fichier sur place, exactement comme <Link to="/blog/update-env-files-cli">`sed -i`</Link> :
 
 <Terminal>
-yq -i '.services.web.image = "nginx:1.27"' compose.yaml
+yq -i '.services.web.image = "nginx:1.31"' compose.yaml
 </Terminal>
 
 Ajouter une nouvelle variable d'environnement :
@@ -288,7 +290,7 @@ yq -o json '.services.web' compose.yaml
 
 ```json
 {
-  "image": "nginx:1.25",
+  "image": "nginx:1.30",
   "ports": [
     "8080:80"
   ],

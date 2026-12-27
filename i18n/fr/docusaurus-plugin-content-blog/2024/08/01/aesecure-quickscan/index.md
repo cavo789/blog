@@ -38,7 +38,9 @@ Il suffit de télécharger le scanner sur votre site, de le lancer depuis une UR
 
 ## Résultat {#result}
 
-![La page d'accueil de aeSecure QuickScan](./images/aesecure_quickscan_welcome.webp)
+<BrowserWindow url="http://localhost/">
+  ![La page d'accueil de aeSecure QuickScan](./images/aesecure_quickscan_welcome.webp)
+</BrowserWindow>
 
 Voici aeSecure QuickScan en action sur un site Joomla réel : vous déposez un seul fichier PHP sur
 le serveur, vous l'ouvrez dans un navigateur, et quatre boutons vous mènent de « rien n'a encore
@@ -109,7 +111,9 @@ Le scanner va ensuite récupérer la liste de tous les fichiers de votre site et
 
 Scanner le site (action 3) signifie alors ne scanner que les fichiers inconnus, ceux qui ne sont pas en liste blanche. Par défaut, 500 fichiers maximum sont scannés à la fois. Si votre serveur web renvoie un timeout (c'est-à-dire que le scan a pris trop de temps et que le serveur a arrêté l'action), vous pouvez essayer de réduire ce nombre en cliquant sur l'accordéon en haut à gauche pour afficher le menu et sélectionner une valeur plus basse :
 
-![aeSecure Quick-Scan - Accordéon](./images/aesecure_quickscan_accordion.webp)
+<BrowserWindow url="http://localhost/">
+  ![aeSecure Quick-Scan - Accordéon](./images/aesecure_quickscan_accordion.webp)
+</BrowserWindow>
 
 ## Conclusion {#conclusion}
 

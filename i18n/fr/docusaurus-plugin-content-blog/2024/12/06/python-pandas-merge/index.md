@@ -115,7 +115,7 @@ id;first_name;last_name;salary
 
 ## Plus de démos : le script de fusion, ligne par ligne {#more-demos-the-merge-script-line-by-line}
 
-Avec Pandas, il est assez simple de boucler sur les fichiers et de faire une fusion.
+Avec Pandas, il est assez simple de boucler sur les fichiers et de faire une fusion. (Si vous avez juste besoin d'une réponse ponctuelle plutôt que d'un script réutilisable, <Link to="/blog/duckdb-json-csv">DuckDB</Link> fait la même jointure en SQL pur, directement sur les fichiers CSV.)
 
 <Snippet filename="merge.py" source="./files/merge.py" />
 

@@ -56,4 +56,4 @@ En plus des éléments de configuration site par site, vous trouverez aussi dans
 
 </AlertBox>
 
-Uptime Kuma surveille vos sites **depuis l'extérieur**. Pour ce qui se passe sur votre propre machine, <Link to="/blog/docker-healthy">Get health information from your running containers</Link> fait le même travail pour vos containers. Et une fois que vous auto-hébergez quelques outils de ce genre, <Link to="/blog/heimdall-dashboard">Heimdall</Link> est une chouette façon de les rassembler sur une seule page d'accueil.
+Uptime Kuma surveille vos sites **depuis l'extérieur**. Pour ce qui se passe sur votre propre machine, <Link to="/blog/docker-healthy">Get health information from your running containers</Link> fait le même travail pour vos containers. Et une fois que vous auto-hébergez quelques outils de ce genre, <Link to="/blog/heimdall-dashboard">Heimdall</Link> est une chouette façon de les rassembler sur une seule page d'accueil. Et quand une vérification doit déclencher plus qu'une notification, <Link to="/blog/n8n-latest-ci-check">n8n</Link> vous permet d'enchaîner n'importe quelle action derrière.

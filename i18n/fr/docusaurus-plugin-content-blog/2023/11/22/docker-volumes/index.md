@@ -11,6 +11,9 @@ tags:
   - wsl
 language: fr
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-27
+    note: "Updated Alpine from 3.14 to 3.25."
 ---
 ![Utiliser les volumes avec Docker, cas d'usage](/img/v2/docker_concepts.webp)
 
@@ -204,7 +207,7 @@ Maintenant, le fichier sera bien à vous :
 
 ### Emplacement des volumes gérés par Docker {#location-of-the-volumes-managed-by-docker}
 
-Les volumes sont stockés *quelque part* sur le disque par Docker, vous n'avez pas à vous en occuper. Et surtout, ils ne sont pas enregistrés dans le dossier de votre projet ; vérifions :
+Les volumes sont stockés *quelque part* sur le disque par Docker (sous Windows, dans un <Link to="/blog/wsl-docker-vhdx-cleanup">disque virtuel VHDX qui ne fait que grossir</Link>), vous n'avez pas à vous en occuper. Et surtout, ils ne sont pas enregistrés dans le dossier de votre projet ; vérifions :
 
 <Terminal typewriter source="./files/terminal-6.txt" />
 

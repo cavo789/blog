@@ -13,6 +13,9 @@ tags:
 language: fr
 review_date: 2026-07-30
 blueskyRecordKey: 3lujtc27n7s23
+updates:
+  - date: 2026-12-27
+    note: "Aligned the Chrome and Meilisearch images with the official compose.yaml and added the missing .env file."
 ---
 <!-- cspell:ignore karakeep,bitwarden -->
 
@@ -62,6 +65,15 @@ Créez un dossier avec `mkdir ~/tools/karakeep && cd $_`. Dans ce dossier, crée
 <Vars port="2000" labels={{ port: "Port hôte" }} />
 
 <Snippet filename="compose.yaml" source="./files/compose.yaml" />
+
+À côté, créez le fichier `.env` auquel `compose.yaml` fait référence. Remplacez les deux secrets par vos propres chaînes aléatoires ; `openssl rand -hex 24` en génère une :
+
+<Snippet filename=".env" source="./files/.env" />
+
+<AlertBox variant="warning" title="Vous utilisez déjà karakeep avec un ancien compose.yaml ?">
+Meilisearch refuse d'ouvrir une base de données écrite par une version plus ancienne. Avant de passer à l'image ci-dessus, suivez le guide officiel : [Mise à jour de Meilisearch](https://docs.karakeep.com/administration/meilisearch-upgrade/).
+
+</AlertBox>
 
 <AlertBox variant="note">
 La ligne `user: ${UID:-1000}:${GID:-1000}` demande à Docker d'utiliser un utilisateur spécifique (pas `root`) lors de la création des fichiers sur votre disque.

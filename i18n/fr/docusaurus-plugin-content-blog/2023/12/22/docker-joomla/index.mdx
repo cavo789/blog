@@ -19,6 +19,8 @@ tags:
   - vscode
   - wsl
 updates:
+  - date: 2026-12-27
+    note: "Updated the databases (MySQL 8.4, MariaDB 11.4, PostgreSQL 17) and the pinned Joomla version (6.2.2)."
   - date: 2024-03-23
     note: adding health condition in yml and update Joomla tag to 5.1-php8.2-apache
   - date: 2025-08-25
@@ -217,14 +219,14 @@ Si vous êtes curieux, vous pouvez lancer la commande `docker image list` pour o
 
 <Terminal typewriter source="./files/terminal-12.txt" />
 
-Ok, donc Docker a téléchargé Joomla (dans sa version _latest_) et MySQL (version 8.0.13).
+Ok, donc Docker a téléchargé Joomla (dans sa version _latest_) et MySQL (version 8.4).
 
 <Details label="Comment utiliser une version spécifique de Joomla ?">
 Par défaut, quand on ne précise aucun numéro de version (ce qui est déconseillé en production), Docker télécharge la version dite `latest`. `latest` est ce que Docker appelle un «&nbsp;tag&nbsp;».
 
 Pour que votre installation soit stable et prévisible, mieux vaut utiliser un tag de version précis. Vous trouverez tous les tags disponibles sur la [page officielle Joomla sur Docker Hub](https://hub.docker.com/_/joomla/tags).
 
-Par exemple, pour utiliser Joomla 5.3.3 avec PHP 8.2, vous modifieriez la ligne `image` de votre `compose.yaml` comme ceci&nbsp;:
+Par exemple, pour utiliser Joomla 6.2.2 avec PHP 8.4, vous modifieriez la ligne `image` de votre `compose.yaml` comme ceci&nbsp;:
 
 <Snippet filename="compose.yaml" source="./files/compose_joomla_5.3.3.yaml" />
 
@@ -557,7 +559,7 @@ Notre `compose.yaml` devient&nbsp;:
 Maintenant, pendant la configuration de Joomla, veillez à choisir `PostgreSQL (PDO)` comme type de base et à remplir l'assistant avec les bonnes valeurs.
 
 <AlertBox variant="info" title="Utilisez des images alpine dès que possible">
-Pour la première fois dans ce tutoriel, nous utilisons une image `alpine` (`postgres:16.0-alpine` ici). Ces images sont plus légères qu'une image non-alpine. Elles contiennent le strict nécessaire pour faire tourner le service, alors qu'une image *traditionnelle* contient des outils, binaires... supplémentaires dont vous pourriez avoir besoin mais que vous n'utiliserez pas forcément.
+Pour la première fois dans ce tutoriel, nous utilisons une image `alpine` (`postgres:17-alpine` ici). Ces images sont plus légères qu'une image non-alpine. Elles contiennent le strict nécessaire pour faire tourner le service, alors qu'une image *traditionnelle* contient des outils, binaires... supplémentaires dont vous pourriez avoir besoin mais que vous n'utiliserez pas forcément.
 
 </AlertBox>
 

@@ -15,6 +15,8 @@ tags:
   - vscode
 language: fr
 updates:
+  - date: 2026-12-27
+    note: "Updated Composer from 2.5.5 to 2.11.4."
   - date: 2024-02-23
     note: Install Rector automatically
   - date: 2024-02-29
@@ -119,6 +121,8 @@ L'étape suivante consiste à créer un dossier appelé `.devcontainer` et, deda
 Dans la suite de cet article, nous reviendrons sur ce fichier.
 
 <Snippet filename=".devcontainer/devcontainer.json" source="./files/devcontainer.json" />
+
+*VS Code donne à un tel container un nom aléatoire du genre `serene_ganguly`. Pour forcer un nom stable et le regrouper dans Docker Desktop, voyez <Link to="/blog/devcontainer-container-name">Devcontainer - Name Your Container and Group It in Docker Desktop</Link>.*
 
 ## 4. Créer le fichier Dockerfile {#4-create-the-dockerfile-file}
 

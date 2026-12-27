@@ -100,4 +100,4 @@ et seuls les fichiers dont le contenu a réellement changé passent sur le rése
 
 Ce qui a disparu ici n'est pas une technologie, c'est une habitude : le petit script WinSCP que je devais penser à lancer, depuis le seul ordinateur où il était installé. Publier est maintenant un effet de bord du push, ce que je fais de toute façon.
 
-Le déploiement n'est pas la seule chose qui mérite d'être automatisée sur GitHub ; <Link to="/blog/github-profile-last-blogposts">Automate your GitHub README with your latest blog posts</Link> utilise le même mécanisme pour garder ma page de profil à jour.
+Avant de pousser une modification du workflow lui-même, <Link to="/blog/act-github-actions-locally">lancez-le en local avec act</Link> pour le vérifier sans un seul commit. Le déploiement n'est pas la seule chose qui mérite d'être automatisée sur GitHub ; <Link to="/blog/github-profile-last-blogposts">Automate your GitHub README with your latest blog posts</Link> utilise le même mécanisme pour garder ma page de profil à jour.

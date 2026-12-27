@@ -57,3 +57,5 @@ Christophe Avonture (christophe@me.com)
 C'est, à mon avis, la meilleure et aussi la plus simple façon d'utiliser un fichier externe pour stocker des éléments de configuration en Bash.
 
 Deux autres compagnons `.env` sur ce blog : <Link to="/blog/compare-env-files-cli">Compare environment files in the Linux console</Link>, pour repérer la clé que vous avez oublié de reporter depuis `.env.example`, et <Link to="/blog/update-env-files-cli">Batch edit of environment file</Link>, pour modifier la même variable dans une dizaine de projets d'un coup.
+
+Marre de taper cette ligne `source` à chaque ouverture de terminal ? <Link to="/blog/direnv">direnv</Link> charge le `.env` automatiquement quand vous faites `cd` dans le projet, et le décharge quand vous en sortez.
