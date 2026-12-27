@@ -1,59 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:00:17.144Z",
+  "generated": "2026-12-27T20:11:27.251Z",
+  "durationMs": 46622,
   "source": "index.md",
-  "sourceHash": "8b5303375e07f4a406963f1e4afaafebc85d3d9f",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:54:50.205Z",
-    "articleHash": "e15023ee45c2e515925a0170a76b9ec2ed784593",
-    "questionsHash": "a49cd78c9d569911",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "453f0dd35034e83aeb82fa5f836b074cfbabced7",
   "questions": [
     {
-      "question": "comment forcer un formatage php identique sur toute l'équipe avec un devcontainer",
+      "question": "devcontainer PHP dans VSCode avec outils de qualité préinstallés, sans installer PHP ni Composer en local",
       "anchor": ""
     },
     {
-      "question": "récupérer le repo php_devcontainer avec les fichiers de config prêts à l'emploi",
+      "question": "tout le monde dans l'équipe a le même formatage PHP à la sauvegarde quand on clone le repo, comment un devcontainer permet ça ?",
+      "anchor": "what-a-devcontainer-does-for-you"
+    },
+    {
+      "question": "pourquoi PHP-CS-Fixer et Composer existent uniquement dans le container et pas sur ma machine ?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "télécharger les fichiers du repo php_devcontainer au lieu de créer devcontainer.json et Dockerfile moi-même",
       "anchor": "get-the-files"
     },
     {
-      "question": "créer le dossier du projet et ouvrir vscode pour php",
-      "anchor": "1-create-the-project"
+      "question": "il faut vraiment installer ms-azuretools.vscode-docker avant de démarrer le devcontainer ?",
+      "anchor": "2-install-first-the-ms-azuretoolsvscode-docker-vscode-extension"
     },
     {
-      "question": "quoi mettre dans devcontainer.json pour php et remote container",
+      "question": "comment configurer devcontainer.json pour formater le fichier à la sauvegarde avec le bon binaire et le bon fichier de config ?",
       "anchor": "3-create-the-devcontainerjson-file"
     },
     {
-      "question": "contenu du Dockerfile pour builder l'image du devcontainer php",
+      "question": "que faut-il mettre dans le Dockerfile pour installer PHP, Composer, PHP-CS-Fixer et PHPCS/PHPCBF dans l'image ?",
       "anchor": "4-create-the-dockerfile-file"
     },
     {
-      "question": "quels outils de qualité de code sont préinstallés dans ce setup",
-      "anchor": "the-tools-pick-the-ones-you-need"
+      "question": "comment réouvrir VSCode dans le container après avoir créé les fichiers de configuration ?",
+      "anchor": "5-reopen-in-the-container"
     },
     {
-      "question": "configurer PHP-CS-Fixer pour formater le code à la sauvegarde",
-      "anchor": "the-first-tool-weve-used-here-is-php-cs-fixer"
-    },
-    {
-      "question": "installer PHPCBF et PHPCS dans le devcontainer pour le linting",
+      "question": "PHPCBF et PHPCS, lequel signale les problèmes de style et lequel les corrige automatiquement ?",
       "anchor": "the-second-set-of-tools-is-phpcbf-and-phpcs"
     },
     {
-      "question": "activer SonarLint dans vscode pour détecter les bugs php en direct",
+      "question": "SonarLint dans le devcontainer pour détecter les bugs PHP en temps réel pendant que je code ?",
       "anchor": "the-third-tool-is-sonarlint"
     },
     {
-      "question": "utiliser Rector pour la mise à niveau automatique du code php",
+      "question": "à quoi sert Intelephense dans ce devcontainer PHP et comment il aide à repérer les erreurs en temps réel ?",
+      "anchor": "the-fourth-tool-is-intelephense"
+    },
+    {
+      "question": "Rector pour mettre à niveau automatiquement mon code PHP et suggérer des refactorings, comment l'utiliser ici ?",
       "anchor": "the-best-for-last-the-fifth-tool-is-rector"
     }
   ]

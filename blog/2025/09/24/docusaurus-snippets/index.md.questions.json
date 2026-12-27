@@ -1,64 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:22:01.285Z",
+  "generated": "2026-12-27T20:04:32.744Z",
+  "durationMs": 35381,
   "source": "index.md",
-  "sourceHash": "fb5521e395a344d1b3b271a38cb1988cbdd8c9b5",
-  "durationMs": 20827,
-  "rejected": [
-    {
-      "question": "docusaurus project setup component assemble multiple code files into tree",
-      "anchor": "go-further-with-projectsetup",
-      "reason": "not answered: Only links to another article for ProjectSetup details.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:18:56.116Z",
-    "articleHash": "6da719ac52e393898e1e85784522bada174302e6",
-    "questionsHash": "f6d5ca46cb63fd63",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "cd2864653a01a2745b1f8f093093fd02560a0213",
   "questions": [
     {
-      "question": "docusaurus custom code snippet component react",
+      "question": "Docusaurus code snippets loaded dynamically from source files so they stay up-to-date without copy-pasting",
+      "anchor": ""
+    },
+    {
+      "question": "How to create a collapsible code block using the HTML <details> and <summary> elements?",
+      "anchor": "the-summary-element"
+    },
+    {
+      "question": "How to create the Snippets component and its stylesheet and register it with Docusaurus?",
       "anchor": "creation-of-our-snippets-component"
     },
     {
-      "question": "can I style the details summary element in docusaurus for better code blocks",
-      "anchor": "creation-of-our-snippets-component"
-    },
-    {
-      "question": "register custom react component in docusaurus theme config",
-      "anchor": "creation-of-our-snippets-component"
-    },
-    {
-      "question": "docux logoicon get language svg icon for code block",
+      "question": "How to display a language SVG icon, such as Python, in a snippet using Docux's LogoIcon?",
       "anchor": "logoicon-of-docux"
     },
     {
-      "question": "how to use a custom snippets component inside a docusaurus markdown post",
+      "question": "Snippets component usage in a Docusaurus MDX blog post",
       "anchor": "using-the-snippets-component"
     },
     {
-      "question": "docusaurus blog post read code from file on disk instead of pasting",
+      "question": "How to reference a snippet file relative to the blog post with a dot path versus relative to the Docusaurus root folder?",
       "anchor": "dont-copypaste-content-anymore"
     },
     {
-      "question": "docusaurus remark plugin parse code block and inject file content",
+      "question": "How to write a remark plugin that finds Snippets calls, reads the referenced file from disk, and injects its content and file extension?",
       "anchor": "to-make-this-work-we-need-a-plugin"
     },
     {
-      "question": "docusaurus snippet component hardcoded content example",
+      "question": "Snippets demo with hardcoded code content",
       "anchor": "demo-hardcoded-content"
     },
     {
-      "question": "docusaurus plugin relative path from blog post read source file into article",
-      "anchor": "dont-copypaste-content-anymore"
+      "question": "Example of the Snippets component getting its code content from a file on disk",
+      "anchor": "demo-get-content-from-the-disk"
+    },
+    {
+      "question": "How does ProjectSetup assemble several Snippets into a downloadable project tree?",
+      "anchor": "go-further-with-projectsetup"
     }
   ]
 }

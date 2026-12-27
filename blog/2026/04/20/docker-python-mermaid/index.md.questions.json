@@ -1,50 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T15:36:12.926Z",
-  "durationMs": 39864,
+  "generated": "2026-12-27T20:05:53.686Z",
+  "durationMs": 41859,
   "source": "index.md",
-  "sourceHash": "3c34ae225424c959f40f316b389355ce3dc807c5",
+  "sourceHash": "f37b05151dba84c3c42c8ce051b4887395d75cd2",
   "questions": [
     {
-      "question": "auto generate architecture diagram from codebase without manual drawing",
+      "question": "auto-generate architecture diagrams from your codebase with Docker, Python and Mermaid CLI",
       "anchor": ""
     },
     {
-      "question": "one command render compose.yaml into mindmap png",
+      "question": "If I change a service or port number in the YAML, does the generated diagram update itself when I run the command again?",
       "anchor": "the-result"
     },
     {
-      "question": "why mermaid over draw.io for automated diagrams",
+      "question": "How can a Python script generate Mermaid pseudocode from a compose.yaml or folder tree and have the Mermaid CLI render it to a transparent PNG?",
       "anchor": "why-mermaid"
     },
     {
-      "question": "docker build python mermaid-cli image",
+      "question": "docker-python-mermaid Dockerfile build command",
       "anchor": "installation--lets-create-the-docker-image"
     },
     {
-      "question": "mermaid puppeteer config custom theme font colors",
+      "question": "What two external files do I need to configure Puppeteer and custom fonts/colors for Mermaid rendering?",
       "anchor": "prepare-mermaid-rendering"
     },
     {
-      "question": "python script generate mermaid pseudocode render image",
+      "question": "Can I ask an AI engine to write the Python script that generates Mermaid pseudocode and renders it as an image?",
       "anchor": "finally-we-need-a-python-script"
     },
     {
-      "question": "parse docker-compose.yaml generate visual mindmap",
+      "question": "Python script to read a Docker compose.yaml and create a mindmap",
       "anchor": "well-read-a-docker-composeyaml-and-create-a-mindmap"
     },
     {
-      "question": "scan project folder structure create categorized mindmap diagram",
+      "question": "Are there more examples of generating Mermaid diagrams from existing data besides a compose.yaml?",
+      "anchor": "more-examples"
+    },
+    {
+      "question": "How to make a mindmap from my project file structure that groups files into categories?",
       "anchor": "another-example"
     },
     {
-      "question": "dockerfile + puppeteer + theme + python script all files",
+      "question": "Where are all the needed files collected for the complete Docker, Python and Mermaid setup?",
       "anchor": "all-needed-files"
-    },
-    {
-      "question": "documentation as code pipeline docker python mermaid",
-      "anchor": "conclusion"
     }
   ]
 }

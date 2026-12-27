@@ -1,60 +1,46 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:56:21.340Z",
+  "generated": "2026-12-27T20:13:30.135Z",
+  "durationMs": 25713,
   "source": "index.md",
-  "sourceHash": "4b14cccab0e0c822f9f48f59953fb2347df1793f",
-  "durationMs": 158404,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:38:24.023Z",
-    "articleHash": "d4ff72d3a807d0e31ecabefa19cc5c88a6875c6d",
-    "questionsHash": "42b4b662ad4fe2ec",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "5e55381e2bd9bb7969f0f6bec9fc187ecdac107d",
   "questions": [
     {
-      "question": "scanner de virus gratuit pour Joomla maintenu par l'AFUJ",
+      "question": "aeSecure QuickScan gratuit Joomla, plus de 45 000 signatures — comment l'utiliser sans rien installer ?",
       "anchor": ""
     },
     {
-      "question": "interface web pour scanner un site Joomla sans installation locale",
+      "question": "qui a créé aeSecure QuickScan et qui le maintient depuis 2025 ?",
+      "anchor": ""
+    },
+    {
+      "question": "aeSecure QuickScan en action : que font les quatre boutons après avoir déposé le fichier PHP ?",
       "anchor": "result"
     },
     {
-      "question": "liste blanche par hash pour ignorer les fichiers natifs de Joomla",
+      "question": "pourquoi aeSecure QuickScan ignore-t-il les fichiers natifs de Joomla non modifiés ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "pourquoi le scanner ne vérifie que les fichiers inconnus ou modifiés",
+      "question": "comment aeSecure QuickScan choisit la bonne liste blanche selon la version de Joomla détectée ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "créer un fichier quickscan.php depuis le dépôt GitHub officiel",
+      "question": "comment récupérer le code du scanner sur le repository et le coller dans un nouveau fichier ?",
       "anchor": "download-the-scanner"
     },
     {
-      "question": "éviter les timeouts PHP en lançant le scanner localement avec Docker",
+      "question": "pourquoi lancer aeSecure QuickScan en ligne via FTP risque de s'arrêter en timeout ?",
       "anchor": "download-the-scanner"
     },
     {
-      "question": "exécuter quickscan.php en ajoutant le nom du script à l'URL du site",
+      "question": "comment lancer aeSecure QuickScan sur une copie locale de Joomla avec Docker ?",
       "anchor": "run-the-scanner"
     },
     {
-      "question": "quel bouton permet de vider les dossiers cache et temp avant le scan",
-      "anchor": "run-the-scanner"
-    },
-    {
-      "question": "détection automatique de la version Joomla pour charger la bonne liste blanche",
-      "anchor": "under-the-hood"
-    },
-    {
-      "question": "pourquoi il faut supprimer quickscan.php une fois le scan terminé",
+      "question": "à quoi sert le bouton « 1. Clean the cache and temp folders » avant le scan ?",
       "anchor": "run-the-scanner"
     }
   ]

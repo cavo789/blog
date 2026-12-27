@@ -1,68 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:30:00.003Z",
+  "generated": "2026-12-27T19:48:31.402Z",
+  "durationMs": 30843,
   "source": "index.mdx",
-  "sourceHash": "a6815caf07ca55ffce8feb05d6ce18b8ee75de31",
-  "durationMs": 25400,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:57:45.541Z",
-    "articleHash": "fcf37c5954ff3184f352f5147c38796c2941d11a",
-    "questionsHash": "048fd0c482155199",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "dfe88c923206782a66251680daac95790e78fd66",
   "questions": [
     {
-      "question": "joomla docker local development setup",
+      "question": "Run Joomla on localhost with Docker without installing Joomla or MySQL on my disk",
       "anchor": ""
     },
     {
-      "question": "docker compose up -d joomla running in two minutes",
+      "question": "How do I start Joomla with one docker-compose.yml file in two minutes?",
       "anchor": "two-minutes-one-file-your-joomla-is-running"
     },
     {
-      "question": "docker-compose.yml joomla mysql apache three services",
+      "question": "What network and containers does `docker compose up` create for Joomla and its database?",
+      "anchor": "what-just-happened"
+    },
+    {
+      "question": "Where is the example docker-compose.yml for the official Joomla Docker image?",
       "anchor": "docker-compose"
     },
     {
-      "question": "joomla docker data only in RAM lost on stop",
+      "question": "Why do I see an error page on localhost:8080 right after starting, before MySQL is ready?",
+      "anchor": "download-images"
+    },
+    {
+      "question": "How do I persist my Joomla Docker site on disk instead of losing it in RAM on restart?",
       "anchor": "everything-is-done-in-ram"
     },
     {
-      "question": "sync joomla container files to host machine volume mount",
+      "question": "How to sync files between my Joomla Docker container and my computer?",
       "anchor": "synchronize-with-your-computer"
     },
     {
-      "question": "docker exec joomla CLI command",
+      "question": "How can I run a CLI command inside a running Joomla Docker container?",
       "anchor": "start-a-cli-command"
     },
     {
-      "question": "joomla docker use port 80 instead of 8080",
+      "question": "How to use a different port than 8080 when running multiple Joomla Docker projects?",
       "anchor": "using-another-port"
     },
     {
-      "question": "switch joomla docker from mysql to postgresql",
+      "question": "How to switch the Joomla Docker database to PostgreSQL or MariaDB instead of MySQL?",
       "anchor": "did-you-prefer-postgresql-or-mariadb"
     },
     {
-      "question": "joomla docker container auto restart windows",
-      "anchor": "the-container-will-be-restarted-by-windows"
+      "question": "Can I run the same Joomla Docker Compose commands in PowerShell on Windows instead of WSL?",
+      "anchor": "working-with-windows"
     },
     {
-      "question": "joomla docker install one-liner CLI",
+      "question": "Joomla Docker one-liner CLI command to install everything in seconds",
       "anchor": "bonus---install-joomla-with-a-cli-one-liner"
-    },
-    {
-      "question": "joomla-joomlaxxx container name meaning",
-      "anchor": "why-joomla-joomlaxxx-names"
-    },
-    {
-      "question": "docker compose pull joomla mysql images",
-      "anchor": "download-images"
     }
   ]
 }

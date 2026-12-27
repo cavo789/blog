@@ -1,61 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:33:00.805Z",
+  "generated": "2026-12-27T20:14:41.565Z",
+  "durationMs": 42585,
   "source": "index.md",
-  "sourceHash": "60b645e7ebe0fe5d4952cc493279611de3f64f01",
-  "durationMs": 184790,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "installer pandas et openpyxl avec pip install pandas openpyxl",
-      "anchor": "installation",
-      "reason": "not answered: Article mentions pandas and faker, not openpyxl",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:04:44.994Z",
-    "articleHash": "b60ff70a92cb69aea52c63f4e66b70000d176d9e",
-    "questionsHash": "a448048f8b593cb4",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 5
-  },
+  "sourceHash": "b3fbc9bb175f8d839f99d85b35cb2e2a44670ffb",
   "questions": [
     {
-      "question": "comment fusionner plusieurs fichiers csv annuels en python avec pandas",
+      "question": "fusionner plusieurs fichiers CSV en un seul avec Pandas",
+      "anchor": ""
+    },
+    {
+      "question": "alternative à VLOOKUP dans Excel pour fusionner des listes d'employés année par année",
+      "anchor": ""
+    },
+    {
+      "question": "comment obtenir un seul fichier consolidé avec les salaires de 2020 à 2024 pour 10 employés ?",
+      "anchor": "the-result-five-years-of-salaries-one-file"
+    },
+    {
+      "question": "comment gérer les employés présents une seule année quand on fusionne des fichiers annuels ?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "installer les packages et créer des fichiers CSV factices de 2020 à 2024 pour tester",
+      "anchor": "installation"
+    },
+    {
+      "question": "comment boucler sur les fichiers 2021 à 2024 et fusionner chaque année avec le DataFrame précédent ?",
       "anchor": "more-demos-the-merge-script-line-by-line"
     },
     {
-      "question": "Comment transformer des fichiers de salaires 2020 à 2024 en un seul dataframe pandas ?",
+      "question": "faire une jointure en SQL pur avec DuckDB directement sur les fichiers CSV sans passer par Pandas",
       "anchor": "more-demos-the-merge-script-line-by-line"
     },
     {
-      "question": "gérer les enregistrements manquants et les nouveaux arrivants lors d'une fusion pandas",
+      "question": "que se passe-t-il sous le capot pendant la fusion des DataFrame ?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "outer join vs inner vs left join pour ne pas perdre les embauchés et les départs",
       "anchor": "why-outer-and-not-inner-or-left"
     },
     {
-      "question": "Comment boucler sur des fichiers csv et les merger itérativement avec pandas ?",
-      "anchor": "more-demos-the-merge-script-line-by-line"
-    },
-    {
-      "question": "comment pandas traite la jointure en mémoire lors de la fusion de fichiers",
-      "anchor": "more-demos-the-merge-script-line-by-line"
-    },
-    {
-      "question": "Pourquoi choisir outer join plutôt que inner ou left pour consolider des données temporelles ?",
-      "anchor": "why-outer-and-not-inner-or-left"
-    },
-    {
-      "question": "renommer les colonnes avant merge pandas pour éviter les collisions de noms",
+      "question": "renommer les colonnes annuelles avant la fusion pour éviter les collisions",
       "anchor": "why-the-columns-dont-collide"
     },
     {
-      "question": "ajouter un nouveau fichier csv annuel et relancer la consolidation pandas",
-      "anchor": "the-result-five-years-of-salaries-one-file"
+      "question": "comment relancer la fusion l'année prochaine avec un nouveau fichier annuel ?",
+      "anchor": "conclusion"
     }
   ]
 }

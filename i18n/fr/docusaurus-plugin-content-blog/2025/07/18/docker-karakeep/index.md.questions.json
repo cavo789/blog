@@ -1,56 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:03:08.643Z",
+  "generated": "2026-12-27T20:16:54.378Z",
+  "durationMs": 41392,
   "source": "index.md",
-  "sourceHash": "8393e32bee4fa536ea32ec0c7dc9d87aa8dbd835",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:38:17.772Z",
-    "articleHash": "205779325a4ecb1db4d3f525f167b2a319ac45e3",
-    "questionsHash": "eeccfbda4723604a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "34b7f050aba60de6feec7c031e834c5a4e7754f0",
   "questions": [
     {
-      "question": "gestionnaire de favoris auto-hébergé avec moteur de recherche puissant",
+      "question": "alternative auto-hébergée à Heimdall pour retrouver un favoris avec une recherche globale",
       "anchor": ""
     },
     {
-      "question": "comment ajouter un favori ou une note dans karakeep",
+      "question": "comment ajouter un favori dans karakeep sans ajouter de vignette à la main ?",
       "anchor": "add-a-bookmark"
     },
     {
-      "question": "pourquoi centraliser liens, notes et images dans une seule interface",
+      "question": "pourquoi regrouper favoris, notes et images dans les mêmes listes hiérarchiques avec karakeep ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "configurer docker compose pour karakeep avec PUID et PGID",
+      "question": "installer karakeep avec docker compose : comment créer le fichier .env et générer les secrets avec openssl rand ?",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "créer des listes hiérarchiques pour organiser ses favoris",
+      "question": "docker-compose.yml karakeep : comment remplacer l'UID/GID 1000 par les miens avec id -u et id -g ?",
+      "anchor": "lets-install-karakeep"
+    },
+    {
+      "question": "comment faire tourner karakeep sur le port 2000 et créer le premier utilisateur ?",
+      "anchor": "lets-install-karakeep"
+    },
+    {
+      "question": "karakeep refuse de démarrer à cause de Meilisearch et d'une base de données d'une version plus ancienne, que faire ?",
+      "anchor": "lets-install-karakeep"
+    },
+    {
+      "question": "comment organiser ses favoris, notes et images en listes hiérarchiques dans karakeep ?",
       "anchor": "adding-to-a-list"
     },
     {
-      "question": "faut-il obligatoirement sélectionner une liste avant d'ajouter un élément",
+      "question": "astuce karakeep : faut-il sélectionner une liste avant d'ajouter un nouvel élément ?",
       "anchor": "tips---select-a-list-before-adding-an-item"
     },
     {
-      "question": "fonctionnalités avancées karakeep aperçu automatique et recherche",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "comment exporter et importer ses données karakeep",
+      "question": "comment importer / exporter ses favoris et notes dans karakeep ?",
       "anchor": "import--export"
-    },
-    {
-      "question": "conclusion sur karakeep et gestion des mots de passe avec Bitwarden",
-      "anchor": "conclusion"
     }
   ]
 }

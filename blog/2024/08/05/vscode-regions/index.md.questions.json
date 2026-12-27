@@ -1,64 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:50:13.316Z",
+  "generated": "2026-12-27T19:56:10.277Z",
+  "durationMs": 49377,
   "source": "index.md",
-  "sourceHash": "b12db9d86fb2717f2cfdea390174830619f602e0",
-  "durationMs": 35182,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:10:10.547Z",
-    "articleHash": "42ac622d4e9ed0c72cf14f7305ee166d1d3d25d1",
-    "questionsHash": "b60b309ee1be7b74",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "fb507df2ef38564c6d037e340d78e075ae721ac0",
   "questions": [
     {
-      "question": "VSCode region tags code folding",
+      "question": "How do VSCode #region and #endregion tags work, and why is their syntax different depending on the language?",
       "anchor": ""
     },
     {
-      "question": "how to collapse a block of code to one line in VSCode",
+      "question": "In which languages does VSCode support region folding by default, and in which does it not?",
+      "anchor": ""
+    },
+    {
+      "question": "How do VSCode regions collapse entire logical blocks to a single line so you can see the file structure instead of scrolling?",
       "anchor": "regions-in-action"
     },
     {
-      "question": "PHP #region #endregion VSCode fold",
+      "question": "PHP #region folding example: query preparation, running the query, and returning the data",
       "anchor": "code-folding-in-php"
     },
     {
-      "question": "VSCode code folding PHP should I split long functions",
+      "question": "Should I use regions to hide long PHP functions, or split them into smaller, more specialised functions instead?",
       "anchor": "code-folding-in-php"
     },
     {
-      "question": "Dockerfile region tags not working VSCode",
+      "question": "How to enable #region code folding in a Dockerfile in VSCode when it's not supported by default?",
       "anchor": "what-to-do-when-vscode-didnt-support-these-tags-by-default"
     },
     {
-      "question": "enable code folding in Dockerfile VSCode extension",
+      "question": "What settings.json entry and Ctrl+P window reload are required after installing the extension to make Dockerfile regions work?",
       "anchor": "what-to-do-when-vscode-didnt-support-these-tags-by-default"
     },
     {
-      "question": "VSCode collapse expand multistage Dockerfile stages",
-      "anchor": "what-to-do-when-vscode-didnt-support-these-tags-by-default"
-    },
-    {
-      "question": "VSCode auto fold regions on file open",
+      "question": "auto fold VSCode regions on file open — show only function names at first",
       "anchor": "auto-fold-extension"
     },
     {
-      "question": "auto-fold extension VSCode settings.json",
+      "question": "How do I open VSCode settings with Ctrl+, and search for the setting needed for the auto-fold extension?",
       "anchor": "auto-fold-extension"
     },
     {
-      "question": "add region folding to file type VSCode doesn't support natively",
-      "anchor": "what-to-do-when-vscode-didnt-support-these-tags-by-default"
-    },
-    {
-      "question": "collapse code sections without scrolling VSCode",
-      "anchor": "regions-in-action"
+      "question": "Do I need more than the two region tags, adapted to the language's comment syntax, to fold code in VSCode, or is that enough for most languages?",
+      "anchor": "conclusion"
     }
   ]
 }

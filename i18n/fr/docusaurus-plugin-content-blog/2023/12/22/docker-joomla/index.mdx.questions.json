@@ -1,60 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:21:08.715Z",
+  "generated": "2026-12-27T20:08:31.172Z",
+  "durationMs": 40806,
   "source": "index.mdx",
-  "sourceHash": "73ece2e9c82869ad44d774ba79904f5f9ccbce0b",
-  "durationMs": 120159,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:26:44.369Z",
-    "articleHash": "e12dcdd8d55a7651bb89e4e6f036a9e44cdb89ee",
-    "questionsHash": "0637efe13725b11e",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "04b7744cde38a2565513fdfe57dba802fa0df712",
   "questions": [
     {
-      "question": "Comment déployer un site Joomla en local avec Docker en quelques secondes ?",
+      "question": "installer Joomla en local avec Docker sans rien installer sur le disque",
+      "anchor": ""
+    },
+    {
+      "question": "docker compose up -d puis ouvrir http://localhost:8080, c'est tout pour démarrer ?",
       "anchor": "two-minutes-one-file-your-joomla-is-running"
     },
     {
-      "question": "Lancer Joomla en deux minutes avec un seul fichier docker compose",
-      "anchor": "two-minutes-one-file-your-joomla-is-running"
+      "question": "quand je lance docker compose up -d, Docker crée un réseau et deux containers, c'est ça ?",
+      "anchor": "what-just-happened"
     },
     {
-      "question": "Configurer docker-compose.yml pour lier Apache, PHP et MySQL",
+      "question": "comment configurer docker compose pour que Apache, PHP et MySQL communiquent ensemble ?",
       "anchor": "docker-compose"
     },
     {
-      "question": "Télécharger les images Docker pour Joomla et la base de données",
-      "anchor": "download-images"
+      "question": "l'image Docker de Joomla 6.1 embarque déjà PHP et Apache, il faut vraiment installer autre chose ?",
+      "anchor": "docker-images"
     },
     {
-      "question": "Pourquoi Docker ajoute joomlaxxx au nom de mes containers ?",
-      "anchor": "why-joomla-joomlaxxx-names"
-    },
-    {
-      "question": "Finaliser l'installation de Joomla via l'interface web",
+      "question": "une fois les containers lancés, comment finir l'installation de Joomla dans le navigateur ?",
       "anchor": "install-joomla"
     },
     {
-      "question": "Exécuter une commande CLI à l'intérieur du container Joomla",
+      "question": "tout se passe en RAM avec Docker, comment éviter de perdre mon site quand j'arrête le container ?",
+      "anchor": "everything-is-done-in-ram"
+    },
+    {
+      "question": "comment synchroniser les fichiers Joomla du container avec mon ordinateur ?",
+      "anchor": "synchronize-with-your-computer"
+    },
+    {
+      "question": "comment lancer une commande CLI à l'intérieur du container Joomla ?",
       "anchor": "start-a-cli-command"
     },
     {
-      "question": "Changer le port d'écoute de Joomla dans docker compose",
+      "question": "comment utiliser un autre port que 8080 pour lancer un deuxième site Joomla ?",
       "anchor": "using-another-port"
     },
     {
-      "question": "Remplacer MySQL par MariaDB ou PostgreSQL dans docker compose",
+      "question": "comment remplacer MySQL par PostgreSQL ou MariaDB dans mon docker compose Joomla ?",
       "anchor": "did-you-prefer-postgresql-or-mariadb"
     },
     {
-      "question": "Déployer tout l'environnement Joomla avec une seule commande",
+      "question": "comment déployer tout l'environnement Joomla avec une seule ligne de commande ?",
       "anchor": "bonus---install-joomla-with-a-cli-one-liner"
     }
   ]

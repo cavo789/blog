@@ -1,64 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:15:19.454Z",
+  "generated": "2026-12-27T19:36:37.030Z",
+  "durationMs": 87867,
   "source": "index.md",
-  "sourceHash": "d145bc7adbf609dd7fe34d3b82fa7a8b8f73f5f0",
-  "durationMs": 181436,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "0: comment réutiliser des variables d'environnement entre un script bash et laravel",
-      "anchor": "",
-      "reason": "not answered: Laravel side only mentioned in passing, no method shown",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:24:44.937Z",
-    "articleHash": "184511ba62b3bb7539e53c0a362c337e542d1b28",
-    "questionsHash": "4103c2b29ef06243",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "53eca82ecc635aded143dd0cdbaa49b81733c8cd",
   "questions": [
     {
-      "question": "0: comment charger un fichier .env dans un script bash avec source",
+      "question": "`source .env` dans un script Bash",
       "anchor": ""
     },
     {
-      "question": "0: bash .env gérer les valeurs avec des espaces",
+      "question": "Comment exporter automatiquement toutes les variables d'un fichier .env avec `set -a` et `set +a` ?",
       "anchor": ""
     },
     {
-      "question": "0: externaliser la config de laravel via un .env bash",
+      "question": "Pourquoi `export $(cat .env)` casse-t-il les valeurs qui contiennent des espaces ?",
       "anchor": ""
     },
     {
-      "question": "0: variables d'environnement bash script sous-shell disparition après exécution",
+      "question": "Comment externaliser les constantes d'un script Bash dans un fichier de configuration .env ?",
       "anchor": ""
     },
     {
-      "question": "0: importer des constantes depuis un fichier externe dans un script shell",
+      "question": "Comment réutiliser les variables d'un projet Laravel dans un script Bash ?",
       "anchor": ""
     },
     {
-      "question": "0: éviter les patterns imprévisibles pour charger un .env en bash",
+      "question": "Que deviennent les variables chargées avec source quand le script Bash se termine ?",
       "anchor": ""
     },
     {
-      "question": "0: bash source .env comment les variables sont accessibles dans le script",
+      "question": "Comment afficher une variable chargée depuis un .env, par exemple un nom et un email, dans un script Bash ?",
       "anchor": ""
     },
     {
-      "question": "0: la méthode la plus propre pour charger un .env dans un script bash",
+      "question": "direnv charger automatiquement un .env au cd",
       "anchor": ""
     },
     {
-      "question": "0: bash lire et injecter des variables depuis un fichier de configuration externe",
+      "question": "Comment faire pour que direnv décharge le .env quand je quitte le dossier du projet ?",
+      "anchor": ""
+    },
+    {
+      "question": "Comment accéder à une variable d'un .env chargé dans Bash comme à une variable d'environnement classique ?",
       "anchor": ""
     }
   ]

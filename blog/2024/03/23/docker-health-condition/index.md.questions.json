@@ -1,75 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:15:13.066Z",
+  "generated": "2026-12-27T19:53:56.833Z",
+  "durationMs": 33984,
   "source": "index.md",
-  "sourceHash": "a4f2efc7c4c7c80d389e8d48568432f6b5564e3f",
-  "durationMs": 28670,
-  "rejected": [
-    {
-      "question": "docker compose healthcheck postgresql ready check command",
-      "anchor": "the-healthcheck-property",
-      "reason": "not answered: Only MySQL command shown; PostgreSQL mentioned as search suggestion, no command given.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "docker compose depends_on service_healthy vs service_started difference",
-      "anchor": "the-depends_on-property",
-      "reason": "not answered: service_started never mentioned; no comparison with service_healthy provided.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "docker healthcheck start_period test cmd configuration",
-      "anchor": "the-healthcheck-property",
-      "reason": "not answered: start_period is never mentioned in the article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:37:49.235Z",
-    "articleHash": "b658edcc611dfa0a86699e5e0335ba2ea1198a92",
-    "questionsHash": "299b898655029c5b",
-    "status": "applied",
-    "rejected": 3,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "5332058ab21c991f9c5755f1d500deeb80846ccc",
   "questions": [
     {
-      "question": "docker compose app crashes because database not ready yet",
+      "question": "Why does my Joomla container crash with \"Error when connecting to the database\" if MySQL is slow to load?",
       "anchor": ""
     },
     {
-      "question": "docker compose wait for mysql before starting application container",
-      "anchor": "the-depends_on-property"
-    },
-    {
-      "question": "docker compose healthcheck mysql test interval retries",
-      "anchor": "the-healthcheck-property"
-    },
-    {
-      "question": "how does docker healthcheck determine service healthy exit code",
-      "anchor": "the-healthcheck-property"
-    },
-    {
-      "question": "docker compose depends_on condition service_healthy syntax",
-      "anchor": "the-depends_on-property"
-    },
-    {
-      "question": "docker compose pause container creation until dependency is healthy",
-      "anchor": "the-depends_on-property"
-    },
-    {
-      "question": "docker compose wordpress joomla database connection refused on startup",
+      "question": "docker-compose depends_on doesn't wait for database to be ready",
       "anchor": ""
     },
     {
-      "question": "docker compose replace sleep retry loop with proper service dependency",
+      "question": "How can I stop writing manual retry-loop scripts to wait for a database in Docker Compose?",
+      "anchor": ""
+    },
+    {
+      "question": "What healthcheck test command do I put for MySQL in docker-compose.yml?",
+      "anchor": "the-healthcheck-property"
+    },
+    {
+      "question": "healthcheck interval retries docker-compose example",
+      "anchor": "the-healthcheck-property"
+    },
+    {
+      "question": "What exit code must a healthcheck command return for Docker to mark the service as healthy?",
+      "anchor": "the-healthcheck-property"
+    },
+    {
+      "question": "How do I find a ready-made healthcheck command for PostgreSQL, Redis, or Apache?",
+      "anchor": "the-healthcheck-property"
+    },
+    {
+      "question": "How do I use depends_on condition: service_healthy to make my app wait for the database?",
       "anchor": "the-depends_on-property"
     },
     {
-      "question": "docker compose depends_on condition only pauses container creation not image pull",
+      "question": "Does depends_on service_healthy pause image downloads, or just container creation?",
+      "anchor": "the-depends_on-property"
+    },
+    {
+      "question": "Where should the depends_on condition: service_healthy be added — to the database service or the application service?",
       "anchor": "the-depends_on-property"
     }
   ]

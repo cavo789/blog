@@ -1,50 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:27:12.496Z",
-  "durationMs": 61193,
+  "generated": "2026-12-27T20:01:13.240Z",
+  "durationMs": 30216,
   "source": "index.md",
-  "sourceHash": "3d701515881c94c506d38c0ba3213317bbb71257",
+  "sourceHash": "607193b4aa48930c05dad3e7aa7b2b09a9f527e2",
   "questions": [
     {
-      "question": "Oracle Human Resources Docker container — connect and print the employees table from .NET, Node.js, PHP or Python",
+      "question": "Docker quickstart to SELECT from the Oracle HR employees table using .NET, Node.js, PHP or Python",
       "anchor": ""
     },
     {
-      "question": "Can I avoid writing an Oracle connector by exposing the tables through Oracle REST Data Services instead?",
+      "question": "How can I expose the Oracle HR tables as a REST API with Oracle REST Data Services instead of writing a language connector?",
       "anchor": ""
     },
     {
-      "question": "What prerequisites do I need before starting, and do I need the running Oracle Docker container from the previous article first?",
+      "question": "Do I need to start the Oracle Database Server Docker container from the previous article before trying these examples?",
       "anchor": "some-prerequisites"
     },
     {
-      "question": "Were these Oracle samples largely created using AI with Google Gemini, and why was PHP more difficult than .NET?",
+      "question": "Were these Oracle client samples generated with Google Gemini, and why was PHP harder than .NET?",
       "anchor": "the-code-samples-were-largely-created-using-ai"
     },
     {
-      "question": "How do I build and run the oracle-dotnet container on the oracle network?",
+      "question": "How do I build and run oracle-dotnet with docker build and --network oracle to print the employees list?",
       "anchor": "access-our-oracle-db-container-using-net"
     },
     {
-      "question": ".NET Oracle example Dockerfile plus the two additional files needed",
+      "question": "What two files besides the Dockerfile does the .NET Oracle example need?",
       "anchor": "access-our-oracle-db-container-using-net"
     },
     {
-      "question": "NodeJS Oracle Docker example with package.json and index.js",
+      "question": "Node.js Dockerfile + package.json to connect to an Oracle container and query employees",
       "anchor": "access-our-oracle-db-container-using-nodejs"
     },
     {
-      "question": "Does the Node.js Docker image include Oracle Instant Client so the script can connect to the Oracle container?",
-      "anchor": "access-our-oracle-db-container-using-nodejs"
-    },
-    {
-      "question": "docker build -t oracle-php . && docker run --rm -it --network oracle oracle-php",
+      "question": "How do I run the PHP Oracle example with docker build -t oracle-php and query the database?",
       "anchor": "access-our-oracle-db-container-using-php"
     },
     {
-      "question": "How do I connect to Oracle from Python using the oracledb dependency and a Dockerfile?",
+      "question": "What Python dependency do I need to install besides Python to connect to Oracle in Docker?",
       "anchor": "access-our-oracle-db-container-using-python"
+    },
+    {
+      "question": "What minimal files and result should I expect from each language example as a starting skeleton?",
+      "anchor": "conclusion"
     }
   ]
 }

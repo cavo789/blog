@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:55:36.667Z",
+  "generated": "2026-12-27T19:57:01.364Z",
+  "durationMs": 51054,
   "source": "index.md",
-  "sourceHash": "d1ac67377ab74bab0575fb98ddc281e67ecf9977",
-  "durationMs": 19393,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:14:19.847Z",
-    "articleHash": "c0f929ce19f1a85028fb13cb56574a340286a82f",
-    "questionsHash": "c3e3c340eaf94c2d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "6b13d7f372f3220e0cec8a2bd64bc0606cb5cb3b",
   "questions": [
     {
-      "question": "docker build private github repo ssh key not in final image",
+      "question": "How can I clone a private GitHub repo during a Docker build without baking my SSH key into the final image?",
       "anchor": ""
     },
     {
-      "question": "how to verify ssh key is not present in docker image layers after build",
-      "anchor": "create-the-image-and-jump-in-the-container"
+      "question": "docker buildkit secret mount proof - key used for GitHub clone but not in final image",
+      "anchor": "preview"
     },
     {
-      "question": "docker secret only available during build layer not persisted to image",
+      "question": "Why doesn't deleting my SSH key in a later Docker layer remove it, and what do layer-by-layer scanners still find?",
       "anchor": "why-it-works"
     },
     {
-      "question": "which ssh private key to use for github in docker build",
+      "question": "How do I identify which key in ~/.ssh belongs to my GitHub account by checking the email at the end of its .pub file?",
       "anchor": "which-key-to-use"
     },
     {
-      "question": "dockerfile and compose.yaml setup for ssh secret git clone",
+      "question": "which two files for a Docker build SSH secret?",
       "anchor": "creating-files"
     },
     {
-      "question": "docker compose.yaml secrets buildkit ssh key file path",
+      "question": "How do I define the SSH secret and pass the key filename as a build argument in compose.yaml, and validate it with docker compose config?",
       "anchor": "composeyaml"
     },
     {
-      "question": "RUN --mount=type=secret git clone private repo in dockerfile",
+      "question": "reference Docker secret in Dockerfile for one git clone layer only",
       "anchor": "dockerfile"
     },
     {
-      "question": "docker build with ssh secret then exec into container",
+      "question": "How do I build the image from compose.yaml and jump into the running container to check the cloned private project?",
       "anchor": "create-the-image-and-jump-in-the-container"
     },
     {
-      "question": "bind mount ssh key into running docker container for git push",
+      "question": "How do I bind-mount my SSH key into a running container, not the image, so I can still git pull inside it after the build?",
       "anchor": "sharing-your-keys-also-with-the-container"
     },
     {
-      "question": "docker secret vs copying ssh key into image security difference",
-      "anchor": "why-it-works"
+      "question": "Build secret vs bind-mounting the key into the running container - when should I use which?",
+      "anchor": "conclusion"
     }
   ]
 }

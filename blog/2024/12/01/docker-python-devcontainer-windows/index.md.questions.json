@@ -1,63 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:15:30.152Z",
+  "generated": "2026-12-27T19:59:13.172Z",
+  "durationMs": 43145,
   "source": "index.md",
-  "sourceHash": "164224e2b72b7512a48e61ab8ca18f5603570b1b",
-  "durationMs": 25097,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:32:16.876Z",
-    "articleHash": "08a52124559abc8fea63193740f1a7102701c44e",
-    "questionsHash": "2bda235a1cf9a994",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "d662e76135dbb7fe86d725c57bc24c2ff10a99ac",
   "questions": [
     {
-      "question": "python devcontainer windows without installing python locally",
+      "question": "How to set up Python on Windows without installing Python locally using Docker and VSCode devcontainers?",
       "anchor": ""
     },
     {
-      "question": "where to run docker commands for python devcontainer windows cmd prompt",
+      "question": "python docker setup on Windows - run commands from MS-DOS prompt in project folder",
       "anchor": "time-to-start"
     },
     {
-      "question": "docker build python image devcontainer",
+      "question": "build Python Docker image once for Windows devcontainer setup",
       "anchor": "build-the-python-docker-image"
     },
     {
-      "question": "restart python docker container every morning windows",
+      "question": "How often do I need to start the Docker container, and how do I wake it up the next morning after shutting down?",
       "anchor": "create-a-docker-container"
     },
     {
-      "question": "how to exec into a running python container from windows command line",
+      "question": "How to enter the running Docker container from DOS and run a Python script inside it?",
       "anchor": "entering-the-container"
     },
     {
-      "question": "vscode attach devcontainer python windows",
+      "question": "open VSCode inside Docker container on Windows - devcontainer command from MS-DOS",
       "anchor": "starting-vscode-and-start-your-developer-journey"
     },
     {
-      "question": "preinstalled vscode extensions in python devcontainer",
+      "question": "Why use / instead of \\ when running a script in the VSCode terminal inside the container?",
+      "anchor": "starting-vscode-and-start-your-developer-journey"
+    },
+    {
+      "question": "How to add Python extensions/addons in VSCode devcontainer with CTRL+SHIFT+X?",
       "anchor": "can-i-add-pythons-addons-in-vscode"
     },
     {
-      "question": "devcontainer.json dockerfile python project folder structure",
+      "question": "create file/folder structure for the Python devcontainer project in Documents on Windows",
       "anchor": "create-a-filefolder-structure"
     },
     {
-      "question": "replace makefile with batch script docker python windows",
+      "question": "DOS batch file instead of GNU Make for Docker Python commands on Windows",
       "anchor": "create-our-dos-batch-file"
     },
     {
-      "question": "python devcontainer windows all config files overview",
-      "anchor": "our-configuration-right-now"
-    },
-    {
-      "question": "change python version in docker devcontainer",
+      "question": "Can I use another version of Python with this Docker devcontainer setup?",
       "anchor": "can-i-use-another-version-of-python"
     }
   ]

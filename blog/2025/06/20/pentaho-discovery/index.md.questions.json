@@ -1,67 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:00:06.603Z",
+  "generated": "2026-12-27T20:02:54.482Z",
+  "durationMs": 41057,
   "source": "index.md",
-  "sourceHash": "342cab5b6b2fa50916bfeb5ae02fe8ff633538a5",
-  "durationMs": 46684,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:03:09.776Z",
-    "articleHash": "9d65e4a57a6e493251ac8eae7058a5b520671ab9",
-    "questionsHash": "5634094724d2b029",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "fa236cdf902691e577f4663d1215d9821716eb71",
   "questions": [
     {
-      "question": "pentaho kettle excel to postgresql docker linux",
+      "question": "How do I load an Excel file into a PostgreSQL database using Pentaho Data Integration (PDI/Kettle) on Linux?",
       "anchor": ""
     },
     {
-      "question": "pentaho spoon auto-generate SQL from transformation flow",
+      "question": "pentaho spoon drag-and-drop steps without writing code",
       "anchor": "why-it-works"
     },
     {
-      "question": "install pentaho PDI linux java dependencies",
+      "question": "How to install Pentaho on Linux with its Java dependencies?",
       "anchor": "installation-on-linux"
     },
     {
-      "question": "pentaho kettle command not found PATH linux",
+      "question": "How to add Pentaho to the PATH in .bashrc and apply it to the current terminal?",
       "anchor": "adding-pentaho-to-the-path"
     },
     {
-      "question": "pentaho kettle project directory setup",
+      "question": "/tmp/pentaho setup for pentaho excel to postgres example",
       "anchor": "lets-prepare-our-environment"
     },
     {
-      "question": "pentaho excel input step sample data spreadsheet",
+      "question": "Where can I download the sample Excel file with ID, Firstname, Lastname and City columns?",
       "anchor": "first-we-need-an-excel-file-to-load"
     },
     {
-      "question": "docker-compose postgresql pentaho kettle",
+      "question": "How to set up a PostgreSQL database with Docker for Pentaho?",
       "anchor": "then-we-need-a-postgresql-database"
     },
     {
-      "question": "makefile pentaho docker postgres",
+      "question": "How to create a Makefile to make starting the Pentaho test environment easier?",
       "anchor": "and-for-our-easiness-lets-create-a-makefile"
     },
     {
-      "question": "start postgres docker container for pentaho",
+      "question": "How do I run the PostgreSQL Docker container once the environment is prepared?",
       "anchor": "lets-run-our-docker-container"
     },
     {
-      "question": "pentaho spoon excel input postgresql output flow",
+      "question": "How to draw the data flow in Spoon from Excel Input to a PostgreSQL table output?",
       "anchor": "the-pieces-of-the-jigsaw-are-in-place-create-our-flow"
     },
     {
-      "question": "pentaho create new transformation file",
+      "question": "How to create a new, empty transformation file in Spoon to start building the flow?",
       "anchor": "we-need-to-create-a-new-transformation-file"
     },
     {
-      "question": "pentaho kettle .ktr file download example",
+      "question": "Where to download the finished transformation file for this Pentaho tutorial?",
       "anchor": "download-the-transformation-file"
     }
   ]

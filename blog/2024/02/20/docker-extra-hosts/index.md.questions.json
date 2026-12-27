@@ -1,64 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:05:02.453Z",
+  "generated": "2026-12-27T19:53:22.811Z",
+  "durationMs": 64234,
   "source": "index.md",
-  "sourceHash": "26e0c819ee350a1590907311a2a85af0c3e50eb0",
-  "durationMs": 38373,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:28:44.709Z",
-    "articleHash": "c22f3c6e02dcabc0d9b940539d55c2ad92457a12",
-    "questionsHash": "19a4a69f7557b27c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "d86e3cb2d1cf3adccdace8fac513685cd2523da1",
   "questions": [
     {
-      "question": "docker compose extra_hosts custom network connect containers",
+      "question": "How do I use docker network and extra_hosts in docker compose so a second container can reach a first container and resolve a host alias?",
+      "anchor": ""
+    },
+    {
+      "question": "extra_hosts two-line fix in docker-compose.yml to resolve a host alias inside a container",
       "anchor": "the-two-line-fix"
     },
     {
-      "question": "extra_hosts docker-compose.yml two line fix",
-      "anchor": "the-two-line-fix"
-    },
-    {
-      "question": "why docker container cannot reach container on different network",
+      "question": "Why is the host's hosts file invisible inside a container, and why does Docker need to write the alias into /etc/hosts at startup?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker network create run apache container custom network",
+      "question": "Create my_network and start the Apache example site with docker compose so I can browse it at 127.0.0.1:8080",
       "anchor": "some-preparation-work"
     },
     {
-      "question": "docker compose second container curl localhost port 8080",
+      "question": "Build the second container from a small Dockerfile with curl installed and open an interactive shell with docker compose run -it --rm --entrypoint /bin/sh",
       "anchor": "creating-our-second-container"
     },
     {
-      "question": "curl (7) Failed to connect from docker container to another container",
-      "anchor": "creating-our-second-container"
+      "question": "curl http://127.0.0.1:8080 inside the second container returns curl: (7) Failed to connect, even though the site works on the host — why?",
+      "anchor": "when-it-doesnt-work-and-why"
     },
     {
-      "question": "docker compose networks attach service to existing network",
+      "question": "docker inspect shows a Networks entry for the first container — how do I copy that network name into the second container's docker-compose.yml?",
       "anchor": "we-need-to-run-the-second-container-on-the-same-network"
     },
     {
-      "question": "docker network inspect gateway ip address",
+      "question": "How do I find the gateway IP of my_network from docker inspect to use in extra_hosts?",
       "anchor": "we-need-to-find-the-ip-of-the-network"
     },
     {
-      "question": "docker compose extra_hosts gateway ip retry connection",
+      "question": "After adding the shared network and extra_hosts entry, how do I re-enter the second container and verify curl on the alias returns the first container's page?",
       "anchor": "try-again"
     },
     {
-      "question": "docker extra_hosts map /etc/hosts alias into container",
+      "question": "How do I reuse the same host-side hosts-file alias in a second container to reach the first container's web page by name?",
       "anchor": "extra-use-case---aliases"
     },
     {
-      "question": "docker compose extra_hosts same network solution",
-      "anchor": "the-two-line-fix"
+      "question": "Is extra_hosts alone enough, or must the second container also be on the same Docker network as the first?",
+      "anchor": "conclusion"
     }
   ]
 }

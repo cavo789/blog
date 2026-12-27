@@ -1,55 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:39:33.204Z",
-  "durationMs": 59776,
+  "generated": "2026-12-27T20:20:34.454Z",
+  "durationMs": 42079,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "13bd524e82e2cc5c0d650ce6de550cee183d7e73",
+  "sourceHash": "6a6e575d6774443b9312371fcd7bf7768b19ebb8",
   "questions": [
     {
-      "question": "Comment utiliser yq comme jq pour lire et modifier du YAML depuis le terminal ?",
+      "question": "comment interroger un docker-compose.yaml avec yq, le jq du YAML ?",
       "anchor": ""
     },
     {
-      "question": "Sur Debian/Ubuntu, apt install yq installe quelle version, et comment vérifier que j'ai la version Go ?",
+      "question": "sur Debian/Ubuntu, pourquoi apt installe une autre version de yq que celle de MikeFarah ?",
       "anchor": "what-yq-is--and-which-one"
     },
     {
-      "question": "essayer yq dans un container jetable avec docker build -t yq-demo .",
+      "question": "comment essayer yq dans un container jetable yq-demo sans rien installer ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "Comment créer une fonction yq qui lance l'image Docker officielle, pour zsh et bash, sans installer le binaire ?",
+      "question": "comment créer une fonction shell yq avec Docker qui monte le répertoire courant et conserve mon UID ?",
       "anchor": "install--or-just-alias"
     },
     {
-      "question": "lister tous les noms de services avec yq '.services | keys' compose.yaml",
+      "question": "comment lire une valeur imbriquée comme .services.db.environment.POSTGRES_DB avec yq ?",
       "anchor": "reading-values"
     },
     {
-      "question": "Comment modifier une valeur sur place dans un fichier YAML avec yq sans réécrire le fichier à la main ?",
+      "question": "comment modifier une valeur sur place dans un fichier YAML avec yq ?",
       "anchor": "editing-in-place"
     },
     {
-      "question": "extraire tous les mappings de ports avec yq dans compose.yaml",
+      "question": "comment extraire tous les mappings de ports de tous les services d'un compose.yaml avec yq ?",
       "anchor": "extract-all-port-mappings"
     },
     {
-      "question": "Comment vérifier qu'une clé existe dans un fichier YAML avant de l'utiliser avec yq ?",
+      "question": "comment vérifier qu'une clé existe dans un YAML avant de l'utiliser avec yq ?",
       "anchor": "check-if-a-key-exists-before-using-it"
     },
     {
-      "question": "Comment mettre à jour une version partout dans un fichier CI avec yq plutôt qu'avec sed ?",
+      "question": "comment mettre à jour une version dans tout un fichier CI avec yq au lieu d'une one-liner sed ?",
       "anchor": "update-a-version-across-a-ci-file"
     },
     {
-      "question": "fusionner deux fichiers YAML avec yq",
+      "question": "merger deux fichiers YAML avec yq",
       "anchor": "merge-two-yaml-files"
     },
     {
-      "question": "Comment convertir un fichier YAML en JSON avec yq ?",
+      "question": "convertir un fichier YAML en JSON avec yq",
       "anchor": "convert-yaml-to-json"
+    },
+    {
+      "question": "une fois un YAML converti en JSON avec yq, comment le filtrer ensuite avec jq ?",
+      "anchor": "the-jq-crossover"
     }
   ]
 }

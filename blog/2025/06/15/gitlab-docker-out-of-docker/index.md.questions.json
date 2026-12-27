@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:58:50.844Z",
+  "generated": "2026-12-27T20:02:13.389Z",
+  "durationMs": 60108,
   "source": "index.md",
-  "sourceHash": "e8b68ecb11f9dba742098b755c433c334d2c2387",
-  "durationMs": 35793,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:02:21.098Z",
-    "articleHash": "4be27a1e33052c2192ac600b847e6058e9c18f9d",
-    "questionsHash": "8fcdc01636a4b12f",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 5
-  },
+  "sourceHash": "86dd7af12d0db9cf0b0202e5dddde10295c1f994",
   "questions": [
     {
-      "question": "gitlab ci cannot connect to docker daemon",
-      "anchor": "running-docker-out-of-docker"
+      "question": "GitLab CI job: Cannot connect to the Docker daemon on docker run",
+      "anchor": ""
     },
     {
-      "question": "docker out of docker gitlab runner",
-      "anchor": "running-docker-out-of-docker"
+      "question": "How can a GitLab CI job run docker commands when the job itself already runs inside a Docker container, like Dagger launching another container?",
+      "anchor": ""
     },
     {
-      "question": "docker socket passthrough vs docker-in-docker",
+      "question": "Why does passing the host's Docker socket into the CI container work without installing Docker inside the job image?",
       "anchor": "why-it-works"
     },
     {
-      "question": "why share docker socket instead of privileged docker-in-docker",
+      "question": "Why isn't docker.sock alone enough — what breaks for nested containers if the builds directory isn't shared too?",
       "anchor": "why-it-works"
     },
     {
-      "question": "gitlab runner config.toml docker executor volumes",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "how gitlab runner creates container for ci job",
+      "question": "How do I tell if my GitLab Runner is using the Docker executor?",
       "anchor": "the-runner-configuration-file"
     },
     {
-      "question": "add /var/run/docker.sock to gitlab runner volumes",
+      "question": "Set the default CI image in the runner configuration or with the image tag in .gitlab-ci.yml — which approach does the article describe?",
+      "anchor": "the-runner-configuration-file"
+    },
+    {
+      "question": "How does the simple example run php lint on each file inside a PHP 8.4 container in GitLab CI?",
+      "anchor": "understanding-the-process"
+    },
+    {
+      "question": "Which two volumes entries do I append to the GitLab Runner Docker configuration to enable Docker-out-of-Docker?",
       "anchor": "running-docker-out-of-docker"
     },
     {
-      "question": "gitlab ci job run docker image from inside container",
+      "question": "How do I use an existing PHP static analysis Docker image in GitLab CI and let it start its own containers?",
       "anchor": "running-docker-out-of-docker"
     },
     {
-      "question": "share builds directory with nested docker container gitlab",
+      "question": "How do I append the Docker-out-of-Docker volumes to an existing volumes list without overwriting it?",
       "anchor": "running-docker-out-of-docker"
     },
     {
-      "question": "nested docker containers gitlab ci pipeline",
-      "anchor": "running-docker-out-of-docker"
+      "question": "Is Docker-out-of-Docker turned on once on the GitLab Runner server, or in each project's .gitlab-ci.yml?",
+      "anchor": "conclusion"
     }
   ]
 }

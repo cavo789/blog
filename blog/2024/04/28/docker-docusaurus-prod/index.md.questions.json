@@ -1,67 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:29:50.348Z",
+  "generated": "2026-12-27T19:54:38.303Z",
+  "durationMs": 41435,
   "source": "index.md",
-  "sourceHash": "9363f656375fc35faabe2f21e7333cfbcc0ddaa1",
-  "durationMs": 28641,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:51:47.943Z",
-    "articleHash": "f575a62ddc67ec22860da68b713e2bca1ebe0628",
-    "questionsHash": "d1aa74d078714d5a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 6
-  },
+  "sourceHash": "80a6b2f5b95cc4f6b79752a15b44127642f23545",
   "questions": [
     {
-      "question": "docusaurus docker image single command run offline",
+      "question": "How can I ship an entire Docusaurus site as a single Docker image that runs offline with one command on Linux, Mac or Windows?",
+      "anchor": ""
+    },
+    {
+      "question": "Why is the final multi-stage Docusaurus image only ~87MB when a Node-based build starts around ~740MB?",
       "anchor": "result"
     },
     {
-      "question": "how to shrink docusaurus docker image from 740MB to 87MB",
-      "anchor": "create-a-dockerfile-file"
-    },
-    {
-      "question": "create minimal docusaurus blog with a few posts for docker testing",
+      "question": "create dummy Docusaurus blog with three sample markdown posts to test Docker packaging",
       "anchor": "create-a-dummy-blog-if-needed"
     },
     {
-      "question": "what to do in docusaurus project folder before writing dockerfile",
+      "question": "What do I need to prepare in an existing Docusaurus install before adding the Docker files?",
       "anchor": "prepare-our-docusaurus-installation-for-docker"
     },
     {
-      "question": "docusaurus multi-stage dockerfile node alpine yarn build static server",
+      "question": "How should a three-stage Docusaurus Dockerfile be organized — Node base stage, yarn dependency install and build, then a final stage serving only the static HTML?",
       "anchor": "create-a-dockerfile-file"
     },
     {
-      "question": "dockerignore docusaurus exclude node_modules",
+      "question": "docusaurus .dockerignore — what files to exclude from the Docker build context?",
       "anchor": "create-a-dockerignore-file"
     },
     {
-      "question": "docusaurus docker build workflow recap",
-      "anchor": "small-summary"
-    },
-    {
-      "question": "docker build docusaurus image tag command",
+      "question": "build Docusaurus production image with docker build",
       "anchor": "build-our-docker-image"
     },
     {
-      "question": "run docusaurus docker container on localhost port",
+      "question": "Once built, how do I create a container and run the Docusaurus site from the image?",
       "anchor": "run-the-image-ie-create-a-container-and-run-the-site"
     },
     {
-      "question": "docker exec -it docusaurus container bash shell",
+      "question": "How do I open an interactive shell session in the running Docusaurus container to inspect it?",
       "anchor": "start-an-interactive-shell-session"
     },
     {
-      "question": "push docusaurus docker image to docker hub registry",
+      "question": "How do I push my finished Docusaurus image up to Docker Hub?",
       "anchor": "push-it-on-docker"
     },
     {
-      "question": "pull docusaurus image from docker hub",
+      "question": "pull Docusaurus image from Docker Hub and run it",
       "anchor": "retrieve-it-from-docker-hub"
     }
   ]

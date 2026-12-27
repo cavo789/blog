@@ -1,57 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:08:47.684Z",
+  "generated": "2026-12-27T19:32:09.660Z",
+  "durationMs": 49386,
   "source": "index.md",
-  "sourceHash": "5a555f1099d855743bcb71384553564722a8df45",
-  "durationMs": 167577,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:06:41.000Z",
-    "articleHash": "f7b4ae8136cabc7099a6ecb16990025fcc1c49df",
-    "questionsHash": "73215b6b4bb549e2",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "60c82012ca35266ccc2c3dfa3c9431816a1676cd",
   "questions": [
     {
-      "question": "frankenphp serveur php moderne docker joomla",
+      "question": "Joomla avec FrankenPHP et Docker en local, ça vaut vraiment le coup ?",
       "anchor": ""
     },
     {
-      "question": "lancer joomla en https avec frankenphp en deux commandes",
-      "anchor": "getting-it-running"
+      "question": "L'image FrankenPHP + Joomla d'Alexandre Elisé est-elle encore disponible sur Docker Hub ?",
+      "anchor": ""
     },
     {
-      "question": "pourquoi frankenphp est 3,5 fois plus rapide que php-fpm",
+      "question": "Site Joomla en HTTPS avec FrankenPHP démarré en deux commandes Docker, c'est possible ?",
+      "anchor": "what-frankenphp-gives-you"
+    },
+    {
+      "question": "En local, quand on est le seul visiteur, on sent vraiment un gain de vitesse avec FrankenPHP ?",
+      "anchor": "what-frankenphp-gives-you"
+    },
+    {
+      "question": "FrankenPHP garde le runtime PHP vivant entre les requêtes, c'est ça qui le rend plus rapide que PHP-FPM ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker compose pull frankenphp joomla alexandre elisé",
-      "anchor": "getting-it-running"
-    },
-    {
-      "question": "remplacer compose.yaml par l'image officielle frankenphp",
-      "anchor": "getting-it-running"
-    },
-    {
-      "question": "logs docker connexion mysql refusée joomla attendre",
-      "anchor": "what-happens-during-those-long-minutes"
-    },
-    {
-      "question": "où trouver les identifiants admin joomla après docker compose up",
-      "anchor": "what-happens-during-those-long-minutes"
-    },
-    {
-      "question": "architecture interne frankenphp et gestion du runtime php",
+      "question": "Comment FrankenPHP fait tourner PHP et le HTTPS avec un seul processus Caddy au lieu de PHP-FPM ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "frankenphp développement local https joomla conclusion",
-      "anchor": "conclusion"
+      "question": "Comment créer le fichier compose.yaml pour lancer Joomla, FrankenPHP et MySQL avec Docker ?",
+      "anchor": "getting-it-running"
+    },
+    {
+      "question": "docker compose pull puis docker compose up, c'est bien l'ordre pour démarrer FrankenPHP + Joomla ?",
+      "anchor": "getting-it-running"
+    },
+    {
+      "question": "Peut-on utiliser FrankenPHP chez son hébergeur, ou c'est réservé au développement local ?",
+      "anchor": "getting-it-running"
+    },
+    {
+      "question": "Au premier démarrage, des erreurs de connexion MySQL dans les logs Joomla : je dois attendre ou relancer ?",
+      "anchor": "what-happens-during-those-long-minutes"
+    },
+    {
+      "question": "Où trouver les identifiants d'administration Joomla dans les logs après le démarrage sous FrankenPHP ?",
+      "anchor": "what-happens-during-those-long-minutes"
     }
   ]
 }

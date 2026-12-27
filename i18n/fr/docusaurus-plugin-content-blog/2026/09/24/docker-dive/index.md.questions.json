@@ -1,54 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T17:57:30.445Z",
-  "durationMs": 58322,
+  "generated": "2026-12-27T20:19:23.508Z",
+  "durationMs": 34506,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "4d37b7b7af8f9f515870c5b068c753d01e5677de",
+  "sourceHash": "8e53a1f42b6b67a0fbdcb257028f456237c95775",
   "questions": [
     {
-      "question": "mes containers tournent normalement mais mon image fait plus de 1 Go, comment repérer le gaspillage invisible ?",
+      "question": "inspecter les layers d'une image Docker et repérer l'espace gaspillé",
       "anchor": ""
     },
     {
-      "question": "j'installe un paquet au layer 3 et je supprime son cache au layer 5, pourquoi l'image reste-t-elle grosse ?",
+      "question": "pourquoi un fichier supprimé dans un layer supérieur reste compté dans la taille de l'image ?",
       "anchor": "what-is-dive"
     },
     {
-      "question": "lancer dive sans rien installer : docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock wagoodman/dive:latest",
+      "question": "lancer dive sans installation avec docker run wagoodman/dive:latest",
       "anchor": "running-dive--no-installation-needed"
     },
     {
-      "question": "pourquoi un Dockerfile pour une API Flask avec seulement 5 dépendances peut dépasser 1 Go ?",
-      "anchor": "the-patient-a-deliberately-terrible-dockerfile"
-    },
-    {
-      "question": "que signifient les fichiers en rouge dans dive et comment lire le score d'efficacité en bas de l'écran ?",
+      "question": "comment interpréter le score d'efficacité et l'espace gaspillé affichés par dive ?",
       "anchor": "the-diagnosis-what-dive-reveals"
     },
     {
-      "question": "comment nettoyer le cache apt dans le même layer pour que la suppression réduise vraiment l'image ?",
+      "question": "comment nettoyer le cache apt dans le même RUN que l'installation ?",
       "anchor": "fix-1--clean-up-the-apt-mess-in-the-same-layer"
     },
     {
-      "question": "moins de layers : fusionner plusieurs instructions RUN en une seule",
+      "question": "fusionner plusieurs RUN en un seul pour réduire le nombre de layers",
       "anchor": "fix-2--fewer-layers-less-overhead"
     },
     {
-      "question": "comment réduire l'image de plus de moitié en passant à un build multi-stage ?",
+      "question": "comment un build multi-stage réduit l'image de plus de moitié ?",
       "anchor": "fix-3--the-multi-stage-build"
     },
     {
-      "question": "comment faire une image FROM scratch qui ne contient qu'un seul binaire et rien d'autre ?",
+      "question": "FROM scratch : une image avec un seul binaire et rien d'autre, ça marche vraiment ?",
       "anchor": "bonus--from-scratch-the-absolute-minimum"
     },
     {
-      "question": "dive en CI : garde-fou qualité avant de pousser l'image",
+      "question": "comment utiliser dive comme garde-fou qualité en CI ?",
       "anchor": "dive-as-a-ci-quality-gate"
     },
     {
-      "question": "comment laisser Claude Code automatiser toute la boucle dive, du diagnostic à la correction du Dockerfile ?",
+      "question": "automatiser toute la boucle d'analyse et de correction avec Claude Code ?",
       "anchor": "claude-code--automate-the-entire-loop"
     }
   ]

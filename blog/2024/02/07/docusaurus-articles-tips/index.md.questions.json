@@ -1,67 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:01:05.774Z",
+  "generated": "2026-12-27T19:51:03.951Z",
+  "durationMs": 65943,
   "source": "index.md",
-  "sourceHash": "35d2c5881ce1d576881b92aa7cf0b14a82d9a108",
-  "durationMs": 29885,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:25:22.169Z",
-    "articleHash": "4660e26ba4df5dbe8d2d57d28b5d7a5202aad56c",
-    "questionsHash": "89ea8abd6c5c4124",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "8309b4e5b9fb7b6844f564fa0f0a0bfdb5ecee9e",
   "questions": [
     {
-      "question": "docusaurus blog post markdown essentials tips",
+      "question": "What are the essential Docusaurus authoring features I shouldn't forget when writing articles?",
       "anchor": ""
     },
     {
-      "question": "what features should I use when writing docusaurus articles",
+      "question": "docusaurus blog display related posts below each article",
       "anchor": ""
     },
     {
-      "question": "docusaurus blog read more link split introduction",
+      "question": "How to keep Docusaurus tags under control when writing articles?",
+      "anchor": ""
+    },
+    {
+      "question": "How do I split a Docusaurus blog post into an intro preview and main article with a Read More link?",
       "anchor": "read-more"
     },
     {
-      "question": "how to add a read more separator in docusaurus blog post",
+      "question": "docusaurus Read More marker placement with empty lines before and after",
       "anchor": "read-more"
     },
     {
-      "question": "docusaurus admonition tip warning callout box",
+      "question": "How to add a Tip or Pay attention admonition callout box in Docusaurus Markdown?",
       "anchor": "admonitions"
     },
     {
-      "question": "markdown admonition syntax docusaurus",
-      "anchor": "admonitions"
-    },
-    {
-      "question": "docusaurus inline style span text color",
+      "question": "How to use Docusaurus inline style notation to make text blue?",
       "anchor": "inline-style"
     },
     {
-      "question": "change text color inline docusaurus blog",
-      "anchor": "inline-style"
-    },
-    {
-      "question": "docusaurus custom Highlight component colored text",
+      "question": "How to create a custom Highlight component in Docusaurus for highlighting text?",
       "anchor": "highlight-component"
     },
     {
-      "question": "create highlight component docusaurus src/components",
+      "question": "How to use the Highlight component in MDX to color text Docusaurus green and Facebook blue?",
       "anchor": "highlight-component"
     },
     {
-      "question": "docusaurus highlight lines code block",
+      "question": "How to highlight added or changed lines in a Docusaurus code block when showing file edits?",
       "anchor": "highlight-lines"
     },
     {
-      "question": "how to show edited lines in docusaurus code block",
+      "question": "code snippets component that reads a real file at build time so Docusaurus article stays in sync",
       "anchor": "highlight-lines"
     }
   ]

@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:53:00.243Z",
+  "generated": "2026-12-27T20:12:35.567Z",
+  "durationMs": 39477,
   "source": "index.md",
-  "sourceHash": "da809f6abc2150a2e9789c8eefceb2a9fd1b6674",
-  "durationMs": 153239,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:20:58.383Z",
-    "articleHash": "4709d1f7ea29ab2b695c5550b2c102a9842fb020",
-    "questionsHash": "69723e97f2c48473",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "5700a91738797d400f770ea530829d88fe549482",
   "questions": [
     {
-      "question": "Comment empaqueter un site Docusaurus complet dans une image Docker autonome ?",
+      "question": "Comment empaqueter tout un site Docusaurus dans une seule image Docker autonome ?",
       "anchor": ""
     },
     {
-      "question": "créer un blog Docusaurus bidon avec des fichiers markdown pour tests",
+      "question": "lancer le blog de démonstration Docusaurus hors ligne en une seule commande",
+      "anchor": "result"
+    },
+    {
+      "question": "Comment créer un blog bidon Docusaurus avec quelques articles si je n'ai pas encore d'installation ?",
       "anchor": "create-a-dummy-blog-if-needed"
     },
     {
-      "question": "Dockerfile multi-stage node yarn build statique Docusaurus",
+      "question": "préparer une installation Docusaurus existante pour Docker",
+      "anchor": "prepare-our-docusaurus-installation-for-docker"
+    },
+    {
+      "question": "Comment écrire un Dockerfile multi-stage en 3 stages pour un site Docusaurus ?",
       "anchor": "create-a-dockerfile-file"
     },
     {
-      "question": "configurer un .dockerignore pour optimiser le contexte de build",
+      "question": "Que doit contenir le fichier .dockerignore d'un projet Docusaurus ?",
       "anchor": "create-a-dockerignore-file"
     },
     {
-      "question": "commande docker build pour compiler l'image locale du site",
+      "question": "Comment construire l'image Docker de son site Docusaurus une fois le Dockerfile prêt ?",
       "anchor": "build-our-docker-image"
     },
     {
-      "question": "exécuter l'image Docker Docusaurus après compilation",
+      "question": "Comment lancer le container et faire tourner le site depuis l'image construite ?",
       "anchor": "run-the-image-ie-create-a-container-and-run-the-site"
     },
     {
-      "question": "Quelle commande docker run pour exposer le site en local ?",
-      "anchor": "run-the-image-ie-create-a-container-and-run-the-site"
-    },
-    {
-      "question": "accéder au shell interactif d'un container Docusaurus en cours d'exécution",
+      "question": "Comment démarrer une session shell interactive dans le container Docusaurus en cours d'exécution ?",
       "anchor": "start-an-interactive-shell-session"
     },
     {
-      "question": "taguer et pusher une image Docker vers Docker Hub",
+      "question": "Comment publier son image Docusaurus sur Docker Hub ?",
       "anchor": "push-it-on-docker"
     },
     {
-      "question": "docker pull image Docusaurus Docker Hub",
+      "question": "récupérer une image Docusaurus depuis Docker Hub",
       "anchor": "retrieve-it-from-docker-hub"
     }
   ]

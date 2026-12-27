@@ -1,56 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:30:10.704Z",
+  "generated": "2026-12-27T20:10:11.803Z",
+  "durationMs": 71793,
   "source": "index.md",
-  "sourceHash": "581c306c2b0f7c8c708d5012d24c2423f675f85f",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:41:09.030Z",
-    "articleHash": "13d868cac381662bbdf4ef089a13de32b5b1e810",
-    "questionsHash": "8bca63840ce2f9ed",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 5
-  },
+  "sourceHash": "e3d28ffef31186d171d7cfa0633b4342d2621e97",
   "questions": [
     {
-      "question": "Comment automatiser le déploiement d'un blog en remplaçant les scripts FTP manuels par GitHub Actions ?",
+      "question": "automatiser le déploiement d'un blog Docusaurus à chaque push avec GitHub Actions",
       "anchor": ""
     },
     {
-      "question": "Suivre le déroulement d'une action déclenchée par un push",
+      "question": "comment remplacer un script de synchronisation FTP manuel lancé depuis mon ordinateur par GitHub Actions ?",
+      "anchor": ""
+    },
+    {
+      "question": "déployer depuis un portable ou l'éditeur web GitHub sans client FTP",
       "anchor": "what-a-deployment-looks-like-now"
     },
     {
-      "question": "Quels secrets repository sont nécessaires pour le workflow FTP ?",
+      "question": "comment voir le détail de chaque étape d'un déploiement en cours sur la page Actions ?",
+      "anchor": "what-a-deployment-looks-like-now"
+    },
+    {
+      "question": "quels sont les trois ingrédients pour déployer un blog avec GitHub Actions et FTP, sans runner à héberger ?",
+      "anchor": "three-ingredients"
+    },
+    {
+      "question": "comment créer les secrets de repository pour les identifiants FTP dans Settings ?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "Comment configurer un utilisateur FTP restreint au seul dossier de sortie ?",
+      "question": "comment créer un utilisateur FTP dédié restreint au seul dossier de sortie du déploiement ?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "Emplacement du fichier de workflow dans le repository",
-      "anchor": "setting-it-up"
-    },
-    {
-      "question": "Créer les secrets FTP via l'interface Settings du repository",
-      "anchor": "setting-it-up"
-    },
-    {
-      "question": "Quelles sont les trois variables d'environnement attendues par le workflow ?",
-      "anchor": "setting-it-up"
-    },
-    {
-      "question": "Commande git pour pousser le workflow et les secrets sur GitHub",
-      "anchor": "setting-it-up"
-    },
-    {
-      "question": "Pourquoi le FTP pose problème pour le chiffrement et la performance des transferts ?",
+      "question": "le FTP envoie le mot de passe en clair, comment passer en FTPS pour chiffrer le transfert ?",
       "anchor": "why-i-moved-to-ssh"
+    },
+    {
+      "question": "pourquoi le déploiement FTP prend-il 4 minutes sur un site avec des milliers de fichiers ?",
+      "anchor": "why-i-moved-to-ssh"
+    },
+    {
+      "question": "est-ce risqué de confier ses identifiants FTP à une action GitHub Actions tierce ?",
+      "anchor": "why-i-moved-to-ssh"
+    },
+    {
+      "question": "quand vaut-il mieux passer au SSH plutôt que rester en FTP pour déployer son blog ?",
+      "anchor": "conclusion"
     }
   ]
 }
