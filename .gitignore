@@ -33,6 +33,8 @@ build-verify
 
 # Claude Code TODO session locks (ephemeral, never commit)
 .todos/.locks/
+# Regenerated from .todos/*.md by /todos:plan on every run
+.todos/plan.md
 
 # AnythingLLM indexing state (local to each machine, holds no secret).
 # One file per workspace: .anythingllm-indexed (en), .anythingllm-indexed-fr (fr).
