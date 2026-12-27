@@ -8,7 +8,7 @@
   "textLang": "en",
   "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a MySQL database. The Joomla service exposes a web port and connects to the database using environment variables, while the MySQL service provides the backend database that Joomla needs to function.",
   "explanations": {
-    "6": "The %%port=8080%% syntax is a template variable that gets replaced with an actual port number at deployment time; it maps port 8080 on your computer to port 80 inside the Joomla container so you can access the website.",
+    "6": "Maps port 8080 on your computer to port 80 inside the container, so you can open the application at http://localhost:8080.",
     "8": "JOOMLA_DB_HOST=joomladb tells the Joomla service how to find the database — 'joomladb' is the name of the other service defined below, and Docker automatically makes services reachable by their service names.",
     "9": "This sets the database password that Joomla will use when connecting to MySQL; it matches the MYSQL_ROOT_PASSWORD on line 15 so the credentials line up."
   }

@@ -10,6 +10,6 @@
   "explanations": {
     "9": "PUID=${USER_ID:-1000} utilise la variable USER_ID si elle existe, sinon elle prend par défaut la valeur 1000 — c'est pour que le conteneur s'exécute avec les bonnes permissions utilisateur sur ton système.",
     "10": "De même, PGID=${GROUP_ID:-1000} définit l'ID du groupe avec une valeur par défaut de 1000 pour les permissions de groupe.",
-    "15": "Le %%port=80%% est un placeholder (un espace vide à remplir) — le vrai port sera remplacé lors du déploiement, et il mappera vers le port 80 à l'intérieur du conteneur."
+    "15": "Relie le port 80 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:80."
   }
 }

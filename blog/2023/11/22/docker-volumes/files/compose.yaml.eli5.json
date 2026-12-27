@@ -7,7 +7,7 @@
   "lang": "yaml",
   "summary": "This is a Docker Compose configuration file that defines a single service called 'counter'. It specifies how to build a Docker image from the current directory and names the resulting container 'counter' with the image tagged as 'demo/counter'.",
   "explanations": {
-    "5": "The '%%name=counter%%' syntax is a template variable that gets replaced with the value 'counter' — it's a way to reuse the same name in multiple places without repeating it.",
+    "5": "The name of the service. Docker Compose commands use it to point at this container, as in docker compose logs counter.",
     "6": "The 'build: .' instruction tells Docker Compose to build the image by running the Dockerfile in the current directory (the dot means 'here').",
     "8": "The 'image' line sets the name and tag for the resulting Docker image — 'demo' is like the repository name and 'counter' is the version tag."
   }

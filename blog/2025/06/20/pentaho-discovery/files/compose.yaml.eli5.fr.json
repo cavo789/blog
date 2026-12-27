@@ -6,10 +6,10 @@
   "sourceHash": "d938c6b7ca9a232d9eacef4dcb1be042ddb1d76d",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit une infrastructure avec deux services : une base de données PostgreSQL et pgAdmin pour l'administrer. Les deux services communiquent via un réseau Docker nommé pentaho, et les ports sont exposés avec des variables de substitution pour permettre la personnalisation.",
+  "summary": "Ce fichier Docker Compose définit une infrastructure avec deux services : une base de données PostgreSQL et pgAdmin pour l'administrer. Les deux services communiquent via un réseau Docker nommé pentaho, et les ports sont exposés sur votre machine.",
   "explanations": {
-    "14": "Le format %%port_pg=5432%% est un paramètre substitutable qui permet de redéfinir le port d'accès à PostgreSQL depuis l'extérieur du conteneur, avec 5432 comme valeur par défaut.",
-    "24": "Similairement, %%port_pgadmin=8080%% permet de personnaliser le port d'accès à pgAdmin, avec 8080 comme valeur par défaut.",
+    "14": "Relie le port 5432 de votre machine au port 5432 du conteneur : un outil installé sur votre machine peut ainsi se connecter à PostgreSQL.",
+    "24": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "25": "depends_on assure que le service postgres démarre avant pgadmin, ce qui garantit que la base de données est disponible quand pgAdmin essaie de se connecter.",
     "35": "external: false indique que le réseau pentaho est créé par Docker Compose lui-même plutôt que d'utiliser un réseau existant défini ailleurs."
   }

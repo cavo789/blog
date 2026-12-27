@@ -8,7 +8,7 @@
   "summary": "This Docker Compose configuration defines two services: a Joomla web application running on FrankenPHP and a MySQL database. The Joomla service exposes ports 80 and 443, connects to the database using environment variables, and stores its files in a named volume. The database service uses MySQL 8.2 and persists its data in a separate volume.",
   "explanations": {
     "4": "This specifies which Docker image to use for the Joomla service—in this case, a hardened version of FrankenPHP (a PHP runtime) with Joomla pre-configured for MySQL.",
-    "7": "The %% symbols are placeholders that get replaced at runtime; this maps port 80 on your computer to port 80 inside the container so you can access the web server.",
+    "7": "Maps port 80 on your computer to port 80 inside the container, so you can open the application at http://localhost:80.",
     "11": "This tells Joomla where to find the database server—'db' is the hostname of the other service defined below in this same Compose file.",
     "16": "A named volume is like a persistent folder that survives even if the container stops; here Joomla's files are stored so they don't disappear when you restart.",
     "17": "This ensures the Joomla service waits for the database service to start before trying to connect to it.",

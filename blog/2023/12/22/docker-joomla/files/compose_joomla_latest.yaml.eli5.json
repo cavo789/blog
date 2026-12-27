@@ -8,9 +8,9 @@
   "textLang": "en",
   "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a MySQL database it depends on. The Joomla service exposes a web port and connects to the database using environment variables, while the database service is configured with a root password. Both services are set to restart automatically if they crash.",
   "explanations": {
-    "6": "The %%port=8080%% syntax is a placeholder that gets replaced with an actual port number (like 8080) when this config is deployed; it maps that external port to port 80 inside the container where Joomla listens.",
+    "6": "Maps port 8080 on your computer to port 80 inside the container, so you can open the application at http://localhost:8080.",
     "8": "JOOMLA_DB_HOST tells the Joomla application where to find its database—in this case, it uses 'joomladb' which is the name of the other service defined below, and Docker's networking automatically routes that name to the correct container.",
-    "9": "The %%dbPassword=example%% is another placeholder that gets replaced with an actual password before deployment; it's the password Joomla will use to authenticate with the MySQL database.",
-    "15": "MYSQL_ROOT_PASSWORD sets the password for MySQL's admin account, and it uses the same placeholder pattern so the database and application can be configured with matching credentials."
+    "9": "The password Joomla uses to connect to the database. It must match the one set in the database service; replace example with a real password outside a local test.",
+    "15": "Sets the password of MySQL's admin account (root). It must be the same value as JOOMLA_DB_PASSWORD above, otherwise Joomla cannot connect."
   }
 }

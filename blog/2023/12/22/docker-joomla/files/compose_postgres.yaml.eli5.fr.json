@@ -8,7 +8,7 @@
   "textLang": "fr",
   "summary": "Ce fichier Docker Compose définit une application Joomla avec sa base de données PostgreSQL associée. Il configure deux services qui communiquent entre eux : le service web Joomla écoute sur le port 8080 et se connecte au service de base de données joomladb pour stocker ses données.",
   "explanations": {
-    "1": "Le paramètre %%name=kingsbridge%% est un placeholder qui sera remplacé partout dans le fichier pour préfixer les noms des conteneurs et services.",
+    "1": "Nom du projet Docker Compose. Docker s'en sert pour regrouper les conteneurs et pour préfixer les ressources qu'il crée, comme les réseaux et les volumes.",
     "7": "restart: always indique à Docker de relancer automatiquement ce conteneur s'il s'arrête, pour assurer la continuité du service.",
     "9": "Le port 8080 sur la machine hôte est mappé vers le port 80 du conteneur, ce qui permet d'accéder à Joomla via http://localhost:8080.",
     "11": "JOOMLA_DB_HOST=joomladb pointe vers le nom du service de base de données ; Docker résout automatiquement ce nom en adresse IP interne.",

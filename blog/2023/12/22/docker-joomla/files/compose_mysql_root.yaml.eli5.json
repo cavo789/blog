@@ -5,9 +5,9 @@
   "source": "compose_mysql_root.yaml",
   "sourceHash": "e03e4f1a38a8151b6d1dc0ad4253f6021b406fb8",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration snippet that defines a service called 'joomladb' with environment variables. It's setting up a MySQL database container with a root password that uses a template variable placeholder, which will be replaced with an actual value when the service is deployed.",
+  "summary": "This is a Docker Compose configuration snippet that defines a service called 'joomladb' with environment variables. It's setting up a MySQL database container and sets the password of its root account.",
   "explanations": {
     "4": "This names the service 'joomladb' — it's how other containers in the Docker Compose file will refer to and connect to this database service.",
-    "8": "The double percent signs and equals syntax (%%dbPassword=example%%) is a placeholder pattern that gets replaced with a real password value during deployment or configuration, rather than hardcoding a password directly in this file."
+    "8": "Sets the password of MySQL's admin account (root). The value example is fine for a local test, not for a real site."
   }
 }

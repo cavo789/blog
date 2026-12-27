@@ -8,10 +8,10 @@
   "textLang": "fr",
   "summary": "Ce fichier Docker Compose définit une application Joomla avec deux services : un conteneur Joomla exécutant Apache et PHP 8.4, et un conteneur MySQL pour la base de données. Les deux services redémarrent automatiquement, partagent des variables d'environnement pour la connexion, et utilisent des volumes locaux pour persister les données du site et de la base de données.",
   "explanations": {
-    "6": "Le conteneur Joomla reçoit un nom dynamique basé sur le paramètre name ; ici %%name=kingsbridge%% sera remplacé par kingsbridge lors du déploiement.",
-    "9": "Le port 8080 de votre machine locale est mappé vers le port 80 du conteneur (HTTP standard) ; %%port=8080%% permet de remplacer ce numéro au déploiement.",
+    "6": "Donne au conteneur le nom fixe kingsbridge-app, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
+    "9": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "11": "JOOMLA_DB_HOST=joomladb indique au service Joomla de se connecter à la base de données via le nom de service joomladb (Docker résout ce nom en adresse IP).",
-    "12": "Le mot de passe MySQL est passé en variable d'environnement ; %%dbPassword=example%% sera remplacé par votre vrai mot de passe lors du déploiement.",
+    "12": "Mot de passe que Joomla utilise pour se connecter à la base de données. Il doit être identique à celui défini dans le service de base de données ; remplacez example par un vrai mot de passe hors d'un test local.",
     "14": "condition: service_healthy force Joomla à attendre que MySQL soit prêt et passe son healthcheck avant de démarrer.",
     "16": "${UID:-1000} utilise la variable UID de votre système, ou 1000 par défaut ; cela exécute le conteneur avec vos permissions utilisateur pour éviter les problèmes de propriété fichiers.",
     "18": "./site_joomla est un dossier de votre machine qui synchronise automatiquement avec /var/www/html dans le conteneur (où Joomla stocke ses fichiers).",

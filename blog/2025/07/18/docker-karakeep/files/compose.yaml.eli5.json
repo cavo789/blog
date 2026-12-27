@@ -9,7 +9,7 @@
   "summary": "This is a Docker Compose configuration file that sets up three services for the Karakeep application: a web service, a Chrome browser service for automation, and a Meilisearch service for search functionality. Each service is configured with its Docker image, restart policy, volumes, ports, and environment variables needed to run together as a complete application stack.",
   "explanations": {
     "7": "The ${KARAKEEP_VERSION:-release} syntax means 'use the KARAKEEP_VERSION variable if it's set, otherwise default to the string release'. It's a way to make the image version configurable.",
-    "12": "The %%port=2000%% is a template placeholder that likely gets replaced with an actual port number by some tool before Docker Compose reads it; the :3000 is the internal port the container listens on.",
+    "12": "Maps port 2000 on your computer to port 3000 inside the container, so you can open the application at http://localhost:2000.",
     "15": "The ${UID:-1000}:${GID:-1000} sets which user the container runs as—using your system's user ID and group ID if available, defaulting to 1000 if not, so file permissions work correctly.",
     "24": "The init: true setting ensures that init signals (like stop commands) are properly handled inside the container, which is especially important for browser processes.",
     "40": "The meilisearch:/meili_data creates a named Docker volume (defined at the bottom) that persists the search database between container restarts, rather than losing data each time."

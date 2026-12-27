@@ -5,7 +5,7 @@
   "source": "populate_db.part2.sh",
   "sourceHash": "6dfa75f9dfcd86b9690e89d39478dcaf50a74ada",
   "lang": "bash",
-  "summary": "This script connects to an Oracle database as the system administrator and runs initialization SQL files to create and populate an HR (Human Resources) schema. It uses variable substitution (the %% syntax) to inject configuration values like port and database names, then feeds a series of SQL commands to sqlplus through a here-document.",
+  "summary": "This script connects to an Oracle database as the system administrator and runs initialization SQL files to create and populate an HR (Human Resources) schema. It feeds a series of SQL commands to sqlplus through a here-document.",
   "explanations": {
     "2": "sqlplus is the Oracle command-line tool; the -S flag runs it silently without banners; the connection string specifies user/password@host:port/database and AS SYSDBA grants administrator privileges. The <<EOF starts a here-document, which lets you paste multiple lines of input without manually typing them one by one.",
     "4": "This SQL command switches the session to work within a specific pluggable database (PDB) — think of it as selecting which database partition to use within the larger Oracle instance.",

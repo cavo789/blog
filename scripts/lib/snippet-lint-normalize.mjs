@@ -44,6 +44,14 @@ const PLACEHOLDER_WITH_DEFAULT_RE = /%%([A-Za-z_][A-Za-z0-9_]*)=([^%]*)%%/g;
 const PLACEHOLDER_BARE_RE = /%%([A-Za-z_][A-Za-z0-9_]*)%%/g;
 
 /**
+ * Resolves every `%%name=default%%` to its default: the code as the reader first sees it.
+ * The bare `%%name%%` form is left alone, because the site does not resolve it either.
+ */
+export function resolvePlaceholderDefaults(text) {
+  return text.replace(PLACEHOLDER_WITH_DEFAULT_RE, (_marker, _name, value) => value);
+}
+
+/**
  * @param {string} content raw file content, exactly as stored in the repository.
  * @returns {{text: string, strippedDirectives: number, strippedElisions: number,
  *   substitutedPlaceholders: number}}

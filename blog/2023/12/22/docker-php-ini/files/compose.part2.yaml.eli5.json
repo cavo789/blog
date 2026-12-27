@@ -8,7 +8,7 @@
   "textLang": "en",
   "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a MySQL database it depends on. The Joomla service is exposed on port 8080, configured to connect to the database, and has a custom PHP configuration file mounted into it. Both services are set to restart automatically if they crash.",
   "explanations": {
-    "6": "The %%port=8080%% syntax is a template variable that gets replaced with an actual port number; it maps that external port to port 80 inside the container where Joomla listens.",
+    "6": "Maps port 8080 on your computer to port 80 inside the container, so you can open the application at http://localhost:8080.",
     "8": "JOOMLA_DB_HOST tells Joomla where to find its database—in this case, it uses the service name 'joomladb' which Docker automatically resolves to the database container's IP.",
     "13": "The volume mount makes the php.ini file from your computer available inside the container at that path, so Joomla uses your custom PHP settings instead of the default ones."
   }

@@ -8,7 +8,7 @@
   "textLang": "fr",
   "summary": "Ce fichier Makefile définit des cibles pour gérer une infrastructure Docker Joomla. Il propose des commandes pour démarrer/arrêter les conteneurs, ouvrir des outils d'administration comme Adminer et phpMyAdmin, afficher les logs, et accéder à un shell interactif dans le conteneur Joomla.",
   "explanations": {
-    "2": "printf avec \\e[1;033m applique du formatage jaune gras au texte d'accueil, puis \\e[0m réinitialise le style. Les %% sont des variables de configuration qui seront remplacées (port_adminer vaut 8088 par défaut).",
+    "2": "printf affiche le message en jaune gras : \\e[1;033m active la couleur et \\e[0m la désactive. Le message rappelle les identifiants et l'adresse d'Adminer, sur le port 8088.",
     "4": "docker run lance un conteneur Adminer en arrière-plan (flag -d), le connecte à la base de données via --link, le place sur le réseau Docker spécifié, et expose le port 8088 localement vers le port 8080 du conteneur.",
     "5": "Le tiret au début permet à cette commande de s'exécuter même si la précédente échoue. sensible-browser ouvre l'URL dans le navigateur par défaut, et & lance la commande en arrière-plan.",
     "9": "docker compose exec exécute une commande dans un conteneur en cours d'exécution. /bin/sh ouvre un shell interactif à l'intérieur du conteneur joomla.",

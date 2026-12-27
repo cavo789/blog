@@ -7,7 +7,7 @@
   "lang": "makefile",
   "summary": "This Makefile defines a collection of convenient shortcut commands for managing a Dockerized Joomla development environment. Each target (like 'adminer', 'bash', 'up', 'down') bundles together related Docker operations—starting services, opening browsers, viewing logs, and stopping containers—so developers can run complex multi-step processes with a single command.",
   "explanations": {
-    "2": "The @printf command prints a formatted message in yellow bold text (\\e[1;033m sets the color) that tells users the default credentials and URL for Adminer database tool; the %% syntax appears to be template variables that get replaced elsewhere.",
+    "2": "Prints the message in bold yellow: \\e[1;033m turns the color on and \\e[0m turns it off. The message reminds you of the credentials and of the Adminer address, on port 8088.",
     "4": "This docker run command starts an Adminer container in detached mode, connects it to the joomladb database via a network link, exposes port 8088, and automatically removes the container when it stops.",
     "5": "The leading dash (-) tells Make to ignore if this command fails; sensible-browser is a utility that opens the URL in whatever browser is available, and the & runs it in the background so the script continues.",
     "8": "@printf prints an instruction message in yellow bold text explaining what the bash target does.",

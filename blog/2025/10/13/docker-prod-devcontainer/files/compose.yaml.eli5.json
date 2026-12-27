@@ -11,7 +11,7 @@
     "10": "Same pattern as line 9—it lets you override the Python version when building, but uses Python 3.13 if you don't specify one.",
     "11": "Sets the timezone for the container; defaults to Europe/Brussels if TIMEZONE isn't provided.",
     "14": "The container will load environment variables from a .env file in your project root instead of defining them inline here.",
-    "16": "Maps port 8000 from inside the container to port 8000 on your machine; the %% syntax suggests this might be replaced by a templating tool later.",
+    "16": "Maps port 8000 on your computer to port 8000 inside the container, so you can open the application at http://localhost:8000.",
     "17": "Runs the container as user ID 1001 with group ID 1001 instead of root, which is a security best practice.",
     "19": "Prevents the container from gaining new privileges, even if a process inside tries to escalate permissions—another security hardening measure."
   }

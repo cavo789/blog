@@ -8,9 +8,9 @@
   "textLang": "fr",
   "summary": "Ce fichier Docker Compose définit une application Joomla multi-conteneur avec un service web Joomla et une base de données MySQL. Les deux services sont configurés pour redémarrer automatiquement, partager des volumes locaux pour la persistance des données, et s'exécuter avec les permissions de l'utilisateur hôte via les variables UID et GID.",
   "explanations": {
-    "1": "%%name=kingsbridge%% est un placeholder que tu peux remplacer par le nom réel de ton projet — c'est utilisé par l'outil de templating qui traite ce fichier.",
-    "8": "%%port=8080%% est un placeholder pour le port local où Joomla sera accessible ; tu peux le personnaliser avant de lancer les conteneurs.",
-    "11": "%%dbPassword=example%% est un placeholder pour le mot de passe de la base de données — remplace-le par un mot de passe sécurisé avant le déploiement.",
+    "1": "Nom du projet Docker Compose. Docker s'en sert pour regrouper les conteneurs et pour préfixer les ressources qu'il crée, comme les réseaux et les volumes.",
+    "8": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
+    "11": "Mot de passe que Joomla utilise pour se connecter à la base de données. Il doit être identique à celui défini dans le service de base de données ; remplacez example par un vrai mot de passe hors d'un test local.",
     "16": "${UID:-1000}:${GID:-1000} prend la variable UID de l'environnement hôte (ou utilise 1000 par défaut) pour s'assurer que les fichiers créés par le conteneur appartiennent à ton utilisateur.",
     "20": "./site_joomla:/var/www/html mappe le dossier local site_joomla vers le répertoire où Joomla stocke son code ; cela te permet de modifier les fichiers depuis ta machine.",
     "28": "Ce test de santé utilise mysqladmin ping pour vérifier que MySQL est prêt ; Docker attend que cette vérification réussisse avant de démarrer Joomla.",

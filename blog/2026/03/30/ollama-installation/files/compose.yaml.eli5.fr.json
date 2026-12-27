@@ -8,8 +8,8 @@
   "textLang": "fr",
   "summary": "Ce fichier docker-compose définit un service appelé ollama qui exécute un conteneur basé sur l'image ollama/ollama. Le service expose le port 11434, persiste ses données dans un volume nommé ollama_data, et redémarre automatiquement en cas d'arrêt. Des lignes commentées permettent d'activer le support GPU NVIDIA si nécessaire.",
   "explanations": {
-    "6": "%%name=ollama%% est un paramètre de template qui sera remplacé au moment du déploiement par la valeur de la variable name; ici il dénomme le conteneur.",
-    "8": "%%port=11434%% est un paramètre de template pour le port côté hôte, qui peut être personnalisé lors du déploiement; le port 11434 est le port interne du conteneur.",
+    "6": "Donne au conteneur le nom fixe ollama, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
+    "8": "Relie le port 11434 de votre machine au port 11434 du conteneur : c'est le port sur lequel l'API d'Ollama répond. Les deux nombres ne doivent pas forcément être identiques.",
     "10": "ollama_data:/root/.ollama monte un volume Docker nommé ollama_data sur le répertoire /root/.ollama du conteneur pour persister les données entre les redémarrages."
   }
 }

@@ -8,8 +8,8 @@
   "textLang": "fr",
   "summary": "Ce script bash se connecte à une base de données Oracle en tant que SYSDBA avec des paramètres interpolés, puis exécute une séquence de commandes SQL : il bascule vers un conteneur spécifique, se reconnecte avec un autre utilisateur, crée le schéma HR et le remplit avec des données de test.",
   "explanations": {
-    "3": "sqlplus -S établit une connexion SQL*Plus en mode silencieux vers Oracle ; les paramètres entre %% sont remplacés à l'exécution ; <<EOF...EOF crée un bloc d'entrée sur plusieurs lignes qui sera transmis à sqlplus.",
-    "4": "Cette commande SQL bascule la session vers un pluggable database (PDB) spécifique nommé par le paramètre %%pdb%%.",
+    "3": "sqlplus -S se connecte à Oracle en mode silencieux, sans bannière, avec le compte sys sur la base ORCLCDB (port 1521). AS SYSDBA donne les droits d'administration, et <<EOF envoie à sqlplus toutes les lignes qui suivent, jusqu'à EOF.",
+    "4": "Bascule la session vers ORCLPDB1, la base enfichable (PDB) où les données seront créées.",
     "5": "Se reconnecte avec l'utilisateur system au lieu de sys, toujours dans le PDB défini par le paramètre.",
     "6": "Exécute un script SQL situé à ce chemin pour créer les objets du schéma HR.",
     "7": "Exécute un script SQL pour insérer les données de test dans les tables HR précédemment créées."

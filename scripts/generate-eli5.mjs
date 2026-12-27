@@ -28,6 +28,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { createRequire } from "module";
 import { hashSource } from "./lib/eli5-hash.mjs";
+import { resolvePlaceholderDefaults } from "./lib/snippet-lint-normalize.mjs";
 import { cmd } from "./lib/cheatsheet-hint.mjs";
 import {
   DEFAULT_BACKEND,
@@ -204,7 +205,9 @@ async function generateEli5(
 
   const code = fs.readFileSync(absSource, "utf-8");
   const lang = detectLang(absSource);
-  const lines = code.split("\n");
+  // The model must see what the reader sees: given a raw `%%port=8080%%`, it explains the marker.
+  // The hash below still covers the file as stored.
+  const lines = resolvePlaceholderDefaults(code).split("\n");
 
   // Number the lines for the prompt
   const numberedCode = lines.map((line, i) => `${i + 1}: ${line}`).join("\n");

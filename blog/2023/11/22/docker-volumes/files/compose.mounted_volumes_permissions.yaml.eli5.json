@@ -7,7 +7,7 @@
   "lang": "yaml",
   "summary": "This is a Docker Compose configuration file that defines a service called 'counter'. It builds a Docker image from the current directory, sets up file storage by mounting a local folder into the container, and configures the container to run as a non-root user for security.",
   "explanations": {
-    "5": "The %%name=counter%% syntax is a placeholder that gets replaced with the actual service name 'counter' — it's used here to name the service.",
+    "5": "The name of the service. Docker Compose commands use it to point at this container, as in docker compose logs counter.",
     "10": "This specifies that the container should run as user ID 1000 with group ID 1000, which is a non-root user; this is a security best practice to prevent the container from having root permissions.",
     "12": "This mounts (connects) a folder from your computer called './data' to a folder inside the container called '/data', so files you create in either location are shared between both."
   }

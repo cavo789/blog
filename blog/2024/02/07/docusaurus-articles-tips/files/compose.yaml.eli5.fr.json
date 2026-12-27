@@ -8,7 +8,7 @@
   "textLang": "fr",
   "summary": "Ce fichier Docker Compose définit une application Joomla avec sa base de données MySQL. Il configure deux services qui communiquent entre eux : le service Joomla expose le port 8080 et se connecte à joomladb, tandis que le service joomladb fournit la base de données persistante. Les deux services utilisent des volumes pour stocker leurs données en dehors des conteneurs.",
   "explanations": {
-    "8": "%%port=8080%% est un placeholder qui sera remplacé par une valeur réelle au moment du déploiement ; le :80 après représente le port interne du conteneur Joomla.",
+    "8": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "10": "JOOMLA_DB_HOST=joomladb utilise le nom du service joomladb comme adresse réseau — Docker résout automatiquement ce nom vers le conteneur correspondant.",
     "13": "user: 1000:1000 spécifie que le conteneur doit s'exécuter avec l'ID utilisateur et l'ID groupe 1000 au lieu du root, ce qui améliore la sécurité.",
     "17": "./site_joomla:/var/www/html mappe le répertoire local site_joomla vers le répertoire où Joomla stocke ses fichiers dans le conteneur, rendant les fichiers persistants et modifiables depuis l'hôte.",

@@ -9,7 +9,7 @@
   "explanations": {
     "3": "The 'build: .' tells Docker to create an image using the Dockerfile in the current directory.",
     "5": "This mounts the current directory (.) on your computer to /workspace inside the container, so changes you make locally show up immediately in the container.",
-    "7": "The '%%port=4242%%' syntax appears to be a placeholder that gets replaced with an actual port number at runtime; the ':4242' maps that port inside the container to the same port on your computer.",
+    "7": "Maps port 4242 on your computer to port 4242 inside the container, so you can open the application at http://localhost:4242.",
     "9": "This tells Python where to look for importable modules — in this case, the /workspace/scripts folder.",
     "10": "The '>' character means the command continues on the next line(s) as a single multi-line string.",
     "11": "The script makes preview.sh executable with chmod, then 'sleep infinity' keeps the container running indefinitely so you can interact with it."

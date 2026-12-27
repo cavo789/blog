@@ -12,7 +12,7 @@
     "6": "args fournit les variables d'environnement et les arguments qui seront transmis au Dockerfile lors de la construction de l'image Docker.",
     "8": "DOCKER_UID=1000 définit l'identifiant utilisateur Unix qui sera utilisé dans le conteneur; vous devez remplacer 1000 par votre propre UID si vous avez une valeur différente.",
     "9": "DOCKER_GID=1000 définit l'identifiant du groupe Unix pour le conteneur; vous devez remplacer 1000 par votre propre GID si vous avez une valeur différente.",
-    "12": "%%name=php-app%% est un placeholder qui sera remplacé par une valeur réelle lors du déploiement; il sert à nommer le conteneur Docker de manière identifiable.",
+    "12": "Donne au conteneur le nom fixe php-app, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
     "13": "working_dir définit le répertoire de travail par défaut à l'intérieur du conteneur où les commandes s'exécuteront.",
     "16": ".:/opt/behat crée un point de montage qui lie le répertoire courant sur votre machine locale au chemin /opt/behat dans le conteneur, synchronisant ainsi les fichiers du projet."
   }

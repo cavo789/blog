@@ -7,6 +7,6 @@
   "lang": "yaml",
   "summary": "This is a Docker Compose configuration that defines a single service called 'server'. It builds a Docker image from the current directory and exposes port 8080 on your machine to port 80 inside the container, allowing you to access the containerized application through localhost:8080.",
   "explanations": {
-    "6": "The syntax 'host_port:container_port' maps port 8080 on your local machine to port 80 inside the Docker container. The double-percent notation suggests this is a template where 'port' can be substituted with an actual value at runtime."
+    "6": "Maps port 8080 on your computer to port 80 inside the container, so you can open the application at http://localhost:8080."
   }
 }

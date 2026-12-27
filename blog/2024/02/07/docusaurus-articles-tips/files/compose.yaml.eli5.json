@@ -8,7 +8,7 @@
   "textLang": "en",
   "summary": "This is a Docker Compose configuration that sets up a Joomla website with a MySQL database backend. It defines two services: a Joomla container that serves the website on port 8080, and a MySQL container that handles the database, with both containers configured to run with the same user ID and to persist their data on the host machine.",
   "explanations": {
-    "8": "The %% syntax is a template placeholder that gets replaced with an actual port number (8080 in this case) when the compose file is processed — the left side is what the host machine sees, and the right side (80) is the port inside the container.",
+    "8": "Maps port 8080 on your computer to port 80 inside the container, so you can open the application at http://localhost:8080.",
     "13": "This sets the user ID and group ID (1000:1000) that the Joomla container will run as, which helps with file permissions and security instead of running as root.",
     "17": "This mounts a folder from your computer (./site_joomla) into the container's /var/www/html directory, so changes you make to files locally are reflected in the running website.",
     "25": "Like line 13, this runs the MySQL container as user 1000:1000 for security and consistent file ownership with the Joomla service.",

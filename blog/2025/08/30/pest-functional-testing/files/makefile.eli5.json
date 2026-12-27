@@ -12,7 +12,7 @@
     "5": "Same idea as line 4, but for the group ID — this ensures files created inside Docker belong to your actual user group, not root.",
     "7": ".PHONY tells Make that 'build' is not a real filename to create, just a label for a task to run.",
     "10": "The --build-arg flags pass the UID and GID values into the Docker build process so the container can create a user matching your permissions, and --tag gives the resulting image the name 'pestphp'.",
-    "14": "This removes a running Docker container by name, with the %% notation being a Makefile pattern for interpolating a variable (the demo_pest container name).",
+    "14": "Removes the container named demo_pest, even if it is still running (--force).",
     "18": "This starts a new container from the pestphp image, runs it in the background (--detach), mounts the ./tests folder into the container's test directory, and names it demo_pest.",
     "22": "This opens an interactive bash shell inside the running container so you can explore or debug inside it.",
     "26": "This runs the Pest command inside the container, injecting the WEBSITE variable so the tests know which site to test against."

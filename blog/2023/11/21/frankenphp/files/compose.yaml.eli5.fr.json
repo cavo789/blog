@@ -9,7 +9,7 @@
   "summary": "Ce fichier Docker Compose définit deux services : un conteneur Joomla avec FrankenPHP qui expose les ports HTTP et HTTPS, et un conteneur MySQL 8.2 pour la base de données. Les deux services sont connectés via des variables d'environnement et des volumes persistants pour conserver les données.",
   "explanations": {
     "4": "alexandreelise/frankenphp-joomla:hardened-mysql-0.1.1 est l'image Docker qui contient Joomla préconfiguré avec FrankenPHP et le support MySQL.",
-    "7": "%%port=80%% est un placeholder qui sera remplacé par un port réel au moment du lancement — c'est une façon de paramétrer le port sans le coder en dur.",
+    "7": "Relie le port 80 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:80.",
     "11": "JOOMLA_DB_HOST=db utilise le nom du service db comme adresse réseau — Docker Compose résout automatiquement 'db' vers l'adresse IP interne du conteneur MySQL.",
     "16": "joomla:/app/public monte le volume nommé joomla sur le chemin /app/public du conteneur pour persister les fichiers Joomla.",
     "17": "depends_on garantit que le service db est créé et lancé avant joomla, car Joomla a besoin de la base de données.",

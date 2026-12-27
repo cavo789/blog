@@ -6,8 +6,8 @@
   "sourceHash": "d2bfd0be7e6effa5248c700e1cbddbf37b586e0f",
   "lang": "conf",
   "textLang": "fr",
-  "summary": "Ce fichier de configuration définit le port sur lequel le serveur REST écoutera les connexions entrantes. La valeur par défaut est 3000, mais elle peut être remplacée en fournissant une variable d'environnement ou un paramètre nommé restPort au moment du déploiement.",
+  "summary": "Ce fichier de configuration définit le port sur lequel le serveur REST écoute les connexions entrantes : le port 3000.",
   "explanations": {
-    "1": "La syntaxe %% %% indique une variable de substitution : au moment de l'exécution, restPort sera remplacée par sa valeur, ou par 3000 si elle n'est pas définie ailleurs."
+    "1": "Port sur lequel PostgREST écoute : l'API répond sur http://localhost:3000."
   }
 }

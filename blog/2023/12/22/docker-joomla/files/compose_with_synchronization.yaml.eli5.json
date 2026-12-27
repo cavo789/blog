@@ -8,7 +8,7 @@
   "textLang": "en",
   "summary": "This is a Docker Compose configuration that sets up a Joomla content management system with a MySQL database backend. The file defines two services that communicate with each other: a Joomla web service listening on port 8080 and a MySQL database service that Joomla depends on. Both services use volume mounts to persist data and are configured to run with specific user permissions.",
   "explanations": {
-    "1": "The %% syntax with name= and other values are template placeholders that get replaced with actual values when this config is deployed — think of them like fill-in-the-blank fields.",
+    "1": "The name of the Docker Compose project. Docker uses it to group the containers and to prefix what it creates, such as networks and volumes.",
     "8": "This maps port 8080 on your computer to port 80 inside the Joomla container, so you can access Joomla by visiting localhost:8080 in your browser.",
     "12": "The depends_on tells Docker that Joomla shouldn't start until joomladb is running and healthy, ensuring the database is ready before Joomla tries to connect.",
     "16": "This sets the user ID and group ID that the Joomla container runs as — ${UID:-1000} means 'use the UID environment variable if set, otherwise default to 1000', which prevents permission issues when accessing mounted files.",

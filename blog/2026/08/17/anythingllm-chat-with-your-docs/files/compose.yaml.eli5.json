@@ -8,7 +8,7 @@
   "summary": "This is a Docker Compose configuration file that sets up a single service called 'anythingllm', which is an AI application that uses language models. It configures the container to run on port 3001, connects it to an Ollama language model server at a specific IP address, sets up persistent storage, and defines various AI model parameters like embedding settings.",
   "explanations": {
     "7": "cap_add grants Linux kernel capabilities to the container; SYS_ADMIN allows the container elevated system-level permissions it needs to run properly.",
-    "10": "The %% syntax is a placeholder that gets replaced during deployment — it's saying 'map port 3001 inside the container to whatever port number is configured elsewhere'.",
+    "10": "Maps port 3001 on your computer to port 3001 inside the container, so you can open the application at http://localhost:3001.",
     "12": "env_file tells Docker to load environment variables from a .env file, which is where sensitive data like API keys are typically stored separately from this config.",
     "16": "This sets the URL where the anythingllm service can reach the Ollama AI model server — it's pointing to a specific machine on the local network.",
     "26": "VECTOR_DB specifies lancedb as the database for storing embeddings, which are numerical representations of text used for semantic search."

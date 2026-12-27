@@ -7,7 +7,7 @@
   "lang": "yaml",
   "summary": "This is a Docker Compose configuration file that defines a single service called 'counter'. It specifies how to build and run a Docker container for this service, including which image to use and where to mount local files into the container.",
   "explanations": {
-    "5": "The %%name=counter%% is a template variable that gets replaced with the actual service name 'counter' when the file is processed.",
+    "5": "The name of the service. Docker Compose commands use it to point at this container, as in docker compose logs counter.",
     "6": "The 'build: .' tells Docker to build the image using the Dockerfile in the current directory rather than pulling a pre-built image.",
     "12": "This line mounts a folder from your computer (./data) into the container at the /data path, so files persist and can be shared between your machine and the running container."
   }

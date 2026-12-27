@@ -5,8 +5,8 @@
   "source": "tutorial.part2.conf",
   "sourceHash": "d2bfd0be7e6effa5248c700e1cbddbf37b586e0f",
   "lang": "conf",
-  "summary": "This configuration file sets a server port value using a template variable syntax. The double-percent signs indicate a placeholder that will be replaced with the actual port number (3000) at runtime, likely during application startup or deployment.",
+  "summary": "This configuration file sets the port the REST server listens on for incoming connections: port 3000.",
   "explanations": {
-    "1": "The %% symbols surrounding 'restPort=3000' indicate this is a template variable that gets substituted with an actual value. If 'restPort' is defined elsewhere as 3000, this line will become 'server-port = 3000' when the configuration is processed."
+    "1": "The port PostgREST listens on: the API answers at http://localhost:3000."
   }
 }

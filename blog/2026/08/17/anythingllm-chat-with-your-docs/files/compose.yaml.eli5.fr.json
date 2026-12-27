@@ -9,7 +9,7 @@
   "summary": "Ce fichier Docker Compose définit un service appelé anythingllm qui exécute une application LLM. Il configure l'application pour utiliser Ollama comme fournisseur de modèles de langage et d'embeddings, en spécifiant les modèles à utiliser, les chemins d'accès aux services, et les paramètres de stockage et de traitement.",
   "explanations": {
     "7": "cap_add ajoute des capacités Linux au conteneur — SYS_ADMIN permet au conteneur d'effectuer certaines opérations administratives normalement restreintes.",
-    "10": "La notation %%port=3001%% est un placeholder qui sera remplacé à la génération du conteneur ; elle mappe le port 3001 du conteneur vers le même port sur la machine hôte.",
+    "10": "Relie le port 3001 de votre machine au port 3001 du conteneur : l'application s'ouvre sur http://localhost:3001.",
     "15": "LLM_PROVIDER=ollama indique à l'application d'utiliser Ollama comme source pour les modèles de langage.",
     "16": "OLLAMA_BASE_PATH pointe vers l'URL du serveur Ollama qui fournira les modèles linguistiques.",
     "17": "OLLAMA_MODEL_PREF spécifie le modèle Ollama préféré à utiliser — qwen2.5:14b-instruct est une variante de 14 milliards de paramètres optimisée pour les tâches d'instruction.",

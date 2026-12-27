@@ -9,7 +9,7 @@
   "summary": "Ce fichier Docker Compose définit une application multi-conteneurs appelée « tools » composée de trois services : un service web Karakeep qui expose le port 2000, un navigateur Chrome headless configuré avec des options de performance, et un moteur de recherche Meilisearch. Les services communiquent entre eux via un réseau Docker interne et partagent des volumes pour persister les données.",
   "explanations": {
     "7": "La syntaxe ${KARAKEEP_VERSION:-release} signifie « utilise la variable d'environnement KARAKEEP_VERSION si elle existe, sinon utilise la valeur par défaut 'release'».",
-    "12": "%%port=2000%% est un substituteur de template qui sera remplacé par la valeur du port 2000 lors du déploiement ; le port 3000 après les deux-points est le port interne du conteneur.",
+    "12": "Relie le port 2000 de votre machine au port 3000 du conteneur : l'application s'ouvre sur http://localhost:2000.",
     "15": "La syntaxe ${UID:-1000}:${GID:-1000} définit l'utilisateur et le groupe Unix du conteneur, en utilisant les variables d'environnement UID et GID ou les valeurs par défaut 1000 si elles ne sont pas définies.",
     "24": "init: true lance un processus init à l'intérieur du conteneur pour gérer correctement les signaux et les processus orphelins, ce qui est recommandé pour les conteneurs Chrome.",
     "40": "meilisearch:/meili_data crée un volume Docker nommé 'meilisearch' et le monte au chemin /meili_data du conteneur, ce qui permet de persister les données de recherche même après l'arrêt du conteneur."

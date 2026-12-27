@@ -8,7 +8,7 @@
   "textLang": "fr",
   "summary": "Ce fichier Docker Compose définit deux services : un service app qui construit une image locale et expose le port 8000, et un service belgif-lint qui valide un fichier OpenAPI en utilisant Maven. Les volumes permettent de monter le code local et de mettre en cache les dépendances Maven entre les exécutions.",
   "explanations": {
-    "5": "%%port=8000%% est une variable de substitution qui sera remplacée à l'exécution ; elle mappe le port 8000 de la machine hôte au port 80 du conteneur.",
+    "5": "Relie le port 8000 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8000.",
     "7": "./main.py:/code/main.py monte le fichier main.py du répertoire courant à l'intérieur du conteneur au chemin /code/main.py, permettant au conteneur d'accéder et d'exécuter ce fichier.",
     "11": "image: maven:3.9.9-eclipse-temurin-17-alpine spécifie l'image Docker à utiliser pour ce service plutôt que de la construire localement.",
     "13": "Le suffixe :ro signifie read-only, montant le répertoire courant en lecture seule pour éviter que le conteneur ne modifie les fichiers originaux.",

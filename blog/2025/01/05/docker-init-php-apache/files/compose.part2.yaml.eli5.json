@@ -7,7 +7,7 @@
   "lang": "yaml",
   "summary": "This Docker Compose configuration defines two services: a web server that builds from the current directory and a PostgreSQL database. The server depends on the database being healthy before starting, and they communicate through defined ports and volumes. Sensitive database credentials are managed through Docker secrets rather than plain environment variables.",
   "explanations": {
-    "6": "The double percent signs with 'port=' syntax appears to be a templating placeholder that gets replaced with an actual port number (defaulting to 8080) at runtime; the format maps that external port to the container's port 80.",
+    "6": "Maps port 8080 on your computer to port 80 inside the container, so you can open the application at http://localhost:8080.",
     "8": "This tells Docker Compose that the 'server' service should not start until the 'db' service is running and reports itself as healthy.",
     "15": "This mounts a Docker secret (sensitive data stored separately from the image) into the container so the database password can be read securely without being hardcoded.",
     "17": "This creates a named volume called 'db-data' and mounts it to the PostgreSQL data directory, so database files persist even if the container stops or restarts.",

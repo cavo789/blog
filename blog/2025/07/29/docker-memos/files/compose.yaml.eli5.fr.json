@@ -10,7 +10,7 @@
   "explanations": {
     "7": "init: true lance un processus init à l'intérieur du conteneur, ce qui gère correctement les signaux et évite l'accumulation de processus orphelins.",
     "8": "Les variables ${UID:-1000} et ${GID:-1000} utilisent les identifiants utilisateur et groupe de la machine hôte (ou par défaut 1000 si non définis), ce qui permet au conteneur d'accéder aux fichiers avec les bonnes permissions.",
-    "10": "Le format %%port=5230%% est un substitution de template, probablement remplacée avant le déploiement par un port réel, tandis que :5230 expose ce port sur le conteneur.",
+    "10": "Relie le port 5230 de votre machine au port 5230 du conteneur : l'application s'ouvre sur http://localhost:5230.",
     "13": "unless-stopped signifie que le conteneur redémarrera automatiquement après un arrêt, sauf s'il a été arrêté manuellement par l'utilisateur."
   }
 }

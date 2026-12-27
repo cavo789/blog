@@ -6,10 +6,10 @@
   "sourceHash": "2c53558c7e0ceaebf9410410df35351392feeb57",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit une application Joomla avec deux services : un conteneur Joomla qui expose le port 8080 et dépend d'une base de données MariaDB. Les deux services utilisent des variables de substitution (%%name%%, %%port%%, %%dbPassword%%) pour permettre la personnalisation lors du déploiement.",
+  "summary": "Ce fichier Docker Compose définit une application Joomla avec deux services : un conteneur Joomla qui expose le port 8080 et dépend d'une base de données MariaDB. Le nom du projet, le port et le mot de passe sont les valeurs à adapter à votre cas.",
   "explanations": {
-    "1": "%%name=kingsbridge%% est une variable de substitution avec une valeur par défaut; elle sera remplacée par la valeur réelle lors de l'exécution, ce qui permet de paramétrer le nom du projet.",
-    "9": "%%port=8080%% mappe le port 8080 de la machine hôte au port 80 du conteneur Joomla; c'est ainsi que tu accèderas à l'application depuis ton navigateur.",
+    "1": "Nom du projet Docker Compose. Docker s'en sert pour regrouper les conteneurs et pour préfixer les ressources qu'il crée, comme les réseaux et les volumes.",
+    "9": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "11": "JOOMLA_DB_HOST=joomladb indique au conteneur Joomla le nom du service de base de données auquel se connecter; Docker résout automatiquement ce nom en adresse IP interne.",
     "13": "depends_on établit un ordre de démarrage: le service joomla attendra que joomladb soit lancé avant de démarrer.",
     "18": "mariadb:11.4 spécifie la version exacte de l'image MariaDB à utiliser, assurant une reproductibilité du déploiement."

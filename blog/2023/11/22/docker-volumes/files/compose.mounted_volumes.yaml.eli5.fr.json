@@ -8,7 +8,7 @@
   "textLang": "fr",
   "summary": "Ce fichier Docker Compose définit un service nommé 'counter' qui construit une image à partir du répertoire courant, la nomme 'demo/counter', et monte un volume pour persister les données entre les redémarrages du conteneur.",
   "explanations": {
-    "5": "%%name=counter%% est une variable de substitution qui sera remplacée par la valeur 'counter' — c'est ainsi que le service reçoit son nom.",
+    "5": "Nom du service. Les autres commandes Docker Compose s'en servent pour le désigner, comme docker compose logs counter.",
     "12": "Cette ligne monte le répertoire ./data de ta machine hôte dans le répertoire /data du conteneur, ce qui permet au conteneur de lire et écrire des données qui persisteront même après son arrêt."
   }
 }

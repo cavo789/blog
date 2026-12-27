@@ -11,6 +11,6 @@
     "9": "PUID sets the user ID that the container process runs as; the ${USER_ID:-1000} syntax means 'use the USER_ID variable if it's defined, otherwise default to 1000'.",
     "10": "PGID does the same thing for the group ID, allowing the container to have the same file permissions as the host system.",
     "13": "This mounts the ./config folder from your computer into the /config folder inside the container, so configuration changes persist even if the container is recreated.",
-    "15": "%%port=80%% is a template variable that will be replaced with an actual port number when this file is processed; it maps that external port to port 80 inside the container."
+    "15": "Maps port 80 on your computer to port 80 inside the container, so you can open the application at http://localhost:80."
   }
 }

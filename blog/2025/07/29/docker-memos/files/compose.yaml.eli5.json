@@ -9,7 +9,7 @@
   "explanations": {
     "7": "The 'init: true' setting ensures that the container uses an init process to properly handle signals and clean up child processes, preventing zombie processes from accumulating.",
     "8": "This sets the user ID and group ID that the container runs as; it uses environment variables UID and GID if available, otherwise defaults to 1000 for both, which is a common unprivileged user ID.",
-    "10": "The '%%port=5230%%' syntax is a template variable that gets replaced with the actual port number during deployment; the right side (5230) is the internal port the application listens on.",
+    "10": "Maps port 5230 on your computer to port 5230 inside the container, so you can open the application at http://localhost:5230.",
     "13": "The 'unless-stopped' restart policy means the container will automatically restart if it crashes, but won't restart if you explicitly stop it."
   }
 }

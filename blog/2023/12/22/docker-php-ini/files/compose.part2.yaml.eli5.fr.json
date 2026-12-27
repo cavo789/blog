@@ -8,7 +8,7 @@
   "textLang": "fr",
   "summary": "Ce fichier Docker Compose définit deux services : un conteneur Joomla qui expose le port 8080 et se connecte à une base de données MySQL, et un conteneur MySQL 8.4 qui fournit la base de données. Les deux services redémarrent automatiquement en cas de problème.",
   "explanations": {
-    "6": "%%port=8080%% est un placeholder qui sera remplacé par la valeur du port réel ; le mappage :80 signifie que le port 80 interne du conteneur est exposé sur ce port.",
+    "6": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
     "13": "Ce volume monte le fichier php.ini de votre machine locale dans le conteneur pour personnaliser la configuration PHP sans modifier l'image."
   }
 }

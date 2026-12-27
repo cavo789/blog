@@ -7,7 +7,7 @@
   "lang": "bash",
   "summary": "This script logs into an Oracle database as a system administrator and runs SQL initialization scripts. It connects to a specific pluggable database (a partition within Oracle) and executes two SQL files that create and populate a human resources schema, then commits the changes.",
   "explanations": {
-    "3": "The sqlplus command connects to Oracle database using sys credentials. The -S flag runs it silently without the banner. The double-percent placeholders (%%port%%, %%cdb%%, etc.) are template variables that get replaced at runtime. AS SYSDBA gives administrative privileges. The <<EOF starts a 'here document' — everything until EOF is fed as input to sqlplus.",
+    "3": "sqlplus -S connects to Oracle in silent mode, without the banner, as the sys account on the ORCLCDB database (port 1521). AS SYSDBA gives administrative privileges, and <<EOF feeds every following line to sqlplus, up to EOF.",
     "4": "This SQL command tells Oracle to use a specific pluggable database (a sub-database) for subsequent commands; it's like changing directories before running files.",
     "6": "The @ symbol in sqlplus means 'execute this SQL file'. This runs the first script to create the database schema structure.",
     "7": "This executes the second SQL file to fill that schema with test data."

@@ -7,7 +7,7 @@
   "lang": "yaml",
   "summary": "This is a Docker Compose configuration that defines two services: an app service built from the current directory that exposes port 8000, and a belgif-lint service that runs Maven to validate an OpenAPI specification file. The belgif-lint service uses a shell to run a Maven command while filtering out noisy warning messages from the output.",
   "explanations": {
-    "5": "The double percent signs around 'port=8000' indicate this is a template variable that will be replaced with an actual port number at runtime, then mapped to port 80 inside the container.",
+    "5": "Maps port 8000 on your computer to port 80 inside the container, so you can open the application at http://localhost:8000.",
     "7": "This mounts the main.py file from your local machine into the running container at /code/main.py, so changes you make locally are immediately reflected in the container.",
     "11": "This specifies a pre-built Docker image (Maven with Java 17) instead of building from a Dockerfile, which is faster than building from scratch.",
     "13": "The ':ro' suffix means 'read-only', so the container can read your local files but cannot modify them.",

@@ -9,7 +9,7 @@
   "summary": "Ce fichier Docker Compose définit un service nommé docusaurus qui construit une image à partir du Dockerfile du répertoire courant. Le service expose le port 443 et exécute une commande sleep infinity pour rester actif en arrière-plan.",
   "explanations": {
     "7": "La variable TARGET est remplacée par sa valeur d'environnement, ou par 'development' par défaut si elle n'existe pas.",
-    "9": "%%name=docusaurus%% est une variable de substitution qui sera remplacée par le nom du service ou du projet lors du lancement du conteneur.",
+    "9": "Donne au conteneur le nom fixe docusaurus, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
     "13": "Cette commande garde le conteneur actif indéfiniment ; sans elle, le conteneur s'arrêterait immédiatement après son démarrage."
   }
 }
