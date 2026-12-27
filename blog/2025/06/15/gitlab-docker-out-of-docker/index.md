@@ -14,6 +14,9 @@ tags:
 language: en
 review_date: 2026-07-30
 blueskyRecordKey: 3lun2kg2vmk2r
+updates:
+  - date: 2026-12-27
+    note: "Updated the Docker image from 28.1.1 to 29."
 ---
 ![GitLab - Running Docker-out-of-Docker in your CI](/img/v2/gitlab.webp)
 

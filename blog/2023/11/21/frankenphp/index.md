@@ -13,6 +13,8 @@ tags:
   - php
 language: en
 updates:
+  - date: 2026-12-27
+    note: "Added a warning: the FrankenPHP + Joomla image is no longer available."
   - date: 2025-01-12
     note: "Docker image available on hub.docker.com"
   - date: 2026-07-30
@@ -25,6 +27,11 @@ updates:
 <TLDR>
 This article tries out FrankenPHP, a modern PHP application server claimed to be up to 3.5x faster than PHP-FPM, by running a ready-made Joomla setup (by Alexandre Elisé) via `docker compose pull && docker compose up`. It walks through the slow first-run MySQL connection warmup and accessing the resulting HTTPS Joomla site on a dynamically assigned port.
 </TLDR>
+
+<AlertBox variant="warning" title="This setup no longer works as written">
+The Docker image used below, `alexandreelise/frankenphp-joomla:hardened-mysql-0.1.1`, is no longer available on Docker Hub, and [its project](https://github.com/alexandreelise/frankenphp-joomla) has not changed since March 2024. The article stays online for its explanations. To get a Joomla site running today, follow <Link to="/blog/docker-joomla">Create your Joomla website using Docker</Link>.
+
+</AlertBox>
 
 Based on [their documentation](https://speakerdeck.com/dunglas/the-php-revolution-is-underway-frankenphp-1-dot-0-beta), [FrankenPHP](https://frankenphp.dev/) is 3.5 times faster than PHP FPM. It has reached a stable release since, and it's certainly worth playing with when developing locally.
 

@@ -1,6 +1,6 @@
 services:
   web:
-    image: nginx:1.25
+    image: nginx:1.30
     ports:
       - "8080:80"
     environment:

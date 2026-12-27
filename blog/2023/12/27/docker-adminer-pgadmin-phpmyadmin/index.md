@@ -11,6 +11,9 @@ tags:
   - docker
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-27
+    note: "The sample output now shows MySQL 8.4, as in the Joomla article."
 ---
 ![Using Adminer, pgadmin or phpmyadmin to access your Docker database container](/img/v2/database_admin.webp)
 

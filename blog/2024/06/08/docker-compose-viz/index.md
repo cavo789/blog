@@ -12,6 +12,8 @@ tags:
   - docker
 language: en
 updates:
+  - date: 2026-12-27
+    note: "Updated PostgreSQL to version 17 in the sample files."
   - date: 2025-05-14
     note: Adding the `--format` flag
 ---

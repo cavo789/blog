@@ -2,7 +2,7 @@ name: yourprojectname
 
 services:
   joomla:
-    image: joomla:6.0.1-php8.3-apache
+    image: joomla:6.2.2-php8.4-apache
     container_name: %%name=kingsbridge%%-app
     restart: always
     ports:
@@ -18,7 +18,7 @@ services:
       - ./site_joomla:/var/www/html
 
   joomladb:
-    image: mysql:8.0.13
+    image: mysql:8.4
     container_name: %%name=kingsbridge%%-db
     restart: always
     environment:

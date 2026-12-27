@@ -13,6 +13,9 @@ tags:
   - joomla
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-27
+    note: "Updated MySQL from 8.0.13 to 8.4."
 ---
 ![Update php.ini when using a Docker image](/img/v2/docker_tips.webp)
 

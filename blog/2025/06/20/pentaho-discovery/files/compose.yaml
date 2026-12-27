@@ -2,7 +2,7 @@ name: pentaho
 
 services:
   postgres:
-    image: postgres:9-alpine
+    image: postgres:17-alpine
     hostname: postgresql
     environment:
       - DATABASE_HOST=postgresql
@@ -18,7 +18,7 @@ services:
       - pentaho
 
   pgadmin:
-    image: dpage/pgadmin4:6.12
+    image: dpage/pgadmin4:9.20
     hostname: pgadmin
     ports:
       - "%%port_pgadmin=8080%%:80"

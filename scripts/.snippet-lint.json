@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T18:06:37.659Z",
+  "generatedAt": "2026-12-27T18:18:22.123Z",
   "excluded": {
     "blog/2024/03/02/vscode-tabnine/files/customer.php": "deliberately unfinished: the article's subject is what Tabnine predicts next",
     "blog/2024/07/28/linux-compare-two-versions-of-the-same-script/files/console_v2.part2.sh": "outline: empty function bodies, the article shows the structure not the implementation",
@@ -1990,19 +1990,19 @@
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/compose_joomla_5.3.3.yaml": {
-      "hash": "ca9dfb197ef34f401fefd8b604cece5df11c83db",
+      "hash": "08f8817eabfd4059d3aedeef3a121e02ba26e3dd",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/compose_joomla_latest.yaml": {
-      "hash": "f55755295783fc6a7d9449d0fb9599503ceed677",
+      "hash": "ceb0bbbc32b764ada0751c8a0d735b4fc6accfd8",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/compose_mariadb.yaml": {
-      "hash": "aaec6cedb53189c9c5f9beacba7167d91819921d",
+      "hash": "2c53558c7e0ceaebf9410410df35351392feeb57",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -2014,7 +2014,7 @@
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/compose_postgres.yaml": {
-      "hash": "085c6bca1678522851c03fff8136830d2118e612",
+      "hash": "471ef58baaac72410eeced2de8b43484c4865b5e",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -2038,7 +2038,7 @@
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/compose_with_synchronization.yaml": {
-      "hash": "0c11f7e975a88b599b1a43e86e2464e4ade31739",
+      "hash": "0a3988f2e7d6b28c0068288182ad62548e9d7dd0",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -2050,7 +2050,7 @@
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/final_compose.yaml": {
-      "hash": "54b3fe9c5296711516b623b69e500e942a661e9e",
+      "hash": "c9483fad612eed85566d049879236110d6e324b3",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -2070,14 +2070,14 @@
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/terminal-11.txt": {
-      "hash": "78ee23b92c168d04a47abf465f6d13eac828f723",
+      "hash": "74c75e32d6f311079a199ac606cc21a9d98eb6c5",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/terminal-12.txt": {
-      "hash": "f734446b69ce21a51dcc1456963e95a6894b5aec",
+      "hash": "62896ef4ea1ad455ce272416ba7f8526c27ca075",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -2154,7 +2154,7 @@
       "diagnostics": []
     },
     "blog/2023/12/22/docker-joomla/files/terminal-9.txt": {
-      "hash": "78ee23b92c168d04a47abf465f6d13eac828f723",
+      "hash": "74c75e32d6f311079a199ac606cc21a9d98eb6c5",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -2168,13 +2168,13 @@
       "diagnostics": []
     },
     "blog/2023/12/22/docker-php-ini/files/compose.part2.yaml": {
-      "hash": "9fc02e9070cb428786250757706cde66cefdf223",
+      "hash": "b873442771b58d53d55d334556a66438ca1c8fa1",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
     },
     "blog/2023/12/22/docker-php-ini/files/compose.yaml": {
-      "hash": "d3843f2fc9dd469a188f150e3c83832be91664aa",
+      "hash": "e9ac42943e2f436c798ae9d976692e357fee6d3f",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -2250,7 +2250,7 @@
       "diagnostics": []
     },
     "blog/2023/12/27/docker-adminer-pgadmin-phpmyadmin/files/terminal-1.txt": {
-      "hash": "aebc55c5a79d6561dbb712415246b419940d5f71",
+      "hash": "da886071dd19657687683f8149df8a5c07930b61",
       "language": null,
       "linter": null,
       "unsupportedReason": ".txt — no linter wired",
@@ -2726,7 +2726,7 @@
       "diagnostics": []
     },
     "blog/2024/02/07/docusaurus-articles-tips/files/compose.yaml": {
-      "hash": "240873f9f93fd3f331df5299997ccc53d08943d1",
+      "hash": "a6d1d933bac952866dc9e03b1f2fb159f650b4f0",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -3056,19 +3056,19 @@
       "diagnostics": []
     },
     "blog/2024/03/23/docker-health-condition/files/compose.part2.yaml": {
-      "hash": "f1b33bf19973245b481fea3cf1d95e83d1841344",
+      "hash": "7764cf828a7f9db2e22ad77df6cb646822f89b4d",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
     },
     "blog/2024/03/23/docker-health-condition/files/compose.part3.yaml": {
-      "hash": "f91d18363b23d0a42badacd2ce24df2a66cbae5e",
+      "hash": "9edfb24ae675bade262b97802ff9a2baca0b4e9f",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
     },
     "blog/2024/03/23/docker-health-condition/files/compose.yaml": {
-      "hash": "4bbadc3bc31470f80e9ad23b7673e30605165c78",
+      "hash": "474a9e54f6ef12da2dc26267813a0e0c1559f9a2",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -3389,13 +3389,13 @@
       "diagnostics": []
     },
     "blog/2024/06/08/docker-compose-viz/files/compose.part2.yaml": {
-      "hash": "91cb41c749f1695735a59fb28df29a63cc8804ca",
+      "hash": "fb04fc833eacbc3c644cceee32b347161f1a3f0f",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
     },
     "blog/2024/06/08/docker-compose-viz/files/compose.yaml": {
-      "hash": "ea3cd65d9e96c0754ebe1ebaf6526bd991b153f3",
+      "hash": "68dffb29cdaf7b33802a4e2b9fbc496423f29ae6",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -6283,7 +6283,7 @@
       "diagnostics": []
     },
     "blog/2025/06/15/gitlab-docker-out-of-docker/files/.gitlab-ci.yml.part2": {
-      "hash": "0fdc604c697eddd98b3ee74b585edee6bf7fe523",
+      "hash": "65ce41e102cbf24b8679d4e587fbddbf59c9a096",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -6317,7 +6317,7 @@
       "diagnostics": []
     },
     "blog/2025/06/20/pentaho-discovery/files/compose.yaml": {
-      "hash": "09ae70c247c81e671bede9401da476bf94f1a29c",
+      "hash": "d938c6b7ca9a232d9eacef4dcb1be042ddb1d76d",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -6506,8 +6506,15 @@
       "unsupportedReason": ".bats — no linter wired",
       "diagnostics": []
     },
+    "blog/2025/07/18/docker-karakeep/files/.env": {
+      "hash": "ded64ace505afada3bca247ad803ee9445ce17b5",
+      "language": null,
+      "linter": null,
+      "unsupportedReason": "no extension and no shebang — fragment meant to be sourced",
+      "diagnostics": []
+    },
     "blog/2025/07/18/docker-karakeep/files/compose.yaml": {
-      "hash": "d397c66dcddd951b2f2033336615b761bae97c63",
+      "hash": "a878099bc4da91323a29b849c1835040d04e87a8",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
@@ -9608,13 +9615,13 @@
       "diagnostics": []
     },
     "blog/2026/10/19/linux-yq/files/compose.yaml": {
-      "hash": "3d143204d1f6fb8432fa33d10e6284da69bd7d71",
+      "hash": "7f45bd0f865b777f54e8117b36e5d054ec02aaff",
       "language": "yaml",
       "linter": "yamllint",
       "diagnostics": []
     },
     "blog/2026/10/19/linux-yq/files/Dockerfile": {
-      "hash": "679d97fe4752af1d7614640bcb9e26b9b32f0cad",
+      "hash": "6f85d32f576a12e8124f4e4905a00a34bbc3b189",
       "language": "dockerfile",
       "linter": "hadolint",
       "diagnostics": [

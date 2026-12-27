@@ -12,6 +12,8 @@ tags:
   - markdown
 language: en
 updates:
+  - date: 2026-12-27
+    note: "Updated MySQL from 8.0.13 to 8.4 in the sample compose.yaml."
   - date: 2025-09-13
     note: Add Highlight component
 blueskyRecordKey: 3lyqe2y7uvc2a

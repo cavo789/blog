@@ -303,3 +303,16 @@ left off. Do not edit manually — maintained by the `/freshness` skill.
 | 2026-12-27 | oracle-dotnet-nodejs-php-python | oracle | MINOR | .NET 10, Node 24, PHP image repaired (8.5, pecl gone from 8.6); all four replayed against Oracle Free. updates: entry added. |
 | 2026-12-27 | running-docusaurus-with-docker | docusaurus | MINOR | Node 20→24, production image built from a fresh site. updates: entry added. |
 | 2026-12-27 | docker-python-mermaid | doc-as-code | MINOR | Node 20→24, image rebuilt, mmdc starts. updates: entry added. |
+| 2026-12-27 | docker-joomla | joomla | MINOR | MySQL 8.4, MariaDB 11.4, PostgreSQL 17, Joomla 6.2.2; CLI install replayed on each database. updates: entry added. |
+| 2026-12-27 | docker-php-ini | php | MINOR | MySQL 8.0.13→8.4. updates: entry added. |
+| 2026-12-27 | docusaurus-articles-tips | docusaurus | MINOR | MySQL 8.0.13→8.4 in the sample. updates: entry added. |
+| 2026-12-27 | docker-health-condition | docker | MINOR | MySQL 8.0.13→8.4, healthcheck verified. updates: entry added. |
+| 2026-12-27 | docker-compose-viz | docker | MINOR | PostgreSQL 9.4 and 16.0→17; the diagrams show no version. updates: entry added. |
+| 2026-12-27 | gitlab-docker-out-of-docker | gitlab | MINOR | docker 28.1.1→29, not replayed in GitLab. updates: entry added. |
+| 2026-12-27 | pentaho-discovery | database | MINOR | PostgreSQL 9→17, pgAdmin 6.12→9.20, both start; Pentaho itself not replayed (download behind a form). updates: entry added. |
+| 2026-12-27 | docker-karakeep | self-hosted | MINOR | Official Chrome and Meilisearch images, missing .env added, stack replayed. updates: entry added. |
+| 2026-12-27 | linux-yq | linux | MINOR | nginx 1.25→1.30, demo image rebuilt. updates: entry added. |
+| 2026-12-27 | frankenphp-docker-joomla | joomla | CRITICAL | Docker image removed from Docker Hub, project unchanged since March 2024: warning added, not repaired. |
+| 2026-12-27 | docker-limesurvey | docker | OK | MySQL 5.7 pinned on purpose, already covered by a warning. |
+| 2026-12-27 | ollama-ai-diagram | ai | OK | PostgreSQL 16 and Redis 7 are shown in the rendered diagram and still supported. |
+| 2026-12-27 | docker-joomla-part-2 | joomla | OK | Joomla 5.2 and MySQL 8.4.2 match the captured outputs; both branches still supported. |

@@ -1,5 +1,5 @@
 services:
   joomla:
-    image: joomla:5.3.3-php8.2-apache
+    image: joomla:6.2.2-php8.4-apache
 
 [...]

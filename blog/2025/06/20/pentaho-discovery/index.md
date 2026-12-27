@@ -14,6 +14,9 @@ tags:
 language: en
 review_date: 2026-07-30
 blueskyRecordKey: 3lumzwwoqsc2r
+updates:
+  - date: 2026-12-27
+    note: "Updated PostgreSQL from 9 to 17 and pgAdmin from 6.12 to 9.20; the pgAdmin screenshots still show the older version."
 ---
 ![Discovering Pentaho, an ETL program](/img/v2/etl.webp)
 

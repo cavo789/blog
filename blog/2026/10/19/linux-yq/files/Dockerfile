@@ -22,7 +22,7 @@ RUN mkdir -p /root/demo
 RUN printf '%s\n' \
     'services:' \
     '  web:' \
-    '    image: nginx:1.25' \
+    '    image: nginx:1.30' \
     '    ports:' \
     '      - "8080:80"' \
     '    environment:' \

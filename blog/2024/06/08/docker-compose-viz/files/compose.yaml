@@ -7,4 +7,4 @@ services:
       - joomladb
 
   joomladb:
-    image: postgres:16.0-alpine
+    image: postgres:17-alpine

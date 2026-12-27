@@ -15,7 +15,7 @@ services:
 
   joomladb:
     // highlight-next-line
-    image: mariadb:11.1.2
+    image: mariadb:11.4
     container_name: %%name=kingsbridge%%-db
     restart: always
     environment:
