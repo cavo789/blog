@@ -63,21 +63,22 @@ repos:
         exclude: '^(\.claude/|\.github/|\.todos/|\.unpublished/|api|src/components/.+/readme\.md|plugins/.+/readme\.md|\scripts/|README\.md$|\.unpublished/.+/files/)'
 
   # ── JS/TS linting and formatting ─────────────────────────────────────────
-  # Both check the whole tree, with a cache in node_modules/.cache (a persistent volume).
+  # Both check the whole tree, with a cache in ~/.cache/pre-commit (the pre-commit-cache volume).
+  # Not in node_modules/.cache: `yarn clear` deletes that folder.
   # The cache name carries a hash of yarn.lock: eslint-plugin-react does not expose its version,
   # so ESLint alone would keep serving stale verdicts after an upgrade of that plugin.
   - repo: local
     hooks:
       - id: eslint
         name: ESLint (JS/TS)
-        entry: bash -c 'yarn --silent lint:js --cache --cache-strategy content --cache-location "node_modules/.cache/eslint/$(sha1sum < yarn.lock | cut -c1-12)/"'
+        entry: bash -c 'yarn --silent lint:js --cache --cache-strategy content --cache-location "$HOME/.cache/pre-commit/eslint/$(sha1sum < yarn.lock | cut -c1-12)/"'
         language: system
         pass_filenames: false
         files: '\.(js|jsx|mjs|cjs|ts|tsx)$'
 
       - id: prettier
         name: Prettier (format check)
-        entry: bash -c 'yarn --silent format:check --cache --cache-strategy content --cache-location "node_modules/.cache/prettier/$(sha1sum < yarn.lock | cut -c1-12)"'
+        entry: bash -c 'yarn --silent format:check --cache --cache-strategy content --cache-location "$HOME/.cache/pre-commit/prettier/$(sha1sum < yarn.lock | cut -c1-12)"'
         language: system
         pass_filenames: false
         files: '\.(js|jsx|mjs|cjs|ts|tsx|css|json)$'
