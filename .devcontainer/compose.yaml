@@ -20,6 +20,10 @@ services:
       - vscode-extensions:/home/node/.vscode-server/extensions
       - yarn-cache:/home/node/.cache/yarn/v6
       - claude-config:/home/node/.claude
+      # Never the whole ~/.ssh: private keys stay on the host, VS Code forwards the SSH agent.
+      # Declared here and not in devcontainer.json, whose `readonly` is dropped with Compose.
+      - ${HOME}/.ssh/config:/home/node/.ssh/config:ro
+      - ${HOME}/.ssh/known_hosts:/home/node/.ssh/known_hosts:ro
     ports:
       - "3000:3000"
     # `default` keeps languagetool reachable; `avonture` is the network shared with Traefik

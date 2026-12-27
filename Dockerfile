@@ -135,7 +135,8 @@ RUN set -eux && \
         "${HOME_FOLDER}/.vscode-server/extensions" \
         "${HOME_FOLDER}/.vscode-server/data/Machine" \
         "${HOME_FOLDER}/.cache/yarn/v6" \
-        "${HOME_FOLDER}/.claude"
+        "${HOME_FOLDER}/.claude" && \
+    mkdir -p -m 700 "${HOME_FOLDER}/.ssh"
 
 # Copy package manifests from dependencies stage (node_modules are supplied at runtime via named volume)
 COPY --chown="${OS_USERNAME}":"${OS_USERNAME}" --from=dependencies "${APP_HOME}"/package.json "${APP_HOME}"/package-*.* "${APP_HOME}"/yarn*.* ./
