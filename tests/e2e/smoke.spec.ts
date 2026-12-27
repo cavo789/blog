@@ -70,6 +70,16 @@ for (const route of loadRoutes()) {
       route.fulfill({ status: 204 }),
     );
 
+    // /repositories calls the GitHub API, whose anonymous quota is shared by every job behind the
+    // same CI runner address: once exhausted it answers 403, whatever the state of the site.
+    await page.route("https://api.github.com/**", (route) =>
+      route.fulfill({
+        status: 200,
+        headers: { "access-control-allow-origin": "*" },
+        json: [],
+      }),
+    );
+
     const response = await page.goto(route, { waitUntil: "networkidle" });
     expect(response?.ok(), `${route} did not respond with a 2xx status`).toBeTruthy();
 

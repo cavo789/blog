@@ -118,6 +118,11 @@ export default function GithubProjects({ username }: Props): JSX.Element {
         const response = await fetch(
           `https://api.github.com/users/${username}/repos?per_page=${perPage}&page=${page}`,
         );
+        // A refusal (403 once the anonymous quota is spent) also carries a JSON body: without this
+        // check it reads as "no more repos" and an empty list is cached for 24 hours.
+        if (!response.ok) {
+          throw new Error(`GitHub API answered ${response.status}`);
+        }
         const data = await response.json();
         if (data.length > 0) {
           allRepos.push(...data);
