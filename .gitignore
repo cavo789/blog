@@ -20,6 +20,9 @@
 build-verify
 .cache-loader
 
+# Personal Claude Code settings, one copy per machine
+/.claude/settings.local.json
+
 # Misc
 /.env
 /api/.env
