@@ -35,25 +35,30 @@ export default function SearchBar() {
   // <TranslationCoverage />.
   const count = isDefaultLocale ? navIndex?.meta?.articleCount : undefined;
 
+  const label = count
+    ? translate(
+        { id: "theme.searchBar.withCount", message: "Search {count} articles…" },
+        { count },
+      )
+    : translate({ id: "theme.searchBar.empty", message: "Search…" });
+
+  const shortcut = isMac() ? "⌘K" : "Ctrl K";
+
   return (
     <button
       type="button"
       className={styles.button}
       onClick={() => openPalette()}
-      aria-label={translate({ id: "theme.searchBar.ariaLabel", message: "Search" })}
+      // The placeholder is hidden on narrow screens, so the name cannot come from the content
+      // alone — but it has to be the same words, for a reader who says what they see.
+      aria-label={`${label} ${shortcut}`}
+      aria-keyshortcuts="Control+K Meta+K"
     >
       <span className={styles.icon} aria-hidden="true">
         🔍
       </span>
-      <span className={styles.placeholder}>
-        {count
-          ? translate(
-              { id: "theme.searchBar.withCount", message: "Search {count} articles…" },
-              { count },
-            )
-          : translate({ id: "theme.searchBar.empty", message: "Search…" })}
-      </span>
-      <span className={styles.shortcut}>{isMac() ? "⌘K" : "Ctrl K"}</span>
+      <span className={styles.placeholder}>{label}</span>
+      <span className={styles.shortcut}>{shortcut}</span>
     </button>
   );
 }

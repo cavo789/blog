@@ -57,14 +57,9 @@ export default function SeriesPosts({
       <Details
         summaryClassName={styles.seriesIntro}
         label={
-          <Translate
-            id="blog.seriesPosts.intro"
-            values={{
-              seriesLink: (
-                <Link href={`/series/${createSlug(series)}`}>{seriesLabel}</Link>
-              ),
-            }}
-          >
+          // Plain text on purpose: a link inside <summary> is a control nested in a control.
+          // The link to the series page is the last line of the content instead.
+          <Translate id="blog.seriesPosts.intro" values={{ seriesLink: seriesLabel }}>
             {"This article is part of the {seriesLink} series:"}
           </Translate>
         }
@@ -91,6 +86,9 @@ export default function SeriesPosts({
             );
           })}
         </ul>
+        <Link className={styles.seriesLink} href={`/series/${createSlug(series)}`}>
+          <Translate id="blog.seriesPosts.viewSeries">View the series page</Translate>
+        </Link>
       </Details>
     </div>
   );

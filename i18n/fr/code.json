@@ -219,6 +219,9 @@
   "blog.seriesPosts.intro": {
     "message": "Cet article fait partie de la série {seriesLink} :"
   },
+  "blog.seriesPosts.viewSeries": {
+    "message": "Voir la page de la série"
+  },
   "blog.seriesStats.summary": {
     "message": "Un ensemble de {seriesCount} séries · {articleCount} articles au total"
   },
@@ -701,14 +704,8 @@
   "blog.reaction.question": {
     "message": "Cet article vous a-t-il été utile ?"
   },
-  "blog.reaction.yes.ariaLabel": {
-    "message": "Oui, cet article m'a été utile"
-  },
   "blog.reaction.yes": {
     "message": "Utile"
-  },
-  "blog.reaction.no.ariaLabel": {
-    "message": "Non, cet article ne m'a pas été utile"
   },
   "blog.reaction.no": {
     "message": "Pas vraiment"
@@ -716,14 +713,8 @@
   "blog.triedIt.question": {
     "message": "Avez-vous suivi les étapes de cet article ?"
   },
-  "blog.triedIt.yes.ariaLabel": {
-    "message": "Oui, j'ai essayé et ça a marché"
-  },
   "blog.triedIt.yes": {
     "message": "Ça a marché !"
-  },
-  "blog.triedIt.no.ariaLabel": {
-    "message": "Non, ça n'a pas marché pour moi"
   },
   "blog.triedIt.no": {
     "message": "Ça n'a pas marché"
@@ -829,9 +820,6 @@
   },
   "blog.breadcrumb.home": {
     "message": "Accueil"
-  },
-  "theme.searchBar.ariaLabel": {
-    "message": "Rechercher"
   },
   "theme.searchBar.withCount": {
     "message": "Rechercher dans {count} articles…"
@@ -1285,14 +1273,8 @@
   "bluesky.likes.personTitle": {
     "message": "{name} (@{handle}) {actions} ce post"
   },
-  "bluesky.post.ariaLabel": {
-    "message": "Voir le post sur Bluesky"
-  },
   "bluesky.post.label": {
     "message": "Aimer, partager ou commenter sur Bluesky"
-  },
-  "bluesky.share.ariaLabel": {
-    "message": "Partager ce post sur Bluesky"
   },
   "bluesky.share.label": {
     "message": "Partager sur Bluesky"

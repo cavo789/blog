@@ -76,13 +76,20 @@
   color: var(--mk-primary);
 }
 
+.seriesLink {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
 .currentPost {
   font-weight: 700;
   color: var(--mk-primary);
 }
 
 .currentPostDimmed {
-  opacity: 0.6;
+  opacity: 0.75;
 }
 
 /*

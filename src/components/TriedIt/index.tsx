@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, type JSX } from "react";
+import { useState, useEffect, useCallback, useId, type JSX } from "react";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import styles from "./styles.module.css";
@@ -17,6 +17,8 @@ interface Counts {
 
 export default function TriedIt({ metadata }: Props): JSX.Element | null {
   const { siteConfig } = useDocusaurusContext();
+  // The visible text names each button; the question gives the group its context.
+  const questionId = useId();
   const slug = metadata?.permalink?.replace(/^\/|\/$/g, "") ?? "";
   const apiUrl = `${siteConfig.url}/api/tried-it.php`;
   const storageKey = `tried_it_${slug}`;
@@ -72,30 +74,19 @@ export default function TriedIt({ metadata }: Props): JSX.Element | null {
     <div className={styles.container}>
       {!voted ? (
         <>
-          <span className={styles.question}>
+          <span id={questionId} className={styles.question}>
             <Translate id="blog.triedIt.question">
               Did you try the steps in this article?
             </Translate>
           </span>
-          <div className={styles.buttons}>
-            <button
-              className={styles.btn}
-              onClick={() => handleVote("worked")}
-              aria-label={translate({
-                id: "blog.triedIt.yes.ariaLabel",
-                message: "Yes, I tried this and it worked",
-              })}
-            >
+          <div className={styles.buttons} role="group" aria-labelledby={questionId}>
+            <button className={styles.btn} onClick={() => handleVote("worked")}>
               <img src={mascotYesUrl} alt="" className={styles.mascot} />
               <Translate id="blog.triedIt.yes">It worked!</Translate>
             </button>
             <button
               className={`${styles.btn} ${styles.btnNeutral}`}
               onClick={() => handleVote("didnt_work")}
-              aria-label={translate({
-                id: "blog.triedIt.no.ariaLabel",
-                message: "No, it did not work for me",
-              })}
             >
               <img src={mascotNoUrl} alt="" className={styles.mascot} />
               <Translate id="blog.triedIt.no">Didn&apos;t work for me</Translate>

@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, type JSX } from "react";
+import { useState, useEffect, useCallback, useId, type JSX } from "react";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import styles from "./styles.module.css";
@@ -17,6 +17,8 @@ interface Counts {
 
 export default function Reaction({ metadata }: Props): JSX.Element | null {
   const { siteConfig } = useDocusaurusContext();
+  // The visible text names each button; the question gives the group its context.
+  const questionId = useId();
   const slug = metadata?.permalink?.replace(/^\/|\/$/g, "") ?? "";
   const apiUrl = `${siteConfig.url}/api/reactions.php`;
   const storageKey = `reaction_${slug}`;
@@ -81,28 +83,17 @@ export default function Reaction({ metadata }: Props): JSX.Element | null {
     <div className={styles.container}>
       {!voted ? (
         <>
-          <span className={styles.question}>
+          <span id={questionId} className={styles.question}>
             <Translate id="blog.reaction.question">Was this article helpful?</Translate>
           </span>
-          <div className={styles.buttons}>
-            <button
-              className={styles.btn}
-              onClick={() => handleVote("helpful")}
-              aria-label={translate({
-                id: "blog.reaction.yes.ariaLabel",
-                message: "Yes, this was helpful",
-              })}
-            >
+          <div className={styles.buttons} role="group" aria-labelledby={questionId}>
+            <button className={styles.btn} onClick={() => handleVote("helpful")}>
               <img src={mascotYesUrl} alt="" className={styles.mascot} />
               <Translate id="blog.reaction.yes">Helpful</Translate>
             </button>
             <button
               className={`${styles.btn} ${styles.btnNeutral}`}
               onClick={() => handleVote("not_helpful")}
-              aria-label={translate({
-                id: "blog.reaction.no.ariaLabel",
-                message: "No, this was not helpful",
-              })}
             >
               <img src={mascotNoUrl} alt="" className={styles.mascot} />
               <Translate id="blog.reaction.no">Not really</Translate>
