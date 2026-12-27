@@ -1,18 +1,19 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:42:26.322Z",
+  "generated": "2026-12-27T19:23:13.122Z",
   "source": "Dockerfile",
-  "sourceHash": "b6fb77182ed56795fc190d4b96d3942e13b9a127",
+  "sourceHash": "2f914f2e21e889fb38a97f589b46dda8e27b39b3",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile crée une image Alpine avec Git et SSH pour cloner un dépôt privé GitHub. Il configure les clés SSH de manière sécurisée en utilisant les secrets Docker, ajoute GitHub aux hôtes connus, puis clone le dépôt dans le conteneur avant de le laisser tourner indéfiniment.",
+  "summary": "Ce Dockerfile crée une image Alpine avec Git et SSH, configure l'accès SSH à GitHub via une clé privée montée en secret, puis clone un dépôt privé. Le conteneur reste actif en affichant indéfiniment /dev/null.",
   "explanations": {
-    "3": "ARG définit une variable de build nommée KEY_NAME qui vaut par défaut « id_rsa » et peut être changée lors de la construction de l'image avec --build-arg.",
-    "7": "apk add installe les paquets nécessaires (bash, certificats CA, git, client SSH) sans créer de cache local avec --no-cache pour réduire la taille de l'image.",
-    "10": "mkdir crée le dossier .ssh avec les permissions 0700 (lecture/écriture/exécution pour le propriétaire uniquement), puis ssh-keyscan récupère la clé publique de github.com et l'ajoute aux hôtes connus pour éviter une demande de confirmation.",
-    "13": "Le mount de type secret injecte de manière sécurisée la clé SSH privée dans le chemin /root/.ssh/${KEY_NAME} uniquement pendant cette étape, sans la laisser dans l'image finale.",
-    "17": "ssh -T git@github.com teste la connexion SSH à GitHub pour valider la clé ; le || true ignore tout échec pour continuer l'exécution.",
-    "24": "ENTRYPOINT lance tail -f /dev/null qui lit indéfiniment le fichier /dev/null, gardant le conteneur actif sans faire rien d'utile."
+    "3": "ARG définit une variable de construction qu'on peut passer au build; ici elle nomme la clé SSH, par défaut id_rsa.",
+    "7": "apk add installe les paquets nécessaires; --no-cache réduit la taille de l'image en ne conservant pas le cache des téléchargements.",
+    "10": "mkdir -p -m 0700 crée le répertoire .ssh avec les permissions 0700 (accès propriétaire seul); ssh-keyscan récupère la clé publique de github.com pour éviter une demande de confirmation interactive.",
+    "13": "RUN --mount=type=secret monte la clé SSH privée de manière sécurisée (elle n'est pas stockée dans les couches de l'image) au chemin /root/.ssh/ avec le nom de fichier défini par KEY_NAME.",
+    "17": "ssh -T git@github.com teste la connexion SSH; || true ignore l'erreur même si elle survient, pour que le build continue.",
+    "19": "git clone utilise SSH (git@github.com:...) pour cloner le dépôt privé; cette commande fonctionne car la clé SSH est disponible via le mount secret.",
+    "24": "tail -f /dev/null affiche un flux vide indéfiniment, gardant le conteneur en vie sans consommer de ressources significatives."
   }
 }

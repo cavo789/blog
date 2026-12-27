@@ -1,22 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-26T09:18:41.234Z",
+  "generated": "2026-12-27T19:23:42.919Z",
   "source": "Dockerfile",
-  "sourceHash": "679d97fe4752af1d7614640bcb9e26b9b32f0cad",
+  "sourceHash": "6f85d32f576a12e8124f4e4905a00a34bbc3b189",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une image Ubuntu légère contenant yq (un outil de manipulation YAML) et un fichier de configuration Docker Compose pour une démonstration. Il crée un conteneur prêt à l'emploi qui lance un shell bash interactif avec un prompt personnalisé rappelant qu'on est dans un conteneur.",
+  "summary": "Ce Dockerfile crée une image Ubuntu avec curl, ca-certificates et yq pré-installés, puis prépare un répertoire de démonstration contenant un fichier compose.yaml définissant deux services (nginx et PostgreSQL). L'image lance finalement un shell bash interactif pour permettre à l'utilisateur d'explorer la démo.",
   "explanations": {
-    "3": "DEBIAN_FRONTEND=noninteractive évite que les commandes d'installation ne demandent une interaction utilisateur, ce qui est crucial dans un Dockerfile puisqu'il n'y a pas de terminal interactif.",
-    "5": "Le && enchaîne les commandes pour qu'elles s'exécutent dans la même couche Docker ; l'ordre importe pour le cache.",
-    "9": "rm -rf /var/lib/apt/lists/* supprime les fichiers temporaires d'apt après installation pour réduire la taille finale de l'image.",
-    "15": "TARGETARCH est une variable définie automatiquement par BuildKit selon l'architecture du système (amd64 ou arm64), permettant de télécharger le bon binaire yq.",
-    "16": "Les drapeaux -fsSL signifient « fail silencieusement, montre les erreurs, suit les redirections, et tais les barres de progression » — c'est un pattern standard pour curl dans les Dockerfile.",
-    "17": "La variable ${TARGETARCH} est substituée par Docker lors du build pour construire l'URL vers le bon binaire selon l'architecture.",
-    "22": "printf '%s\\n' écrit chaque argument sur une ligne séparée ; c'est un moyen portable de créer du texte multi-ligne dans un Dockerfile.",
-    "49": "WORKDIR définit le répertoire courant pour les commandes suivantes et pour le shell lancé par défaut.",
-    "52": "echo >> ajoute une ligne au fichier .bashrc ; le PS1 customisé affichera un prompt avec un emoji bateau et le nom d'utilisateur en couleur.",
-    "54": "CMD avec le drapeau -i lance un shell bash interactif quand le conteneur démarre, contrairement à un shell normal qui attendrait une commande."
+    "3": "DEBIAN_FRONTEND=noninteractive supprime les invites interactives pendant l'installation de paquets, ce qui est nécessaire dans un conteneur où aucun utilisateur ne peut répondre.",
+    "5": "apt-get update récupère les listes de paquets à jour, et && combine cela avec l'installation suivante pour tout faire en une couche Docker.",
+    "9": "rm -rf /var/lib/apt/lists/* supprime les caches de paquets après l'installation pour réduire la taille de l'image.",
+    "15": "ARG TARGETARCH=amd64 déclare une variable de build que BuildKit remplace automatiquement par l'architecture cible (amd64 ou arm64).",
+    "16": "curl -fsSL télécharge silencieusement le binaire yq depuis GitHub (les flags signifient fail on error, silent, show errors, et location follow redirects).",
+    "17": "\"https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_${TARGETARCH}\" utilise la variable TARGETARCH dans l'URL pour télécharger la bonne version du binaire selon l'architecture.",
+    "22": "printf '%s\\n' écrit plusieurs lignes dans le fichier compose.yaml de manière efficace et lisible en Dockerfile.",
+    "47": "> /root/demo/compose.yaml redirige tout le texte généré par printf vers ce fichier en l'écrasant.",
+    "49": "WORKDIR /root/demo définit le répertoire de travail par défaut pour les commandes RUN et CMD suivantes, et pour tout utilisateur qui lance le conteneur.",
+    "52": "PS1=... personnalise le prompt du bash avec un emoji baleine, la couleur jaune, le nom d'utilisateur en cyan, et le chemin courant pour signaler clairement qu'on est dans un conteneur.",
+    "54": "CMD [\"/bin/bash\", \"-i\"] lance un shell bash interactif quand le conteneur démarre, permettant à l'utilisateur d'exécuter des commandes manuellement."
   }
 }

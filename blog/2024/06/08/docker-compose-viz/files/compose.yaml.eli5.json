@@ -1,14 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:30:57.138Z",
+  "generated": "2026-12-27T19:22:16.758Z",
   "source": "compose.yaml",
-  "sourceHash": "ea3cd65d9e96c0754ebe1ebaf6526bd991b153f3",
+  "sourceHash": "68dffb29cdaf7b33802a4e2b9fbc496423f29ae6",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a PostgreSQL database it depends on. The Joomla service exposes port 8080 on your machine, which connects to port 80 inside the container, while the database runs quietly in the background.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a PostgreSQL database to support it. The Joomla service is exposed on port 8080 of your computer and configured to depend on the database service, ensuring the database starts first.",
   "explanations": {
-    "5": "The syntax '8080:80' means 'forward traffic from port 8080 on my computer to port 80 inside the container' — this is how you access the web app from your browser.",
-    "6": "The 'depends_on' section tells Docker that the Joomla service needs the database service to be running first before it starts.",
-    "10": "The 'postgres:16.0-alpine' image is a lightweight PostgreSQL database; Docker will automatically pull this specific version from the registry and run it."
+    "5": "This maps port 8080 on your computer to port 80 inside the Joomla container, so you can access Joomla by visiting http://localhost:8080 in your browser.",
+    "6": "The depends_on directive tells Docker Compose that Joomla needs the database to run, so it will start the joomladb service before attempting to start Joomla.",
+    "10": "postgres:17-alpine is a lightweight version of PostgreSQL, the database that Joomla will use to store its content and configuration."
   }
 }

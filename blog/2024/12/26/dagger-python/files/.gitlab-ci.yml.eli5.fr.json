@@ -1,16 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:47:55.183Z",
+  "generated": "2026-12-27T19:23:18.088Z",
   "source": ".gitlab-ci.yml",
-  "sourceHash": "5f87975658d9fcb740412c1b4fed47ff83284c32",
+  "sourceHash": "8cbad10c73a6ad35d7d86120829accd977c33b14",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier de configuration GitLab CI définit des modèles réutilisables pour exécuter des outils de qualité de code (lint, format, mypy, ruff) via Dagger dans des conteneurs Docker. Le modèle .docker configure l'accès à Docker en tant que service, le modèle .dagger l'étend et installe Dagger, puis quatre jobs héritent de .dagger pour lancer chacun un outil de vérification spécifique.",
+  "summary": "Ce fichier de configuration GitLab CI définit un ensemble de jobs de vérification de code (lint, format, mypy, ruff) qui héritent tous d'une base commune. La base `.docker` configure l'accès à Docker en tant que service, puis `.dagger` ajoute l'outil Dagger par-dessus pour orchestrer ces vérifications. Chaque job exécute ensuite une commande Dagger spécifique correspondant à son type de vérification.",
   "explanations": {
-    "4": "DOCKER_VERSION est une variable qui sera substituée lors de l'exécution — elle permet de spécifier quelle version de Docker on veut utiliser sans coder la version en dur.",
-    "8": "extends: [.docker] signifie que la section .dagger réutilise toute la configuration de .docker, puis y ajoute ses propres paramètres (before_script).",
-    "10": "apk add curl installe curl, qui est le gestionnaire de paquets Alpine Linux — apk est spécifique aux conteneurs basés sur Alpine.",
-    "11": "Ce curl télécharge et exécute le script d'installation de Dagger, puis l'installe dans /usr/local/bin pour qu'il soit disponible dans le PATH."
+    "4": "On utilise ici un service Docker-in-Docker (dind) pour que le runner GitLab puisse exécuter des commandes Docker ; la variable DOCKER_VERSION permet de spécifier quelle version du service utiliser.",
+    "8": "Le job `.dagger` hérite de `.docker` pour obtenir automatiquement la configuration Docker et les services associés, puis ajoute ses propres étapes.",
+    "11": "On installe Dagger en téléchargeant et exécutant son script d'installation, en fixant sa version à 0.21.12 et en le plaçant dans /usr/local/bin pour qu'il soit accessible globalement.",
+    "15": "On appelle Dagger avec le répertoire source `src` et le fichier de configuration `.config`, puis on exécute la tâche lint définie dans la configuration Dagger."
   }
 }

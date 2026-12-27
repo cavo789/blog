@@ -1,17 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:46:30.328Z",
+  "generated": "2026-12-27T19:22:34.877Z",
   "source": "Dockerfile.part2",
-  "sourceHash": "74707fdc2fb2504d62f6c4c99a05d8ca8d3adf2f",
+  "sourceHash": "a52b6a4050e526a3bd6ec10ce654e8086e4fbea0",
   "lang": "part2",
-  "summary": "This Dockerfile creates a Docker image for running Cypress tests (an automated testing tool). It starts with a pre-built Cypress image, sets up a non-root user account for security, installs project dependencies, copies test files into the image, verifies the Cypress installation, and configures the container to run tests in Chrome by default.",
+  "textLang": "en",
+  "summary": "This Dockerfile creates a Docker image for running Cypress tests in Chrome. It starts with a base Cypress image, sets up a non-root user account with specific permissions, installs dependencies via npm, copies the project files into the image, verifies the Cypress installation, and configures the container to run Cypress tests by default.",
   "explanations": {
-    "3": "ARG creates a build-time variable that can be passed in when building the image; USER_ID=1000 sets a default value but allows it to be overridden.",
-    "13": "These ARG lines re-declare the variables so they're available in this stage of the build; Docker build stages don't automatically inherit ARG values without re-declaration.",
-    "18": "This creates a new user group and a new user account with specific numeric IDs and adds that user to the 'node' group so it has permissions to run Node.js tools.",
-    "24": "This switches the Docker container to run as the non-root user we just created, which is a security best practice.",
-    "27": "COPY with --chown changes ownership of the copied files to our user in one step; package*.json matches both package.json and package-lock.json (the asterisk is a wildcard).",
-    "40": "CMD specifies the default command to run when the container starts; this will execute Cypress tests in headless Chrome mode."
+    "3": "ARG creates a build-time variable that can be passed when building the image; this one sets a default user ID of 1000.",
+    "4": "Similar to line 3, this sets a default group ID that will be used for the user we create.",
+    "5": "This sets the default username to 'johndoe', which will be used as the actual account name in the container.",
+    "7": "FROM tells Docker which base image to start with; we're using an official Cypress image that already has Node.js and Cypress pre-installed.",
+    "13": "ARG here repeats the variable declarations so they're accessible in this later stage of the Dockerfile; this is necessary because ARG values don't carry over by default after a FROM instruction.",
+    "18": "This creates a user group with the specified GROUP_ID, then creates a user account with that ID and also adds them to the 'node' group so they can run Node.js commands.",
+    "19": "This line is a continuation of line 18 (the && means 'and then run this next command'); the useradd command creates the actual user account with the specified IDs and group memberships.",
+    "27": "COPY with --chown changes the owner of the files as they're copied, so our non-root user owns the package files rather than root.",
+    "30": "npm install runs in the container and installs all the dependencies listed in package.json, including Cypress itself.",
+    "37": "npx cypress verify checks that Cypress is properly installed and working, catching any installation issues early.",
+    "40": "CMD sets the default command to run when the container starts; this will execute the Cypress test runner against Chrome unless overridden."
   }
 }

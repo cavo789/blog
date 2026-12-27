@@ -1,16 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:26:56.281Z",
+  "generated": "2026-12-27T19:22:07.308Z",
   "source": "compose.yaml",
-  "sourceHash": "240873f9f93fd3f331df5299997ccc53d08943d1",
+  "sourceHash": "a6d1d933bac952866dc9e03b1f2fb159f650b4f0",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration file that defines two services: a Joomla web application and a MySQL database. The Joomla service exposes port 8080 and connects to the database, while the database service stores its data persistently. Both services run with the same non-root user ID for security and file permission consistency.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up a Joomla website with a MySQL database backend. It defines two services: a Joomla container that serves the website on port 8080, and a MySQL container that handles the database, with both containers configured to run with the same user ID and to persist their data on the host machine.",
   "explanations": {
-    "8": "The %% notation is a placeholder that gets replaced with an actual port number (in this case 8080) at runtime; the format means 'external port:internal port' so traffic on your machine's port 8080 reaches the container's port 80.",
-    "13": "This sets the user ID and group ID (1000:1000) that the Joomla container runs as, instead of root, which is a security best practice to limit damage if the container is compromised.",
-    "17": "This mounts a folder from your machine (./site_joomla) into the container's /var/www/html directory, so Joomla files persist on your computer even if the container stops.",
-    "25": "Like line 13, this runs the MySQL database as user 1000:1000 instead of root for the same security reasons.",
-    "29": "This mounts a folder from your machine (./db) into the container's data directory, so the database files are saved on your computer and survive container restarts."
+    "8": "The %% syntax is a template placeholder that gets replaced with an actual port number (8080 in this case) when the compose file is processed — the left side is what the host machine sees, and the right side (80) is the port inside the container.",
+    "13": "This sets the user ID and group ID (1000:1000) that the Joomla container will run as, which helps with file permissions and security instead of running as root.",
+    "17": "This mounts a folder from your computer (./site_joomla) into the container's /var/www/html directory, so changes you make to files locally are reflected in the running website.",
+    "25": "Like line 13, this runs the MySQL container as user 1000:1000 for security and consistent file ownership with the Joomla service.",
+    "29": "This persists the MySQL database files from the container to a ./db folder on your host machine, so the data survives when you stop or restart the container."
   }
 }

@@ -1,15 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:23:18.530Z",
+  "generated": "2026-12-27T19:21:59.416Z",
   "source": "compose_joomla_latest.yaml",
-  "sourceHash": "f55755295783fc6a7d9449d0fb9599503ceed677",
+  "sourceHash": "ceb0bbbc32b764ada0751c8a0d735b4fc6accfd8",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration that sets up two connected services: a Joomla web application and a MySQL database. The Joomla service exposes itself on port 8080 and connects to the database service using environment variables, while the database service initializes with a root password. Both services are set to restart automatically if they crash.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a MySQL database it depends on. The Joomla service exposes a web port and connects to the database using environment variables, while the database service is configured with a root password. Both services are set to restart automatically if they crash.",
   "explanations": {
-    "6": "The %%port=8080%% syntax is a template placeholder that will be replaced with an actual port number at deployment time; the :80 part means container port 80 (where Joomla listens) will be accessible at that external port.",
-    "8": "JOOMLA_DB_HOST tells the Joomla container where to find its database — 'joomladb' is the service name, which Docker's networking automatically resolves to the correct IP address.",
-    "9": "The %%dbPassword=example%% placeholder will be replaced with an actual password before deployment; it's the same password variable used for the database so Joomla can authenticate when connecting.",
-    "15": "MYSQL_ROOT_PASSWORD sets the administrative password for the MySQL database when it first starts up — this must match the password Joomla uses to connect."
+    "6": "The %%port=8080%% syntax is a placeholder that gets replaced with an actual port number (like 8080) when this config is deployed; it maps that external port to port 80 inside the container where Joomla listens.",
+    "8": "JOOMLA_DB_HOST tells the Joomla application where to find its database—in this case, it uses 'joomladb' which is the name of the other service defined below, and Docker's networking automatically routes that name to the correct container.",
+    "9": "The %%dbPassword=example%% is another placeholder that gets replaced with an actual password before deployment; it's the password Joomla will use to authenticate with the MySQL database.",
+    "15": "MYSQL_ROOT_PASSWORD sets the password for MySQL's admin account, and it uses the same placeholder pattern so the database and application can be configured with matching credentials."
   }
 }

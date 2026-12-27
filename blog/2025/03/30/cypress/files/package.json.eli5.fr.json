@@ -1,15 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:51:38.732Z",
+  "generated": "2026-12-27T19:23:26.056Z",
   "source": "package.json",
-  "sourceHash": "120b642292744b1d9631b1b71ea8578b46a11845",
+  "sourceHash": "783852d583cc9d1e9e925bd34e5f530a3b984966",
   "lang": "json",
   "textLang": "fr",
-  "summary": "Ce fichier package.json définit une configuration de projet Node.js appelé cypress_sandbox. Il déclare deux scripts npm pour lancer Cypress en mode interactif ou en mode exécution automatisée, et spécifie Cypress comme dépendance de développement.",
+  "summary": "C'est un fichier package.json qui configure un projet Node.js nommé cypress_sandbox. Il définit deux scripts npm pour ouvrir ou exécuter Cypress, un outil de test d'automatisation, et déclare Cypress comme dépendance de développement.",
   "explanations": {
-    "6": "Le script cypress:open lance l'interface graphique de Cypress, permettant de voir et déboguer les tests en temps réel.",
-    "7": "Le script cypress:run exécute les tests Cypress en mode headless sans interface visuelle, typiquement pour les pipelines CI/CD.",
-    "10": "La notation ^15.19.0 signifie installer Cypress en version 15.19.0 ou compatible, en acceptant les mises à jour mineures et patch mais pas les changements majeurs."
+    "6": "Ce script npm permet de lancer la commande 'npm run cypress:open' pour ouvrir l'interface graphique de Cypress.",
+    "7": "Ce script npm permet de lancer la commande 'npm run cypress:run' pour exécuter les tests Cypress en mode headless (sans interface graphique).",
+    "10": "Le symbole ^ signifie que npm peut installer les versions mineures et correctifs supérieures à 16.7.0, mais pas la prochaine version majeure."
   }
 }

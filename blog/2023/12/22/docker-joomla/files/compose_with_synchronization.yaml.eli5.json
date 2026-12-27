@@ -1,18 +1,19 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:23:36.286Z",
+  "generated": "2026-12-27T19:22:04.369Z",
   "source": "compose_with_synchronization.yaml",
-  "sourceHash": "0c11f7e975a88b599b1a43e86e2464e4ade31739",
+  "sourceHash": "0a3988f2e7d6b28c0068288182ad62548e9d7dd0",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration that sets up a Joomla website with a MySQL database. The two services communicate with each other, with Joomla waiting for the database to be healthy before starting. Both services are configured to run with specific user permissions and mount local folders so data persists between container restarts.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up a Joomla content management system with a MySQL database backend. The file defines two services that communicate with each other: a Joomla web service listening on port 8080 and a MySQL database service that Joomla depends on. Both services use volume mounts to persist data and are configured to run with specific user permissions.",
   "explanations": {
-    "1": "The `%%name=kingsbridge%%` syntax indicates this is a template file where `kingsbridge` is a placeholder value that can be substituted when the file is processed.",
-    "8": "The `%%port=8080%%` is another template placeholder meaning port 8080 on your computer will forward to port 80 inside the container, where Joomla listens.",
-    "11": "The `%%dbPassword=example%%` is a template placeholder for the database password; `example` is the default value shown here but would typically be replaced with a real password.",
-    "16": "This sets which user account runs processes inside the container using `${UID:-1000}` syntax, which means 'use the UID environment variable, or default to 1000 if not set'—this prevents file permission conflicts between the host and container.",
-    "20": "This mounts your local `./site_joomla` folder into the container's `/var/www/html` directory so any website files you edit on your computer appear inside the container and persist after restart.",
-    "32": "Same user permission setup as line 16—ensures the MySQL process runs with matching host user permissions to avoid ownership issues with the database files.",
-    "36": "This mounts your local `./db` folder into the container's database storage directory so your MySQL data is saved on your computer and survives container restarts."
+    "1": "The %% syntax with name= and other values are template placeholders that get replaced with actual values when this config is deployed — think of them like fill-in-the-blank fields.",
+    "8": "This maps port 8080 on your computer to port 80 inside the Joomla container, so you can access Joomla by visiting localhost:8080 in your browser.",
+    "12": "The depends_on tells Docker that Joomla shouldn't start until joomladb is running and healthy, ensuring the database is ready before Joomla tries to connect.",
+    "16": "This sets the user ID and group ID that the Joomla container runs as — ${UID:-1000} means 'use the UID environment variable if set, otherwise default to 1000', which prevents permission issues when accessing mounted files.",
+    "20": "This mounts the local folder ./site_joomla into the container at /var/www/html, so changes you make to files locally are immediately reflected inside the container and persist when it stops.",
+    "32": "Same user permission setup as line 16 — ensures the MySQL process runs with appropriate file access permissions for the mounted database files.",
+    "36": "This mounts the local ./db folder into the container's MySQL data directory, so your database files are saved on your computer and survive container restarts."
   }
 }

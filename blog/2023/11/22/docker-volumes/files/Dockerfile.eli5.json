@@ -1,14 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:20:41.346Z",
+  "generated": "2026-12-27T19:21:58.828Z",
   "source": "Dockerfile",
-  "sourceHash": "80e56143113f040d6c6a97977a9cf0e024247e72",
+  "sourceHash": "215660d6652f03ab41b15656742ed504de4b0fb0",
   "lang": "docker",
-  "summary": "This Dockerfile creates a minimal container based on Alpine Linux, copies a shell script into it, makes that script executable, and then runs a command that keeps the container alive indefinitely without doing anything. It's a common pattern for creating a container that you can exec into to run the script manually.",
+  "textLang": "en",
+  "summary": "This Dockerfile creates a minimal container based on Alpine Linux, copies a script called counter.sh into it, makes that script executable, and then sets up the container to run indefinitely by tailing an empty file. It's a simple setup that keeps the container running so you can interact with it or run the script manually.",
   "explanations": {
-    "3": "COPY takes a file from your computer (counter.sh) and places it inside the container's filesystem at the root level, also named counter.sh.",
-    "5": "chmod +x makes the counter.sh file executable — it adds permission to run it as a program rather than just reading it as text.",
-    "7": "This runs 'tail -f /dev/null', which tails an empty file and follows it forever, keeping the container running without consuming resources; it's a no-op that prevents the container from exiting."
+    "1": "Alpine is a very small Linux distribution, so starting from it keeps your final container image size down.",
+    "3": "This copies the counter.sh file from your computer into the container's filesystem at the root directory.",
+    "5": "By default, files copied into a container aren't executable; chmod +x gives the counter.sh script permission to run as a program.",
+    "7": "ENTRYPOINT sets what command runs when the container starts. 'tail -f /dev/null' watches an empty file forever, keeping the container alive without doing anything, so you can exec into it or run commands manually."
   }
 }

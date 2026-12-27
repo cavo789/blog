@@ -1,20 +1,21 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:52:05.660Z",
+  "generated": "2026-12-27T19:23:31.256Z",
   "source": "Dockerfile.part3",
-  "sourceHash": "bf205ef940806e65b61f22b76de4fbe21da43e8c",
+  "sourceHash": "5787546862031d7f26551f532fd7408d9a6486b5",
   "lang": "part3",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une image Docker basée sur PHP-FPM pour exécuter des applications PHP qui se connectent à des bases de données Oracle. Il installe les dépendances système nécessaires, télécharge et configure Oracle Instant Client, puis installe l'extension PHP OCI8 pour activer la connectivité Oracle.",
+  "summary": "Ce Dockerfile crée une image PHP 8.5 avec le support Oracle Database via l'extension oci8. Il installe les dépendances système nécessaires, télécharge et configure Oracle Instant Client, puis installe l'extension oci8 via pecl pour permettre à PHP de communiquer avec les bases de données Oracle.",
   "explanations": {
-    "5": "apt-get update rafraîchit la liste des paquets disponibles, et apt-get install -y installe les paquets listés ; --no-install-recommends réduit la taille en évitant les dépendances optionnelles.",
-    "11": "rm -rf /var/lib/apt/lists/* supprime le cache des paquets téléchargés pour réduire la taille finale de l'image Docker.",
-    "18": "ARG définit une variable de construction disponible pendant la création de l'image, ici la version du client Oracle.",
-    "21": "curl télécharge les fichiers ZIP depuis les serveurs Oracle ; -o spécifie où sauvegarder le fichier et -L suit les redirections HTTP.",
-    "27": "ln -s crée un lien symbolique (raccourci) qui pointe vers le répertoire instantclient avec le suffixe de version, facilitant les références futures.",
-    "28": "sh -c exécute une commande shell qui écrit le chemin du client Oracle dans un fichier de configuration du chargeur de bibliothèques.",
-    "29": "ldconfig met à jour le cache du système pour que les bibliothèques Oracle nouvellement installées soient trouvées.",
-    "32": "pecl install télécharge et compile l'extension OCI8 à partir du PHP Extension Community Library ; le echo piped fournit le chemin du client Oracle en réponse à l'installation."
+    "3": "oci8 est une extension PHP qui permet la connexion aux bases de données Oracle, et elle doit être installée manuellement car PHP 8.6 n'inclut plus pecl par défaut.",
+    "6": "L'option --no-install-recommends réduit la taille de l'image en installant uniquement les paquets explicitement demandés, sans leurs dépendances suggérées.",
+    "13": "On génère les données locales pour UTF-8 afin que le système reconnaisse et supporte correctement l'encodage en_US.UTF-8.",
+    "19": "curl télécharge les fichiers ZIP d'Oracle Instant Client depuis les serveurs Oracle; les options -o spécifient où sauvegarder et -L suit les redirections HTTP.",
+    "25": "Le lien symbolique pointe vers le répertoire instantclient_* (dont le numéro de version varie) pour que les programmes le trouvent toujours au même chemin.",
+    "26": "On crée un fichier de configuration système indiquant au loader dynamique où trouver les bibliothèques Oracle.",
+    "27": "Ce lien symbolique résout une incompatibilité de nom de fichier pour la version 64-bit de libaio, garantissant que les programmes trouvent la bonne bibliothèque.",
+    "28": "ldconfig met à jour le cache du linker dynamique pour qu'il reconnaisse les nouvelles bibliothèques Oracle qu'on vient de placer.",
+    "31": "pecl install oci8 compile et installe l'extension oci8; l'entrée stdin 'instantclient,/usr/lib/oracle/instantclient' fournit automatiquement les réponses aux questions de configuration."
   }
 }

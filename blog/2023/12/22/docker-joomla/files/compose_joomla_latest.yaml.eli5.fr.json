@@ -1,15 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:30:14.520Z",
+  "generated": "2026-12-27T19:22:50.183Z",
   "source": "compose_joomla_latest.yaml",
-  "sourceHash": "f55755295783fc6a7d9449d0fb9599503ceed677",
+  "sourceHash": "ceb0bbbc32b764ada0751c8a0d735b4fc6accfd8",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit deux services : un conteneur Joomla exposé sur le port 8080 et une base de données MySQL associée. Les deux services redémarrent automatiquement en cas d'arrêt, et ils communiquent entre eux via des variables d'environnement qui configurent la connexion à la base de données.",
+  "summary": "Ce fichier Docker Compose définit deux services : un conteneur Joomla qui expose le port 8080 et se connecte à une base de données MySQL, ainsi qu'un conteneur MySQL 8.4 servant de base de données pour Joomla. Les deux services redémarrent automatiquement en cas d'arrêt, et les mots de passe sont configurés via des variables d'environnement.",
   "explanations": {
-    "6": "La syntaxe %%port=8080%% est un placeholder qui sera remplacé par la valeur 8080 lors du déploiement, permettant de mapper le port 80 du conteneur au port 8080 de la machine hôte.",
-    "8": "JOOMLA_DB_HOST=joomladb indique au conteneur Joomla que le serveur de base de données s'appelle joomladb, ce qui correspond au nom du service MySQL défini plus bas.",
-    "9": "Le placeholder %%dbPassword=example%% sera remplacé par un mot de passe réel avant le déploiement, c'est la même valeur que celle utilisée pour MYSQL_ROOT_PASSWORD."
+    "6": "Le format %%port=8080%% est un marqueur de substitution qui permet de remplacer dynamiquement le port 8080 lors du déploiement ; le :80 après représente le port interne du conteneur.",
+    "8": "JOOMLA_DB_HOST=joomladb indique au conteneur Joomla de se connecter au service nommé joomladb, qui sera automatiquement accessible via ce nom de domaine grâce au réseau Docker.",
+    "9": "Le marqueur %%dbPassword=example%% sera remplacé par le mot de passe réel lors du déploiement ; c'est une pratique de sécurité pour éviter de stocker les secrets directement.",
+    "15": "MYSQL_ROOT_PASSWORD définit le mot de passe du compte administrateur root de MySQL, qui doit correspondre à celui utilisé par Joomla pour se connecter à la base de données."
   }
 }

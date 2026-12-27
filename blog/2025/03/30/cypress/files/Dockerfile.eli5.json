@@ -1,15 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:46:20.501Z",
+  "generated": "2026-12-27T19:22:30.131Z",
   "source": "Dockerfile",
-  "sourceHash": "5fe02d3d15ac0f001fcf9a9684389a6bb6ff0980",
+  "sourceHash": "9fbe67451f836de673c2e2cf564020708037d807",
   "lang": "docker",
-  "summary": "This Dockerfile creates a Docker image for running Cypress end-to-end tests. It starts with a pre-built Cypress image, installs the project's npm dependencies, copies the test files and configuration into the container, verifies the Cypress installation, switches to a non-root user for security, and sets up the container to run Cypress tests in Chrome by default.",
+  "textLang": "en",
+  "summary": "This Dockerfile creates a Docker image for running Cypress end-to-end tests. It starts with a pre-built Cypress image, sets up the working directory, installs npm dependencies, copies test files and configuration, verifies the Cypress installation, switches to a non-root user, and sets the default command to run Cypress tests in Chrome.",
   "explanations": {
-    "5": "The `--chown=node:node` flag ensures that the copied files are owned by the 'node' user and group rather than root, which is important for permissions when the container later switches to the node user.",
-    "12": "This command verifies that Cypress is properly installed and configured in the container before we try to run tests; it's a sanity check that catches setup problems early.",
-    "14": "Switching to the 'node' user makes the container run as a non-root user for better security; if someone breaks into the container, they won't have root-level access.",
-    "16": "This sets the default command that runs when the container starts; in this case it launches Cypress in headless mode using the Chrome browser to run all tests."
+    "5": "The package*.json pattern matches both package.json and package-lock.json (the asterisk is a wildcard). The --chown flag ensures the node user owns these files instead of root.",
+    "9": "We copy the cypress folder which contains all the actual test files that Cypress will execute.",
+    "12": "This runs a verification step to make sure Cypress is properly installed and ready to use before we try to run tests.",
+    "14": "Switching to the 'node' user means the container won't run as root, which is a security best practice.",
+    "16": "This sets what command automatically runs when the container starts—in this case, it launches Cypress to run all tests using the Chrome browser."
   }
 }

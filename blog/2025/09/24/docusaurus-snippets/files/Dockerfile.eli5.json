@@ -1,16 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:55:52.620Z",
+  "generated": "2026-12-27T19:22:41.827Z",
   "source": "Dockerfile",
-  "sourceHash": "b3642ac29588c88132f9d938c9d7c9b33db0e1b2",
+  "sourceHash": "2e215333f630668dac07791b4746a881fd3d0116",
   "lang": "docker",
-  "summary": "This Dockerfile creates a Docker image for a Node.js application. It starts with Node.js version 18, copies your application files into the container, installs dependencies, and sets the default command to run your app's main entry point.",
+  "textLang": "en",
+  "summary": "This Dockerfile sets up a Node.js container by starting with a Node.js image, copying your application code into the container, installing dependencies, and specifying that the container should run your app by executing the index.js file.",
   "explanations": {
-    "1": "FROM pulls a pre-made image (Node.js 18) as the starting point — think of it like inheriting a base operating system that already has Node.js installed.",
-    "2": "WORKDIR sets the working directory inside the container to /app, so all future commands run from that location — like opening a folder and making it your current directory.",
-    "3": "COPY . . takes everything from your local directory (first dot) and copies it into the container's /app directory (second dot).",
-    "4": "RUN npm install executes the npm install command inside the container to download and install all the dependencies listed in your package.json file.",
-    "5": "CMD sets the default command that runs when the container starts — in this case, it will run 'node index.js' automatically."
+    "1": "FROM node:24 pulls a pre-built image that has Node.js version 24 already installed, so you don't have to install it from scratch.",
+    "2": "WORKDIR /app sets the working directory inside the container to /app, meaning all future commands run as if you're in that folder.",
+    "3": "COPY . . copies all files from your local machine (the first dot) into the container's /app folder (the second dot).",
+    "4": "RUN npm install executes the npm install command inside the container to download and install all the packages your app needs, based on package.json.",
+    "5": "CMD specifies the default command that runs when the container starts—in this case, it launches your Node.js app by running the index.js file."
   }
 }

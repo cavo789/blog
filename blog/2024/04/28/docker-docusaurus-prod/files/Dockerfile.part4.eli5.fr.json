@@ -1,15 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:36:20.636Z",
+  "generated": "2026-12-27T19:23:06.196Z",
   "source": "Dockerfile.part4",
-  "sourceHash": "5d1c16eaf80f92fa657ce1ab720876498044ffa3",
+  "sourceHash": "6df7838ccfd3e55de4e6b3c7622c85984d010b08",
   "lang": "part4",
   "textLang": "fr",
-  "summary": "Ce Dockerfile crée une image de production en démarrant depuis une image nginx légère (basée sur Alpine Linux), puis copie le résultat de la compilation Docusaurus dans le répertoire web standard de nginx pour le servir.",
+  "summary": "Ce Dockerfile configure une image nginx avec le contenu construit par Docusaurus. L'image utilise nginx sur Alpine Linux avec support Perl, puis copie les fichiers HTML générés dans le répertoire de service web de nginx, et définit ce répertoire comme espace de travail.",
   "explanations": {
-    "1": "FROM nginx:stable-alpine3.19-perl utilise comme base une image nginx stable sur Alpine Linux (une distribution minimaliste), ce qui garde l'image finale petite et rapide.",
-    "4": "COPY --from=building_production récupère les fichiers compilés depuis une étape de build précédente nommée building_production et les place où nginx peut les servir.",
-    "6": "WORKDIR définit le répertoire courant pour les commandes suivantes du Dockerfile à /usr/share/nginx/html."
+    "1": "FROM nginx:stable-alpine-perl AS production crée une nouvelle étape de build nommée 'production' basée sur l'image nginx stable compilée pour Alpine Linux avec le module Perl inclus.",
+    "4": "COPY --from=building_production copie les fichiers du répertoire /opt/docusaurus/build d'une étape précédente nommée 'building_production' vers /usr/share/nginx/html, qui est où nginx cherche les fichiers à servir.",
+    "6": "WORKDIR /usr/share/nginx/html définit le répertoire courant pour les commandes suivantes dans le conteneur, ce qui facilite les opérations de fichiers ultérieures."
   }
 }

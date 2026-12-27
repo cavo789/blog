@@ -1,19 +1,20 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:30:33.907Z",
+  "generated": "2026-12-27T19:22:55.042Z",
   "source": "compose_with_synchronization.yaml",
-  "sourceHash": "0c11f7e975a88b599b1a43e86e2464e4ade31739",
+  "sourceHash": "0a3988f2e7d6b28c0068288182ad62548e9d7dd0",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit une application Joomla avec deux services : un conteneur Joomla qui expose le port 8080 et se connecte à une base de données MySQL. Les deux services partagent des volumes pour persister les données du site et de la base de données, et s'exécutent avec les permissions d'utilisateur du système hôte via les variables UID et GID.",
+  "summary": "Ce fichier Docker Compose définit une application Joomla multi-conteneur avec un service web Joomla et une base de données MySQL. Les deux services sont configurés pour redémarrer automatiquement, partager des volumes locaux pour la persistance des données, et s'exécuter avec les permissions de l'utilisateur hôte via les variables UID et GID.",
   "explanations": {
-    "8": "Le port 8080 sur ta machine sera mappé vers le port 80 du conteneur Joomla, ce qui te permet d'accéder à Joomla via http://localhost:8080.",
-    "13": "joomladb est le nom du service MySQL ; cela indique que le service joomla doit attendre que joomladb soit en bonne santé avant de démarrer.",
-    "16": "Cette ligne fait en sorte que les processus dans le conteneur s'exécutent avec l'UID et GID de l'utilisateur hôte (par défaut 1000 si non définis), ce qui évite les problèmes de permissions sur les fichiers partagés.",
-    "20": "Le dossier ./site_joomla sur ta machine est synchronisé avec /var/www/html dans le conteneur, ce qui permet à Joomla de stocker ses fichiers et les garder après le redémarrage.",
-    "28": "Cette commande mysqladmin ping vérifie que MySQL répond aux requêtes, ce qui confirme que la base de données est prête à accepter les connexions.",
-    "32": "Comme pour le service joomla, cela assure que MySQL s'exécute avec les mêmes permissions que l'utilisateur hôte.",
-    "36": "Le dossier ./db sur ta machine devient le répertoire de stockage MySQL du conteneur, ce qui préserve les données entre les redémarrages."
+    "1": "%%name=kingsbridge%% est un placeholder que tu peux remplacer par le nom réel de ton projet — c'est utilisé par l'outil de templating qui traite ce fichier.",
+    "8": "%%port=8080%% est un placeholder pour le port local où Joomla sera accessible ; tu peux le personnaliser avant de lancer les conteneurs.",
+    "11": "%%dbPassword=example%% est un placeholder pour le mot de passe de la base de données — remplace-le par un mot de passe sécurisé avant le déploiement.",
+    "16": "${UID:-1000}:${GID:-1000} prend la variable UID de l'environnement hôte (ou utilise 1000 par défaut) pour s'assurer que les fichiers créés par le conteneur appartiennent à ton utilisateur.",
+    "20": "./site_joomla:/var/www/html mappe le dossier local site_joomla vers le répertoire où Joomla stocke son code ; cela te permet de modifier les fichiers depuis ta machine.",
+    "28": "Ce test de santé utilise mysqladmin ping pour vérifier que MySQL est prêt ; Docker attend que cette vérification réussisse avant de démarrer Joomla.",
+    "32": "${UID:-1000}:${GID:-1000} ici assure que MySQL s'exécute également avec tes permissions utilisateur pour éviter les problèmes d'accès aux fichiers.",
+    "36": "./db:/var/lib/mysql mappe le dossier local db vers le répertoire MySQL, garantissant que ta base de données persiste même si le conteneur est arrêté."
   }
 }

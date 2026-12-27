@@ -1,17 +1,18 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:51:22.164Z",
+  "generated": "2026-12-27T19:23:26.369Z",
   "source": "Dockerfile",
-  "sourceHash": "5fe02d3d15ac0f001fcf9a9684389a6bb6ff0980",
+  "sourceHash": "9fbe67451f836de673c2e2cf564020708037d807",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une image Docker pour exécuter des tests Cypress. Il part d'une image de base qui inclut déjà Cypress, installe les dépendances npm du projet, copie la configuration et les tests Cypress, vérifie que Cypress fonctionne correctement, puis configure le conteneur pour lancer les tests dans Chrome au démarrage.",
+  "summary": "Ce Dockerfile crée une image Docker pour exécuter des tests Cypress. Il commence par l'image officielle Cypress 16.7.0, copie les dépendances du projet et les fichiers de configuration Cypress, puis configure le conteneur pour lancer les tests en navigateur Chrome avec l'utilisateur node.",
   "explanations": {
-    "5": "COPY --chown=node:node transfère les fichiers package.json et package-lock.json (si présent) depuis ta machine vers le conteneur, tout en changeant leur propriétaire au compte node plutôt que root pour des raisons de sécurité.",
-    "9": "COPY --chown=node:node transfère le dossier cypress qui contient tous tes tests de spécifications, en donnant la propriété à l'utilisateur node.",
-    "12": "npx cypress verify vérifie que Cypress est correctement installé et fonctionnel dans cette image avant de la finaliser.",
-    "14": "USER node bascule l'utilisateur actif du conteneur de root à node, ce qui signifie que les processus ultérieurs s'exécuteront avec les permissions limitées d'un utilisateur non-root pour la sécurité.",
-    "16": "CMD définit la commande par défaut qui s'exécutera automatiquement quand le conteneur démarre : cela lancera Cypress en mode headless avec le navigateur Chrome."
+    "3": "WORKDIR définit le répertoire de travail à l'intérieur du conteneur — tous les chemins relatifs qui suivront seront relatifs à /app.",
+    "5": "COPY --chown=node:node copie les fichiers package.json et package-lock.json (si présent) depuis la machine hôte dans le conteneur, en attribuant leur propriété à l'utilisateur node pour éviter les problèmes de permissions.",
+    "7": "npm install exécute l'installation des dépendances listées dans package.json à l'intérieur du conteneur.",
+    "12": "npx cypress verify télécharge les binaires Cypress nécessaires et vérifie que l'installation est complète et fonctionnelle.",
+    "14": "USER node bascule vers l'utilisateur non-root node pour exécuter les commandes suivantes, ce qui améliore la sécurité du conteneur.",
+    "16": "CMD définit la commande par défaut qui s'exécutera quand le conteneur démarre — ici, lancer Cypress en mode headless sur le navigateur Chrome."
   }
 }

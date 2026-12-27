@@ -1,21 +1,21 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-26T08:54:11.276Z",
+  "generated": "2026-12-27T19:22:47.839Z",
   "source": "Dockerfile",
-  "sourceHash": "679d97fe4752af1d7614640bcb9e26b9b32f0cad",
+  "sourceHash": "6f85d32f576a12e8124f4e4905a00a34bbc3b189",
   "lang": "docker",
   "textLang": "en",
-  "summary": "This Dockerfile creates a Ubuntu-based container with curl and yq (a command-line YAML parser) pre-installed, along with a sample Docker Compose configuration file. When the container starts, it opens an interactive bash shell with a custom prompt that displays a whale emoji and the current user, making it clear you're inside a container.",
+  "summary": "This Dockerfile creates an Ubuntu-based container with curl, the yq command-line tool, and a pre-configured Docker Compose file for a demo. When you run the container, it drops you into a bash shell in the /root/demo directory, ready to work with the included compose setup that spins up an nginx web server and PostgreSQL database.",
   "explanations": {
-    "3": "This tells the installer to run in non-interactive mode so it won't prompt for user input during installation—important for automated container builds.",
-    "15": "TARGETARCH is a special variable that BuildKit automatically sets based on the machine architecture (amd64 for Intel/AMD, arm64 for ARM like Apple Silicon), allowing the same Dockerfile to work on different processor types.",
-    "16": "The curl command downloads a file and saves it with -o to a specific path; -fsSL means fail on errors, show errors, stay silent otherwise, and follow redirects.",
-    "17": "This uses the TARGETARCH variable in the URL to fetch the correct version of yq for whatever CPU architecture the image is being built on.",
-    "18": "chmod +x makes the yq binary executable so it can be run as a command.",
-    "22": "printf '%s\\n' outputs multiple lines of text, with each argument on its own line, making it cleaner than echoing multiple times.",
-    "47": "The > redirects all the printf output into the compose.yaml file, creating a Docker Compose configuration file inside the container.",
-    "52": "PS1 is the bash prompt variable; this sets a fancy prompt with colors (\\e codes), showing a whale emoji, username, and working directory.",
-    "54": "CMD runs bash in interactive mode (-i flag) when the container starts, so you get a shell you can type commands into."
+    "3": "This tells the installer to run in non-interactive mode so it won't prompt you for input during the build—it just assumes 'yes' to everything.",
+    "5": "The && chains commands together so they all run as one step; if any command fails, the whole thing stops. This is a Docker best practice to keep image layers smaller.",
+    "9": "After installing packages, we delete the package manager's cache (the lists folder) to reduce the final image size, since we won't need it again.",
+    "15": "TARGETARCH is a special variable that BuildKit automatically sets based on what architecture you're building for (amd64 for most computers, arm64 for Apple Silicon), so the right yq binary gets downloaded.",
+    "16": "The -fsSL flags make curl fail silently and show progress, then write the downloaded binary directly to /usr/local/bin/yq so it's available as a command everywhere.",
+    "18": "chmod +x makes the yq file executable so the system can run it as a command.",
+    "22": "printf with '%s\\n' outputs each argument on its own line; this is a clever way to generate multi-line text without needing a separate file.",
+    "52": "This customizes the shell prompt to show a whale emoji and the current user/directory; the echo >> appends it to the bashrc file so it runs every time you start a shell.",
+    "54": "CMD with the -i flag launches an interactive bash shell when the container starts, so you can type commands directly."
   }
 }

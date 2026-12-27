@@ -1,16 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:30:17.662Z",
+  "generated": "2026-12-27T19:22:52.066Z",
   "source": "compose_mariadb.yaml",
-  "sourceHash": "aaec6cedb53189c9c5f9beacba7167d91819921d",
+  "sourceHash": "2c53558c7e0ceaebf9410410df35351392feeb57",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier docker-compose définit une application Joomla avec deux services : un conteneur Joomla qui expose le port 8080 et se connecte à une base de données, et un conteneur MariaDB qui stocke les données. Les variables entre %% %% sont des paramètres remplaçables pour personnaliser le nom, le port et le mot de passe.",
+  "summary": "Ce fichier Docker Compose définit une application Joomla avec deux services : un conteneur Joomla qui expose le port 8080 et dépend d'une base de données MariaDB. Les deux services utilisent des variables de substitution (%%name%%, %%port%%, %%dbPassword%%) pour permettre la personnalisation lors du déploiement.",
   "explanations": {
-    "1": "Les variables entre %% %% sont des placeholders — elles seront remplacées par de vraies valeurs quand tu utiliseras ce fichier.",
-    "9": "Le format `%%port=8080%%:80` signifie que le port 8080 sur ta machine (à gauche) sera routé vers le port 80 du conteneur (à droite).",
-    "11": "JOOMLA_DB_HOST doit correspondre au nom du service MariaDB ci-dessous (joomladb), Docker résout ce nom automatiquement en adresse IP interne.",
-    "18": "MariaDB 11.1.2 est une version spécifique de la base de données — sans version fixée, Docker prendrait automatiquement la plus récente et ton app pourrait se casser à chaque redémarrage."
+    "1": "%%name=kingsbridge%% est une variable de substitution avec une valeur par défaut; elle sera remplacée par la valeur réelle lors de l'exécution, ce qui permet de paramétrer le nom du projet.",
+    "9": "%%port=8080%% mappe le port 8080 de la machine hôte au port 80 du conteneur Joomla; c'est ainsi que tu accèderas à l'application depuis ton navigateur.",
+    "11": "JOOMLA_DB_HOST=joomladb indique au conteneur Joomla le nom du service de base de données auquel se connecter; Docker résout automatiquement ce nom en adresse IP interne.",
+    "13": "depends_on établit un ordre de démarrage: le service joomla attendra que joomladb soit lancé avant de démarrer.",
+    "18": "mariadb:11.4 spécifie la version exacte de l'image MariaDB à utiliser, assurant une reproductibilité du déploiement."
   }
 }

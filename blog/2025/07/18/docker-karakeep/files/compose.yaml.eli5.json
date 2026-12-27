@@ -1,16 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:49:45.392Z",
+  "generated": "2026-12-27T19:22:42.712Z",
   "source": "compose.yaml",
-  "sourceHash": "d397c66dcddd951b2f2033336615b761bae97c63",
+  "sourceHash": "a878099bc4da91323a29b849c1835040d04e87a8",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration that sets up three interconnected services for the Karakeep application: a web service that serves the main app, a Chrome browser service for headless automation, and a Meilisearch service for full-text search. The services are configured to communicate with each other and persist data through volumes.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration file that sets up three services for the Karakeep application: a web service, a Chrome browser service for automation, and a Meilisearch service for search functionality. Each service is configured with its Docker image, restart policy, volumes, ports, and environment variables needed to run together as a complete application stack.",
   "explanations": {
-    "1": "This comment tells the spell-checker to ignore this file so it doesn't flag technical terms like service names as misspellings.",
-    "7": "The ${KARAKEEP_VERSION:-release} syntax means 'use the KARAKEEP_VERSION environment variable, but if it's not set, default to the value \"release\" instead'.",
-    "12": "The %%port=2000%% is a template placeholder that gets replaced with an actual port number at deployment time; the :3000 is the internal port the web service listens on inside its container.",
-    "15": "This uses environment variables for the user ID and group ID, defaulting to 1000 if they're not provided, which controls file permissions for the container process.",
-    "40": "This creates a named volume called 'meilisearch' that persists the search database files beyond the container's lifetime, so data isn't lost when the service restarts."
+    "7": "The ${KARAKEEP_VERSION:-release} syntax means 'use the KARAKEEP_VERSION variable if it's set, otherwise default to the string release'. It's a way to make the image version configurable.",
+    "12": "The %%port=2000%% is a template placeholder that likely gets replaced with an actual port number by some tool before Docker Compose reads it; the :3000 is the internal port the container listens on.",
+    "15": "The ${UID:-1000}:${GID:-1000} sets which user the container runs as—using your system's user ID and group ID if available, defaulting to 1000 if not, so file permissions work correctly.",
+    "24": "The init: true setting ensures that init signals (like stop commands) are properly handled inside the container, which is especially important for browser processes.",
+    "40": "The meilisearch:/meili_data creates a named Docker volume (defined at the bottom) that persists the search database between container restarts, rather than losing data each time."
   }
 }

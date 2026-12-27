@@ -1,16 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:53:13.560Z",
+  "generated": "2026-12-27T19:23:32.864Z",
   "source": ".gitlab-ci.yml.part2",
-  "sourceHash": "0fdc604c697eddd98b3ee74b585edee6bf7fe523",
+  "sourceHash": "65ce41e102cbf24b8679d4e587fbddbf59c9a096",
   "lang": "part2",
   "textLang": "fr",
-  "summary": "Cette tâche GitLab CI exécute phplint, un outil de vérification de syntaxe PHP, sur tout le projet en utilisant Docker. Elle configure Docker pour communiquer avec le daemon Docker de l'hôte et lance un conteneur qui analyse tous les fichiers PHP du répertoire du projet.",
+  "summary": "Cette configuration définit un travail CI/CD nommé phplint qui utilise Docker pour exécuter un linter PHP sur le code du projet. Le travail configure l'accès au socket Docker, désactive la vérification TLS, puis lance un conteneur Docker spécialisé pour vérifier la syntaxe PHP de tous les fichiers du répertoire courant.",
   "explanations": {
-    "2": "image: docker:28.1.1 spécifie l'image Docker de base utilisée pour cette tâche — ici une image Docker officielle version 28.1.1.",
-    "4": "DOCKER_HOST pointe vers le socket Unix du daemon Docker de l'hôte, permettant à ce conteneur d'accéder aux capacités Docker.",
-    "5": "DOCKER_TLS_CERTDIR vide désactive la vérification TLS, simplifiant la communication entre le conteneur et le daemon Docker.",
-    "7": "docker run lance un conteneur temporaire (--rm le supprime après exécution), monte le répertoire du projet via --volume, définit /app comme répertoire de travail, et exécute phplint pour vérifier la syntaxe de tous les fichiers PHP."
+    "2": "image: docker:29 spécifie que ce travail s'exécute dans un conteneur Docker version 29, qui fournit les outils Docker nécessaires pour lancer d'autres conteneurs.",
+    "4": "DOCKER_HOST indique au client Docker où trouver le daemon Docker — ici via un fichier socket Unix au lieu d'une connexion TCP.",
+    "5": "DOCKER_TLS_CERTDIR: \"\" désactive la vérification SSL/TLS pour la communication Docker, nécessaire dans cet environnement CI car le socket Docker n'utilise pas de certificats.",
+    "7": "La commande docker run crée un conteneur temporaire (--rm), monte le répertoire du projet dans /app, puis exécute phplint (un outil de vérification de syntaxe PHP) sur tous les fichiers de ce répertoire."
   }
 }

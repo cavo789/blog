@@ -1,13 +1,13 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T12:15:46.067Z",
+  "generated": "2026-12-27T19:22:58.789Z",
   "source": "Dockerfile",
-  "sourceHash": "716d7a05df035e770de6a680ba2c82e13bdb1603",
+  "sourceHash": "16e121c5acae9fed10f07f95e5bf9c0af82ae929",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile crée une image Docker basée sur Alpine Linux 3.14 et installe l'outil curl dedans. Alpine est choisi comme image de base car c'est une distribution très légère, et on ajoute curl pour permettre à des scripts ou applications dans le conteneur de faire des requêtes HTTP.",
+  "summary": "Ce Dockerfile crée une image Docker basée sur Alpine Linux 3.25, puis installe l'outil curl dans le conteneur en utilisant le gestionnaire de paquets apk. Alpine est choisi pour sa petite taille, ce qui rend l'image finale légère et rapide à télécharger.",
   "explanations": {
-    "3": "apk est le gestionnaire de paquets d'Alpine ; --no-cache évite de stocker les caches d'installation dans l'image finale, ce qui réduit sa taille."
+    "3": "Le flag --no-cache indique à apk de ne pas stocker les fichiers de cache des paquets après installation, ce qui réduit la taille finale de l'image Docker."
   }
 }

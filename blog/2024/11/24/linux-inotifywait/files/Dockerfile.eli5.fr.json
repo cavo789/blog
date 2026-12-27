@@ -1,16 +1,16 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:45:50.500Z",
+  "generated": "2026-12-27T19:23:13.670Z",
   "source": "Dockerfile",
-  "sourceHash": "07b501c261cbacaf9ce8560096f41840cd8bd32b",
+  "sourceHash": "717668e2182f43773138b16f1089b0806aa8abd9",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile configure une image Docker basée sur Python 3.10 allégée, crée deux répertoires (/app/out pour les fichiers de sortie et /app/src comme répertoire de travail), et configure le conteneur pour rester actif indéfiniment avec la commande tail.",
+  "summary": "Ce Dockerfile configure une image Docker basée sur Python 3.13 allégée, crée deux répertoires applicatifs (/app/out et /app/src), et configure le conteneur pour rester actif indéfiniment en attendant des commandes.",
   "explanations": {
-    "3": "AS base crée une étape de build nommée que tu pourras réutiliser ou référencer plus tard dans d'autres FROM si tu construis une image multi-étapes.",
-    "6": "mkdir -p crée le répertoire /app/out et tous ses parents s'ils n'existent pas déjà, le -p empêche une erreur si le répertoire existe déjà.",
-    "9": "WORKDIR définit le répertoire courant pour toutes les commandes suivantes, donc quand tu exécutes des commandes dans le conteneur, tu seras par défaut dans /app/src.",
-    "12": "ENTRYPOINT avec tail -f /dev/null maintient le conteneur actif indéfiniment en gardant le processus principal vivant, ce qui est utile pour les conteneurs de développement où tu veux garder le contrôle."
+    "3": "FROM python:3.13-slim AS base récupère l'image officielle Python 3.13 dans sa version allégée (moins de dépendances) et la nomme 'base' pour pouvoir la réutiliser dans des étapes ultérieures si nécessaire.",
+    "6": "RUN mkdir -p /app/out crée le répertoire /app/out avec le drapeau -p qui ne génère pas d'erreur si le répertoire existe déjà et crée les répertoires parents nécessaires.",
+    "9": "WORKDIR '/app/src' définit le répertoire de travail courant à l'intérieur du conteneur, c'est là que les commandes suivantes s'exécuteront et où les fichiers seront créés par défaut.",
+    "12": "ENTRYPOINT ['tail', '-f', '/dev/null'] configure le processus principal du conteneur pour qu'il affiche continuellement /dev/null (un fichier vide), ce qui le garde actif sans rien faire de particulier."
   }
 }

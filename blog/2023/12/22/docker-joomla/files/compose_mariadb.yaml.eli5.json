@@ -1,16 +1,19 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:23:53.426Z",
+  "generated": "2026-12-27T19:21:59.818Z",
   "source": "compose_mariadb.yaml",
-  "sourceHash": "aaec6cedb53189c9c5f9beacba7167d91819921d",
+  "sourceHash": "2c53558c7e0ceaebf9410410df35351392feeb57",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration file that sets up a Joomla website with a MariaDB database. It defines two services that will run in containers: a Joomla application server and a MariaDB database server. The configuration uses template variables (marked with %%) that can be customized when the file is used, such as the project name, port number, and database password.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up a Joomla website with two services: a Joomla application container and a MariaDB database container. The configuration uses template variables (like %%name%% and %%dbPassword%%) that get replaced with actual values when the file is processed, allowing the same template to be reused for different deployments.",
   "explanations": {
-    "1": "The %% syntax with name= creates a placeholder variable that will be replaced with an actual value (like 'kingsbridge') when this template is processed.",
-    "9": "This maps port 8080 on your computer to port 80 inside the Joomla container, so you can access the website by visiting localhost:8080 in your browser.",
-    "11": "This tells the Joomla application where to find its database by setting an environment variable to the hostname 'joomladb', which is the name of the other service defined below.",
-    "13": "The depends_on clause ensures the database service starts before the Joomla service, since Joomla needs the database to be ready.",
-    "18": "This specifies the exact version (11.1.2) of the MariaDB database image to use, rather than just 'latest', ensuring consistent behavior across different setups."
+    "1": "The %%name=kingsbridge%% syntax is a template variable that will be replaced with the value 'kingsbridge' (or whatever value is provided) when this file is processed.",
+    "6": "The container_name uses the same template variable so the actual container will be named something like 'kingsbridge-app'.",
+    "9": "The %%port=8080%% is a template variable that maps port 8080 on your computer to port 80 inside the container where Joomla listens.",
+    "11": "The JOOMLA_DB_HOST tells the Joomla application where to find its database—'joomladb' is the hostname of the other service defined below.",
+    "12": "The %%dbPassword%% is a template variable for the database password that should be replaced with an actual secure password before deployment.",
+    "13": "The depends_on ensures the joomladb service starts before the joomla service, preventing connection errors at startup.",
+    "18": "MariaDB is a database system similar to MySQL; version 11.4 is specified to ensure consistency across deployments."
   }
 }

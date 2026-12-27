@@ -1,15 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:30:11.703Z",
+  "generated": "2026-12-27T19:22:48.874Z",
   "source": "compose_joomla_5.3.3.yaml",
-  "sourceHash": "ca9dfb197ef34f401fefd8b604cece5df11c83db",
+  "sourceHash": "08f8817eabfd4059d3aedeef3a121e02ba26e3dd",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier de configuration Docker Compose définit un service nommé joomla qui utilise l'image officielle Joomla version 5.3.3 avec PHP 8.2 et Apache comme serveur web. C'est le début d'une configuration qui permettra de lancer un conteneur Joomla prêt à l'emploi.",
+  "summary": "Ce fichier Docker Compose définit un service nommé joomla qui utilise une image préconstituée combinant Joomla version 6.2.2, PHP 8.4 et le serveur Apache. C'est la configuration minimale pour démarrer un conteneur Joomla prêt à fonctionner.",
   "explanations": {
-    "1": "services: est la clé principale de Docker Compose qui liste tous les conteneurs qu'on veut démarrer.",
-    "2": "joomla: est le nom qu'on donne à ce service — on l'utilisera pour référencer ce conteneur dans les autres configurations.",
-    "3": "image: spécifie quelle image Docker utiliser ; ici joomla:5.3.3-php8.2-apache signifie Joomla 5.3.3 avec PHP 8.2 et le serveur Apache déjà installés."
+    "1": "services: est la section principale de Docker Compose où tu déclares tous les conteneurs que tu veux exécuter.",
+    "2": "joomla: est le nom que tu donnes à ce service — tu l'utiliseras pour communiquer avec ce conteneur depuis d'autres services.",
+    "3": "image: spécifie quelle image Docker utiliser ; ici c'est une image officielle Joomla avec PHP 8.4 et Apache déjà installés et configurés."
   }
 }

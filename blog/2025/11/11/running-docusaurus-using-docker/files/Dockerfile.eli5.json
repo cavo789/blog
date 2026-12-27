@@ -1,21 +1,21 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:58:26.590Z",
+  "generated": "2026-12-27T19:22:45.950Z",
   "source": "Dockerfile",
-  "sourceHash": "977875153af8ca0f70c5959c729b61b15f1d9c3d",
+  "sourceHash": "682128306d992edec9d31b6bb3603a164428104b",
   "lang": "docker",
-  "summary": "This Dockerfile builds a Docusaurus documentation site through multiple stages: it starts with a Node.js development container, installs dependencies, sets up a development environment, builds the static site, and finally serves it via Nginx in production. The file is designed to work both as a devcontainer (for local development) and as a production image, with configurable user IDs to match the host system.",
+  "textLang": "en",
+  "summary": "This Dockerfile builds a Docusaurus documentation site with multiple stages: a base Node.js development environment, a dependency installation stage, a development stage for local work, a build stage that compiles the site to static files, and finally a production stage that serves those files via Nginx. It handles user ID/group ID mapping to avoid permission issues between the host and container, and uses build caching to speed up rebuilds.",
   "explanations": {
-    "5": "This sets a build argument for the user ID that will own files in the container; it defaults to 1000 but can be overridden at build time (like 1002:1002) to match your host machine's user.",
-    "21": "The `--mount=type=cache` flags tell Docker to reuse apt package caches across builds, making rebuilds much faster by not re-downloading the same packages.",
-    "38": "This conditional checks if the host's user ID or group ID differs from 1000; if so, it updates the 'node' user in the container to match those IDs, preventing file permission problems when sharing folders with the host.",
-    "47": "The `|| true` means \"if the groupadd command fails (because docker group already exists), that's okay, just keep going\" — this prevents the build from crashing on subsequent builds.",
-    "74": "This sets an environment variable that tells Yarn where to store its package cache, so the cache persists and can be reused across container runs.",
-    "80": "The `--chown` flag ensures that when files are copied into the container, they're owned by the non-root user rather than root, preventing permission issues later.",
-    "85": "This mounts the Yarn cache folder with specific user/group IDs, allowing the non-root user to read and write to it during the install step.",
-    "99": "This copies the `node_modules` folder that was installed in the earlier 'dependencies' stage into this stage, so we don't have to install dependencies again.",
-    "110": "This runs the Yarn build command to generate the static HTML, CSS, and JavaScript files that Docusaurus produces.",
-    "126": "This copies only the built output (HTML/CSS/JS files) from the previous stage into Nginx's web directory, keeping the production image minimal by excluding source code and build tools."
+    "5": "ARG sets a build-time variable that defaults to 1000 but can be overridden when you run 'docker build --build-arg OS_USERID=1002', allowing the container user to match your host user ID.",
+    "21": "RUN --mount=type=cache caches the apt package lists between builds so Docker doesn't re-download them every time, making rebuilds much faster.",
+    "39": "This checks if the OS_USERID or OS_GROUPID passed in are different from the default 1000, and only updates the node user if they don't match — this syncs the container user with your host user to avoid file permission issues.",
+    "47": "groupadd docker || true creates the docker group if it doesn't exist, but the '|| true' means 'ignore errors' — if the group already exists, just continue instead of failing.",
+    "80": "COPY --chown changes ownership of the copied files to the specified user so the non-root user can read and modify them, rather than them being owned by root.",
+    "85": "RUN --mount=type=cache with uid and gid parameters mounts the yarn cache folder with specific permissions so the non-root user can read and write to it during dependency installation.",
+    "99": "COPY --from=dependencies pulls the node_modules folder built in the previous stage rather than rebuilding it, saving time by reusing work that's already done.",
+    "110": "yarn build runs the Docusaurus build command, which compiles the documentation source files into static HTML, CSS, and JavaScript files.",
+    "126": "COPY --from=build pulls only the finished build output (the static files) from the build stage, leaving behind all the source code and build tools so the production image stays small."
   }
 }

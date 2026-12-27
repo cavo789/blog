@@ -1,22 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:41:31.491Z",
+  "generated": "2026-12-27T19:22:27.916Z",
   "source": "Dockerfile",
-  "sourceHash": "6327ac8226c1a43ddcd4284fe907646f352963bd",
+  "sourceHash": "3a946db3a76fa0791c13c4ffb03e0d632883f892",
   "lang": "docker",
-  "summary": "This Dockerfile sets up a Python development container with two stages. First, it creates a base image with Python 3.10, installs Linux and Python dependencies, and configures Python to output logs immediately. Then it builds a development image on top of that, creating a non-root user account, setting up VS Code server directories, customizing the shell prompt, and configuring bash history to persist across container restarts.",
+  "textLang": "en",
+  "summary": "This Dockerfile creates a Python development container with two stages: a base image that installs Python, Linux tools, and Python dependencies with caching optimizations, and a development image that extends the base by setting up a non-root user with VSCode server support and persistent bash history. The container stays running indefinitely to allow interactive development.",
   "explanations": {
-    "7": "ARG declares a variable that can be passed when building the image (like a parameter), setting a default value of '/app' for the application directory.",
-    "17": "FROM pulls the official Python image with version 3.10-slim as the starting point, and 'AS base' names this stage so we can reference it later.",
-    "20": "Setting this environment variable tells Python not to generate .pyc compiled files, which saves space since they're not needed in a container.",
-    "27": "WORKDIR creates the specified directory inside the container and makes it the current working directory for all subsequent commands.",
-    "30": "The --mount flags are optimizations: the cache mount reuses downloaded packages across builds (faster rebuilds), and 'set -e -x' makes the script exit on errors and print each command.",
-    "45": "This runs pip install while mounting the requirements.txt from your host machine without copying it, and caches pip downloads so future builds are faster.",
-    "56": "This creates a new image stage called 'development' that starts from our 'base' stage, so it inherits everything we already installed.",
-    "76": "addgroup creates a user group with the specified GID (group ID number), which is used to organize file permissions.",
-    "78": "adduser creates the actual user account with various flags: --system makes it a system user, --disabled-password means no login password needed, --gecos '' skips extra user info.",
-    "92": "This appends a custom command to .bashrc (shell startup file) that sets up a fancy shell prompt displaying the container name, 'DEV' status, and current user.",
-    "98": "This creates a snippet of bash commands that saves command history to a file instead of just memory, so history persists even after the container stops."
+    "1": "This special comment tells Docker to use a specific version of the Dockerfile syntax parser, enabling newer Docker build features.",
+    "7": "ARG defines a build-time variable that can be passed when building the image; these will be used throughout the Dockerfile to configure paths and versions.",
+    "17": "FROM base AS base creates the first stage named 'base' using the Python image version specified in the ARG above; AS gives it a name so it can be referenced later.",
+    "30": "RUN --mount=type=cache allows this command to use a cache mount, so downloaded packages persist between builds and don't need to be re-downloaded.",
+    "31": "set -e -x causes the script to exit on any error and print each command before running it, making debugging easier.",
+    "45": "This RUN uses both a cache mount for pip's cache and a bind mount that references requirements.txt from your host machine without copying it into the image layer.",
+    "56": "FROM base AS development creates a second stage that starts with everything from the base stage, then adds development-specific setup on top.",
+    "76": "addgroup creates a Linux group with a specific numeric ID; this ensures the user has proper group membership for file permissions.",
+    "78": "adduser creates a new Linux user with specific options: --system marks it as a system user, --disabled-password prevents password login, and other flags configure its home directory and ID.",
+    "92": "This command appends a custom prompt to the user's .bashrc file so when they open a shell, they see a styled prompt showing the container name and current user.",
+    "98": "SNIPPET stores a bash command as a variable that will be added to .bashrc; it configures bash history to save immediately after each command and store it in a persistent file."
   }
 }

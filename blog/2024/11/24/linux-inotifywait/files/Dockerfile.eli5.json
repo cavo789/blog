@@ -1,15 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:40:56.405Z",
+  "generated": "2026-12-27T19:22:22.387Z",
   "source": "Dockerfile",
-  "sourceHash": "07b501c261cbacaf9ce8560096f41840cd8bd32b",
+  "sourceHash": "717668e2182f43773138b16f1089b0806aa8abd9",
   "lang": "docker",
-  "summary": "This Dockerfile sets up a lightweight Python 3.10 container with two directories: one for source code and one for output files. It then keeps the container running indefinitely so you can interact with it or let it stay alive for debugging purposes.",
+  "textLang": "en",
+  "summary": "This Dockerfile sets up a minimal Python 3.13 container with two working directories: one for source code and one for output files. It keeps the container running indefinitely so you can interact with it, rather than exiting immediately after a command completes.",
   "explanations": {
-    "3": "This pulls the official Python 3.10 image but uses the 'slim' variant, which is much smaller than the default because it excludes unnecessary packages. The 'AS base' part names this stage, which is useful if you want to build on top of it later.",
-    "6": "This creates the /app/out directory (the -p flag means 'create parent directories if needed') where your script will write output files.",
-    "9": "WORKDIR sets the default folder where commands will run — it's like cd'ing into /app/src, so when your script runs, that becomes its home directory.",
-    "12": "Instead of exiting immediately, this keeps the container alive by running 'tail -f /dev/null', which just watches an empty file forever. This is useful for development or when you want to docker exec into the container later."
+    "3": "The 'AS base' part gives this stage a name, which is useful if you're building multi-stage Dockerfiles where you might reference this stage later.",
+    "6": "The '-p' flag creates the directory and any parent directories that don't exist yet, so it won't fail if /app doesn't already exist.",
+    "12": "ENTRYPOINT runs the 'tail -f /dev/null' command when the container starts, which essentially does nothing forever—this keeps the container alive so you can shell into it and run commands manually."
   }
 }

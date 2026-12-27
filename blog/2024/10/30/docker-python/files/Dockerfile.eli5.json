@@ -1,19 +1,26 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:40:15.613Z",
+  "generated": "2026-12-27T19:22:25.340Z",
   "source": "Dockerfile",
-  "sourceHash": "6327ac8226c1a43ddcd4284fe907646f352963bd",
+  "sourceHash": "3a946db3a76fa0791c13c4ffb03e0d632883f892",
   "lang": "docker",
-  "summary": "This Dockerfile creates a Python development container with two stages: a base image that installs Python, Linux tools, and Python dependencies with smart caching, and a development image that extends the base with a non-root user account, VS Code server directories, and bash customization for persistence. The goal is to provide a reproducible, efficient development environment where the user can work with proper isolation and maintain command history across container restarts.",
+  "textLang": "en",
+  "summary": "This Dockerfile creates a Python development container with two stages. First, it sets up a base image with Python 3.13, installs system dependencies and Python packages, then uses that as a foundation for a development image that creates a non-root user with customized bash settings for a better developer experience.",
   "explanations": {
-    "17": "The AS base syntax names this stage so we can reference it later; we're building from the official Python image with a version passed as an argument.",
-    "30": "The --mount=type=cache directive creates a cache layer that persists between builds, so apt packages don't need to be re-downloaded every time you rebuild.",
-    "45": "This uses two mounts: a cache mount speeds up pip installs, and a bind mount lets pip read requirements.txt from your host without copying it into the image.",
-    "51": "ENTRYPOINT here keeps the container alive by running an infinite loop, so it won't exit immediately when started.",
-    "56": "FROM base AS development means we're creating a new stage that starts with everything from the base stage we built earlier.",
-    "76": "addgroup creates a user group with a specific numeric ID; this ensures the user has consistent permissions whether running locally or in containers.",
-    "78": "adduser creates the actual non-root user account with several flags: --system means it's a service account, --disabled-password means no password login, --gecos \"\" skips the full name prompt.",
-    "92": "This bash command appends a fancy command prompt to the user's .bashrc file, so every time they open a shell they see a styled prompt with the container name and current user."
+    "1": "This special syntax line tells Docker to use the latest Dockerfile syntax features, which enables advanced caching and mounting options used later in the file.",
+    "17": "The FROM command creates a new stage called 'base' using the Python image version specified in the DOCKER_PYTHON_VERSION variable (3.13-slim by default).",
+    "20": "This prevents Python from creating .pyc compiled files, which saves space and isn't needed in containers.",
+    "24": "This makes Python output appear immediately instead of being held in a buffer, so logs show up right away if the container crashes.",
+    "27": "WORKDIR is like cd in a shell — it sets /app/src as the working directory for all subsequent commands in this stage.",
+    "30": "The --mount=type=cache option tells Docker to reuse a cached folder across builds, speeding up repeated builds by not re-downloading packages.",
+    "31": "The 'set -e -x' makes the script exit on any error and print each command before running it, helpful for debugging.",
+    "45": "This cache mount speeds up pip installs on rebuild, and the bind mount reads requirements.txt directly from your computer without copying it into the image.",
+    "56": "This creates a new stage called 'development' that inherits everything from the 'base' stage, allowing you to add development-specific customizations.",
+    "76": "The addgroup command creates a user group with a specific numeric ID; the ID ensures consistent permissions across different machines.",
+    "78": "The adduser command creates a non-root user account with various security options: --system makes it a system account, --disabled-password prevents password login.",
+    "81": "The --gecos option sets the user's full name field; passing an empty string means no descriptive name.",
+    "92": "This command appends a custom bash prompt to the user's .bashrc file, so the shell shows a styled prompt with the container name and current user.",
+    "98": "This creates a snippet that enables bash history persistence by saving history to a file on every command, so the history survives container restarts."
   }
 }

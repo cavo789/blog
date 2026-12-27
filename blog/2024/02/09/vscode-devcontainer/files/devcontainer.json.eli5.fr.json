@@ -1,20 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:33:52.894Z",
+  "generated": "2026-12-27T19:23:00.467Z",
   "source": "devcontainer.json",
-  "sourceHash": "bd52c81c23ba9d5c5e925e9daedce9309498f566",
+  "sourceHash": "d7bcbea3aee7bbf4c008c8bf86504c042c484691",
   "lang": "json",
   "textLang": "fr",
-  "summary": "Ce fichier configure un conteneur de développement Docker pour PHP 8.2 avec des outils de formatage et d'analyse de code. Il monte le dossier de travail local dans le conteneur, configure VS Code avec des extensions PHP et des règles de formatage automatique (PHP CS Fixer, PHPCS), puis installe Rector après la création du conteneur.",
+  "summary": "Ce fichier configure un conteneur de développement PHP avec Docker pour VS Code. Il définit PHP 8.2 avec des outils de formatage et de linting (PHP-CS-Fixer, PHPCBF), monte le dossier local du projet, configure VS Code avec les extensions et paramètres appropriés pour le développement PHP, et installe Rector après la création du conteneur.",
   "explanations": {
-    "3": "La clé build définit comment construire l'image Docker — on spécifie le Dockerfile et les arguments à passer lors de la compilation.",
-    "5": "args contient les variables d'environnement passées au Dockerfile pendant la construction, comme les numéros de version pour les outils PHP.",
-    "14": "workspaceMount lie le dossier de travail local de ta machine (localWorkspaceFolder) au chemin /var/www/html à l'intérieur du conteneur avec un type bind pour synchroniser les fichiers en temps réel.",
-    "16": "remoteUser définit l'utilisateur (docker) qui exécutera les commandes dans le conteneur au lieu de root.",
-    "22": "editor.defaultFormatter indique à VS Code d'utiliser l'extension php-cs-fixer comme outil principal pour formater le code PHP.",
-    "25": "source.fixAll active les corrections automatiques à la sauvegarde de fichier pour tous les langages configurés.",
-    "38": "php-cs-fixer.rules définit la règle de style de code @PSR12, qui est un standard PHP reconnu pour la mise en forme.",
-    "63": "postCreateCommand s'exécute automatiquement après que le conteneur soit créé — ici on installe le package Rector comme dépendance de développement via Composer."
+    "14": "workspaceMount relie le dossier du projet sur ta machine (localWorkspaceFolder) au chemin /var/www/html à l'intérieur du conteneur Docker, en utilisant un montage bind pour qu'il soit synchronisé en temps réel.",
+    "16": "remoteUser spécifie que les commandes dans le conteneur s'exécuteront avec l'utilisateur docker plutôt que root, ce qui est une bonne pratique de sécurité.",
+    "21": "editor.formatOnSave active le formatage automatique du code PHP à chaque sauvegarde du fichier.",
+    "22": "editor.defaultFormatter désigne php-cs-fixer comme l'outil responsable du formatage du code PHP dans VS Code.",
+    "25": "source.fixAll demande à VS Code d'exécuter toutes les corrections de code disponibles au moment de la sauvegarde.",
+    "30": "files.eol force les fins de ligne Unix (LF) au lieu de Windows (CRLF), assurant la cohérence entre les développeurs.",
+    "31": "files.insertFinalNewline ajoute automatiquement une nouvelle ligne à la fin de chaque fichier.",
+    "35": "php-cs-fixer.config pointe vers le fichier de configuration personnalisée pour les règles de formatage PHP dans le conteneur.",
+    "38": "php-cs-fixer.rules définit que le formatage doit suivre la norme PSR12.",
+    "44": "phpsab.standard désigne le fichier de configuration phpcs.xml qui contient les règles de style de code pour le sniffer PHP.",
+    "63": "postCreateCommand exécute automatiquement composer require pour installer Rector (un outil de refactorisation PHP) dès que le conteneur est créé."
   }
 }

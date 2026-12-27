@@ -1,15 +1,18 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:46:52.583Z",
+  "generated": "2026-12-27T19:22:38.529Z",
   "source": "OracleConnector.csproj",
-  "sourceHash": "812d97797db828d6bf2e96d5c7b7b6810083e91c",
+  "sourceHash": "37bf60f73b26f98cc719af6ed0811f8658e917b8",
   "lang": "csproj",
-  "summary": "This is a C# project configuration file that sets up a console application (.NET 8.0) with Oracle database connectivity. It enables modern C# features like implicit usings and nullable reference types, then adds the Oracle data access library as a dependency.",
+  "textLang": "en",
+  "summary": "This is a project configuration file that sets up a command-line application (.NET 10.0) with Oracle database access. It enables modern C# features like implicit using statements and strict null checking, then adds the Oracle database library as a dependency.",
   "explanations": {
-    "4": "OutputType is set to Exe, meaning this will compile into a standalone executable program rather than a library.",
-    "6": "ImplicitUsings automatically includes common namespaces at the top of your files without you having to write using statements, reducing boilerplate.",
-    "7": "Nullable enables strict null checking, so the compiler warns you when you might be using a null value unsafely.",
-    "11": "PackageReference tells the build system to download and include the Oracle database driver library; Version specifies which release to use."
+    "1": "This tells the build system to use the standard .NET SDK configuration, which handles the basics of compiling and packaging a .NET application.",
+    "4": "Exe means this will compile into an executable program you can run directly, rather than a library other projects would use.",
+    "5": "TargetFramework specifies which version of .NET this code runs on; net10.0 is the latest version.",
+    "6": "ImplicitUsings automatically includes common namespaces at the top of every file, so you don't have to write 'using System;' manually.",
+    "7": "Nullable enables strict null safety checking, which catches bugs where you might accidentally use a null value.",
+    "11": "PackageReference is how you declare external libraries your project needs; this pulls the Oracle database library from the package repository."
   }
 }

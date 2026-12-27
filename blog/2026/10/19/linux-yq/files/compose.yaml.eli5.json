@@ -1,16 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-10-19T07:26:29.435Z",
+  "generated": "2026-12-27T19:22:45.972Z",
   "source": "compose.yaml",
-  "sourceHash": "3d143204d1f6fb8432fa33d10e6284da69bd7d71",
+  "sourceHash": "7f45bd0f865b777f54e8117b36e5d054ec02aaff",
   "lang": "yaml",
   "textLang": "en",
-  "summary": "This is a Docker Compose configuration that defines two services: a web server running Nginx and a PostgreSQL database. The web service exposes port 8080, loads HTML files from the local filesystem, and depends on the database service to be running first. The database service persists its data in a named volume so information survives container restarts.",
+  "summary": "This is a Docker Compose configuration that sets up two services: a web server (nginx) and a database (PostgreSQL). The web service serves HTML files on port 8080, and the database service stores persistent data. The web service depends on the database being available first.",
   "explanations": {
-    "5": "The port mapping '8080:80' means requests coming to your machine on port 8080 get forwarded to the container's port 80 where Nginx listens.",
-    "10": "This mounts your local './html' folder into the container's Nginx directory, and ':ro' makes it read-only so the container can't accidentally modify your files.",
-    "11": "This tells Docker Compose that the web service can't start until the db service is ready, ensuring the database is available when the app tries to connect.",
-    "21": "Instead of storing the database files temporarily in the container, this saves them to a persistent volume named 'db_data' so the data isn't lost when you stop the container."
+    "5": "This maps port 8080 on your computer to port 80 inside the nginx container, so you can visit localhost:8080 in your browser to see the site.",
+    "10": "This mounts your local ./html folder into the container at /usr/share/nginx/html, and :ro means read-only so the container can't modify your files.",
+    "11": "This tells Docker Compose that the web service shouldn't start until the db service is running.",
+    "21": "This creates a named volume called db_data that persists PostgreSQL's database files even if the container is deleted.",
+    "23": "This section defines named volumes that can be referenced by services; db_data will store the database files on your machine."
   }
 }

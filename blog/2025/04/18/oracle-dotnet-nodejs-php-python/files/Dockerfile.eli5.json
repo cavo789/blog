@@ -1,19 +1,20 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:46:50.023Z",
+  "generated": "2026-12-27T19:22:35.178Z",
   "source": "Dockerfile",
-  "sourceHash": "843080a55f94a3704270bdedb249a1314fa50611",
+  "sourceHash": "fb41c4426fb15ab7738f70ea550096034438cc9b",
   "lang": "docker",
-  "summary": "This Dockerfile builds a .NET application in a temporary stage, then creates a final lightweight runtime image that includes the compiled application and Oracle database client libraries needed to connect to Oracle databases. It uses a multi-stage build to keep the final image small by discarding the build tools.",
+  "textLang": "en",
+  "summary": "This Dockerfile uses a multi-stage build to create a lean production image for a .NET application. First, it builds and publishes the OracleConnector project using the full SDK, then it copies only the compiled output into a minimal runtime-only image to keep the final container small.",
   "explanations": {
-    "3": "This starts with Microsoft's .NET SDK image version 8.0 and labels this stage as 'build' — we'll use it to compile code, then throw it away later.",
-    "7": "Copy only the project file (.csproj) first, before copying source code, so Docker can cache the dependency download step separately from code changes.",
-    "8": "Download and cache all the NuGet packages this project needs — doing this before copying the full source lets Docker reuse this layer if only code (not dependencies) changed.",
-    "13": "Switch to a much smaller runtime-only image for the final container — we don't need the compiler anymore, just the .NET runtime to execute the already-built application.",
-    "17": "Copy the compiled application output from the 'build' stage into the final image — this is the actual .dll file that will run.",
-    "20": "Define a variable for the Oracle client version number so you can change it in one place without editing the whole file.",
-    "23": "Install system packages needed to download and unzip the Oracle client; the 'no-install-recommends' and cleanup afterward keep the image small.",
-    "29": "Download Oracle's client library as a zip file, extract it to a standard system location, create symbolic links so the application can find the libraries, and update the system's library cache so the OS knows where to find them."
+    "1": "AS build gives this first stage a name so we can reference it later when copying files from it.",
+    "5": "We copy just the .csproj file first because Docker caches layers — if only code changes, we skip re-downloading dependencies.",
+    "6": "dotnet restore downloads all the NuGet package dependencies listed in the project file.",
+    "8": "Now that dependencies are cached, we copy the actual source code files.",
+    "9": "dotnet publish compiles the code and packages it into a folder called 'out' that's ready to run.",
+    "11": "FROM with AS final starts a completely new, smaller image based on just the runtime (no SDK), so the final container won't include build tools.",
+    "15": "COPY --from=build pulls the compiled 'out' folder from the build stage into this new, smaller image.",
+    "17": "ENTRYPOINT sets the default command that runs when the container starts — in this case, running the compiled .dll file."
   }
 }

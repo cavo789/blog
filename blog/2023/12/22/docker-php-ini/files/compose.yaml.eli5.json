@@ -1,15 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:24:01.207Z",
+  "generated": "2026-12-27T19:22:06.025Z",
   "source": "compose.yaml",
-  "sourceHash": "d3843f2fc9dd469a188f150e3c83832be91664aa",
+  "sourceHash": "e9ac42943e2f436c798ae9d976692e357fee6d3f",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a MySQL database that it depends on. The Joomla service exposes a web port and connects to the database using environment variables, while the database service runs MySQL and stores its root password as an environment variable.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a MySQL database. The Joomla service exposes a web port and connects to the database using environment variables, while the MySQL service provides the backend database that Joomla needs to function.",
   "explanations": {
-    "6": "The double-percent syntax %%port=8080%% is a template variable that gets replaced at deployment time; it maps port 8080 on your computer to port 80 inside the Joomla container.",
-    "8": "This tells the Joomla container where to find its database by setting the hostname to 'joomladb', which Docker Compose automatically resolves to the database service.",
-    "9": "This passes the database password to Joomla so it can authenticate when connecting to MySQL.",
-    "15": "This sets the root password for MySQL; it's a required variable that MySQL needs during initialization."
+    "6": "The %%port=8080%% syntax is a template variable that gets replaced with an actual port number at deployment time; it maps port 8080 on your computer to port 80 inside the Joomla container so you can access the website.",
+    "8": "JOOMLA_DB_HOST=joomladb tells the Joomla service how to find the database — 'joomladb' is the name of the other service defined below, and Docker automatically makes services reachable by their service names.",
+    "9": "This sets the database password that Joomla will use when connecting to MySQL; it matches the MYSQL_ROOT_PASSWORD on line 15 so the credentials line up."
   }
 }

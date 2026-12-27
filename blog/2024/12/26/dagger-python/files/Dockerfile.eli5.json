@@ -1,20 +1,20 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:42:57.601Z",
+  "generated": "2026-12-27T19:22:30.689Z",
   "source": "Dockerfile",
-  "sourceHash": "98be2d60b6af77693f07f373218c1f70de1d0f09",
+  "sourceHash": "6656020726ae96e27da6c3c872df45d123447dfd",
   "lang": "docker",
-  "summary": "This Dockerfile creates a Python 3.11 base image that installs Docker and the Dagger CLI tool. It downloads a specific version of Dagger from GitHub, extracts it, and places it in the system path so that running the container automatically starts Dagger.",
+  "textLang": "en",
+  "summary": "This Dockerfile creates a Docker image based on Python 3.13 that includes Docker itself and the Dagger CI/CD tool. It downloads a specific version of Dagger from GitHub, installs it into the system path, and sets up the working directory so that Dagger commands can be run directly when the container starts.",
   "explanations": {
-    "3": "This pulls the official Python 3.11 image based on Debian Buster (a minimal variant) and names this stage 'base' so it can be referenced later if needed for multi-stage builds.",
-    "8": "The 'set -e -x' command makes the script exit immediately if any command fails and print each command before running it, which helps catch errors and debug the build.",
-    "15": "ARG creates a build-time variable that can be passed in or overridden; VERSION is set to a specific Dagger release number.",
-    "16": "This constructs the filename for the Dagger archive by interpolating the VERSION variable, creating something like 'dagger_v0.15.1_linux_amd64.tar.gz'.",
-    "17": "This builds the full download URL by combining the base GitHub releases URL with the archive filename, so wget knows exactly where to fetch Dagger from.",
-    "22": "wget downloads the Dagger release file from the URL and saves it with the name stored in ${ARCHIVE}, using --quiet to suppress verbose output.",
-    "23": "tar extracts the downloaded archive file; the 'xvfz' flags mean extract, verbose output, and automatically detect gzip compression.",
-    "27": "WORKDIR sets the default working directory inside the container to /app/src, so any subsequent commands run from there.",
-    "29": "ENTRYPOINT makes the container execute Dagger by default when started, rather than dropping into a shell."
+    "3": "This line starts with a minimal Python 3.13 image (slim-bookworm is a smaller Linux distribution) and labels this stage as 'base' so it can be referenced later if needed for multi-stage builds.",
+    "8": "The 'set -e -x' command makes the script exit immediately if any command fails, and print each command before running it—useful for debugging.",
+    "15": "ARG creates a build-time variable that can be passed in or used as a default; here VERSION is set to a specific Dagger release number.",
+    "16": "This constructs the filename by inserting the VERSION variable into the string, so it becomes something like 'dagger_v0.21.12_linux_amd64.tar.gz'.",
+    "17": "This builds the full download URL by combining the GitHub release path with the filename variable created above.",
+    "22": "wget downloads the Dagger release archive silently (--quiet) and saves it with the filename stored in the ARCHIVE variable.",
+    "23": "This extracts the .tar.gz compressed file; the 'xvfz' flags mean extract, verbose (show what's being extracted), and handle gzip compression.",
+    "29": "ENTRYPOINT makes it so when you run the container, it automatically executes Dagger instead of a shell, turning the container into a Dagger-running tool."
   }
 }

@@ -1,15 +1,19 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:43:53.188Z",
+  "generated": "2026-12-27T19:22:26.906Z",
   "source": ".gitlab-ci.yml",
-  "sourceHash": "5f87975658d9fcb740412c1b4fed47ff83284c32",
+  "sourceHash": "8cbad10c73a6ad35d7d86120829accd977c33b14",
   "lang": "yaml",
-  "summary": "This YAML file defines a GitLab CI/CD pipeline configuration for running code quality and testing tools. It sets up a reusable Docker environment with Dagger (a containerized task runner), then defines four separate jobs (lint, format, mypy, and ruff) that each inherit that environment and run different code checks on the source code.",
+  "textLang": "en",
+  "summary": "This GitLab CI/CD configuration file sets up a reusable Docker environment with Dagger (a CI/CD toolkit) pre-installed, then uses that foundation to run four different code quality checks: linting, formatting, type checking with mypy, and style checking with ruff. Each job inherits the same base setup to avoid repetition.",
   "explanations": {
-    "4": "This starts a Docker-in-Docker service, allowing the pipeline to run Docker commands inside a Docker container. The ${DOCKER_VERSION} is a variable placeholder that gets replaced with an actual version number.",
-    "8": "This tells the .dagger configuration to reuse all the settings from .docker (the Docker setup), so it inherits the image and services without repeating them.",
-    "11": "This downloads and installs Dagger directly into the container's /usr/local/bin directory so it's available as a command-line tool for the subsequent jobs.",
-    "15": "This runs Dagger with a specific configuration pointing to the src directory and .config file, then executes the 'lint' task defined in Dagger's configuration."
+    "4": "This starts a Docker-in-Docker service (dind), which allows the CI job to run Docker commands; the ${DOCKER_VERSION} variable gets substituted with an actual version number at runtime.",
+    "8": "This job inherits all settings from .docker, meaning it gets the Docker setup plus whatever we add below.",
+    "11": "This downloads and runs Dagger's installation script with version 0.21.12 specified, using curl's flags to fail silently and show errors (-fsSL).",
+    "15": "Dagger is being told to look in the 'src' directory for code, use '.config' as configuration, and run the 'lint' job defined in Dagger's configuration.",
+    "19": "Similar to lint, but this time running Dagger's 'format' job which likely auto-formats the code.",
+    "23": "This runs mypy through Dagger, which performs static type checking on Python code.",
+    "27": "This runs ruff through Dagger, which is a fast Python linter that checks for style and code quality issues."
   }
 }

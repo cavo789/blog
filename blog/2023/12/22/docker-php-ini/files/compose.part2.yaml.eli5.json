@@ -1,14 +1,15 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:24:04.029Z",
+  "generated": "2026-12-27T19:22:02.967Z",
   "source": "compose.part2.yaml",
-  "sourceHash": "9fc02e9070cb428786250757706cde66cefdf223",
+  "sourceHash": "b873442771b58d53d55d334556a66438ca1c8fa1",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a MySQL database it depends on. The Joomla service is exposed on port 8080, configured to connect to the database, and uses a custom PHP configuration file. Both services are set to restart automatically if they crash.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up two services: a Joomla web application and a MySQL database it depends on. The Joomla service is exposed on port 8080, configured to connect to the database, and has a custom PHP configuration file mounted into it. Both services are set to restart automatically if they crash.",
   "explanations": {
-    "6": "The port mapping syntax forwards traffic from your computer's port 8080 to the container's port 80 where Joomla listens; the %% placeholders likely get replaced by a build tool.",
-    "8": "This tells the Joomla container where to find its database server — 'joomladb' is the service name, which Docker's networking automatically resolves as a hostname.",
-    "13": "This mounts your local php.ini file into the container, so your custom PHP settings override the container's defaults without rebuilding the image."
+    "6": "The %%port=8080%% syntax is a template variable that gets replaced with an actual port number; it maps that external port to port 80 inside the container where Joomla listens.",
+    "8": "JOOMLA_DB_HOST tells Joomla where to find its database—in this case, it uses the service name 'joomladb' which Docker automatically resolves to the database container's IP.",
+    "13": "The volume mount makes the php.ini file from your computer available inside the container at that path, so Joomla uses your custom PHP settings instead of the default ones."
   }
 }

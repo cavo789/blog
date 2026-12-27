@@ -1,15 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:35:00.004Z",
+  "generated": "2026-12-27T19:23:02.698Z",
   "source": "compose.part3.yaml",
-  "sourceHash": "f91d18363b23d0a42badacd2ce24df2a66cbae5e",
+  "sourceHash": "9edfb24ae675bade262b97802ff9a2baca0b4e9f",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit deux services : Joomla et sa base de données MySQL. Le service Joomla dépend du service joomladb et attend que celui-ci soit en bonne santé avant de démarrer, déterminé par une vérification de santé qui teste la connectivité MySQL.",
+  "summary": "Ce fichier Docker Compose définit deux services : joomla et joomladb. Le service joomla dépend du service joomladb mais avec une condition spéciale : il n'attend pas simplement que le conteneur démarre, il attend que le healthcheck du service joomladb rapporte que la base de données est saine et prête à répondre aux connexions.",
   "explanations": {
-    "6": "depends_on indique que le service joomla ne doit pas démarrer tant que joomladb n'est pas prêt.",
-    "10": "condition: service_healthy force Docker à attendre que la vérification de santé de joomladb réussisse, et pas seulement que le conteneur soit en cours d'exécution.",
-    "16": "Le test healthcheck exécute la commande mysqladmin ping pour vérifier que MySQL répond aux connexions locales."
+    "6": "depends_on établit qu'un service a besoin d'un autre service, mais par défaut Docker Compose démarre juste les deux sans attendre que celui-ci soit vraiment opérationnel.",
+    "10": "condition: service_healthy ajoute une logique supplémentaire : joomla ne démarre que quand joomladb a passé avec succès son healthcheck et signale qu'il est sain.",
+    "16": "Le healthcheck exécute mysqladmin ping pour vérifier que MySQL répond aux requêtes sur localhost, ce qui indique que la base de données est vraiment prête.",
+    "17": "timeout: 20s définit le délai maximum que Docker attend pour que la commande de test se termine ; si elle prend plus de 20 secondes, elle est considérée comme échouée.",
+    "18": "retries: 10 signifie que Docker essaie le healthcheck jusqu'à 10 fois avant de déclarer le conteneur en mauvaise santé ; c'est un délai de grâce pour que le service démarre complètement."
   }
 }

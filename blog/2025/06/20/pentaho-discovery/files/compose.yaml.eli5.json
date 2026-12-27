@@ -1,16 +1,17 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:48:19.067Z",
+  "generated": "2026-12-27T19:22:38.692Z",
   "source": "compose.yaml",
-  "sourceHash": "09ae70c247c81e671bede9401da476bf94f1a29c",
+  "sourceHash": "d938c6b7ca9a232d9eacef4dcb1be042ddb1d76d",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration that sets up a PostgreSQL database and pgAdmin (a web-based management tool) for a Pentaho system. The two services run in the same isolated network, with PostgreSQL storing data and pgAdmin providing a web interface to manage that database.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration that sets up a PostgreSQL database server and pgAdmin web interface for managing it. Both services run on a shared internal network called 'pentaho', with PostgreSQL pre-configured with a database named 'people' and pgAdmin accessible through a web browser.",
   "explanations": {
-    "1": "This names the overall Docker Compose project 'pentaho'.",
-    "14": "The %% syntax with port_pg is a templating placeholder — when you run this, you'd replace it with an actual port number (like 5432:5432) so you can access PostgreSQL from your machine.",
-    "24": "Similar placeholder for pgAdmin's web interface port — you'd specify which port on your machine routes to port 80 inside the container.",
-    "25": "This tells Docker Compose that pgAdmin shouldn't start until postgres is ready, ensuring the database exists before the admin tool tries to connect.",
-    "35": "Setting external to false means Docker Compose will create this network itself; if it were true, the network would need to exist already."
+    "14": "The %% symbols are template placeholders that get replaced with actual port numbers when this file is processed — so the host machine maps to port 5432 inside the container.",
+    "24": "Similarly, pgAdmin's port gets substituted here, mapping the host's chosen port to port 80 inside the pgAdmin container.",
+    "25": "This tells Docker that pgAdmin shouldn't start until postgres is running, ensuring the database is available first.",
+    "34": "This creates a custom Docker network named 'pentaho' that lets the postgres and pgAdmin containers communicate with each other by name.",
+    "35": "Setting external to false means Docker will create this network itself rather than expecting it to already exist."
   }
 }
