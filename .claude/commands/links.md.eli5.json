@@ -1,21 +1,29 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-10-05T05:42:18.385Z",
+  "generated": "2026-12-27T23:39:44.042Z",
   "source": "links.md",
-  "sourceHash": "94c9342bc67f4917b1c7d277c42383bb6db0b2c9",
+  "sourceHash": "168ba9b733889c1fb81fbd04b981f488acebac1e",
   "lang": "markdown",
   "textLang": "en",
-  "summary": "This document describes a workflow for adding internal links to blog articles. The process involves selecting articles to work on, running a checking tool that suggests link targets, manually choosing the most relevant links based on the article's content (not just word matches), inserting those links inline in the prose, verifying they point to real articles, and finally reporting what was done.",
+  "summary": "This document describes a workflow for adding internal cross-links to blog articles. It explains how to identify which articles need links, run a checking tool that suggests candidates, manually choose the best links based on relevance rather than scoring alone, insert them naturally into the prose with reciprocal links in older posts, verify they work, and report what was done.",
   "explanations": {
-    "16": "The grep command searches through blog and draft folders for any index file whose frontmatter contains a `slug:` field matching the user's input, helping convert a slug name into an actual file path.",
-    "26": "This git command finds article files that have been recently modified or newly created in the working directory, then extracts just the file paths so we know which articles need link updates.",
-    "30": "This is a fallback: if nothing is currently edited, look at the last commit to see which articles were changed then, treating that as the work scope.",
-    "39": "The `!!` markers are visual warnings that flag links which point to non-existent article slugs — these are mistakes that need fixing before proceeding.",
-    "42": "AnythingLLM is an AI tool being used here to analyze semantic similarity, not just word overlap, to suggest better link targets than a purely lexical approach would find.",
-    "45": "A candidate with `meaning: not close` matched because it contains the same words as the current article, but the AI judged the actual topic or meaning as unrelated, so it's likely noise.",
-    "62": "This is a local file that maps out the blog's structure (main topics and series) so you can spot related articles the script may have underscored because they use different terminology.",
-    "73": "The `<Link>` component is a special React/Docusaurus tag that creates the actual hyperlink; you don't need to manually import it because it's registered globally in the project.",
-    "87": "Running the Docusaurus build catches broken internal links early because the build process validates all link targets exist, faster than finding them later when readers hit dead links."
+    "16": "The grep command searches recursively through blog and unpublished folders for any index file that contains a line starting with 'slug:' matching the user's argument—this resolves a slug shorthand into the actual article path.",
+    "26": "This git command shows files that have been modified or newly added in the working tree; the awk extracts just the file paths (the last column) so we know which articles the user is currently working on.",
+    "30": "If no articles were changed in the working tree, fall back to comparing the current HEAD commit with the previous one to find recently modified articles.",
+    "39": "The check tool marks broken links with '!!' when they point to slugs that don't exist in published articles—these are errors that must be fixed.",
+    "44": "The 'meaning' label is a semantic similarity score from an AI tool; 'close' means the candidate article is topically related beyond just sharing words, while 'not close' means it only matched because of repeated keywords.",
+    "62": "These yarn commands search for other posts tagged with the same main topic or belonging to the same series, helping find relevant link targets the automatic scoring might have ranked too low.",
+    "73": "The Link component is a React component already globally available throughout the site, so you don't need to import it at the top of the file."
+  },
+  "judge": {
+    "promptVersion": 1,
+    "model": "code-quality:latest",
+    "judged": "2026-12-27T23:39:49.708Z",
+    "hash": "ff5d82dc5295c04467754210f696abb19f6f4f8d",
+    "summary": {
+      "verdict": "ok"
+    },
+    "explanations": {}
   }
 }

@@ -91,5 +91,10 @@ Passage complet : 1 h 39, `code-quality:latest`, sans réflexion, aucun échec.
   les explications creuses.
 - Les verdicts s'appellent `ok` / `wrong` / `vague` dans les sidecars, le code étant en anglais.
 
-La régénération des suspects reste à décider : `eli5 judge --report` les liste avec la raison et la
-commande.
+**Suspects corrigés le même jour** : 233 des 235 sidecars régénérés avec Haiku, ce qui a ramené les
+suspects de 235 à 80, puis correction à la main de ceux-là. Le juge n'en signale plus aucun. Un
+balayage par mots-clés a encore trouvé une erreur qu'il avait notée `ok` : zéro suspect ne veut pas
+dire zéro erreur.
+
+Cause d'une partie des erreurs : les générateurs n'envoyaient pas le nom du fichier au modèle, qui
+prenait un `.dockerignore` pour un `.gitignore`. C'est corrigé.
