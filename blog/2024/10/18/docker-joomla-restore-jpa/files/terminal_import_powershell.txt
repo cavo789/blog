@@ -1,0 +1,6 @@
+mkdir db_data
+mkdir joomla_data
+copy en-GB.kickstart.ini joomla_data\
+copy kickstart.php joomla_data\
+copy backup.jpa joomla_data\
+docker compose up --detach

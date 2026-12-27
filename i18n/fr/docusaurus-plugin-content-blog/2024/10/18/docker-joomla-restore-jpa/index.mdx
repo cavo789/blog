@@ -66,7 +66,9 @@ Dans les chapitres suivants, vous devrez créer plusieurs fichiers. Si vous souh
 
 <Terminal typewriter source="./files/terminal-3.txt" />
 
-En suivant les instructions ci-dessous, vous créerez un dossier xxx dans lequel copier tous les fichiers nécessaires à la restauration d'un site Joomla avec Docker. Vous pouvez alors passer directement au chapitre « Lancer le processus d'importation », puisque les fichiers sont déjà en place.
+Les commandes ci-dessus créent un dossier `/tmp/joomla_restore` contenant tous les fichiers nécessaires à la restauration d'un site Joomla avec Docker. Vous pouvez alors passer directement au chapitre « Lancer le processus d'importation », puisque les fichiers sont déjà en place.
+
+Le dossier contient déjà un fichier `backup.jpa` : remplacez-le par la sauvegarde de votre propre site.
 
 </AlertBox>
 
@@ -162,11 +164,7 @@ Pour les utilisateurs Linux, profitez simplement de `GNU Make` et lancez l'instr
 
 Pour Windows (Powershell ou DOS), lancez ces commandes :
 
-<Terminal typewriter title="Powershell">
-  mkdir db_data mkdir joomla_data copy en-GB.kickstart.ini joomla_data\ copy
-  kickstart.php joomla_data\ copy backup.jpa joomla_data\ docker compose up
-  --detach
-</Terminal>
+<Terminal typewriter title="Powershell" source="./files/terminal_import_powershell.txt" />
 
 Dans les deux cas (Linux et Windows), vous obtiendrez une sortie de ce type dans la console :
 

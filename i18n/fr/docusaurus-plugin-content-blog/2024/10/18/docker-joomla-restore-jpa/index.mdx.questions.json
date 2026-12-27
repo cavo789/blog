@@ -1,54 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:33:18.516Z",
-  "durationMs": 43144,
+  "generated": "2026-12-27T17:01:25.299Z",
+  "durationMs": 50235,
   "source": "index.mdx",
   "locale": "fr",
-  "sourceHash": "f55a1455b11a2586cc406ed9248565a6235a36f2",
+  "sourceHash": "614e6af3ff40e7fc7f483a92ce6471a0ffc98c2c",
   "questions": [
     {
-      "question": "restaurer une sauvegarde Akeeba Backup de Joomla en local avec Docker et Akeeba Kickstart",
+      "question": "Comment restaurer une sauvegarde Joomla en local avec Docker, Docker Compose et Akeeba Kickstart ?",
       "anchor": ""
     },
     {
-      "question": "où Akeeba Kickstart affiche-t-il les informations de base de données à remplir ?",
-      "anchor": "result"
-    },
-    {
-      "question": "pourquoi les containers n'ont besoin que de PHP et Apache pour restaurer une sauvegarde Joomla ?",
+      "question": "Qui reconstruit la base de données pendant la restauration, l'installateur Joomla ou Akeeba Kickstart ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "récupérer les fichiers de restauration Joomla avec Docker sans les créer un par un",
+      "question": "récupérer les fichiers de restauration Joomla Docker sans les créer un par un",
       "anchor": "creating-required-files"
     },
     {
-      "question": "dans compose.yaml, que change-t-on quand on restaure une sauvegarde au lieu d'installer Joomla depuis zéro ?",
+      "question": "compose.yaml restauration Joomla : PHP et Apache sans image Joomla",
       "anchor": "the-orchestration-file-composeyaml"
     },
     {
-      "question": "version PHP dans le .env pour restaurer un site Joomla existant",
+      "question": "Quelle version de PHP définir dans le fichier .env quand on restaure un site existant ?",
       "anchor": "the-env-file"
     },
     {
-      "question": "`which make` ne retourne rien, comment installer make avec apt-get ?",
+      "question": "make pas installé : comment vérifier et l'installer avant make import ?",
       "anchor": "our-makefile"
     },
     {
-      "question": "comment créer un Dockerfile sur mesure avec PHP et Apache pour restaurer une sauvegarde Joomla ?",
+      "question": "Dockerfile sur mesure PHP/Apache pour restaurer une sauvegarde Joomla",
       "anchor": "we-also-need-a-file-called-dockerfile"
     },
     {
-      "question": "faut-il obligatoirement un fichier backup.jpa pour restaurer une sauvegarde Akeeba Backup avec Docker ?",
+      "question": "Où copier le fichier backup.jpa avant de lancer make import ?",
       "anchor": "we-need-a-backup-for-sure"
     },
     {
-      "question": "quels sont les deux fichiers Akeeba Kickstart à placer à côté de backup.jpa avant make import ?",
+      "question": "Akeeba Kickstart : quels fichiers copier avec la sauvegarde ?",
       "anchor": "and-finally-we-need-akeeba-kickstart"
     },
     {
-      "question": "après make import, comment finaliser la connexion à la base de données dans l'assistant Akeeba Kickstart du navigateur ?",
+      "question": "Après make import, comment finaliser la restauration dans l'assistant Kickstart du navigateur ?",
       "anchor": "run-the-importation-process"
     }
   ]
