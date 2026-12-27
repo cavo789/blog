@@ -1,41 +1,34 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:01:06.197Z",
+  "generated": "2026-12-27T23:10:49.009Z",
   "source": "check-images.py",
   "sourceHash": "93c772182fb171bf08627ae21ec4cede6b690c6c",
   "lang": "python",
   "textLang": "fr",
-  "summary": "Ce script automatise l'audit des images sur des sites React en utilisant Playwright pour les rendre dans un navigateur headless, les faire scroller pour déclencher le lazy loading, puis analyse chaque balise <img> pour vérifier son format, ses dimensions, sa taille, et la présence d'attributs appropriés. Il génère un rapport récapitulatif indiquant quelles images utilisent le lazy loading et lesquelles nécessitent une optimisation.",
+  "summary": "Ce script utilise Playwright pour charger une page React dans un navigateur Chromium sans interface, puis analyse toutes les images trouvées sur la page pour vérifier si elles utilisent le chargement différé, leurs dimensions, leur format et leur taille. Il fait défiler la page plusieurs fois pour s'assurer que les images chargées tardivement sont visibles avant l'audit, puis affiche un rapport sur chaque image et les avertissements concernant les formats non optimisés ou les tailles excessives.",
   "explanations": {
-    "1": "Cette directive indique au vérificateur de type TypeScript d'ignorer les erreurs de typage dans ce fichier, car le code mélange plusieurs styles ou des types incompatibles.",
-    "2": "Cette directive indique au vérificateur orthographique de ne pas signaler 'networkidle' comme une erreur, car c'est un nom spécifique utilisé par Playwright.",
-    "50": "On désactive les avertissements SSL d'urllib3 pour pouvoir faire des requêtes HTTPS vers des serveurs avec des certificats auto-signés sans voir des messages d'avertissement à chaque fois.",
-    "54": "On ignore les images encodées directement en base64 dans les attributs src (data:image/...) car elles ne peuvent pas être téléchargées ni analysées comme des fichiers externes.",
-    "57": "On crée une URL absolue à partir de l'attribut src et de l'URL de base de la page, au cas où src serait un chemin relatif.",
-    "60": "On télécharge l'image avec un délai d'attente de 5 secondes et verify=False pour ignorer les erreurs de certificat SSL.",
-    "62": "On ouvre l'image téléchargée en mémoire (sans la sauvegarder sur disque) en utilisant BytesIO, une structure de données qui simule un fichier.",
-    "84": "On crée une nouvelle page de navigateur en lui disant d'ignorer les erreurs HTTPS, ce qui lui permet de charger des sites avec des certificats auto-signés.",
-    "88": "On attend que l'état 'networkidle' soit atteint, ce qui signifie que le navigateur a fini de charger les ressources principales de la page.",
-    "92": "On effectue un scroll vers le bas avec la souris virtuelle, ce qui déclenche le chargement des images en lazy loading définies dans les balises.",
-    "96": "On récupère le contenu HTML complet de la page rendue, une fois tous les scrolls effectués et les images lazy-loaded visibles dans le DOM.",
-    "116": "On vérifie si l'attribut loading de la balise img a la valeur 'lazy', ce qui indique que l'image utilise le lazy loading natif du navigateur.",
-    "119": "On vérifie que la balise img possède à la fois les attributs width et height, ce qui aide à prévenir les décalages visuels pendant le chargement.",
-    "134": "On vérifie si le format de l'image est JPEG, JPG ou PNG, et on suggère de convertir vers WebP car ce format offre une meilleure compression."
+    "31": "sync_api est l'interface de Playwright qui fonctionne de manière synchrone (c'est-à-dire qu'elle attend la fin de chaque action avant de continuer), par opposition à l'API asynchrone.",
+    "50": "Cette ligne désactive les avertissements SSL pour les requêtes HTTP non vérifiées, sinon le script afficherait des messages d'erreur répétitifs lors du téléchargement d'images depuis une URL avec un certificat auto-signé.",
+    "54": "Les images base64 inline (encodées directement en tant que données texte) ne peuvent pas être téléchargées comme des fichiers séparés, donc le script les ignore simplement.",
+    "60": "verify=False désactive la vérification SSL lors du téléchargement de l'image, ce qui permet de fonctionner avec des certificats auto-signés ou invalides.",
+    "62": "BytesIO crée un fichier en mémoire à partir des données binaires téléchargées, ce qui permet à PIL de l'ouvrir comme s'il s'agissait d'un vrai fichier sur le disque.",
+    "79": "sync_playwright() crée un contexte Playwright qui gère l'initialisation et l'arrêt automatique du navigateur et de toutes les pages ouvertes.",
+    "84": "ignore_https_errors=True fait que Playwright accepte les certificats SSL invalides ou auto-signés, utile pour les environnements de développement local.",
+    "88": "wait_for_load_state('networkidle') attend que le navigateur ait terminé de charger tous les fichiers réseau (images, scripts, etc.) avant de continuer.",
+    "92": "page.mouse.wheel() simule le défilement de la page, ce qui déclenche le chargement différé des images configurées pour se charger lorsqu'elles entrent dans la fenêtre d'affichage.",
+    "116": "Cette ligne vérifie si l'attribut loading est défini sur 'lazy' ; c'est le standard HTML pour demander au navigateur de charger l'image uniquement lorsqu'elle est proche de l'écran.",
+    "119": "has_dimensions vérifie si l'image a à la fois un attribut width ET un attribut height ; avoir les deux est une bonne pratique pour éviter les changements de mise en page lors du chargement.",
+    "134": "Cette vérification suggère de convertir les images JPEG et PNG en WebP, qui offre généralement une meilleure compression tout en maintenant une qualité similaire."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:28:12.575Z",
-    "hash": "f241978093195a1bd4a3271ebac3fb1e5757c714",
+    "judged": "2026-12-27T23:23:08.944Z",
+    "hash": "3fa7b85647845cd97a51cfe231a7d7ccb26759b7",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "1": {
-        "verdict": "wrong",
-        "reason": "The comment is for Python type checkers such as mypy, not for TypeScript."
-      }
-    }
+    "explanations": {}
   }
 }

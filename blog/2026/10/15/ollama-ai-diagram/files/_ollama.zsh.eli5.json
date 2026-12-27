@@ -1,56 +1,48 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-23T21:52:56.119Z",
+  "generated": "2026-12-27T23:11:55.760Z",
   "source": "_ollama.zsh",
   "sourceHash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This is a foundation library for a series of AI helper functions. It provides shared utilities like Ollama communication, output formatting, git integration, and an interactive menu system that lets users pick from registered AI commands and supply arguments through prompts or file pickers.",
+  "summary": "This is a foundation library for a series of AI helper commands in zsh. It's loaded first (thanks to the underscore prefix) and provides shared utilities that every ai-* function needs: helpers to talk to a local Ollama service, tools to clean up AI output, interactive prompts for collecting user input, and a central dispatcher that lets users either call specific commands directly or browse an interactive menu of all available AI functions.",
   "explanations": {
-    "19": "This creates an associative array (a key-value map) called AI_COMMANDS that will hold all registered AI functions and their descriptions.",
-    "20": "This creates another associative array called AI_PARAMS to track what kind of input each AI command needs (like a file, language choice, number, etc.).",
-    "29": "It reads the OLLAMA_HOST environment variable if set, otherwise defaults to the local Ollama server address.",
-    "39": "[[ -t 2 ]] checks if file descriptor 2 (stderr) is connected to a terminal; this avoids printing the tip when output is redirected to a file.",
-    "40": "This searches up the call stack to find the name of the function that started with 'ai-'; if none exists, it defaults to 'ai'.",
-    "73": "print -r with -- prevents the shell from interpreting escape sequences or treating dashes as options, ensuring the prompt is passed literally.",
-    "75": "The jq expression checks if the think variable is literally the string 'false' and converts it to a boolean false; otherwise it passes the string as-is to the API.",
-    "94": "This checks if the text contains at least one backtick triplet (```) to see if markdown code fences exist.",
-    "100": "The awk pattern /^[[:space:]]*```/ toggles the inside variable each time it sees a fence, and next skips printing that fence line itself.",
-    "123": ":A expands the path to its absolute form, resolving any symlinks or relative references.",
-    "132": "This returns 0 (success) only if the answer starts with 'y' or 'Y', using bash's pattern matching with [[ ]].",
-    "159": "The command substitution $(…) captures the output of git diff into the variable so we can check its size and content.",
-    "168": "(( ${#diff} <= max )) uses arithmetic expansion to compare the string length numerically.",
-    "176": "The here-document syntax lets you write a multi-line string; the git diff output and the summary text are concatenated together.",
-    "179": "grep -E filters the diff to show only structural lines: file boundaries and hunk headers, dropping the actual line changes.",
-    "183": "String slicing [1,$max] takes only the first $max characters of the summary to enforce the size limit.",
-    "197": "This line attempts to call _ai_bat and assigns its result to bat_bin; the && ensures the next assignment only happens if _ai_bat succeeds.",
-    "198": "If bat_bin has a value, preview is overwritten to use the syntax-highlighting bat command with a fallback to cat on error.",
-    "217": "stdout is redirected to stderr so the prompt appears on screen, leaving stdout free for the ai() function to capture the returned value.",
-    "223": "[[ ! \"$n\" =~ ^[1-9][0-9]*$ ]] uses regex to verify the input is a positive integer (starts with 1-9, followed by any digits).",
-    "263": "(( ${+AI_COMMANDS[$cmd]} )) checks if the key $cmd exists in the AI_COMMANDS array; the ${+…} syntax returns 1 if the key exists, 0 if not.",
-    "275": "${(ok)AI_COMMANDS} expands the array keys in sorted order; the (o) flag sorts them, (k) extracts keys instead of values.",
-    "286": "--with-nth=2 tells fzf to filter and display only the second column (the description), not the command name.",
-    "294": "${(s: :)…} splits the string on spaces; this unpacks a space-separated list of parameter types into separate items to loop over.",
-    "309": "[[ -n \"$n\" ]] checks if n is non-empty before adding it, allowing the user to skip optional number parameters by just pressing Enter."
+    "19": "These create global associative arrays (like hash maps) that other ai-* functions will register themselves into so the main dispatcher knows what commands exist.",
+    "29": "This sets a default value: if the OLLAMA_HOST environment variable isn't set, it falls back to the standard localhost address where Ollama runs.",
+    "39": "[[ -t 2 ]] checks if file descriptor 2 (stderr) is connected to a terminal; if it's not (like when output is redirected to a file), the function exits early to keep redirected output clean.",
+    "40": "funcstack is an array of all currently executing functions; (r)ai-* finds the most recent function whose name matches ai-*, giving us the actual command name that was called.",
+    "60": "This receives the prompt text as the first argument and stores it locally so it can be used throughout the function.",
+    "73": "print -r with -- tells zsh to print the prompt exactly as-is without interpreting any special characters or escape sequences.",
+    "75": "This builds a JSON object for Ollama's API: it converts the think parameter from a string like 'false' into an actual boolean false value, while keeping other values like 'high' as strings.",
+    "77": "The .response field contains the model's answer; if there's an error field instead, it halts the script with that error message; empty suppresses any null output.",
+    "94": "This checks if the text contains the triple-backtick character; if it doesn't, there are no markdown fences to strip, so it returns the text unchanged.",
+    "100": "The /^[[:space:]]*```/ pattern matches lines with optional whitespace followed by backticks; inside starts false and toggles to true when a fence is found, so only content between fences gets printed.",
+    "123": "${1:A} expands the path argument to its absolute form (the :A is a zsh modifier), making sure we can compare it reliably against PWD.",
+    "124": "${path#${PWD}/} removes the current directory prefix from the path, so /home/user/projects/foo.txt becomes projects/foo.txt if you're in /home/user.",
+    "132": "The [[ ... ]] returns true (exit code 0) if the answer starts with y or Y, and false otherwise; this is what the function caller checks to know if the user said yes.",
+    "159": "git diff --staged shows only the changes you've marked with git add, not all your unstaged modifications.",
+    "168": "(( ... )) evaluates the arithmetic expression inside; ${#diff} gets the character count, so this checks if the diff is small enough to send in full.",
+    "176": "$(...) runs git diff --stat and inserts its output here. The string continues on the next lines, where a second $(...) adds the file and hunk headers.",
+    "183": "${summary[1,$max]} takes only the first $max characters from the summary string, like a substring operation.",
+    "197": "This declares two local variables and gives preview a default value, plain cat. The next line replaces it when bat is installed.",
+    "198": "If bat was found, preview shows syntax-highlighted output; if not, it falls back to plain cat; the 2>/dev/null silences any error from bat and lets cat take over.",
+    "217": "The >&2 redirects the prompt question to stderr so it doesn't get captured by command substitution when ai() calls this function.",
+    "233": "Same reason as line 217: when ai() captures stdout to get the user's input, we need the prompt label to appear on the terminal via stderr instead.",
+    "263": "(( ${+AI_COMMANDS[$cmd]} )) checks if the key $cmd exists in the AI_COMMANDS array; the + operator returns 1 if the key exists and 0 otherwise.",
+    "275": "${(ok)AI_COMMANDS} expands all keys of the array in sorted order; the (o) flag sorts them, and k means keys-only.",
+    "286": "The fzf options here: --with-nth=2 means display only the second column (the description) to the user, --delimiter='\t' tells fzf the columns are separated by tabs.",
+    "287": "cut -f1 extracts just the first field (the command name) from fzf's output, discarding the description that was shown to the user.",
+    "294": "${(s: :)...} splits the string on spaces, so \"file language\" becomes an array [file, language]; this lets a single command declare it needs multiple arguments."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:46:01.281Z",
-    "hash": "a0448a815431d0aa67c46180fde117e3337b2abc",
+    "judged": "2026-12-27T23:36:33.348Z",
+    "hash": "8507f2dcb2e744d5fdcd47ff3c381328a2b93c4a",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "176": {
-        "verdict": "wrong",
-        "reason": "Line 176 is a multi-line command substitution $(...), not a here-document."
-      },
-      "197": {
-        "verdict": "wrong",
-        "reason": "Line 197 only declares bat_bin and preview; the _ai_bat call is on line 198."
-      }
-    }
+    "explanations": {}
   }
 }

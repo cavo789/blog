@@ -1,47 +1,38 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T19:23:17.712Z",
+  "generated": "2026-12-27T23:09:19.928Z",
   "source": "Dockerfile",
   "sourceHash": "e96888b2010293001f72c5585d5c5cd0262623bb",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une image Docker multi-étapes pour Docusaurus. D'abord, on crée une image de base avec Node.js, puis on la divise en trois chemins : un environnement de développement avec un utilisateur personnalisé, une étape de construction pour générer le site statique, et enfin une étape de production qui sert le site avec nginx.",
+  "summary": "Ce Dockerfile construit une image Docker multi-étapes pour Docusaurus. D'abord il configure une image de base Node.js, puis crée un environnement de développement avec un utilisateur personnalisé, et enfin produit une image de production légère qui sert le site via nginx. Les variables ARG permettent de personnaliser les chemins, identifiants utilisateur et noms.",
   "explanations": {
-    "5": "ARG définit une variable de construction qui peut être passée au moment du build avec --build-arg, utilisée ici pour configurer le répertoire d'installation de Docusaurus.",
-    "15": "FROM node:lts AS base crée la première étape nommée 'base' en utilisant l'image officielle Node.js en version long-term support, servant de fondation aux autres étapes.",
-    "18": "FORCE_COLOR=0 désactive la coloration de la sortie yarn pour que les logs de build Docker soient plus faciles à lire.",
-    "21": "corepack enable active corepack, un gestionnaire de version pour les gestionnaires de paquets npm/yarn/pnpm, inclus avec Node.js.",
-    "24": "Cette commande RUN personnalise le prompt bash pour afficher le stage de build (development/production) et le nom d'utilisateur en couleur.",
-    "30": "FROM base AS development crée une deuxième étape nommée 'development' basée sur l'étape 'base' précédente.",
-    "34": "apt-get update et apt-get install installent git, puis on configure git pour autoriser ce répertoire, et on nettoie le cache apt pour réduire la taille de l'image.",
-    "46": "Cette condition vérifie si DOCKER_UID n'est pas 1000 (l'UID par défaut) pour créer un utilisateur personnalisé avec les IDs correspondant à la machine hôte.",
-    "52": "USER change l'utilisateur courant du conteneur vers l'utilisateur créé, donc les commandes suivantes s'exécutent avec ses permissions au lieu de root.",
-    "61": "FROM base AS building_production crée une étape de construction séparée basée sur 'base', dédiée à la production.",
-    "66": "NODE_ENV est défini selon la variable TARGET pour indiquer à Node.js et Docusaurus s'ils doivent compiler pour développement ou production.",
-    "70": "npx create-docusaurus@latest génère un nouveau projet Docusaurus complet, puis on supprime les fichiers d'exemple puisqu'on utilisera les nôtres.",
-    "73": "chown -R node:node change le propriétaire de tous les fichiers pour qu'ils appartiennent à l'utilisateur 'node' plutôt que root.",
-    "79": "COPY package.* . copie les fichiers package.json et package-lock.json (ou yarn.lock) du contexte de build vers l'image.",
-    "82": "yarn install --immutable installe exactement les versions de dépendances spécifiées dans le fichier lock pour garantir la reproductibilité.",
-    "85": "COPY . copie tous les fichiers source du projet dans le répertoire de travail de l'image.",
-    "88": "yarn build exécute la compilation Docusaurus qui génère les fichiers statiques dans le répertoire 'build'.",
-    "94": "FROM nginx:stable-alpine-perl AS production crée l'étape finale pour servir le site, en utilisant nginx sur Alpine Linux (très léger).",
-    "97": "apk update et apk add installe bash sur Alpine (qui utilise apk au lieu d'apt), puis on nettoie le cache apk pour réduire la taille.",
-    "107": "COPY --from=building_production copie le répertoire 'build' généré à l'étape précédente vers le répertoire public de nginx, sans inclure les dépendances ou le code source."
+    "5": "ARG définit une variable que tu peux passer au moment du build avec --build-arg, utilisée ici pour le répertoire principal du projet.",
+    "9": "DOCKER_UID et DOCKER_GID sont les identifiants pour créer un utilisateur dans le conteneur ayant les mêmes droits que l'utilisateur hôte, évitant les problèmes de permissions.",
+    "15": "FROM node:lts AS base nomme cette première étape 'base', ce qui permet aux étapes suivantes de copier ou d'hériter de son état via FROM base.",
+    "18": "FORCE_COLOR=0 désactive les codes couleur ANSI dans la sortie yarn pour obtenir des logs plus lisibles dans les systèmes qui ne supportent pas les couleurs.",
+    "21": "corepack enable active le gestionnaire de paquets intégré à Node (pnpm, yarn, npm) au lieu d'utiliser les versions globales installées.",
+    "24": "Cette commande RUN configure le prompt bash avec des couleurs et du contexte (nom du stage, utilisateur courant, répertoire) pour améliorer la lisibilité dans le shell interactif.",
+    "30": "FROM base AS development crée une deuxième étape nommée 'development' qui hérite de la configuration de base.",
+    "36": "git config --global --add safe.directory ajoute le répertoire à une liste blanche de git pour éviter l'erreur 'detected dubious ownership' en multi-utilisateurs.",
+    "46": "Cette condition vérifie si DOCKER_UID n'est pas 1000 (l'UID par défaut de node) pour créer un utilisateur personnalisé uniquement si nécessaire.",
+    "61": "FROM base AS building_production crée une troisième étape dédiée au build de production, héritant également de la base.",
+    "66": "ENV NODE_ENV=\"${TARGET}\" fixe la variable d'environnement NODE_ENV pour que Docusaurus et autres outils sachent qu'ils tournent en mode production ou développement.",
+    "70": "npx create-docusaurus@latest génère un projet Docusaurus standard, puis les lignes suivantes suppriment les fichiers de démonstration pour garder une image propre.",
+    "79": "COPY package.* . copie les fichiers dont le nom commence par « package. », comme package.json, du build context vers le conteneur avant l'installation.",
+    "82": "yarn install --immutable installe les dépendances en mode strict, garantissant que les versions lockfile sont respectées pour la reproductibilité.",
+    "94": "FROM nginx:stable-alpine-perl AS production crée la dernière étape production basée sur nginx, qui sera l'image finale servant le site.",
+    "107": "COPY --from=building_production copie le répertoire build généré par l'étape building_production vers le répertoire racine web de nginx."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:54:15.929Z",
-    "hash": "ec4f274edb1fc5af39d3db3e626fefb31379cec3",
+    "judged": "2026-12-27T23:33:12.831Z",
+    "hash": "208c4396954dd6a299ff1798e742844a3441479a",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "79": {
-        "verdict": "wrong",
-        "reason": "The pattern `package.*` matches files starting with `package.`, such as `package.json`, but not `yarn.lock`."
-      }
-    }
+    "explanations": {}
   }
 }

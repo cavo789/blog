@@ -16,7 +16,7 @@
     "73": "print -r -- reads the prompt carefully: -r means raw (no escape sequences), and -- stops option parsing, so a prompt starting with '-' won't confuse the command.",
     "75": "The jq expression builds a JSON payload for Ollama; it converts the think parameter from a string like 'false' into an actual boolean false value.",
     "94": "This checks if the text contains backticks (the Markdown fence markers); if not, there's nothing to strip, so return the text as-is.",
-    "100": "The awk pattern /^[[:space:]]*```/ matches lines that are only whitespace and backticks; inside is a toggle that flips between true and false each time we see a fence.",
+    "100": "The awk pattern /^[[:space:]]*```/ matches the lines that start with three backticks, possibly after some spaces; inside is a toggle that flips between true and false each time we see such a fence.",
     "123": ":A expands the path to its absolute form (resolving symlinks and relative references), and then the ${PWD}/ substring removal makes it relative to the current directory if possible.",
     "132": "This returns 0 (success/true in bash) only if the answer starts with 'y' or 'Y', using bash's pattern matching [[ ]].",
     "159": "git diff --staged shows only the changes you've marked with 'git add'; those are what we send to the AI.",
@@ -32,16 +32,11 @@
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:47:04.312Z",
-    "hash": "c735c08e1782ac98c58e00efa19aa5cfe9ec917b",
+    "judged": "2026-12-27T23:37:05.428Z",
+    "hash": "55363d9419188aa67f957bff306c73e554ed8afe",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "100": {
-        "verdict": "wrong",
-        "reason": "The pattern only anchors whitespace and ``` at the start of a line; it also matches lines with trailing text such as a language name after the backticks, so it does not require the line to contain only whitespace and backticks."
-      }
-    }
+    "explanations": {}
   }
 }

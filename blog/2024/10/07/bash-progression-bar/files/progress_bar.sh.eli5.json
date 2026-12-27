@@ -1,41 +1,36 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:39:03.687Z",
+  "generated": "2026-12-27T23:09:33.269Z",
   "source": "progress_bar.sh",
   "sourceHash": "1add8303fcf421eda1fd4ee2f0d80bc5e078b4b5",
   "lang": "bash",
-  "summary": "This is a reusable Bash library for drawing a progress bar. You source it into another script, then pipe output containing \"Progress=N\" lines through the `progress_bar::process` function, which reads those lines, extracts the progress number, and draws an animated bar showing how far you've gotten.",
+  "textLang": "en",
+  "summary": "This is a utility script that displays an animated progress bar in the terminal. It's designed to be included in other bash scripts, and it watches for lines matching a specific pattern to update the bar's progress. The script handles window resizing to keep the bar properly formatted.",
   "explanations": {
-    "48": "This tells Bash to immediately exit if you use a variable that was never set, preventing silent bugs from undefined names.",
-    "49": "This tells Bash to immediately exit if any command fails, so errors don't get silently ignored and the script keeps running.",
-    "52": "This is an array with two special characters: a filled block (█) for the completed portion of the bar and a lighter block (▒) for the remaining portion.",
-    "74": "This prints spaces equal to the terminal width to stderr, which effectively clears the current line so the progress bar can redraw on top of itself.",
-    "76": "This command asks the terminal how many columns (characters wide) it currently is, then stores that number so the progress bar knows how much space it has.",
-    "88": "The `?` syntax means this parameter is required; if someone calls the function without passing `progress`, Bash will error with the message \"progress is mandatory\".",
-    "90": "The `:-` syntax provides a default value; if the caller doesn't pass `info`, it defaults to \"In progress\".",
-    "99": "The `printf -v` syntax means \"instead of printing, store the result in the variable `info_segment`\", allowing us to build up the text before displaying it.",
-    "103": "This calculates what percentage of the total work is done by multiplying progress by 100 and dividing by total.",
-    "114": "This creates a string of spaces whose length equals `progress_segment_size`; we'll later replace those spaces with the filled block character to show the completed portion.",
-    "119": "The `${var//pattern/replacement}` syntax replaces all spaces in `progress_segment` with the filled block character (█), creating the visual \"done\" part of the bar.",
-    "157": "This loop reads one line at a time from whatever is piped in, waiting for input continuously (not all at once).",
-    "159": "This regex looks for the pattern \"Progress=\" followed by one or more digits, capturing just the digits in a special variable called `BASH_REMATCH[1]`.",
-    "167": "This tries to return from the script (which works when sourced) and uses the exit code to detect whether we're being sourced (return succeeds) or run directly (return fails).",
-    "169": "This prints an error message in bold red to stderr, telling the user they must use `source` instead of running the script directly."
+    "48": "This makes the script exit immediately if you try to use a variable that hasn't been defined, catching typos early.",
+    "49": "This makes the script exit immediately if any command fails, rather than continuing on to the next line.",
+    "52": "This array holds the two characters used to draw the progress bar: the filled part (█) and the unfilled part (▒).",
+    "74": "This prints spaces to fill the entire terminal width, which helps clear the line completely when you redirect output to stderr (the >&2 part).",
+    "88": "The question mark after the variable name means this parameter is required—if the caller doesn't provide it, the script stops with an error message.",
+    "90": "This provides a default value of 'In progress' if the caller doesn't supply a third parameter.",
+    "99": "The -v flag tells printf to store its formatted output into the variable info_segment instead of printing it.",
+    "103": "This calculates what percentage of the total work is complete by multiplying progress by 100 and dividing by total.",
+    "111": "This calculates how many characters the bar itself can be by subtracting the width of the info and completion segments from the terminal width.",
+    "114": "This creates a string of spaces that's exactly progress_segment_size characters long, which we'll later replace with filled bar characters.",
+    "119": "The // means 'replace all occurrences', so this replaces every space in the progress segment with the filled bar character.",
+    "155": "This sets up the system to call the __change_column_size function whenever the terminal window is resized (WINCH signal).",
+    "159": "This regex looks for lines containing 'Progress=' followed by one or more digits, and captures just the number part for use.",
+    "167": "This clever test checks whether the script is being sourced (included in another script) or run directly; it returns 0 in a subshell only if sourced."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:59:33.595Z",
-    "hash": "85f5e55f28824fbf35d6c050f50291bec3508361",
+    "judged": "2026-12-27T23:18:09.091Z",
+    "hash": "b081aa11d44e2401e416a1f40d6658f9b95b1113",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "49": {
-        "verdict": "wrong",
-        "reason": "The code exits on failure, so the claim that the script keeps running is false."
-      }
-    }
+    "explanations": {}
   }
 }

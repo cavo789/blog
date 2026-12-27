@@ -1,23 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T19:02:22.290Z",
+  "generated": "2026-12-27T23:10:48.700Z",
   "source": "_d_has_running_containers",
   "sourceHash": "c8f73b2b10d13c365f494c641038d37aba86ccaa",
   "lang": "plaintext",
-  "summary": "This script checks whether at least one Docker container is currently running. If no containers are found, it prints a yellow informational message to standard error and returns a failure code; otherwise it returns success. The comment notes that using parameter expansion is more efficient than piping output through grep.",
+  "textLang": "en",
+  "summary": "This script checks whether at least one Docker container is currently running. If no containers are found, it prints a yellow informational message to the error stream and exits with failure status; otherwise it succeeds. The script uses a direct output check rather than piping to grep for better performance.",
   "explanations": {
-    "5": "docker ps -q -n 1 lists running containers (quiet mode, max 1 result), and -z checks if that output is empty—meaning no containers are running.",
-    "6": ">&2 redirects the echo output to standard error instead of standard output, and \\033[0;33m...\\033[0m are ANSI escape codes that make the word 'Info:' display in yellow on compatible terminals."
+    "5": "The `-q` flag makes docker ps output only container IDs (quiet mode) and `-n 1` limits it to just 1 result. The `$()` captures that output, and `-z` checks if the string is empty, meaning no containers are running.",
+    "6": "The `>&2` redirects the echo output to stderr instead of stdout. The `\\033[0;33m` and `\\033[0m` are ANSI color codes that make the word 'Info:' appear yellow in the terminal."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:29:16.191Z",
-    "hash": "34ad553bee3b23d7c6c5b11eb647ad80f419c5b4",
+    "judged": "2026-12-27T23:23:26.098Z",
+    "hash": "02b30bf5b7bc483e5c04ef87f9eb5f878f3ec545",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The comment on line 4 says using 'read' is faster than piping to 'grep', not that parameter expansion is more efficient, and the code uses command substitution rather than 'read'."
+      "verdict": "ok"
     },
     "explanations": {}
   }

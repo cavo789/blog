@@ -1,50 +1,38 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-11-08T10:56:29.153Z",
+  "generated": "2026-12-27T23:12:08.991Z",
   "source": "duckdb.sh",
   "sourceHash": "a168d0f0683cf0b972da0503b73212749299a50d",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This bash function wraps DuckDB in a Docker container, letting you query CSV/JSON/Parquet files in your current folder from anywhere. It handles setup validation (checking Docker exists and the image is built), manages file permissions (read-only by default unless you pass --write), and runs the container with security constraints while preserving your terminal interaction.",
+  "summary": "This bash function wraps DuckDB in a Docker container, letting you run SQL queries on files in your current folder from anywhere. It checks that Docker and the DuckDB image exist, handles read-only vs read-write modes for safety, manages terminal flags for interactive vs piped input, and runs the container with strict security restrictions.",
   "explanations": {
-    "14": "This sets the name of the Docker image we'll use—it's a label that identifies the packaged DuckDB application.",
-    "18": "This disables a shellcheck warning because the next line intentionally uses single quotes to prevent the shell from expanding ${HOME} when setting the variable; we want the literal string for display purposes.",
-    "19": "We're storing the path as a string that still contains ${HOME} (unexpanded) so when we show error messages to the user, they see the generic form that works for any user, not the expanded home directory of whoever is currently running this.",
-    "21": "This checks if the docker command exists in the system by trying to run 'docker' and sending any output to /dev/null; if it fails, we abort with an error.",
-    "26": "This checks if the Docker image with our chosen name actually exists on this machine; if it doesn't, Docker will fail later, so we catch it here and give helpful instructions.",
-    "42": "We default to read-only mode by setting a suffix that will be added to the volume mount command; this prevents the container from modifying your actual files.",
-    "43": "If the first argument is --write, we remove the read-only restriction and use shift to discard that argument so it doesn't get passed to DuckDB itself.",
-    "50": "We check if both standard input and standard output are connected to a terminal; if so, we add -t to give DuckDB an interactive terminal, otherwise we omit it to allow piping.",
-    "52": "This warns the user that files are read-only, but only when no SQL command was passed (so it's interactive mode) and stdin is a terminal.",
-    "58": "docker run starts a new container; --rm automatically deletes it when done, and the flags after it configure networking, filesystem access, and security.",
-    "59": "This mounts your current working directory (PWD) into the container at /workspace, with the mount_mode suffix added—either :ro for read-only or empty for read-write.",
-    "62": "This creates a temporary filesystem in the container with a 256MB size limit, and forbids executing files or changing ownership within it, limiting what the container can do.",
-    "65": "This runs the container as the same user (by ID) who invoked the command, preventing privilege escalation and permission issues with files created inside the container.",
-    "69": "In zsh, $? is reserved, so we store the Docker exit code in rc to preserve it before other commands might overwrite it.",
-    "70": "If the command failed and files were read-only, we show a tip suggesting the user try again with --write in case the failure was due to write permissions."
+    "14": "This sets the name of the Docker image that will be used—it's just a label to identify which Docker image to run.",
+    "16": "This creates a path to where the Dockerfile lives on your machine; later the script will check if the Dockerfile exists there.",
+    "19": "This stores the path as a string with the literal ${HOME} in it (not expanded), so when printed in error messages, users can copy-paste it and it will work for anyone.",
+    "21": "This checks if the docker command exists and is accessible; if not found, the redirects hide any error output and the command returns failure.",
+    "26": "This checks if the Docker image already exists on your machine; if it doesn't, the user will get instructions on how to build it.",
+    "42": "This sets up the default mount mode as read-only (\":ro\"), which prevents any Docker container from modifying files in your current folder.",
+    "43": "If the user passed --write as the first argument, the script removes the read-only restriction and shifts it out of the argument list so DuckDB doesn't see it.",
+    "50": "This checks if both input and output are connected to a terminal; if so, it adds the -t flag for interactive terminal mode, otherwise it stays as just -i (interactive without terminal).",
+    "52": "This shows a warning message only if the mount is read-only AND no SQL arguments were given AND input is a terminal (meaning the user is about to start interactive mode).",
+    "58": "This runs the Docker container with --rm to clean it up afterward, the tty flags for proper terminal handling, and mounts the current folder into the container's /workspace directory.",
+    "59": "The mount syntax \"${PWD}:/workspace${mount_mode}\" connects your current folder to /workspace inside the container, with ${mount_mode} being either empty (read-write) or \":ro\" (read-only).",
+    "62": "This creates a temporary filesystem in /tmp inside the container that's limited to 256MB and doesn't allow executing files or changing ownership, adding an extra security layer.",
+    "65": "This runs the container as the same user ID and group ID as the person running the command, so files created inside the container have the right ownership on your machine.",
+    "69": "Since zsh reserves the variable $status, this script uses rc (return code) instead to store the exit status of the docker command.",
+    "70": "This checks if the docker command failed AND the folder was mounted as read-only; if so, it prints a helpful tip suggesting the user try again with --write.",
+    "73": "This returns the same exit code that the docker command had, so the shell knows whether the duckdb function succeeded or failed."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:49:36.350Z",
-    "hash": "1d676ed13b9b0e7fea48b17e18a6ab11ef93c6e7",
+    "judged": "2026-12-27T23:27:49.891Z",
+    "hash": "2b5cfa36ea536fa5be72d49acb0bf54aa229434b",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "58": {
-        "verdict": "wrong",
-        "reason": "The following flags configure filesystem access and security, but no flag configures networking."
-      },
-      "62": {
-        "verdict": "wrong",
-        "reason": "nosuid prevents setuid/setgid programs from gaining privileges; it does not forbid changing ownership."
-      },
-      "69": {
-        "verdict": "wrong",
-        "reason": "$? is not reserved in zsh; the comment says zsh reserves $status, which is why rc is used instead."
-      }
-    }
+    "explanations": {}
   }
 }

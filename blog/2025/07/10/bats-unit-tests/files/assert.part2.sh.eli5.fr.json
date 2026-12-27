@@ -1,27 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:53:43.236Z",
+  "generated": "2026-12-27T23:10:15.384Z",
   "source": "assert.part2.sh",
   "sourceHash": "c422364bac4bd94785c2afdf0b56fe0061406d13",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Ce script bash définit trois fonctions de validation : assert::notEmpty vérifie qu'une variable contient une valeur, assert::binaryExists confirme qu'un programme existe sur le système, et assert::dockerImageExists s'assure qu'une image Docker est disponible localement. Chaque fonction affiche un message d'erreur personnalisable et sort avec le code 1 en cas d'échec.",
+  "summary": "Ce script bash fournit trois fonctions de validation pour vérifier que des variables ne sont pas vides, qu'un binaire existe sur le système, et qu'une image Docker est disponible localement. Chaque fonction affiche un message d'erreur sur la sortie d'erreur si la validation échoue, et certaines quittent le script avec un code d'erreur.",
   "explanations": {
-    "4": "local -r crée une variable locale en lecture seule ; ${1:-} récupère le premier argument passé à la fonction, ou une chaîne vide si absent.",
-    "7": "[[ -z ${variable} ]] teste si la variable est vide ; && exécute la commande suivante seulement si le test réussit ; >&2 redirige le message vers stderr au lieu de stdout.",
-    "18": "command -v recherche la commande dans le PATH ; || true fait en sorte que la fonction ne s'arrête pas si la commande n'existe pas, permettant de capturer le résultat vide.",
-    "29": "Les guillemets doubles autour de $imageName dans la chaîne permettent de substituer la variable dans le message d'erreur par défaut.",
-    "34": "docker images -q $imageName retourne l'ID de l'image si elle existe, ou rien si elle n'existe pas ; 2> /dev/null supprime les messages d'erreur potentiels."
+    "4": "On capture le premier argument passé à la fonction, ou une chaîne vide si aucun argument n'est fourni. Le -r rend la variable en lecture seule pour éviter les modifications accidentelles.",
+    "5": "On stocke le deuxième argument comme message d'erreur personnalisé, avec un message par défaut si rien n'est fourni.",
+    "7": "[[ -z ${variable} ]] teste si la variable est vide; si c'est le cas, && exécute la commande suivante qui affiche le message sur stderr (>&2 redirige vers la sortie d'erreur).",
+    "18": "command -v cherche le binaire dans le PATH; le || true garantit que la commande ne termine pas avec un code d'erreur si le binaire n'existe pas, ce qui permettrait au test [[ -z ... ]] de capturer une chaîne vide.",
+    "29": "On utilise des guillemets doubles pour permettre au message d'erreur d'interpréter la variable $imageName à l'intérieur.",
+    "34": "docker images -q retourne l'ID de l'image si elle existe, ou rien si elle n'existe pas; on redirige les erreurs possibles vers /dev/null et on compare le résultat avec une chaîne vide pour détecter l'absence."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:14:40.927Z",
-    "hash": "ceab16c1c494b1ff228e014d629423c9f14030a2",
+    "judged": "2026-12-27T23:21:06.556Z",
+    "hash": "3f866a9fce826c09dd1e7869f5751ff73b70d4fd",
     "summary": {
-      "verdict": "wrong",
-      "reason": "assert::notEmpty does not exit with code 1 on failure; it only prints a message and always returns 0."
+      "verdict": "ok"
     },
     "explanations": {}
   }

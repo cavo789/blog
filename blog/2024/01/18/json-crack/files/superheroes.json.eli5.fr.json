@@ -1,29 +1,24 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:32:50.258Z",
+  "generated": "2026-12-27T23:08:43.527Z",
   "source": "superheroes.json",
   "sourceHash": "3d194b4b7251c9417dc7c0edddc12b20dd635c83",
   "lang": "json",
   "textLang": "fr",
-  "summary": "Ce fichier JSON décrit un personnage de super-héros en structurant ses informations de base : identité, pouvoirs spécialisés et équipement disponible. La structure utilise des clés imbriquées pour organiser les données de manière hiérarchique et lisible.",
+  "summary": "Ce fichier JSON définit un objet représentant le superhéros Spider-Man avec ses informations de base, ses pouvoirs surhumains et son équipement spécialisé. Il structure les données de manière hiérarchique pour organiser les différentes catégories d'attributs du personnage.",
   "explanations": {
-    "4": "abilities est un tableau (array) qui contient une liste de chaînes de caractères représentant chacun des pouvoirs du héros.",
-    "9": "equipment est un objet imbriqué qui regroupe les équipements du personnage sous forme de paires clé-valeur booléennes indiquant leur disponibilité."
+    "4": "abilities est un tableau (liste) qui contient plusieurs valeurs textuelles énumérées sur plusieurs lignes, chacune représentant un pouvoir distinct.",
+    "9": "equipment est un objet JSON imbriqué qui regroupe les équipements sous forme de paires clé-valeur, contrairement au tableau utilisé pour abilities."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:37:33.466Z",
-    "hash": "ad12d11be5875a497cda28cc55ac94231a588ad7",
+    "judged": "2026-12-27T23:14:36.978Z",
+    "hash": "e99a833a7f6ab53abc9e0421fe26c6dc6aed14ae",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "9": {
-        "verdict": "wrong",
-        "reason": "The values under \"equipment\" are the strings \"True\", not JSON booleans."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,28 +1,24 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:37:27.466Z",
+  "generated": "2026-12-27T23:09:23.751Z",
   "source": ".gitconfig.part8",
   "sourceHash": "8db6b17aad3af4b009f023275a987c8603268d7d",
   "lang": "part8",
-  "summary": "This is a Git configuration snippet that intercepts any HTTPS URLs pointing to github.com and automatically replaces them with SSH URLs using git@github.com instead. This allows you to use SSH authentication (which is often more secure and doesn't require storing passwords) without having to manually type SSH URLs everywhere.",
+  "textLang": "en",
+  "summary": "This is a Git configuration block that tells Git to automatically replace any HTTPS GitHub URLs with SSH URLs instead. When you try to clone or fetch from GitHub using HTTPS, Git will silently swap it to use SSH, which is useful if you have SSH keys set up and want to avoid typing passwords.",
   "explanations": {
-    "1": "This line starts a URL rewrite rule that applies to any URL starting with 'git@github.com' — think of it as a pattern matcher.",
-    "2": "This tells Git: whenever you see an HTTPS URL starting with 'https://github.com/', swap it out and use the git@github.com version instead."
+    "1": "The [url \"git@github.com\"] header holds the replacement: any URL that starts with the text given in insteadOf, on the next line, is rewritten to start with git@github.com.",
+    "2": "The insteadOf directive means 'whenever you see the right side (https://github.com/), replace it with the left side (git@github.com)' — it's like a find-and-replace for Git URLs."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:57:25.073Z",
-    "hash": "8dae62b8690b11d0902ae53645f0a2f80e9ed2e5",
+    "judged": "2026-12-27T23:33:29.816Z",
+    "hash": "2b4f9e82eabb7a4313f89ae3ff64b37885b7cff5",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "1": {
-        "verdict": "wrong",
-        "reason": "The [url \"git@github.com\"] header defines the replacement base URL, not a pattern matched against input URLs; the pattern is the insteadOf value on line 2."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,43 +1,33 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T19:23:22.613Z",
+  "generated": "2026-12-27T23:09:54.074Z",
   "source": "Dockerfile",
   "sourceHash": "3a946db3a76fa0791c13c4ffb03e0d632883f892",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une image Docker Python réutilisable avec deux étapes : d'abord une image de base qui installe Python, les dépendances Linux et Python, puis une image de développement qui ajoute un utilisateur non-root, configure le shell bash avec un prompt personnalisé et configure la persistance de l'historique bash.",
+  "summary": "Ce Dockerfile construit une image Docker Python personnalisée en deux étapes. D'abord, on crée une image de base avec Python 3.13, les dépendances Linux et Python nécessaires, puis on la réutilise pour construire une image de développement avec un utilisateur non-root configuré, VS Code Server, et l'historique bash persistant.",
   "explanations": {
-    "7": "ARG déclare une variable de build disponible pendant la construction ; ici on définit le répertoire racine de l'application à /app.",
-    "17": "FROM récupère l'image de base Python en utilisant la version spécifiée dans la variable DOCKER_PYTHON_VERSION, et on la nomme 'base' pour la réutiliser plus tard.",
-    "20": "ENV définit une variable d'environnement permanente dans le conteneur ; ici on désactive l'écriture des fichiers .pyc (bytecode compilé) pour économiser de l'espace.",
-    "24": "Cette variable force Python à afficher immédiatement les logs au lieu de les mettre en buffer, crucial pour voir les erreurs en temps réel dans les conteneurs.",
-    "27": "WORKDIR change le répertoire de travail dans le conteneur ; tous les chemins relatifs seront maintenant par rapport à /app/src.",
-    "30": "RUN --mount=type=cache crée un cache persistant pour accélérer les reconstructions ; ici on cache les paquets APK téléchargés.",
-    "31": "set -e -x active le mode strict : stop à la première erreur et affiche toutes les commandes exécutées pour le débogage.",
-    "45": "Le cache mount pour pip conserve les paquets téléchargés entre les builds ; le bind mount accède au fichier requirements.txt sans le copier dans l'image.",
-    "51": "ENTRYPOINT garde le conteneur actif avec une boucle infinie ; sans cela le conteneur s'arrêterait immédiatement.",
-    "56": "FROM base AS development crée une nouvelle étape basée sur l'image 'base' précédemment définie, appelée 'development'.",
-    "76": "addgroup crée un nouveau groupe système avec l'ID spécifié pour l'isolement des permissions.",
-    "78": "adduser crée un nouvel utilisateur système sans mot de passe avec les paramètres spécifiés (répertoire home, UID, etc).",
-    "88": "USER bascule vers cet utilisateur pour les commandes suivantes ; les fichiers et processus du conteneur s'exécuteront désormais sous cette identité non-root.",
-    "92": "Cette commande ajoute un prompt bash personnalisé et coloré affichant le nom du conteneur, 'DEV', l'utilisateur courant et le répertoire.",
-    "98": "SNIPPET stocke un fragment de commande bash qui sera ajouté au fichier de configuration ; il configure l'historique bash pour être sauvegardé dans un fichier persistant.",
-    "102": "Cette ligne ajoute le même snippet une deuxième fois au bashrc (probablement une erreur de copier-coller involontaire)."
+    "7": "ARG déclare une variable de build disponible pendant la construction du Dockerfile, ici le chemin racine de l'application dans le conteneur.",
+    "17": "FROM ... AS base part de l'image Python officielle, dans la version demandée, et nomme cette étape « base » pour que les étapes suivantes puissent la réutiliser.",
+    "20": "Cette variable d'environnement empêche Python de générer des fichiers .pyc, ce qui réduit la taille de l'image et accélère les démarrages.",
+    "30": "RUN --mount=type=cache monte un dossier de cache qui persiste entre les builds Docker, sans être inclus dans l'image finale.",
+    "45": "Le mount type=bind lie le fichier requirements.txt de ton machine au conteneur sans le copier, et type=cache réutilise le cache pip entre les builds.",
+    "56": "FROM base AS development crée une nouvelle étape qui hérite de l'image 'base', permettant d'ajouter des configurations supplémentaires spécifiques au développement.",
+    "76": "addgroup crée un nouveau groupe système avec l'ID spécifié; les groupes organisent les permissions d'accès aux fichiers.",
+    "78": "adduser crée un nouvel utilisateur système avec les options --system (compte système), --disabled-password (pas de mot de passe), et les autres paramètres spécifient son emplacement home et son UID.",
+    "92": "Cette commande ajoute un prompt personnalisé au fichier .bashrc qui s'affichera à chaque nouvelle session shell, incluant le nom du conteneur et l'utilisateur courant.",
+    "98": "SNIPPET contient deux commandes export à ajouter au .bashrc : l'historique bash est ainsi enregistré dans un fichier persistant.",
+    "102": "L'ajout du même SNIPPET deux fois (probablement une erreur) écrit la configuration d'historique bash deux fois dans le fichier."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:03:22.170Z",
-    "hash": "27615aacb18bbccab70fbf42cec4084a1968d229",
+    "judged": "2026-12-27T23:34:20.714Z",
+    "hash": "8b0ab1bf70e868bf026d668a10973fe03a580de9",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "30": {
-        "verdict": "wrong",
-        "reason": "The base image is Debian-based python:*-slim using apt-get, not Alpine/apk, so no APK packages are downloaded or cached by this mount."
-      }
-    }
+    "explanations": {}
   }
 }

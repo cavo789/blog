@@ -1,39 +1,35 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T12:19:05.301Z",
+  "generated": "2026-12-27T23:11:14.305Z",
   "source": "Dockerfile",
   "sourceHash": "ff578ed60b2d0c0924876b9a707cae74444f9f13",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une image Ubuntu configurée pour démontrer un scénario git avec des branches et des worktrees. Il installe les outils nécessaires (git, zsh, fzf, vim), crée un dépôt git local simulant un serveur distant, initialise un projet avec des fichiers de code et une branche de feature en cours de refactorisation, puis configure une fonction zsh interactive `gwt` pour naviguer entre les worktrees git.",
+  "summary": "Ce Dockerfile construit une image Ubuntu avec les outils de développement nécessaires (git, zsh, fzf, vim) pour démontrer un scénario de hotfix git. Il initialise un dépôt git local, crée une structure de projet avec plusieurs branches et des fichiers TypeScript/JavaScript, puis configure un shell zsh avec une fonction personnalisée gwt() pour naviguer entre les git worktrees de manière interactive.",
   "explanations": {
-    "3": "DEBIAN_FRONTEND=noninteractive supprime les invites interactives pendant l'installation des paquets, évitant que le build s'arrête en attente de réponses.",
-    "7": "sed -i modifie le fichier sources.list pour ajouter les référentiels 'universe' et 'multiverse' afin d'accéder à fzf qui n'est pas dans les référentiels par défaut.",
-    "15": "rm -rf /var/lib/apt/lists/* nettoie le cache apt pour réduire la taille de l'image Docker.",
-    "24": "git init --bare crée un dépôt git vide sans répertoire de travail, simulant un serveur de dépôt distant comme GitHub.",
-    "29": "mkdir -p crée tous les répertoires nécessaires, y compris les répertoires parents s'ils n'existent pas.",
-    "32": "git remote add origin relie le dépôt local au dépôt bare créé précédemment comme source distante.",
-    "43": "Cette ligne réécrit le fichier Notifications.tsx avec du code refactorisé pour simuler un travail en cours sur la branche feature.",
-    "59": "git worktree list 2>/dev/null || { ... } exécute la commande et capture son erreur ou sortie; si elle échoue, le bloc après || s'exécute.",
-    "71": "awk '{print $1}' extrait le premier champ (le chemin du worktree) de chaque ligne retournée par git worktree list.",
-    "75": "${$(...)...} exécute la commande entre parenthèses et substitue son résultat; le /// remplace tous les / par des - pour créer un nom de répertoire valide.",
-    "86": "autoload -Uz gwt charge la fonction gwt depuis les fichiers du système de fonctions zsh chaque fois qu'elle est appelée, permettant sa modification sans redémarrage.",
-    "87": ">> /root/.zshrc ajoute les lignes à la fin du fichier de configuration zsh (contrairement à > qui remplacerait le fichier)."
+    "3": "Cette variable empêche apt-get de poser des questions interactives durant l'installation des paquets, ce qui est nécessaire dans un conteneur Docker où il n'y a pas d'interaction utilisateur.",
+    "7": "On modifie les sources APT pour activer les dépôts universe et multiverse en plus de main et restricted, ce qui permet d'accéder à plus de paquets comme fzf.",
+    "10": "Le drapeau --no-install-recommends réduit la taille de l'image en installant seulement les paquets explicitement demandés, sans leurs dépendances facultatives.",
+    "15": "On supprime le cache APT après l'installation pour réduire la taille finale de l'image Docker, puisqu'on n'en aura plus besoin.",
+    "24": "On crée un dépôt git nu (bare) qui simule un serveur distant comme GitHub, permettant aux commandes git push de fonctionner dans le conteneur.",
+    "29": "On crée la structure complète de répertoires du projet en une seule commande, puis change le répertoire courant pour y travailler.",
+    "31": "git init -q initialise un nouveau dépôt git sans afficher de messages (le -q signifie quiet).",
+    "32": "On ajoute le chemin du dépôt nu créé précédemment comme remote origin, ce qui simule un serveur distant.",
+    "59": "La commande 2>/dev/null redirige les messages d'erreur vers le vide pour ne pas afficher d'erreur si on n'est pas dans un dépôt git.",
+    "71": "On extrait le chemin du worktree sélectionné (la première colonne) en utilisant awk, qui est un utilitaire pour traiter le texte colonne par colonne.",
+    "75": "On construit le chemin du nouveau worktree en combinant le répertoire racine du dépôt avec le nom de la branche, en remplaçant les slashes par des tirets.",
+    "84": "On ajoute au fichier .zshrc (plutôt que de le remplacer) les configurations pour que la fonction gwt soit disponible comme commande zsh autoloadée.",
+    "87": "Le >> ajoute du contenu à la fin du fichier existant au lieu de le remplacer."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:36:29.810Z",
-    "hash": "d26b982a74dd22525b672528ee86e0aebbc7cb9f",
+    "judged": "2026-12-27T23:24:40.257Z",
+    "hash": "e826cae0b70119c6e58aa3a5454a388278437519",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "86": {
-        "verdict": "wrong",
-        "reason": "autoload loads the function once, on first call, not every time it is called."
-      }
-    }
+    "explanations": {}
   }
 }

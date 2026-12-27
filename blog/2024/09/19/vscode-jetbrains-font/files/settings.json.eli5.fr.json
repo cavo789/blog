@@ -1,31 +1,24 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:43:12.744Z",
+  "generated": "2026-12-27T23:09:23.832Z",
   "source": "settings.json",
   "sourceHash": "6acd5279d341f556007414f33cb2183d8a29324b",
   "lang": "json",
   "textLang": "fr",
-  "summary": "Ce fichier de configuration VS Code définit les paramètres de police pour l'éditeur de texte. Il spécifie la famille de police à utiliser (JetBrains Mono), la taille en points (14) et active les ligatures, qui sont des combinaisons de caractères affichées comme des symboles uniques pour améliorer la lisibilité du code.",
+  "summary": "Ce fichier de configuration définit les paramètres typographiques pour l'éditeur de code. Il spécifie la police JetBrains Mono, la taille de 14 pixels et active les ligatures typographiques pour améliorer la lisibilité du code.",
   "explanations": {
-    "2": "JetBrains Mono est le nom de la police que l'éditeur va utiliser pour afficher le texte du code.",
-    "3": "14 est la taille de la police mesurée en points, qui détermine la hauteur visible des caractères.",
-    "4": "Les ligatures sont des caractères spéciaux qui combinent deux ou plus symboles (comme => ou ==) en une seule forme visuelle optimisée pour la lecture."
+    "2": "JetBrains Mono est une police monospace spécialement conçue pour le développement, avec des caractères bien distincts pour éviter la confusion.",
+    "4": "fontLigatures remplace certaines combinaisons de caractères par des symboles unifiés — par exemple => s'affiche comme une flèche unique plutôt que deux caractères séparés."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:57:33.567Z",
-    "hash": "53fcadc3a437f925726c553cebe3bd69853d085e",
+    "judged": "2026-12-27T23:17:39.806Z",
+    "hash": "0b6876db8e2b1ef8a2bdfd0c5385e7f0c2bc3707",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The summary states the font size is in points, but VS Code's editor.fontSize is measured in pixels."
+      "verdict": "ok"
     },
-    "explanations": {
-      "3": {
-        "verdict": "wrong",
-        "reason": "The explanation states 14 is measured in points, but VS Code's editor.fontSize is measured in pixels."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,34 +1,29 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:37:57.787Z",
+  "generated": "2026-12-27T23:09:04.190Z",
   "source": "run.sh",
   "sourceHash": "e05abe98fe0479e77fa3fe5fb030949dcf3a888a",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Ce script démarre Chrome en mode headless (sans interface graphique) sur le port 9222 pour permettre à Behat (un framework de test) de piloter le navigateur, puis exécute les tests Behat avant de terminer le processus Chrome.",
+  "summary": "Ce script démarre une instance Chrome en mode headless pour permettre le débogage à distance, puis exécute la suite de tests Behat en PHP. Après que les tests sont terminés, il arrête le processus Chrome pour nettoyer les ressources.",
   "explanations": {
-    "3": "clear efface l'écran du terminal pour avoir un affichage propre au démarrage du script.",
-    "8": "nohup permet que le processus Chrome continue de tourner même si le terminal se ferme; le & à la fin lance Chrome en arrière-plan.",
-    "10": "> /dev/null 2>&1 redirige tous les messages de sortie et d'erreur vers nulle part, ce qui rend Chrome silencieux.",
-    "13": "$! capture l'identifiant du processus (PID) du dernier processus lancé en arrière-plan, ici Chrome.",
-    "15": "shellcheck disable=SC2048,SC2086 désactive temporairement certains avertissements du linter pour les deux lignes suivantes parce que les variables sans guillemets y sont intentionnelles.",
-    "16": "-d memory_limit=-1 enlève la limite de mémoire PHP pour que Behat ait assez de ressources pour exécuter les tests.",
-    "18": "Cette vérification s'assure que chromePID est un nombre positif valide avant de tenter de tuer le processus, pour éviter une erreur."
+    "3": "clear efface l'écran du terminal pour avoir un affichage propre avant de commencer.",
+    "8": "nohup permet au processus Chrome de continuer à s'exécuter même après que ce script se termine, et le & à la fin lance Chrome en arrière-plan.",
+    "9": "Les drapeaux --remote-debugging-* configurent Chrome pour accepter les connexions de débogage à distance sur le port 9222, et --headless lance Chrome sans interface graphique.",
+    "13": "$! récupère l'ID du dernier processus lancé en arrière-plan, qui est le processus Chrome.",
+    "15": "Cette directive shellcheck désactive les avertissements de citation de variable pour les lignes suivantes, car le script sait déjà comment gérer les espaces.",
+    "16": "memory_limit=-1 permet à PHP d'utiliser autant de mémoire que nécessaire pour exécuter les tests Behat.",
+    "18": "Cette condition vérifie que chromePID contient un ID valide (un nombre positif) avant de tenter de tuer le processus."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:47:49.718Z",
-    "hash": "1f554c7ffe68cd331c3a69c876cbc7afc6ef8fc3",
+    "judged": "2026-12-27T23:15:57.929Z",
+    "hash": "a7e0bc8911148179baff81edd5f08827b6a06aa6",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "15": {
-        "verdict": "wrong",
-        "reason": "The disable comment applies only to the next line, not two lines, and line 16 contains no unquoted variables."
-      }
-    }
+    "explanations": {}
   }
 }

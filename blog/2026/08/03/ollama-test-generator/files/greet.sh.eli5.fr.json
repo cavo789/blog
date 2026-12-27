@@ -1,36 +1,29 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:07:25.143Z",
+  "generated": "2026-12-27T23:11:17.165Z",
   "source": "greet.sh",
   "sourceHash": "16b95319f49526b14265edaee9522e4aad9e4151",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Ce script bash définit des fonctions pour saluer quelqu'un dans la langue choisie. Il commence par normaliser le nom (enlever les espaces et mettre en majuscule la première lettre), puis sélectionne le message de salutation selon la langue demandée. Quand le script s'exécute directement, il demande le nom et la langue via des prompts interactifs.",
+  "summary": "Ce script demande à l'utilisateur son prénom et sa langue préférée, puis affiche un message de bienvenue personnalisé. Il normalise le prénom (supprime les espaces et majuscule la première lettre) et traduit le message de salutation selon la langue choisie (anglais, français ou néerlandais).",
   "explanations": {
-    "11": "Cette syntaxe enlève les espaces au début du nom. ${name%%[![:space:]]*} trouve tout jusqu'au premier caractère non-espace, et on le soustrait du nom pour garder le reste.",
-    "12": "Pareille logique mais à la fin : on cherche tous les caractères non-espace à la fin du nom et on les enlève.",
-    "14": "On vérifie que la variable name n'est pas vide après suppression des espaces, sinon le nom était juste des espaces blancs.",
-    "19": "Le ${name^} en majuscule la première lettre du nom — c'est une syntaxe de parameter expansion bash pour faire une transformation.",
-    "26": "Si aucun deuxième argument n'est passé à greet, lang devient automatiquement 'en' (c'est la syntaxe ${variable:-valeur_par_défaut}).",
-    "29": "On capture la sortie de normalize_name dans clean, et le || return 1 fait sortir la fonction greet si normalize_name échoue (retourne un code d'erreur).",
-    "31": "Le ${lang,,} convertit la langue en minuscules, donc 'EN' et 'en' seront traités de la même façon.",
-    "44": "Le flag -r empêche bash d'interpréter les caractères d'échappement comme \\n, et -p affiche le texte qui suit avant de demander l'entrée.",
-    "52": "On compare BASH_SOURCE[0] (le fichier en cours d'exécution) avec $0 (le programme lancé) : si c'est le même, le script a été exécuté directement, pas sourcé."
+    "11": "Cette ligne utilise l'expansion de paramètre bash pour supprimer les espaces au début du nom : on extrait d'abord tous les caractères jusqu'au premier non-espace, puis on les retire du nom original.",
+    "12": "De même, on supprime ici les espaces à la fin du nom en extrayant tous les caractères après le dernier non-espace et en les retirant.",
+    "19": "La syntaxe ${name^} capitalise automatiquement la première lettre du nom en bash.",
+    "26": "La syntaxe ${2:-en} utilise la valeur du deuxième argument s'il existe, sinon elle utilise 'en' par défaut.",
+    "31": "La syntaxe ${lang,,} convertit la variable lang en minuscules avant de la comparer, ce qui rend la comparaison insensible à la casse.",
+    "44": "L'option -r de read empêche bash d'interpréter les caractères d'échappement, et -p permet d'afficher un message avant d'attendre l'entrée.",
+    "52": "Cette vérification compare le fichier source du script avec l'argument $0 : si ce sont les mêmes, le script est exécuté directement plutôt que sourcé, donc on peut lancer main()."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:39:00.205Z",
-    "hash": "91e937fb44f6dc15e95a2fb2ae33e774dbfba032",
+    "judged": "2026-12-27T23:25:05.294Z",
+    "hash": "d53dfb8037cdcb594dcee2ac88f9e661d8ba4f70",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "12": {
-        "verdict": "wrong",
-        "reason": "The code removes trailing whitespace after the last non-space character, not the non-space characters at the end."
-      }
-    }
+    "explanations": {}
   }
 }

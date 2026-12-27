@@ -1,36 +1,39 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:09:30.007Z",
+  "generated": "2026-12-27T23:11:36.829Z",
   "source": "01_generate_tags.py",
   "sourceHash": "795cfd5b4ac6cd5c6482e104e367d081af357770",
   "lang": "python",
   "textLang": "fr",
-  "summary": "Ce script traite des articles de blog stockés en markdown en envoyant chaque fichier à un modèle d'IA Ollama pour extraire automatiquement des étiquettes. Les étiquettes extraites sont ensuite compilées dans un fichier JSON de sortie contenant tous les articles avec leurs étiquettes respectifs.",
+  "summary": "Ce script traite des fichiers markdown contenant des articles de blog et utilise une API Ollama (un modèle LLaMA) pour générer automatiquement des tags pertinents pour chaque article. Les tags extraits sont ensuite rassemblés dans un fichier JSON de sortie qui centralise tous les articles avec leurs tags respectifs.",
   "explanations": {
-    "11": "os.path.dirname(os.path.dirname(...)) remonte deux niveaux dans l'arborescence de répertoires — une fois pour sortir du dossier du script lui-même, une deuxième fois pour atteindre la racine du projet.",
-    "23": "Les trois accolades au début et à la fin ({{ et }}) échappent les accolades littérales afin qu'elles apparaissent dans la chaîne f-string finale — une seule paire d'accolades serait interprétée comme une variable à substituer.",
-    "36": "requests.post envoie une requête HTTP POST au serveur Ollama avec les paramètres du modèle et le contenu à analyser.",
-    "37": "raise_for_status() lève une exception si le code de statut HTTP indique une erreur, ce qui permet de capturer les problèmes réseau ou serveur.",
-    "43": "json.loads convertit la réponse textuelle du modèle en objet Python dictionnaire pour pouvoir accéder aux clés 'tags'.",
-    "46": "Ce bloc vérifie deux structures JSON possibles — soit les tags sont directement à la racine, soit ils sont imbriqués dans une clé 'response' — car le modèle IA peut formater sa réponse de différentes façons.",
-    "62": "Cette compréhension de liste filtre le répertoire POSTS_DIRECTORY pour ne conserver que les fichiers se terminant par l'extension .md.",
-    "65": "tqdm enveloppe la boucle pour afficher une barre de progression visuelle montrant l'avancement du traitement des fichiers.",
-    "68": "Cette condition vérifie que tags n'est pas None (aucune erreur) avant d'ajouter l'article aux données — on ignore les articles qui ont déclenché une exception lors de l'extraction."
+    "5": "tqdm est une bibliothèque qui affiche une barre de progression lors de l'itération sur une collection, utile pour voir l'avancement du traitement de nombreux fichiers.",
+    "11": "os.path.dirname() appliqué deux fois remonte l'arborescence : d'abord on passe du fichier courant à son dossier, ensuite du dossier au parent, ce qui permet de localiser la racine du projet.",
+    "13": "os.path.join() construit un chemin de dossier en combinant les segments, ce qui fonctionne correctement peu importe le système d'exploitation (Windows, Linux, macOS).",
+    "23": "Une f-string permet d'injecter le contenu du fichier dans le prompt que le modèle recevra, le modèle analyse alors cet article pour en extraire les tags.",
+    "32": "stream: False demande une réponse complète en une seule requête plutôt qu'un flux progressif de tokens.",
+    "33": "format: json indique au modèle de répondre exclusivement en JSON valide.",
+    "36": "requests.post() envoie les données au serveur Ollama qui exécute le modèle et retourne la réponse.",
+    "37": "raise_for_status() lève une exception si la réponse HTTP indique une erreur (code 4xx ou 5xx), ce qui arrête l'exécution si quelque chose s'est mal passé.",
+    "40": "data.get() récupère la clé 'response' du dictionnaire JSON retourné, en fournissant une chaîne vide par défaut si la clé n'existe pas.",
+    "43": "json.loads() convertit la chaîne JSON brute en dictionnaire Python pour pouvoir accéder aux champs tags.",
+    "46": "On vérifie si tags se trouve à la racine du JSON, ou sinon dans une clé imbriquée nommée response, pour gérer les variations de format du modèle.",
+    "59": "os.path.exists() vérifie si le dossier de sortie existe déjà avant de le créer.",
+    "62": "Une list comprehension crée une liste contenant uniquement les fichiers du dossier qui se terminent par .md, filtrant ainsi les autres fichiers.",
+    "65": "tqdm() encapsule la boucle pour afficher une barre de progression avec le label 'Processing'.",
+    "68": "On ne sauvegarde l'article que si tags est non-vide (pas None et pas une liste vide).",
+    "72": "json.dump() écrit la structure Python en JSON formaté avec un indentation de 4 espaces pour améliorer la lisibilité du fichier.",
+    "75": "if __name__ == \"__main__\" assure que main() s'exécute uniquement si le fichier est lancé directement, pas s'il est importé comme module ailleurs."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:42:31.365Z",
-    "hash": "76a1165feabe8967db99dc0a14f0bbd38b84b91b",
+    "judged": "2026-12-27T23:25:54.127Z",
+    "hash": "bbba272e8397cce978ec3c68fc63ad9a1eee73f6",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "23": {
-        "verdict": "wrong",
-        "reason": "The code uses double braces {{ and }}, not three braces, to escape literal braces in the f-string."
-      }
-    }
+    "explanations": {}
   }
 }

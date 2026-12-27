@@ -1,36 +1,32 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-17T09:32:52.635Z",
+  "generated": "2026-12-27T23:12:49.693Z",
   "source": "index.tsx",
   "sourceHash": "098976f7abac718a5c9f4a557f4d4dffb4241506",
   "lang": "typescript",
-  "summary": "This React component provides a button that copies a blog post's Markdown source to the clipboard and a link to view the raw file. It fetches the `.md` file corresponding to the current page, handles the copy operation with loading and success/error states, and automatically resets the button text after 2 seconds.",
+  "textLang": "en",
+  "summary": "This component provides a button that fetches a plain-text Markdown version of a blog post and copies it to the clipboard, along with a link to view the raw file. It manages loading, success, and error states, automatically resetting the status back to idle after two seconds so the button text returns to normal.",
   "explanations": {
-    "11": "Status is a type that can only be one of these four string values, representing the current state of the copy operation.",
-    "28": "This constructs the URL to the Markdown file by taking the current page's URL, removing any trailing slash, and appending `.md` — so `/blog/my-post/` becomes `/blog/my-post.md`.",
-    "30": "useCallback memoizes this function so it doesn't get recreated on every render, which matters because it's used as a dependency in useEffect below.",
-    "34": "If the HTTP response indicates failure (status 4xx or 5xx), we throw an error to jump to the catch block rather than trying to process bad data.",
-    "36": "navigator.clipboard.writeText is the browser API that puts text into the user's clipboard.",
-    "45": "This early return prevents the timer from running when status is 'idle' or 'copying' — we only want to reset after showing success or error.",
-    "46": "setTimeout returns a timer ID that we save so we can cancel it if the component unmounts or the status changes before 2 seconds pass.",
-    "47": "The cleanup function returned from useEffect will cancel any pending timer when the component unmounts or when status changes, preventing memory leaks.",
-    "56": "The button is disabled while copying is in progress so the user can't accidentally trigger multiple concurrent fetch requests.",
-    "58": "This nested ternary shows different translated text depending on whether the copy succeeded, failed, or is still in the idle state."
+    "11": "This creates a type that can only be one of four specific string values, used to track whether the copy operation is in progress, succeeded, failed, or waiting for user action.",
+    "28": "This constructs the URL to the Markdown mirror file by taking the page's permalink, removing any trailing slash, and adding `.md` to it.",
+    "30": "useCallback memoizes the copy function so it only gets recreated if its dependency (mdUrl) changes, which prevents unnecessary re-renders of child components that might receive this function.",
+    "34": "If the HTTP response indicates failure (like a 404), we throw an error to jump to the catch block rather than trying to process invalid data.",
+    "36": "navigator.clipboard.writeText is the browser API that actually puts text into the user's clipboard.",
+    "44": "This effect watches the status and automatically resets it back to 'idle' after 2 seconds if it's currently showing either success or error, so the button message reverts to the default.",
+    "47": "The cleanup function clears the timeout if the component unmounts or status changes before the 2 seconds elapse, preventing a memory leak.",
+    "58": "This is a ternary operator chain that picks which translated message to display based on the current status.",
+    "70": "Opening the link in a new tab rather than the current one.",
+    "71": "Prevents the new page from accessing the window.opener property, a security best practice when opening untrusted links with target='_blank'."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:01:27.703Z",
-    "hash": "e6adf3334ac0b482695f8e6587273680881748bf",
+    "judged": "2026-12-27T23:30:16.826Z",
+    "hash": "c88f55ef322c7a5b82c9df3003e3afd4e8f86f1d",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "30": {
-        "verdict": "wrong",
-        "reason": "handleCopy is not used as a dependency in the useEffect below; that effect depends only on status."
-      }
-    }
+    "explanations": {}
   }
 }

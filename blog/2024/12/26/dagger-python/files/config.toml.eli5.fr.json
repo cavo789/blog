@@ -1,29 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:48:17.272Z",
+  "generated": "2026-12-27T23:09:55.310Z",
   "source": "config.toml",
   "sourceHash": "998c6def12dc7607e3e6b34b245a5435b3ad4c1e",
   "lang": "toml",
   "textLang": "fr",
-  "summary": "Cette configuration TOML définit les volumes montés pour les runners Docker utilisés en intégration continue. Elle expose deux chemins : /cache pour stocker des données persistantes entre exécutions, et /var/run/docker.sock pour permettre aux scripts CI d'exécuter des commandes Docker directement à l'intérieur des conteneurs.",
+  "summary": "Cette configuration TOML définit les volumes montés pour les runners Docker utilisés dans un système d'intégration continue. Elle expose deux répertoires : /cache pour le stockage persistant et /var/run/docker.sock pour permettre aux scripts CI d'exécuter des commandes Docker à l'intérieur des conteneurs.",
   "explanations": {
-    "1": "La section [runners.docker] configure les paramètres spécifiques au runner Docker dans le fichier de configuration GitLab CI.",
-    "5": "Le tableau volumes liste les chemins à monter dans le conteneur ; le format cible:source permet de mapper un chemin hôte vers un chemin conteneur, et /var/run/docker.sock est le socket Unix qui permet la communication avec le démon Docker."
+    "5": "volumes est un tableau qui liste les chemins à monter dans le conteneur Docker. Le format '/chemin/source:/chemin/destination' crée un montage, et '/var/run/docker.sock:/var/run/docker.sock' permet au conteneur d'accéder au socket Docker du système hôte pour exécuter des commandes Docker."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:06:11.435Z",
-    "hash": "0df0424ff6927b3f80c679584f83983b6488175f",
+    "judged": "2026-12-27T23:19:56.580Z",
+    "hash": "084bd7a0d8a497df5c061abb1f23086678845af2",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "5": {
-        "verdict": "wrong",
-        "reason": "The volume format is host:container (source:target), not cible:source as stated."
-      }
-    }
+    "explanations": {}
   }
 }

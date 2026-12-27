@@ -1,31 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:56:48.780Z",
+  "generated": "2026-12-27T23:10:21.883Z",
   "source": "compose.yaml",
   "sourceHash": "1bc4efb41a0b2ca18d936a14bef3b43fa1ca5f0c",
   "lang": "yaml",
-  "summary": "This is a Docker Compose configuration file that defines a service called 'memos' using the neosmemo/memos image. It sets up a container that listens on port 5230, persists data to a local directory, and automatically restarts if it crashes.",
+  "textLang": "en",
+  "summary": "This is a Docker Compose configuration file that sets up a single service called 'memos' using the neosmemo/memos image. It exposes port 5230, mounts a local data directory for persistent storage, and configures the container to automatically restart if it crashes.",
   "explanations": {
-    "1": "This is a special comment syntax that tells certain documentation tools (like Docusaurus) to highlight the next line visually.",
-    "8": "Setting init to true ensures that the container properly handles signals like SIGTERM, which helps it shut down cleanly.",
-    "10": "This maps port 5230 on your computer to port 5230 inside the container, so you can access the memos service via localhost:5230.",
-    "12": "This creates a named volume that stores the memos data from inside the container (/var/opt/memos) to a folder called 'data' on your computer, so the data persists even if the container is deleted.",
-    "13": "This tells Docker to automatically restart the container if it crashes, unless you manually stop it."
+    "1": "This is a special comment for a documentation tool that highlights the next line visually when the file is displayed.",
+    "8": "The 'init: true' setting ensures that the container uses an init process to handle signals and zombie processes properly, which is a best practice for containers.",
+    "10": "The ports line maps port 5230 from inside the container to port 5230 on your host machine, so you can access the memos application by visiting localhost:5230.",
+    "12": "The volumes line creates a link between a folder on your computer (./data) and a folder inside the container (/var/opt/memos), so the application's data persists even if the container is deleted.",
+    "13": "The 'restart: unless-stopped' policy tells Docker to automatically restart this container if it crashes, unless you explicitly stopped it yourself."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:22:23.096Z",
-    "hash": "ae6287c1ebb736666c789ec7ca8ec6e2b0aa6366",
+    "judged": "2026-12-27T23:21:44.286Z",
+    "hash": "617791887e6651dccbd495477a15e5ff0c9eec12",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "12": {
-        "verdict": "wrong",
-        "reason": "The text calls it a named volume, but ./data:/var/opt/memos is a bind mount of a local host directory, not a named Docker volume."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,39 +1,35 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:46:03.572Z",
+  "generated": "2026-12-27T23:09:50.871Z",
   "source": "files2csv.vbs",
   "sourceHash": "581010fee4772445aa6669e760d391c480a3ce99",
   "lang": "vbs",
   "textLang": "fr",
-  "summary": "Ce script VBScript parcourt tous les fichiers du dossier courant et de ses sous-dossiers, puis exporte les informations de chaque fichier (chemin, taille, date de modification, propriétaire, etc.) dans un fichier CSV portant le même nom que le script. Le résultat peut ensuite être ouvert dans Excel pour analyser facilement la structure des fichiers.",
+  "summary": "Ce script VBS parcourt tous les fichiers du dossier courant et de ses sous-dossiers, puis génère un fichier CSV contenant des informations détaillées sur chaque fichier (chemin, taille, extension, propriétaire, dates de création/modification, etc.) pour faciliter l'analyse ultérieure dans Excel.",
   "explanations": {
-    "16": "Option Explicit force à déclarer toutes les variables avant de les utiliser, ce qui aide à éviter les erreurs dues à des typos dans les noms de variables.",
-    "23": "Cette fonction parcourt récursivement tous les fichiers d'un dossier et ses sous-dossiers en s'appelant elle-même pour chaque dossier enfant.",
-    "29": "On récupère l'objet représentant le dossier passé en paramètre pour pouvoir accéder à ses fichiers et sous-dossiers.",
-    "34": "chr(34) génère le caractère guillemet (\" en ASCII), utilisé ici pour délimiter les valeurs CSV afin que celles contenant des points-virgules ne cassent pas le format.",
-    "42": "getextensionname extrait l'extension du fichier (par exemple .txt, .docx) à partir de son chemin complet.",
-    "45": "On crée un objet Shell pour accéder aux propriétés avancées des fichiers comme le propriétaire, qui ne sont pas disponibles via l'objet FileSystemObject standard.",
-    "59": "Appel récursif : la fonction s'appelle elle-même avec le chemin du sous-dossier pour continuer le parcours en profondeur.",
-    "71": "ForWriting = 2 est une constante qui signifie « ouvrir le fichier en mode écriture » (elle remplace le nombre 2 par un nom lisible).",
-    "76": "replace remplace .vbs par .csv dans le chemin du script pour créer un fichier de sortie portant le même nom mais avec l'extension CSV.",
-    "79": "CreateTextFile crée un nouveau fichier vide et le retourne prêt à être écrit ; le True signifie que le fichier doit être encodé en Unicode.",
-    "82": "On écrit l'en-tête du fichier CSV avec les noms des colonnes; le trait de soulignement _ permet de continuer une ligne trop longue à la ligne suivante.",
-    "96": "CurrentDirectory retourne le dossier dans lequel le script a été lancé, qui sera le point de départ du parcours récursif."
+    "16": "Option Explicit force le script à déclarer toutes les variables avant utilisation, ce qui aide à détecter les erreurs de typage.",
+    "23": "La fonction FilesTree utilise la récursion pour parcourir le dossier et tous ses sous-dossiers automatiquement.",
+    "29": "GetFolder récupère l'objet représentant le dossier spécifié pour pouvoir accéder à ses fichiers et sous-dossiers.",
+    "34": "chr(34) produit un guillemet double (\"), ce qui protège les valeurs dans le CSV si elles contiennent des caractères spéciaux.",
+    "42": "getextensionname extrait l'extension du fichier (par exemple « xlsx », « txt ») à partir du chemin complet.",
+    "45": "Shell.Application accède aux propriétés système avancées du fichier que FileSystemObject ne peut pas atteindre directement.",
+    "49": "GetDetailsOf avec l'indice 0 récupère le nom du fichier pour vérifier si c'est celui qu'on cherche, afin de pouvoir ensuite lire son propriétaire.",
+    "50": "GetDetailsOf avec l'indice 10 récupère le nom du propriétaire (Owner) du fichier.",
+    "59": "L'appel récursif à FilesTree traite chaque sous-dossier, ce qui permet de descendre dans toute l'arborescence.",
+    "71": "ForWriting est une constante qui vaut 2. Par convention, elle désigne le mode écriture pour ouvrir un fichier (1 = lecture, 8 = ajout).",
+    "76": "replace remplace l'extension « .vbs » du script courant par « .csv » pour créer un nom de fichier de sortie associé.",
+    "79": "CreateTextFile crée un nouveau fichier texte vide. Le deuxième paramètre autorise à écraser un fichier existant (toute valeur non nulle compte comme vrai) et le troisième, True, demande l'encodage Unicode.",
+    "96": "CurrentDirectory récupère le chemin du dossier dans lequel l'utilisateur a lancé le script."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:03:00.745Z",
-    "hash": "62a0a1ac2407c41c83acf73550b882beb5ce8bf6",
+    "judged": "2026-12-27T23:34:14.243Z",
+    "hash": "40249dd1ed3551015202a92d1f85f6e464208bca",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "79": {
-        "verdict": "wrong",
-        "reason": "The third argument True means overwrite the file if it exists, not that the file must be encoded in Unicode."
-      }
-    }
+    "explanations": {}
   }
 }

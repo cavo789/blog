@@ -1,33 +1,31 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-17T09:32:31.417Z",
+  "generated": "2026-12-27T23:12:48.873Z",
   "source": "index.tsx",
   "sourceHash": "a6d9af51dd1a830903d0aa5b0e99d736f8dcf14e",
   "lang": "typescript",
-  "summary": "This component displays a Bluesky engagement section for a blog article. It fetches data about whether the article has been posted to Bluesky and how many people have engaged with it, then shows either a 'share this article' prompt or an engagement counter with likes and comments. The component carefully handles loading and error states to avoid showing misleading messages to the user.",
+  "textLang": "en",
+  "summary": "This component displays Bluesky engagement for an article, showing either a share button if no post exists, or engagement stats (likes, comments) if one does. It intelligently handles the case where it's still searching for a matching Bluesky post, and uses the frontmatter override when available, falling back to searching the account's history by article URL.",
   "explanations": {
-    "10": "This is a helper function that generates the right headline text based on whether we found a Bluesky post for this article and how many people have engaged with it.",
-    "28": "The comment explains why we use the same generic 'join the conversation' message both when data is still loading and when it fails to load — we never want to mislead users by saying 'no one has engaged yet' when we might just not know.",
-    "42": "The comment notes that we're using two completely different translated sentences for singular vs plural (not just changing a verb), because some languages like French have agreement rules that affect more than just the verb form.",
-    "67": "This hook tries to find a Bluesky post for this article by looking through the account's post history, or uses a manually specified record key from the article's metadata if one was provided.",
-    "68": "We're creating a modified copy of the metadata object where we fill in the discovered record key, so downstream components can see whether a post was found.",
-    "77": "We return null (render nothing) while still searching for a matching Bluesky post, to avoid showing a 'Share on Bluesky' button that would disappear once we find the post.",
-    "97": "We only show the engagement UI (likes, comments, link to post) if the data loaded successfully; if the post was deleted or unreachable, we hide this entire section to avoid showing a broken link."
+    "7": "This imports a custom hook that fetches engagement data and another hook that finds the Bluesky record key (a unique post identifier) either from the article's metadata or by searching the author's post history.",
+    "10": "This helper function builds the right headline text based on what state we're in — whether we found a post, we're still looking, or no one has engaged yet.",
+    "21": "If there's no record key (no post found), we show a generic 'share this' message since we have nothing to link to.",
+    "27": "We group 'still loading' and 'failed to load' together on purpose — we don't want to tell users 'no one has reacted' when really we just couldn't check.",
+    "44": "We handle singular vs plural differently because some languages like French need completely separate sentences rather than just swapping words.",
+    "67": "This hook tries to find the Bluesky post ID either from the article's frontmatter (if manually set) or by looking up the author's post history to find one matching this article's URL.",
+    "68": "We're creating a modified copy of the metadata object where we update the blueskyRecordKey to the one we just found (or undefined if we didn't find one).",
+    "77": "While we're still searching for a matching post, we render nothing instead of showing a 'share' button that might disappear moments later once we find the post.",
+    "97": "We only show the link to the post and the likes if the post data actually loaded; if it's unavailable (like a deleted post), we hide them to avoid showing a broken link."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:00:39.436Z",
-    "hash": "c5dbd978c288f7b505597d0f2b157386c9c22e15",
+    "judged": "2026-12-27T23:38:57.583Z",
+    "hash": "38f035e8a6de850cc5547bae89017ce4decb942d",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "97": {
-        "verdict": "wrong",
-        "reason": "The conditional only wraps BlueskyPost and BlueskyLikes; BlueskyComments is rendered unconditionally outside it, so comments are not hidden when stats.unavailable is true."
-      }
-    }
+    "explanations": {}
   }
 }

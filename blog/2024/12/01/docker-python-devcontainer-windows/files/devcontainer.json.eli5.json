@@ -1,37 +1,38 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:41:16.024Z",
+  "generated": "2026-12-27T23:09:55.867Z",
   "source": "devcontainer.json",
   "sourceHash": "edf70050370f1c881002aba50538bb0f9e83e263",
   "lang": "json",
-  "summary": "This is a VS Code development container configuration file that sets up a Python development environment running in Docker. It specifies which Docker container to use, which VS Code extensions to install, and detailed editor settings for formatting and linting Python code along with other file types. The configuration ensures consistent code style and development tools across the team by enforcing rules for Python (using Black formatter and Pylance), as well as formatting rules for JSON, YAML, markdown, and shell scripts.",
+  "textLang": "en",
+  "summary": "This is a VS Code development container configuration that sets up a Python development environment running in Docker. It specifies which Docker Compose file to use, what user to run as, installs a comprehensive set of VS Code extensions for Python development and code quality, and configures editor settings for consistent code formatting and linting across multiple file types.",
   "explanations": {
-    "3": "This points to a Docker Compose file that defines the container setup; the path goes up one directory level and references compose.yaml.",
-    "6": "This specifies which service name from the Docker Compose file should be used—in this case, 'app_python'.",
-    "7": "This sets the username that will be used inside the container when VS Code connects to it.",
-    "8": "This is the folder inside the container where your project files will be located and where VS Code will open by default.",
-    "66": "This tells VS Code to automatically run certain code fixing actions whenever you save a file—in this case, fixing all issues and organizing imports.",
-    "88": "This is a fallback setting for all file types: run the 'fixAll' action explicitly (meaning you have to trigger it manually, unlike the Python-specific setting above).",
-    "102": "These numbers set vertical guidelines in the editor at column 120 and column 70 to help you see when lines get too long.",
-    "118": "This section hides certain folders (like .cache and .git) from the file explorer so they don't clutter the sidebar.",
-    "129": "This passes a command-line argument to the mypy type checker, telling it to use a specific configuration file.",
-    "139": "This enables strict type checking in Python, meaning mypy will enforce strict rules about type hints and type safety.",
-    "142": "This sets Pylance as the language server, which provides intelligent code completion, error detection, and other code analysis features for Python."
+    "3": "This references a Docker Compose configuration file that defines the container setup; the '../' means it's located one directory level up from this configuration file.",
+    "6": "This names the specific service within the Docker Compose file that will be used for this development container.",
+    "7": "This specifies which user account inside the Docker container will run VS Code; 'python' is likely a non-root user created for security purposes.",
+    "8": "This sets where the code editor will open by default inside the container; '/app' is the working directory in the Docker image.",
+    "45": "Line endings are explicitly set to Unix-style (LF) instead of Windows-style (CRLF) to maintain consistency across team members.",
+    "53": "Word wrapping is configured to break lines at a specific column width rather than wrapping to the full window width.",
+    "65": "This enables automatic code formatting whenever you save a Python file, so formatting happens without manual action.",
+    "67": "This runs all available automatic fixes on save (like correcting style issues) rather than prompting you each time.",
+    "68": "This automatically reorganizes Python import statements into a standard order whenever you save.",
+    "88": "This sets code actions to 'explicit', meaning fixes are only applied when you explicitly request them, except for Python files which format on save (line 65).",
+    "92": "This disables automatic detection of indentation and uses the configured tab size instead, ensuring consistency.",
+    "102": "These vertical guide lines help visually align code at specific column widths (120 and 70 characters) to prevent lines from getting too long.",
+    "139": "This sets Python type checking to 'strict' mode, meaning the type checker will catch more potential errors.",
+    "140": "This tells VS Code to use Python 3 from this specific system path inside the container.",
+    "146": "These arguments configure the import sorting tool to match Black's formatting style, ensuring imports stay consistent with the rest of your formatted code.",
+    "159": "This configures which shell program is available in the VS Code terminal within the container."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:03:45.248Z",
-    "hash": "60c7431768fd904f4db382ade83ae381d51bd430",
+    "judged": "2026-12-27T23:19:47.871Z",
+    "hash": "ef531906ebb53ba87fc256576817ec4e0b7b69b3",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "139": {
-        "verdict": "wrong",
-        "reason": "python.analysis.typeCheckingMode controls Pylance/Pyright analysis, not mypy, so mypy will not enforce these strict rules."
-      }
-    }
+    "explanations": {}
   }
 }

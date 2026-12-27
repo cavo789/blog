@@ -1,32 +1,32 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T19:23:09.907Z",
+  "generated": "2026-12-27T23:08:57.976Z",
   "source": "compose.part2.yaml",
   "sourceHash": "fb04fc833eacbc3c644cceee32b347161f1a3f0f",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit une application de vote distribuée composée de cinq services : redis pour le cache, postgres pour la base de données, vote pour l'interface de vote, result pour afficher les résultats, et worker pour traiter les votes. Les services sont organisés en deux réseaux (frontend et backend) et configurés avec des stratégies de déploiement, de redémarrage et de placement pour fonctionner en cluster.",
+  "summary": "Ce fichier Docker Compose définit une application de vote distribuée avec cinq services (redis, postgres, vote, result, worker) et un visualizer. Les services sont organisés sur deux réseaux (frontend et backend) avec des stratégies de déploiement, de redémarrage et de placement spécifiques pour fonctionner en cluster Swarm.",
   "explanations": {
-    "10": "replicas: 2 signifie que Docker Swarm créera deux instances identiques du service redis pour la résilience et la répartition de charge.",
-    "11": "update_config définit comment mettre à jour le service lors d'un redéploiement : parallelism: 2 met à jour deux répliques simultanément.",
-    "13": "delay: 10s introduit un délai de 10 secondes entre chaque vague de mise à jour pour éviter les interruptions de service.",
-    "15": "restart_policy: condition: on-failure redémarre automatiquement le service uniquement s'il s'arrête avec une erreur.",
-    "25": "constraints: [ node.role == manager ] force ce service à s'exécuter exclusivement sur les nœuds manager du cluster.",
-    "32": "depends_on: - redis indique que le service vote a besoin de redis pour fonctionner, utile à titre informatif dans le déploiement.",
-    "59": "Le service worker est connecté aux deux réseaux frontend et backend car il doit communiquer avec les services des deux côtés.",
-    "62": "mode: replicated signifie que Docker Swarm gérera explicitement le nombre de répliques du service (par opposition à global qui en crée une par nœud).",
-    "77": "stop_grace_period: 1m30s accorde 90 secondes au service pour s'arrêter proprement avant de le forcer à s'éteindre.",
-    "79": "volumes: - /var/run/docker.sock:/var/run/docker.sock monte le socket Docker de l'hôte pour que le visualizer puisse accéder aux informations du cluster."
+    "10": "replicas: 2 signifie que Docker Swarm va créer deux instances identiques du service redis pour la résilience et la répartition de charge.",
+    "12": "parallelism: 2 indique que lors d'une mise à jour, au maximum deux réplicas seront mis à jour simultanément plutôt que un par un.",
+    "13": "delay: 10s force une pause de 10 secondes entre chaque groupe de mises à jour pour laisser le temps au système de se stabiliser.",
+    "15": "condition: on-failure spécifie que le conteneur ne redémarrera automatiquement que s'il s'arrête avec une erreur, pas si on l'arrête volontairement.",
+    "25": "node.role == manager limite le déploiement de ce service aux nœuds managers du cluster Swarm uniquement.",
+    "32": "depends_on: - redis indique que le service vote a besoin que redis soit disponible avant de démarrer.",
+    "62": "mode: replicated signifie que Docker Swarm gérera le nombre de réplicas spécifiés plutôt que d'en lancer un seul par nœud.",
+    "64": "labels: [ APP=VOTING ] ajoute une étiquette de métadonnée au service pour l'identifier et le filtrer ultérieurement.",
+    "68": "max_attempts: 3 limite à 3 tentatives de redémarrage maximum avant d'abandonner si le conteneur continue à échouer.",
+    "69": "window: 120s signifie que si le conteneur redémarre plus de max_attempts fois dans une fenêtre de 120 secondes, il sera considéré comme en échec permanent.",
+    "77": "stop_grace_period: 1m30s donne au conteneur 1 minute 30 secondes pour s'arrêter proprement avant d'être forcé à s'arrêter."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:45:44.025Z",
-    "hash": "d291070a2ed711ddf23cdded4b497f9110d58e01",
+    "judged": "2026-12-27T23:15:31.407Z",
+    "hash": "e2aab1ea9c7498815c511fa7eecc1eb0428eb6e3",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The file defines six services, not five: redis, db, vote, result, worker, and visualizer."
+      "verdict": "ok"
     },
     "explanations": {}
   }

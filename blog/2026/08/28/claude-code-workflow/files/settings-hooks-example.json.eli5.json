@@ -1,30 +1,28 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-26T08:53:37.319Z",
+  "generated": "2026-12-27T23:11:30.039Z",
   "source": "settings-hooks-example.json",
   "sourceHash": "6fa57fa58d15ed67212a0751afc2298f00fdeb99",
   "lang": "json",
   "textLang": "en",
-  "summary": "This configuration file sets up security policies and automated checks for a development environment. It blocks access to sensitive files like environment variables and private keys, then uses hooks to automatically run tests when certain operations happen—allowing pytest commands before tool execution, linting Python files after they're written, and running the full test suite when stopping.",
+  "summary": "This configuration file sets up security rules and automated checks for a development environment. It blocks access to sensitive files like environment variables and private keys, then runs safety checks at different stages: allowing pytest commands before tools run, linting Python files after they're modified, and running the full test suite when stopping.",
   "explanations": {
-    "3": "This denies read access to .env files, .key files anywhere in the project, and anything in the secrets folder—these typically contain sensitive credentials we don't want exposed.",
-    "12": "This hook extracts the command being run from the input, checks if it starts with 'pytest', and if so, allows it to proceed by returning an 'allow' permission decision.",
-    "23": "This hook extracts the file path being written to, checks if it's a Python file (ends in .py), and if so, runs ruff (a code linter) on it to catch style and logic errors before the file is saved."
+    "3": "The deny list uses patterns to block read access to files that typically contain secrets—the .env file, any .key files anywhere in the project, and anything in a secrets folder.",
+    "8": "The matcher 'Bash' means this hook applies when the Bash tool is about to be used.",
+    "12": "This extracts the command the user is trying to run, checks if it starts with 'pytest', and if so, allows it; otherwise the hook doesn't output permission, implicitly denying it.",
+    "19": "The matcher 'Write|Edit' means this hook fires after either writing a new file or editing an existing one.",
+    "23": "This checks if the modified file is a Python file (.py extension), and if so, runs the ruff linter on it; if linting fails, it exits with code 2 to block the operation.",
+    "30": "When the tool stops, run pytest to make sure all tests pass; if any test fails, exit with code 2 to signal failure."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:41:37.178Z",
-    "hash": "b0197b85f7dd52e71d3065fce8de8c301e2e4739",
+    "judged": "2026-12-27T23:25:46.938Z",
+    "hash": "5dbb702382ac0d27d4d7b26af432c3c561c44503",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "23": {
-        "verdict": "wrong",
-        "reason": "The hook is under PostToolUse, so it runs after the file has been written, not before the file is saved."
-      }
-    }
+    "explanations": {}
   }
 }

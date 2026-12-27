@@ -1,34 +1,31 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:26:08.085Z",
+  "generated": "2026-12-27T23:08:44.120Z",
   "source": "deploy.yml",
   "sourceHash": "6d446e4229c3a871b3b9e6461aafcdb7f5714868",
   "lang": "yaml",
-  "summary": "This GitHub Actions workflow automatically deploys a blog to avonture.be whenever code is pushed to the main branch, or manually when triggered by a developer. It checks out the code with full git history, sets up Node.js with caching, builds the website, and uploads the built files to an FTP server—with an optional 'clean slate' mode to recover from sync errors.",
+  "textLang": "en",
+  "summary": "This GitHub Actions workflow automatically deploys a blog to an FTP server whenever code is pushed to the main branch. It checks out the code, installs Node.js dependencies, builds the website, and uploads the built files via FTP. It also allows manual triggering with an option to wipe the remote server and re-upload everything if the FTP sync state gets corrupted.",
   "explanations": {
     "3": "The 'on' keyword defines what events trigger this workflow to run.",
-    "11": "workflow_dispatch allows someone to manually trigger this workflow from GitHub's UI, not just automatically on push.",
-    "29": "This condition prevents the workflow from running on commits with messages starting with 'wip' (work-in-progress), unless manually triggered.",
-    "37": "fetch-depth: 0 downloads the entire git history instead of just the latest commit, so the blog can display each post's true last-updated date and author.",
-    "43": "The cache parameter tells Node.js setup to automatically cache yarn dependencies between runs, speeding up future builds.",
-    "52": "This creates a cache key based on the operating system and contents of yarn.lock, so different lock files get different caches.",
-    "57": "This step only runs if the previous cache lookup found a hit, skipping dependency installation when nothing changed.",
-    "74": "The clean_slate input from the manual trigger is converted to a boolean here; when true, it deletes all remote files before uploading to recover from FTP sync corruption."
+    "11": "workflow_dispatch allows someone to manually trigger this workflow from GitHub's UI, not just from automatic pushes.",
+    "13": "clean_slate is the name of the parameter you can set when you start the workflow by hand; its value tells whether everything must be deleted and uploaded again.",
+    "29": "This condition prevents the workflow from running on commits marked as 'wip' (work in progress), but always allows it if someone manually triggers it.",
+    "37": "fetch-depth: 0 downloads the entire git history instead of just the latest commit, so the blog can accurately show when each post was last modified.",
+    "43": "The 'cache' option tells Node.js setup to reuse previously downloaded packages if the yarn.lock file hasn't changed, speeding up future runs.",
+    "52": "hashFiles creates a unique key based on the contents of yarn.lock, so the cache is invalidated whenever dependencies change.",
+    "57": "This skips installing dependencies if they were found in the cache, saving time.",
+    "74": "This passes the clean_slate input value to the FTP deploy action, telling it whether to delete all remote files before uploading."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:37:32.065Z",
-    "hash": "4e481860dec675ec31f31104b097a07bdecfe13e",
+    "judged": "2026-12-27T23:32:23.603Z",
+    "hash": "7233cb1a34a7be109893cef7e859255893bfa281",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "57": {
-        "verdict": "wrong",
-        "reason": "The condition is cache-hit != 'true', so the step runs only on a cache miss, not on a hit."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,33 +1,28 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:03:38.795Z",
+  "generated": "2026-12-27T23:10:54.149Z",
   "source": "compose_webui.yaml",
   "sourceHash": "7aaf8355933178ba14066ab435d6e506d54e7357",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit deux services conteneurisés : ollama, un modèle d'IA local, et open-webui, une interface web pour interagir avec lui. Les deux services sont configurés pour communiquer ensemble, avec ollama exposé sur le port 11434 et open-webui sur le port 4000, tandis que des volumes persistants sauvegardent les données entre les redémarrages.",
+  "summary": "Ce fichier Docker Compose définit deux services : ollama, un modèle de langage local, et open-webui, une interface web pour y accéder. Les services communiquent entre eux via un réseau Docker, avec ollama exposant son port 11434 et open-webui accessible sur le port 4000, tandis que leurs données persistantes sont stockées dans des volumes nommés.",
   "explanations": {
-    "6": "Donne au conteneur le nom fixe ollama, au lieu du nom que Docker générerait. Il est ainsi facile à retrouver et à utiliser dans les commandes.",
-    "8": "Relie le port 11434 de votre machine au port 11434 du conteneur : c'est le port sur lequel l'API d'Ollama répond. Les deux nombres ne doivent pas forcément être identiques.",
-    "10": "Un volume nommé ollama_data est monté au chemin /root/.ollama pour que les données du modèle persistent après l'arrêt du conteneur.",
-    "27": "Cette ligne permet au conteneur open-webui de résoudre host.docker.internal vers l'adresse IP de la passerelle Docker, facilitant la communication entre conteneurs.",
-    "29": "Indique à open-webui où joindre Ollama : le nom du service, ollama, sert de nom d'hôte sur le réseau Docker, et 11434 est son port.",
-    "34": "depends_on garantit que le service ollama est lancé avant open-webui, même si cela ne garantit pas que ollama soit prêt à accepter les requêtes."
+    "8": "Le format 11434:11434 signifie que le port 11434 du conteneur est exposé sur le port 11434 de l'hôte, permettant d'y accéder depuis ta machine.",
+    "10": "ollama_data est un volume nommé qui persiste les données du modèle entre les redémarrages, stockées dans /root/.ollama à l'intérieur du conteneur.",
+    "25": "Le port 4000 de l'hôte est mappé au port 8080 du conteneur open-webui, donc tu accèdes à l'interface web via http://localhost:4000.",
+    "27": "host.docker.internal est un alias spécial qui permet au conteneur d'accéder à l'hôte Docker lui-même, utile pour certaines configurations réseau.",
+    "29": "Cette variable d'environnement configure open-webui pour communiquer avec le service ollama via son nom de service Docker et son port interne.",
+    "33": "depends_on assure qu'ollama démarre avant open-webui, sinon open-webui ne trouverait pas ollama au démarrage."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:31:50.984Z",
-    "hash": "c177894bee893411ed30a3cf31ba4e7a44d0a2bb",
+    "judged": "2026-12-27T23:23:45.024Z",
+    "hash": "48df7600c86a06445d9db8af6900d8aec6bace92",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "27": {
-        "verdict": "wrong",
-        "reason": "host.docker.internal:host-gateway maps the name to the Docker host gateway, not to another container, so it does not facilitate communication between containers."
-      }
-    }
+    "explanations": {}
   }
 }

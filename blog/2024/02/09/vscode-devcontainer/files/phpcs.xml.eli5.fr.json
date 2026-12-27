@@ -1,37 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:34:24.620Z",
+  "generated": "2026-12-27T23:08:47.579Z",
   "source": "phpcs.xml",
   "sourceHash": "aa8e6e60e48b2f8932e3302b6ff618446371f13e",
   "lang": "xml",
   "textLang": "fr",
-  "summary": "Ce fichier configure un ensemble de règles de style de code PHP appelé MyRules. Il active l'affichage en couleur, définit l'extension de fichier à analyser comme PHP, configure le mode verbose et de parallélisation, puis applique l'ensemble de normes PSR12 pour vérifier la conformité du code.",
+  "summary": "Ce fichier de configuration XML définit un ensemble de règles de style de code PHP. Il active l'affichage en couleur, restreint l'analyse aux fichiers PHP, configure le mode d'affichage avec les options « s » et « p », puis applique toutes les normes de codage PSR12.",
   "explanations": {
-    "3": "L'argument colors active la coloration syntaxique dans la sortie pour une meilleure lisibilité.",
-    "4": "On spécifie que l'analyseur doit traiter uniquement les fichiers avec l'extension .php.",
-    "5": "Le flag s affiche un résumé simplifié des résultats (summary mode).",
-    "6": "Le flag p parallélise le traitement sur plusieurs processus pour analyser plus rapidement.",
-    "7": "PSR12 est une norme de codage PHP qu'on applique à tous les fichiers analysés."
+    "3": "L'attribut colors active la coloration syntaxique dans la sortie du linter pour mieux lire les erreurs.",
+    "4": "L'attribut extensions=php limite l'analyse uniquement aux fichiers avec l'extension .php, en ignorant les autres types de fichiers.",
+    "5": "L'option s affiche, à côté de chaque violation, le code de la règle concernée. C'est pratique pour savoir quelle règle ajuster ou exclure.",
+    "6": "La valeur p signifie « progress » et affiche la progression de l'analyse en temps réel.",
+    "7": "ref=PSR12 référence et applique toutes les règles de la norme PSR12, qui est un standard de formatage du code PHP."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:40:22.802Z",
-    "hash": "2e93b332437de37c6193988accb7c6168f639a75",
+    "judged": "2026-12-27T23:32:28.506Z",
+    "hash": "7e08bc9918ced267efe39d677b918ea0c780df61",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The summary claims lines 5 and 6 configure verbose mode and parallelisation, but `-s` and `-p` do not enable verbose mode or parallel processing."
+      "verdict": "ok"
     },
-    "explanations": {
-      "5": {
-        "verdict": "wrong",
-        "reason": "The `-s` flag shows the source code for each sniff, not a simplified summary of the results."
-      },
-      "6": {
-        "verdict": "wrong",
-        "reason": "The `-p` flag shows a progress bar, not parallel processing on multiple processes."
-      }
-    }
+    "explanations": {}
   }
 }

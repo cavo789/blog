@@ -1,30 +1,25 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-11-27T07:16:20.256Z",
+  "generated": "2026-12-27T23:12:05.347Z",
   "source": ".envrc-full",
   "sourceHash": "a9699ca19798a40c479394fe6e582a5e9826d5f0",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ce fichier direnv charge les variables d'environnement depuis un fichier .env, ajoute le répertoire scripts au PATH pour accéder facilement aux scripts du projet, et définit une variable d'environnement spécifique au projet. C'est une configuration automatique qui s'active quand on entre dans le répertoire.",
+  "summary": "Ce fichier configure l'environnement de développement du projet en chargeant les variables depuis un fichier .env, en ajoutant un répertoire de scripts au PATH système, et en définissant une variable spécifique au projet.",
   "explanations": {
-    "2": "dotenv lit le fichier .env à la racine du projet et expose toutes ses variables dans l'environnement shell courant.",
-    "5": "PATH_add ajoute ./scripts au début du PATH, ce qui permet d'exécuter les scripts du répertoire scripts directement sans écrire le chemin complet.",
-    "8": "export rend la variable APP_name accessible à tous les processus enfants lancés depuis ce shell, pas seulement au shell actuel."
+    "2": "dotenv charge automatiquement toutes les variables d'environnement définies dans le fichier .env du projet, ce qui évite de les passer manuellement à chaque fois.",
+    "5": "PATH_add ajoute le répertoire ./scripts au PATH, permettant d'exécuter directement les scripts qui s'y trouvent sans avoir à spécifier leur chemin complet.",
+    "8": "export rend la variable APP_NAME accessible à tous les processus enfants lancés depuis ce shell, pas seulement au processus actuel."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:51:42.927Z",
-    "hash": "859c7eea8e6926674bc563f61bc57af2662e0594",
+    "judged": "2026-12-27T23:28:04.794Z",
+    "hash": "2ea5176e2dfd85e95bca6e01bf6b92c636ae497a",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "8": {
-        "verdict": "wrong",
-        "reason": "The code defines APP_NAME in uppercase, not APP_name; shell variable names are case-sensitive."
-      }
-    }
+    "explanations": {}
   }
 }

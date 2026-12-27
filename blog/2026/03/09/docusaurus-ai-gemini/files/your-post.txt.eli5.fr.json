@@ -1,30 +1,25 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:02:36.600Z",
+  "generated": "2026-12-27T23:10:51.305Z",
   "source": "your-post.txt",
   "sourceHash": "2e837d380147c290fc960d3cd20a6f8f62709bf9",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ce fichier est un en-tête de métadonnées (front matter) pour un article de blog, écrit au format YAML. Il définit les propriétés essentielles de l'article comme son identifiant URL (slug), son titre, ses auteurs et un flag indiquant qu'il a été créé avec assistance IA. Le contenu de l'article apparaît ensuite après la délimitation par les traits d'union.",
+  "summary": "Ceci est un en-tête de métadonnées au format YAML (délimité par les tirets) pour un article de blog. Il définit les propriétés essentielles du post comme son identifiant URL, titre, auteur et indique que le contenu a bénéficié d'une assistance IA.",
   "explanations": {
-    "2": "slug est l'identifiant utilisé dans l'URL de l'article — ici, l'article serait accessible via une adresse comme /mon-super-article.",
-    "4": "authors est un tableau contenant une liste ; ici il ne contient qu'un seul auteur identifié par le nom christophe.",
-    "5": "ai_assisted est un booléen (vrai/faux) qui indique que cet article a été créé ou modifié avec l'aide d'une intelligence artificielle."
+    "2": "slug est l'identifiant unique qui apparaîtra dans l'URL du post — ici 'my-awesome-post' devient quelque chose comme /blog/my-awesome-post",
+    "4": "authors est un tableau (liste) contenant un seul élément christophe; les crochets indiquent qu'on peut ajouter plusieurs auteurs comme [christophe, marie]",
+    "5": "ai_assisted: true est un booléen (vrai/faux) signalant que ce post a reçu une aide d'intelligence artificielle"
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:30:27.267Z",
-    "hash": "2fb82973130945175283490bb732421f795623b5",
+    "judged": "2026-12-27T23:23:38.898Z",
+    "hash": "46bad914106e1cd65b84e408d0fc8532bb47c9ce",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "2": {
-        "verdict": "wrong",
-        "reason": "The slug is 'my-awesome-post', so the URL would be /my-awesome-post, not /mon-super-article."
-      }
-    }
+    "explanations": {}
   }
 }

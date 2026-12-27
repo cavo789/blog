@@ -1,33 +1,31 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:58:40.878Z",
+  "generated": "2026-12-27T23:10:24.705Z",
   "source": "compose.yaml",
   "sourceHash": "6ce2d68ad276d32f0c6d7ed3b552d4c2e0a36196",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose configure un conteneur de développement nommé my_sample_devcontainer_app qui construit une image à partir du Dockerfile dans ./.devcontainer. Le conteneur monte le répertoire courant comme volume, partage le port 5679 pour le débogage, charge les variables d'environnement depuis deux fichiers .env, et reste actif indéfiniment grâce à la commande sleep infinity.",
+  "summary": "Ce fichier Docker Compose configure un service de conteneur de développement appelé app. Il construit une image à partir d'un Dockerfile dans .devcontainer, passe des variables d'environnement personnalisées pour configurer l'utilisateur et les répertoires, mappe les ports et les volumes pour permettre le débogage et la persistance des données, puis lance le conteneur dans un état d'attente avec sleep infinity.",
   "explanations": {
-    "7": "DOCKER_APP_HOME=${APP_HOME:-/app} utilise la syntaxe de substitution Docker : elle prend la variable APP_HOME si elle existe, sinon utilise la valeur par défaut /app.",
-    "8": "OS_USERID=${LOCAL_UID:-1000} fait la même chose que la ligne précédente : elle passe l'UID local au build, avec 1000 comme valeur par défaut si LOCAL_UID n'est pas définie.",
-    "18": "Le volume .:${APP_HOME:-/app} monte le répertoire courant du host dans le répertoire APP_HOME du conteneur, permettant au code source d'être modifié sur la machine hôte et visible instantanément dans le conteneur.",
-    "19": "Ce volume nommé vscode-extensions persiste les extensions VS Code entre les relances du conteneur, évitant de devoir les réinstaller à chaque fois.",
-    "20": "Ce volume monte le fichier .bash_history du conteneur vers un dossier sur le host, avec rw permettant une lecture-écriture bidirectionnelle, pour conserver l'historique des commandes entre les sessions.",
-    "22": "La commande sleep infinity gardera le conteneur en cours d'exécution indéfiniment au lieu qu'il s'arrête immédiatement après son démarrage."
+    "7": "DOCKER_APP_HOME=${APP_HOME:-/app} signifie : utilise la variable d'environnement APP_HOME si elle existe, sinon utilise la valeur par défaut /app.",
+    "8": "OS_USERID=${LOCAL_UID:-1000} passe l'ID utilisateur du système hôte au conteneur, ou 1000 par défaut, pour que les permissions de fichiers correspondent.",
+    "9": "OS_GROUPID=${LOCAL_GID:-1000} fait la même chose pour l'ID du groupe utilisateur.",
+    "10": "OS_USERNAME=${LOCAL_USER:-vscode} permet de personnaliser le nom d'utilisateur dans le conteneur, par défaut vscode.",
+    "13": "Le port 5679 est exposé pour Debugpy, qui est l'outil de débogage Python utilisé par VS Code.",
+    "18": ". mappe le répertoire courant du système hôte vers ${APP_HOME:-/app} dans le conteneur, permettant de modifier le code en temps réel.",
+    "19": "Ce volume persiste les extensions VS Code entre les relances du conteneur.",
+    "20": "Ce volume persiste l'historique bash du terminal, avec l'option rw permettant à la fois la lecture et l'écriture.",
+    "22": "sleep infinity maintient le conteneur actif indéfiniment au lieu de s'arrêter immédiatement."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:22:40.518Z",
-    "hash": "57f56ee41ff315ac5b9502cbffe6837cad9831c4",
+    "judged": "2026-12-27T23:21:49.695Z",
+    "hash": "cd22773cfcfff4546aa064c892128f1af2157869",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "20": {
-        "verdict": "wrong",
-        "reason": "The host file ./.devcontainer/history/.bash_history is mounted into the container at /home/.../.bash_history, not a container file mounted to a host folder."
-      }
-    }
+    "explanations": {}
   }
 }

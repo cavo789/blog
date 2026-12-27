@@ -1,37 +1,32 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T19:14:07.713Z",
+  "generated": "2026-12-27T23:08:29.873Z",
   "source": "SKILL.md",
   "sourceHash": "62db19486be37d42735bb8a3be6b5706c8956924",
   "lang": "markdown",
-  "summary": "This is a markdown guide documenting Bash best practices for writing robust shell scripts. It covers foundational setup (using nounset and errexit), variable scoping and quoting, error handling patterns, shellcheck-compliant code patterns, and common pitfalls to avoid. The goal is to help developers write Bash code that fails loudly rather than silently, which is especially important since shell scripts are prone to subtle bugs.",
+  "textLang": "en",
+  "summary": "This is a style guide for writing safe, reliable Bash scripts. It covers essential practices like using `set -o nounset` and `set -o errexit` to catch errors early, quoting variables to prevent word-splitting bugs, preferring `$()` over backticks, and handling errors explicitly rather than silently swallowing them. The goal is to help developers write Bash that's less fragile and easier to debug.",
   "explanations": {
-    "17": "nounset makes Bash error immediately if you try to use a variable that hasn't been set, rather than silently treating it as empty—this catches typos and missing initialization.",
-    "18": "errexit makes the script exit immediately if any command fails, so you don't accidentally keep running subsequent commands after something went wrong.",
-    "35": "local -r means this variable is scoped to just this function and can't be reassigned after initialization, which prevents accidental mutations and makes the code's intent clearer.",
-    "44": "The :- syntax provides a fallback value if the variable is unset or empty, so the script doesn't error out—this is how you safely use variables when nounset is on.",
-    "56": "The || operator means 'if the command fails, instead run this next part'—here we log to stderr (>&2) and return 1 to signal failure to the caller rather than silently continuing.",
-    "69": "When you use an unquoted variable in Bash, it splits on whitespace and also tries to match glob patterns, so 'a b c' becomes three separate arguments instead of one.",
-    "75": "Creating an actual array (with parentheses) instead of a space-separated string means each element stays intact even if it contains spaces or special characters.",
-    "86": "$() is the modern way to capture a command's output into a variable—it's cleaner and nests better than the older backtick syntax.",
-    "96": "[[ ]] is Bash's safer conditional operator compared to [ ]; it handles unquoted variables better and supports more features.",
-    "107": "Instead of running a command, then later checking its exit status with $?, just use the command directly in an if statement—it's clearer and less error-prone.",
-    "146": "The single quotes around 'EOF' tell Bash not to expand variables inside the heredoc, so ${job_name} stays literal in the output file rather than being replaced."
+    "17": "`set -o nounset` makes the script error immediately if you try to use a variable that was never set, catching typos and mistakes early.",
+    "18": "`set -o errexit` makes the script exit immediately if any command fails, preventing you from accidentally continuing with bad data.",
+    "25": "`pipefail` is a separate setting that you have to explicitly turn on; without it, if a command in the middle of a pipe fails, the script keeps going anyway.",
+    "35": "`local -r` makes a variable both local to the function and read-only, so it can't be accidentally changed and won't leak into the global scope.",
+    "44": "The `:-default` syntax provides a fallback value if the variable is unset, which prevents an error under `nounset` mode.",
+    "56": "Writing to `>&2` sends the error message to stderr instead of stdout, which is the standard place for errors and warnings.",
+    "70": "Without quotes around `$files`, Bash splits the string on whitespace, so a filename like `\"my file.txt\"` becomes two separate arguments `my` and `file.txt`.",
+    "79": "Braces like `${var}` don't prevent word-splitting on their own — you need quotes around them like `\"${var}\"` for that protection.",
+    "96": "`[[` is Bash's improved conditional syntax that handles quoting and comparisons more safely than the older `[` from POSIX shell.",
+    "112": "Checking `$?` for the exit status works, but only if no other command has run since — if one has, `$?` now holds that command's status instead."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:24:31.019Z",
-    "hash": "cd26d82ee43185f9f49c378585cc406ab0acfc99",
+    "judged": "2026-12-27T23:13:21.631Z",
+    "hash": "211261fc9e45611e13e2c7132cf69049c1710905",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "69": {
-        "verdict": "wrong",
-        "reason": "In an assignment like `files=$file_list`, Bash does not perform word splitting or glob expansion on the right-hand side, so the value is not split into separate arguments."
-      }
-    }
+    "explanations": {}
   }
 }

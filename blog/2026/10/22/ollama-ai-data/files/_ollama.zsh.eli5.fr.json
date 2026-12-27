@@ -1,62 +1,48 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-23T21:49:28.317Z",
+  "generated": "2026-12-27T23:12:01.557Z",
   "source": "_ollama.zsh",
   "sourceHash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Ce fichier est la fondation partagée pour toutes les fonctions ai-* de la série. Il définit des utilitaires réutilisables pour communiquer avec Ollama, traiter les sorties, valider le contexte git, et fournir une interface interactive via fzf. Il crée aussi deux registres (AI_COMMANDS et AI_PARAMS) que chaque fonction ai-* remplira, puis expose un dispatcher central 'ai' qui permet soit une invocation directe soit un menu interactif.",
+  "summary": "Ce fichier fournit les fonctions partagées pour toute une série de commandes ai-*. Il inclut des helpers pour communiquer avec Ollama (un serveur de modèles locaux), traiter les réponses, gérer les entrées git, et construire un menu interactif fzf où les utilisateurs choisissent une commande et fournissent les paramètres requis.",
   "explanations": {
-    "19": "typeset -gA crée une variable associative globale (un dictionnaire clé-valeur en zsh, semblable à un objet JavaScript). Le A signifie « associative ».",
-    "29": "${OLLAMA_HOST:-http://localhost:11434} utilise la variable OLLAMA_HOST si elle existe, sinon utilise http://localhost:11434 comme défaut.",
-    "39": "[[ -t 2 ]] teste si le descripteur de fichier 2 (stderr) est connecté à un terminal, donc on n'affiche le message que si l'utilisateur peut le voir.",
-    "40": "funcstack est un tableau zsh contenant la pile d'appels; (r)ai-* trouve en arrière-plan le premier élément qui correspond au motif ai-*, ce qui détecte quel ai-* a appelé cette fonction.",
-    "61": "Les trois variables model, think, et host utilisent la même syntaxe de défaut que la ligne 29 : si la variable d'environnement n'est pas définie, le défaut après :- s'applique.",
-    "73": "print -r -- empêche print de mal interpréter les caractères d'échappement dans le prompt, -- marque la fin des options pour print.",
-    "75": "if $think == \"false\" then false else $think end: en jq, on teste si $think est la chaîne \"false\" et on convert en booléen zsh false, sinon on garde la valeur telle quelle.",
-    "94": "[[ \"$text\" != *'```'* ]] teste si la chaîne ne contient pas ``` nulle part avec le motif glob *'```'*.",
-    "99": "awk traite chaque ligne; /^[[:space:]]*```/ teste si la ligne commence par des espaces optionnels puis ```, et inside bascule entre vrai et faux.",
-    "123": "${1:A} demande à zsh de résoudre le chemin au format absolu (A = absolute).",
-    "132": "[[ \"$answer\" == [yY]* ]] retourne 0 (succès) si answer commence par y ou Y, grâce au motif glob [yY]*.",
-    "151": "AI_DIFF_MAX_CHARS est un plafond personnalisable par l'utilisateur; on utilise 12000 comme défaut si absent.",
-    "168": "(( ${#diff} <= max )) teste si la longueur de diff (${#diff}) est inférieure ou égale à max.",
-    "176": "$(…) remplace la commande par sa sortie; les deux lignes vides crées par les guillemets manquants forment une chaîne multiligne.",
-    "179": "print -r -- \"$diff\" | grep -E '^(diff --git|new file|deleted file|rename (from|to)|@@)' filtre pour garder seulement les lignes d'en-tête git.",
-    "197": "bat_bin=$(_ai_bat) appelle la fonction et stocke le résultat (bat ou batcat); on teste d'abord si elle réussit avec &&.",
-    "198": "La variable preview se construit en chaîne qui sera interpolée plus tard dans fzf; elle utilise le nom du fichier placeholder {} pour prévisualiser le contenu.",
-    "209": "printf '%s\\n' bascule vers printf au lieu de print pour garder plus de contrôle sur le formatage.",
-    "217": "print -n affiche sans ajouter de newline (n = no newline); >&2 redirige vers stderr pour que stdout reste disponible pour ai().",
-    "263": "(( ${+AI_COMMANDS[$cmd]} )) teste si la clé $cmd existe dans le dictionnaire AI_COMMANDS; +var vaut 1 si var existe, 0 sinon.",
-    "275": "${(ok)AI_COMMANDS} récupère les clés du dictionnaire AI_COMMANDS triées alphabétiquement (o = ordered, k = keys).",
-    "283": "for key in ${(ok)AI_COMMANDS} boucle sur chaque commande enregistrée dans le registre.",
-    "294": "${(s: :)${AI_PARAMS[$picked]:-none}} découpe la chaîne AI_PARAMS[$picked] par des espaces (s: :), ou utilise \"none\" si absent."
+    "19": "typeset -gA crée un dictionnaire (associative array) global qui sera rempli par les fonctions ai-* pour s'enregistrer elles-mêmes.",
+    "29": "${OLLAMA_HOST:-http://localhost:11434} utilise la variable d'environnement OLLAMA_HOST si elle existe, sinon utilise la valeur par défaut après le tiret.",
+    "30": "Le test ! curl … >/dev/null 2>&1 exécute curl silencieusement et retourne vrai si la commande échoue, ce qui déclenche le bloc if.",
+    "39": "[[ -t 2 ]] teste si le descripteur de fichier 2 (stderr) est connecté à un terminal, sinon la fonction retourne tôt.",
+    "40": "funcstack est un tableau zsh contenant la pile d'appels; (r)ai-* trouve le premier nom de fonction correspondant au motif en remontant la pile.",
+    "60": "Les quatre lignes suivantes utilisent des variables locales pour capturer les arguments et les valeurs par défaut des variables d'environnement.",
+    "68": "Le commentaire explique pourquoi le prompt doit être envoyé via stdin plutôt que comme argument: les arguments shell sont limités en taille.",
+    "73": "print -r -- transmet le contenu brut sans interpréter les caractères d'échappement; le -- arrête la lecture des options.",
+    "75": "if $think == \"false\" then false else $think end convertit la chaîne \"false\" en booléen false et laisse les autres valeurs inchangées.",
+    "94": "[[ \"$text\" != *'```'* ]] teste si la chaîne contient les trois backticks; le * signifie n'importe quelle suite de caractères avant et après.",
+    "100": "/^[[:space:]]*```/ { inside = !inside; next } bascule la variable inside à chaque ligne commençant par des backticks, puis next saute cette ligne.",
+    "123": "${1:A} demande à zsh de résoudre le chemin en valeur absolue, supprimant les .. et les liens symboliques.",
+    "132": "[[ \"$answer\" == [yY]* ]] retourne 0 (succès) si answer commence par y ou Y, sinon retourne 1.",
+    "151": "AI_DIFF_MAX_CHARS est lu d'une variable d'environnement avec une valeur par défaut de 12000 caractères.",
+    "159": "git diff --staged renvoie uniquement les changements indexés (staging area), pas les modifications du répertoire de travail.",
+    "168": "(( ${#diff} <= max )) teste si la longueur de diff est inférieure ou égale à max; c'est une syntaxe zsh pour l'arithmétique.",
+    "179": "grep -E '^(diff --git|new file|…)' extrait uniquement les lignes d'en-tête, supprimant le contenu ligne par ligne.",
+    "183": "${summary[1,$max]} prend une sous-chaîne du premier caractère au position max (syntaxe zsh).",
+    "198": "bat_bin=$(_ai_bat) appelle la fonction et stocke le résultat; ensuite && exécute la partie suivante seulement si la fonction réussit.",
+    "201": "fd --type f liste les fichiers; si fd n'existe pas, find . -type f est utilisé comme repli.",
+    "217": "print -n avec l'option >&2 affiche sur stderr au lieu de stdout, car stdout sera capturé par ai() pour récupérer la valeur.",
+    "223": "Cette condition est vraie si n n'est pas un nombre entier positif : le motif exige un premier chiffre de 1 à 9, suivi éventuellement d'autres chiffres.",
+    "263": "(( ${+AI_COMMANDS[$cmd]} )) teste si la clé cmd existe dans le dictionnaire AI_COMMANDS; ${+…} retourne 1 si la clé existe.",
+    "275": "${(ok)AI_COMMANDS} développe les clés du dictionnaire en ordre alphabétique grâce au drapeau o (ordered).",
+    "286": "--with-nth=2 fait afficher à fzf la deuxième colonne (la description) tandis que --delimiter='\\t' indique que les colonnes sont séparées par des tabulations.",
+    "294": "${(s: :)${AI_PARAMS[$picked]:-none}} divise la valeur de AI_PARAMS[$picked] par des espaces; si elle n'existe pas, utilise \"none\"."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:46:52.140Z",
-    "hash": "3f00907b31f3d051523b74f16f58e7e4994bcd8b",
+    "judged": "2026-12-27T23:36:55.902Z",
+    "hash": "8474bc5140b3abd6abc75012881d181e5b56949b",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "75": {
-        "verdict": "wrong",
-        "reason": "The `if` is jq code producing a JSON boolean `false`, not a zsh boolean."
-      },
-      "176": {
-        "verdict": "wrong",
-        "reason": "The quotes are not missing; the assignment spans lines 176-179 and the blank lines are intentional separators inside the string."
-      },
-      "197": {
-        "verdict": "wrong",
-        "reason": "Line 197 only declares `bat_bin` and `preview='cat {}'`; the `bat_bin=$(_ai_bat)` call described is on line 198."
-      },
-      "209": {
-        "verdict": "vague",
-        "reason": "It does not explain that this prints the list of language names, one per line, for the fzf picker."
-      }
-    }
+    "explanations": {}
   }
 }

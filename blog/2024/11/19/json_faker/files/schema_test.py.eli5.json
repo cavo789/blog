@@ -1,30 +1,26 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:40:50.583Z",
+  "generated": "2026-12-27T23:09:46.048Z",
   "source": "schema_test.py",
   "sourceHash": "f99bbf7c243a4266aa17d98dee541861780d0691",
   "lang": "python",
-  "summary": "This code calls the Mockaroo API to generate mock data. It constructs a URL with an API key, schema name, and record count, makes an HTTP request to fetch the data, and then prints either the resulting JSON data if successful or an error message if the request failed.",
+  "textLang": "en",
+  "summary": "This code fetches mock data from the Mockaroo API by constructing a request URL with an API key, schema name, and desired record count, then makes the HTTP request and prints either the resulting data or an error message depending on whether the request succeeded.",
   "explanations": {
-    "11": "The f-string creates a complete URL by inserting the api_key, num_records, and schema values into the Mockaroo API endpoint — think of it as a template where {variable} gets replaced with the actual value.",
-    "14": "requests.get() sends an HTTP GET request to that URL and stores the server's response, including both the data and metadata like whether it succeeded.",
-    "17": "status_code 200 means the request succeeded; any other number indicates an error, so we check for exactly 200 before trying to use the data.",
-    "19": "response.json() converts the text response from the server into a Python dictionary so we can work with it as structured data."
+    "11": "The f-string creates a complete URL by plugging in the API key, number of records, and schema name as query parameters that the Mockaroo API expects.",
+    "14": "requests.get() sends an HTTP GET request to that URL and stores the response object, which contains both the data and metadata like status code.",
+    "17": "Status code 200 means the request succeeded; any other code indicates a problem, so we check for this before trying to parse the response.",
+    "19": "response.json() automatically parses the response body from JSON format (text) into a Python dictionary or list that we can work with."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:02:33.493Z",
-    "hash": "b1518cd27bfdbe41b3554e825fd5cdccc2071f43",
+    "judged": "2026-12-27T23:19:10.535Z",
+    "hash": "deafbde6f0810b29c96fb79809be80f7932dadb0",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "19": {
-        "verdict": "wrong",
-        "reason": "response.json() parses the Mockaroo generate response, which is a JSON array of records, into a Python list, not a dictionary."
-      }
-    }
+    "explanations": {}
   }
 }

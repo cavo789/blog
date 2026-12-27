@@ -1,30 +1,24 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:09:47.628Z",
+  "generated": "2026-12-27T23:11:30.428Z",
   "source": "config.yml",
   "sourceHash": "cf31c66439d508af19f1b57adea3d00adfc46a93",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier de configuration définit des commandes personnalisées pour interagir avec Docker. Il configure deux commandes (bash et sh) pour les conteneurs en cours d'exécution et deux autres pour lancer des images Docker, chacune permettant une interaction interactive avec le shell du conteneur ou de l'image.",
+  "summary": "Ce fichier de configuration définit des commandes personnalisées pour interagir avec Docker. Il crée deux commandes pour les conteneurs existants (bash et sh) et deux pour lancer de nouveaux conteneurs à partir d'images (bash et sh), en utilisant des templates pour injecter les identifiants de conteneur ou les noms d'image dynamiquement.",
   "explanations": {
-    "5": "Les doubles accolades {{ }} sont une syntaxe de templating qui remplacent .Container.ID par l'identifiant réel du conteneur au moment de l'exécution.",
-    "6": "serviceNames: [] est une liste vide indiquant que cette commande s'applique à tous les services, pas seulement à certains spécifiques.",
-    "14": "Les trois sections {{ .Image.Name }}, {{ .Image.Tag }} et bash sont des variables de template qui seront remplacées par le nom de l'image, son tag et l'interpréteur de commandes utilisé."
+    "5": "{{ .Container.ID }} est un template qui sera remplacé par l'ID réel du conteneur au moment de l'exécution, permettant à la commande de cibler le bon conteneur.",
+    "14": "{{ .Image.Name }}:{{ .Image.Tag }} injecte le nom et la version de l'image dans la commande, donc docker run sait quelle image utiliser pour créer le nouveau conteneur."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:42:57.582Z",
-    "hash": "b55411cfa2ef1e0410fa3877fab4fc213608cad6",
+    "judged": "2026-12-27T23:25:55.893Z",
+    "hash": "2f23a642c13747e0d5ea6111d602a83bf0be33f0",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "14": {
-        "verdict": "wrong",
-        "reason": "bash is a literal shell command, not a template variable, while only {{ .Image.Name }} and {{ .Image.Tag }} are placeholders."
-      }
-    }
+    "explanations": {}
   }
 }

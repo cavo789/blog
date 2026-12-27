@@ -1,36 +1,30 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T12:16:11.341Z",
+  "generated": "2026-12-27T23:08:50.745Z",
   "source": "Dockerfile",
   "sourceHash": "d24a43e4fc924d94f9b3b36d767aa55ab378ee6b",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile crée une image Ubuntu avec bash, git et curl, puis installe fzf (un outil de recherche floue) avec ses intégrations bash. Il prépare un environnement de démonstration contenant des dossiers et fichiers journaux fictifs, pré-remplit l'historique bash avec des commandes d'exemple, et configure le prompt pour afficher clairement qu'on est dans un conteneur.",
+  "summary": "Ce Dockerfile crée une image Ubuntu avec bash, git et curl, puis installe fzf (un outil de recherche fuzzy) avec ses intégrations bash. Il prépare ensuite un répertoire de démo contenant des fichiers journaux et des scripts, remplit l'historique bash avec des commandes représentatives pour montrer les capacités de recherche, et configure le prompt pour indiquer qu'on est dans un conteneur.",
   "explanations": {
-    "3": "DEBIAN_FRONTEND=noninteractive supprime les prompts interactifs lors des installations apt-get, ce qui est nécessaire dans un Dockerfile puisqu'on ne peut pas répondre aux questions.",
-    "6": "Le flag --no-install-recommends réduit la taille de l'image en installant uniquement les paquets demandés, pas leurs dépendances optionnelles.",
-    "11": "On supprime le cache apt après installation (rm -rf /var/lib/apt/lists/*) pour réduire la taille finale de la couche Docker.",
-    "15": "L'option --no-update-rc empêche l'installateur de fzf de modifier le bashrc automatiquement ; on ajoute manuellement la source à la ligne suivante.",
-    "16": "On ajoute une ligne au bashrc qui charge les bindings fzf chaque fois qu'un shell interactif démarre.",
-    "20": "mkdir -p crée les répertoires de démonstration ainsi que tous les parents manquants en une seule commande.",
-    "22": "printf avec %s et \"$i\" substitue le numéro de boucle dans le nom de fichier, générant run1.sh.log, run2.sh.log, etc.",
-    "30": "printf '%s\n' combine plusieurs chaînes avec des retours à la ligne entre elles, créant un historique bash formaté ligne par ligne.",
-    "41": "La substitution \\e[0;33m etc. produit des codes ANSI pour colorier le prompt : jaune pour l'emoji, cyan pour le nom d'utilisateur."
+    "3": "DEBIAN_FRONTEND=noninteractive évite les prompts interactifs durant l'installation des paquets, ce qui est nécessaire car les conteneurs ne peuvent pas réagir aux entrées utilisateur.",
+    "6": "L'option --no-install-recommends limite l'installation aux dépendances strictement nécessaires, réduisant la taille de l'image.",
+    "11": "rm -rf /var/lib/apt/lists/* supprime les caches de paquets après l'installation pour diminuer la taille finale de l'image.",
+    "15": "Le drapeau --no-update-rc empêche le script d'installer fzf de modifier ~/.bashrc ; on le configure manuellement à la ligne suivante pour plus de contrôle.",
+    "16": "On ajoute manuellement une ligne au bashrc qui charge les bindings de fzf au démarrage du shell interactif.",
+    "21": "La boucle for crée quatre fichiers journaux distincts en utilisant la variable i comme numéro de série.",
+    "30": "printf '%s\\n' suivi de plusieurs lignes crée un historique bash préformaté où chaque argument devient une ligne distincte.",
+    "43": "Le drapeau -i force bash à s'exécuter en mode interactif, activant l'historique, les completions et les keybindings même sans TTY."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:42:50.131Z",
-    "hash": "e742deb5e1f615c5f25705f53ed437469720eff7",
+    "judged": "2026-12-27T23:15:04.952Z",
+    "hash": "41004c80f92896b500bb8e6e0ce4d7a27edc4b15",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "22": {
-        "verdict": "wrong",
-        "reason": "The %s in the printf format substitutes $i in the file's first line of content, not in the filename; the filename is built separately by the redirection run\"$i\".sh.log."
-      }
-    }
+    "explanations": {}
   }
 }

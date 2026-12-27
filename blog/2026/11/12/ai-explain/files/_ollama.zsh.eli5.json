@@ -1,48 +1,51 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-23T21:49:47.161Z",
+  "generated": "2026-12-27T23:12:19.423Z",
   "source": "_ollama.zsh",
   "sourceHash": "e9bec6f1632de93fdaf9de5095271b5de1477eff",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This is a foundation library for a series of AI helper functions that integrate with a local Ollama language model. It provides reusable utilities for checking if Ollama is running, sending prompts and getting responses, cleaning up model output, and an interactive menu system (using fzf) that lets users pick from registered AI commands and supply arguments interactively. Think of it as the shared toolkit that all the individual ai-* functions build on top of.",
+  "summary": "This is a foundation library for a series of AI helper functions in zsh. It sets up reusable utilities for communicating with a local Ollama LLM service (checking if it's running, sending prompts, handling reasoning levels), helper functions for cleaning up model output and confirming actions, git integration for staged diffs, and an interactive dispatcher that lets users either call ai commands directly or browse them through an fzf menu with parameter collection.",
   "explanations": {
-    "19": "These create global associative arrays (like dictionaries) that will be shared across all functions—AI_COMMANDS stores registered commands and their descriptions, while AI_PARAMS stores what kind of input each command needs.",
-    "29": "This reads the OLLAMA_HOST environment variable if it exists, otherwise defaults to localhost:11434, so the user can point to a different Ollama server if needed.",
-    "39": "[[ -t 2 ]] checks if file descriptor 2 (stderr) is connected to a terminal; if it's not (like when output is redirected to a file), the function bails early so the tip doesn't clutter saved output.",
-    "40": "funcstack is a special array of currently running function names; (r)ai-* finds the rightmost (most recent) function name that starts with 'ai-', or falls back to 'ai' if none is found.",
-    "73": "print -r -- disables any special character expansion and passes the prompt exactly as-is; the double dash tells print to stop processing options, so a prompt starting with a dash won't be misinterpreted.",
-    "75": "This builds a JSON object for the Ollama API; the conditional expression converts the string 'false' into the boolean false (which Ollama expects), while keeping other values like 'high' as strings.",
-    "94": "This checks if the text contains any backticks at all; if not, there are no Markdown fences to strip, so it returns the whole thing unchanged.",
-    "100": "The /^[[:space:]]*```/ pattern matches a line starting with optional whitespace followed by backticks; each time it matches, inside flips between true and false to track whether we're currently inside a code block.",
-    "123": "{1:A} means take argument 1 and make it an absolute path (the :A is a zsh parameter expansion flag), so relative paths get converted to their full versions.",
-    "132": "This returns 0 (success/true) only if the answer starts with 'y' or 'Y' (the == [yY]* is a pattern match), and returns 1 (failure/false) otherwise.",
-    "151": "This sets max to the value of AI_DIFF_MAX_CHARS if it's defined, otherwise defaults to 12000 characters—the threshold before we send a summary instead of the full diff.",
-    "159": "git diff --staged shows only the changes you've marked with 'git add'; this is typically what gets committed next.",
-    "168": "(( ... )) is arithmetic evaluation in zsh; this checks if the diff length is less than or equal to max.",
-    "179": "grep -E '^(diff --git|new file|...' filters the full diff to keep only lines that start the file section or mark where changes occur in that file (the @@ lines), dropping all the actual line-by-line changes.",
-    "183": "summary[1,$max] is a zsh substring slice—takes characters 1 through $max—so when the summary is still too big, it truncates it to the ceiling.",
-    "198": "This tries to set bat_bin to the result of _ai_bat; the && means only if that succeeds do we update preview to use bat with syntax highlighting, otherwise preview stays as plain cat.",
-    "217": "The >&2 redirects the prompt to stderr instead of stdout, because stdout is being captured by ai() to collect the final arguments—we want the user to see the prompt on their terminal.",
-    "223": "[[ ! \"$n\" =~ ^[1-9][0-9]*$ ]] uses regex to check that the input starts with a digit 1-9 and continues with any digits, rejecting zero or negative numbers.",
-    "263": "${+AI_COMMANDS[$cmd]} is a zsh idiom that returns 1 (true) if the array key exists, 0 (false) if it doesn't—so this checks whether the requested command is registered.",
-    "275": "${(ok)AI_COMMANDS} sorts the keys of the array alphabetically; (o) means sort, (k) means keys only.",
-    "294": "${(s: :)...} splits a string on spaces into an array; so if AI_PARAMS[$picked] is 'file language', it becomes an array with two elements that the loop iterates over."
+    "19": "Creates an associative array (like a dictionary) named AI_COMMANDS that will store a registry of available ai-* functions and their descriptions.",
+    "20": "Creates another associative array AI_PARAMS to store the types of interactive prompts each command needs (file, language, number, etc.).",
+    "29": "Sets a local variable to the Ollama server address, using OLLAMA_HOST environment variable if set, otherwise defaulting to localhost on port 11434.",
+    "39": "[[ -t 2 ]] checks if file descriptor 2 (stderr) is connected to a terminal; if not, the function returns early so that hints don't get written to files when output is redirected.",
+    "40": "Searches up the call stack to find the first function name that starts with 'ai-' (the actual command that called this), or defaults to 'ai' if none is found.",
+    "61": "Sets the model name to the OLLAMA_MODEL environment variable if provided, otherwise falls back to 'code-fast' as the default model.",
+    "68": "The comment explains why the prompt is piped through jq with stdin instead of passed as a command-line argument: very large prompts (like big git diffs) would exceed the Linux kernel's 128 KB limit on a single argument.",
+    "75": "This jq expression builds a JSON object to send to Ollama; it converts the think variable from a string to either a boolean false or the string value itself, depending on whether it equals 'false'.",
+    "94": "Checks if the input text contains any backticks (the markdown fence markers); if not, it returns the text unchanged since there's nothing to strip.",
+    "100": "This awk line toggles a boolean flag whenever it encounters a line that starts with triple backticks (possibly preceded by whitespace); the 'next' skips printing those fence lines themselves.",
+    "123": "{1:A} expands the first argument to an absolute path using zsh's ':A' modifier, so relative paths get converted to full paths.",
+    "124": "The parameter expansion #${PWD}/ removes the current working directory prefix from the path, leaving just the relative portion.",
+    "132": "The [[ ]] test returns 0 (true) only if the answer starts with 'y' or 'Y', making this a yes/no prompt that defaults to no.",
+    "151": "Sets max to the AI_DIFF_MAX_CHARS environment variable if defined, otherwise caps the diff at 12,000 characters to avoid overwhelming the model.",
+    "159": "Captures the output of git diff --staged (the changes you've marked to commit) into the diff variable.",
+    "168": "(( ${#diff} <= max )) uses arithmetic evaluation to check if the string length of diff is less than or equal to the max threshold.",
+    "176": "The $(…) command substitution runs git diff --stat (a summary of changed files) and stores its output; then the next line breaks it into two sections.",
+    "179": "Uses grep to extract only the structural lines (file diffs, new/deleted markers, and hunk headers with @@) while dropping the actual line-by-line changes.",
+    "183": "String slicing ${summary[1,$max]} takes only the first max characters of the summary, cutting it off mid-string if needed.",
+    "197": "This declares two local variables and gives preview a default value, plain cat. The next line replaces it when bat is installed.",
+    "198": "Attempts to get the bat binary name and updates the preview command only if the bat_bin assignment succeeds (bat_bin=$(_ai_bat) &&).",
+    "217": "Writes the prompt to stderr with >&2 so that stdout stays clean for capturing the user's input, since ai() captures stdout from these prompt functions.",
+    "223": "[[ ! \"$n\" =~ ^[1-9][0-9]*$ ]] uses a regex to verify the input is a positive integer (starts with 1-9, followed by any digits).",
+    "263": "(( ${+AI_COMMANDS[$cmd]} )) checks if the key exists in the AI_COMMANDS array using the + operator (1 if key exists, 0 if not).",
+    "275": "${(ok)AI_COMMANDS} sorts the keys of AI_COMMANDS alphabetically using the (o) modifier and iterates over them with (k).",
+    "286": "The fzf options use --with-nth=2 to show only the second column (the description) in the picker, while --delimiter='\\t' splits columns on tabs.",
+    "287": "Pipes the fzf output to cut -f1 to extract just the first column (the command key), discarding the description that was shown to the user.",
+    "294": "${(s: :)${AI_PARAMS[$picked]:-none}} splits the space-separated param types on spaces, defaulting to 'none' if the key doesn't exist.",
+    "309": "[[ -n \"$n\" ]] adds the number to args only if it's not empty, letting users press Enter to skip optional numeric parameters."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:50:06.034Z",
-    "hash": "509c746643550593378f235f5d58f63cc75454f1",
+    "judged": "2026-12-27T23:37:16.775Z",
+    "hash": "5ccee4c5a664f35866d08b261f0ba7f7a72f0087",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "94": {
-        "verdict": "wrong",
-        "reason": "The code checks for triple backticks '```', not any backticks at all."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,44 +1,40 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T12:14:45.855Z",
+  "generated": "2026-12-27T23:11:06.378Z",
   "source": "Dockerfile",
   "sourceHash": "830b94eff71999006c4e86392d422f9286fbbc17",
   "lang": "docker",
   "textLang": "en",
-  "summary": "This Dockerfile builds an Ubuntu container with SSH client tools and a custom interactive SSH launcher. It installs necessary packages (fzf for fuzzy finding, perl for parsing), sets up SSH configuration files organized in a modular way, and adds a sophisticated bash function that lets you search and connect to SSH hosts with colored documentation displayed as you type.",
+  "summary": "This Dockerfile builds an Ubuntu container with SSH utilities and an interactive SSH launcher. It installs necessary tools (fzf for fuzzy finding, perl for parsing, and ssh-client), creates SSH configuration files organized in a conf.d directory, and adds a custom sshf() bash function that lets you search and connect to SSH hosts using an interactive menu with colored previews of connection details.",
   "explanations": {
-    "3": "This tells Ubuntu's package installer to run in non-interactive mode so it won't prompt for user input during installation.",
-    "7": "Ubuntu's default package sources only include 'main' and 'restricted' repositories, but fzf is in 'universe', so this command adds those additional repositories before installing packages.",
-    "10": "The --no-install-recommends flag skips optional packages that normally come with these tools, keeping the image smaller.",
-    "14": "After installing packages, this deletes the package cache files that are no longer needed, reducing the final image size.",
-    "17": "This creates the directory structure for modular SSH config files and sets restrictive permissions (700 means only root can read/write/execute) for security.",
-    "52": "The > redirects all those printf lines into a single file; this creates an SSH config file with two host definitions.",
-    "66": "chmod 600 sets read/write permissions only for the owner; SSH requires strict permissions on config files for security.",
-    "103": "The perl -ne reads the SSH config files line-by-line and processes them with the script inside the quoted block.",
-    "111": "$buf accumulates comment lines, separated by ;;; when a Host line is found, the comments are attached to that host.",
-    "134": "The 150-space padding creates invisible space in the output so that when fzf displays results, the description (shown in the preview) doesn't run into the visible columns.",
-    "136": "The backslash continues the command on the next line; the closing quote ends the Perl script so fzf can process its output.",
-    "137": "fzf's --query flag pre-filters results based on the first argument passed to sshf() function.",
-    "139": "The --delimiter tells fzf to split each line at ##### so it treats the alias/hostname as searchable columns and the description as preview-only.",
-    "146": "The --preview command runs when you hover over an entry; it extracts column 2 (the description with formatting tags) and converts the tags to ANSI color codes.",
-    "160": "ssh -G shows the computed SSH configuration for an alias, resolving any defaults or config file settings so we can display exactly what will be used.",
-    "176": "This adds a custom command prompt that displays a whale emoji and shows the current user and directory, making it visually clear you're in a container.",
-    "178": "CMD specifies what runs when the container starts; -i flag makes bash interactive so you get a shell prompt."
+    "3": "DEBIAN_FRONTEND=noninteractive tells the package installer to skip interactive prompts, which is necessary in Docker since there's no terminal to interact with.",
+    "7": "sed is modifying Ubuntu's package source file to include the 'universe' and 'multiverse' repositories; by default Ubuntu only enables 'main' and 'restricted', but fzf is in 'universe'.",
+    "10": "The --no-install-recommends flag tells apt-get not to install the packages that are merely recommended alongside the requested ones, keeping the image smaller.",
+    "14": "Deleting /var/lib/apt/lists/* removes cached package lists after installation, which significantly reduces the image size since they're no longer needed.",
+    "17": "mkdir -p creates the directory (and parent directories if needed), and chmod 700 restricts it to owner-only access, which is a security requirement for SSH config directories.",
+    "19": "printf '%s\\n' writes multiple lines into a file; the %s\\n pattern means 'print each argument as a string followed by a newline'.",
+    "52": "The > operator redirects all the printf output into the file /root/.ssh/conf.d/amazing.conf, creating it if it doesn't exist.",
+    "62": "This creates a main SSH config file that uses Include statements to load the separate config files from conf.d/, keeping things organized.",
+    "66": "chmod 600 restricts read/write permissions to the owner only, which is required by SSH for security—it won't work with looser permissions.",
+    "103": "The perl script uses -ne to run code on each line of input; the complex quoting ('\\'') is escaping single quotes so they can appear inside the shell string.",
+    "104": "BEGIN { } runs once before processing any input, so $sep is defined once at startup rather than repeatedly in a loop.",
+    "118": "if ($h) checks if we previously encountered a Host definition; if so, we print that complete entry before starting a new one.",
+    "137": "The backslash at the end of a line in shell means 'continue this command on the next line', allowing long commands to be split for readability.",
+    "139": "--delimiter=\"#####\" tells fzf that columns in the display are separated by the ##### marker, allowing it to handle multiple fields properly.",
+    "146": "The preview section uses another perl substitution to convert color tags like <red> into actual ANSI escape codes that terminals display as colors.",
+    "160": "ssh -G outputs the computed SSH configuration for an alias (combining global config with alias-specific settings), letting us extract the actual hostname and user.",
+    "176": "This appends to bashrc a custom PS1 prompt that displays a whale emoji and uses color codes to make the prompt more visible inside a container.",
+    "178": "CMD runs /bin/bash in interactive mode (-i flag) when the container starts, giving you an interactive shell to use."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:33:42.648Z",
-    "hash": "e86de04c863ec2158e3a54586d7c03774d253fcf",
+    "judged": "2026-12-27T23:35:48.745Z",
+    "hash": "5f253b06908684ab6b409075bf809cace39a9d81",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "52": {
-        "verdict": "wrong",
-        "reason": "The file contains three Host definitions (MyAmazingApp_PROD, MyAmazingApp_TEST, and YourAmazingApp), not two."
-      }
-    }
+    "explanations": {}
   }
 }

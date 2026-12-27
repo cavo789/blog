@@ -1,39 +1,39 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:41:09.974Z",
+  "generated": "2026-12-27T23:09:52.720Z",
   "source": "files2csv.vbs",
   "sourceHash": "581010fee4772445aa6669e760d391c480a3ce99",
   "lang": "vbs",
-  "summary": "This VBScript scans a folder and all its subfolders to collect information about every file it finds, then writes that data to a CSV file that can be opened in Excel. For each file, it records details like path, size, file type, dates, and owner so you can easily analyze your files in a spreadsheet.",
+  "textLang": "en",
+  "summary": "This VBScript scans a folder and all its subfolders to collect file information, then writes it to a CSV file that can be opened in Excel. It gathers details like file path, size, creation date, owner, and file type for every file it finds, organizing everything into columns separated by semicolons.",
   "explanations": {
-    "16": "Option Explicit forces you to declare variables before using them, catching typos that would otherwise create new variables accidentally.",
-    "18": "These are global variables shared across the whole script—objFSO handles file system operations, and objCSVFile is the file we're writing to.",
-    "29": "GetFolder retrieves a folder object representing the directory at the path you give it, so we can then access its files and subfolders.",
-    "34": "chr(34) is the ASCII code for a double-quote character; it wraps each field in quotes so commas inside the data don't break the CSV format.",
-    "42": "getextensionname extracts just the file extension (like 'txt' or 'xlsx') from the full file path.",
-    "45": "CreateObject instantiates a Shell.Application, which gives us access to Windows shell features like retrieving detailed file properties that the basic FileSystemObject doesn't provide.",
-    "49": "This checks if the current item's name matches the file we're processing, so we can retrieve its owner information in the next line.",
-    "50": "GetDetailsOf with parameter 10 retrieves the owner of the file; the number 10 is a code for the owner property in Windows shell.",
-    "59": "FilesTree calls itself recursively on each subfolder, meaning it will drill down through all nested directories.",
-    "71": "ForWriting = 2 is a constant that tells CreateTextFile to open the file in write mode (overwriting if it exists).",
-    "76": "replace swaps '.vbs' with '.csv' in the script's filename, so if the script is called 'scan.vbs', it creates 'scan.csv' in the same location.",
-    "79": "CreateTextFile makes a new file at the path you specify, using ForWriting mode and True for Unicode encoding.",
-    "82": "The underscore at the end of a line lets you continue a long statement on the next line for readability."
+    "16": "Option Explicit forces you to declare all variables before using them, which helps catch typos and mistakes early.",
+    "18": "These are global variables declared at the top so the FilesTree function can use them without needing to pass them as parameters.",
+    "23": "This function uses recursion—it calls itself for each subfolder—to walk through every folder and subfolder in the directory tree.",
+    "29": "GetFolder retrieves a folder object so we can access its properties like the files and subfolders inside it.",
+    "34": "chr(34) produces a double-quote character; wrapping the data in quotes makes sure CSV parsers handle special characters correctly.",
+    "42": "getextensionname extracts just the file extension (like 'txt' or 'docx') from the full file path.",
+    "45": "Shell.Application provides access to Windows properties and details that the basic FileSystemObject doesn't have, like file owner.",
+    "48": "This loop searches through all items in the folder to find the matching file so we can retrieve its owner from the shell namespace.",
+    "49": "GetDetailsOf with index 0 returns the file name, so this checks if we found the right file before getting its owner info.",
+    "50": "GetDetailsOf with index 10 retrieves the owner field from the file's properties.",
+    "59": "This line calls the function recursively on each subfolder, which means FilesTree will process subfolders and their subfolders and so on.",
+    "71": "ForWriting (value 2) is a constant that tells CreateTextFile to open the file for writing instead of reading.",
+    "75": "ScriptFullName gives the complete path and filename of the currently running VBS script.",
+    "76": "This replaces '.vbs' with '.csv' so the output file has the same name as the script but with a different extension.",
+    "79": "CreateTextFile makes a new file; True at the end specifies Unicode encoding.",
+    "82": "The underscore at the end of a line allows you to continue writing the same statement on the next line.",
+    "96": "CurrentDirectory returns the folder where the script is running, which becomes the starting point for the scan."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:03:07.599Z",
-    "hash": "9c178eecf1f433c24630b070feae0bc25590fed4",
+    "judged": "2026-12-27T23:19:26.738Z",
+    "hash": "4a45cc80f326559d0df394a19fcd6500347cc550",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "34": {
-        "verdict": "wrong",
-        "reason": "The fields are delimited by semicolons, not commas, so commas inside data would not break the format; the quotes protect against the semicolon delimiter."
-      }
-    }
+    "explanations": {}
   }
 }

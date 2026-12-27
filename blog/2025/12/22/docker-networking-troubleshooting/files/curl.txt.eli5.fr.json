@@ -1,33 +1,29 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:00:33.905Z",
+  "generated": "2026-12-27T23:10:40.216Z",
   "source": "curl.txt",
   "sourceHash": "09ee58daea5f4d53a7dc4a32b9e4dd7f72271f80",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ceci montre une trace de requête HTTP effectuée avec curl vers un serveur local écoutant sur le port 8001. Le client demande la racine (/) avec GET, le serveur répond avec un statut 200 OK et du contenu JSON, puis la connexion est fermée.",
+  "summary": "Ceci est la sortie d'une requête curl vers un serveur local sur le port 8001. curl établit une connexion TCP, envoie une requête HTTP GET à la racine, et le serveur répond avec un code 200 OK et du contenu JSON. La connexion est laissée ouverte, prête à être réutilisée.",
   "explanations": {
-    "1": "curl tente d'établir une connexion TCP à l'adresse IP 127.0.0.1 (localhost) sur le port 8001.",
-    "3": "Ceci est la ligne de requête HTTP : on demande la ressource / en utilisant la méthode GET et le protocole HTTP version 1.1.",
-    "8": "Le serveur indique que cette connexion ne supporte pas le mécanisme HTTP/1.1 de réutilisation de connexion (keep-alive).",
-    "9": "Le serveur répond avec un code de statut 200, signifiant que la requête a réussi sans erreur.",
-    "11": "Le serveur exécutant la requête est uvicorn, un serveur ASGI utilisé couramment pour les applications Python asynchrones."
+    "1": "curl tente de se connecter à l'adresse IP 127.0.0.1 (localhost) sur le port 8001.",
+    "2": "La connexion a réussi ; curl a établi un socket TCP avec le serveur.",
+    "3": "C'est la ligne de demande HTTP : GET demande une ressource, / signifie la racine, HTTP/1.1 est la version du protocole.",
+    "8": "curl signale que le serveur n'a pas signalé qu'il peut réutiliser cette connexion pour d'autres requêtes.",
+    "9": "Le serveur répond avec un code de statut 200, qui signifie que la requête a réussi.",
+    "11": "Le serveur uvicorn (un serveur ASGI Python) traite cette requête.",
+    "15": "« left intact » signifie que curl a reçu toute la réponse et laisse la connexion ouverte, pour pouvoir la réutiliser."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:27:34.953Z",
-    "hash": "4954a09084f9ded328e3659a592bbcaac47d0b27",
+    "judged": "2026-12-27T23:35:12.332Z",
+    "hash": "6599a5760b05b4144468f1ced870d1583adb7802",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The summary says the connection is closed, but line 15 says \"Connection #0 to host 127.0.0.1 left intact\"."
+      "verdict": "ok"
     },
-    "explanations": {
-      "8": {
-        "verdict": "wrong",
-        "reason": "The message is printed by curl itself (marked with *), not indicated by the server."
-      }
-    }
+    "explanations": {}
   }
 }

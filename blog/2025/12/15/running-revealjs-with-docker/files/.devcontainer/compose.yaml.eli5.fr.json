@@ -1,38 +1,34 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:00:17.791Z",
+  "generated": "2026-12-27T23:10:40.136Z",
   "source": "compose.yaml",
   "sourceHash": "479d57f703185166bd265fe038b57abdf55ce6cb",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier de configuration Docker Compose définit un conteneur de développement pour Quarto en construisant une image à partir d'un Dockerfile local, en montant le répertoire de travail et les fichiers de configuration utilisateur, et en gardant le conteneur actif indéfiniment pour permettre le développement interactif.",
+  "summary": "Ce fichier Docker Compose configure un conteneur de développement pour Quarto basé sur une image personnalisée. Il monte le répertoire parent, c'est-à-dire la racine du projet, comme espace de travail, configure les variables d'environnement pour le build, et maintient le conteneur actif indéfiniment.",
   "explanations": {
-    "2": "Cette directive indique à l'outil de vérification orthographique de ne pas signaler « tinytex » comme une faute.",
-    "8": "La section build spécifie comment construire l'image Docker plutôt que de la télécharger d'un registre.",
-    "15": "USER_UID et USER_GID sont des valeurs par défaut pour les identifiants utilisateur/groupe, mais seront remplacées à l'exécution par la directive user du Dockerfile.",
-    "18": "Ces drapeaux contrôlent l'installation optionnelle de composants supplémentaires durant la construction de l'image.",
-    "22": "L'utilisateur root est configuré pour que le conteneur s'exécute avec les privilèges de root.",
-    "27": "Le répertoire parent du projet est monté en lecture-écriture dans /workspace, donnant accès à tous les fichiers du projet.",
-    "28": "L'historique bash est conservé entre les sessions en le montant depuis le conteneur vers le répertoire hôte.",
-    "29": "Le socket Docker est monté pour permettre au conteneur d'accéder à l'engine Docker et de construire/lancer d'autres conteneurs.",
-    "31": "${HOME} est une variable d'environnement qui se résout au répertoire personnel de l'utilisateur hôte.",
-    "36": "read_only: true rend le fichier de clé SSH inaccessible en écriture à l'intérieur du conteneur pour des raisons de sécurité.",
-    "39": "Cette boucle infinie maintient le conteneur actif en arrière-plan, permettant de l'utiliser pour l'exécution de commandes sans qu'il s'arrête."
+    "2": "Cette directive indique à l'outil de vérification orthographique cspell d'ignorer le mot tinytex dans ce fichier.",
+    "8": "La section build définit comment construire l'image Docker avant de lancer le conteneur.",
+    "11": "Les args sont des variables passées au Dockerfile lors de la construction, permettant de personnaliser l'image.",
+    "15": "USER_UID et USER_GID définissent les identifiants numériques pour l'utilisateur dans le conteneur, bien que VS Code les modifiera à l'exécution.",
+    "18": "Ces drapeaux booléens contrôlent l'installation optionnelle de composants supplémentaires dans l'image Docker.",
+    "27": "Le volume avec :rw montage le répertoire parent en lecture-écriture, ce qui permet au code hôte d'être accessible et modifiable dans le conteneur.",
+    "28": "Ce volume sauvegarde l'historique bash entre les redémarrages du conteneur.",
+    "29": "Ce mount socket permet au conteneur d'exécuter des commandes Docker depuis l'intérieur du conteneur.",
+    "30": "La syntaxe type: bind utilise un montage bind explicite plutôt que la syntaxe courte.",
+    "31": "La variable ${HOME} est remplacée par le répertoire d'accueil de l'utilisateur hôte.",
+    "36": "read_only: true empêche le conteneur de modifier la clé SSH montée pour des raisons de sécurité.",
+    "39": "Cette boucle de sommeil infinie maintient le conteneur actif sans exécuter une application principale."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:27:09.692Z",
-    "hash": "ac522eadf1327deda98d844860798d26a76a63b1",
+    "judged": "2026-12-27T23:35:06.620Z",
+    "hash": "83e4ff5505d84f84d50a938066adf16ee0079b9f",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "28": {
-        "verdict": "wrong",
-        "reason": "The mount is from the host path ./history/.bash_history to the container path /home/vscode/.bash_history, not from the container toward the host."
-      }
-    }
+    "explanations": {}
   }
 }

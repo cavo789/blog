@@ -1,30 +1,29 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-23T21:48:18.263Z",
+  "generated": "2026-12-27T23:11:42.064Z",
   "source": "ai-summarize.zsh",
   "sourceHash": "cc631e71c10e8976547a4869c71c27d6dc340d70",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Cette fonction bash résume un document en un nombre spécifié de points (5 par défaut) en utilisant un modèle local. Elle extrait d'abord le texte du fichier (supportant PDF, DOCX, PPTX, XLSX, HTML, Markdown et texte brut), puis envoie ce texte à un modèle d'IA local avec des instructions pour produire uniquement les points clés dans la langue du document.",
+  "summary": "Ce script bash implémente la commande ai-summarize, qui résume un document en points clés en utilisant un modèle IA local (Ollama). Il accepte divers formats de fichier (.pdf, .docx, .md, .txt, etc.), extrait le texte, puis demande à l'IA d'en produire un résumé avec un nombre de points configurables (5 par défaut).",
   "explanations": {
-    "57": "points=\"${2:-5}\" utilise la syntaxe d'expansion de paramètre bash : prend le deuxième argument de la fonction, ou 5 s'il n'existe pas.",
-    "70": "text=$(...) || return 1 exécute la commande, stocke le résultat dans text, et quitte la fonction avec un code d'erreur si la commande échoue.",
-    "72": "Le prompt contient une chaîne multi-ligne (délimitée par les guillemets) qui sera ensuite concaténée avec le contenu du texte à la ligne 22."
+    "5": "On enregistre la commande ai-summarize dans un dictionnaire global AI_COMMANDS pour qu'elle apparaisse dans le menu d'aide du système.",
+    "6": "On déclare les paramètres attendus par cette commande : un fichier et un nombre entier.",
+    "19": "On teste si le paramètre passé est exactement la chaîne « short » ; si oui, on affiche juste le résumé court et on sort sans continuer.",
+    "57": "On assigne le deuxième paramètre (nombre de points) à la variable points, mais si rien n'est passé, on utilise la valeur par défaut 5 avec ${2:-5}.",
+    "70": "On appelle une fonction _ai_extract_text qui tire le texte du fichier (elle gère la conversion automatique des .pdf, .docx, etc.) ; si ça échoue, on abandonne tout de suite avec return 1.",
+    "72": "On construit le prompt (l'instruction) qu'on va envoyer à l'IA, en insérant le nombre de points demandé et le texte extrait du document.",
+    "76": "On envoie le prompt complet à la fonction _ollama_query qui communique avec le serveur Ollama local et affiche la réponse."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:44:39.434Z",
-    "hash": "1a42212de1cb8939faa7a64a34b7d52cebe3a7ea",
+    "judged": "2026-12-27T23:26:31.805Z",
+    "hash": "52087f971f2ea8beeba038e6b61ff712b96ef1ea",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "72": {
-        "verdict": "wrong",
-        "reason": "The text is not concatenated at line 22 (which is `return 0`); `$text` is interpolated inside the same multi-line string at line 74."
-      }
-    }
+    "explanations": {}
   }
 }

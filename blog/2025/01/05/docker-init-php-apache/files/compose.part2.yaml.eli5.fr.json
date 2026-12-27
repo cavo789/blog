@@ -1,33 +1,31 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:49:42.136Z",
+  "generated": "2026-12-27T23:10:07.478Z",
   "source": "compose.part2.yaml",
   "sourceHash": "a6e7eeac60725354c7a6807ca9cc2058db864e8d",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit deux services : un serveur web qui se construit à partir du répertoire courant et expose le port 8080, et une base de données PostgreSQL qui démarre toujours et reste saine grâce à des vérifications régulières. Le serveur attend que la base de données soit prête avant de démarrer, et les deux services partagent un volume persistant et des secrets pour gérer les données sensibles.",
+  "summary": "Ce fichier Docker Compose définit deux services : un serveur web construit à partir du répertoire courant, accessible sur le port 8080, et une base de données PostgreSQL. Le serveur ne démarre que lorsque la base de données est prête. Celle-ci utilise un volume persistant pour ses données et lit son mot de passe dans un fichier de secret.",
   "explanations": {
-    "6": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
-    "8": "On déclare que le service server dépend du service db avec une condition spécifique.",
-    "9": "La condition service_healthy signifie que le server ne démarre que quand db a réussi ses vérifications de santé (healthcheck).",
-    "14": "On référence un secret nommé db-password qui sera injecté dans le conteneur de manière sécurisée, sans l'exposer dans les variables d'environnement classiques.",
-    "17": "On monte un volume nommé db-data sur le chemin /var/lib/postgresql/data du conteneur pour persister les données PostgreSQL entre les arrêts et redémarrages.",
-    "20": "Au lieu de passer le mot de passe directement en variable, PostgreSQL le lit depuis le fichier secret à /run/secrets/db-password, ce qui est plus sécurisé.",
-    "23": "Le healthcheck définit comment Docker vérifie que PostgreSQL est vraiment prêt à accepter des connexions.",
-    "24": "La commande pg_isready teste si le serveur PostgreSQL répond et est en bonne santé.",
-    "28": "Cette section top-level db-data déclare le volume nommé qui sera utilisé et géré par Docker.",
-    "30": "Cette section top-level déclare les secrets qui seront injectés dans les conteneurs de manière sécurisée.",
-    "32": "Le secret db-password est lu depuis le fichier db/password.txt sur la machine hôte."
+    "3": "build indique à Docker Compose de construire une image à partir d'un Dockerfile au lieu d'en utiliser une déjà existante.",
+    "6": "Le format 8080:80 signifie que le port 8080 de ta machine locale redirige le trafic vers le port 80 du conteneur.",
+    "8": "depends_on fait en sorte que Docker Compose ne démarre pas le service server tant que db n'est pas prêt.",
+    "9": "La condition service_healthy attend que le healthcheck du service db réussisse avant de considérer la dépendance satisfaite.",
+    "12": "restart: always ordonne à Docker de relancer le conteneur automatiquement s'il crash pour une raison quelconque.",
+    "14": "secrets permet au service d'accéder de manière sécurisée à des données sensibles comme les mots de passe sans les exposer dans les variables d'environnement.",
+    "16": "volumes crée un stockage persistant nommé db-data qui survit même si le conteneur est supprimé, contrairement aux fichiers ordinaires du conteneur.",
+    "20": "Au lieu de passer le mot de passe directement, POSTGRES_PASSWORD_FILE pointe vers un fichier montré par Docker Compose, ce qui est plus sûr.",
+    "23": "healthcheck défini comment Docker vérifie si le service est vraiment prêt, pas simplement lancé.",
+    "24": "Le test CMD pg_isready exécute la commande pg_isready dans le conteneur pour vérifier que PostgreSQL accepte les connexions."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:08:22.485Z",
-    "hash": "56c1c24c4e8e490fdbf6f66cca7038edd740ede3",
+    "judged": "2026-12-27T23:34:42.294Z",
+    "hash": "cd9cb29294f743e324b8d301585eb622cb2d93d8",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The summary falsely claims both services share a persistent volume and secrets, but only the db service mounts db-data and uses db-password."
+      "verdict": "ok"
     },
     "explanations": {}
   }

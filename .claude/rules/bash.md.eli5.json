@@ -1,34 +1,31 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T19:14:31.090Z",
+  "generated": "2026-12-27T23:08:21.043Z",
   "source": "bash.md",
   "sourceHash": "59a4174a28e48bf65b3577cfb95d4e1ed328d0fb",
   "lang": "markdown",
-  "summary": "This is a markdown style guide for bash shell scripts that defines which files it applies to (shell scripts with .sh, .bash, or .bash_aliases extensions) and then lists best practices for writing safe, reliable bash code. It covers error handling, variable quoting, command substitution syntax, and conditional statements — all things that prevent common bash pitfalls like word-splitting bugs or silently ignored errors.",
+  "textLang": "en",
+  "summary": "This is a style guide for writing Bash scripts that emphasizes defensive programming practices. It specifies which file patterns this guide applies to, then lists do's and don'ts for error handling, variable expansion, and command substitution to prevent common bugs like word-splitting, globbing, and silent failures.",
   "explanations": {
-    "3": "The pattern **/*.sh matches any .sh file in any directory at any depth — the ** is a glob that means 'recursively in all subdirectories'.",
-    "5": ".bash_aliases is a hidden file (starts with dot) in the current directory that users often customize with their own command shortcuts.",
-    "12": "set -o nounset makes the script error if you use an undefined variable, and set -o errexit makes it error and stop if any command fails — these prevent silent failures.",
-    "14": "The ${var} syntax with quotes around it protects against word-splitting, where a variable containing spaces or special characters would be incorrectly split into multiple arguments.",
-    "16": "The $(...) syntax is modern and nestable for capturing command output; backticks are the old way and can be hard to read when nested.",
-    "17": "[[ ]] is bash's extended conditional that handles quoting better than the older [ ] syntax, which is from the POSIX shell standard.",
-    "18": "When a command fails, you should explicitly handle it by logging an error and returning/exiting, rather than silently continuing with a bad value.",
-    "22": "In a pipefail script, if grep finds nothing it returns exit code 1, which aborts the script — so you add || true to say 'it's okay if this returns 1'."
+    "3": "The double asterisks mean 'match any directory at any depth', so this pattern catches shell scripts in any folder anywhere in the project.",
+    "5": ".bash_aliases is a configuration file that often contains shell code, so it's included in the patterns this guide covers.",
+    "12": "These shell options make scripts fail immediately on errors (errexit) and treat undefined variables as fatal (nounset) instead of silently using empty strings—catching bugs early.",
+    "14": "Quoting variables like \"${var}\" prevents the shell from splitting the value on spaces and treating each piece as a separate argument, which causes bugs with filenames containing spaces.",
+    "15": "Without quotes, unset variables become empty strings and glob patterns like * expand to lists of files, so a command meant to delete one file could delete everything matching a pattern.",
+    "16": "The $(...) syntax is clearer and nests better than the older backtick syntax, which is harder to read and can cause parsing errors.",
+    "17": "The [[ ]] test operator handles quoting and comparisons more safely than the older [ ] syntax, and the -f flag checks if a file exists.",
+    "19": "If you use || after a command substitution, the error is lost—the script continues as if the command succeeded, defeating the purpose of error checking.",
+    "22": "In a script with pipefail, if grep finds no matches it exits with status 1, which would abort the whole script; appending || true makes that non-matching case explicit and harmless."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:24:20.224Z",
-    "hash": "16bfc26afc1853a2d9703abba49e585567a9c340",
+    "judged": "2026-12-27T23:13:17.025Z",
+    "hash": "ba90516d651a0305fbe98b080c4bace13438f044",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "5": {
-        "verdict": "wrong",
-        "reason": "The pattern is **/.bash_aliases, matching .bash_aliases in any directory at any depth, not only in the current directory."
-      }
-    }
+    "explanations": {}
   }
 }

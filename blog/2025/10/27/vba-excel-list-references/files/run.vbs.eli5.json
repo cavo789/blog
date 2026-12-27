@@ -1,44 +1,38 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:57:48.513Z",
+  "generated": "2026-12-27T23:10:31.571Z",
   "source": "run.vbs",
   "sourceHash": "694f6ff2ce672897a6e46ca8f2e5dd2da4f7ce71",
   "lang": "vbs",
-  "summary": "This VBScript scans the current folder for Excel files (.xlsm and .xlam), opens each one, and displays all the external references (add-ins) that file uses. It wraps Excel interaction in a class that manages opening/closing the application and workbooks cleanly, and it ensures the script runs under CScript for better console output.",
+  "textLang": "en",
+  "summary": "This VBScript scans the current folder for Excel files (.xlsm and .xlam), opens each one, and displays all the external references (add-ins) that each file uses. It wraps Excel automation in a reusable class and handles starting Excel if needed, then cleans up when done.",
   "explanations": {
-    "13": "This forces VBScript to declare all variables before using them, which catches typos and makes code more reliable.",
-    "23": "This is a property setter—it lets you write `obj.verbose = True` instead of calling a method, making the code feel more natural.",
-    "30": "This checks whether the oApplication variable actually points to an Excel object (not empty/null) before trying to use it.",
-    "52": "This is a special method that runs automatically when you create a new instance of the class, used here to initialize all the private variables.",
-    "64": "This is a special method that runs automatically when the class object is destroyed, used here to clean up and release Excel resources.",
-    "87": "This tells VBScript to keep running even if the next line causes an error, so we can check if the error happened and handle it.",
-    "89": "This tries to connect to an Excel application that's already running, rather than starting a brand new one.",
-    "101": "This clears any error information from the previous operation so we don't accidentally react to old errors.",
-    "103": "This turns error-handling back to normal (stop on any error).",
-    "156": "This extracts just the filename from the full path—for example, turning 'C:\\Files\\myfile.xlsx' into 'myfile.xlsx'.",
-    "196": "This checks if the reference's file path ends in '.xlam' (an Excel add-in file), converting to lowercase first so the comparison works regardless of uppercase/lowercase in the actual path.",
-    "239": "This looks at the last 12 characters of the script's executable name to see if it says 'cscript.exe'.",
-    "244": "Chr(34) is the double-quote character; this wraps each command-line argument in quotes so spaces inside arguments don't break them apart.",
-    "280": "THen is a typo (should be 'Then'), but it's what the original code has.",
-    "314": "This extracts just the file extension (like 'xlsm' or 'xlam') from the filename.",
-    "326": "This removes the trailing '#' delimiter from the end of the concatenated string.",
-    "345": "This splits the string 'file1.xlsx#file2.xlsx#file3.xlsx' into an array using '#' as the separator.",
-    "355": "UBound returns the highest index in the array, so this loop processes every file from index 0 to the last one."
+    "13": "This line tells VBScript to require that every variable be explicitly declared before use, preventing typos from silently creating new variables.",
+    "23": "This creates a property setter in VBScript — it lets you assign a value like `myObj.verbose = True` which calls this function behind the scenes.",
+    "30": "This checks if oApplication is not Nothing (meaning Excel has been successfully opened), so we only try to change its settings if it actually exists.",
+    "61": "This creates a FileSystemObject, which is a Windows COM object that lets VBScript read files, folders, and their properties.",
+    "87": "This tells VBScript to ignore errors on the next line, so if Excel isn't running, it won't crash — instead we'll check the error code afterward.",
+    "89": "This tries to get a reference to an already-running Excel process instead of starting a new one, which is faster and cleaner.",
+    "109": "The function returns True if we just created a brand new Excel instance, or False if we connected to an existing one; the caller needs to know whether to close Excel later.",
+    "156": "This extracts just the filename from a full path (e.g., 'myfile.xlsx' from 'C:\\Documents\\myfile.xlsx') because Excel's Workbooks collection uses just the filename.",
+    "196": "This checks if the reference's file extension is '.xlam' by taking the last 5 characters, converting to lowercase, and comparing; we only display add-in references, not built-in ones.",
+    "239": "This checks if the script is running under cscript.exe by looking at the last 12 characters of WScript.FullName; wscript.exe produces harder-to-read popup output.",
+    "244": "Chr(34) is the double-quote character; this wraps each command-line argument in quotes so paths with spaces don't break the command.",
+    "280": "This checks whether the path string already ends with a backslash; if not, one is added so we can safely concatenate filenames later.",
+    "314": "This extracts just the file extension (the part after the dot) from the filename and converts it to lowercase for case-insensitive comparison.",
+    "327": "This removes the trailing '#' delimiter from the concatenated filename string since we don't need it at the end.",
+    "345": "This splits the delimited string of filenames (like 'file1.xlsx#file2.xlsx') into an array so we can loop through each one.",
+    "364": "True means open the file in read-only mode so we don't accidentally modify the original files while reading their references."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:23:58.996Z",
-    "hash": "554bc8b54d2cb0741e20705ad28e3062f911ebb4",
+    "judged": "2026-12-27T23:22:07.098Z",
+    "hash": "1bf6b5c257bd8cebbc28b8a321bb0e96f68bc15d",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "280": {
-        "verdict": "wrong",
-        "reason": "VBScript keywords are case-insensitive, so 'THen' is valid and not a typo requiring correction to 'Then'."
-      }
-    }
+    "explanations": {}
   }
 }

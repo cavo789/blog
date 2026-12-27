@@ -1,31 +1,26 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T14:04:47.360Z",
+  "generated": "2026-12-27T23:09:30.513Z",
   "source": "demo.sh",
   "sourceHash": "14fdceff1f8d3170dedee1068015715f31f0d211",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Ce script bash exécute une fonction demo dix fois en boucle, chaque appel attendant 3 secondes. Il mesure le temps total d'exécution et l'affiche à la fin.",
+  "summary": "Ce script exécute une fonction demo dix fois de suite, chaque appel pausant 3 secondes, puis mesure le temps total écoulé et l'affiche. L'option set -euo pipefail rend le script plus robuste en arrêtant l'exécution si une commande échoue ou si une variable n'existe pas.",
   "explanations": {
-    "2": "set -euo pipefail configure bash pour arrêter l'exécution en cas d'erreur, signaler les variables non définies, et interrompre sur erreur dans un pipeline.",
-    "11": "La boucle for i in {1..10} itère dix fois, de 1 à 10, exécutant le bloc de code à chaque itération.",
-    "16": "$(date +%s) exécute la commande date et récupère son résultat en tant que valeur ; +%s demande à date d'afficher l'heure en secondes depuis l'époque Unix.",
-    "19": "$((end_time - start_time)) effectue une arithmétique entière : on soustrait la valeur end_time de start_time pour obtenir la différence."
+    "2": "set -euo pipefail active trois protections : -e arrête le script si une commande retourne une erreur, -u arrête si on utilise une variable non définie, -o pipefail fait échouer le script si n'importe quelle commande dans un pipeline échoue.",
+    "11": "La syntaxe {1..10} génère une suite de nombres de 1 à 10, donc la boucle s'exécute exactement dix fois avec i prenant successivement chaque valeur.",
+    "16": "date +%s retourne le timestamp Unix actuel (nombre de secondes depuis le 1er janvier 1970), on le capture dans la variable start_time avant de lancer main.",
+    "19": "$((end_time - start_time)) fait une opération arithmétique pour calculer la différence entre les deux timestamps, donnant le nombre de secondes écoulées."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:59:14.602Z",
-    "hash": "ae7d9d1ebeaae21574a940e409f0fbea9517b82e",
+    "judged": "2026-12-27T23:18:04.299Z",
+    "hash": "f15ef7dbf5306a4ac4a04901344f7ea4a4308da9",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "19": {
-        "verdict": "wrong",
-        "reason": "The explanation reverses the subtraction, saying end_time is subtracted from start_time, while the code computes end_time - start_time."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,37 +1,30 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:37:57.214Z",
+  "generated": "2026-12-27T23:09:30.701Z",
   "source": "AnyTest.part6.php",
   "sourceHash": "d78e9fa03a3d50ad2bd68d480c8234501edee720",
   "lang": "php",
-  "summary": "This is a set of architecture tests that enforce code organization rules for a Laravel application. It ensures that different parts of the codebase (controllers, models, repositories, etc.) only interact with each other in specific, allowed ways — for example, models should only be used in repositories, and certain debug functions should never be used in production code.",
+  "textLang": "en",
+  "summary": "This is a set of architecture tests that enforce rules about how different parts of a PHP application can use each other. It's like setting boundaries — for example, controllers shouldn't directly use Laravel's Request class, models should only be accessed through repositories, and certain debugging functions shouldn't appear in the final code. Each test describes what a code layer is allowed or forbidden to do.",
   "explanations": {
-    "2": "The `expect()` method specifies which part of the codebase we're testing — in this case, all files in the 'App\\Http\\Controllers' namespace.",
-    "3": "The `not->toUse()` modifier inverts the rule, so this line says controllers must NOT directly use Laravel's Request class.",
-    "8": "The `toOnlyBeUsedOn()` method restricts which parts of the code are allowed to import or reference models — here, only repositories can use them.",
-    "9": "The `toOnlyUse()` method whitelist what this namespace can depend on, so repositories are only allowed to use models and the Illuminate Database library.",
-    "13": "This says repositories can only be imported and used by controllers, enforcing a one-way dependency flow.",
-    "17": "Instead of a namespace, we can test specific function names as a list — here we're checking that debug functions like `dd()` and `dump()` aren't being called.",
-    "23": "The `ignoring()` method creates an exception to the rule — facades can be used everywhere EXCEPT we're allowing the Providers folder to use them without triggering a test failure."
+    "2": "This line says we're checking all code in the App\\Http\\Controllers namespace.",
+    "3": "The 'not' reverses the expectation, so this means controllers are forbidden from importing or using Laravel's Request class.",
+    "7": "We're now checking code in the App\\Models namespace.",
+    "8": "This means Model classes should only be imported and used by code in the Repositories folder — nowhere else can depend on them.",
+    "9": "Models are allowed to use classes from Illuminate\\Database (Laravel's database package), which makes sense since models interact with the database.",
+    "13": "Repositories should only be used by controllers — that's the only code layer allowed to depend on them.",
+    "17": "We're checking a list of function names (dd, dump, var_dump are debugging functions in PHP/Laravel) instead of a namespace.",
+    "23": "The 'ignoring' clause makes an exception — facades are allowed to be used in the App\\Providers namespace even though the rule normally forbids them."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:58:22.930Z",
-    "hash": "92b443d347469b70da9bf696a89d36373f1cf9f0",
+    "judged": "2026-12-27T23:18:02.071Z",
+    "hash": "a30e2dec9fe7d2e08ed366c616c93a3ae2cb4212",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "9": {
-        "verdict": "wrong",
-        "reason": "Line 9 belongs to the 'models' test, so it restricts what models may use, not what repositories may use."
-      },
-      "23": {
-        "verdict": "wrong",
-        "reason": "The rule forbids facades everywhere except in App\\Providers, not that facades can be used everywhere except in Providers."
-      }
-    }
+    "explanations": {}
   }
 }

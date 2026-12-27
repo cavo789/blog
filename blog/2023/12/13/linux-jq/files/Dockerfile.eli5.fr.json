@@ -1,33 +1,29 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T12:15:39.502Z",
+  "generated": "2026-12-27T23:08:34.762Z",
   "source": "Dockerfile",
   "sourceHash": "fb784e965204cf030cbfe0789fd30c1648421e4a",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile crée une image Ubuntu minimaliste avec les outils essentiels (jq, curl, certificats) pour traiter du JSON. Il prépare un répertoire de démonstration contenant un fichier JSON statique, configure un shell interactif avec une invite personnalisée, et lance bash en mode interactif au démarrage du conteneur.",
+  "summary": "Ce Dockerfile crée une image Ubuntu avec les outils essentiels (jq, curl, certificats SSL) pour faire des requêtes HTTP et traiter du JSON. Il prépare un répertoire de démonstration contenant un snapshot statique de données utilisateur, configure le shell pour l'interactivité avec un prompt visuel, et démarre avec un shell bash interactif.",
   "explanations": {
-    "3": "DEBIAN_FRONTEND=noninteractive supprime les boîtes de dialogue interactives durant les installations, ce qui est nécessaire dans un conteneur où aucun utilisateur ne peut répondre aux questions.",
-    "6": "L'option --no-install-recommends réduit la taille de l'image en installant uniquement les paquets strictement demandés, sans leurs dépendances optionnelles.",
-    "10": "Supprimer /var/lib/apt/lists/* après l'installation libère de l'espace disque en effaçant les caches de paquets, qui ne sont plus nécessaires à l'exécution.",
-    "16": "printf '%s' suivi d'un redirection > crée le fichier sample.json avec les données JSON exactes à l'intérieur du conteneur, fournissant des données de test sans dépendre d'une connexion réseau.",
-    "22": "Cette commande modifie le fichier .bashrc pour ajouter une invite shell personnalisée (PS1) qui affiche une ancre emoji et le nom d'utilisateur, utile pour rappeler visuellement qu'on est dans un conteneur.",
-    "24": "CMD avec -i lance bash en mode interactif, permettant à l'utilisateur d'entrer des commandes directement au démarrage du conteneur au lieu de terminer simplement l'exécution."
+    "3": "DEBIAN_FRONTEND=noninteractive évite que apt pose des questions interactives pendant l'installation, ce qui accélère le build en mode automatisé.",
+    "5": "Le && enchaîne les commandes pour qu'elles s'exécutent successivement et qu'une seule couche Docker soit créée, réduisant la taille finale de l'image.",
+    "6": "L'option --no-install-recommends installe uniquement les paquets strictement nécessaires, sans les dépendances optionnelles, pour garder l'image légère.",
+    "10": "rm -rf /var/lib/apt/lists/* supprime le cache apt après l'installation pour libérer de l'espace disque dans l'image.",
+    "16": "printf avec %s écrit le JSON dans un fichier sans interprétation, préservant exactement la structure des données pour la démo.",
+    "22": "Le PS1 personnalisé ajoute une emoji baleine et des couleurs ANSI au prompt bash pour indiquer visuellement qu'on travaille dans un conteneur.",
+    "24": "CMD avec -i lance bash en mode interactif, permettant à l'utilisateur d'interagir avec le shell au démarrage du conteneur."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:31:48.787Z",
-    "hash": "8f129778d93cd3c24ca265a411f47004b6cdf63c",
+    "judged": "2026-12-27T23:13:56.179Z",
+    "hash": "4b76aa1a140b3e534e7d865e35e29aac3f661e5f",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "22": {
-        "verdict": "wrong",
-        "reason": "The prompt uses a whale emoji (🐳), not an anchor emoji."
-      }
-    }
+    "explanations": {}
   }
 }

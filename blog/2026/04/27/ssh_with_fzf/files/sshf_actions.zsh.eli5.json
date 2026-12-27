@@ -1,47 +1,39 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-11-08T10:55:53.054Z",
+  "generated": "2026-12-27T23:11:08.594Z",
   "source": "sshf_actions.zsh",
   "sourceHash": "0fd38e9ecd834c757f4db6372c60f7663c13e61a",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This is an interactive SSH connection launcher that uses fuzzy finding to search through your SSH config file. It parses your SSH configuration to extract host aliases, hostnames, and comments, then presents them in a searchable menu. When you select a host, it connects via SSH, and it also supports keyboard shortcuts for additional actions like pinging or viewing configuration details.",
+  "summary": "This script provides an interactive SSH host launcher using fuzzy search. It parses your SSH configuration files to build a searchable list of hosts with their descriptions, then either connects you to the selected host or runs special actions like pinging or showing configuration details when you press keyboard shortcuts.",
   "explanations": {
-    "8": "This checks if the target variable is empty (the -z flag means \"zero length\"), and if so, the function exits early with return.",
-    "12": "This creates a menu with three options (Ping, Copy-ID, Edit-Config) using fzf, which is a fuzzy finder tool that lets you search and select from a list.",
-    "14": "The ssh -G command outputs the resolved SSH configuration for the target, and awk extracts just the hostname value from that output so we can ping the actual IP instead of the alias.",
-    "21": "\\e[1;34m sets the text color to bright blue, and \\e[0m resets it back to normal; printf is being used to print colored text.",
-    "24": "This reads a single keystroke from the user without requiring them to press Enter (the -k 1 -s flags).",
-    "64": "This runs a Perl script that reads multiple SSH config files and processes them line by line to extract host information.",
-    "66": "s/\\r//g removes any carriage return characters (Windows line endings), and chomp removes the trailing newline.",
-    "70": "This removes the leading # and any spaces after it from comment lines, so the comment content is preserved without the # symbol.",
-    "72": "If there's already content in the buffer, it adds a separator (;;) before appending the new comment line; otherwise it just adds the comment.",
-    "78": "The parentheses with $1 capture the first matched group (the Host alias name), which is then stored in the variable $new_h.",
-    "80": "When a new Host is found, the previous host's data is printed, then the new host becomes the current one and the buffer is reset for its comments.",
-    "85": "Similar to the Host capture above, this extracts and stores the HostName value from the SSH config.",
-    "88": "The END block runs after all lines are processed, ensuring the last host entry is printed even though there's no next Host to trigger it.",
-    "94": "Large padding (150 spaces) is added so that the description text (after #####) starts far to the right and doesn't overlap with the host alias display.",
-    "100": "The --delimiter tells fzf to split the preview pane at the ##### marker, showing the left part (host info) in the main list and the right part (description) in a side preview.",
-    "113": "The --preview runs a Perl script on field {2} (the second field, the description) to convert custom tags like <red> into actual ANSI escape codes that the terminal understands as colors.",
-    "124": "Since fzf was called with --expect to capture keyboard shortcuts, its output includes the pressed key on line 1.",
-    "125": "Line 2 of the fzf output contains the actual selected host line.",
-    "128": "If a keyboard shortcut key was pressed (like ctrl-a or ctrl-h), call sshf_actions to handle it instead of connecting.",
-    "133": "ssh -G outputs the fully resolved SSH configuration for the selected host, which we then parse to get the actual username, hostname, and key file to use."
+    "8": "If the target variable is empty, the function stops early—there's nothing to do without a host to act on.",
+    "12": "This pipes three action options into fzf, a fuzzy finder tool, which displays them in a menu and returns whichever one the user picks.",
+    "14": "ssh -G queries SSH's configuration and returns the actual hostname that alias resolves to, then passes it to ping.",
+    "24": "read -k 1 -s waits for the user to press any single key without echoing it, used here as a 'press to continue' pause.",
+    "64": "This perl command reads multiple SSH config files at once and processes them line by line to extract host information and comments.",
+    "66": "s/\\r//g removes carriage returns (Windows line endings), and chomp removes the trailing newline that perl adds to each line.",
+    "72": "This appends the current comment line to a buffer, joining multiple consecutive comments with the separator ' ;; ' so they stay together.",
+    "80": "When a new Host line is found, this prints the previous host's data, then resets all variables to start collecting data for the new host.",
+    "95": "The 150 spaces act as padding to push the description comment far to the right so it doesn't clutter the main list display in fzf.",
+    "98": "The --query=\"$1\" pre-filters the fzf list by whatever search term the user passed as an argument to sshf.",
+    "100": "This tells fzf to split the display at the ##### delimiter, treating everything before it as the main list and everything after as preview data.",
+    "111": "The --expect option tells fzf to capture these two keyboard shortcuts and return them along with the selection instead of acting on them directly.",
+    "124": "When fzf uses --expect, it outputs the pressed key on the first line; head -n1 extracts just that line.",
+    "125": "sed -n '2p' pulls the second line from fzf's output, which contains the full data line the user selected.",
+    "133": "ssh -G queries SSH's configuration to resolve the alias into actual connection details like the real username and hostname.",
+    "136": "head -n 1 takes only the first identity file listed, in case the SSH config specifies multiple keys.",
+    "140": "ssh \"$selected\" initiates the actual connection using the alias name, letting SSH handle all the config details automatically."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:34:23.757Z",
-    "hash": "b36b72b24fe8538316488388983d1b1f53d5ee17",
+    "judged": "2026-12-27T23:24:26.142Z",
+    "hash": "3af75ca38ddcfdaecb23b9004ab293c7f4408592",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "100": {
-        "verdict": "wrong",
-        "reason": "--delimiter defines the field separator used for placeholders such as {2}; it does not split the display so the left part is in the main list and the right part in the preview."
-      }
-    }
+    "explanations": {}
   }
 }

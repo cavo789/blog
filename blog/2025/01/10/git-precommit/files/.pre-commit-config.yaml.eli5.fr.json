@@ -1,24 +1,26 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:49:46.622Z",
+  "generated": "2026-12-27T23:10:05.798Z",
   "source": ".pre-commit-config.yaml",
   "sourceHash": "a4fe6ae044a8c90d0f043d637619265cc44c357e",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier configure pre-commit, un outil qui exécute automatiquement des vérifications et des corrections sur le code avant chaque commit. Il définit trois dépôts de hooks : le premier fournit des vérifications basiques (YAML valide, fin de fichier, espaces inutiles), et le second applique le formateur de code Black pour assurer une cohérence de style Python.",
+  "summary": "Ce fichier configure pre-commit, un framework qui exécute automatiquement des vérifications et des corrections sur le code avant chaque commit. Il définit deux dépôts de hooks : pre-commit-hooks qui fait des vérifications basiques sur les fichiers (YAML valide, fin de fichier, espaces inutiles), et black qui formate automatiquement le code Python selon une convention standard.",
   "explanations": {
-    "3": "rev spécifie la version exacte du dépôt à utiliser — ici v2.3.0 des pre-commit-hooks standards.",
-    "9": "rev indique la version de Black à utiliser, ici 24.10.0, pour que tous les développeurs appliquent le même formateur."
+    "2": "repos est la section principale qui liste tous les dépôts de hooks à utiliser.",
+    "3": "rev spécifie la version exacte du dépôt pre-commit-hooks à télécharger et utiliser.",
+    "4": "hooks énumère les vérifications spécifiques du dépôt qui seront exécutées.",
+    "5": "id: check-yaml active le hook qui valide que tous les fichiers YAML sont syntaxiquement corrects.",
+    "9": "rev: 24.10.0 épingle la version de black à utiliser pour que tous les développeurs formattent le code de façon identique."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:08:31.049Z",
-    "hash": "27c0ce0307925a478b6bca64a76453860b21b874",
+    "judged": "2026-12-27T23:20:31.040Z",
+    "hash": "ddfaed8d7cdf20ef4cf2ecb318748b40f689ca8d",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The file defines two repos, not three."
+      "verdict": "ok"
     },
     "explanations": {}
   }

@@ -1,33 +1,35 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:05:08.133Z",
+  "generated": "2026-12-27T23:11:10.813Z",
   "source": "result.txt",
   "sourceHash": "7d80e57f18e5f64bab1deb1adae10721847b8f0d",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ceci montre le résultat d'une validation d'un fichier OpenAPI (une spécification d'API REST) en utilisant l'outil belgif-rest-guide-validator. Le validateur a exécuté 30 vérifications de conformité sur le fichier openapi.json et a trouvé 30 violations de règles obligatoires, détaillant chaque problème avec sa localisation exacte dans le fichier et une explication de pourquoi c'est non-conforme.",
+  "summary": "Ce log affiche les résultats de la validation d'un fichier OpenAPI (openapi.json) par le plugin Maven belgif-rest-guide-validator version 3.1.0. L'outil a détecté 30 violations contre les recommandations de l'API REST de Belgique : des erreurs obligatoires concernant la structure des réponses, la nomenclature des paramètres et composants, et l'absence de certains éléments standards. La construction a échoué en raison de ces violations non corrigées.",
   "explanations": {
-    "3": "C'est le format standard Maven affichant le projet en cours de traitement — ici un stub (projet factice) utilisé pour lancer l'outil de validation.",
-    "7": "Cette ligne indique quel plugin Maven et sa version sont en train d'exécuter — belgif-rest-guide-validator version 3.1.0 qui valide les fichiers OpenAPI.",
-    "8": "Le validateur a commencé à traiter le fichier openapi.json situé dans /app/.",
-    "9": "Le validateur a chargé ses règles de validation depuis un fichier kmodule.xml dans une dépendance Maven — cela déclare comment les règles de validation sont organisées et structurées.",
-    "10": "Le système prépare un module Kie (moteur de règles) avec les règles de validation téléchargées.",
-    "11": "Le système note que les règles de validation sont en format « executable model » optimisé pour la performance.",
-    "12": "Le système commence à construire la base de connaissances (KieBase) qui exécutera toutes les vérifications de conformité.",
-    "15": "Résumé global : 30 violations trouvées, 0 violations ignorées — le build a échoué.",
-    "16": "Voici la première catégorie de violations : les réponses d'erreur ne retournent pas le type de contenu application/problem+json comme requis, trouvé 2 fois.",
-    "17": "Cet élément spécifique du fichier (le chemin /items/{item_id} en GET, réponse 422) viole la règle err-problem.",
-    "40": "Les identifiants d'opération (operationId) ne suivent pas la convention lowerCamelCase — ils utilisent snake_case (avec des underscores) au lieu."
+    "7": "Cette ligne indique quel plugin Maven s'exécute (belgif-rest-guide-validator version 3.1.0) et la cible spécifique invoquée (validate-openapi) sur le projet standalone-pom.",
+    "9": "Le validateur charge un fichier kmodule.xml depuis un JAR dans le référentiel Maven local ; ce fichier définit les règles de validation pour les moteurs de règles Drools.",
+    "10": "Un KieModule est créé pour gérer l'artefact contenant les règles de validation ; c'est l'objet qui orchestre l'exécution des vérifications.",
+    "15": "Le résumé global indique qu'exactement 30 problèmes ont été identifiés dans le fichier OpenAPI et aucune violation n'a été ignorée.",
+    "16": "Le code [err-problem] signifie que les réponses d'erreur doivent inclure le type MIME application/problem+json ; 2 endpoints en manquent.",
+    "19": "Le code [evo-object] exige que chaque réponse JSON soit un objet à la racine (pas un tableau) pour permettre d'ajouter des champs à l'avenir ; 5 endpoints violent cette règle.",
+    "25": "Le code [oas-comp] vérifie que les noms de composants utilisent UpperCamelCase, abréviations comprises : il faudrait HttpValidationError au lieu de HTTPValidationError.",
+    "27": "OpenAPI 3.1 est déconsseillé ici car peu d'outils le supportent encore, contrairement à la version 3.0 plus stable.",
+    "29": "Le code [oas-descr] prohibe l'utilisation de la propriété title dans les schemas ; 10 emplacements en violant l'ajout.",
+    "40": "Le code [openapi-opid] exige que chaque opération ait un operationId en lowerCamelCase (comme readItems au lieu de read_items_items__get) ; 3 opérations ne respectent pas cette convention.",
+    "44": "Le code [path-param] impose que les paramètres de chemin utilisent lowerCamelCase (item_id devrait être itemId).",
+    "50": "Le code [uri-format] prescrit un format strict pour les URLs serveur : elles doivent suivre le motif [/pathPrefix]/apiName/vMajorVersion avec apiName en lowerCamelCase.",
+    "52": "Le code [uri-notat] interdit les slashes finales dans les chemins ; 2 chemins (#/paths/ et #/paths/items/) se terminent par un slash manquant à supprimer.",
+    "55": "Le code [hlth-res] recommande d'ajouter une opération GET /health pour que les clients puissent vérifier la disponibilité de l'API."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:35:24.868Z",
-    "hash": "26e97893a8c6aaf96e08e40e50d9dc252961088d",
+    "judged": "2026-12-27T23:35:53.785Z",
+    "hash": "0092fe55cf3840cccc27b827fc4d3af60f86e129",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The text claims 30 checks were run and all 30 violations are mandatory, but line 15 reports 30 violations (not checks) and line 55 shows at least one violation is [RECOMMENDED], not [MANDATORY]."
+      "verdict": "ok"
     },
     "explanations": {}
   }

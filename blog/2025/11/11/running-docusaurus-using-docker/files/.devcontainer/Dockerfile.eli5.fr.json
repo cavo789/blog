@@ -1,44 +1,34 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T14:05:07.321Z",
+  "generated": "2026-12-27T23:10:31.823Z",
   "source": "Dockerfile",
   "sourceHash": "69ce2e26ffa78ef2039c821223f42af970d47218",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile configure un conteneur de développement pour un projet Docusaurus, en partant d'une image de base personnalisée qui inclut Node.js. Il installe les outils système nécessaires, configure un utilisateur non-root avec des droits sudo, prépare l'environnement VSCode, optimise bash et yarn, puis installe les dépendances du projet.",
+  "summary": "Ce Dockerfile configure un conteneur de développement pour Docusaurus avec VSCode, en partant d'une image de base personnalisée. Il installe les dépendances système essentielles, configure un utilisateur non-root avec accès sudo, prépare l'environnement VSCode, optimise la configuration bash, et installe les dépendances du projet via Yarn avec mise en cache pour accélérer les reconstructions.",
   "explanations": {
-    "1": "Cette directive spécifie la version 1.6 du parser Dockerfile, qui déverrouille des fonctionnalités avancées comme les cache mounts utilisés plus tard pour accélérer les reconstructions.",
-    "8": "ARG définit un argument passable à la construction ; OS_USERID=1002 est la valeur par défaut mais peut être surchargée lors du build.",
-    "16": "FROM récupère l'image blog-docusaurus:latest comme base ; c'est l'image parent qui contient déjà Node.js et les dépendances Docusaurus.",
-    "19": "ARG APP_HOME est re-déclaré car les arguments ne persévèrent pas automatiquement entre les étapes ; cette redéclaration le rend disponible pour les commandes suivantes.",
-    "25": "RUN --mount=type=cache monte des chemins du système hôte en cache pour cette couche seulement, évitant de recréer ces fichiers lors des reconstructions futures.",
-    "27": "set -eux active trois options bash : -e (quitter si erreur), -u (erreur si variable indéfinie), et -x (afficher chaque commande).",
-    "38": "git config --global --add safe.directory ajoute APP_HOME à la liste Git des répertoires de confiance, prévenant les avertissements de sécurité lors du clone.",
-    "47": "set -eux est répété ici car chaque RUN commence dans un contexte shell vierge ; les options précédentes ne s'appliquent pas au suivant.",
-    "48": "echo crée un fichier sudoers qui autorise OS_USERNAME à lancer n'importe quelle commande avec sudo sans mot de passe.",
-    "49": "chmod 0440 restreint les permissions du fichier sudoers à la lecture seule pour root et group, comme exigé par sudo pour la sécurité.",
-    "53": "mkdir -p crée les répertoires avec les parents nécessaires (-p signifie ne pas échouer si le dossier existe déjà).",
-    "56": "chown -R change récursivement le propriétaire et groupe de .vscode-server et tous ses contenus vers l'utilisateur OS_USERNAME.",
-    "71": "ENV définit une variable d'environnement persistante ; YARN_CACHE_FOLDER sera utilisée par les commandes yarn ultérieures.",
-    "79": "Le mount type=cache avec uid et gid lie le cache yarn à cet utilisateur spécifique, préservant le cache entre les builds tout en respectant les permissions.",
-    "81": "yarn install --immutable --frozen-lockfile installe exactement les versions du fichier lock sans mise à jour ; --prefer-offline utilise d'abord le cache local.",
-    "82": "yarn add sharp installe le plugin d'optimisation d'images Sharp pour la plateforme linux x64, requis par Docusaurus pour traiter les images.",
-    "85": "USER bascule du contexte root vers OS_USERNAME pour les étapes suivantes, renforçant la sécurité en exécutant la plupart des opérations sans privilèges root."
+    "1": "La première ligne indique à Docker d'utiliser la version 1.6 de la syntaxe Dockerfile, qui déverrouille des fonctionnalités avancées comme les cache mounts utilisés plus tard dans ce fichier.",
+    "8": "ARG définit une variable de construction qui peut être passée au moment du build — ici, l'UID de l'utilisateur du système d'exploitation, qui détermine l'identifiant numérique de l'utilisateur créé.",
+    "19": "On redéclare APP_HOME après le FROM parce que les arguments de construction ne traversent pas les stages automatiquement — il faut les redéclarer pour qu'ils restent accessibles.",
+    "25": "Le mount type=cache fait en sorte que Docker conserve les listes de paquets d'apt-get entre les builds au lieu de les télécharger à chaque fois, ce qui accélère les reconstructions.",
+    "38": "git config --global --add safe.directory ajoute le répertoire du projet à une liste de confiance de Git, sinon Git refuserait de travailler dans des répertoires qui ne sont pas la propriété de l'utilisateur actuel.",
+    "48": "Cette ligne écrit une règle dans sudoers qui permet à l'utilisateur node d'exécuter n'importe quelle commande avec sudo sans entrer de mot de passe.",
+    "53": "mkdir -p crée les répertoires nécessaires pour que VSCode puisse stocker ses extensions et ses données de configuration dans le conteneur.",
+    "60": "On configure HISTFILE pour que l'historique bash de l'utilisateur soit sauvegardé dans son répertoire personnel au lieu d'être perdu à la fermeture du conteneur.",
+    "66": "PS1 personnalise le prompt du terminal avec une baleine emoji, le nom d'utilisateur en cyan, et le chemin courant, pour une meilleure lisibilité.",
+    "71": "ENV YARN_CACHE_FOLDER définit une variable d'environnement permanente qui indique à Yarn où stocker ses caches, ce qui améliorera la vitesse des installations futures.",
+    "79": "Le mount type=cache avec uid et gid spécifiés fait en sorte que le dossier cache de Yarn est géré par Docker et appartient au bon utilisateur pendant l'exécution.",
+    "81": "--immutable --frozen-lockfile garantit que yarn install utilise les versions exactes du fichier verrou sans les modifier, assurant la reproductibilité entre les builds."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:24:52.910Z",
-    "hash": "e2236066d305546d9a09702ddf56726ff9de1ec9",
+    "judged": "2026-12-27T23:22:13.230Z",
+    "hash": "a7bb4648c01fded9f7261f820cd5f585ff7a4041",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "25": {
-        "verdict": "wrong",
-        "reason": "A cache mount is not a path from the host system; it is a Docker build-cache volume persisted between builds and not committed to the image layer."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,21 +1,20 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:57:59.888Z",
+  "generated": "2026-12-27T23:10:18.518Z",
   "source": "pyproject.toml",
   "sourceHash": "5704fa54715e15555f55dde0c664a3aa99da7d1c",
   "lang": "toml",
   "textLang": "fr",
-  "summary": "Ceci est un fichier de configuration TOML pour un paquet Rust. Il définit les métadonnées de base du projet : son nom est « example » et sa version est « 0.1.0 ». Ces informations sont essentielles pour identifier et distribuer le paquet.",
+  "summary": "Ce fichier définit les métadonnées de base d'un projet Python. Il déclare que ce paquet s'appelle example et qu'il est actuellement à la version 0.1.0.",
   "explanations": {},
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:21:34.391Z",
-    "hash": "dd1edb39a01e965edac5b8d5d5caa268ed5cdf02",
+    "judged": "2026-12-27T23:34:54.686Z",
+    "hash": "bcf2f3b6fe2cdac542388d6fa50657e4dbb005ee",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The summary falsely claims this is a Rust package configuration, but pyproject.toml is a Python project configuration file (Rust uses Cargo.toml)."
+      "verdict": "ok"
     },
     "explanations": {}
   }

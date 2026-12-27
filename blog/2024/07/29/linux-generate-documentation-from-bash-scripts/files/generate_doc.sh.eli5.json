@@ -1,47 +1,52 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:35:29.931Z",
+  "generated": "2026-12-27T23:09:26.749Z",
   "source": "generate_doc.sh",
   "sourceHash": "0ffe80aba226b9e13654c49458a4c8f4c7926d08",
   "lang": "bash",
-  "summary": "This bash script automatically generates markdown documentation from shell script source code. It scans helper scripts in a directory, extracts specially-marked comment blocks (regions), converts them to markdown format, creates a table of contents, and generates individual documentation files with an auto-generated banner indicating they shouldn't be manually edited.",
+  "textLang": "en",
+  "summary": "This bash script automatically generates markdown documentation from bash helper scripts by scanning for specially formatted comment blocks. It finds all shell scripts in a helpers directory, extracts their public function documentation, converts it to markdown format with table of contents, and creates individual doc files plus a master readme that links them all together.",
   "explanations": {
-    "5": "This command finds the absolute path of the directory containing this script itself (not the directory where the script is being run from). It changes into that directory, suppresses error output, and captures the result with pwd.",
-    "38": "The 'local -n' syntax creates a nameref—a reference to another variable. So 'arr' becomes an alias pointing to whatever array name was passed as argument $1, letting us modify the original array.",
-    "41": "IFS (Internal Field Separator) is temporarily set to newline so the array elements are split by newlines instead of spaces. The sort command processes the array as multi-line input, then the results are stored in a new array.",
-    "85": "The '-r' flag makes the variable read-only, preventing accidental modification. This is a safety measure for variables that shouldn't change after being set.",
-    "91": "This sed command finds lines between the start and end tags (inclusive) and prints only those lines—it's extracting a block from the file.",
-    "131": "The '${2:-}' syntax means 'use argument 2 if provided, otherwise use an empty string.' The hyphen-colon provides a default value when the variable is unset.",
-    "178": "This sets startTag to argument 3 if provided, otherwise defaults to 'public function'. The '^' prefix means 'at the beginning of a line' in regex patterns used later with sed.",
-    "200": "mktemp creates a temporary file with a unique name and returns its path. This is safer than hardcoding a filename because it avoids conflicts.",
-    "254": "The sed command inserts text (the 'i' flag) at line 1 (before anything else) into the file. The backslash escapes allow literal newlines in the insertion.",
-    "316": "This uses the find command to locate all .sh files in the helpers subdirectory and stores the results as a newline-separated string (not yet an array).",
-    "330": "This bash parameter expansion replaces '%.sh' at the end of the filename with '.md'. The '%' means 'match at the end of the string.'",
-    "332": "Similarly, this replaces the first occurrence of '/helpers/' directory name with '/documentation/' to change where the output file goes.",
-    "406": "This removes Windows-style carriage returns (\\r) from the headings. The double slash means 'replace all occurrences,' making it compatible across Unix and Windows line endings.",
-    "422": "The '[[ ... =~ ... ]]' syntax tests if the heading string matches the regex pattern. If it matches, the BASH_REMATCH array gets populated with captured groups.",
-    "425": "BASH_REMATCH[1] gets the first captured group (text inside parentheses) from the regex—in this case, the slug text without the curly braces.",
-    "434": "This string replacement changes markdown heading syntax from '##' (level 2) to '#' (level 1), effectively promoting the heading level for the table of contents.",
-    "439": "Replaces each '#' with '* ' to convert markdown headings into bullet points. The space after the asterisk is important for markdown formatting.",
-    "440": "Replaces any remaining '#' characters with two spaces for indentation, creating nested list structure based on heading depth.",
-    "468": "The '<(...)' syntax is process substitution—it treats the output of printf as a file that the while loop reads from, line by line.",
-    "505": "Uses the '-r' read-only flag again for safety, and '${1:-[:space:]}' provides a default character class (any whitespace) if no argument is given.",
-    "506": "The sed pattern finds characters at the start of the line and removes them. The escaping with '\\%' prevents the '%' itself from being interpreted as a special character."
+    "5": "BASH_SOURCE[0] is the actual file being executed (not affected by sourcing), and dirname extracts its folder path. The cd and pwd ensure we get an absolute path even if the script is run from elsewhere.",
+    "38": "The 'local -n' creates a nameref (reference) to the array passed as argument, so modifications to 'arr' affect the original array variable passed in.",
+    "41": "This sorts the array elements by piping them (separated by newlines) through the sort command, then captures the sorted output back into a new array. The shellcheck disable suppresses a warning about word splitting that's intentional here.",
+    "87": "These define regex patterns used later with sed to find the start and end boundaries of documentation blocks in the script files.",
+    "91": "The sed command finds all lines from a line matching startTag to a line matching endTag (inclusive), including everything between them.",
+    "131": "The '${2:-}' syntax means 'use the second argument if provided, otherwise use an empty string'. This provides an optional parameter with a default value.",
+    "138": "The 'date +\"%A, %B %d, %Y, %T\"' runs the date command and formats it as day name, full month name, day, year, and time.",
+    "141": "This calls another function passing the constructed multi-line header string (separated by literal newline characters represented as \\n).",
+    "178": "The '${3:-# region - public function}' provides a default value for the third parameter. The '^' anchors the regex pattern to match only at line start.",
+    "182": "generateScript reads the function's second argument, or an empty string when there is none. Note that createTOC, above, reads that same second argument.",
+    "200": "mktemp creates a secure temporary file and outputs its path. This file will store the generated documentation before displaying it.",
+    "208": "The double brackets [[ ]] are bash's extended test syntax, more flexible than [ ]. This checks if the createTOC variable equals the string 'true'.",
+    "214": "The '>>' operator appends output to the file (doesn't overwrite), so each echo adds another section to the growing documentation.",
+    "254": "The 'sed -i' modifies the file in place and '1 i' means 'at line 1, insert'. Bash turns the double backslash into a single one, which sed's insert command expects, and replaces $2 with the text of the banner.",
+    "316": "The command substitution $(...) captures all .sh filenames found in the helpers directory into arrFiles as a single string with newlines between filenames.",
+    "319": "This passes the array name 'arrFiles' (without the $) to the sort function, which sorts it and returns the sorted result back into the same variable.",
+    "322": "The $'\\n' syntax allows literal newline characters in bash strings. This initializes the readme variable with a heading followed by an actual newline character.",
+    "330": "The '${filename/%.sh/.md}' syntax replaces '.sh' at the end of filename with '.md'. The first / means 'replace one occurrence', // would mean 'replace all'.",
+    "341": "This concatenates the readme string with a newline character and then a new list item, building up a markdown link to each generated documentation file.",
+    "406": "The '${variable//pattern/replacement}' removes all carriage return characters (\\r) from the end of lines, normalizing Windows-style line endings to Unix style.",
+    "411": "The 'while IFS= read -r heading' loop reads the headings variable line by line. Setting IFS= prevents stripping leading/trailing whitespace.",
+    "422": "The '[[ $heading =~ $pattern ]]' checks if the heading string matches the regex pattern. BASH_REMATCH is an array containing the matched groups.",
+    "425": "BASH_REMATCH[1] is the first captured group from the regex (the part inside the parentheses), which is the slug text between the braces.",
+    "434": "The '${heading//pattern/replacement}' replaces all occurrences of '## ' with '# ', converting markdown h2 headings to h1 for use in the table of contents.",
+    "439": "This replaces each '#' character with '/*' (a space and bullet point), and line 440 replaces remaining '#' with extra spaces for proper indentation levels.",
+    "462": "The string::trim function removes leading and trailing whitespace from the title so it displays cleanly in the table of contents.",
+    "505": "The 'local -r char' creates a readonly variable. The '${1:-[:space:]}' uses the first argument if provided, otherwise defaults to the character class for any whitespace.",
+    "506": "This sed command removes all characters matching 'char' from the beginning of the input. The % delimiters are used instead of / to avoid conflicts if char contains /.",
+    "578": "This long pipeline chains multiple sed commands, each removing or transforming different types of characters to create the slug, then converts to lowercase and removes excess dashes.",
+    "615": "This pipes the input through ltrim first to remove left whitespace, then through rtrim to remove right whitespace, effectively trimming both sides."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:53:53.341Z",
-    "hash": "ee62b8b91c0757d8d448d24b2f5b194daf70eff7",
+    "judged": "2026-12-27T23:33:06.551Z",
+    "hash": "11a4deec10da609834d6f8f9021dc94744be8f6a",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "439": {
-        "verdict": "wrong",
-        "reason": "The pattern uses a single #, not //, so it replaces only the first # in the string, not each #."
-      }
-    }
+    "explanations": {}
   }
 }

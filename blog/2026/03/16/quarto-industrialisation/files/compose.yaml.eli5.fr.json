@@ -1,27 +1,26 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:02:47.907Z",
+  "generated": "2026-12-27T23:10:52.981Z",
   "source": "compose.yaml",
   "sourceHash": "73d4bfa74dbc80cbbccc12287a0e39f685e31146",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit un service nommé 'docs' qui construit une image à partir du répertoire courant, monte le workspace local pour le développement, expose le port 4242, configure les variables d'environnement Python, et lance un script de prévisualisation en arrière-plan.",
+  "summary": "Ce fichier Docker Compose définit un service nommé 'docs' qui construit une image à partir du répertoire courant, monte le code source en volume pour permettre les modifications en direct, expose le port 4242, configure la variable d'environnement PYTHONPATH pour accéder aux scripts, puis lance un conteneur qui rend le script preview.sh exécutable et reste actif indéfiniment.",
   "explanations": {
-    "3": "build: . signifie que Docker doit construire l'image en utilisant le Dockerfile présent dans le répertoire courant.",
-    "5": "Le volume -. :/workspace mappe le répertoire courant de ta machine dans le conteneur à /workspace, ce qui te permet de modifier les fichiers localement et de voir les changements immédiatement.",
-    "7": "Relie le port 4242 de votre machine au port 4242 du conteneur : l'application s'ouvre sur http://localhost:4242.",
-    "9": "PYTHONPATH=/workspace/scripts dit à Python où chercher les modules à importer, dans ce cas le dossier scripts du workspace.",
-    "11": "chmod +x rend le fichier preview.sh exécutable, puis sleep infinity garde le conteneur actif indéfiniment plutôt que de le fermer après exécution."
+    "3": "build: . indique à Docker Compose de construire l'image en utilisant le Dockerfile présent dans le répertoire courant.",
+    "5": "Le volume . :/workspace monte le répertoire courant de ta machine dans le chemin /workspace du conteneur, ce qui permet de voir les changements locaux immédiatement.",
+    "7": "Le mappage 4242:4242 expose le port 4242 du conteneur sur ta machine locale sous le même numéro, rendant l'application accessible sur localhost:4242.",
+    "9": "PYTHONPATH=/workspace/scripts configure le chemin de recherche de Python pour qu'il trouve automatiquement les modules dans le dossier scripts du conteneur.",
+    "11": "sleep infinity garde le conteneur actif indéfiniment au lieu de s'arrêter immédiatement après le démarrage, ce qui te permet d'exécuter d'autres commandes à l'intérieur."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:30:41.475Z",
-    "hash": "a57ec15da096fc6400f3abd91ff82d1e3e3ddf6a",
+    "judged": "2026-12-27T23:23:41.916Z",
+    "hash": "66b90ed826774a7d1a2a3208890f9e75236a83e0",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The command does not launch preview.sh; it only makes it executable with chmod +x and then runs sleep infinity."
+      "verdict": "ok"
     },
     "explanations": {}
   }

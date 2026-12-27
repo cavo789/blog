@@ -1,47 +1,48 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-17T09:31:19.996Z",
+  "generated": "2026-12-27T23:12:37.966Z",
   "source": "index.cjs",
   "sourceHash": "361d99260b6181ed4b15304c7ebdfa5c0162adad",
   "lang": "javascript",
-  "summary": "This Docusaurus plugin creates plain-Markdown mirrors of blog posts and builds searchable indexes (llms.txt files) so readers and LLMs can access article content without needing React or the interactive components in the HTML version. It finds all published posts, converts MDX to Markdown, writes the mirrors next to their URLs, and generates a site-wide index plus per-series bundles—handling multiple locales by preferring translated versions when they exist.",
+  "textLang": "en",
+  "summary": "This Docusaurus plugin creates plain-text Markdown mirrors of blog articles and builds searchable indexes for LLMs and readers. It runs after the site builds, finds all published blog posts, converts them from MDX to plain Markdown, writes each one next to its HTML page, and generates two index files: a site-wide index and per-series bundles. The plugin handles translations by preferring translated content when available and only indexing articles that actually got published routes.",
   "explanations": {
-    "32": "fs.readdirSync() returns file/folder entries from a directory, and withFileTypes: true means each entry has an .isDirectory() method so we can tell files apart from folders.",
-    "35": "The three dots (...) spread operator unpacks the array returned by the recursive findPosts() call and adds each item individually to the found array, flattening nested results.",
-    "49": "This regex finds a lowercase letter or digit followed immediately by an uppercase letter (like 'camelCase') and inserts a hyphen between them (turning it into 'camel-Case').",
-    "52": "normalize('NFD') breaks accented characters into their base letter plus diacritics separately, then the next line removes those diacritics so 'café' becomes 'cafe'.",
-    "62": "If the post's frontmatter has a custom slug field, use it; otherwise derive the slug from the folder structure.",
-    "87": "We're calculating the path of the translation file that would correspond to this English blog post—same folder structure, but under the i18n directory instead.",
-    "89": "If a translated version of this post exists, use that file's content instead of the English version so the mirror and index show translated titles and body text.",
-    "99": "path.relative() gets the folder path relative to blog/, split() breaks it on path separators, then join('/') reassembles it using forward slashes (so Windows backslashes become normal slashes).",
-    "130": "We're normalizing the baseUrl to always end with a slash so we can safely concatenate it with other path segments without accidentally creating double slashes or missing slashes.",
-    "142": "If date is a Date object (which the YAML parser creates), slice the ISO string to get just the YYYY-MM-DD part; otherwise convert it to a string as-is.",
-    "215": "The spread operator converts the Map's values (which is an iterator) into an array, then sort() arranges posts alphabetically by title.",
-    "242": "new Date(a.date) - new Date(b.date) returns a negative, zero, or positive number, which sort() uses to order the posts from oldest to newest.",
-    "264": "We extract the current locale name from the i18n config passed by Docusaurus, falling back gracefully if it doesn't exist.",
-    "266": "Boolean() converts the condition to true only if we have a currentLocale AND it's not the same as the default locale—this tells us we're building a non-English version.",
-    "288": "collectTranslations() returns an object mapping locale names to sets of slugs that have been translated; we get the slugs for the current locale or an empty array if none exist.",
-    "292": "We extract the slug from the post's permalink using a regex (the part between '/blog/' and the trailing slash), then check if that slug was actually translated into this locale.",
-    "312": "This function normalizes a bare permalink into the full path including the locale's baseUrl, so `/blog/foo` becomes `/fr/blog/foo` for French builds.",
-    "315": "We strip trailing slashes from all the live routes Docusaurus generated, then store them in a Set for fast O(1) lookup when filtering posts.",
-    "336": "unknownComponents is a list of custom React components the MDX-to-Markdown converter couldn't fully convert; we collect all of them to warn the developer later.",
-    "348": "We construct the output file path by taking the post's permalink (like '/blog/my-post') and appending '.md', then converting it to a real file system path under outDir.",
-    "352": "Only posts that are not marked draft and not marked unlisted get added to the searchable index—everything else gets mirrored but hidden from the llms.txt catalog."
+    "30": "This recursively walks through directories to find all blog post files, checking each entry and diving into subdirectories.",
+    "32": "The `withFileTypes: true` option tells the function to return objects with file type info (like whether something is a directory) rather than just filenames.",
+    "47": "This function converts text into URL-safe slugs by converting camelCase to kebab-case, removing accents, and replacing spaces with hyphens.",
+    "49": "This regex finds spots where a lowercase letter or digit is followed by an uppercase letter, then reorders them with a hyphen in between (camelCase → kebab-case).",
+    "52": "The 'NFD' normalization breaks accented characters into their base character plus separate accent marks, then the regex removes those accent marks.",
+    "79": "This loads all blog posts, optionally reading translated versions from a separate i18n directory if one is provided.",
+    "87": "This calculates what the translated file path would be by taking the relative path from the English blog directory and joining it to the translation directory.",
+    "93": "The `front-matter` library extracts YAML metadata from the top of Markdown files, returning both the metadata object and the remaining body content.",
+    "99": "This creates a folder path relative to the blog root by removing the blog directory prefix, then converts Windows backslashes to forward slashes for consistency.",
+    "130": "This ensures the baseUrl always ends with a slash — if it doesn't, we add one — so concatenating URLs doesn't create double slashes or missing slashes.",
+    "142": "If the date is a Date object created by the YAML parser, this extracts just the YYYY-MM-DD portion using `slice(0, 10)` to avoid JavaScript's verbose date string format.",
+    "157": "This builds an invisible HTML comment containing the article's canonical URL and publish date, so anyone who copies the Markdown file knows where the original came from.",
+    "180": "This creates a Map where each key is a tag name and each value is the array of posts with that tag, grouping posts by their category.",
+    "213": "The spread operator converts the Map keys to an array, then `sort()` alphabetizes them so the index displays tags in a consistent order.",
+    "228": "This writes one text file per series containing all articles in that series concatenated together, returning metadata about which series were actually written.",
+    "242": "This sorts articles by date using `new Date()` to convert date strings into comparable Date objects, then subtracts them (earlier minus later gives negative numbers).",
+    "264": "This reads the locale being built (like 'fr' for French) from the i18n context. The ?. gives undefined instead of an error when there is no i18n context.",
+    "266": "A `Boolean()` call converts the entire expression into true/false: true only if we have a locale AND it's different from the default.",
+    "288": "This calls a helper function to get a map of which articles have been translated into each locale, then extracts just the ones for the current locale as a Set.",
+    "292": "This regex extracts the article slug from a permalink like `/blog/my-article/` by grabbing whatever's between `/blog/` and the optional trailing slash.",
+    "309": "This normalizes the baseUrl to always end with a slash, mirroring the same logic used elsewhere to avoid inconsistent URL concatenation.",
+    "312": "This helper prepends the locale's baseUrl to any bare permalink so we can compare it against Docusaurus's route list, which includes the locale prefix.",
+    "315": "This removes trailing slashes from all Docusaurus route paths so they match the normalized permalinks when compared.",
+    "331": "The `mdxToMarkdown` function is called with the post's raw content and metadata about where its files are located, so it can resolve image paths correctly.",
+    "336": "Any component names that don't have explicit conversion rules are collected here, then reported as a warning so the team knows what to add rules for.",
+    "352": "Only published (non-draft, non-unlisted) articles are added to the indexable list; the mirrors are still written but hidden from the main index."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:56:52.270Z",
-    "hash": "10d3d71edde30c1475e06a826e81b7ce8f61bb4e",
+    "judged": "2026-12-27T23:37:55.856Z",
+    "hash": "f54bf69f15ff74eb4f801dc9187d143abb32af2c",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "215": {
-        "verdict": "wrong",
-        "reason": "byTag.get(tag) returns an array, not a Map values iterator; the spread copies that array."
-      }
-    }
+    "explanations": {}
   }
 }

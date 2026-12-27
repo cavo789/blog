@@ -1,27 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:20:13.159Z",
+  "generated": "2026-12-27T23:08:25.285Z",
   "source": ".part21.htaccess",
   "sourceHash": "ea3fe918a8a8059b18633d61090a92e6c59fbf38",
   "lang": "htaccess",
-  "summary": "This .htaccess rule tells the web server to permanently redirect all traffic from the current site to a new domain. Anyone visiting the old site will be automatically sent to the new location, and search engines will update their records accordingly.",
+  "textLang": "en",
+  "summary": "This redirects all traffic from the current website to a new domain permanently. Any visitor to the root of this site will be automatically sent to the new site's homepage, and search engines will update their records to point to the new location instead of the old one.",
   "explanations": {
-    "1": "301 means a permanent redirect — search engines will transfer the old site's reputation to the new URL. The forward slash catches all pages on this domain and sends them to the new site's homepage."
+    "1": "301 is a permanent redirect status code, telling browsers and search engines that this move is permanent. The forward slash means 'everything at this site', and it all gets sent to the new URL."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:26:12.773Z",
-    "hash": "88b62ed7162b3b3641a84ac8eabbdf28e898a6b3",
+    "judged": "2026-12-27T23:13:28.516Z",
+    "hash": "599a45c6a34c1975b30c82ffff609a9c7d046b6d",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "1": {
-        "verdict": "wrong",
-        "reason": "Apache Redirect 301 / https://www.newsite.com/ preserves the requested path suffix, e.g. /about goes to https://www.newsite.com/about, not always to the homepage."
-      }
-    }
+    "explanations": {}
   }
 }

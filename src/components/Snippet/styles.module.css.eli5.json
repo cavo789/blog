@@ -1,46 +1,37 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-19T15:13:06.934Z",
+  "generated": "2026-12-27T23:12:59.335Z",
   "source": "styles.module.css",
   "sourceHash": "de4b18f490ddcc56b7a76979578349f20b88a215",
   "lang": "css",
   "textLang": "en",
-  "summary": "This CSS stylesheet styles code snippet components with language-specific branding. It creates a consistent dark code display area, a collapsible toolbar with language logos and brand colors, and optional line-by-line annotations (ELI5 mode). The key innovation is that each language now declares a single --lang-color variable that drives the toolbar underline, logo color, and focus ring, rather than repeating the color across multiple rules.",
+  "summary": "This CSS stylesheet styles code snippet components with language-specific brand colors. It handles three different rendering paths (ELI5 annotations, native code blocks, and plain text) by giving them all a unified dark background, and uses CSS custom properties to apply language colors consistently to borders, icons, and focus states. The file also includes extensive styling for expandable peek mode, copy buttons, and tooltips for annotated code.",
   "explanations": {
-    "42": "The 'composes' syntax (from CSS Modules) means this class inherits all the styles from the 'mk-surface' class defined elsewhere, then adds its own rules on top.",
-    "74": "The :last-child selector targets the very last element inside .snippet_inner and removes its bottom margin so it doesn't create extra spacing at the end.",
-    "80": "The :has(pre) selector checks if this element contains a <pre> tag anywhere inside it; if so, removes the padding because the <pre> will provide its own.",
-    "94": "The !important flag forces these background colors to transparent, overriding any background colors that Prism (the syntax highlighter) or other libraries tried to set.",
-    "108": "This uses rgba() with four values: red, green, blue, and alpha (transparency). The 0.06 means 6% opaque white over the dark background.",
-    "125": "This sets a CSS custom property (variable) that starts at 0 degrees; it will be changed to 180 degrees when the button opens to rotate the chevron icon.",
-    "137": "The comma after var(--lang-color, var(--mk-primary)) provides a fallback: if --lang-color isn't defined on this element, use --mk-primary instead.",
-    "164": "This applies the rotation value stored in --chevron-rotation to the chevron element; the transition on line 163 makes it animate smoothly over 0.3 seconds.",
-    "186": "This calculates the max height by taking the number of lines to show, multiplying by line-height (1.6) and font size (0.85rem), then adding padding. It ensures the peek window cuts between lines, not through text.",
-    "199": "This creates a fade effect at the bottom: starts transparent at the top and becomes the code background color by 85% down, signaling there's more content below.",
-    "271": "If --lang-color isn't defined on the element, fall back to --mk-n-500 (a neutral gray), so logos always have a color even without a language-specific class.",
-    "282": "This adds a subtle dark shadow to light-colored logos so they're visible against the light sand-colored toolbar without changing the actual brand color.",
-    "300": "This is the base rule for all variant classes: set a default neutral color and a 3px colored border on top, which any specific language class can override.",
-    "422": "border-radius: 0 0 ... means the top corners are sharp (0 radius) but the bottom corners are rounded using the --mk-radius-md variable.",
-    "439": "white-space: pre preserves all whitespace and line breaks exactly as written, preventing the browser from collapsing multiple spaces into one.",
-    "471": "This uses rgba with green channel (147), blue channel (183), red channel (100), and alpha 0.14; it creates a subtle green tint for the badge background.",
-    "523": ":where() removes the specificity that this selector would normally add, so the button's own :hover rule on line 512 always wins when you hover over it.",
-    "536": "min(270px, 90vw) returns whichever is smaller: 270 pixels or 90% of the viewport width, so the tooltip shrinks on mobile without getting cut off.",
-    "548": "translateY moves the tooltip up by its own height (100%) plus 8 pixels of gap, positioning it above the badge."
+    "42": "The 'composes' keyword pulls in the 'mk-surface' global class styles, then adds or overrides them with the rules below — it's a way to inherit and extend shared component styles.",
+    "80": "The ':has(pre)' selector targets a .snippet_inner that contains a <pre> tag somewhere inside it; when it does, we remove the padding because the <pre> brings its own.",
+    "86": ":global() tells the CSS-in-JS system to treat these selectors as literal global class names instead of scoped ones, so they match Docusaurus and Prism's auto-generated classes.",
+    "94": "The '!important' flag forces transparency even if other stylesheets try to give these elements a background color — necessary because we're competing with Prism's default light theme.",
+    "108": "rgb(255, 255, 255, 0.06) is white with 6% opacity (the fourth number), creating a barely-visible semi-transparent white layer on a dark background.",
+    "137": "The outline uses --lang-color if it's defined on a variant class, otherwise falls back to --mk-primary; the outline-offset of -2px pulls the outline inward so it doesn't expand the button.",
+    "149": "Same as line 42 — 'composes' pulls in the 'mk-eyebrow' global styles, adding the visual treatment of a small label.",
+    "164": "This applies the CSS custom property --chevron-rotation (set elsewhere, like line 125 or 133) to rotate the chevron icon smoothly.",
+    "186": "This calculates max-height dynamically: --peek-lines (a number set by JavaScript) times 1.6 (the line-height) times 0.85rem (the font size) plus 1.75rem for padding — so the window always cuts between lines, not through text.",
+    "199": "linear-gradient creates a fade effect that goes from fully transparent at the top to the code background color by 85% down, creating a visual hint that content continues below.",
+    "271": "The color property uses --lang-color (the language's brand color) if set on a variant class, otherwise --mk-n-500 (a neutral gray).",
+    "300": "This sets a default --lang-color for all variant classes; individual language classes below override it with their own color values.",
+    "418": "var(--ifm-code-font-size, 0.875rem) means use the global --ifm-code-font-size variable if it exists, otherwise fall back to 0.875rem.",
+    "471": "rgb(147, 183, 100, 0.14) is a greenish color at 14% opacity, used as the background tint for the annotation badge.",
+    "520": ":where() is a wrapper that lets you write a selector without increasing its specificity, so the more-specific button:hover rule above still wins."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:02:49.148Z",
-    "hash": "083ac52cfcf26f38fbbbec6c50ac96208b6f8bfa",
+    "judged": "2026-12-27T23:30:38.850Z",
+    "hash": "65bba9dba67dc6ec18aecadfe33cb7713411b85f",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "471": {
-        "verdict": "wrong",
-        "reason": "The explanation swaps the channels: rgb(147, 183, 100) is red 147, green 183, blue 100, not green 147, blue 183, red 100."
-      }
-    }
+    "explanations": {}
   }
 }

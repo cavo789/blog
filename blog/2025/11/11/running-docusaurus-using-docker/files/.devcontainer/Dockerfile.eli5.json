@@ -1,42 +1,35 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:59:18.827Z",
+  "generated": "2026-12-27T23:10:31.432Z",
   "source": "Dockerfile",
   "sourceHash": "69ce2e26ffa78ef2039c821223f42af970d47218",
   "lang": "docker",
-  "summary": "This Dockerfile sets up a development container for a Docusaurus blog project with Node.js. It starts from a custom base image, installs essential tools and Git, configures passwordless sudo for the node user, sets up VSCode server integration for remote development, customizes the bash shell with history and a styled prompt, and installs project dependencies using Yarn with caching for faster rebuilds.",
+  "textLang": "en",
+  "summary": "This Dockerfile sets up a development container for a Docusaurus blog project with Node.js. It starts from a custom base image, installs system tools and Git, configures a non-root user with sudo access and VSCode support, customizes the shell environment, and installs project dependencies using Yarn with caching for faster rebuilds.",
   "explanations": {
-    "1": "This special comment tells Docker to use version 1.6 of the Dockerfile syntax, which includes modern features like cache mounts that make rebuilds faster.",
-    "8": "ARG creates a build-time variable that can be passed in when building the image; this one sets the user ID to 1002, which will be used later to create a non-root user.",
-    "16": "This pulls a pre-built image called 'blog-docusaurus' that already has Node.js and Docusaurus dependencies installed, saving time instead of installing everything from scratch.",
-    "19": "We re-declare APP_HOME here because build arguments don't automatically carry over between stages, so we need to remind Docker what APP_HOME should be for the rest of this Dockerfile.",
-    "25": "The --mount flags tell Docker to cache the apt package lists and cache directories, so if you rebuild the image, it won't re-download packages you already have.",
-    "27": "The 'set -eux' command makes bash exit on errors, print each command before running it, and treat undefined variables as errors—all safety measures to catch problems early.",
-    "38": "This tells Git to trust the application directory, preventing warnings when running Git commands inside the container later.",
-    "48": "We're writing a sudoers configuration file that lets the node user run any command with sudo without needing to enter a password.",
-    "49": "The chmod 0440 sets very restrictive permissions on the sudoers file—this is a security requirement, as sudoers files must have specific permissions or sudo will refuse to read them.",
-    "53": "We're creating directories where VSCode's remote server extension will store its files, extensions, and metadata for remote development.",
-    "60": "We're appending configuration to .bashrc so that bash history gets saved to a file, making command history persistent across container restarts.",
-    "67": "This customizes the bash prompt to show a Docker whale emoji, the current username, and working directory in a colored format for better readability during development.",
-    "71": "We're setting an environment variable that tells Yarn where to cache downloaded packages, so future yarn installs can reuse those files instead of re-downloading.",
-    "79": "The --mount flag with uid and gid parameters mounts the Yarn cache folder with the correct ownership, so the node user can read and write to it without permission issues.",
-    "81": "The --immutable and --frozen-lockfile flags ensure we install exact versions from the lock file; --prefer-offline uses cached packages when possible to speed things up.",
-    "82": "We're installing Sharp, a native image processing library that Docusaurus needs to optimize images; the platform and arch flags ensure we get the Linux 64-bit version."
+    "1": "This special comment tells Docker to use an advanced version of the Dockerfile syntax that enables features like cache mounts, which help speed up rebuilds by not re-downloading the same packages.",
+    "16": "Instead of using an official Node.js image, this uses a custom image called 'blog-docusaurus' that was pre-built with Docusaurus and its dependencies already installed.",
+    "19": "ARG declarations need to be repeated after FROM because arguments only exist during the build stage before that point; this re-declares it so it's available in the current stage.",
+    "22": "Switching to the root user is necessary because only root can install system packages and configure system-wide settings like sudoers permissions.",
+    "25": "These cache mount options tell Docker to keep the apt package lists and cache between builds, so if you rebuild the image, it doesn't have to re-download every package.",
+    "27": "The 'set -eux' makes the shell stop immediately if any command fails, print each command before running it, and treat undefined variables as errors — this helps catch problems early.",
+    "38": "This Git config prevents warnings when Git operations run inside the container on this directory; without it, newer Git versions complain about running in directories you don't own.",
+    "48": "This creates a sudoers configuration file that lets the node user run sudo commands without typing a password, useful for development tasks that need elevated privileges.",
+    "53": "These create the directories where VSCode will store extensions and remote server files when you connect to this container from your local VSCode.",
+    "56": "This changes ownership so the node user owns these VSCode directories, otherwise the user wouldn't have permission to write files there.",
+    "67": "This customizes the terminal prompt to show a whale emoji, the current username, and working directory in colors — purely cosmetic but makes the devcontainer feel polished.",
+    "71": "This environment variable tells Yarn where to store downloaded packages so they persist and can be reused, rather than downloading them fresh each time.",
+    "79": "This cache mount lets Yarn reuse its downloads between builds. The uid and gid parameters make the node user the owner of the cache folder, so that user is allowed to write in it."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:25:00.055Z",
-    "hash": "1d94c2f510fd729626912e4cf5df82eaa61b7f29",
+    "judged": "2026-12-27T23:35:00.048Z",
+    "hash": "353307a7639fb549caaf4afe252673b438616dad",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "8": {
-        "verdict": "wrong",
-        "reason": "OS_USERID is never used to create a user in this file; it is only used later as the uid for the Yarn cache mount on line 79."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,47 +1,34 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T19:23:18.996Z",
+  "generated": "2026-12-27T23:09:44.677Z",
   "source": "Dockerfile",
   "sourceHash": "3a946db3a76fa0791c13c4ffb03e0d632883f892",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile crée une image Docker pour une application Python en deux étapes. D'abord, une image de base installe Python 3.13-slim, les dépendances Linux et Python, puis configure l'environnement. Ensuite, une image de développement ajoute un utilisateur dédié, configure VS Code Server pour le développement à distance, et personnalise le shell bash avec un historique persistant.",
+  "summary": "Ce Dockerfile construit une image Docker pour une application Python en deux étapes. D'abord, il crée une image de base qui installe Python 3.13, les dépendances Linux nécessaires et les dépendances Python depuis un fichier requirements.txt. Ensuite, il étend cette image pour créer un environnement de développement avec un utilisateur non-root configuré, VSCode server support, et un historique bash persistant.",
   "explanations": {
-    "7": "ARG déclare une variable de build (disponible lors de la construction) qui sera réutilisée dans le Dockerfile pour le chemin de l'application.",
-    "17": "FROM base récupère l'image précédemment définie et crée un nouveau stage nommé 'base' — une étape intermédiaire du build multi-stage.",
-    "20": "ENV définit une variable d'environnement permanente dans le conteneur ; PYTHONDONTWRITEBYTECODE=1 empêche Python de créer des fichiers .pyc (fichiers compilés en cache).",
-    "24": "PYTHONUNBUFFERED=1 fait que Python écrit immédiatement les logs sur stdout/stderr au lieu de les mettre en mémoire tampon, essentiel pour voir les logs en temps réel dans Docker.",
-    "27": "WORKDIR définit le répertoire courant pour les commandes suivantes ; c'est là où les fichiers et commandes RUN s'exécuteront.",
-    "30": "RUN --mount=type=cache crée un mount de cache : le dossier /var/cache/apk persiste entre les builds pour accélérer les reconstructions suivantes.",
-    "32": "printf avec les codes ANSI affiche du texte coloré (violet ici) pour les logs de build, rendant la sortie plus lisible.",
-    "45": "Le mount de cache /root/.cache/pip conserve les paquets téléchargés entre les builds ; le mount bind branche directement requirements.txt du système hôte sans le copier.",
-    "56": "FROM base AS development crée une nouvelle étape (stage) nommée 'development' basée sur l'image 'base' précédente.",
-    "65": "set -e -x configure bash pour arrêter à la première erreur (-e) et afficher chaque commande (-x) — utile pour déboguer les scripts de build.",
-    "76": "addgroup crée un groupe système avec un ID spécifique ; gid permet de synchroniser cet ID avec celui de l'hôte pour les permissions de volumes.",
-    "78": "adduser crée l'utilisateur du conteneur avec plusieurs options : --system pour un utilisateur système, --disabled-password sans mot de passe, --home pour son répertoire personnel.",
-    "88": "USER bascule vers cet utilisateur pour les commandes suivantes — toutes les exécutions ultérieures dans le conteneur se feront avec cet utilisateur non-root.",
-    "92": "Cette commande écrit dans .bashrc un PS1 (prompt bash personnalisé) qui affiche le nom du conteneur, l'environnement DEV, et l'utilisateur courant.",
-    "98": "SNIPPET crée une variable multilignes qui configure bash pour sauvegarder l'historique des commandes dans un fichier persistant à chaque commande.",
-    "101": "echo ajoute la configuration SNIPPET au .bashrc pour que ces paramètres soient chargés à chaque démarrage du shell."
+    "7": "ARG déclare une variable de build disponible pendant la construction — ici le chemin d'accueil de l'application dans le conteneur.",
+    "17": "FROM base selectionne l'image python officielle avec la version spécifiée, et donne à cette étape le nom 'base' pour pouvoir la réutiliser plus tard.",
+    "20": "Cette variable d'environnement empêche Python de générer des fichiers .pyc compilés, ce qui réduit la taille de l'image.",
+    "24": "Cette variable force Python à afficher immédiatement les logs au lieu de les mettre en mémoire tampon, essentiel pour voir les erreurs en temps réel.",
+    "30": "RUN --mount crée un montage cache temporaire pour /var/cache/apk afin d'accélérer les reconstructions ultérieures en réutilisant les paquets téléchargés.",
+    "31": "set -e -x arrête l'exécution au premier erreur et affiche chaque commande exécutée pour le débogage.",
+    "45": "Le montage cache pour /root/.cache/pip réutilise les paquets pip téléchargés précédemment, et le montage bind accède à requirements.txt sans le copier.",
+    "56": "FROM base AS development utilise l'image précédente comme point de départ et la nomme 'development' pour créer une variante spécialisée.",
+    "76": "addgroup crée le groupe avec l'ID de groupe donné. Il doit exister avant l'utilisateur, qui en fera partie.",
+    "78": "adduser crée un nouvel utilisateur système avec les options spécifiées : sans mot de passe, avec un home directory dédié, et l'ID utilisateur exact demandé.",
+    "92": "Cette commande ajoute une invite de commande personnalisée dans le fichier .bashrc de l'utilisateur, affichant le nom du conteneur et le statut DEV.",
+    "98": "SNIPPET stocke deux commandes bash qui configureront l'historique pour qu'il s'écrive après chaque commande dans un fichier persistant."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:01:45.174Z",
-    "hash": "66f0990b3a41158a58ba89f41641d8df3bdc1dc2",
+    "judged": "2026-12-27T23:34:08.386Z",
+    "hash": "878801a0f6d4c4d208e5c7c7dccee9c5fe860410",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "17": {
-        "verdict": "wrong",
-        "reason": "The line is FROM python:${DOCKER_PYTHON_VERSION} AS base, not FROM base; it creates the base stage from the Python image, not from a previously defined base image."
-      },
-      "98": {
-        "verdict": "wrong",
-        "reason": "SNIPPET is a single-line assignment, not a multiline variable."
-      }
-    }
+    "explanations": {}
   }
 }

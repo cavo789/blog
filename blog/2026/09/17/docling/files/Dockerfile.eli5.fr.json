@@ -1,44 +1,41 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-26T09:18:17.941Z",
+  "generated": "2026-12-27T23:11:43.359Z",
   "source": "Dockerfile",
   "sourceHash": "3dad807cf267d57709f18d9104af819e99fa5c65",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une image Docker pour exécuter Docling, un outil de traitement de documents. Il part d'une base Python Debian stable, installe les dépendances système nécessaires pour OpenCV et PyTorch, crée un utilisateur sans privilèges, télécharge les modèles d'IA localement, puis configure l'outil pour s'exécuter directement.",
+  "summary": "Ce Dockerfile construit une image Docker pour exécuter Docling, un outil de traitement de documents basé sur Python. Il configure un environnement sécurisé et optimisé avec les dépendances système nécessaires, les modèles de machine learning pré-téléchargés, et un utilisateur non-privilégié pour l'exécution. L'image est basée sur Python 3.12 avec Debian Trixie, et elle inclut les bibliothèques OpenCV et les outils d'OCR (reconnaissance optique de caractères) requis par Docling.",
   "explanations": {
-    "1": "Cette directive indique à Docker d'utiliser une syntaxe Dockerfile moderne (version 1) qui active des fonctionnalités avancées comme les cache mounts utilisés plus bas.",
-    "6": "FROM établit l'image de base : on utilise python:3.12 sur Debian trixie (la plus récente à ce moment) plutôt qu'une version flottante, pour éviter que les noms de paquets système ne changent de manière inattendue entre les versions Debian.",
-    "9": "PYTHONDONTWRITEBYTECODE désactive la création des fichiers .pyc (fichiers compilés Python), ce qui réduit la taille de l'image et améliore les performances lors de rebuilds.",
-    "10": "PYTHONUNBUFFERED force Python à afficher les logs immédiatement plutôt que de les mettre en mémoire, ce qui est crucial dans un conteneur où les logs tamponnés pourraient se perdre.",
-    "12": "DOCLING_ARTIFACTS_PATH défini ici sera utilisé plus tard pour indiquer à Docling où charger les modèles pré-téléchargés au démarrage.",
-    "16": "ARG crée un argument de build que tu peux surcharger avec --build-arg DOCLING_VERSION=X lors du docker build, sans avoir à modifier le Dockerfile.",
-    "22": "apt-get update rafraîchit l'index des paquets disponibles ; c'est toujours nécessaire avant apt-get install pour éviter des erreurs « package not found ».",
-    "23": "Le flag --no-install-recommends évite d'installer les paquets optionnels liés aux dépendances, ce qui réduit la taille de l'image.",
-    "26": "rm -rf /var/lib/apt/lists/* supprime le cache des paquets téléchargés, ce qui réduit considérablement la taille de la couche car ces fichiers ne seront jamais relus dans le conteneur.",
-    "32": "groupadd crée un groupe système avec un UID fixe ; cet UID ne doit pas correspondre au tien, car le script wrapper utilisera ton propre UID à l'exécution.",
-    "33": "useradd -m -s /usr/sbin/nologin crée l'utilisateur sans shell de connexion valide, l'empêchant de se connecter directement tout en lui permettant d'exécuter des processus.",
-    "42": "mount=type=cache,target=/root/.cache/pip persiste le cache pip entre les rebuilds sans l'inclure dans l'image finale, ce qui accélère les installations futures.",
-    "43": "La contrainte rapidocr<3.10 est nécessaire car la version 3.10 a supprimé une API que cette version de Docling utilise encore.",
-    "51": "docling-tools models download télécharge les modèles d'IA maintenant, pendant que le conteneur est writable et que tu as les droits root.",
-    "55": "chmod -R a+rX rend les modèles lisibles par tous tout en conservant la structure de répertoires, ce qui permet à l'utilisateur non-root de les charger à l'exécution.",
-    "61": "TRANSFORMERS_VERBOSITY=error réduit au silence les avertissements du framework Transformers sur les modèles, qui seraient autrement imprimés à chaque exécution.",
-    "62": "HF_HUB_DISABLE_PROGRESS_BARS=1 supprime les barres de progression du Hugging Face Hub si jamais un code tente de télécharger un modèle (bien que ce soit prévenu par la lecture seule)."
+    "1": "Cette directive indique au système BuildKit de Docker d'utiliser la version 1 du format Dockerfile, ce qui active des fonctionnalités avancées comme les montages de cache.",
+    "6": "FROM établit l'image de base comme point de départ; python:3.12-slim-trixie fournit Python 3.12 sur Debian Trixie, avec AS final permettant de référencer cette étape ultérieurement si plusieurs étapes existaient.",
+    "9": "PYTHONDONTWRITEBYTECODE=1 empêche Python de créer des fichiers .pyc (bytecode compilé) inutiles, réduisant la taille de l'image.",
+    "10": "PYTHONUNBUFFERED=1 fait que les sorties Python s'affichent immédiatement au lieu d'être mémorisées, utile pour voir les logs en temps réel dans les conteneurs.",
+    "11": "PIP_DISABLE_PIP_VERSION_CHECK=1 désactive le contrôle des mises à jour de pip au démarrage, ce qui accélère l'installation des paquets.",
+    "12": "DOCLING_ARTIFACTS_PATH définit où Docling stockera et cherchera les modèles au lieu d'essayer de les télécharger depuis le réseau à l'exécution.",
+    "16": "ARG crée une variable disponible uniquement pendant la construction; ici elle fixe la version de Docling à installer.",
+    "22": "Le && enchaîne les commandes de sorte que apt-get update s'exécute d'abord, puis install, puis le nettoyage; chaque commande doit réussir sinon la suivante n'exécute pas.",
+    "26": "rm -rf /var/lib/apt/lists/* supprime les listes de paquets téléchargées par apt-get, ce qui réduit la taille de la couche d'image.",
+    "32": "groupadd crée un groupe système appelé developer avec l'ID 1000; useradd crée ensuite un utilisateur du même nom dans ce groupe sans shell de connexion valide pour des raisons de sécurité.",
+    "42": "mount=type=cache,target=/root/.cache/pip persiste le cache pip entre les reconstructions sans l'inclure dans l'image finale, ce qui accélère les builds futurs.",
+    "43": "Les guillemets doubles évitent que le shell interprète les caractères spéciaux comme > et < ; ${DOCLING_VERSION} est, elle, bien remplacée par sa valeur.",
+    "51": "docling-tools models download télécharge les modèles d'IA utilisés par Docling et les stocke dans le chemin défini par DOCLING_ARTIFACTS_PATH.",
+    "55": "chmod -R a+rX rend les modèles lisibles et traversables par tous les utilisateurs (a+rX) de manière récursive (-R), permettant à l'utilisateur unprivileged de les lire.",
+    "61": "TRANSFORMERS_VERBOSITY=error réduit au silence les messages de la bibliothèque Transformers, en ne gardant que les erreurs réelles.",
+    "62": "HF_HUB_DISABLE_PROGRESS_BARS=1 désactive les barres de progression lors du téléchargement de modèles, éliminant le bruit dans les logs.",
+    "64": "WORKDIR /workspace définit le répertoire courant par défaut où les commandes exécutées dans le conteneur opèrent.",
+    "66": "USER developer bascule vers l'utilisateur unprivileged créé précédemment; toutes les commandes suivantes et le processus du conteneur utilisent ce compte.",
+    "69": "ENTRYPOINT [\"docling\"] configure le conteneur pour exécuter directement l'outil docling quand on le lance, sans passer par un shell."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:43:45.812Z",
-    "hash": "3a6d461bfa0783f8ef05237817976880b4e576f7",
+    "judged": "2026-12-27T23:36:23.827Z",
+    "hash": "76119869f4beff5719584cc6b507da4aa4210b8e",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "32": {
-        "verdict": "wrong",
-        "reason": "groupadd -g 1000 sets a fixed GID for the group, not a UID."
-      }
-    }
+    "explanations": {}
   }
 }

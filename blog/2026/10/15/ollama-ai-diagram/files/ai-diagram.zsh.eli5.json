@@ -1,39 +1,35 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-10-14T15:27:26.010Z",
+  "generated": "2026-12-27T23:11:50.266Z",
   "source": "ai-diagram.zsh",
   "sourceHash": "55dbfbb8b3319be9292a79439550f77418c8831d",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This script takes either a plain-English description or a file path and uses an AI model to generate a Mermaid diagram from it. It sends the input to an AI service with specific instructions about diagram structure, then extracts the fenced code block from the response and prints it in a format ready to paste into Markdown, along with a preview link.",
+  "summary": "This bash script defines an `ai-diagram` command that converts either a plain-English description or an existing file (like docker-compose.yaml) into a Mermaid diagram. It sends the input to a local AI model (Ollama) with specific instructions on how to structure the diagram, then formats the result as a fenced Mermaid code block ready to paste into Markdown, plus generates a preview link.",
   "explanations": {
-    "6": "AI_COMMANDS is an associative array storing help text for this command so other parts of the script can display it to users.",
-    "7": "AI_PARAMS registers that this command takes 'text' as a parameter type, likely used for command-line parsing or validation elsewhere.",
-    "58": "[[ -z \"$1\" ]] checks if the first argument is empty (zero length); if it is, the function can't proceed.",
-    "65": "[[ -f \"$1\" ]] tests whether the argument is an actual file that exists, as opposed to a description string.",
-    "66": "cat reads the entire file contents into the input variable so it can be sent to the AI model.",
-    "69": "This long string becomes instructions for the AI model, tailored differently based on whether the input is a config file or a description.",
-    "76": "If not a file, treat all remaining arguments as a single description string (joining them with spaces).",
-    "88": "_ollama_query is a helper function that sends the prompt to an AI model and returns the result; the || return 1 means if that fails, exit this function immediately.",
-    "99": "_ai_strip_fences is a helper that extracts just the Mermaid code block from the model's response, removing any extra text the model may have added.",
-    "101": "print -r -- outputs literally without interpreting escape sequences or adding newlines; this ensures the markdown fence prints exactly as written.",
-    "110": "This creates a shareable preview link by converting the diagram code to base64 format that mermaid.live can read from its URL hash.",
-    "111": "print -r -- ... >&2 sends the preview link to stderr (error stream) so it doesn't mix with the main markdown output if redirected to a file."
+    "6": "AI_COMMANDS is an associative array storing command metadata — this line registers the diagram command with its usage description so the system knows it exists.",
+    "7": "AI_PARAMS registers that this command accepts 'text' as its parameter type, telling the framework what kind of input to expect.",
+    "21": "The [[ ]] syntax is bash's conditional test — this checks if the first argument is exactly the string 'short' so we can print abbreviated help.",
+    "22": "print -- is used instead of echo to safely output the string without interpreting any special characters or flags that might be in the string.",
+    "53": "This checks if the user passed -h or --help as the first argument using bash pattern matching, so we can show help instead of running the command.",
+    "58": "This checks if $1 is empty (the user gave no input), so we can show an error message and exit early.",
+    "65": "This checks if $1 is a file path that exists, so we know whether to read from a file or treat the input as plain text.",
+    "69": "The hint variable holds instructions telling the AI model how to interpret the file content. It is a long quoted string that gets merged into the prompt.",
+    "76": "If the input isn't a file, $* concatenates all remaining arguments into a single string to treat the whole command line as a plain-English description.",
+    "88": "This calls a helper function _ollama_query with the prompt and captures its output, using || return 1 to exit with error if the function fails.",
+    "99": "This calls _ai_strip_fences to extract just the code block from the model's response, removing any extra text the model might have added around the fenced block.",
+    "101": "print -r outputs the string raw without interpreting backslashes or special characters, ensuring the triple backticks print literally.",
+    "110": "This encodes the diagram code as base64 for the mermaid.live URL — base64 | tr removes padding and converts URL-unsafe characters so the link works in a browser hash."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:46:13.815Z",
-    "hash": "9c7fa4c8a6bb1ca0551a2d13d79522e61aedf045",
+    "judged": "2026-12-27T23:36:43.060Z",
+    "hash": "66af093eeae6d54e43b7e7de00030a73d13704e5",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "101": {
-        "verdict": "wrong",
-        "reason": "print -r does not suppress newlines; print adds a trailing newline by default, -r only prevents backslash-escape interpretation."
-      }
-    }
+    "explanations": {}
   }
 }

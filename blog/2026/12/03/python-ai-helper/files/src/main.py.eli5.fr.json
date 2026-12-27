@@ -1,37 +1,34 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-04T08:06:25.231Z",
+  "generated": "2026-12-27T23:12:18.738Z",
   "source": "main.py",
   "sourceHash": "e540561aedf4f0bdc26d1c5c85bc2ad264764b31",
   "lang": "python",
   "textLang": "fr",
-  "summary": "Ce script est l'orchestrateur principal d'un agent de maintenance IA qui traite des fichiers Python pour générer automatiquement de la documentation et des tests unitaires. Il configure un client LLM via Ollama, parcourt les fichiers ciblés, et exécute les tâches de maintenance demandées via la ligne de commande ou un fichier de configuration YAML.",
+  "summary": "Ce script est l'orchestrateur principal d'un agent de maintenance IA qui traite des fichiers Python pour générer automatiquement des docstrings et des tests unitaires. Il configure un client Ollama pour utiliser un modèle d'IA, charge une configuration YAML optionnelle, puis itère sur les fichiers Python trouvés pour exécuter les tâches demandées via la ligne de commande ou le fichier de configuration.",
   "explanations": {
-    "20": "Le constructeur reçoit le dictionnaire de configuration et les arguments CLI parseés, puis initialise le logger et le client LLM qui communique avec le serveur Ollama.",
-    "26": "On récupère l'URL du serveur Ollama d'abord depuis la variable d'environnement OLLAMA_URL, sinon depuis le fichier config, sinon on utilise l'URL par défaut pointant vers l'hôte Docker.",
-    "32": "Cette méthode retourne une liste de chemins de fichiers Python à traiter, en gérant deux cas : un fichier unique ou tous les fichiers .py d'un répertoire (sauf ceux dans 'tests' ou nommés 'main.py').",
-    "41": "rglob('*.py') cherche récursivement tous les fichiers avec l'extension .py dans le répertoire et ses sous-dossiers.",
-    "58": "On détermine si le drapeau force est activé en regardant d'abord l'argument CLI, puis la configuration; cela force les mises à jour même si les fichiers existent déjà.",
-    "61": "On affiche le nom court du fichier s'il s'agit d'un fichier unique, sinon son chemin relatif pour plus de clarté dans les journaux.",
-    "67": "On vérifie si la tâche de docstring a été demandée soit via l'argument CLI --docstring, soit via la clé 'docstring' dans la section 'tasks' du fichier de config.",
-    "72": "On détermine si les tests générés doivent être exécutés après leur création en combinant le drapeau CLI --run-tests avec la config.",
-    "81": "divmod divise le temps écoulé par 60 pour obtenir les minutes et les secondes restantes, ce qui permet d'afficher un temps formaté lisible.",
-    "104": "yaml.safe_load() parse le fichier YAML en dictionnaire Python; le 'or {}' garantit une config vide si le fichier est invalide ou vide."
+    "20": "Le constructeur reçoit à la fois un dictionnaire de configuration et les arguments de la ligne de commande ; on stocke les deux pour accéder aux paramètres soit via CLI (qui prime), soit via le fichier YAML.",
+    "23": "setup() retourne un logger configuré ; on utilise l'opérateur or pour donner la priorité au flag verbose de la CLI, sinon on consulte la configuration YAML.",
+    "26": "os.getenv() cherche d'abord une variable d'environnement OLLAMA_URL, sinon utilise l'URL dans la config YAML, sinon recourt à une adresse Docker par défaut.",
+    "32": "Cette méthode prend un chemin et retourne soit une liste contenant ce fichier s'il existe, soit tous les fichiers .py du répertoire (en excluant tests/ et main.py), soit une liste vide si le chemin n'existe pas.",
+    "41": "rglob('*.py') cherche récursivement tous les fichiers .py dans root et ses sous-dossiers.",
+    "42": "On filtre les résultats pour exclure les fichiers dont le chemin contient 'tests' et ceux nommés 'main.py'.",
+    "58": "force_flag priorise le flag CLI --force ; s'il n'est pas défini, on regarde la clé force dans la config YAML.",
+    "61": "On calcule le nom à afficher : juste le nom du fichier s'il y avait un seul fichier passé, sinon le chemin relatif depuis la racine.",
+    "67": "On vérifie si la tâche docstring est activée soit via le flag CLI --docstring, soit via config.tasks.docstring.",
+    "72": "run_tests_flag priorise le flag CLI --run-tests ; en cas d'absence, on vérifie la config YAML à la clé tasks.run_tests.",
+    "81": "divmod(elapsed, 60) divise le temps écoulé en secondes pour obtenir (minutes, secondes restantes).",
+    "104": "yaml.safe_load() parse le contenu YAML du fichier ; on ajoute 'or {}' pour retourner un dict vide si le fichier YAML est vide ou nul."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:53:28.041Z",
-    "hash": "cde1e6ee408e61470b792608cae4bed9502c1fbb",
+    "judged": "2026-12-27T23:28:23.942Z",
+    "hash": "73ce5aa9749816185422827cafa81c2e93c2e7b8",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "104": {
-        "verdict": "wrong",
-        "reason": "yaml.safe_load raises an exception on invalid YAML instead of returning a falsy value, so 'or {}' only handles an empty file returning None."
-      }
-    }
+    "explanations": {}
   }
 }

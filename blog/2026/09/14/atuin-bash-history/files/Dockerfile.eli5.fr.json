@@ -1,35 +1,31 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T12:19:20.978Z",
+  "generated": "2026-12-27T23:11:35.712Z",
   "source": "Dockerfile",
   "sourceHash": "5f4a3ebfd10fbe8340f55e5e1af1c53cb0aabe2b",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile crée une image Ubuntu avec Atuin, un outil de gestion d'historique shell avancé. Il installe les dépendances système nécessaires, télécharge Atuin et son système de hooks bash-preexec, puis configure le shell interactif pour initialiser automatiquement Atuin avec un historique pré-rempli à des fins de démonstration.",
+  "summary": "Ce Dockerfile crée une image Ubuntu avec Atuin, un gestionnaire d'historique shell amélioré. Il installe les dépendances nécessaires, télécharge Atuin et son système de hooks bash-preexec, puis configure le shell interactif pour charger automatiquement Atuin avec un historique de démonstration pré-rempli.",
   "explanations": {
-    "3": "DEBIAN_FRONTEND=noninteractive supprime les invites interactives pendant l'installation des paquets, ce qui est essentiel dans un conteneur où on ne peut pas répondre aux questions.",
-    "6": "Le flag --no-install-recommends réduit la taille de l'image en installant uniquement les paquets explicitement demandés, sans leurs dépendances recommandées mais optionnelles.",
-    "13": "rm -rf /var/lib/apt/lists/* supprime les caches du gestionnaire de paquets après l'installation, ce qui économise plusieurs mégaoctets dans la couche d'image.",
-    "16": "curl -fsSL télécharge le fichier en silence (-s), en échouant complètement sur erreur (-f), et sans afficher la barre de progression (-S désactive la barre simple, mais -s la désactive aussi).",
-    "18": "Le pipe | envoie directement le contenu téléchargé à tar pour l'extraction, sans passer par le disque intermédiaire.",
-    "19": "atuin-*/atuin utilise un glob pour trouver le binaire peu importe le répertoire exact du dossier extrait (par exemple atuin-18.22.0/atuin).",
-    "33": "printf '%s\\n' crée une liste de lignes qui sont redirigées avec >> pour ajouter du texte au fichier .bashrc existant, ligne par ligne.",
-    "39": "CMD avec -i lance bash en mode interactif, ce qui active les invites et la coloration syntaxique même si le conteneur n'a pas de terminal TTY alloué."
+    "3": "DEBIAN_FRONTEND=noninteractive évite que l'installateur de paquets pose des questions interactives pendant la construction, ce qui pourrait bloquer le processus.",
+    "5": "Le && entre les commandes garantit que chaque étape suivante s'exécute seulement si la précédente a réussi.",
+    "6": "L'option --no-install-recommends réduit la taille de l'image en installant uniquement les paquets explicitement demandés, pas leurs dépendances optionnelles.",
+    "13": "rm -rf /var/lib/apt/lists/* supprime le cache des paquets téléchargés pour réduire la taille finale de l'image.",
+    "16": "curl -fsSL télécharge silencieusement (-s), sans barre de progression (-S pour afficher les erreurs), en échouant rapidement sur erreur (-f), et en suivant les redirects (-L).",
+    "18": "tar -xz extrait l'archive gzippée directement depuis la sortie de curl sans l'écrire d'abord sur le disque.",
+    "33": "printf '%s\\n' écrit chaque argument sur une ligne distincte, utilisé ici pour construire un script multi-ligne à ajouter au bashrc.",
+    "37": ">> ajoute le contenu à la fin du fichier .bashrc existant plutôt que de le remplacer.",
+    "39": "CMD définit la commande par défaut lancée au démarrage du conteneur : un shell bash interactif (-i)."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:43:18.014Z",
-    "hash": "ce3acce174411bdcb57761e7e2b08982afcde9c9",
+    "judged": "2026-12-27T23:26:01.798Z",
+    "hash": "209b3a2dcade4e40437ec608f3233e277b564087",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "16": {
-        "verdict": "wrong",
-        "reason": "-S does not disable a progress bar; it is --show-error, which shows error messages despite -s."
-      }
-    }
+    "explanations": {}
   }
 }

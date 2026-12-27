@@ -1,40 +1,33 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:35:58.594Z",
+  "generated": "2026-12-27T23:08:53.761Z",
   "source": "hangman_minify.php",
   "sourceHash": "cb596efa0880488d438d855e5fb0ce486d893dac",
   "lang": "php",
   "textLang": "fr",
-  "summary": "Ce script implémente un jeu du pendu en ligne de commande. Le joueur doit deviner les lettres d'un mot caché, en disposant d'un nombre limité de tentatives avant que le jeu ne se termine. Le programme affiche l'état du pendu, les lettres devinées et demande continuellement au joueur d'entrer une lettre jusqu'à la victoire ou la défaite.",
+  "summary": "Ce code implémente un jeu du pendu en ligne de commande. Il sélectionne un mot aléatoire, permet au joueur de deviner des lettres une par une, affiche l'état du dessin du pendu à chaque erreur, et se termine quand le joueur trouve le mot ou épuise ses 6 tentatives.",
   "explanations": {
-    "3": "La fonction ppms retourne un tableau de mots parmi lesquels le jeu en sélectionnera un au hasard.",
-    "10": "array_rand récupère une clé aléatoire du tableau passé en paramètre, permettant de choisir un mot au hasard dans la liste.",
-    "11": "Cette fonction affiche les différentes étapes du dessin du pendu selon le nombre d'erreurs, avec la dernière entrée du tableau étant le message d'erreur.",
-    "20": "La variable ppmb accumule progressivement les lettres devinées correctement entrelacées avec des traits de soulignement pour les lettres non devinées.",
-    "21": "Cette boucle parcourt chaque lettre du mot et la montre si elle a été devinée, sinon affiche un trait de soulignement à la place.",
-    "22": "La boucle principale du jeu initialise le mot à deviner, la liste des lettres devinées et le compteur d'erreurs à 6.",
-    "24": "Cette ligne longue gère l'entrée du joueur : elle vérifie qu'une seule lettre alphabétique a été entrée, qu'elle n'a pas déjà été devinée, l'ajoute à la liste et décrémente le compteur si la lettre n'existe pas dans le mot.",
-    "25": "On supprime les espaces du résultat affiché pour comparer uniquement les lettres, et si le mot complet est deviné, le joueur gagne et la boucle s'arrête.",
-    "26": "Cette condition vérifie si le compteur d'erreurs a atteint zéro, ce qui signifie que le joueur a perdu toutes ses tentatives."
+    "3": "La fonction retourne un tableau de mots parmi lesquels sera choisi le mot à deviner.",
+    "10": "array_rand() génère un index aléatoire dans le tableau, puis on retourne l'élément à cet index — c'est notre façon de piocher aléatoirement un mot.",
+    "11": "ppnc représente le nombre d'erreurs restantes (commence à 6), et ce tableau ppmc stocke les différentes étapes du dessin du pendu, plus un message pour les mauvaises réponses.",
+    "19": "PHP_EOL est une constante qui représente le caractère de fin de ligne, pour écrire une nouvelle ligne de manière portable entre Windows et Unix.",
+    "20": "Cette fonction affiche le mot en cours avec les lettres trouvées révélées et les lettres manquantes remplacées par des tirets.",
+    "21": "On boucle sur chaque caractère du mot; si la lettre a été devinée (elle est dans ppnt), on l'affiche, sinon on affiche un tiret.",
+    "22": "ppny est la fonction principale du jeu : elle choisit le mot, puis boucle tant qu'il reste des tentatives (ppnc > 0).",
+    "23": "ppnx affiche le dessin du pendu qui correspond au nombre de tentatives restantes.",
+    "24": "strpos() retourne false si la lettre n'existe pas dans le mot, ce qui signifie une mauvaise tentative, donc on décrémente le compteur d'erreurs.",
+    "25": "On supprime les espaces du mot affiché (qui contient des espaces de séparation) et on le compare au mot original; si c'est identique, toutes les lettres ont été trouvées.",
+    "26": "Si ppnc vaut 0, le joueur a perdu, donc on affiche le message de défaite avec le mot correct."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:04:10.019Z",
-    "hash": "fe644c343129ad44299e36755efff66d819a2f1b",
+    "judged": "2026-12-27T23:32:32.615Z",
+    "hash": "2ff4c4b6ef6192707f91100fdb2895d8f1117a36",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "22": {
-        "verdict": "wrong",
-        "reason": "$ppnc is initialized to 6 as the number of remaining attempts, not as a count of errors."
-      },
-      "26": {
-        "verdict": "wrong",
-        "reason": "$ppnc is the number of remaining attempts, so reaching 0 means no attempts remain, not that an error counter reached zero."
-      }
-    }
+    "explanations": {}
   }
 }

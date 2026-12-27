@@ -1,33 +1,29 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:29:55.440Z",
+  "generated": "2026-12-27T23:08:51.387Z",
   "source": "hangman_minify.php",
   "sourceHash": "cb596efa0880488d438d855e5fb0ce486d893dac",
   "lang": "php",
-  "summary": "This is a hangman game implementation. It picks a random word from a list, then lets the player guess letters one at a time until they either guess the word correctly or run out of guesses. As the player makes wrong guesses, it displays a stick figure drawing progressively, and it shows the word with blanks for unguessed letters.",
+  "textLang": "en",
+  "summary": "This is a command-line hangman game. It picks a random word from a list, then repeatedly asks the player to guess letters, tracking wrong guesses and revealing correctly guessed letters until the player either solves the word or runs out of guesses.",
   "explanations": {
-    "10": "This function picks a random element from an array by using array_rand to get a random key, then returns the value at that key.",
-    "11": "This function displays different parts of a hangman stick figure based on the number passed in—higher numbers show more of the figure as wrong guesses accumulate.",
-    "20": "This initializes an empty string that will be built up character by character to show the current state of the word with guessed letters filled in and unguessed letters as underscores.",
-    "21": "This loops through each letter in the word; if that letter has been guessed, it adds the letter to the display string, otherwise it adds an underscore, then prints the result.",
-    "22": "This is the main game loop that sets up the word, initializes an empty list of guessed letters, and starts with 6 wrong guesses remaining.",
-    "24": "This reads the player's input, validates it's a single letter, checks if it's been guessed before, adds it to the guessed list if new, and decrements the wrong guess counter if the letter isn't in the word.",
-    "25": "This checks if the player has won by removing spaces from the display and comparing it to the actual word—if they match, the player guessed all the letters correctly."
+    "10": "This function takes an array and returns one random element from it by using array_rand() to get a random index, then returning the value at that index.",
+    "11": "This function stores different stages of a hangman drawing plus a label, indexed by number so we can display the appropriate stage based on how many wrong guesses remain.",
+    "20": "This function builds a display string where correctly guessed letters show up and incorrect positions show underscores; it concatenates letters with spaces between them.",
+    "21": "The for loop goes through each character in the word; if that letter has been guessed, it adds the letter to the display, otherwise it adds an underscore.",
+    "22": "This is the main game loop that runs while the player still has guesses remaining (ppnc starts at 6, representing 6 wrong guesses allowed).",
+    "24": "This long line handles getting input from the player, validating it's a single letter, checking if it was already guessed, adding it to the guessed list, and subtracting a guess if the letter isn't in the word.",
+    "25": "This checks if the player won by removing all spaces from the display and comparing it to the actual word—if they match, all letters have been revealed."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:04:15.835Z",
-    "hash": "0234db9baf545767d7dc7dc4f61a9b43e74afce8",
+    "judged": "2026-12-27T23:15:16.009Z",
+    "hash": "16616e13f469acd858d5dd4712bdb5c125757044",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "11": {
-        "verdict": "wrong",
-        "reason": "Wrong guesses decrement $ppnc from 6, so lower numbers display the figure parts; higher number 6 displays only 'Wrong guess: '. The explanation reverses this relationship."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,32 +1,26 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-17T09:31:04.929Z",
+  "generated": "2026-12-27T23:12:23.825Z",
   "source": "index.cjs",
   "sourceHash": "e28b26571fb8771b61e4e74c38bcd92cce859e0b",
   "lang": "javascript",
-  "summary": "This Docusaurus plugin creates individual routes for each blog tag at build time, rather than using a single parameterized route. This approach allows Docusaurus's link checker to properly validate tag links, whereas a parameterized route like `/blog/tags/:tag` wouldn't match against the list of registered routes and would incorrectly flag all tag links as broken.",
+  "textLang": "en",
+  "summary": "This Docusaurus plugin automatically creates individual routes for each blog tag at build time, so that links like `/blog/tags/docker` can be validated properly. Instead of using a single dynamic route with a parameter, the plugin enumerates all real tags and registers them separately, which allows Docusaurus's link checker to recognize them as valid pages.",
   "explanations": {
-    "23": "This is a Docusaurus plugin function that receives build context information and must return an object describing the plugin's behavior — it's the standard plugin interface.",
-    "29": "The `getPathsToWatch` function tells Docusaurus which files to monitor during development; when these blog markdown files change, the plugin will re-run and pick up any new tags without needing to restart the dev server.",
-    "30": "This path pattern matches all markdown files in the blog folder at any depth, using `**` as a wildcard for nested directories and `{md,mdx}` to capture both markdown formats.",
-    "32": "`async contentLoaded` is a hook that runs during the build process after content is loaded, and `actions` is an object containing methods to register routes and other build artifacts.",
-    "33": "`listTagSlugs()` retrieves the list of actual tag slugs found in the blog's frontmatter data, so we only create routes for tags that actually exist.",
-    "40": "`normalizeUrl()` combines the base URL (which might be `/` or `/fr/` for French locale) with the tag path to create the correct full URL, ensuring links work regardless of the site's language prefix."
+    "23": "This function receives configuration from Docusaurus and returns an object describing what the plugin does — it's the standard way plugins hook into Docusaurus.",
+    "29": "This tells Docusaurus to watch the blog markdown files for changes; whenever you save a new article with a tag, the dev server will regenerate routes without needing a restart.",
+    "33": "The function loops through each unique tag slug (like 'docker', 'kubernetes') that it finds by scanning all blog articles.",
+    "40": "normalizeUrl combines multiple path segments intelligently, ensuring the final URL respects the site's base URL and language prefix (so on a French site it becomes `/fr/blog/tags/docker` instead of a hardcoded `/blog/tags/docker`)."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:56:21.044Z",
-    "hash": "0fd6a52bbe7bdd4f8061e56c6871e4c6b37f9c2a",
+    "judged": "2026-12-27T23:28:51.883Z",
+    "hash": "8603fdf6dea62a9c0e22c98cbb14b541f1db7a05",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "30": {
-        "verdict": "wrong",
-        "reason": "The pattern is `blog/**/index.{md,mdx}`, so it matches only files named `index.md`/`index.mdx`, not all markdown files in the blog folder."
-      }
-    }
+    "explanations": {}
   }
 }

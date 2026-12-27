@@ -1,29 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:34:00.975Z",
+  "generated": "2026-12-27T23:09:09.142Z",
   "source": "makefile.part39",
   "sourceHash": "577ba5a91a4aa92bbd2619c062dfe7ff7baa2cea",
   "lang": "part39",
-  "summary": "This is a Makefile target that creates a quick checkpoint of work-in-progress code. When you run 'make git_wip', it stages all changes, commits them with a 'wip' message while skipping pre-commit hooks, and pushes to the remote repository — useful for saving your work without worrying about code quality checks.",
+  "textLang": "en",
+  "summary": "This is a Makefile target that creates a quick work-in-progress commit and pushes it to the remote repository. It stages all changes, commits them with a 'wip' message, then pushes.",
   "explanations": {
-    "1": "In Makefiles, a target name followed by a colon defines a recipe that can be run by typing 'make' followed by that name.",
-    "3": "The --no-verify flag tells git to skip any pre-commit hooks (automated checks that might otherwise block the commit), which is common when you just want to save rough work quickly."
+    "3": "The -m option gives the commit message. For --no-verify to skip the pre-commit hooks, it has to come after the closing quote: git commit -m \"wip\" --no-verify."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:50:53.674Z",
-    "hash": "18fcde566bcf2896f99f5a3e120a09b20f11e13c",
+    "judged": "2026-12-27T23:32:48.841Z",
+    "hash": "9313fb00e5d2748a6f3ab5660bb358fb9e0b73e5",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The --no-verify text is inside the quoted commit message on line 3, not a git flag, so the commit does not skip pre-commit hooks."
+      "verdict": "ok"
     },
-    "explanations": {
-      "3": {
-        "verdict": "wrong",
-        "reason": "--no-verify is inside the quoted -m message, so it is part of the commit message text, not a flag that skips pre-commit hooks."
-      }
-    }
+    "explanations": {}
   }
 }

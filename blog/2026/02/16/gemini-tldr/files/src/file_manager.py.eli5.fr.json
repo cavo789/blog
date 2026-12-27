@@ -1,40 +1,32 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:01:37.906Z",
+  "generated": "2026-12-27T23:10:49.655Z",
   "source": "file_manager.py",
   "sourceHash": "1148b4bfab0f9a35d2473d902576f61ea38db68e",
   "lang": "python",
   "textLang": "fr",
-  "summary": "Cette classe FileManager gère la lecture et modification sécurisée de fichiers markdown. Elle détecte la structure du fichier (en-tête frontmatter et images) puis injecte un composant React <TLDR> au bon endroit — après la première image suivant le frontmatter.",
+  "summary": "Cette classe gère la lecture et modification de fichiers Markdown contenant du frontmatter YAML et des images. Elle offre la capacité de vérifier si un composant React <TLDR> existe déjà, et de l'injecter au bon endroit — après le frontmatter et la première image du fichier.",
   "explanations": {
-    "9": "Final[str] signifie que cette constante ne peut pas être modifiée après sa définition, garantissant qu'elle reste toujours \"---\" dans la classe.",
-    "14": "On vérifie que le fichier existe avant de le stocker, sinon on lève une exception pour éviter les erreurs silencieuses plus tard.",
-    "33": "splitlines() divise le contenu en une liste de lignes, ce qui permet de les examiner et modifier une par une.",
-    "39": "index(delimiter, 1) cherche le deuxième occurrence du délimiteur (en commençant à partir de l'indice 1) pour trouver où se termine le frontmatter.",
-    "41": "Le except ValueError capture le cas où il n'y a pas de deuxième occurrence du délimiteur, ce qui signifie qu'il n'y a pas de frontmatter valide.",
-    "45": "On boucle à partir de insertion_index (après le frontmatter) pour trouver la première ligne contenant une image.",
-    "47": "strip() enlève les espaces au début et fin de la ligne pour éviter que les indentations n'interfèrent avec la détection du tag d'image.",
-    "59": "insert() ajoute la chaîne formatée du composant TLDR à la position calculée dans la liste de lignes.",
-    "60": "join() reconstitue le contenu en joignant toutes les lignes avec des retours à la ligne pour restaurer la structure du fichier."
+    "9": "Final indique que cette constante ne peut pas être réassignée après sa création, garantissant qu'elle reste inchangée partout dans le code.",
+    "14": "On vérifie que le fichier existe avant de le stocker, sinon on lève une exception immédiatement pour éviter des erreurs silencieuses plus tard.",
+    "33": "splitlines() découpe le contenu en liste de lignes individuelles, ce qui permet de manipuler le fichier ligne par ligne plutôt que comme une seule chaîne.",
+    "37": "strip() supprime les espaces au début et à la fin pour comparer de façon robuste, au cas où le délimiteur aurait des espaces invisibles autour.",
+    "39": "index() trouve la seconde occurrence du délimiteur (en commençant à partir de l'index 1) qui marque la fin du frontmatter YAML.",
+    "41": "Le try/except capture l'exception ValueError qui survient si le délimiteur de fermeture du frontmatter n'existe pas.",
+    "45": "La boucle parcourt les lignes à partir du point d'insertion initial pour trouver la première image après le frontmatter.",
+    "52": "On construit le composant React en utilisant f-string, ce qui permet d'intégrer facilement tldr_text avec les balises d'ouverture et fermeture.",
+    "59": "insert() ajoute le texte formaté à la position calculée, puis join() reconstitue le fichier en joignant toutes les lignes avec des retours à la ligne.",
+    "62": "write_text() écrit le contenu modifié dans le fichier en remplaçant l'ancien contenu complètement."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:29:03.016Z",
-    "hash": "b5535d739df676823c032bfeebd61d8790fb1887",
+    "judged": "2026-12-27T23:23:23.387Z",
+    "hash": "22901bfafcadb62ceea7fefaf1b0b62f15135883",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "9": {
-        "verdict": "wrong",
-        "reason": "Final is only a typing annotation in Python and does not prevent reassignment at runtime."
-      },
-      "47": {
-        "verdict": "wrong",
-        "reason": "The explanation describes strip() from line 46, not the startswith() image-tag check on line 47."
-      }
-    }
+    "explanations": {}
   }
 }

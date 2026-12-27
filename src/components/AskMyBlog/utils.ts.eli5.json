@@ -1,43 +1,36 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-28T05:42:34.336Z",
+  "generated": "2026-12-27T23:12:42.392Z",
   "source": "utils.ts",
   "sourceHash": "0db10005525cee23d0862c90fb2da397266bf55e",
   "lang": "typescript",
   "textLang": "en",
-  "summary": "This code implements BM25, a standard search algorithm, to find the most relevant pre-written questions matching a user's query. It tokenizes text into words, builds an index of those tokens across all questions at startup, then scores each question against incoming search queries using word frequency and inverse document frequency to rank the best matches.",
+  "summary": "This code implements BM25, a standard ranking algorithm for full-text search, to find the most relevant precomputed questions matching a user's query. It tokenizes text by breaking it into words, normalizing accents, and handling camelCase, then builds an index once at startup containing token frequencies and document lengths. When a user searches, it expands partial words to full indexed terms and scores each question using the BM25 formula, finally returning the top-ranked matches.",
   "explanations": {
-    "43": "This line removes accents from letters — it decomposes accented characters like 'é' into 'e' plus a combining accent mark, then strips away the accent marks, so 'déployer' becomes 'deployer'.",
-    "44": "This inserts a space before uppercase letters that follow lowercase ones or numbers, turning 'CamelCase' into 'Camel Case' so we can split it into separate words later.",
-    "45": "After adding spaces at case boundaries, this extracts all sequences of letters and numbers as separate words (the 'split' form), converting to lowercase.",
-    "46": "This extracts words from the original accented text without the artificial spaces added in line 44, keeping the full original compound forms like 'wordpress' as one piece.",
-    "47": "We return all unique tokens by combining both the split-apart version and the whole compound version, so a reader's query matches whether they type partial names or full compound words.",
-    "60": "We wrap `tokens` in a `Set` to count each unique word in the document only once when calculating how many documents contain it, even if that word appears multiple times.",
-    "66": "This computes the average number of words per question, which we use later to penalize shorter documents that happen to match — longer documents get a slight handicap so a short perfect match doesn't always beat a longer mediocre one.",
-    "73": "This is the inverse document frequency formula: it gives high scores to rare terms (appearing in few documents) and low scores to common ones, so a match on 'PostgreSQL' matters more than a match on 'the'.",
-    "81": "If the query term exactly exists in our indexed vocabulary, we just use it as-is rather than trying prefix matching.",
-    "82": "For very short queries (under 3 characters), we skip prefix matching because almost every word in the vocabulary would match something like 'a' or 'is', making results useless.",
-    "98": "We expand all query terms to their matching indexed terms once before the loop, rather than re-expanding for each document, since the result is the same every time and this saves computation.",
-    "109": "We count how many times this particular term appears in the current document's token list — a simple frequency count for that one word in that one question."
+    "11": "K1 controls how much additional occurrences of a term boost a document's score — higher values mean repetition matters more. 1.5 is the standard balance.",
+    "12": "B controls whether longer documents are penalized for having more words — 0.75 means apply a moderate length penalty so long rambling matches don't artificially rank higher.",
+    "24": "docs is a 2D array where each inner array contains the tokenized words from one question, allowing the search algorithm to quickly look up which words appear in which questions.",
+    "43": "normalize('NFD') breaks accented characters into their base letter plus accent marks, then the regex removes those accent marks, turning 'é' into 'e' so a user typing 'e' can find accented versions.",
+    "44": "This inserts a space before uppercase letters that follow lowercase letters or numbers, so 'CaesiumCLT' becomes 'Caesium CLT' and can be split into separate tokens.",
+    "47": "new Set deduplicates tokens, and the spread operator combines the split-up version and the original unsplit version so both matching styles work.",
+    "60": "new Set(tokens) ensures each unique term is counted only once per document, even if the word appears multiple times in that question.",
+    "71": "IDF (inverse document frequency) gives higher scores to terms that appear in fewer documents, since rare terms are more informative than common ones.",
+    "81": "If the search term is already an indexed word, return it as-is; no expansion needed.",
+    "82": "Terms shorter than 3 characters would match too many indexed words, so they're dropped to avoid noise — this is why typing 'a' or 'to' won't trigger a search.",
+    "98": "flatMap expands each query term once upfront (e.g., 'doc' might expand to 'docusaurus', 'doctrine', etc.) so the document loop only compares against real indexed terms.",
+    "109": "Count how many times this term appears in the current document's token list — if it appears 3 times, freq = 3.",
+    "113": "The denominator applies length normalization: longer documents are slightly penalized so they don't auto-win just by having more words.",
+    "120": "Sort by score descending so the highest-scoring questions come first."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:58:30.798Z",
-    "hash": "8095da5997cd3b3232f808c4b7bfe9373d990afa",
+    "judged": "2026-12-27T23:29:36.114Z",
+    "hash": "ba738b554410308ce949cc2db6bd14b208091827",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "46": {
-        "verdict": "wrong",
-        "reason": "The code extracts from `folded`, the de-accented normalized text, not from the original accented text."
-      },
-      "66": {
-        "verdict": "wrong",
-        "reason": "Length normalization penalizes longer documents, not shorter ones; the explanation reverses this."
-      }
-    }
+    "explanations": {}
   }
 }

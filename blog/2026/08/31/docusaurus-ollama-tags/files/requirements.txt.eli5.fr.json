@@ -1,21 +1,20 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:09:24.372Z",
+  "generated": "2026-12-27T23:11:27.829Z",
   "source": "requirements.txt",
   "sourceHash": "3766d580d3f8f6a394d2d805414172cbdfca2147",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ce fichier liste les dépendances Python requises pour le projet. Il contient trois packages : requests pour les requêtes HTTP, et tqdm pour afficher des barres de progression dans le terminal.",
+  "summary": "Ce fichier liste les dépendances Python nécessaires pour ce projet. Il contient deux bibliothèques : requests pour faire des requêtes HTTP et tqdm pour afficher des barres de progression dans la console.",
   "explanations": {},
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:42:23.431Z",
-    "hash": "6bf8fbc7d5c2a7295f8d3afcfa1a48cea6fa8795",
+    "judged": "2026-12-27T23:25:48.763Z",
+    "hash": "0b0cdb10789abea526b31c4c541ef112aae9b52e",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The summary claims there are three packages, but the file lists only two: requests and tqdm."
+      "verdict": "ok"
     },
     "explanations": {}
   }

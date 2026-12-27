@@ -1,53 +1,33 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T12:14:12.962Z",
+  "generated": "2026-12-27T23:10:22.597Z",
   "source": "Dockerfile",
   "sourceHash": "7d6ccc88cdb1f4a1aa1ace6784842abbf8006bb4",
   "lang": "docker",
   "textLang": "en",
-  "summary": "This Dockerfile creates a PHP development environment for running browser-based tests with Pest. It builds in two stages: first, a builder stage installs PHP, Node.js, Composer, and Playwright dependencies; then, a second stage copies everything over, sets up a non-root user for security, and starts a container that stays alive for development work.",
+  "summary": "This Dockerfile creates a PHP container with testing tools for browser automation. It first builds a temporary image with Composer and Node.js dependencies (including Playwright for browser testing), then creates the final PHP-FPM image, copies those dependencies over, sets up a non-root user, and configures everything to run browser-based tests.",
   "explanations": {
-    "3": "This tells Docker to use a newer syntax version that supports advanced features like the cache mount we'll see later.",
-    "5": "ARG lets you define build-time variables that can be passed in or overridden — this one sets which PHP CLI version to use as the base image.",
-    "15": "This creates the first stage (named 'builder') starting from the PHP CLI image; the 'AS builder' part is important because we'll copy from it later.",
-    "17": "We need to redeclare COMPOSER_VERSION here because ARG values don't carry over between stages — each stage starts fresh.",
-    "22": "ENV sets environment variables that persist in the image; these tell npm and Playwright where to cache their files so they don't clutter the workspace.",
-    "26": "The --mount=type=cache option tells Docker to use a temporary cache directory during the build that speeds up apt-get, then discards it after.",
-    "27": "set -eux makes the script fail immediately on errors (-e), print commands as they run (-x), and treat undefined variables as errors (-u).",
-    "32": "docker-php-ext-install is a helper that compiles and enables PHP extensions — zip and sockets in this case.",
-    "38": "This pipes the Composer installer script directly to PHP with the --version flag to install a specific Composer version globally.",
-    "42": "We create a minimal package.json to install Playwright — this is faster than installing from a full project file during build.",
-    "48": "Similar to line 26, this caches Composer's vendor directory between builds so dependencies don't re-download every time.",
-    "54": "This starts the final stage based on PHP-FPM (the FastCGI Process Manager for web servers) — we call it 'php' so we can reference it.",
-    "57": "ENV TZ sets the timezone; the ${TIMEZONE} syntax substitutes the ARG value we passed in.",
-    "73": "We redeclare these ARGs because, like COMPOSER_VERSION, they don't carry between stages.",
-    "77": "set -e -x is similar to line 27 but -e stops on error and -x shows commands; this ensures user creation doesn't silently fail.",
-    "78": "groupadd creates a system group that we'll use for the new user — the --gid flag sets its numeric ID.",
-    "79": "useradd creates a new non-root user with specific permissions and a home directory; running as non-root is a security best practice.",
-    "84": "COPY --from=builder copies everything we built in the first stage into this final stage; --chown changes ownership so our new user can access it.",
-    "89": "We add node_modules/.bin to PATH so npm scripts and CLI tools are accessible anywhere in the shell.",
-    "92": "USER switches the container to run commands as the non-root user from now on — this is a security measure.",
-    "95": "npx (Node Package Executor) runs Playwright's install script to download the Chromium browser binary for testing.",
-    "98": "ENTRYPOINT keeps the container running indefinitely by tailing /dev/null, useful for a dev container you can shell into."
+    "3": "This tells Docker to use a newer syntax version that supports advanced features like build caching — it's like saying 'use the latest Dockerfile language features.'",
+    "15": "Creates a temporary build stage called 'builder' based on the PHP CLI image; we'll use this to prepare dependencies before copying them to the final image.",
+    "26": "The --mount flag creates a cache that persists between Docker builds, so apt packages don't re-download every time you rebuild — it's a performance optimization.",
+    "27": "The 'set -eux' command makes the script fail immediately if anything goes wrong and shows each command being run, helping catch errors early.",
+    "48": "Similar to line 26, this caches Composer's dependency downloads across builds to speed things up.",
+    "54": "Creates the final production image using PHP-FPM (a server variant), different from the CLI-only 'builder' stage we made earlier.",
+    "78": "Creates a user group with the specified ID, allowing the container to run as a regular user instead of root for better security.",
+    "79": "Creates a non-root user account and adds them to the www-data and root groups, so they have permissions to run the PHP application.",
+    "84": "Copies everything from the builder stage (node_modules, composer packages, etc.) into this final image, with ownership set to our non-root user so they can access it.",
+    "92": "Switches the container to run all future commands as the non-root user we created, improving security.",
+    "95": "Pre-downloads Chromium browser for Playwright so it's ready when tests run, rather than downloading it on first test execution."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:18:31.596Z",
-    "hash": "6caf378e110ad5e677ccbded0a514c7311f685eb",
+    "judged": "2026-12-27T23:21:37.463Z",
+    "hash": "df959fbf9d8f2d4d98a0461bd90b64599f7482f3",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "26": {
-        "verdict": "wrong",
-        "reason": "A type=cache mount persists between builds to reuse cached data; it is not discarded after the build."
-      },
-      "48": {
-        "verdict": "wrong",
-        "reason": "The mount target is /root/.composer, Composer's cache directory, not the vendor directory."
-      }
-    }
+    "explanations": {}
   }
 }

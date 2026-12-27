@@ -1,31 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:53:50.346Z",
+  "generated": "2026-12-27T23:10:13.125Z",
   "source": "script.part2.sh",
   "sourceHash": "98d3d79edec3dcad0229300e6a0ed841dfe5ea34",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Cette fonction affiche un message centré dans une boîte de caractères égaux, comme une bannière. Elle prend en paramètre le texte à afficher et l'entoure de lignes décoratives pour le mettre en évidence.",
+  "summary": "Cette fonction affiche un message aligné à gauche dans une bannière encadrée par des signes =. Elle prend en argument le texte à afficher et le formate avec printf pour que toutes les bannières aient la même largeur.",
   "explanations": {
-    "2": "printf %s\\n affiche la chaîne telle quelle suivie d'une nouvelle ligne — c'est juste une ligne de tirets qui forme le haut de la boîte.",
-    "3": "%-40s signifie « aligner le texte à gauche dans un espace de 40 caractères » ; $@ représente tous les arguments passés à la fonction, et on ajoute des espaces puis un = de chaque côté pour la mise en forme.",
-    "4": "C'est la même chaîne qu'à la ligne 2, qui ferme la boîte en bas."
+    "3": "Le format '%-40s' affiche le texte aligné à gauche dans un espace de 40 caractères : printf complète avec des espaces à droite, et le '=' de fin tombe toujours à la même place."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:14:53.272Z",
-    "hash": "0c3a897c16347fa9997e5f37a77526cb46c28c54",
+    "judged": "2026-12-27T23:34:50.708Z",
+    "hash": "bed21a168b67bbd76d8e0ca4bef4ee5069cea36a",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The text says the message is centered, but %-40s left-aligns it in a 40-character field."
+      "verdict": "ok"
     },
-    "explanations": {
-      "2": {
-        "verdict": "wrong",
-        "reason": "The line prints a row of '=' characters, not dashes/tirets."
-      }
-    }
+    "explanations": {}
   }
 }

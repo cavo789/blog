@@ -1,48 +1,45 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T16:18:30.349Z",
+  "generated": "2026-12-27T23:12:59.359Z",
   "source": "index.tsx",
   "sourceHash": "2d16c8ca3123e930ac764bb09061c78a7066935a",
   "lang": "typescript",
   "textLang": "en",
-  "summary": "This is a ProjectSetup component that helps users scaffold a project by displaying files, generating a bash installation script, and downloading everything as a ZIP. It parses special child components (Snippet for files, Guideline for instructions, EmptyFolder for directories), resolves variable substitutions, and provides UI controls to view files, copy the script, or download the archive.",
+  "summary": "This component lets users view, install, and download a project structure. It accepts either raw file data or React children (like Snippet components), parses them into a list of files and folders, then displays them with options to expand/collapse, generate a bash installation script, or download everything as a ZIP file. The component also processes Guidelines (post-install instructions) and EmptyFolders to include in the generated script and ZIP.",
   "explanations": {
-    "24": "This creates a marker component that renders nothing but has an `isGuideline` property attached, so the parent can identify it later when processing children.",
-    "30": "Similar to Guideline—a marker component that signals an empty directory should be created, identified by its `isEmptyFolder` property.",
-    "49": "This helper function recursively walks through React children and extracts plain text, flattening out any wrapper elements like `<p>` tags that MDX might add around content.",
-    "52": "Direct strings or numbers are concatenated to the output; anything else needs further inspection.",
-    "54": "If a child is a valid React element, we recursively call this function on its children to extract nested text.",
-    "88": "This ref stores the timeout ID so we can cancel the \"Copied!\" message if the user copies again before it disappears.",
-    "90": "This cleanup function runs when the component unmounts to clear any pending timeout, preventing state updates on an unmounted component.",
-    "97": "This memoization step parses children once and splits them into three categories: actual files, guidelines (instructions), and empty folders—it only recalculates when the input data actually changes.",
-    "115": "We're checking properties on the component type itself (not an instance) to see if it has custom markers like `isGuideline`, which helps identify special components even if they're wrapped.",
-    "132": "This logic determines whether a child should be treated as a file: it's either an explicit Snippet component, has a filename prop, or has a title and isn't a plain HTML element (which would be a string type).",
-    "142": "The remark plugin prefers to inject content into a `code` prop; if that's missing, we fall back to the children as a string, but we explicitly avoid using a `source` prop because that just contains the file path.",
-    "159": "This gets a resolver function that substitutes template variables like `%%port=8080%%` with actual values, so both the displayed snippets and the generated script show the correct substituted content.",
-    "164": "We substitute variables in the file content and trim whitespace to ensure clean output for the script and ZIP.",
-    "176": "The replace collapses multiple whitespace characters into single spaces, cleaning up guidelines that might have newlines from the JSX.",
-    "185": "Bash doesn't expand `~` inside double quotes, so we convert it to `$HOME` to ensure paths like `~/.config` work correctly in the shell script.",
-    "198": "A delimiter is a marker that tells `cat` where the file content ends; we use `'...'` syntax so bash treats the content literally and doesn't interpret special characters.",
-    "233": "Leading slashes in folder names can cause issues in ZIP archives, so we strip them to ensure a valid structure.",
-    "234": "This creates a subfolder within the ZIP; JSZip returns null only if the name is invalid, which we've already prevented.",
-    "254": "We create a temporary object URL pointing to the ZIP blob so the browser can download it.",
-    "259": "Firefox requires the link to actually be in the DOM before clicking it, even though we remove it right after.",
-    "367": "If the file came from an original Snippet component, we clone it and pass the resolved content and expandAll state to it, preserving any custom rendering logic."
+    "24": "Object.assign() adds a marker property (isGuideline: true) to a do-nothing component so we can identify Guideline children later when parsing.",
+    "30": "Same as Guideline—EmptyFolder is a marker component with isEmptyFolder: true so we can detect empty directories that need creating.",
+    "49": "This helper recursively walks through React nodes and pulls out plain text, handling both string children and nested JSX elements (like <p> tags from MDX).",
+    "88": "useRef stores a reference to the timeout ID so we can cancel it later if the user copies again before the 2-second \"Copied!\" message expires.",
+    "92": "The cleanup function (returned from useEffect) clears any pending timeout when the component unmounts, preventing memory leaks.",
+    "97": "useMemo caches the parsed file list, guidelines, and folders so we only reprocess children when the props actually change, not on every render.",
+    "111": "processChildren is a recursive function that walks through each child element and sorts them into fileList (Snippets), guidelines, or folders.",
+    "115": "We cast child.type to a type with optional marker properties so TypeScript knows we might check isGuideline or isEmptyFolder on it.",
+    "132": "isFileComponent checks if this child should be treated as a file: either it's explicitly a Snippet, or it has a filename/title prop and isn't a plain HTML element (string type).",
+    "142": "The remark plugin stuffs the file content into the 'code' prop; we fall back to childChildren only if code is empty.",
+    "159": "useVarResolver gets a function from context that resolves variable placeholders like {{PORT}} to their actual values.",
+    "164": "substitutePlainText replaces placeholder variables in the content, then trim() removes extra whitespace.",
+    "185": "shellPath replaces ~ at the start of paths with $HOME because bash doesn't expand ~ inside double quotes.",
+    "198": "The delimiter is used in a bash heredoc (<<'DELIMITER') to safely embed multi-line file content without interpreting special characters.",
+    "211": "useCallback wraps handleCopyScript so it stays the same object between renders unless shellScript changes, preventing unnecessary re-renders of child components.",
+    "218": "downloadZip is an async function wrapped in useCallback that creates a JSZip archive, adds all files and folders, optionally creates a README from guidelines, then triggers a browser download.",
+    "233": "safeFolderName removes leading slashes to avoid invalid zip paths like '/tmp/my-project' which would create absolute paths in the archive.",
+    "234": "zip.folder() creates a folder in the archive; we store the result so we can add files inside it.",
+    "253": "generateAsync({ type: 'blob' }) converts the in-memory zip to a Blob (browser-friendly binary data).",
+    "254": "createObjectURL creates a temporary URL pointing to the blob so we can download it; it must be revoked later to free memory.",
+    "259": "We append the link to the DOM before clicking because some browsers (Firefox) won't trigger a download from a link not in the DOM.",
+    "293": "toggles expandAll by negating the previous boolean value, which controls whether file snippets open or close by default.",
+    "367": "cloneElement copies the original Snippet/file component but overwrites its code prop and defaultOpen state with current values, forcing a re-render when expandAll changes."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:01:53.496Z",
-    "hash": "dbb1bfbd2bec816f3e15da7ea96586deb244410f",
+    "judged": "2026-12-27T23:30:25.379Z",
+    "hash": "db7873de7106fcdfd9a4d153cd05da524016dc2b",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "367": {
-        "verdict": "wrong",
-        "reason": "The clone passes the raw `content` from `fileList`, not resolved content; the displayed Snippet resolves its own variables itself."
-      }
-    }
+    "explanations": {}
   }
 }

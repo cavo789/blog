@@ -1,36 +1,32 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T19:22:47.839Z",
+  "generated": "2026-12-27T23:11:52.577Z",
   "source": "Dockerfile",
   "sourceHash": "6f85d32f576a12e8124f4e4905a00a34bbc3b189",
   "lang": "docker",
   "textLang": "en",
-  "summary": "This Dockerfile creates an Ubuntu-based container with curl, the yq command-line tool, and a pre-configured Docker Compose file for a demo. When you run the container, it drops you into a bash shell in the /root/demo directory, ready to work with the included compose setup that spins up an nginx web server and PostgreSQL database.",
+  "summary": "This Dockerfile creates a Ubuntu-based container with curl, ca-certificates, and the yq command-line tool pre-installed. It then sets up a demo directory containing a Docker Compose configuration file that defines a two-service setup (nginx web server and PostgreSQL database), and finally configures the container to open an interactive bash shell with a custom prompt showing a whale emoji.",
   "explanations": {
-    "3": "This tells the installer to run in non-interactive mode so it won't prompt you for input during the build—it just assumes 'yes' to everything.",
-    "5": "The && chains commands together so they all run as one step; if any command fails, the whole thing stops. This is a Docker best practice to keep image layers smaller.",
-    "9": "After installing packages, we delete the package manager's cache (the lists folder) to reduce the final image size, since we won't need it again.",
-    "15": "TARGETARCH is a special variable that BuildKit automatically sets based on what architecture you're building for (amd64 for most computers, arm64 for Apple Silicon), so the right yq binary gets downloaded.",
-    "16": "The -fsSL flags make curl fail silently and show progress, then write the downloaded binary directly to /usr/local/bin/yq so it's available as a command everywhere.",
-    "18": "chmod +x makes the yq file executable so the system can run it as a command.",
-    "22": "printf with '%s\\n' outputs each argument on its own line; this is a clever way to generate multi-line text without needing a separate file.",
-    "52": "This customizes the shell prompt to show a whale emoji and the current user/directory; the echo >> appends it to the bashrc file so it runs every time you start a shell.",
-    "54": "CMD with the -i flag launches an interactive bash shell when the container starts, so you can type commands directly."
+    "3": "This tells the installer to run in non-interactive mode so it won't prompt for user input during setup.",
+    "5": "The && chains commands together so if any step fails, the whole thing stops — and we do this all in one RUN to keep the image smaller by not creating extra layers.",
+    "9": "After installing packages, we delete the package cache to reduce the final image size since we won't need it again.",
+    "15": "TARGETARCH is a special variable that BuildKit automatically sets to either amd64 or arm64 depending on what platform you're building for, so the right binary gets downloaded.",
+    "16": "The curl flags -fsSL mean: fail on errors, silent mode, show errors anyway, and follow redirects — standard for downloading files reliably in containers.",
+    "17": "We're using ${TARGETARCH} in the URL to substitute the architecture variable so we download the correct yq binary for this platform.",
+    "22": "printf with '%s\\n' lets us write multiple lines cleanly; each quoted string becomes one line in the output file.",
+    "47": "The > redirects all those printf lines into the compose.yaml file, creating the YAML configuration in the container.",
+    "52": "We're appending to .bashrc (the >> means append, not overwrite) to customize the shell prompt with a whale emoji and color codes that show the username and current directory.",
+    "54": "CMD runs bash in interactive mode (-i flag) so when you start this container, you get a shell prompt ready to use."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:46:29.383Z",
-    "hash": "55c811d7a21c0f0b1a7b6ae8d0ffea4736b5db16",
+    "judged": "2026-12-27T23:27:06.718Z",
+    "hash": "0aa85c2f4eb12350eacb3b22c890f782d3efbdb4",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "16": {
-        "verdict": "wrong",
-        "reason": "The -s flag suppresses progress output (silent mode), it does not show progress; -S only shows errors when silent."
-      }
-    }
+    "explanations": {}
   }
 }

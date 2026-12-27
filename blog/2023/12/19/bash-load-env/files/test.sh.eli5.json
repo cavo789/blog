@@ -1,24 +1,24 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:23:09.713Z",
+  "generated": "2026-12-27T23:08:34.592Z",
   "source": "test.sh",
   "sourceHash": "1e9ec8a0d900dc53682dacb0f7d9387a2e00a271",
   "lang": "bash",
-  "summary": "This script loads environment variables from a .env file and then prints out two of those variables (a full name and email address). It's a simple way to read configuration from a file without polluting the shell's environment with temporary variables.",
+  "textLang": "en",
+  "summary": "This script loads environment variables from a .env file and then prints out two of them: a full name and an email address. It uses a special mode to automatically export all variables from the file so they're available to use.",
   "explanations": {
-    "3": "set -o allexport tells bash to automatically export every variable that gets defined, so when we source the .env file, all its variables become available to any commands we run next.",
-    "4": "source .env reads and executes the .env file in the current shell, loading all the variables defined in it.",
-    "5": "set +o allexport turns off automatic exporting, so any new variables created after this point won't be exported — we're cleaning up after ourselves."
+    "3": "set -o allexport turns on a mode where every variable that gets defined is automatically exported, making it available to child processes and later commands.",
+    "4": "source .env reads and executes the .env file, loading all the variables defined in it into the current shell.",
+    "5": "set +o allexport turns off the allexport mode, so any variables defined after this point won't be automatically exported."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:32:27.076Z",
-    "hash": "1966d289f66ce22ecb90d2c551bb63ec8549a2be",
+    "judged": "2026-12-27T23:13:57.850Z",
+    "hash": "b04c821e4b6ac4aacec932ad6bea117e0c2f1e0c",
     "summary": {
-      "verdict": "wrong",
-      "reason": "Turning off allexport does not unexport the variables already loaded from .env, so they remain exported in the shell's environment."
+      "verdict": "ok"
     },
     "explanations": {}
   }

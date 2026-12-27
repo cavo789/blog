@@ -1,21 +1,20 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:49:34.124Z",
+  "generated": "2026-12-27T23:10:02.112Z",
   "source": ".dockerignore",
   "sourceHash": "559fe2a870a0bebda81bae6c0be5d269ca06e72c",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ce fichier .gitignore indique à Git d'ignorer complètement le répertoire .git et son contenu. C'est une configuration standard pour éviter que Git ne suive sa propre structure interne, ce qui causerait des problèmes de versioning.",
+  "summary": "Ce fichier .dockerignore indique à Docker de ne pas envoyer le dossier .git dans le contexte de build. Ce dossier contient tout l'historique du dépôt : l'image n'en a pas besoin et le build est plus rapide sans lui.",
   "explanations": {},
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:08:10.911Z",
-    "hash": "8acc946d8f9ceb929ec5f90e0be8b027be68d7b6",
+    "judged": "2026-12-27T23:34:31.818Z",
+    "hash": "ab91517ecb3ee2c9b229d51c3d96a984a7bc7b92",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The file is a .dockerignore, not a .gitignore, so it instructs Docker to exclude **/.git from the build context, not Git to ignore its own directory."
+      "verdict": "ok"
     },
     "explanations": {}
   }

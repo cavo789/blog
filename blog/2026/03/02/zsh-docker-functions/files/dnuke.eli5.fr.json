@@ -1,42 +1,42 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:02:14.162Z",
+  "generated": "2026-12-27T23:11:00.953Z",
   "source": "dnuke",
   "sourceHash": "d73ddacae2463c6f4d0f0e95bafa21dc4b43b34e",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ce script zsh implémente un assistant de nettoyage Docker interactif appelé dnuke qui supprime les ressources inutilisées. Il analyse l'environnement Docker pour identifier les conteneurs arrêtés, les images orphelines, les volumes inutilisés et le cache de compilation, puis présente un plan d'exécution à l'utilisateur avec la possibilité de confirmer ou ignorer chaque étape. Deux modes sont disponibles : un nettoyage standard qui supprime uniquement les images orphelines, et un mode --all qui supprime toutes les images inutilisées.",
+  "summary": "Ce script zsh implémente un assistant interactif de nettoyage Docker qui scanne l'environnement pour trouver les ressources inutilisées (conteneurs arrêtés, images orphelines, volumes, cache de compilation) et les supprime étape par étape avec confirmation. Il supporte deux modes de nettoyage : standard (images orphelines uniquement) et profond (toutes les images inutilisées), avec une option pour sauter les confirmations.",
   "explanations": {
-    "4": "_d_check_env docker vérifie que Docker est installé et disponible avant de continuer ; si ce n'est pas le cas, le script s'arrête.",
-    "6": "force est un drapeau qui sera défini à 1 si l'utilisateur passe l'option -y, ce qui désactivera les invites de confirmation.",
-    "7": "prune_all est un drapeau pour passer en mode nettoyage en profondeur ; s'il vaut 1, le script supprimera toutes les images inutilisées au lieu de seulement les images orphelines.",
-    "26": "Cette boucle analyse les arguments de ligne de commande ; pour chaque argument trouvé, elle définit le flag correspondant et utilise shift pour passer au suivant.",
-    "42": "Cette commande extrait la taille du cache de compilation en utilisant awk pour trouver la ligne contenant 'Build Cache' et récupérer la 5ème colonne.",
-    "46": "La syntaxe ${(@f)c_out} divise c_out ligne par ligne dans un tableau ; @ force le fractionnement et f traite chaque ligne comme un élément distinct.",
-    "58": "Ce bloc bascule entre deux logiques : si prune_all est 1, on calcule les images inutilisées en soustrayant les images utilisées de toutes les images disponibles.",
-    "70": "Cette commande obtient les IDs des images utilisées par les conteneurs en inspectant chaque conteneur, en supprimant le préfixe 'sha256:' et en gardant seulement les 12 premiers caractères.",
-    "74": "La syntaxe ${all_imgs:|used_imgs} est une soustraction d'array zsh qui supprime de all_imgs tous les éléments qui sont dans used_imgs.",
-    "86": "Pour le mode standard, img_cmd construit une commande docker rmi avec les IDs spécifiques des images orphelines, tandis qu'en mode --all on utilise docker image prune -a.",
-    "96": "Cette fonction imbriquée _fmt formate et colore l'affichage d'une étape en fonction de son état (en attente, actuelle, complétée, ignorée ou vide).",
-    "139": "Si force est 1 (mode automatique), _ask retourne immédiatement 0 pour simuler une confirmation ; sinon elle affiche une vraie question interactive.",
-    "140": "read -q affiche une question et attend une seule touche (y ou n) sans nécessiter d'appuyer sur Entrée.",
-    "171": "eval est utilisé ici car img_cmd est une variable contenant une commande complexe (docker image prune -a ou docker buildx prune -f) qui doit être exécutée dynamiquement.",
-    "208": "Ce test vérifie si buildx est disponible en exécutant docker buildx version en silencieux ; si c'est le cas, on utilise une commande de pruning plus moderne."
+    "4": "_d_check_env docker vérifie que Docker est installé et disponible; si ce n'est pas le cas, le script s'arrête immédiatement avec le code d'erreur 1.",
+    "26": "Cette boucle parcourt tous les arguments passés au script et les traite un par un avec un switch case pour identifier les options comme -y ou -a.",
+    "40": "docker ps -a -f \"status=exited\" -q récupère les identifiants de tous les conteneurs arrêtés en mode quiet (juste les IDs), sans affichage formaté.",
+    "42": "Cette commande extrait la taille du cache de compilation depuis la sortie de docker system df; le awk sélectionne la ligne contenant \"Build Cache\" et en extrait le cinquième champ.",
+    "46": "${(@f)c_out} est une expansion zsh qui divise la chaîne c_out en lignes individuelles et les assigne comme éléments du tableau c_ids.",
+    "50": "Si le tableau c_ids est vide (aucun conteneur arrêté trouvé), on définit s_cont à \"none\" pour indiquer qu'il n'y a rien à nettoyer dans cette catégorie.",
+    "58": "On rentre dans ce bloc si l'option --all a été utilisée, ce qui signifie qu'on doit supprimer toutes les images inutilisées, pas seulement les orphelines.",
+    "66": "docker ps -a --format \"{{.Image}}\" récupère les noms ou IDs d'images utilisées par tous les conteneurs, en les mettant en forme standard.",
+    "70": "On convertit les noms d'images en IDs courts (12 caractères) pour pouvoir les comparer avec tous les IDs d'images disponibles et identifier ceux qui ne sont pas utilisés.",
+    "74": "La syntaxe ${all_imgs:|used_imgs} effectue une soustraction de tableau zsh : i_ids contient les images de all_imgs qui ne sont pas dans used_imgs.",
+    "86": "i_ids[*] expanse tous les éléments du tableau i_ids comme une seule chaîne séparée par des espaces, prête à être passée à la commande docker rmi.",
+    "96": "Cette fonction interne _fmt formate et affiche une ligne du plan d'exécution avec un préfixe, une couleur et un statut qui dépend de l'état de l'étape.",
+    "105": "On compare step_name avec current_step pour savoir si c'est l'étape actuelle; si oui, on l'affiche avec un préfixe \"➜\" et en blanc.",
+    "109": "Le mot-clé elif teste si l'état de l'étape est \"done\"; si c'est le cas, on l'affiche en vert avec le statut \"[Done]\".",
+    "131": "On vérifie que tous les statuts (conteneurs, images, volumes, cache) valent \"none\", ce qui signifie qu'il n'y a rien à nettoyer.",
+    "139": "Si force vaut 1 (mode non-interactif avec -y), la fonction retourne immédiatement 0 (succès) sans demander de confirmation.",
+    "140": "read -q affiche un prompt et n'attend qu'une seule touche (y ou n) sans demander Entrée; le code de retour indique si l'utilisateur a tapé y.",
+    "156": "docker rm \"${c_ids[@]}\" expanse tous les IDs de conteneurs comme arguments séparés; >/dev/null redirige la sortie vers le vide pour garder l'affichage propre.",
+    "171": "eval \"$img_cmd\" exécute la commande stockée dans img_cmd, ici docker image prune -a -f, qui supprime toutes les images inutilisées.",
+    "208": "On teste si docker buildx est disponible; si oui, on utilise docker buildx prune (plus moderne) à la place de docker builder prune."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:29:47.353Z",
-    "hash": "55f4a3f6e882f70d23fd19e5918c2129ed9e7027",
+    "judged": "2026-12-27T23:39:11.861Z",
+    "hash": "aaaf05d1c7174eb0be2086725115aa0c7fba0632",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "171": {
-        "verdict": "wrong",
-        "reason": "img_cmd in this --all branch is only 'docker image prune -a -f'; 'docker buildx prune -f' is the separate prune_cmd used for the build cache, not img_cmd."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,36 +1,35 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-10-22T07:09:08.121Z",
+  "generated": "2026-12-27T23:11:58.731Z",
   "source": "ai-data.zsh",
   "sourceHash": "c11ecc697fdab18db934155997e672c28b43f45f",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This function analyzes a JSON or CSV file by sending a sample to an AI model, which suggests five practical data-processing commands tailored to that file's actual fields. It then lets you pick one command via an interactive menu (fzf) and loads it into your shell prompt so you can review, edit, and run it yourself.",
+  "summary": "This bash function analyzes a JSON or CSV file by reading a sample of its contents, sending that sample to an AI model (Ollama) to generate five practical commands for exploring the data, and then lets the user pick one from a menu to load onto their command line for review before execution. It handles both file formats differently—using jq for JSON and awk/mlr for CSV—and gracefully falls back to printing suggestions if the fzf menu tool isn't available.",
   "explanations": {
-    "67": "The syntax ${file:e:l} extracts the file extension (the :e part) and converts it to lowercase (the :l part)—this is a zsh-specific way to get 'json' or 'csv' from a filename.",
-    "73": "This jq command tests whether the JSON is an array by checking if its type equals 'array'; the -e flag makes jq exit with status 0 (success) or 1 (failure) instead of printing output.",
-    "74": "This grabs the first three elements from a JSON array (.[0:3]) and outputs them as compact JSON on one line (-c), which becomes the sample sent to the AI.",
-    "80": "This checks if the mlr command exists in the system PATH—if it does, the script suggests using Miller as a more powerful alternative to plain awk for CSV processing.",
-    "95": "The prompt is a multi-line string that tells the AI model what kind of commands to generate; the $ variables inside get replaced with actual values before sending it to the model.",
-    "109": "The comment explains that print -r (without interpretation) is needed instead of echo because echo in zsh expands escape sequences like \\n into actual newlines, which would mess up the formatting.",
-    "117": "fzf is an interactive menu tool; --delimiter tells it how to split each line (on the |||), and --with-nth=2 means show only the description part when displaying options.",
-    "122": "This extracts just the command part by removing everything from the first ||| onward (${var%% pattern} removes the longest match from the end).",
-    "124": "The -z flag loads the command into the shell's input buffer instead of executing it immediately, so you see it in your prompt and can edit it before pressing Enter."
+    "7": "This line registers the command in a lookup table so the help system knows about it; AI_COMMANDS and AI_PARAMS are associative arrays used by the larger script framework.",
+    "21": "The [[ ]] test checks if the first argument equals the string 'short', which tells the help function to print only the brief usage message and stop, rather than the full documentation.",
+    "50": "This checks if the user passed -h or --help as the first argument using bash pattern matching; the parentheses create a list of acceptable options to match against.",
+    "67": "The syntax ${file:e:l} extracts the file extension (the :e part) and converts it to lowercase (the :l part); this is a zsh-specific string slicing feature.",
+    "73": "This command tries to parse the file as JSON and checks if the root is an array; the -e flag makes jq exit with status 0 only if the condition is true, so we can test it without output.",
+    "74": "This extracts the first three elements of the JSON array into a compact single-line format, which keeps the sample small and readable for the AI.",
+    "80": "The command -v checks if mlr (Miller) exists in the system's PATH; this lets us tell the user whether the more powerful tool is available.",
+    "95": "The variable expansion here embeds the actual file extension and tool name into the prompt text that gets sent to the AI, making the instructions specific to this file type.",
+    "102": "This calls a helper function (presumably defined elsewhere) that sends the prompt to Ollama and returns the AI's response, capturing the result or returning early if it fails.",
+    "109": "This comment explains why print -r is used: in zsh, the plain echo command expands escape sequences like \\n into actual newlines, which would corrupt multi-line data.",
+    "117": "The fzf command displays the suggestions in an interactive menu, splitting each line at the ||| delimiter to show only the description in the preview, with the full command hidden until selected.",
+    "122": "This extracts just the command part (everything before the ||| separator) from the user's selection by removing the delimiter and description from the end of the picked string.",
+    "124": "The print -rz command loads the command into the shell's input buffer without executing it; the -z flag is zsh-specific and allows the user to see and edit it before pressing Enter."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:47:14.927Z",
-    "hash": "be1cb4236601205385bc59c82868c84279893e3c",
+    "judged": "2026-12-27T23:27:24.011Z",
+    "hash": "b17e415c2c47fed3ff51c5af6b07580896331db8",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "73": {
-        "verdict": "wrong",
-        "reason": "The -e flag sets jq's exit status based on the truthiness of the last output; it does not suppress printing output (output is discarded by the >/dev/null redirection)."
-      }
-    }
+    "explanations": {}
   }
 }

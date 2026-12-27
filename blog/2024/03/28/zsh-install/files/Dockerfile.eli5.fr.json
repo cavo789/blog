@@ -1,38 +1,33 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T12:15:52.032Z",
+  "generated": "2026-12-27T23:08:51.655Z",
   "source": "Dockerfile",
   "sourceHash": "8d61a5195591ceb5a56e794b00dff395621464b6",
   "lang": "docker",
   "textLang": "fr",
-  "summary": "Ce Dockerfile construit une image Ubuntu avec zsh, git et curl, installe Oh-My-Zsh, puis prépare un environnement de démonstration contenant un dépôt git imbriqué dans une arborescence profonde. Au lancement, le conteneur ouvre un shell zsh interactif avec un prompt personnalisé affichant une baleine pour indiquer qu'on est dans un conteneur.",
+  "summary": "Ce Dockerfile crée une image Docker basée sur Ubuntu 24.04 avec zsh, git et curl installés, puis configure Oh-My-Zsh de manière non-interactive. Il prépare ensuite un dépôt git de démonstration avec une structure de dossiers imbriquée, un commit initial et un fichier non suivi, tout en personnalisant le prompt pour indiquer visuellement qu'on est dans un conteneur.",
   "explanations": {
-    "3": "DEBIAN_FRONTEND=noninteractive empêche apt-get de poser des questions interactives lors de l'installation de paquets, ce qui est nécessaire pour que le Dockerfile s'exécute sans interruption.",
-    "5": "La syntaxe && \\ chaîne les commandes ensemble et les exécute dans une seule couche Docker, ce qui réduit la taille de l'image finale.",
-    "11": "rm -rf /var/lib/apt/lists/* supprime le cache des paquets téléchargés par apt pour économiser de l'espace disque dans l'image.",
-    "15": "La commande sh -c exécute le script d'installation d'Oh-My-Zsh en le téléchargeant directement depuis GitHub et en le piping dans le shell.",
-    "16": "Les deux arguments vides et --unattended --keep-zshrc sont passés au script pour qu'il s'installe sans interaction et conserve le fichier de configuration par défaut.",
-    "25": "git init -q -b main crée un nouveau dépôt git silencieusement (-q) en utilisant 'main' comme branche par défaut au lieu de 'master'.",
-    "37": "Les drapeaux -i et -l lancent zsh en mode interactif (-i) et en shell de connexion (-l), ce qui charge les fichiers de configuration."
+    "3": "DEBIAN_FRONTEND=noninteractive évite que les commandes apt demandent une interaction utilisateur pendant le build, ce qui pourrait bloquer le processus.",
+    "5": "Le && enchaîne les commandes pour qu'elles s'exécutent en séquence dans une seule couche Docker, et le \\ permet de continuer sur la ligne suivante.",
+    "6": "Le flag --no-install-recommends réduit la taille de l'image en installant uniquement les paquets explicitement demandés, sans leurs dépendances suggérées.",
+    "11": "rm -rf /var/lib/apt/lists/* supprime le cache apt pour réduire la taille de l'image Docker, puisqu'on n'aura plus besoin d'installer des paquets.",
+    "15": "On télécharge et exécute le script d'installation d'Oh-My-Zsh directement avec curl -fsSL (fail silently, show errors, location aware, silent mode).",
+    "16": "Les arguments --unattended et --keep-zshrc font en sorte que l'installation d'Oh-My-Zsh ne pose pas de questions interactives et préserve la configuration par défaut.",
+    "21": "git config --global définit l'email et le nom utilisateur pour tous les commits git dans ce conteneur.",
+    "23": "mkdir -p /root/demo/a/b/c/d/e/f crée toute la hiérarchie de dossiers d'un coup, même si les parents n'existent pas.",
+    "31": "WORKDIR définit le répertoire de travail par défaut du conteneur : c'est là qu'on atterrira quand on lance le shell.",
+    "35": "On ajoute une ligne au fichier .zshrc pour personnaliser le prompt zsh avec une emoji baleine jaune, le nom d'utilisateur en cyan et le chemin courant.",
+    "37": "CMD démarre le conteneur en lançant zsh en mode interactif (-i) et en tant que shell de login (-l), ce qui charge les fichiers de configuration."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:42:21.816Z",
-    "hash": "bd1e38dfebbb5bb7a4091713194b1ea1d6c5c28e",
+    "judged": "2026-12-27T23:15:01.576Z",
+    "hash": "bfc8b12adeb5f04d86d15a3ea91c927bf212f1e0",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "15": {
-        "verdict": "wrong",
-        "reason": "The script is not piped into the shell; it is fetched with curl inside a command substitution $(...) and the resulting text is passed to sh -c."
-      },
-      "16": {
-        "verdict": "wrong",
-        "reason": "There is only one empty argument \"\" on this line, not two empty arguments."
-      }
-    }
+    "explanations": {}
   }
 }

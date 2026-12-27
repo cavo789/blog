@@ -14,7 +14,7 @@
     "56": "The model choice is configurable via environment variable but defaults to 'code-quality:latest', which was benchmarked to handle small models better than alternatives and actually reach later sections of articles.",
     "60": "Timings from before this date are ignored because the Ollama model was upgraded and changed speed, making older measurements unreliable for estimating future runs.",
     "148": "This regex extracts the link label (the part between `[` and `]`) from Markdown link syntax, keeping the visible text but discarding the URL.",
-    "150": "This removes HTML tags entirely — things like `<span>` or `<div>` — by finding anything between `<` and `>`.",
+    "150": "This removes the bold markers of Markdown: `**text**` becomes `text`.",
     "151": "These two regexes strip Markdown bold (`**text**`) and italic (`*text*`) markers while keeping the actual text inside.",
     "152": "This extracts text from code spans (backticks) — so `` `docker` `` becomes `docker` — which is important because Docusaurus keeps code text in heading anchors.",
     "162": "GithubSlugger maintains state as it processes headings, so reusing the same instance ensures consistent slug generation across the document.",
@@ -23,7 +23,7 @@
     "193": "The prose is capped at 4000 characters to keep the AI model's context window manageable and generation time predictable across the corpus.",
     "213": "This makes an HTTP POST request to the Ollama API, asking it to generate a response in the specified JSON schema format with a low temperature (more deterministic, less creative).",
     "240": "The model's response wraps the actual output in a message object, so this extracts just the content string, or an empty string if the structure is unexpected.",
-    "256": "A Set tracks which questions have already been seen (after normalization) so we can skip exact duplicates that just use different words.",
+    "256": "A Set tracks which questions have already been seen (after normalization) so we can skip the ones that differ only by case, accents or punctuation.",
     "266": "This normalization process removes accents and special characters from the question, making 'créer' and 'creer' match as duplicates despite different spelling.",
     "279": "If the model gave a heading index outside the valid range, we fall back to an empty anchor (meaning 'general/introduction') rather than discarding an otherwise good question.",
     "308": "For non-English locales, the article path is transformed to point to the translated version under i18n/ instead of the original blog/ directory.",
@@ -31,7 +31,7 @@
     "322": "We read and parse the existing sidecar file to check its metadata — specifically whether it's marked as excluded, which is a manual override that should never be undone.",
     "332": "For English articles, we keep the old 'exists = skip' behavior (staleness is checked elsewhere), but translated sidecars are regenerated if the source article changed, even without --force.",
     "340": "The raw file content is read once here and reused multiple times: to extract headings, prose, and later to compute a hash for staleness checking.",
-    "361": "The timestamp is captured right before calling the model so we can measure how long generation took — this duration is saved in the sidecar for estimating future bulk runs.",
+    "361": "This is the call to the local model. It can take a while, which is why the time is recorded just before and just after.",
     "370": "The duration is saved in the output so later runs can calculate how long a full batch will take by averaging past durations.",
     "390": "The localizedBlogPath helper knows how to construct the correct i18n directory path and filename for a translated article given its English source path.",
     "430": "We only count durations from sidecars generated after TIMINGS_VALID_SINCE because the model was upgraded on that date and older timings would be inaccurate.",
@@ -51,24 +51,11 @@
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:57:55.214Z",
-    "hash": "4a7199555d4bcc1b0f325f7492101302d74b60aa",
+    "judged": "2026-12-27T23:38:29.373Z",
+    "hash": "8b45b7f535f996c8db99b7ae74aafcb07a011846",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "150": {
-        "verdict": "wrong",
-        "reason": "Line 150 strips bold `**text**` markers, not HTML tags; HTML-tag removal is line 149."
-      },
-      "256": {
-        "verdict": "wrong",
-        "reason": "The Set tracks normalized duplicates differing only in case, accents, or punctuation, not questions using different words."
-      },
-      "361": {
-        "verdict": "wrong",
-        "reason": "Line 361 is the callOllama call itself; the start timestamp is captured on line 360."
-      }
-    }
+    "explanations": {}
   }
 }

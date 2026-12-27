@@ -1,25 +1,24 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:51:18.240Z",
+  "generated": "2026-12-27T23:10:05.798Z",
   "source": ".dockerignore",
   "sourceHash": "b47b1cf438b86107eb9f54df4e2f5fccb2731be9",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ce fichier .gitignore liste les répertoires et fichiers à exclure du contrôle de version Git. Il ignore node_modules (dépendances npm), le Dockerfile (configuration de conteneur), et .dockerignore (fichier de configuration Docker), ce qui évite de commiter des fichiers volumineux ou spécifiques à l'environnement.",
+  "summary": "Ce fichier .dockerignore liste ce que Docker ne doit pas envoyer dans le contexte de build : les dépendances installées et ses propres fichiers de configuration. Le build est plus rapide et l'image plus légère.",
   "explanations": {
-    "1": "node_modules est le répertoire contenant toutes les dépendances npm installées — il est énorme et peut être régénéré depuis package.json, donc pas besoin de le versionner.",
-    "2": "Dockerfile est la recette pour construire une image Docker ; on l'exclut probablement du dépôt source car il appartient à la configuration d'infrastructure.",
-    "3": ".dockerignore indique à Docker quels fichiers ignorer lors de la construction d'une image — il n'y a pas besoin de le versionner si on le génère automatiquement ou s'il est spécifique à l'environnement local."
+    "1": "node_modules contient toutes les dépendances npm installées : il est énorme et peut être recréé avec npm install, inutile donc de l'envoyer à Docker.",
+    "2": "Dockerfile est la recette pour construire l'image ; l'image elle-même n'en a pas besoin, on l'exclut donc du contexte de build.",
+    "3": ".dockerignore indique à Docker quels fichiers ignorer lors de la construction d'une image ; on l'exclut aussi pour qu'il ne se retrouve pas dans l'image."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:10:52.798Z",
-    "hash": "c26a05cc41ad1eeb0f87c4133a2b21e74069c1b7",
+    "judged": "2026-12-27T23:34:45.321Z",
+    "hash": "1a3dfc20f398e8bb5b55bd4738e947d80e85286f",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The file is .dockerignore, not .gitignore, and it excludes files from the Docker build context, not from Git version control."
+      "verdict": "ok"
     },
     "explanations": {}
   }

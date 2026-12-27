@@ -1,30 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T19:10:50.001Z",
+  "generated": "2026-12-27T23:11:14.301Z",
   "source": "Slug.php",
   "sourceHash": "5df82381b48c230341fd039692764eedae589a2d",
   "lang": "php",
-  "summary": "This class provides a static method that converts human-readable titles into URL-friendly slugs by lowercasing the text, replacing non-alphanumeric characters with dashes, and cleaning up the result. It throws an error if the input would produce an empty slug, ensuring we never return meaningless output.",
+  "textLang": "en",
+  "summary": "This class converts human-readable titles into URL-friendly slugs by converting to lowercase, replacing non-alphanumeric characters with dashes, and collapsing multiple dashes into single ones. It throws an error if the input produces an empty result, ensuring we never return blank slugs.",
   "explanations": {
-    "3": "This declares that all function parameters and return types in this file must be strictly typed — PHP will reject type mismatches rather than silently converting them.",
-    "14": "We trim whitespace from the edges and convert everything to lowercase so 'The Best Thing' becomes 'the best thing'.",
-    "18": "This regex replaces any sequence of one or more characters that aren't letters or digits with a single dash, so 'the best-thing!' becomes 'the-best-thing'.",
-    "19": "We cast the result to a string (in case preg_replace returns null) and trim any dashes from the start and end, so 'the-best-thing' stays 'the-best-thing' but '-the-best-thing-' becomes 'the-best-thing'."
+    "3": "This tells PHP to enforce strict type checking, so if a function expects a string but gets something else, PHP will error instead of converting it silently.",
+    "14": "We trim whitespace from the edges and convert everything to lowercase so 'Hello World ' becomes 'hello world'.",
+    "18": "This regex replaces any character that isn't a letter or digit with a dash, so 'hello-world!' becomes 'hello-world-', and multiple special characters in a row become a single dash.",
+    "19": "We cast the result to string and trim dashes from both ends, cleaning up any stray dashes left by the previous step.",
+    "21": "We check if the slug ended up empty—this catches cases like titles that are only punctuation or symbols, which we don't want to allow."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:38:09.666Z",
-    "hash": "dc3e6d46e4a4fb6f19fe0a6416d2ba02436f8836",
+    "judged": "2026-12-27T23:24:48.997Z",
+    "hash": "3a24be450bfc1c3b91b09ba6aeeca455704252a1",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "3": {
-        "verdict": "wrong",
-        "reason": "strict_types=1 affects type coercion for calls made from this file, not whether parameters and return types declared in this file must be strictly typed."
-      }
-    }
+    "explanations": {}
   }
 }

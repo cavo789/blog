@@ -1,33 +1,28 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T13:06:41.336Z",
+  "generated": "2026-12-27T23:11:11.577Z",
   "source": "root-titlebar-egg.js",
   "sourceHash": "a206b6919bb751c6df526c56bfd5944e9adb2ee8",
   "lang": "javascript",
   "textLang": "fr",
-  "summary": "Ce code crée un effet amusant : quand un utilisateur quitte l'onglet du navigateur, le titre et l'icône changent pour montrer une suricate endormie, puis reviennent à la normale quand l'utilisateur revient. L'effet s'active en écoutant l'événement visibilitychange du navigateur et se nettoie correctement quand le composant se démonte.",
+  "summary": "Ce code crée un easter egg amusant pour l'onglet du navigateur : quand l'utilisateur quitte la page, le titre et la favicône changent pour montrer une suricata endormie, puis reviennent à la normale à son retour. L'effet utilise l'événement visibilitychange pour détecter quand l'onglet devient inactif ou actif.",
   "explanations": {
-    "3": "useBaseUrl construit une URL complète vers l'image du favicon dormant en la plaçant correctement dans la structure du site.",
-    "10": "L'opérateur ?. (optional chaining) accède à href seulement si faviconLink existe, sinon retourne undefined au lieu de lever une erreur.",
-    "13": "document.hidden est une propriété booléenne qui indique si l'onglet courant est actuellement visible à l'écran.",
-    "22": "Cette ligne attache le gestionnaire d'événement visibilitychange au document, qui se déclenche chaque fois que l'utilisateur bascule vers ou depuis cet onglet.",
-    "23": "La fonction retournée ici est un nettoyage (cleanup) : elle enlève l'écouteur d'événement quand le composant est détruit pour éviter les fuites mémoire.",
-    "25": "location et sleepingFaviconUrl dans ce tableau indiquent au useEffect de relancer l'effet si ces valeurs changent, sinon il ne s'exécute qu'une fois au montage."
+    "3": "useBaseUrl() est une fonction Docusaurus qui construit une URL correcte relative à la racine du site, donc le chemin '/img/favicon-sleeping.png' sera résolu correctement peu importe où le site est hébergé.",
+    "9": "document.querySelector() recherche le premier élément HTML qui correspond au sélecteur CSS fourni — ici on cherche la balise link avec rel=\"icon\" qui définit la favicône actuelle.",
+    "10": "L'opérateur ?. (optional chaining) accède à la propriété href seulement si faviconLink existe, sinon il retourne undefined plutôt que de planter.",
+    "13": "document.hidden est un booléen qui indique si la page est actuellement invisible à l'utilisateur (l'onglet est en arrière-plan ou la fenêtre est minimisée).",
+    "22": "addEventListener() enregistre la fonction handleVisibilityChange pour qu'elle s'exécute chaque fois que l'événement 'visibilitychange' se déclenche sur le document.",
+    "23": "La fonction retournée ici est la fonction de nettoyage de useEffect — elle se lance quand le composant est démonté pour éviter les fuites mémoire en supprimant l'écouteur d'événement."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:37:39.501Z",
-    "hash": "606cf930a9630f949d66b1bac546f168bebec333",
+    "judged": "2026-12-27T23:24:43.976Z",
+    "hash": "d23eff7833313a644b8fb34c53eb4ca8ee9370c2",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "13": {
-        "verdict": "wrong",
-        "reason": "document.hidden is true when the tab is hidden/invisible, not when it is visible."
-      }
-    }
+    "explanations": {}
   }
 }

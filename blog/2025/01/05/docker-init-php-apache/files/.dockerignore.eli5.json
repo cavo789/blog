@@ -1,28 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:44:30.033Z",
+  "generated": "2026-12-27T23:10:04.064Z",
   "source": ".dockerignore",
   "sourceHash": "559fe2a870a0bebda81bae6c0be5d269ca06e72c",
   "lang": "plaintext",
-  "summary": "This is a gitignore file pattern that tells Git to ignore the `.git` directory and everything inside it everywhere in the repository. The `**` means 'at any nesting level' and `/.git` means 'the .git folder', so this prevents Git from trying to track its own internal folder.",
+  "textLang": "en",
+  "summary": "This .dockerignore file tells Docker to leave the .git directory out of the build context, at any level of the project. The .git folder holds the whole version history: the image does not need it, and the build is faster without it.",
   "explanations": {
-    "1": "The `**/` prefix means 'match this pattern at any directory depth', and `/.git` matches the hidden `.git` folder that Git creates to store version history and configuration — we tell Git to ignore it so it doesn't try to recursively track itself."
+    "1": "The **/ part means 'in any folder, at any level of the project', so .git is left out of the build context wherever it is found."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:08:14.137Z",
-    "hash": "10525771b296feb7cbeb5cd3586c212c94db0f55",
+    "judged": "2026-12-27T23:39:07.707Z",
+    "hash": "459ec0498d8e997fd19b560c3a95a2637e38c2e0",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The file is a .dockerignore, not a .gitignore, so it tells Docker to exclude .git from the build context, not Git to ignore it."
+      "verdict": "ok"
     },
-    "explanations": {
-      "1": {
-        "verdict": "wrong",
-        "reason": "The pattern is in a .dockerignore file, so it tells Docker to exclude .git from the build context, not Git to ignore it."
-      }
-    }
+    "explanations": {}
   }
 }

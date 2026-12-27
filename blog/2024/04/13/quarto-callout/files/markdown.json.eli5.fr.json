@@ -1,26 +1,26 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-25T10:11:55.846Z",
+  "generated": "2026-12-27T23:08:52.327Z",
   "source": "markdown.json",
   "sourceHash": "8c075e023cfae785038d7f3b517bae91dc8fdefa",
   "lang": "json",
   "textLang": "fr",
-  "summary": "Ce fichier JSON définit un snippet VSCode pour insérer rapidement une boîte d'appel (callout) Quarto dans un fichier markdown. Le snippet propose six types de callouts (note, tip, warning, caution, important) et demande à l'utilisateur de remplir le titre et le contenu.",
+  "summary": "Ce fichier définit un snippet de code pour l'éditeur Quarto qui insère un bloc callout formaté avec un titre et un contenu personnalisable. Quand l'utilisateur active ce snippet avec le préfixe quarto-callout, il génère automatiquement la syntaxe Quarto complète pour créer une boîte de mise en évidence (note, conseil, avertissement, etc.).",
   "explanations": {
-    "3": "prefix est le raccourci de texte que tu tapes pour déclencher ce snippet — tape 'quarto-callout' et VSCode te proposera ce snippet.",
-    "5": "Le ${1|...} crée une liste déroulante avec des choix : l'utilisateur sélectionnera un type de callout parmi note, tip, warning, caution, ou important.",
-    "6": "Le ${2:title} est un champ éditable où le curseur se place après qu'on choisisse le type — tu peux y taper le titre du callout.",
-    "7": "Le ${3:body} est un troisième champ editable qui vient après le titre — tu y mets le contenu principal du callout."
+    "3": "Le prefixe est le raccourci que tu tapes dans l'éditeur pour déclencher ce snippet — tapant quarto-callout complète ce fragment automatiquement.",
+    "5": "La syntaxe ${1|...} crée une liste déroulante où tu peux choisir entre plusieurs types de callout (note, tip, warning, etc.); le curseur s'arrête ici en premier.",
+    "6": "Le ${2:title} crée un espace réservé nommé « title » — après avoir choisi le type de callout, tu peux appuyer sur Tab pour y aller et remplacer le texte par ton titre.",
+    "7": "Le ${3:body} est le troisième espace réservé; appuyer sur Tab encore une fois te permet de remplir le contenu principal du callout.",
+    "10": "La description apparaît dans le menu d'autocomplétion de l'éditeur pour aider l'utilisateur à comprendre ce que fait ce snippet."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:44:22.020Z",
-    "hash": "670646bb0de19ece61b7dcee8b85116852cc56cf",
+    "judged": "2026-12-27T23:15:18.116Z",
+    "hash": "a067ebf9070f9fc62904373871bd02ddc798ed15",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The summary claims six callout types, but the code lists only five: note, tip, warning, caution, and important."
+      "verdict": "ok"
     },
     "explanations": {}
   }

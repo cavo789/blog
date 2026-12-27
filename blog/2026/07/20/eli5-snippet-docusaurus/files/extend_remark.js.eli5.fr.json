@@ -1,34 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T14:07:11.281Z",
+  "generated": "2026-12-27T23:11:12.404Z",
   "source": "extend_remark.js",
   "sourceHash": "fab47cd787fd51cf144ba3d3810bd725094ee44f",
   "lang": "javascript",
   "textLang": "fr",
-  "summary": "Ce code cherche un fichier JSON companion nommé <source>.eli5.json à côté du fichier source actuel. S'il existe et contient des explications valides, il les injecte dans le nœud MDX en tant qu'attribut pour les afficher dans la documentation.",
+  "summary": "Ce code vérifie si un fichier JSON companion existe pour la source actuelle — il cherche un fichier nommé pareil mais avec l'extension .eli5.json. S'il existe, il le charge et l'analyse, puis ajoute les explications qu'il contient comme attribut MDX au nœud traité, pour les rendre disponibles au composant final.",
   "explanations": {
-    "2": "On construit le chemin du fichier eli5 en ajoutant '.eli5.json' à la fin du chemin du fichier source.",
-    "3": "fs.existsSync() vérifie simplement si le fichier existe sur le disque avant de tenter de le lire.",
-    "5": "fs.readFileSync() lit tout le contenu du fichier en une seule fois et le retourne sous forme de chaîne de caractères UTF-8.",
-    "6": "JSON.parse() transforme la chaîne de caractères JSON en objet JavaScript utilisable dans le code.",
-    "7": "Cette vérification s'assure que la propriété 'explanations' existe et est bien un objet (pas null, pas un array, pas une primitive).",
-    "11": "On reconvertit l'objet des explications en chaîne JSON pour l'inclure comme valeur d'attribut dans le nœud MDX.",
-    "15": "Le message d'avertissement s'affiche si le fichier ELI5 existe mais est invalide ou corrompu, sans arrêter l'exécution du programme."
+    "2": "absolutePath est le chemin complet du fichier source, et on lui ajoute .eli5.json pour obtenir le chemin attendu du fichier d'explications companion.",
+    "5": "fs.readFileSync lit le contenu entier du fichier de manière synchrone et le retourne en tant que chaîne UTF-8.",
+    "6": "JSON.parse transforme la chaîne brute en objet JavaScript exploitable.",
+    "7": "On vérifie que eli5Data.explanations existe et qu'il est de type objet, pas un texte ni un nombre ; sinon on l'ignore.",
+    "11": "JSON.stringify convertit l'objet JavaScript en chaîne JSON pour le passer comme valeur d'attribut MDX."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:37:46.067Z",
-    "hash": "6005a2b722fdcf3c3b6804b3ca9b518a119b1101",
+    "judged": "2026-12-27T23:35:55.778Z",
+    "hash": "1478c78cb12e261e39c48c596bff5f4230357d0b",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "7": {
-        "verdict": "wrong",
-        "reason": "The check does not exclude arrays, since typeof [] is \"object\"; it only excludes falsy values and non-object types."
-      }
-    }
+    "explanations": {}
   }
 }

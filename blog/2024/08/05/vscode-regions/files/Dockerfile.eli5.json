@@ -1,52 +1,42 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T19:22:26.537Z",
+  "generated": "2026-12-27T23:09:21.036Z",
   "source": "Dockerfile",
   "sourceHash": "e96888b2010293001f72c5585d5c5cd0262623bb",
   "lang": "docker",
   "textLang": "en",
-  "summary": "This Dockerfile builds a Docusaurus documentation site with three stages: a base Node.js image with common setup, a development stage with a custom user account, and a production stage that builds the site and serves it with nginx. The file uses build arguments to customize user IDs, paths, and environment settings across different deployment targets.",
+  "summary": "This Dockerfile builds a Docusaurus documentation site in four stages: a base Node.js image with the common setup, a development stage that creates a user matching the host permissions, a stage that builds the site, and a production stage that serves it via nginx. The multi-stage approach keeps the final image small by leaving the build tools behind.",
   "explanations": {
-    "5": "HOMEDIR is a build-time variable set to /opt/docusaurus that will be used throughout the Dockerfile to reference where Docusaurus is installed.",
-    "6": "TARGET is a build argument that gets passed in at build time to specify whether this is a development or production build.",
-    "9": "DOCKER_UID and DOCKER_GID are arguments that specify what user ID and group ID the new non-root user should have, letting you match permissions with your host machine.",
-    "11": "USERNAME stores the name of the non-root user that will be created inside the container, so you're not running everything as root.",
-    "15": "FROM node:lts AS base creates the first build stage using Node's long-term support image; calling it 'base' lets later stages reference and build on top of it.",
-    "21": "corepack enable activates Corepack, which is a tool that manages package managers like yarn and npm, ensuring consistent versions.",
-    "24": "This modifies the bash prompt to show a whale emoji and color-coded information about the Docker container and current user when you shell in.",
-    "30": "FROM base AS development starts a new stage named 'development' that inherits everything from the 'base' stage.",
-    "34": "apt-get update fetches the latest package lists, then install git is needed so we can safely work with git repositories inside the container.",
-    "36": "git config adds the working directory to git's safe directories list, working around a security restriction when running as a different user.",
-    "46": "This checks if DOCKER_UID is not the default 1000; only if it differs do we need to create a custom user with that specific ID.",
-    "52": "USER switches the container to run subsequent commands as the new non-root user instead of root.",
-    "61": "FROM base AS building_production starts a separate build stage for creating the production artifact, inheriting from base but following a different path.",
-    "66": "NODE_ENV is set to the TARGET value (development or production) so Docusaurus knows which mode to build in.",
-    "70": "This command scaffolds a new Docusaurus site at the specified path with the classic template using JavaScript.",
-    "72": "After scaffolding, the dummy placeholder files (blog posts and docs) are removed so only the structure remains for mounting real content.",
-    "73": "chown changes ownership of all files to the node user, ensuring the node process has permission to access them.",
-    "79": "COPY package.* . copies package.json and package-lock.json (or yarn.lock) from your host into the container so dependencies can be installed.",
-    "82": "yarn install --immutable installs exact dependency versions from the lock file, preventing unexpected version changes between builds.",
-    "85": "COPY . recursively copies your entire project source code (after the lock file) into the working directory.",
-    "88": "yarn build runs Docusaurus's build script to generate the static HTML site in the /build folder.",
-    "94": "FROM nginx:stable-alpine-perl AS production starts the final stage using a lightweight nginx image to serve the built site.",
-    "97": "apk update and apk add install bash in the Alpine image, then rm removes the package cache to keep the image small.",
-    "107": "COPY --from=building_production copies just the built static files from the previous build stage into nginx's default HTML directory."
+    "5": "HOMEDIR is a build argument (a variable) set to /opt/docusaurus, the directory where the app will live inside the container.",
+    "6": "TARGET is a variable that will be either 'development' or 'production', used to customize the container's behavior and bash prompt.",
+    "9": "DOCKER_UID and DOCKER_GID are the user/group IDs from the host machine; the container will create a user with these same IDs so files don't have permission issues when mounted as volumes.",
+    "15": "FROM node:lts AS base creates the first stage using Node.js's long-term support image and names it 'base' so other stages can build from it.",
+    "21": "corepack enable activates Corepack, a Node.js tool that manages package managers like Yarn, ensuring consistent versions.",
+    "24": "This appends a custom prompt to the bash startup file, so users see a whale emoji and the target environment name when they open a shell.",
+    "30": "FROM base AS development starts the development stage by inheriting everything from the base stage.",
+    "36": "git config adds the HOMEDIR to git's safe directories list, allowing git operations on mounted volumes that may be owned by different users.",
+    "46": "This checks if DOCKER_UID is not 1000. If so, a new user is created with the same IDs as on the host; otherwise nothing is created, because the image already has a user with ID 1000.",
+    "52": "USER switches all subsequent commands to run as the newly created user instead of root, improving security.",
+    "61": "FROM base AS building_production starts a separate build stage based on base; it will generate static files but won't be in the final image.",
+    "66": "NODE_ENV is set to the TARGET value (development or production), which Docusaurus and other Node tools read to adjust their behavior.",
+    "70": "This command scaffolds a fresh Docusaurus site, then strips out the template blog and docs folders since we'll provide our own.",
+    "79": "COPY package.* . copies package.json and package-lock.json (the * is a wildcard) from your host machine into the container before installing dependencies.",
+    "82": "yarn install --immutable installs exact versions from the lock file, ensuring reproducible builds across different machines.",
+    "85": "This copies your actual source code into the container after dependencies are installed, taking advantage of Docker's layer caching.",
+    "88": "yarn build runs Docusaurus's build command, generating static HTML files in the build/ folder.",
+    "94": "FROM nginx:stable-alpine-perl AS production starts the final stage using a lightweight nginx image; previous stages' layers are discarded.",
+    "97": "apk is Alpine Linux's package manager (lighter than apt); this installs bash into the nginx image.",
+    "107": "COPY --from=building_production copies only the build output from the building_production stage into nginx's serving directory, keeping the final image small."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:54:24.594Z",
-    "hash": "eb7960b94d17f197b7f6dceb6993fd6e40dfd4e2",
+    "judged": "2026-12-27T23:33:21.431Z",
+    "hash": "d322f1bba8297360a90a7f91100dc4f174280470",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The file has four stages (base, development, building_production, and production), not three, and building and serving are separate stages."
+      "verdict": "ok"
     },
-    "explanations": {
-      "79": {
-        "verdict": "wrong",
-        "reason": "The glob package.* matches package.json and package-lock.json, but not yarn.lock."
-      }
-    }
+    "explanations": {}
   }
 }

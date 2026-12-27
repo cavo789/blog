@@ -1,46 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:33:20.907Z",
+  "generated": "2026-12-27T23:08:46.827Z",
   "source": ".dockerignore",
   "sourceHash": "9096368489db7ec3c1ce26723e073795062b0452",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ce fichier énumère les fichiers et répertoires à ignorer lors du versioning avec Git et de la construction d'images Docker. Il exclut les artefacts de build, les dépendances installées, les fichiers de configuration, et les répertoires de contenu pour éviter de polluer le dépôt avec des fichiers générés ou volumineux.",
+  "summary": "Ce fichier .dockerignore liste les fichiers et dossiers que Docker ne doit pas envoyer dans le contexte de build. Il exclut les artefacts de construction, les dépendances installées, les fichiers de configuration Docker et Markdown, les journaux, ainsi que les dossiers de contenu et d'actifs statiques.",
   "explanations": {
-    "1": "build/ est le répertoire contenant les fichiers compilés ou générés lors de la construction du projet, qu'on ne veut pas versionner.",
-    "2": "node_modules/ est le répertoire où npm installe toutes les dépendances JavaScript du projet — très volumineux et toujours régénérable à partir de package.json.",
-    "4": ".dockerignore indique à Docker quels fichiers ignorer lors de la création de l'image, similaire à .gitignore mais pour Docker.",
-    "8": "*.log capture tous les fichiers journaux (logs) avec l'extension .log pour les exclure du versioning.",
-    "15": "blog/ est un répertoire contenant le contenu du blog qui n'est probablement pas du code à versionner, ou qui est généré.",
-    "16": "pages/ est un répertoire de pages (possiblement générées ou du contenu) à exclure du suivi Git."
+    "1": "build/ contient les fichiers générés par la construction du projet. Ils peuvent être régénérés, inutile donc de les envoyer à Docker.",
+    "2": "node_modules/ est le dossier où npm/yarn installe les dépendances du projet; il est volumineux et peut être reconstitué à partir de package.json.",
+    "8": "*.log ignore tous les fichiers avec l'extension .log, typiquement les journaux d'application générés à l'exécution.",
+    "9": "compose.yaml est le fichier de configuration Docker Compose, souvent contenant des données sensibles ou locales à la machine du développeur.",
+    "10": "Dockerfile est ignoré, probablement parce que ta configuration Docker locale diffère de celle en production."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:38:36.486Z",
-    "hash": "ab7beccbc3b6e66bf406bd063871f5fcd8178830",
+    "judged": "2026-12-27T23:32:26.469Z",
+    "hash": "5825745490b08d94adbe561d95974732c8d1825b",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The file is a .dockerignore, which only affects Docker build context, not Git versioning."
+      "verdict": "ok"
     },
-    "explanations": {
-      "1": {
-        "verdict": "wrong",
-        "reason": "build/ is excluded from the Docker build context by .dockerignore, not from Git versioning."
-      },
-      "8": {
-        "verdict": "wrong",
-        "reason": "*.log is excluded from the Docker build context, not from Git versioning."
-      },
-      "15": {
-        "verdict": "wrong",
-        "reason": "blog/ is excluded from the Docker build context, not necessarily from Git versioning."
-      },
-      "16": {
-        "verdict": "wrong",
-        "reason": "pages/ is excluded from the Docker build context, not from Git tracking."
-      }
-    }
+    "explanations": {}
   }
 }

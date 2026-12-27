@@ -1,31 +1,26 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:35:51.083Z",
+  "generated": "2026-12-27T23:09:21.961Z",
   "source": "settings.json",
   "sourceHash": "e73e4dce181655a2837f44b77bef9a322ef0a00e",
   "lang": "json",
-  "summary": "This is a configuration object for a VS Code extension called 'maptz.regionfolder' that teaches the editor how to recognize and fold code regions in Dockerfile files. It defines the text markers (comments) that indicate where a foldable region starts and ends, along with regex patterns to find those markers.",
+  "textLang": "en",
+  "summary": "This is a VS Code extension configuration that defines how to fold regions of code in Dockerfile files. When you use special comments like '# region' and '# endregion', the editor will recognize them and let you collapse and expand those sections of code, making large files easier to navigate.",
   "explanations": {
-    "3": "[dockerfile] means this configuration applies specifically to Dockerfile syntax highlighting mode",
-    "4": "foldEnd is the literal text string that marks the end of a foldable region—VS Code will look for this exact comment",
-    "5": "foldEndRegex is a regular expression (a pattern) that matches the end marker more flexibly, allowing optional whitespace and other text after '#endregion'",
-    "6": "foldStart is the literal text that marks where a foldable region begins—the '[NAME]' is a placeholder showing you can put a custom name there",
-    "7": "foldStartRegex is the flexible pattern version that matches '# region' followed by optional whitespace and captures whatever text comes after it"
+    "4": "This is the literal text the extension looks for to mark where a foldable region ends in a Dockerfile.",
+    "5": "This is a regular expression (a pattern-matching rule) that finds the end marker more flexibly—it matches '# endregion' followed by any whitespace and other text, so '# endregion foo' or '# endregion   ' both work.",
+    "6": "This shows the expected format for starting a foldable region; '[NAME]' is a placeholder indicating you'd write something like '# region build-stage'.",
+    "7": "Similar to line 5, this regex pattern matches '# region' followed by any whitespace and captures whatever name or label you give the region, so variations in spacing don't break the folding."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:54:45.241Z",
-    "hash": "69d307bb13ffb96e474c669cb9959d0e62cc11a8",
+    "judged": "2026-12-27T23:17:27.001Z",
+    "hash": "3cc544bf79cd099055ae846ffb071c77a47f4edf",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "5": {
-        "verdict": "wrong",
-        "reason": "The code requires '# endregion' with a space, not '#endregion' as stated."
-      }
-    }
+    "explanations": {}
   }
 }

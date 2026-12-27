@@ -1,25 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:41:16.826Z",
+  "generated": "2026-12-27T23:09:12.494Z",
   "source": "readme.txt",
   "sourceHash": "94dbdc2854cc0711c3a8ded528752a1016bc728e",
   "lang": "plaintext",
   "textLang": "fr",
-  "summary": "Ce fichier est un document HTML généré automatiquement qui sert de page d'index listant les différents fichiers de documentation des helpers disponibles. Il contient une note indiquant qu'il faut exécuter le script generate_doc.sh pour mettre à jour le contenu si besoin.",
+  "summary": "C'est un fichier de documentation HTML qui énumère les modules d'aide disponibles. Il contient un avertissement automatisé indiquant que le contenu est généré par un script et comment le mettre à jour, suivi d'une liste avec un lien vers la documentation sur les fonctions de manipulation de chaînes de caractères.",
   "explanations": {
-    "2": "Ce commentaire indique que le contenu du fichier a été créé automatiquement par un processus de génération plutôt qu'écrit manuellement.",
-    "3": "Le script generate_doc.sh est l'outil qui crée ou met à jour ce fichier de documentation — tu dois l'exécuter si tu modifies les helpers sous-jacents.",
-    "5": "Cette ligne était destinée à afficher la date de la dernière génération du document, mais elle n'a pas encore été remplie avec une date réelle (xxx est un placeholder)."
+    "2": "Le commentaire HTML indique que ce fichier a été créé automatiquement par un processus, pas écrit manuellement.",
+    "3": "Pour mettre à jour cette documentation, il faut exécuter le fichier generate_doc.sh qui régénère automatiquement ce contenu."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:53:57.909Z",
-    "hash": "c69d0abca07111de377d46d463642d0a368c698e",
+    "judged": "2026-12-27T23:16:54.904Z",
+    "hash": "215b33a15e01e00ed34a5cbe56cbe9c3b582e4f1",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The file is a Markdown/plaintext readme.txt, not an HTML document; only the header comment uses HTML comment syntax."
+      "verdict": "ok"
     },
     "explanations": {}
   }

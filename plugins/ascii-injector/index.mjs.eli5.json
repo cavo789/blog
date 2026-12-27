@@ -1,36 +1,37 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:59:40.722Z",
+  "generated": "2026-12-27T23:12:25.475Z",
   "source": "index.mjs",
   "sourceHash": "44fd34ce8821cd169edaa2e56e944c0b8557a558",
   "lang": "javascript",
-  "summary": "This is a Docusaurus plugin that reads an ASCII art banner from a text file and injects it as an HTML comment into every generated HTML file in the build output. It does this by recursively finding all HTML files, reading the banner file, and then updating each HTML file — inserting the banner after the doctype declaration if one exists, or prepending it otherwise.",
+  "textLang": "en",
+  "summary": "This is a Docusaurus plugin that reads an ASCII art banner from a file and injects it as an HTML comment into every HTML file generated during the build process. It recursively finds all HTML files in the output directory, reads the banner text, and inserts it right after the doctype declaration (or at the top if no doctype exists), using atomic file operations to avoid conflicts with other build plugins.",
   "explanations": {
-    "23": "The fs.readdir call with { withFileTypes: true } returns not just filenames, but also information about whether each item is a directory or file, which we need to decide how to handle it.",
-    "24": "Promise.all waits for all the async mapping operations to complete before moving on — we need all results before we can flatten them into a single list.",
-    "32": "The flat() method collapses the nested arrays returned by the recursive calls into one flat list — for example, [[file1], [file2], [file3]] becomes [file1, file2, file3].",
-    "43": "This checks that options exist and that bannerPath is actually a string; if not, we throw an error immediately so the plugin won't silently fail.",
-    "61": "We wrap the raw ASCII text in HTML comment syntax (<!-- and -->) so it won't be rendered as content when the browser loads the page.",
-    "68": "Promise.allSettled is used instead of Promise.all because we want to process all files even if some fail — with allSettled, a single failure won't stop the others.",
-    "78": "This creates a regex pattern that matches the doctype declaration at the beginning of an HTML file, case-insensitive; it finds the tag and everything up to the closing >.",
-    "80": "The replace with a function lets us insert the banner right after the matched doctype — the function receives the matched text (m) and returns it plus the banner.",
-    "88": "We write to a temporary file first, then rename it to the real filename — this prevents other processes from reading a partially-written file if they check at the wrong moment.",
-    "98": "We're filtering the results to count how many succeeded; the nested check (r.status === 'fulfilled' && r.value && r.value.status === 'ok') confirms both that the promise settled without crashing and that our code inside returned an ok status."
+    "22": "This function recursively walks through a directory tree to find all HTML files; it needs to be async because reading directories is an I/O operation.",
+    "23": "readdir with withFileTypes: true returns entry objects that tell us whether each item is a file or folder, rather than just file names.",
+    "24": "Promise.all waits for all the recursive calls to complete so we have all the results before moving on.",
+    "27": "If the entry is a directory, we call the function recursively on that directory; if it's a file ending in .html, we return it in an array.",
+    "32": "flat() collapses nested arrays into one flat list—since folders return arrays of arrays, we need to flatten them all.",
+    "43": "This validates that the plugin was given the required bannerPath option; without it, we can't know where to find the banner file.",
+    "50": "postBuild is a Docusaurus hook that runs after the entire site is built; outDir is where the HTML files are, siteDir is the project root.",
+    "51": "We resolve the bannerPath relative to siteDir using path.resolve so users can write it as a relative path in their config.",
+    "61": "We wrap the banner text in HTML comment delimiters and add extra newlines for readability in the generated HTML.",
+    "68": "Promise.allSettled lets us try to update all files in parallel and collect the results, even if some fail—we don't want one error to stop the others.",
+    "78": "This regex matches the doctype declaration of an HTML file, whatever its case thanks to the i flag.",
+    "80": "The replace callback receives the matched doctype string and returns it plus the comment on the next line.",
+    "88": "We write to a temporary file first, then atomically rename it over the original; this ensures other plugins reading the file don't see a half-written file.",
+    "98": "We filter the results to count how many updates succeeded; we're looking for fulfilled promises with an 'ok' status inside.",
+    "104": "Failed count includes both rejected promises (crashed during update) and fulfilled promises that returned an error status."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:55:51.166Z",
-    "hash": "68792c76ec0da453a2b89fd98a61d6fdcb09f30a",
+    "judged": "2026-12-27T23:37:29.697Z",
+    "hash": "fcda857f238cdb95910155fcb1dd949a247a6da8",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "78": {
-        "verdict": "wrong",
-        "reason": "The regex /<!doctype[^>]*>/i has no ^ anchor, so it matches a doctype anywhere in the file, not specifically at the beginning."
-      }
-    }
+    "explanations": {}
   }
 }

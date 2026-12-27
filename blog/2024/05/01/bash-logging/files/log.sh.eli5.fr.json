@@ -1,39 +1,41 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:36:27.116Z",
+  "generated": "2026-12-27T23:08:59.733Z",
   "source": "log.sh",
   "sourceHash": "624fb1307dfad3d2b3fa5fe0ae0f7f99619e9495",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Ce script fournit un système de journalisation pour Bash. Il crée un fichier log temporaire au démarrage, capture les messages d'erreur avec horodatage et trace d'appel, puis affiche le contenu du log à la fin de l'exécution. Le script doit être sourcé (inclus) dans un autre script Bash pour fonctionner, pas exécuté directement.",
+  "summary": "Ce script Bash fournit un système de logging réutilisable. Il initialise des variables globales et des fonctions pour écrire des messages horodatés dans un fichier log, avec traçabilité de la pile d'appels. Le script doit être sourcé (inclus) dans d'autres scripts plutôt qu'exécuté directement.",
   "explanations": {
-    "19": "set -o nounset fait échouer le script si une variable non définie est utilisée, nounset fait échouer le script si une commande retourne un code d'erreur non zéro.",
-    "48": "LOG_FILE est défini avec un fichier temporaire unique si la variable n'existe pas déjà ; mktemp crée un nom de fichier aléatoire pour éviter les collisions.",
-    "60": "BASH_LINENO est un tableau Bash qui contient les numéros de ligne de chaque fonction dans la pile d'appels actuels.",
-    "62": "La boucle commence à l'index 2 car l'index 0 est la fonction __trace elle-même et l'index 1 est log::write qui l'appelle.",
-    "74": "Le descripteur de fichier 3 est redirigé vers le fichier log, permettant à toute sortie vers >&3 d'être écrite dans ce fichier.",
-    "98": "-s vérifie que le fichier existe et n'est pas vide.",
-    "137": "local -r crée une variable locale en lecture seule, nommée message, avec la valeur du premier argument passé à la fonction.",
-    "141": "-f vérifie que le fichier existe, et /dev/stdout est un cas spécial où aucun fichier physique n'est créé.",
-    "144": "-w vérifie que le fichier est accessible en écriture.",
-    "154": "printf envoie le message formaté avec horodatage et trace de la pile d'appels vers le descripteur 3 (le fichier log).",
-    "185": "sed supprime tous les codes de couleur ANSI du fichier log pour afficher du texte brut.",
-    "195": "La sous-shell (return 0 2> /dev/null) teste si le script est sourcé : elle retourne 0 si sourcé, échoue sinon."
+    "19": "nounset fait échouer le script si une variable non définie est utilisée, et errexit le fait échouer si une commande retourne un code d'erreur.",
+    "44": "trap configure une fonction à exécuter quand le script se termine avec EXIT, permettant de faire du nettoyage.",
+    "48": "Si LOG_FILE n'existe pas, créer un fichier temporaire unique pour stocker les logs, basé sur le nom du script.",
+    "51": "Définir une fonction interne log::__logNow qui retourne la date actuelle au format ISO 8601.",
+    "60": "BASH_LINENO est un tableau contenant les numéros de ligne de chaque fonction dans la pile d'appels actuelle.",
+    "62": "Boucler en commençant à l'index 2 car 0 est la fonction __trace elle-même et 1 est log::write qui l'appelle.",
+    "63": "Construire une chaîne montrant le nom de chaque fonction et le numéro de ligne où elle a été appelée.",
+    "66": "Supprimer le point-virgule final de la chaîne de trace avec sed.",
+    "74": "Rediriger le descripteur de fichier 3 vers LOG_FILE pour que >&3 écrive dans le fichier log.",
+    "98": "[[ -s ${LOG_FILE} ]] vérifie que le fichier existe ET n'est pas vide.",
+    "135": "Si LOG_FILE est vide (logging désactivé), quitter la fonction sans rien faire.",
+    "137": "Déclarer message comme une variable locale en lecture seule, avec le premier argument ou chaîne vide par défaut.",
+    "141": "Si le fichier log n'existe pas et n'est pas /dev/stdout, le créer avec touch.",
+    "144": "Vérifier que le fichier log est accessible en écriture avant de continuer.",
+    "150": "[[ ! -s ${LOG_FILE} ]] vérifie que le fichier est vide, pour écrire le message de démarrage une seule fois.",
+    "154": "Écrire dans le descripteur 3 (redirigé vers le fichier log) avec la date, le message et la trace d'appels.",
+    "185": "sed supprime tous les codes couleur ANSI du fichier log avant l'affichage.",
+    "195": "Vérifier si le script est sourcé (inclus) ou exécuté directement en tentant une return.",
+    "196": "Si sourced vaut 0, le script a été exécuté directement plutôt que sourcé."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:45:00.269Z",
-    "hash": "f3e0793bcf42afeeb3652a18659e1aa850ae2458",
+    "judged": "2026-12-27T23:15:24.321Z",
+    "hash": "94eed48aa6509d64174679d4fcb8467405a2b3a9",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "19": {
-        "verdict": "wrong",
-        "reason": "nounset only fails on unset variables; failing on non-zero command exit is errexit, not nounset."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,33 +1,28 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:51:53.025Z",
+  "generated": "2026-12-27T23:10:11.005Z",
   "source": "populate_db.sh",
   "sourceHash": "25bd3b61e48c9bf4909b5ae8763ed502236a5852",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Ce script bash lance sqlplus (l'outil en ligne de commande Oracle) en mode silencieux pour exécuter une série de commandes SQL. Il se connecte à une base de données Oracle avec des paramètres interpolés, bascule vers un conteneur de base de données spécifique, puis exécute deux fichiers SQL qui créent et remplissent un schéma HR (Human Resources), avant de valider les changements.",
+  "summary": "Ce script bash se connecte à une base de données Oracle avec les identifiants système, bascule vers un conteneur de base de données spécifique, puis exécute deux scripts SQL pour créer et remplir un schéma de ressources humaines avant de valider et quitter.",
   "explanations": {
-    "3": "sqlplus -S lance sqlplus en mode silencieux (S) avec les identifiants sys/admin, une chaîne de connexion spécifiant le port et le CDB (conteneur principal), et AS SYSDBA pour obtenir les privilèges administrateur. Le <<EOF indique un document ici (heredoc) qui contient les commandes SQL à exécuter jusqu'au EOF final.",
-    "4": "ALTER SESSION SET CONTAINER bascule la session SQL actuelle vers le PDB (pluggable database) spécifié, changant le contexte de la base de données pour les opérations suivantes.",
-    "5": "CONNECT ferme la connexion sys précédente et établit une nouvelle connexion avec l'utilisateur system sur le PDB, utilisant les paramètres interpolés pour la chaîne de connexion.",
-    "6": "Le @ est la directive sqlplus pour exécuter un fichier SQL externe ; ici on lance le script hr_create.sql qui contient les commandes DDL (création de tables et structures) pour le schéma HR.",
-    "7": "Similaire à la ligne 6, on exécute hr_populate.sql qui remplit les tables créées précédemment avec les données initiales."
+    "3": "sqlplus -S lance le client Oracle en mode silencieux (sans bannière ni prompts), et <<EOF délimite un bloc de commandes SQL qui s'exécute jusqu'à la ligne contenant juste EOF.",
+    "4": "ALTER SESSION SET CONTAINER change le contexte de connexion vers le pluggable database nommé ORCLPDB1 au lieu de la base de conteneur racine.",
+    "5": "CONNECT se reconnecte avec l'utilisateur system (au lieu de sys) sur le pluggable database orclpdb1.",
+    "6": "@ (arobase) est la commande SQL*Plus pour exécuter un script externe — ici hr_create.sql qui crée les tables et structures du schéma RH.",
+    "7": "@ exécute le deuxième script qui remplit les tables précédemment créées avec les données de test.",
+    "8": "COMMIT valide toutes les modifications apportées à la base de données pendant cette session."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:11:53.693Z",
-    "hash": "0ef024b28ac5ef1c7de1d7d4a4758dcd2d2218d7",
+    "judged": "2026-12-27T23:20:47.846Z",
+    "hash": "32a8baafdaa0d7b4c9055d2a8b43747775df0b97",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The script uses hardcoded credentials and connection strings (e.g. sys/admin@localhost:1521/ORCLCDB), not interpolated parameters."
+      "verdict": "ok"
     },
-    "explanations": {
-      "5": {
-        "verdict": "wrong",
-        "reason": "The connection string @orclpdb1 is hardcoded, not interpolated with parameters."
-      }
-    }
+    "explanations": {}
   }
 }

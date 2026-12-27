@@ -1,44 +1,39 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T16:38:36.443Z",
+  "generated": "2026-12-27T23:11:39.703Z",
   "source": "seed-history.sh",
   "sourceHash": "b76726ee5828e1d17d66014c0248caab40f147b3",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This script populates a demo Atuin shell history database with realistic command records spanning several weeks. It reads a predefined table of commands with metadata, converts them into SQLite INSERT statements with proper timestamps and escaped values, and executes them all in a single transaction to avoid timestamp collisions.",
+  "summary": "This script populates an Atuin shell history database with realistic demo data spanning several weeks across multiple projects, hosts, and sessions. Rather than using Atuin's normal commands (which would timestamp everything to now), it writes directly to SQLite so it can set realistic timestamps in the past, making the demo searchable and visually convincing.",
   "explanations": {
-    "25": "This line makes the script strict: it exits immediately if any command fails (set -e), treats undefined variables as errors (set -u), and fails if any command in a pipeline fails (set -o pipefail).",
-    "30": "We run a dummy Atuin search to trigger database initialization and migrations before we try writing to it; the '|| true' prevents the script from failing if the search has no results.",
-    "38": "We're checking if the history table already has rows; if it does, we skip seeding because the container may have been restarted and we don't want duplicate data.",
-    "42": "We capture the current Unix timestamp (seconds since epoch) so we can calculate past times relative to 'now' for each seeded command.",
-    "51": "This helper function generates a random 16-byte blob, converts it to hexadecimal, and lowercases it — this creates a unique ID suitable for Atuin's schema.",
-    "64": "We're using 'read -r -d \\'\\'\\'' to read a multiline string into a variable; the '|| true' prevents failure if the string doesn't end with the delimiter.",
-    "125": "We're adding a small jitter (7 nanoseconds per row) to each timestamp so commands with the same minutes_ago value don't violate the unique constraint.",
-    "126": "We convert minutes and jitter into nanoseconds (the unit Atuin's schema expects): first subtract from 'now', multiply by 60 to get seconds, then by 1 billion to get nanoseconds.",
-    "137": "The '#HOME' syntax removes 'HOME' from the start of the cwd string and replaces it with the actual $HOME directory path.",
-    "139": "In SQL strings, single quotes need to be escaped by doubling them; this replaces each \\' with \\'\\'\\' so the SQL parser treats it as a literal quote.",
-    "141": "We're generating a single INSERT statement per row; the printf formats the command, working directory, and other metadata into the SQL syntax.",
-    "145": "We pipe all the accumulated SQL (wrapped in BEGIN/COMMIT for a single transaction) to sqlite3, which executes them all at once against the Atuin database."
+    "25": "This line makes the script exit immediately if any command fails, treat undefined variables as errors, and fail if any command in a pipeline fails—standard safety checks for shell scripts.",
+    "27": "DB is marked readonly so it can't be accidentally reassigned later in the script.",
+    "30": "Atuin needs to initialize its database and run setup migrations before we can write to it; this dummy search forces that to happen, and the '|| true' prevents the script from failing if Atuin isn't installed.",
+    "38": "This queries SQLite to count existing history entries; if there are any, the script exits early to avoid re-seeding an already-populated database.",
+    "42": "The script captures the current Unix timestamp (seconds since epoch) so it can calculate past timestamps relative to 'now'.",
+    "51": "This function generates a random 16-byte value, converts it to hexadecimal lowercase, and returns it—used to create unique IDs and session identifiers.",
+    "64": "The 'read -r -d' reads a multi-line string into SEED until it hits the delimiter (here 'ROWS' marks the end); this lets us embed the history table data inline.",
+    "122": "IFS='|' tells the loop to split each line by pipe characters; the variables capture each field—minutes ago, exit code, duration, session number, host, working directory, and command.",
+    "123": "This skips blank lines that might exist in the SEED data.",
+    "125": "Each row is shifted by 7 more seconds than the previous one, so that no two rows get the same timestamp.",
+    "126": "The timestamp is calculated by subtracting minutes from 'now', then converting to nanoseconds; the jitter ensures no two commands have identical timestamps.",
+    "127": "Duration is converted from milliseconds to nanoseconds to match Atuin's internal storage format.",
+    "135": "If the host field is 'R', use the remote hostname; otherwise use the local one—this demonstrates the demo showing history from two different machines.",
+    "137": "The '#HOME' substitution replaces the literal string 'HOME' with the actual home directory path.",
+    "139": "SQL string literals use single quotes, but if a command contains a single quote, it must be escaped as two single quotes.",
+    "141": "This constructs the SQL INSERT statement with placeholders filled in; the id is generated fresh by SQLite's randomblob() function.",
+    "145": "The entire block (all the echo and printf statements) is piped together into one sqlite3 call, wrapped in BEGIN/COMMIT to execute as a single transaction for efficiency."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:43:38.422Z",
-    "hash": "717124f60735883a7009577fecf286e4133d3752",
+    "judged": "2026-12-27T23:36:18.447Z",
+    "hash": "a1e82f9dfa2bc49fafb69b34140c0834cdc46ab6",
     "summary": {
-      "verdict": "wrong",
-      "reason": "The single transaction does not avoid timestamp collisions; the per-row jitter in the timestamp calculation does that."
+      "verdict": "ok"
     },
-    "explanations": {
-      "125": {
-        "verdict": "wrong",
-        "reason": "The jitter is added in seconds before multiplication by 1000000000, so it is 7 seconds per row, not 7 nanoseconds."
-      },
-      "139": {
-        "verdict": "wrong",
-        "reason": "The code replaces each single quote with two single quotes (''), not with three."
-      }
-    }
+    "explanations": {}
   }
 }

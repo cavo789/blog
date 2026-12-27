@@ -1,61 +1,56 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T19:19:52.458Z",
+  "generated": "2026-12-27T23:12:40.958Z",
   "source": "degrade.cjs",
   "sourceHash": "1273ebbd9ddaa5fa4b13c38dee58df55a442bbe0",
   "lang": "javascript",
-  "summary": "This file converts MDX blog posts (which contain React components and JSX) into plain Markdown by walking the parsed syntax tree bottom-up, replacing each custom component with its equivalent plain-text representation. It handles dozens of custom components (like AlertBox, Snippet, Terminal) by applying context-specific rules, while unknown components are gracefully unwrapped so their content survives the export. The result is a self-contained Markdown file that's readable by humans and LLMs without any interactive elements.",
+  "textLang": "en",
+  "summary": "This file converts raw MDX blog posts (with React components and JSX) into plain Markdown suitable for export and LLM consumption. It parses the MDX source, recursively walks the syntax tree to convert recognized custom components into standard Markdown equivalents (like turning an AlertBox into a blockquote), and silently unwraps any unrecognized components while recording their names for warnings.",
   "explanations": {
-    "30": "This pulls the `unified` export directly (not `.default`) because the `unified` package exports it as a named export, unlike most of the remark plugins.",
-    "45": "This imports remark-parse but accesses `.default` because it's an ESM package being loaded via CommonJS require(); the `.default` property exposes the actual parser function.",
-    "128": "The regex strips away annotations like \" (staged diff)\" that authors add to filenames — anything in parentheses at the end — so `path.extname()` works correctly on just the actual filename.",
-    "170": "Template literals like `` `\\nfoo\\n` `` can be safely evaluated at build time only if they have no `${...}` interpolations; static ones are unwrapped by concatenating their string parts.",
-    "212": "This checks if the object is a `require()` result by looking for the `__requirePath` marker set earlier in the `CallExpression` case, preserving the path even through property access like `.default`.",
-    "270": "MDX stores JSX expression attribute values as an estree (JavaScript abstract syntax tree) nested inside `data.estree.body[0]`, so this unpacks it to find the actual expression node.",
-    "296": "When given an array of mdast nodes (like a list of paragraphs), join them with newlines; when given individual nodes, their internal children concatenate directly without separation.",
-    "338": "This creates a minimal parser that only understands inline Markdown syntax (bold, code, links within a paragraph) — not block-level elements — for parsing strings like AlertBox titles that embed formatting.",
-    "343": "After parsing the string as full Markdown, extract only the `paragraph` nodes because top-level paragraphs are where inline content lives; discard any block-level structures that don't apply here.",
-    "397": "The `strongParsed` function expects strings that may contain Markdown syntax, so this parses the title string into real inline nodes rather than wrapping it as a literal.",
-    "406": "Wrap the value in an `inlineCode` node (which becomes `` `value` `` in Markdown) instead of plain text because this is table cell content that needs consistent formatting.",
-    "438": "If the component has a `source` attribute pointing to an external file, read that file; otherwise, use the inline `code` attribute; otherwise, extract text from the component's children.",
-    "519": "Only add the install command block if the `install` attribute exists; combine the command and its output (if provided) into a single code block for readability.",
-    "553": "The `variant` attribute determines if this is an ordered list (most steps) or an unordered list (the `remember` variant uses bullets instead).",
-    "571": "Convert each shortcut's key array like `['Ctrl', 'K']` into display nodes like `[Ctrl]+[K]`, and each description from JSX/string into plain text.",
-    "649": "The `file` attribute contains a `__requirePath` marker (set by `literalFromEstree` when it encounters a `require()` call) — extract the path since the final hashed build URL is unknowable at export time.",
-    "682": "Headings cannot contain block-level children (like nested paragraphs), so unwrap any paragraphs into their inline children to avoid malformed mdast.",
-    "695": "Only absolute paths (`/img/x`) and full HTTP(S) URLs survive the export as working image links; relative paths from `require()` get fingerprinted by webpack into hashes this script can't predict.",
-    "708": "A step can be a plain string or an object with `content`/`substeps` properties; normalize both into the object shape so the next section handles them uniformly.",
-    "748": "Insert a `+` separator before each key except the first one, so `['Ctrl', 'K']` becomes `Ctrl+K` (not `+Ctrl+K`).",
-    "766": "Convert the component's name to lowercase for comparison since both `<Div>` and `<div>` are valid JSX and should be treated the same way.",
-    "819": "Recursively transform the node's children first (bottom-up) before checking the node's own type, so nested components are already degraded before the parent sees them.",
-    "826": "A bare `{expression}` in the source (not inside an attribute) — convert it to a text node if it's non-empty, otherwise drop it, since most expressions in this corpus are inside code fences anyway.",
-    "857": "For inline directives that aren't real `:::` directives (like `user_id:group_id`), reconstruct the original text from the raw source using character offsets to avoid losing the word.",
-    "897": "HTML tags are always lowercase in the component name (because the JSX parser lowercases them), while custom React components start with uppercase — use this to distinguish them.",
-    "950": "If the admonitions plugin is available, pre-process the source to convert Docasaurus's shorthand `:::tip Free text` into the remark-directive format `:::tip[Free text]` that the plugin expects.",
-    "956": "The directive transformer is a separate processor that only applies Docasaurus's internal admonition metadata logic; run it as a second pass after parsing so it annotates the tree with type/title info."
+    "30": "unified ships as ES modules only, but Node 20.19+ lets this CommonJS file require() it. The braces pick its named export, unified.",
+    "41": "Using format:'mdx' instead of 'md' makes the parser tokenize component tags like <Snippet/> as real component nodes rather than raw HTML, which is essential for degradation rules to process them.",
+    "161": "This function safely extracts literal JavaScript values from MDX JSX attribute expressions like `prop={5}` or `prop={[1,2,3]}`, returning undefined for anything dynamic that can't be evaluated statically.",
+    "178": "By recursively calling literalFromEstree on each array element, this handles nested structures like arrays of objects inside JSX attributes.",
+    "202": "A require() call in an attribute like `file={require('./file.pdf')}` is detected and wrapped with __requirePath so the caller knows this was a file import needing special handling.",
+    "215": "If the object being accessed (like via .default) contains __requirePath, we keep that marker intact since the import path is the only useful part we can recover.",
+    "270": "MDX stores JSX expression values in a nested structure: attr → data.estree → body array → first element's expression property; this digs down to extract the actual expression node.",
+    "296": "If node is an array, recursively convert each element to text and join with newlines; this handles multiple block-level children becoming separate paragraphs.",
+    "338": "This is a plain Markdown parser with GitHub extensions, without MDX. It is used on short pieces of text such as attribute values, and created once so it can be reused.",
+    "343": "Only paragraphs are extracted from the parsed tree because remark-parse might wrap inline text in a paragraph, and we want just the actual inline nodes inside.",
+    "397": "strongParsed calls parseInlineMarkdown, which means 'title' attributes that contain backticks or asterisks get converted to real Markdown syntax nodes instead of being treated as literal text.",
+    "420": "If the links array is empty, return nothing rather than rendering an empty paragraph; this keeps the output clean.",
+    "437": "source attribute takes priority: read the actual file. If that's not present, check for a code attribute with literal code string. If neither exist, extract text from the MDX children.",
+    "454": "Terminal uses mdastToText to flatten its children, which recursively joins all text content and preserves newlines between block elements.",
+    "481": "Code nodes can mix literal text with <Var> components; since the tree walk is bottom-up, children are already degraded, so just extract all text and wrap in inlineCode.",
+    "553": "If variant is 'remember', ordered is false (bullet list); otherwise it's true (numbered list).",
+    "571": "keysToInlineNodes transforms something like ['Ctrl', 'K'] into inline code nodes joined by '+' text, then shortcutDescToText extracts the final text from JSX fragments.",
+    "588": "Guideline's children are already block nodes (from recursive degradation), so they must stay as block siblings inside the blockquote, never nested inside the 'Note:' paragraph.",
+    "612": "inlineOnly unwraps paragraphs into their inline children because headings cannot contain block-level content in mdast.",
+    "695": "Only absolute paths (/img/x) and full URLs (http...) survive as real image links; relative paths from require() are fingerprinted by webpack and unknowable at export time.",
+    "714": "If a step has substeps, create a nested unordered list inside the main list item.",
+    "739": "If a cell is already an array of mdast nodes (like [inlineCode(...)]), use it directly; otherwise wrap the string in a text node.",
+    "748": "Join keyboard shortcuts with '+' by inserting a text node between each key's inlineCode node.",
+    "769": "HTML heading tags h1-h6 map to mdast heading nodes with their depth (h1=depth 1, h2=depth 2, etc).",
+    "819": "Recursively transform children first (bottom-up), then check the node itself; this ensures nested custom components are degraded before their parent sees them.",
+    "826": "Bare {expressions} in prose (outside attributes) are rare but could appear; convert to text rather than crash.",
+    "834": "import/export statements are removed entirely since they're build-time code, not content.",
+    "843": "containerDirective is :::blockquote-style, leafDirective is ::inline-style; both are degraded to blockquotes with labels.",
+    "857": "For textDirective false positives like 'user_id:group_id', extract the original source text slice to reconstruct the exact characters without warning.",
+    "875": "When admonitionsPlugin is available, it stores the final type/title in data.hProperties instead of changing node.type, so we check there first.",
+    "909": "Record unknown component names in a Set so the caller can emit a single warning per build instead of spam.",
+    "922": "Call .parse() only, never .process(), because the full pipeline includes JS compilation stages we don't want; .parse() stops at mdast.",
+    "950": "The admonitions plugin is optional: only when it is available do we convert the admonition titles into the form it expects.",
+    "968": "stringifier.stringify() converts the degraded mdast tree back into plain Markdown syntax."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:56:41.140Z",
-    "hash": "1f91cdc0153930cfc2d702e7a243df6aa3f91bf0",
+    "judged": "2026-12-27T23:37:45.720Z",
+    "hash": "1da13b8e8023054eff9cc2ce27df3fde80ab3d5b",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "338": {
-        "verdict": "wrong",
-        "reason": "The parser uses remarkParse, which parses full block-level Markdown; inline-only extraction happens later by filtering for paragraph nodes, not by the parser itself."
-      },
-      "766": {
-        "verdict": "wrong",
-        "reason": "degradeHtmlTag is only called for names whose first character is already lowercase, so <Div> is not treated the same as <div>; lowercasing here is for lookup, not to unify case variants."
-      },
-      "897": {
-        "verdict": "wrong",
-        "reason": "The JSX parser does not lowercase tag names; the code distinguishes HTML tags by checking whether the first character as written is lowercase."
-      }
-    }
+    "explanations": {}
   }
 }

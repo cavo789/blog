@@ -1,32 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:55:51.879Z",
+  "generated": "2026-12-27T23:10:18.732Z",
   "source": "index.tsx",
   "sourceHash": "a5fdd37459f2abafc78ddef3e8de56d73b197239",
   "lang": "typescript",
   "textLang": "fr",
-  "summary": "Ce composant React enveloppe le rendu d'images dans Docusaurus en résolvant correctement leurs chemins relatifs à l'URL de base du site. Il utilise useBaseUrl() pour les chemins absolus, applique du style via CSS modules, supporte des attributs alt et title pour l'accessibilité, et active le chargement différé pour optimiser les performances.",
+  "summary": "Ce composant React enveloppe le rendu d'images dans Docusaurus en résolvant automatiquement les chemins d'images relatifs à l'URL de base du site. Il applique du style via CSS modules, supporte les attributs alt et title pour l'accessibilité, et active le chargement lazy pour optimiser les performances.",
   "explanations": {
-    "21": "Le type src accepte soit une chaîne de caractères soit un objet avec une propriété default — c'est utile quand on importe des assets via require() qui retourne un objet au lieu d'une string.",
-    "29": "On vérifie si src est une chaîne qui commence par un slash — cela indique que c'est un chemin absolu qui doit être résolu par Docusaurus, plutôt qu'un chemin local ou un objet importé.",
-    "30": "On passe le chemin à useBaseUrl() seulement s'il est absolu (commence par /), sinon on passe undefined pour qu'il ne soit pas traité.",
-    "31": "On construit imgSrc en utilisant soit l'URL résolue (si c'était un chemin absolu) soit la source originale, puis on caste le résultat en string.",
-    "35": "Si alt n'existe pas, on utilise title à la place pour l'attribut alt — cela garantit qu'il y a toujours du texte alternatif pour l'accessibilité."
+    "21": "Le type src accepte soit une chaîne de caractères, soit un objet contenant une propriété default qui retourne une chaîne — cela permet de passer des chemins simples ou des assets importés via require().",
+    "29": "On vérifie si src est une chaîne qui commence par un slash (chemin absolu) pour savoir si elle doit être résolue par useBaseUrl ou utilisée directement.",
+    "30": "On appelle useBaseUrl uniquement si le chemin est absolu, sinon on lui passe undefined pour éviter de traiter les assets importés.",
+    "31": "On construit imgSrc en utilisant le chemin résolu si c'était absolu, sinon le src original — le cast as string garantit au TypeScript que le résultat est toujours une chaîne.",
+    "35": "On utilise alt || title comme texte alternatif pour l'accessibilité, et loading=\"lazy\" demande au navigateur de ne charger l'image que quand elle devient visible."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:18:00.937Z",
-    "hash": "942b6ca2ad2788eee71af7cbd017bcbed81b005d",
+    "judged": "2026-12-27T23:21:29.513Z",
+    "hash": "17f98e4d14df6a369d4af2d95342f7394a14612b",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "35": {
-        "verdict": "wrong",
-        "reason": "The code uses `alt || title`, so if both are missing `alt` is still undefined; it does not guarantee alternative text."
-      }
-    }
+    "explanations": {}
   }
 }

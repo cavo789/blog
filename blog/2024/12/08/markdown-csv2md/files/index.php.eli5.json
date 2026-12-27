@@ -1,42 +1,37 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T18:42:00.329Z",
+  "generated": "2026-12-27T23:09:59.190Z",
   "source": "index.php",
   "sourceHash": "36a3f2ef7f5e49d5c4ccd9e883f1d5d84de860e2",
   "lang": "php",
-  "summary": "This PHP script handles CSV-to-Markdown conversion. When it receives a POST request with CSV data and formatting options, it processes them using a Csv2Md class and returns the markdown result. Otherwise, it displays an HTML form with a Vue.js interface that lets users paste CSV data, adjust delimiters and formatting, and see the conversion result live.",
+  "textLang": "en",
+  "summary": "This file is a web application that converts CSV data into Markdown table format. It listens for AJAX requests with CSV content and conversion options, processes them using a parser class, and returns the formatted result. The page also displays an interactive form with Vue.js where users can paste CSV, configure delimiters and other settings, and see the converted Markdown and HTML output.",
   "explanations": {
-    "3": "This tells PHP to enforce strict type checking, meaning function parameters and return types must match their declared types exactly.",
-    "26": "This reads the raw JSON data sent by the frontend, converts it from JSON format into a PHP array, and stores it in $data.",
-    "29": "This extracts the 'task' value from the data array, sanitizes it to remove any HTML/special characters, and uses an empty string if 'task' wasn't provided.",
-    "33": "The CSV content is base64-encoded when sent from the frontend (for safe transmission), so we decode it back to plain text here.",
-    "36": "Similar to line 33, we decode the delimiter which was base64-encoded, then check if it's empty and default to a comma if it is.",
-    "56": "This converts the 'transpose' value (which arrives as a string like 'true' or 'false') into an actual boolean true/false that PHP can use.",
-    "59": "We create a new instance of the Csv2Md class, which is a custom parser object that will handle the actual conversion work.",
-    "68": "We set the HTTP response header to 'text/plain' so the browser knows it's receiving plain text, not HTML.",
-    "69": "We encode the markdown result back into base64 for safe transmission to the frontend, then send it back.",
-    "76": "This checks if a template file named 'octocat.tmpl' exists in the current directory, storing the file path in $cat only if it does.",
-    "77": "We read the contents of the template file, replace a placeholder '%REPO%' with the actual GitHub repository URL, and store the result.",
-    "188": "The btoa() function is JavaScript's way to base64-encode data, so we're encoding the CSV content before sending it to the server.",
-    "195": "The atob() function decodes the base64 response from the server back into plain text, which we then store in the Markdown variable.",
-    "203": "We grab the plain text from what the user pasted, rather than letting Vue use its default behavior.",
-    "204": "This regex finds all tab characters (the whitespace character) and replaces them with commas, making pasted Excel data compatible.",
-    "215": "The marked() function converts our Markdown table syntax into HTML table tags that can be displayed in a browser."
+    "3": "This tells PHP to enforce strict type checking, meaning if you pass the wrong data type to a function, PHP will throw an error instead of silently converting it.",
+    "26": "This reads the raw request body sent by the browser (usually from JavaScript), decodes it from JSON format into a PHP array, and stores it in $data.",
+    "29": "The ?? operator provides a default empty string if 'task' doesn't exist in $data, preventing errors when accessing potentially missing array keys.",
+    "31": "This checks if the task being requested is 'convert', so the code only processes CSV conversion requests (there could be other tasks in the future).",
+    "33": "The CSV content comes base64-encoded from the browser for safe transmission; this line decodes it back into readable CSV text.",
+    "36": "If no delimiter was sent or it's empty after trimming whitespace, the code defaults to using a comma as the column separator.",
+    "56": "This converts the boolean value received from the browser into an actual PHP boolean type; filter_var does this validation and boolval ensures it's definitely true or false.",
+    "59": "A new instance of the Csv2Md class is created to handle the actual parsing and conversion work.",
+    "68": "This tells the browser that the response will be plain text rather than HTML, so it won't try to render it as a web page.",
+    "69": "The converted Markdown is base64-encoded before sending back to the browser for safe transmission, matching how the input came in.",
+    "76": "This checks if a template file called 'octocat.tmpl' exists in the current directory before trying to read it, preventing errors if the file is missing.",
+    "188": "window.btoa() is JavaScript's way to base64-encode the CSV text before sending it to the server, mirroring how the server encodes its response.",
+    "203": "This extracts plain text from the clipboard event when the user pastes data into the textarea.",
+    "204": "This regex replaces all tab characters (the whitespace character displayed as a wide space) with commas, making Excel pastes work as CSV.",
+    "215": "The marked() library converts Markdown syntax into HTML; the sanitize option removes potentially dangerous code that could be in the Markdown."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:04:24.312Z",
-    "hash": "05961a7eb075562007e3e9e954ea74d84e6705aa",
+    "judged": "2026-12-27T23:19:54.241Z",
+    "hash": "8af07563a1732f1e70a373857fa972da894ecd7b",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "76": {
-        "verdict": "wrong",
-        "reason": "The assignment to $cat is evaluated unconditionally before is_file() checks it, so $cat is set whether or not the file exists."
-      }
-    }
+    "explanations": {}
   }
 }

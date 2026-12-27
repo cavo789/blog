@@ -1,33 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-19T13:40:29.788Z",
+  "generated": "2026-12-27T23:12:41.719Z",
   "source": "styles.module.css",
   "sourceHash": "be44d0bb9740682eb7f0c8d84a8e644c39699f22",
   "lang": "css",
   "textLang": "en",
-  "summary": "This CSS file styles two notice components—one for old posts and one for reviewed posts—by composing them from a global design system's callout styles. Each notice gets its own color variant (warning or tip) and standard spacing, while the body text inside has specific sizing and line-height to keep things readable.",
+  "summary": "This CSS file styles two types of notice boxes that appear on old or reviewed posts. Instead of using different color systems, both notices now inherit from the same global callout components and add consistent spacing. The file also defines styling for the icon and text content inside these notices, with special handling to avoid unwanted margins around bold text.",
   "explanations": {
-    "13": "The 'composes' keyword brings in styles from another CSS module or global styles—it's like inheriting base callout styling that's defined elsewhere.",
-    "14": "This composes another set of styles specifically for the warning variant of callouts, giving this notice its distinctive warning appearance.",
-    "19": "Similar to line 13, but this time for the 'reviewedPostNotice', pulling in the base callout styles.",
-    "20": "This adds the 'tip' variant styles instead of warning, so reviewed notices look different visually.",
-    "29": "min-width: 0 is a trick that forces the element to respect its content's actual width instead of stretching to fill available space—useful when text needs to wrap or truncate.",
-    "31": "Setting font-size to 0.95rem makes the notice text slightly smaller than the default, creating visual hierarchy."
+    "13": "The 'composes' keyword pulls in styles from a global 'mk-callout' class, inheriting its base structure and appearance.",
+    "14": "This composes a second global class that adds the warning-specific styling (like color) on top of the base callout styles.",
+    "29": "Setting min-width to 0 is a trick to ensure the content doesn't overflow its container, especially useful inside flexbox layouts.",
+    "31": "0.95rem makes the text slightly smaller than the default, probably to match a design system's hierarchy.",
+    "39": "font-weight 600 is a medium-bold that's heavier than normal (400) but lighter than full bold (700), giving a subtle emphasis."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:58:58.125Z",
-    "hash": "9a4a7be410a50a0be1761abaa495919989bb1fcf",
+    "judged": "2026-12-27T23:29:45.151Z",
+    "hash": "d80af75abce3e7f3946b85ed1a4e5375b00f9b0e",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "29": {
-        "verdict": "wrong",
-        "reason": "min-width: 0 does not stop an element stretching to fill available space; it allows a flex/grid item to shrink below its automatic minimum (content) size."
-      }
-    }
+    "explanations": {}
   }
 }

@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T14:05:29.064Z",
+  "generated": "2026-12-27T23:10:45.911Z",
   "source": "devcontainer.json",
   "sourceHash": "dc0524a8e942cd7f7657971c46d96f28a4385c6b",
   "lang": "json",
   "textLang": "fr",
-  "summary": "Ce fichier configure un conteneur de développement pour un blog Docusaurus, en spécifiant comment monter les volumes, exposer les ports, initialiser l'environnement et configurer VSCode avec des paramètres et extensions dédiés à la rédaction et au linting markdown.",
+  "summary": "Ce fichier configure un conteneur de développement pour un blog Docusaurus, en spécifiant le service Docker à utiliser, les points de montage pour persister les données, les ports exposés, les variables d'environnement, et les paramètres VSCode pour l'édition de markdown avec formatage et linting automatiques.",
   "explanations": {
-    "3": "service: \"docusaurus\" indique que ce conteneur utilise l'image ou la configuration Docusaurus comme base.",
-    "4": "Le chemin vers le fichier docker-compose.yaml qui décrit les services et la configuration réseau du conteneur.",
-    "6": "mounts configure le partage de fichiers entre ta machine locale et le conteneur — certains sont des bind mounts (liens directs), d'autres sont des volumes nommés (stockage persistent).",
-    "7": "Ce bind mount synchronise l'historique bash entre le conteneur et ton dossier local, afin que tes commandes bash persistes.",
-    "8": "Ce bind mount donne au conteneur accès au socket Docker de l'hôte, ce qui permet de lancer des commandes Docker depuis l'intérieur du conteneur.",
-    "9": "Ce volume nommé node_modules garde les dépendances npm/yarn installées même si le conteneur redémarre, évitant de les réinstaller.",
-    "13": "portsAttributes configure le comportement des ports exposés : le port 3000 ouvre automatiquement le navigateur, et tu donnes des noms lisibles à chaque port.",
-    "15": "onAutoForward: \"openBrowser\" dit à VSCode d'ouvrir automatiquement un navigateur quand il détecte que le port 3000 écoute.",
-    "22": "forwardPorts établit un tunnel entre ces ports du conteneur et ta machine locale, les rendant accessibles depuis localhost.",
-    "27": "initializeCommand s'exécute avant la création du conteneur pour préparer les dossiers et fichiers d'historique nécessaires.",
-    "28": "postCreateCommand s'exécute après que le conteneur soit créé, pour configurer les permissions sur node_modules et lancer le script de bootstrap.",
-    "30": "containerUser utilise des variables d'environnement pour définir l'utilisateur et le groupe du conteneur, plutôt que des valeurs codées en dur.",
-    "35": "source.fixAll: \"always\" active la correction automatique de tous les problèmes détectés lors de la sauvegarde des fichiers markdown.",
-    "38": "Ce paramètre désigne vscode-markdownlint comme l'outil de formatage par défaut pour le markdown dans VSCode.",
-    "41": "editor.wordWrapColumn: 80 enroule les lignes markdown à 80 caractères, favorisant la lisibilité et les bonnes pratiques de documentation.",
-    "57": "editor.rulers: [120, 70] affiche des guides verticaux à 70 et 120 caractères pour t'aider à respecter les limites de longueur de ligne.",
-    "58": "editor.stickyScroll.enabled: true maintient les en-têtes visibles en haut de l'écran lorsque tu fais défiler un long document.",
-    "61": ".mdx: \"Markdown\" traite les fichiers .mdx (JSX dans le markdown) comme du markdown, pour le linting et le formatage approprié.",
-    "63": "files.autoSave: \"onFocusChange\" sauvegarde automatiquement le fichier quand tu quittes l'éditeur ou changes de fichier.",
-    "70": "Cette URL pointe vers le service LanguageTool dans le conteneur pour la vérification grammaticale en temps réel.",
-    "75": "Cette section configure le profil bash comme shell intégré par défaut dans le terminal VSCode du conteneur.",
-    "82": "window.title personnalise la barre de titre de VSCode pour afficher le nom du projet et indiquer qu'on est dans un DevContainer."
+    "3": "service indique quel service Docker utiliser depuis le compose.yaml pour construire et exécuter le conteneur.",
+    "4": "dockerComposeFile pointe vers le fichier de composition Docker qui définit les services; les .. remontent d'un niveau dans l'arborescence.",
+    "5": "workspaceFolder définit le répertoire de travail à l'intérieur du conteneur où les fichiers du projet seront accessibles.",
+    "7": "source=../.devcontainer/history/.bash_history,target=/home/node/.bash_history,type=bind crée un lien vers le fichier .bash_history du host pour conserver l'historique de commandes entre les sessions.",
+    "8": "source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind expose le socket Docker du host au conteneur, permettant d'exécuter des commandes Docker depuis l'intérieur.",
+    "9": "source=node_modules,target=/opt/docusaurus/node_modules,type=volume crée un volume Docker nommé pour stocker les dépendances npm, ce qui améliore les performances comparé à un bind mount.",
+    "10": "source=vscode-extensions crée un volume pour conserver les extensions VSCode installées dans le conteneur entre les redémarrages.",
+    "11": "source=yarn-cache crée un volume pour le cache yarn, évitant de retélécharger les packages à chaque reconstruction.",
+    "13": "portsAttributes configure le comportement automatique des ports exposés; onAutoForward: openBrowser ouvre automatiquement le navigateur quand le port 3000 devient disponible.",
+    "15": "onAutoForward: openBrowser demande à VSCode d'ouvrir un navigateur automatiquement lors du forwarding du port.",
+    "22": "forwardPorts configure quels ports du conteneur seront accessibles sur la machine locale pour développer et tester.",
+    "23": "containerEnv définit les variables d'environnement disponibles à l'intérieur du conteneur pendant l'exécution.",
+    "27": "initializeCommand exécute des commandes préalables au démarrage du conteneur, ici pour préparer les répertoires et fichiers nécessaires.",
+    "28": "postCreateCommand s'exécute une seule fois après la création du conteneur; elle corrige les permissions et lance un script de bootstrapping pour initialiser l'environnement.",
+    "29": "remoteUser spécifie l'utilisateur non-root qui exécutera les tâches dans le conteneur pour éviter les problèmes de permissions.",
+    "30": "containerUser utilise des variables d'environnement ${OS_USERID} et ${OS_GROUPID} pour aligner les permissions du conteneur avec celles du host.",
+    "36": "source.fixAll: always applique automatiquement tous les correctifs disponibles au fichier lors de la sauvegarde.",
+    "38": "editor.defaultFormatter définit vscode-markdownlint comme formateur par défaut pour les fichiers markdown.",
+    "40": "editor.wordWrap: wordWrapColumn active le retour à la ligne avec une colonne limite plutôt qu'une rupture au bord de la fenêtre.",
+    "44": "cspell.language: en configure le correcteur orthographique pour utiliser les dictionnaires anglais.",
+    "45": "editor.bracketPairColorization.enabled: true colore différemment les paires de parenthèses, accolades et crochets appariées.",
+    "57": "editor.rulers: [120, 70] affiche des lignes verticales à la colonne 120 et 70 pour servir de repères visuels de longueur de ligne.",
+    "58": "editor.stickyScroll.enabled: true maintient visible le contexte (fonctions, classes) en haut lors du défilement du fichier.",
+    "60": "files.associations associe l'extension .mdx au format Markdown pour activer le syntax highlighting et les formatages.",
+    "63": "files.autoSave: onFocusChange sauvegarde automatiquement le fichier quand l'éditeur perd le focus.",
+    "65": "files.defaultLanguage: markdown définit markdown comme langage par défaut pour les nouveaux fichiers.",
+    "70": "languageToolLinter.external.url pointe vers l'URL du service LanguageTool s'exécutant sur le port 8010 du conteneur.",
+    "71": "markdownlint.configFile charge la configuration markdownlint depuis le fichier .config/.markdownlint.json.",
+    "75": "terminal.integrated.profiles.linux définit les profils de terminal disponibles; ici un profil bash avec l'icône terminal-bash.",
+    "82": "window.title personnalise le titre de la fenêtre VSCode pour afficher l'état du fichier, le nom du projet et [DevContainer].",
+    "86": "extensions liste les extensions VSCode à installer automatiquement dans le conteneur pour l'édition markdown, linting, et formatage."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:25:32.192Z",
-    "hash": "6d1f174cfe419cbc3c39df9cdb76705b1ab9028c",
+    "judged": "2026-12-27T23:22:36.935Z",
+    "hash": "634d7c9e99683092c25f4c9fb477a0a45f9b09fc",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "3": {
-        "verdict": "wrong",
-        "reason": "The \"service\" field selects the service named \"docusaurus\" defined in the Compose file; it does not specify a base image or configuration."
-      },
-      "70": {
-        "verdict": "wrong",
-        "reason": "The URL points to the separate \"languagetool\" service host, not to a LanguageTool service inside the same container."
-      },
-      "75": {
-        "verdict": "wrong",
-        "reason": "This block only defines the bash terminal profile; making it the default is done separately by \"terminal.integrated.defaultProfile.linux\" on line 81."
-      }
-    }
+    "explanations": {}
   }
 }

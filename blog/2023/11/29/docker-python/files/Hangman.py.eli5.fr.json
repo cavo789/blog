@@ -1,38 +1,36 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:28:34.987Z",
+  "generated": "2026-12-27T23:08:33.612Z",
   "source": "Hangman.py",
   "sourceHash": "fe1e1b58ef29288128f53ad531de91200c573a6d",
   "lang": "python",
   "textLang": "fr",
-  "summary": "Ce script implémente un jeu du pendu complet. Le joueur doit deviner une lettre à la fois dans un mot caché, avec un maximum de 5 erreurs avant de perdre. Le jeu affiche progressivement un pendu ASCII à chaque mauvaise tentative et propose de rejouer après chaque partie.",
+  "summary": "Ce script implémente un jeu du pendu interactif. Le joueur doit deviner un mot caché lettre par lettre, avec un maximum de 5 erreurs autorisées avant de perdre. Le jeu affiche progressivement le dessin du pendu à chaque mauvaise réponse et propose de rejouer après chaque partie.",
   "explanations": {
-    "9": "La boucle continue de demander une entrée tant que le joueur n'entre pas 'y' ou 'n' en minuscules.",
-    "19": "display crée une chaîne de tirets de la même longueur que le mot à deviner, représentant les lettres non encore trouvées.",
-    "22": "letters convertit le mot en liste pour pouvoir supprimer facilement les lettres trouvées.",
-    "25": "strip() supprime les espaces inutiles au début et à la fin de l'entrée.",
-    "26": "Cette boucle force le joueur à entrer exactement une seule lettre.",
-    "35": "remove() enlève la première occurrence de la lettre trouvée de la liste.",
-    "36": "find() cherche l'index de la première occurrence de la lettre devinée.",
-    "37": "On reconstruit display en gardant les caractères avant et après l'index, en insérant la lettre trouvée à la bonne position.",
-    "125": "Cette commande efface l'écran du terminal : 'cls' sur Windows, 'clear' sur Linux/Mac.",
-    "144": "random.choice() sélectionne un mot aléatoire dans la liste pour cette partie.",
-    "152": "Cette condition garantit que play_hangman() n'est exécutée que si ce fichier est lancé directement, pas s'il est importé."
+    "9": "On boucle jusqu'à ce que l'entrée soit soit 'y' soit 'n', ignorant la casse, pour s'assurer que le joueur fournit une réponse valide.",
+    "19": "On initialise l'affichage avec des underscores, un pour chaque lettre du mot, afin que le joueur voie la longueur du mot à deviner.",
+    "22": "On convertit le mot en liste pour pouvoir utiliser la méthode remove() plus tard et vérifier quand toutes les lettres ont été trouvées.",
+    "25": "strip() retire les espaces au début et à la fin de l'entrée pour éviter les problèmes avec les devins qui ajouteraient accidentellement des espaces.",
+    "26": "On valide que le devin entre exactement une lettre, pas zéro et pas plusieurs.",
+    "30": "On vérifie si cette lettre a déjà été essayée pour éviter de compter deux fois la même erreur.",
+    "34": "Si la lettre est dans le mot, on la retire de la liste letters pour tracker quand on a trouvé toutes les lettres.",
+    "36": "find() localise la première occurrence de la lettre, même si elle apparaît plusieurs fois dans le mot.",
+    "37": "On reconstruit l'affichage en remplaçant le underscore à la bonne position par la lettre correcte.",
+    "40": "On ajoute le mauvais guess à la liste pour vérifier les doublons plus tard, et on augmente le compteur d'erreurs.",
+    "113": "Quand display égale le mot complet, cela signifie que le joueur a deviné toutes les lettres et a gagné.",
+    "125": "Cette commande efface l'écran du terminal avant de commencer le jeu, utilisant 'cls' sur Windows et 'clear' sur Unix/Linux.",
+    "144": "random.choice() sélectionne un mot aléatoire de la liste pour chaque nouvelle partie.",
+    "152": "Ce bloc s'exécute seulement si le script est lancé directement, pas s'il est importé comme module dans un autre fichier."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:29:41.918Z",
-    "hash": "3952009153caf7549b042a727c564f9dfaeaec38",
+    "judged": "2026-12-27T23:13:43.528Z",
+    "hash": "5127971fc15e1d5eb9658a178fd88756b5852b62",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "9": {
-        "verdict": "wrong",
-        "reason": "The code uses play_game.lower(), so uppercase 'Y' or 'N' are also accepted, not only lowercase."
-      }
-    }
+    "explanations": {}
   }
 }

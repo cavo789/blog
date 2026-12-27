@@ -1,31 +1,30 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T19:23:32.345Z",
+  "generated": "2026-12-27T23:10:13.864Z",
   "source": "compose.yaml",
   "sourceHash": "d938c6b7ca9a232d9eacef4dcb1be042ddb1d76d",
   "lang": "yaml",
   "textLang": "fr",
-  "summary": "Ce fichier Docker Compose définit une infrastructure avec deux services : une base de données PostgreSQL et pgAdmin pour l'administrer. Les deux services communiquent via un réseau Docker nommé pentaho, et les ports sont exposés sur votre machine.",
+  "summary": "Ce fichier Docker Compose définit une infrastructure locale avec deux services : une base de données PostgreSQL et pgAdmin pour l'administrer. Les deux services communiquent via un réseau Docker nommé pentaho, et pgAdmin dépend de PostgreSQL pour fonctionner.",
   "explanations": {
-    "14": "Relie le port 5432 de votre machine au port 5432 du conteneur : un outil installé sur votre machine peut ainsi se connecter à PostgreSQL.",
-    "24": "Relie le port 8080 de votre machine au port 80 du conteneur : l'application s'ouvre sur http://localhost:8080.",
-    "25": "depends_on assure que le service postgres démarre avant pgadmin, ce qui garantit que la base de données est disponible quand pgAdmin essaie de se connecter.",
-    "35": "external: false indique que le réseau pentaho est créé par Docker Compose lui-même plutôt que d'utiliser un réseau existant défini ailleurs."
+    "5": "postgres:17-alpine spécifie la version 17 de PostgreSQL sur une image minimale Alpine Linux pour réduire la taille.",
+    "6": "hostname: postgresql définit le nom d'hôte interne du conteneur, utilisé pour la résolution DNS dans le réseau Docker.",
+    "10": "POSTGRES_HOST_AUTH_METHOD=trust désactive l'authentification par mot de passe pour les connexions locales, utile en développement local.",
+    "14": "Le mappage 5432:5432 expose PostgreSQL sur le port 5432 de ta machine hôte pour te connecter directement.",
+    "15": "expose: 5432 documente que le service expose ce port sur le réseau Docker interne, sans l'exposer à ta machine hôte.",
+    "24": "Le mappage 8080:80 rend pgAdmin accessible via http://localhost:8080 sur ta machine hôte.",
+    "25": "depends_on: postgres garantit que PostgreSQL démarre avant pgAdmin.",
+    "35": "external: false signifie que Docker crée le réseau pentaho lui-même plutôt que de s'attendre à ce qu'il existe déjà."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:14:20.038Z",
-    "hash": "fdfce4bafd066a47501894d8f874ba55b5d8b7e8",
+    "judged": "2026-12-27T23:21:03.495Z",
+    "hash": "b66e3097ce6ed80d543f73af963ec309ec0bc9e2",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "25": {
-        "verdict": "wrong",
-        "reason": "depends_on only orders container startup; it does not guarantee PostgreSQL is ready/available when pgAdmin connects."
-      }
-    }
+    "explanations": {}
   }
 }

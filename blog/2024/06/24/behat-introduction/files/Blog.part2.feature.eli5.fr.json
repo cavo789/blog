@@ -1,32 +1,27 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-18T12:37:04.697Z",
+  "generated": "2026-12-27T23:08:59.612Z",
   "source": "Blog.part2.feature",
   "sourceHash": "a05365646b8b2c889b2ae522c33fe25d26003c44",
   "lang": "feature",
   "textLang": "fr",
-  "summary": "Ce fichier de test décrit un scénario de comportement utilisateur : vérifier qu'en cliquant sur l'élément de menu « Blog » depuis la page d'accueil, l'utilisateur est redirigé vers la page /blog. C'est un test d'acceptation écrit en Gherkin qui valide un flux de navigation simple.",
+  "summary": "Ce fichier décrit un scénario de test automatisé pour vérifier qu'un utilisateur peut accéder à la page Blog en cliquant sur l'élément de menu correspondant. Il teste le chemin complet : partir de la page d'accueil, cliquer sur le menu Blog, et vérifier qu'on arrive bien sur la page /blog.",
   "explanations": {
     "1": "Feature est le mot-clé Gherkin qui introduit une fonctionnalité métier à tester — ici, accéder à la liste des articles via le menu Blog.",
     "3": "Scenario définit un cas de test spécifique avec des étapes concrètes à exécuter dans un ordre défini.",
     "4": "Given établit l'état initial du test — l'utilisateur commence déjà sur la page d'accueil du site.",
-    "5": "Then est l'action que l'utilisateur effectue — cliquer sur le lien ou bouton « Blog » dans le menu.",
+    "5": "Then est le mot-clé des résultats attendus. Ici, il porte l'action de l'utilisateur, cliquer sur « Blog » dans le menu ; pour une action, l'usage est d'écrire When.",
     "6": "Then vérifie le résultat attendu — après le clic, l'URL de la page doit être /blog."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T21:46:21.362Z",
-    "hash": "a6c11c0fe0fe44999264efb61a942db610747525",
+    "judged": "2026-12-27T23:32:35.427Z",
+    "hash": "0328092786458114fdc4eaa2a979bfbe3ab442b2",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "5": {
-        "verdict": "wrong",
-        "reason": "Then is the Gherkin keyword for an expected outcome/assertion, not for the user's action, which would normally be When."
-      }
-    }
+    "explanations": {}
   }
 }

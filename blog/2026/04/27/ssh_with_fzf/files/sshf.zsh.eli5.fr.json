@@ -1,53 +1,49 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-11-08T10:16:45.577Z",
+  "generated": "2026-12-27T23:11:12.666Z",
   "source": "sshf.zsh",
   "sourceHash": "8d005d8bb81f8dc16d88729b2c2f1d5bf9187387",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Cette fonction bash crée un lanceur SSH interactif avec recherche floue. Elle parse les fichiers de configuration SSH pour en extraire les alias et commentaires, les présente dans une liste consultable via fzf, puis établit la connexion SSH vers l'hôte sélectionné en utilisant la configuration résolue.",
+  "summary": "Cette fonction bash crée un lanceur SSH interactif qui parse les fichiers de configuration SSH pour afficher une liste consultable d'alias. Elle utilise fzf pour la recherche interactive, Perl pour transformer les tags de formatage ANSI en codes de couleur, et établit finalement la connexion SSH avec l'alias sélectionné.",
   "explanations": {
-    "34": "cat combine les fichiers de config SSH, et le pipe les envoie à un script Perl qui va parcourir ligne par ligne pour extraire les informations.",
-    "35": "BEGIN s'exécute une seule fois au démarrage du script Perl pour initialiser $sep, la chaîne qui séparera les commentaires multiples.",
-    "36": "s/\\r//g supprime les retours à la ligne Windows, et chomp retire le saut de ligne Unix à la fin de chaque ligne lue.",
-    "39": "Cette condition détecte les lignes qui commencent par un dièse (commentaires SSH) en ignorant les espaces au début.",
-    "40": "Les deux substitutions nettoient le commentaire : on retire le dièse au début et on remplace les barres verticales par des tirets pour éviter les conflits avec le délimiteur.",
-    "42": "On accumule les commentaires dans $buf, en les séparant par $sep si $buf n'est pas vide, sinon on commence directement.",
-    "47": "Cette regex capture le premier mot après Host (l'alias), en ignorant les wildcard qui contiendraient un astérisque.",
-    "49": "Si on avait déjà capturé un Host précédent, on l'affiche maintenant avant de traiter le nouveau.",
-    "50": "On sauvegarde le nouvel alias dans $h, son accumulation de commentaires dans $d, on réinitialise le buffer, et on place un valeur par défaut pour l'IP.",
-    "55": "Cette condition extrait la valeur d'adresse IP ou de domaine qui suit HostName dans la configuration.",
-    "58": "Le bloc END de Perl s'exécute après avoir traité tout le fichier pour afficher le dernier Host capturé.",
-    "61": "my ($h, $i, $d) = @_ extrait les trois paramètres passés à la fonction : alias, IP et description.",
-    "62": "Si aucun commentaire n'a été collecté, on affecte une chaîne par défaut pour éviter une sortie vide.",
-    "64": "On crée 150 espaces pour forcer un espacement minimum, ce qui empêche la description longue de déborder sur la ligne de liste.",
-    "68": "Le premier argument de sshf (s'il existe) est passé à fzf comme requête initiale pour pré-filtrer les résultats.",
-    "70": "On spécifie ##### comme délimiteur pour que fzf sache où se termine la partie consultable et où commence la description.",
-    "77": "Le preview affiche le second champ (la description, {2}), puis un script Perl convertit les tags de couleur HTML en codes ANSI.",
-    "79": "s/<red>/\\e[31m/g remplace toutes les balises <red> par le code ANSI de couleur rouge ; les s/<\\/red>/\\e[0m/g ferment la couleur.",
-    "91": "ssh -G affiche la configuration finale résolue pour cet alias (après application de toutes les options par défaut et spécifiques).",
-    "92": "On extrait du résultat précédent le nom d'utilisateur en trouvant la ligne qui commence par 'user ' et en récupérant le deuxième champ.",
-    "94": "head -n 1 limite le résultat à une seule clé, au cas où plusieurs identityfile seraient configurées.",
-    "97": "printf affiche la commande SSH qui va être exécutée, en la formatant en gras et cyan pour la rendre visible."
+    "31": "On déclare une variable locale qui stockera l'alias SSH choisi par l'utilisateur via fzf.",
+    "34": "La commande cat combine tous les fichiers de configuration SSH, puis les envoie à Perl qui va les parser ligne par ligne pour extraire les commentaires et les informations d'hôte.",
+    "35": "Dans le bloc BEGIN de Perl (exécuté une seule fois au démarrage), on définit un séparateur spécial ';;' qui servira à joindre les lignes de commentaires entre elles.",
+    "36": "On nettoie chaque ligne en supprimant les retours à la ligne Windows (\\r) et en enlevant le retour à la ligne Unix (chomp).",
+    "39": "Cette condition vérifie si la ligne commence par un # (un commentaire SSH), en ignorant les espaces en début de ligne.",
+    "40": "On supprime le # et l'espace optionnel au début du commentaire pour garder uniquement le texte utile.",
+    "42": "On ajoute le commentaire au buffer $buf en le séparant des commentaires précédents par le séparateur ';;', à moins que ce soit le premier commentaire.",
+    "47": "Cette regex cherche une ligne qui commence par 'Host' suivi d'un alias (sans astérisque ni espace), ce qui identifie une nouvelle entrée de configuration.",
+    "49": "Avant de traiter le nouvel hôte, on affiche les informations de l'hôte précédent (s'il existe) via la fonction print_line.",
+    "50": "On sauvegarde le nouvel alias dans $h, les commentaires accumulés dans $d, et on réinitialise le buffer $buf et l'IP à 'N/A' pour le prochain hôte.",
+    "55": "On extrait la valeur HostName (l'adresse réelle ou le nom de domaine) de la ligne de config et on la stocke dans $ip.",
+    "58": "Le bloc END s'exécute après traitement de tout le fichier pour afficher les infos du dernier hôte lu.",
+    "61": "On déclare les paramètres de la fonction Perl : $h (alias), $i (IP), $d (description).",
+    "62": "Si aucun commentaire n'a été trouvé pour cet hôte, on assigne un message par défaut.",
+    "64": "On crée un padding de 150 espaces pour forcer fzf à afficher la description dans la colonne de droite sans interferer avec la liste principale.",
+    "65": "On formate et affiche la ligne avec l'alias, l'IP, le padding et la description, tous séparés par '|' ou '#####' pour que fzf puisse les délimiter.",
+    "68": "On passe le premier argument à fzf via l'option --query pour pré-filtrer la liste si l'utilisateur a lancé sshf avec un paramètre.",
+    "77": "Dans la preview de fzf, on accède au deuxième champ {2} qui contient la description brute (avec les tags de couleur).",
+    "78": "On remplace tous les séparateurs ';;' par des retours à la ligne pour afficher les commentaires en stack vertical.",
+    "79": "On convertit les tags XML customisés <red>, <green>, etc. en codes ANSI valides que le terminal peut interpréter.",
+    "86": "On utilise awk pour extraire uniquement le premier champ (l'alias) de la ligne sélectionnée, car fzf retourne la ligne entière.",
+    "91": "On utilise la commande ssh -G pour obtenir les valeurs réelles calculées par SSH pour cet alias (en tenant compte des fichiers config incluant les defaults).",
+    "92": "On parse la sortie de ssh -G pour trouver la ligne qui commence par 'user' et on extrait le nom d'utilisateur réel.",
+    "93": "On fait la même chose pour 'hostname' pour obtenir l'adresse réelle vers laquelle SSH va se connecter.",
+    "94": "On extrait la première identityfile (clé SSH) trouvée dans la config avec head -n 1 pour éviter les doublons.",
+    "97": "On affiche la commande SSH complètement résolue en gras cyan pour que l'utilisateur voie exactement ce qui se passe avant la connexion.",
+    "99": "On exécute la connexion SSH avec l'alias choisi, qui utilise automatiquement tous les paramètres de configuration."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:34:01.593Z",
-    "hash": "3f65c0c9266873ddbe7ca9d526ca8f1b7f39b2be",
+    "judged": "2026-12-27T23:24:18.655Z",
+    "hash": "4f9cc6e2b329673e3afdbcdcea8cef7792b6f0cd",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "40": {
-        "verdict": "wrong",
-        "reason": "Line 40 contains only one substitution removing the leading '#'; the '|' to '-' replacement is on line 41, not line 40."
-      },
-      "97": {
-        "verdict": "wrong",
-        "reason": "The printed expanded 'ssh -i ... user@host' command is only a display; the code actually executes 'ssh \"$selected\"' on line 99."
-      }
-    }
+    "explanations": {}
   }
 }

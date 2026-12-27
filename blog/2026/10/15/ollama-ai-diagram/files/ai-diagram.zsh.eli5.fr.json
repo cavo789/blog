@@ -1,36 +1,30 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-10-14T15:57:50.703Z",
+  "generated": "2026-12-27T23:11:47.204Z",
   "source": "ai-diagram.zsh",
   "sourceHash": "55dbfbb8b3319be9292a79439550f77418c8831d",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Cette fonction transforme une description en anglais simple ou un fichier de configuration existant en diagramme Mermaid. Elle envoie l'entrée à un modèle d'IA avec des instructions spécifiques sur la façon de structurer le diagramme, nettoie la réponse, puis affiche le résultat au format Markdown avec un lien d'aperçu.",
+  "summary": "Ce script bash fournit une commande ai-diagram qui transforme une description en langage naturel ou le contenu d'un fichier de configuration en diagramme Mermaid. Il envoie l'entrée à un modèle IA local (Ollama) qui choisit le type de diagramme approprié et génère le code Mermaid formaté, prêt à être collé dans un fichier Markdown, avec un lien d'aperçu vers mermaid.live.",
   "explanations": {
-    "6": "AI_COMMANDS et AI_PARAMS sont des tableaux associatifs qui enregistrent cette commande dans un système d'aide ou de complément — elle stocke la description et le type de paramètre attendu.",
-    "65": "La condition teste si l'argument passé est un chemin vers un fichier existant ; si oui, on le lit, sinon on traite l'argument comme une description textuelle.",
-    "66": "cat lit le contenu du fichier dans la variable input pour l'envoyer au modèle.",
-    "69": "hint est une longue instruction qui change selon que l'entrée provient d'un fichier ou d'une description textuelle — elle guide le modèle sur le type de diagramme à générer et les règles de structure.",
-    "76": "Si ce n'est pas un fichier, tous les arguments restants ($*) sont concaténés comme une seule chaîne de description textuelle.",
-    "88": "_ollama_query envoie le prompt complet au modèle d'IA (via Ollama, un serveur local) et retourne la réponse.",
-    "99": "_ai_strip_fences extrait le bloc de code Mermaid depuis le texte en retirant les barrières Markdown (```) et tout ce qui pourrait traîner autour.",
-    "110": "Cela crée un objet JSON contenant le code Mermaid, l'encode en base64 URL-safe (en remplaçant + par - et / par _), puis construit une URL mermaid.live avec cet état encodé.",
-    "111": "L'URL d'aperçu est envoyée sur stderr pour ne pas polluer stdout — c'est utile si la sortie est redirigée vers un fichier Markdown."
+    "6": "AI_COMMANDS et AI_PARAMS sont des tableaux associatifs (dictionnaires) qui enregistrent cette commande dans un système de commandes IA, avec sa description et son type de paramètre.",
+    "21": "Cette condition vérifie si l'argument passé est exactement la chaîne 'short' pour afficher une aide minimaliste au lieu du texte d'aide complet.",
+    "58": "La condition vérifie si aucun argument n'a été fourni — $1 est vide — et affiche l'aide en cas d'erreur.",
+    "65": "La condition teste si $1 (le premier argument) est un fichier existant, et pas un dossier.",
+    "66": "La commande cat lit l'intégralité du fichier et son contenu est stocké dans la variable input.",
+    "88": "La fonction _ollama_query envoie le prompt au modèle IA local et retourne la réponse; le || return 1 arrête la fonction si la requête échoue.",
+    "99": "La fonction _ai_strip_fences extrait le code Mermaid du bloc clôturé (```mermaid...```) retourné par le modèle, en supprimant le texte superflu autour.",
+    "110": "jq crée un objet JSON contenant le code, pipe l'envoie à base64 pour l'encoder, puis tr remplace les caractères '+/' par '-_' (URL-safe base64, utilisé par mermaid.live)."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T22:46:08.480Z",
-    "hash": "ac9b00b31cf3467966f6fd08005337f1dd6429ad",
+    "judged": "2026-12-27T23:36:37.485Z",
+    "hash": "64ba6116955761cebd891ff8d7b8379179a39e2f",
     "summary": {
       "verdict": "ok"
     },
-    "explanations": {
-      "110": {
-        "verdict": "wrong",
-        "reason": "Line 110 only builds the base64-encoded JSON state in $state; the mermaid.live URL is constructed and printed on line 111."
-      }
-    }
+    "explanations": {}
   }
 }
