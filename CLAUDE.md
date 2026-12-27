@@ -26,6 +26,7 @@ yarn build              # full build — catches MDX compile errors and broken i
 yarn lint               # ESLint (JS) + Stylelint (CSS)
 yarn format             # Prettier auto-fix
 yarn format:check       # Prettier dry-run
+yarn --silent posts     # list articles (--tag, --series, --search, --since, --drafts, --stats)
 yarn links:audit        # corpus-wide internal-link opportunities (stats mode)
 yarn links:check <path> # internal-link check for one article
 yarn translate <path>   # translate ONE article (low-level; prefer the `translate` function below)
@@ -93,8 +94,8 @@ Tags must exist in `blog/tags.yml`; authors must exist in `blog/authors.yml`.
 
 `i18n/fr/` mirrors `blog/` and `src/pages/`; assets stay with the English source. A missing
 translation **falls back to English**, so a `/fr/` route existing proves nothing. Never translate
-`slug`, `series`, `tags` or `date`. Build one locale at a time, with
-`.claude/scripts/safe_build.sh <logfile>`. Details: `.claude/rules/i18n-architecture.md`.
+`slug`, `series`, `tags` or `date`. Verify a build with
+`.claude/scripts/safe_build.sh <logfile>`: both locales, into `build-verify/`, dev server untouched. Details: `.claude/rules/i18n-architecture.md`.
 
 ### Components
 
@@ -140,7 +141,7 @@ from `0000-freshness-journal.md`/`0000-reader-review-journal.md` which are pure 
 
 ### Auto-memory
 
-`.claude/memory/` — Claude's persistent session memory (blog map, conventions, writing style, …).
+`.claude/memory/` — Claude's persistent session memory (conventions, writing style, …).
 These files are loaded at conversation start; run `/refresh` to update them after publishing posts.
 
 ## Agents, commands, skills, rules — how they connect
@@ -148,7 +149,9 @@ These files are loaded at conversation start; run `/refresh` to update them afte
 - **Agents** (`.claude/agents/`): read-only reviewers, reached through a `/review:*` command.
 - **Commands** (`.claude/commands/`): what the author types; a review command wraps its agent.
 - **Skills** (`.claude/skills/`): methodologies, loaded by context or by a command/agent.
-- **Rules** (`.claude/rules/`): loaded when a file matching their `paths:` is read. Each names its
+- **Rules** (`.claude/rules/`): loaded when a file matching their `paths:` is opened with the Read
+  tool; `cat`/`sed` through Bash does not reliably load them. **Before modifying an article, a
+  plugin or a component, open it with Read at least once.** Each names its
   sibling skill, if any. Reference detail belongs here, not in this file, which every request pays for.
 
 `agents/reader-first-docs-reviewer.md` (README, CONTRIBUTING) has no command yet; `/review:reader`
