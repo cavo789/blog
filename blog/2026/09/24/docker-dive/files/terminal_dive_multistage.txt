@@ -6,9 +6,9 @@ $ docker run --rm -e CI=true \
 Image Source: docker://myapp:multistage
 Extracting image from docker-engine... (this can take a while for large images)
 Analyzing image...
-  efficiency: 97.5001 %
+  efficiency: 97.4571 %
   wastedBytes: 21957412 bytes (22 MB)
-  userWastedPercent: 5.4294 %
+  userWastedPercent: 5.5414 %
 Inefficient Files:
 Count  Wasted Space  File Path
     2         13 MB  /usr/lib/x86_64-linux-gnu/libcrypto.so.3

@@ -15,6 +15,8 @@ updates:
     note: "Fixed the dive download link, the CI commands (dive never saw the CI variable and ignored the rules file) and the Go example, which did not compile."
   - date: 2026-12-27
     note: "Rebuilt every image and replaced all sizes and dive scores with measured ones; the starting Dockerfile now contains real waste, and the CI thresholds match the final image."
+  - date: 2026-12-27
+    note: "Updated the Python packages (Flask 3.1, requests 2.34, NumPy 2.5, pandas 3.1, scikit-learn 1.10) and measured the multi-stage image again."
 ---
 
 <!-- cspell:ignore wagoodman pyc scikit -->
@@ -183,11 +185,11 @@ What's happening here:
 
 <Terminal title="user@machine: ~/myapp" wrap={true} source="./files/terminal_build_multistage.txt" />
 
-483 MB — less than half of our starting point. The Python packages alone weigh 356 MB of it (numpy, pandas and scikit-learn are big), so there is little left to cut. And the dive score:
+475 MB — less than half of our starting point. The Python packages alone weigh 347 MB of it (numpy, pandas and scikit-learn are big), so there is little left to cut. And the dive score:
 
 <Terminal title="user@machine: ~/myapp" wrap={true} source="./files/terminal_dive_multistage.txt" />
 
-97.50% efficiency. The remaining 22 MB are system files upgraded inside the `python:3.12-slim` base image itself: nothing in our Dockerfile causes them.
+97.46% efficiency. The remaining 22 MB are system files upgraded inside the `python:3.12-slim` base image itself: nothing in our Dockerfile causes them.
 
 <AlertBox variant="tip" title="Pick the right slim base">
 `python:3.12-slim` is the sweet spot for most Python apps. `python:3.12-alpine` is even smaller (about 20 MB) but uses `musl libc` instead of `glibc`, which can cause compatibility issues with binary wheels like `numpy` or `pandas`. Test before committing to Alpine for a data-heavy stack.
@@ -300,7 +302,7 @@ Here's the progression we went through:
     { content: "**Start (Dockerfile.bad) — 1.06 GB, 130 MB wasted**: Package lists deleted in a later layer, build tools in the final image." },
     { content: "**v2 — 999 MB, 72 MB wasted**: Clean `apt` cache and lists in the same `RUN` instruction that installs them." },
     { content: "**v3 — 881 MB, 72 MB wasted**: Collapse all installation steps into one `RUN` chain, delete `.pyc` files in it." },
-    { content: "**Multi-stage — 483 MB, 22 MB wasted**: Use a separate builder stage; only the installed packages cross into the slim production image." },
+    { content: "**Multi-stage — 475 MB, 22 MB wasted**: Use a separate builder stage; only the installed packages cross into the slim production image." },
     { content: "**Bonus (FROM scratch) — 5.8 MB, nothing wasted**: Statically compiled binary, no base image at all." },
   ]}
 />

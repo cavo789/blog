@@ -15,6 +15,8 @@ updates:
     note: "Fixed the dive download link, the CI commands (dive never saw the CI variable and ignored the rules file) and the Go example, which did not compile."
   - date: 2026-12-27
     note: "Rebuilt every image and replaced all sizes and dive scores with measured ones; the starting Dockerfile now contains real waste, and the CI thresholds match the final image."
+  - date: 2026-12-27
+    note: "Updated the Python packages (Flask 3.1, requests 2.34, NumPy 2.5, pandas 3.1, scikit-learn 1.10) and measured the multi-stage image again."
 ---
 
 <!-- cspell:ignore wagoodman pyc scikit -->
@@ -183,11 +185,11 @@ Ce qui se passe ici :
 
 <Terminal title="user@machine: ~/myapp" wrap={true} source="./files/terminal_build_multistage.txt" />
 
-483 Mo — moins de la moitié de notre point de départ. Les packages Python en représentent à eux seuls 356 Mo (numpy, pandas et scikit-learn sont volumineux), donc il reste peu à gagner. Et le score dive :
+475 Mo — moins de la moitié de notre point de départ. Les packages Python en représentent à eux seuls 347 Mo (numpy, pandas et scikit-learn sont volumineux), donc il reste peu à gagner. Et le score dive :
 
 <Terminal title="user@machine: ~/myapp" wrap={true} source="./files/terminal_dive_multistage.txt" />
 
-97,50 % d'efficacité. Les 22 Mo restants sont des fichiers système mis à jour à l'intérieur même de l'image de base `python:3.12-slim` : rien dans notre Dockerfile ne les provoque.
+97,46 % d'efficacité. Les 22 Mo restants sont des fichiers système mis à jour à l'intérieur même de l'image de base `python:3.12-slim` : rien dans notre Dockerfile ne les provoque.
 
 <AlertBox variant="tip" title="Choisir la bonne base slim">
 `python:3.12-slim` est le bon compromis pour la plupart des apps Python. `python:3.12-alpine` est encore plus petite (environ 20 Mo) mais utilise `musl libc` au lieu de `glibc`, ce qui peut causer des problèmes de compatibilité avec des wheels binaires comme `numpy` ou `pandas`. Testez avant de vous engager sur Alpine pour une stack orientée données.
@@ -300,7 +302,7 @@ Voici la progression qu'on a suivie :
     { content: "**Départ (Dockerfile.bad) — 1,06 Go, 130 Mo gaspillés** : listes de packages supprimées dans un layer ultérieur, outils de build dans l'image finale." },
     { content: "**v2 — 999 Mo, 72 Mo gaspillés** : nettoyer le cache et les listes `apt` dans la même instruction `RUN` que celle qui les installe." },
     { content: "**v3 — 881 Mo, 72 Mo gaspillés** : fusionner toutes les étapes d'installation en une seule chaîne `RUN`, y supprimer les fichiers `.pyc`." },
-    { content: "**Multi-stage — 483 Mo, 22 Mo gaspillés** : utiliser un stage builder séparé ; seuls les packages installés passent dans l'image de production slim." },
+    { content: "**Multi-stage — 475 Mo, 22 Mo gaspillés** : utiliser un stage builder séparé ; seuls les packages installés passent dans l'image de production slim." },
     { content: "**Bonus (FROM scratch) — 5,8 Mo, rien de gaspillé** : binaire compilé statiquement, aucune image de base." },
   ]}
 />

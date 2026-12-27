@@ -6,4 +6,4 @@ REPOSITORY   TAG          SIZE
 myapp        bad          1.06GB
 myapp        v2           999MB
 myapp        v3           881MB
-myapp        multistage   483MB
+myapp        multistage   475MB
