@@ -7,7 +7,7 @@
 
 # @cat Server
 # @cmd start
-# @desc Clear cache and (re)start the Docusaurus dev server on port 3000 (HTTPS)
+# @desc (Re)start the dev server on port 3000
 function start() {
     local port=3000
 
@@ -60,7 +60,8 @@ function start() {
 
 # @cat Server
 # @cmd start_fr
-# @desc Same as `start`, but serves the site in FRENCH (locale fr) on port 3000
+# @level advanced
+# @desc (Re)start the dev server in French on port 3000
 function start_fr() {
     # Docusaurus's dev server serves ONE locale at a time, so this replaces `start` rather than
     # running alongside it: the EN flag on a translated page will point at a route this server
@@ -71,7 +72,8 @@ function start_fr() {
 
 # @cat Server
 # @cmd static
-# @desc Build the blog and serve the static site on port 3001 (HTTPS via VS Code) — leaves the dev server on 3000 alone
+# @level advanced
+# @desc Build and serve the static site on port 3001
 function static() {
     local port=3001
 

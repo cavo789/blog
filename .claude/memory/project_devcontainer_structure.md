@@ -25,7 +25,7 @@ metadata:
       maintenance.sh            # build, upgrade, check, format
       metadata.sh               # tags, yaml, links
       ollama.sh                 # eli5, faq, questions
-      anythingllm.sh            # ai-index, ai-search, ai-index-fr, ai-search-fr
+      anythingllm.sh            # ai-index (EN + FR), ai-search, ai-search-fr, ai-related
       ci.sh                     # run_ci, _run_ci_links
       translation.sh            # translate
 ```
@@ -66,8 +66,8 @@ simultanément :
 3. La ligne `source` dans `docker-entrypoint.sh`
 4. Le `postCreateCommand` dans `devcontainer.json`
 
-Test le plus rapide après coup : `welcome` doit lister **19 commandes en 7 catégories**
-(`bash -c 'source .devcontainer/scripts/interactive.sh'`), et la même chose depuis
+Test le plus rapide après coup : `welcome all` doit lister **25 commandes en 8 catégories**
+(`bash -c 'source .devcontainer/scripts/interactive.sh; welcome all'`), et la même chose depuis
 `/usr/local/bin/interactive.sh` dans une image fraîchement construite.
 
 Voir [[feedback-file-rename-completeness]].

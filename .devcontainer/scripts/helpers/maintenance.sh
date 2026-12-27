@@ -7,7 +7,8 @@
 
 # @cat Maintenance
 # @cmd build
-# @desc Clear cache and build the blog as a static site
+# @level advanced
+# @desc Clear the cache and build the static site
 function build() {
     printf "🏗️  Building Docusaurus...\n"
     yarn docusaurus clear && yarn docusaurus build
@@ -15,7 +16,8 @@ function build() {
 
 # @cat Maintenance
 # @cmd upgrade
-# @desc Upgrade Docusaurus core and all plugins to their latest version
+# @level advanced
+# @desc Upgrade Docusaurus and its plugins
 function upgrade() {
     printf "⬆️  Upgrading Docusaurus packages...\n"
     yarn upgrade && yarn upgrade \
@@ -107,14 +109,16 @@ function _check_please_run() {
 
 # @cat Maintenance
 # @cmd format
-# @desc Auto-fix formatting with Prettier (fixes what the pre-commit hook flags)
+# @level advanced
+# @desc Fix formatting with Prettier
 function format() {
     yarn format
 }
 
 # @cat Maintenance
 # @cmd snippets
-# @desc Lint the code files the blog publishes under blog/**/files/ — 'snippets help' lists the actions
+# @level advanced
+# @desc Lint the code files published in articles
 function snippets() {
     local action="${1:-}"
 
@@ -194,7 +198,8 @@ function _snippets_help() {
 
 # @cat Maintenance
 # @cmd install_php
-# @desc Install PHP CLI + start a local web server on port 8080 — temporary, not persisted across rebuilds
+# @level advanced
+# @desc Install PHP temporarily and serve on port 8080
 function install_php() {
     local port=8080
     local repo_root

@@ -7,7 +7,8 @@
 
 # @cat Library
 # @cmd library
-# @desc Sort .library/inbox/ with local AI (Ollama + rembg): name, tag, cut out, dedupe — dry run unless --apply
+# @level advanced
+# @desc Sort and tag new images with local AI
 function library() {
     # Bare `library` is the dry run: it analyses and shows the plan, and its analyses are cached,
     # so the `library --apply` that follows replays them instead of running the models again.
@@ -16,7 +17,8 @@ function library() {
 
 # @cat Library
 # @cmd gallery
-# @desc Serve static/img/ through PHP + Apache on http://localhost:8080/img/ — tests the /img gallery and its search
+# @level advanced
+# @desc Test the /img gallery with PHP on port 8080
 function gallery() {
     local port="${GALLERY_PORT:-8080}"
     local name="blog-gallery"

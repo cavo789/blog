@@ -7,21 +7,24 @@
 
 # @cat Metadata
 # @cmd tags
-# @desc Run the tags manager utility
+# @level advanced
+# @desc Manage article tags
 function tags() {
     python3 scripts/tags-manager.py "$@"
 }
 
 # @cat Metadata
 # @cmd yaml
-# @desc Run the YAML front matter manager utility
+# @level advanced
+# @desc Manage article front matter
 function yaml() {
     python3 scripts/yaml-manager.py "$@"
 }
 
 # @cat Metadata
 # @cmd spam
-# @desc Block a Bluesky spammer — prints the moderation list URL to open in the browser
+# @level advanced
+# @desc Block a Bluesky spammer
 function spam() {
     echo "Open the Bluesky moderation list and add the spammer's handle:"
     echo "  https://bsky.app/profile/avonture.be/lists/3mvz3v7vaqg2r"
@@ -31,7 +34,8 @@ function spam() {
 
 # @cat Metadata
 # @cmd links
-# @desc Internal-link opportunities — 'links' for corpus stats, 'links <path>' for one article
+# @level advanced
+# @desc Suggest internal links (whole blog or one article)
 function links() {
     if [[ $# -eq 0 ]]; then
         node scripts/internal-link-opportunities.mjs --stats

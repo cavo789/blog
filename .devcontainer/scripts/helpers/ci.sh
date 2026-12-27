@@ -7,7 +7,7 @@
 
 # @cat CI Parity
 # @cmd run_ci
-# @desc Reproduce GitHub Actions locally — no args opens an fzf picker, or: run_ci hooks/lint/format/links/build/e2e/all (run_ci --help for details)
+# @desc Run the GitHub Actions checks locally
 function run_ci() {
     local choice="${1:-}"
 

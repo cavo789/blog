@@ -27,10 +27,10 @@ Christophe runs AnythingLLM + Ollama + Open WebUI as Docker containers on the ho
   `blog/2026/08/17/anythingllm-chat-with-your-docs/files/embedder-sanity-check.py`.
 - **Two workspaces since 2026-09-17**, deliberately separate (mixing languages in one vector
   space degrades retrieval in both): `blog` (257 English posts, `ai-index`, state
-  `.anythingllm-indexed`) and `blog-fr` (103 translated posts, `ai-index-fr`, state
+  `.anythingllm-indexed`) and `blog-fr` (translated posts, same `ai-index` since 2026-12-27, state
   `.anythingllm-indexed-fr`). Both carry the same settings — `topN` 20, threshold 0.2, and the
   prompt from `scripts/anythingllm-workspace-prompt.txt`. Re-run after publishing or translating.
-  The `-fr` functions exist because four env vars must agree (`ANYTHINGLLM_WORKSPACE`, `BLOG_DIR`,
+  `ai-index` (French pass) and `ai-search-fr` exist because four env vars must agree (`ANYTHINGLLM_WORKSPACE`, `BLOG_DIR`,
   `SITE_URL`, `STATE_FILE`); forgetting `SITE_URL` silently emits `/blog/` instead of `/fr/blog/`.
 - **Embedding ceiling, hit by French first:** the Ollama embedder runs at `num_ctx: 400` and the
   `chunkHeader` (title + date + URL) is added *after* chunking, so header + chunk can overflow.

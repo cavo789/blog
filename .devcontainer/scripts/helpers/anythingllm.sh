@@ -5,16 +5,38 @@
 # Sourced by ../interactive.sh — no shebang, never executed directly.
 # shellcheck shell=bash
 
+# Both locales, always: nobody publishes for one workspace only, and unchanged posts are
+# skipped by hash, so the second pass costs next to nothing.
+#
+# The French corpus lives in its own workspace: mixing two languages in one vector space
+# degrades retrieval in both. Four variables have to agree — workspace, source tree, URL
+# prefix and state file — which is exactly the kind of thing you get wrong by hand.
+#
+# A failure in one locale must not hide the other: both run, and the status reports either.
+#
 # @cat AnythingLLM
 # @cmd ai-index
-# @desc Push new/modified posts to the AnythingLLM 'blog' workspace
+# @desc Send new/modified posts (EN + FR) to AnythingLLM
 function ai-index() {
-    scripts/anythingllm-index.sh "$@"
+    local status=0
+
+    echo "── English → workspace 'blog'"
+    scripts/anythingllm-index.sh "$@" || status=1
+
+    echo "── French → workspace 'blog-fr'"
+    ANYTHINGLLM_WORKSPACE=blog-fr \
+        BLOG_DIR=i18n/fr/docusaurus-plugin-content-blog \
+        SITE_URL=https://www.avonture.be/fr \
+        STATE_FILE=.anythingllm-indexed-fr \
+        scripts/anythingllm-index.sh "$@" || status=1
+
+    return "${status}"
 }
 
 # @cat AnythingLLM
 # @cmd ai-search
-# @desc Query the AnythingLLM 'blog' workspace, manual only (ai-search which articles cover docker?)
+# @level advanced
+# @desc Ask the English blog a question (AnythingLLM)
 function ai-search() {
     scripts/anythingllm-search.sh "$@"
 }
@@ -25,30 +47,16 @@ function ai-search() {
 #
 # @cat AnythingLLM
 # @cmd ai-related
-# @desc Articles closest in meaning to a text or --post <article> (ai-related "trivy image scan")
+# @level advanced
+# @desc Find the articles closest in meaning to a text
 function ai-related() {
     node scripts/ai-related.mjs "$@"
 }
 
-# The French corpus lives in its own workspace: mixing two languages in one
-# vector space degrades retrieval in both. Four variables have to agree —
-# workspace, source tree, URL prefix and state file — which is exactly the
-# kind of thing you get wrong when typing it by hand.
-#
-# @cat AnythingLLM
-# @cmd ai-index-fr
-# @desc Push translated posts to the AnythingLLM 'blog-fr' workspace
-function ai-index-fr() {
-    ANYTHINGLLM_WORKSPACE=blog-fr \
-        BLOG_DIR=i18n/fr/docusaurus-plugin-content-blog \
-        SITE_URL=https://www.avonture.be/fr \
-        STATE_FILE=.anythingllm-indexed-fr \
-        scripts/anythingllm-index.sh "$@"
-}
-
 # @cat AnythingLLM
 # @cmd ai-search-fr
-# @desc Query the AnythingLLM 'blog-fr' workspace, manual only (ai-search-fr quels articles parlent de docker ?)
+# @level advanced
+# @desc Ask the French blog a question (AnythingLLM)
 function ai-search-fr() {
     ANYTHINGLLM_WORKSPACE=blog-fr \
         BLOG_DIR=i18n/fr/docusaurus-plugin-content-blog \

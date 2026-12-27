@@ -7,7 +7,7 @@
 
 # @cat Translation
 # @cmd translate
-# @desc Translate to French — one article, or every article under a folder (translate blog/2026/09)
+# @desc Translate an article or a folder to French
 function translate() {
     local paths=() extra=()
 
@@ -200,7 +200,8 @@ function translate() {
 
 # @cat Translation
 # @cmd terms
-# @desc Cross-article terminology audit of the FR corpus — leaks and glossary candidates, no API
+# @level advanced
+# @desc Check terminology across the French articles
 function terms() {
     (cd /opt/docusaurus && node scripts/translate-terminology.mjs "$@")
 }

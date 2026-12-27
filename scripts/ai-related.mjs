@@ -46,7 +46,7 @@ Options:
   --locale <code>  search the translated workspace (blog-<code>) instead of blog
   --json           machine-readable output
 
-Needs the local AnythingLLM instance and an up-to-date index (ai-index / ai-index-fr).
+Needs the local AnythingLLM instance and an up-to-date index (ai-index).
 `);
   process.exit(args.length === 0 ? 1 : 0);
 }
