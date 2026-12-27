@@ -42,7 +42,7 @@
 - [Infima Dark Band Contrast](feedback_infima_dark_band_contrast.md) — en dark, aucun headroom entre les fonds Infima ; séparer par la bordure (emphasis-200), token déclaré sur le conteneur pas sur la carte
 - [Snippet Relative Paths](feedback_snippet_relative_paths.md) — `source=` toujours relatif à l'article (`./…`) ; le préfixe `.unpublished/<slug>` ou `blog/YYYY/MM/DD/` ne doit JAMAIS apparaître ; exception : sources du repo (src/, plugins/, .claude/)
 - [Navbar Width Budget](project_navbar_width_budget.md) — saturée entre 997-1260px ; repli de la recherche, dropdown « Plus » écarté, pas de nouvelle entrée prévue
-- [Ollama questions bench](project_ollama_code_quality_speed.md) — Ollama 0.34.3 (2026-09-23) : code-quality+thinking meilleur en FR ET EN (~30-36 s) ; = qualité de l'ancien 36B ; task-tiny inutilisable ; code-fast pire en FR
+- [Ollama questions bench](project_ollama_code_quality_speed.md) — `code-quality` = muse-glimmer-1.5:30b depuis 2026-12-23 (~45 s/article) ; bench 2026-09-23 fait sur qwen3.8:27b : code-quality+thinking meilleur en FR ET EN ; = qualité de l'ancien 36B ; task-tiny inutilisable ; code-fast pire en FR
 - [Slug/Folder Seam](project_slug_folder_seam.md) — 27 dossiers ≠ slug front-matter ; dériver un slug d'un chemin casse en silence, utiliser slugFor()
 - [Build vs Dev Server Clear](project_build_devserver_clear_clash.md) — safe_build.sh et `start` font tous deux `yarn clear` : chacun détruit le codegen de l'autre
 - [Webpack Inline Image Trap](project_webpack_inline_image_trap.md) — importer une petite image de static/ l'inline en base64 (502 KB de chunk) ; withBaseUrl + require.context "weak"

@@ -8,7 +8,13 @@ metadata:
   modified: 2026-09-23T17:24:54.093Z
 ---
 
-Stack upgraded to Ollama **0.34.3** (was 0.18.2). `code-quality` is now qwen3.8:27b (thinking,
+**Current state (since 2026-12-23): Ollama 0.40.25, `code-quality` = muse-glimmer-1.5:30b-q4_K**
+(thinking, num_ctx 32768); `code-fast` and `task-tiny` unchanged. `questions` now takes ≈ 42-45 s
+per article (median of the English sidecars written 2026-12-24 to 27). The
+quality grades below were measured on the previous model and have not been redone. The alias names
+a role: read the real model in `~/tools/ollama/modelfiles/quality.Modelfile` before quoting it.
+
+At the time of the bench: Ollama **0.34.3** (was 0.18.2), `code-quality` = qwen3.8:27b (thinking,
 Modelfile num_ctx 32768), `code-fast` qwen3-coder:30b (non-thinking, num_ctx 16384),
 `task-tiny` qwen2.5-coder:3b (num_ctx 4096).
 
@@ -34,4 +40,4 @@ whose translation hash was unchanged: same quality, 5× faster. Only 1 EN sideca
 Caveat: `pastDurations()` keys on the model *tag*, so the old 150 s timings still skew the FR ETA.
 
 **Why:** avoids re-benching; records that speed modes cost real quality in French.
-**How to apply:** budget ~30 s × FR article count. Raw outputs were in a session scratchpad (gone). Related: [[project-anythingllm-instance]], [[feedback-quality-over-speed]]
+**How to apply:** budget ~45 s × article count (~30 s was the previous model). Raw outputs were in a session scratchpad (gone). Related: [[project-anythingllm-instance]], [[feedback-quality-over-speed]]

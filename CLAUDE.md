@@ -249,7 +249,8 @@ Governance rules in `AGENTS.md` — treat as binding.
   vectorization is still recorded): check that it comes up for its own title. The embedder
   (`mxbai-embed-large`) is English-trained — French marks run about 2.5× noisier.
 - `generate-questions.mjs` — "Ask my blog" questions through **Ollama directly**, not AnythingLLM:
-  `code-quality` (qwen3.8:27b, thinking, ≈ 30-36 s/article) for both locales — chosen by a blind
+  `code-quality` (muse-glimmer-1.5:30b since 2026-12-23, thinking, ≈ 45 s/article) for both
+  locales — the tier was chosen, on the previous model (qwen3.8:27b, ≈ 30-36 s), by a blind
   bench on 2026-09-23 over `code-fast`, `think: false` and `task-tiny` (which collapses on long
   articles).
 - `lib/cheatsheet-hint.mjs` — every "fix it with…" line a script prints goes through its `cmd()`,
