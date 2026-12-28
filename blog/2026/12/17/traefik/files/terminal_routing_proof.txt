@@ -1,16 +1,16 @@
-$ curl -H "Host: whoami.localhost" http://localhost/
+$ curl --location http://whoami.localhost/
 
-Hostname: 82123500a6cd
+Hostname: 3e340b547457
 GET / HTTP/1.1
 Host: whoami.localhost
-User-Agent: curl/7.88.1
-X-Forwarded-For: 172.24.0.1
+User-Agent: curl/8.24.0
+X-Forwarded-For: 172.19.0.1
 X-Forwarded-Host: whoami.localhost
-X-Forwarded-Port: 80
-X-Forwarded-Proto: http
-X-Forwarded-Server: beae616dbafe
+X-Forwarded-Port: 443
+X-Forwarded-Proto: https
+X-Forwarded-Server: 41e5dd5b5987
 
-$ curl --user admin https://traefik.localhost/api/http/routers | jq '[.[] | {name, rule, status, provider}]'
+$ curl --user admin https://traefik.localhost/api/http/routers | jq '[.[] | select(.provider == "docker") | {name, rule, status, provider}]'
 
 [
   {

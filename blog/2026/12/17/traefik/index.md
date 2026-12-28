@@ -9,6 +9,9 @@ date: 2026-12-17
 description: "Traefik is a reverse proxy that watches the Docker socket and routes by hostname instead of port, reacting to container labels with no config file to reload. This article breaks it down to the four concepts that actually matter — entrypoints, providers, routers, services — then wires it up in front of Portainer and Open WebUI on a real home network."
 language: en
 ai_assisted: true
+updates:
+  - date: 2026-12-28
+    note: "Plain HTTP now redirects to HTTPS, the password hash is generated with Docker, and a new table maps each symptom (404, 504, 401) to its cause."
 ---
 
 ![Traefik, Finally Understood: One Name Per Docker Service Instead of One Port](/img/v2/traefik.webp)
@@ -25,11 +28,11 @@ Over the past year, I tried to understand Traefik two or three times, each time 
 
 ## Seeing It Route
 
-A container with two labels (`traefik.enable=true` and a `Host()` rule) and nothing else — no config file, no restart — and Traefik already routes to it by name:
+A container with three labels (`traefik.enable=true`, a `Host()` rule and `tls=true`) and nothing else — no config file, no restart — and Traefik already routes to it by name:
 
 <Terminal source="./files/terminal_routing_proof.txt" typewriter />
 
-The request went in with `Host: whoami.localhost`, came back with `X-Forwarded-Host`/`X-Forwarded-Server` headers proving it was actually proxied, not served directly — and the router list from Traefik's own API shows one router per container, each discovered from that container's labels, nothing hand-configured.
+The request left in plain HTTP, was redirected to HTTPS (`X-Forwarded-Proto: https`), and came back with `X-Forwarded-Host`/`X-Forwarded-Server` headers proving it was actually proxied, not served directly — and the router list from Traefik's own API shows one router per container, each discovered from that container's labels, nothing hand-configured.
 
 <AlertBox variant="note" title="API output shown here, not a browser screenshot">
 This is `curl` against Traefik's own API rather than a screenshot of the dashboard — the dashboard at `https://traefik.localhost` (covered further down) shows the identical router, service and rule, rendered as a table instead of JSON.
@@ -89,11 +92,16 @@ Then Traefik itself, in its own folder, `~/tools/traefik/`:
 Without this flag, Traefik would auto-create a router for *every* container running on your machine, whether you labeled it or not. Setting it to `false` flips that around: nothing is routed unless it explicitly opts in with `traefik.enable=true`. Small flag, big difference in what "the aha" from earlier actually protects you from.
 </AlertBox>
 
+Two more flags in that file save you a puzzling error each:
+
+- **`providers.docker.network=proxy`** — a container can sit on several networks, and Open WebUI will: its own project's, plus `proxy`. Without this flag, Traefik picks one of its addresses at random, and picks again each time a container starts or stops. When it lands on a network it is not part of, the browser waits 30 seconds, then gets a `504 Gateway Timeout`.
+- **`entrypoints.web.http.redirections`** — sends everything arriving on port `80` to `443`. Typing `portainer.localhost` without `https://` then works, instead of ending on a 404, because every router in this article only answers in HTTPS.
+
 ### The Dashboard, Behind Real Auth
 
 The command args above enable `--api.dashboard=true`, but notice there's no `--api.insecure=true` anywhere — that flag exposes the dashboard with zero authentication, which is fine for a five-minute test and a bad idea for anything left running. Instead, the dashboard gets its own router, pointing to Traefik's built-in `api@internal` service, with a basic-auth middleware attached, same as any other proxied service.
 
-Generate the password hash (needs `htpasswd`, from the `apache2-utils` package):
+Generate the password hash with `htpasswd`. It ships with the official Apache image, so there is nothing to install:
 
 <Terminal source="./files/terminal_htpasswd.txt" wrap={true} />
 
@@ -156,6 +164,19 @@ On the Traefik side, the change is one more rule per router — ``Host(`portaine
 ### The Dashboard, as the Debugging Tool
 
 Browse to `https://traefik.localhost` (basic-auth prompt, then the dashboard) to see exactly what Traefik discovered: every router, which rule it matched, which service it points to, and whether that service is currently reporting healthy. When a label typo means a route silently doesn't work, this page — not guessing, not re-reading YAML — is where the answer actually is.
+
+### When a Route Doesn't Answer
+
+The status code already tells you where to look:
+
+| What you see | Likely cause | Fix |
+| --- | --- | --- |
+| `404` right after starting a container, then it works | The image has a health check (Open WebUI does) and Traefik ignores a container until it is *healthy* | Wait; `docker ps` shows `(health: starting)` |
+| `404`, and the router is missing from the dashboard | No `traefik.enable=true` on the container | Add the label, then `docker compose up --detach` |
+| `404`, and the router is *disabled* in the dashboard | It references a middleware or a servers transport that does not exist, often a typo | The router's page names the missing one |
+| `504` after 30 seconds | Traefik uses the container's address on a network it cannot reach | Put the container on `proxy`, and keep `providers.docker.network=proxy` |
+| `401` with the right password | A `$` left single in the hash | Double every `$` in `compose.yaml` |
+| A change in `dynamic/` has no effect | One invalid YAML file blocks the reload of the whole folder | `docker logs traefik` names the file and the line |
 
 ### Three Tools, One Socket
 

@@ -9,6 +9,9 @@ date: 2026-12-17
 description: "Traefik est un reverse proxy qui surveille la socket Docker et route par nom d'hôte plutôt que par port, en réagissant aux labels des containers, sans fichier de config à recharger. Cet article le réduit aux quatre concepts qui comptent vraiment — entrypoints, providers, routers, services — puis le place devant Portainer et Open WebUI sur un vrai réseau domestique."
 language: fr
 ai_assisted: true
+updates:
+  - date: 2026-12-28
+    note: "Plain HTTP now redirects to HTTPS, the password hash is generated with Docker, and a new table maps each symptom (404, 504, 401) to its cause."
 ---
 
 ![Traefik, enfin compris : un nom par service Docker au lieu d'un port](/img/v2/traefik.webp)
@@ -25,11 +28,11 @@ Au cours de l'année écoulée, j'ai essayé de comprendre Traefik deux ou trois
 
 ## Le routage en action {#seeing-it-route}
 
-Un container avec deux labels (`traefik.enable=true` et une règle `Host()`) et rien d'autre — pas de fichier de config, pas de redémarrage — et Traefik y route déjà par nom :
+Un container avec trois labels (`traefik.enable=true`, une règle `Host()` et `tls=true`) et rien d'autre — pas de fichier de config, pas de redémarrage — et Traefik y route déjà par nom :
 
 <Terminal source="./files/terminal_routing_proof.txt" typewriter />
 
-La requête est entrée avec `Host: whoami.localhost`, est revenue avec des en-têtes `X-Forwarded-Host`/`X-Forwarded-Server` prouvant qu'elle a bien été proxyfiée et non servie directement — et la liste des routers issue de l'API de Traefik montre un router par container, chacun découvert à partir des labels de ce container, rien de configuré à la main.
+La requête est partie en HTTP simple, a été redirigée vers HTTPS (`X-Forwarded-Proto: https`), et est revenue avec des en-têtes `X-Forwarded-Host`/`X-Forwarded-Server` prouvant qu'elle a bien été proxyfiée et non servie directement — et la liste des routers issue de l'API de Traefik montre un router par container, chacun découvert à partir des labels de ce container, rien de configuré à la main.
 
 <AlertBox variant="note" title="Sortie de l'API affichée ici, pas une capture du navigateur">
 Il s'agit d'un `curl` sur l'API de Traefik plutôt que d'une capture du dashboard — le dashboard sur `https://traefik.localhost` (vu plus bas) affiche le même router, le même service et la même règle, rendus sous forme de tableau au lieu de JSON.
@@ -89,11 +92,16 @@ Ensuite Traefik lui-même, dans son propre dossier, `~/tools/traefik/` :
 Sans ce flag, Traefik créerait automatiquement un router pour *chaque* container tournant sur votre machine, qu'il porte un label ou non. Le mettre à `false` inverse la logique : rien n'est routé tant que le container ne s'y inscrit pas explicitement avec `traefik.enable=true`. Petit flag, grosse différence sur ce dont « le déclic » précédent vous protège réellement.
 </AlertBox>
 
+Deux autres flags de ce fichier vous évitent chacun une erreur déroutante :
+
+- **`providers.docker.network=proxy`** — un container peut appartenir à plusieurs réseaux, et Open WebUI le fera : celui de son propre projet, plus `proxy`. Sans ce flag, Traefik choisit une de ses adresses au hasard, et rechoisit à chaque démarrage ou arrêt d'un container. Quand il tombe sur un réseau dont il ne fait pas partie, le navigateur attend 30 secondes, puis reçoit un `504 Gateway Timeout`.
+- **`entrypoints.web.http.redirections`** — envoie tout ce qui arrive sur le port `80` vers `443`. Taper `portainer.localhost` sans `https://` fonctionne alors, au lieu de finir sur un 404, car chaque router de cet article ne répond qu'en HTTPS.
+
 ### Le dashboard, derrière une vraie authentification {#the-dashboard-behind-real-auth}
 
 Les arguments ci-dessus activent `--api.dashboard=true`, mais remarquez qu'il n'y a nulle part de `--api.insecure=true` — ce flag expose le dashboard sans aucune authentification, ce qui va pour un test de cinq minutes et constitue une mauvaise idée pour tout ce qui reste en fonctionnement. À la place, le dashboard reçoit son propre router, pointant vers le service interne `api@internal` de Traefik, avec un middleware basic-auth attaché, comme n'importe quel autre service proxyfié.
 
-Générez le hash du mot de passe (nécessite `htpasswd`, du package `apache2-utils`) :
+Générez le hash du mot de passe avec `htpasswd`. Il est fourni avec l'image officielle d'Apache, il n'y a donc rien à installer :
 
 <Terminal source="./files/terminal_htpasswd.txt" wrap={true} />
 
@@ -156,6 +164,19 @@ Côté Traefik, le changement se résume à une règle de plus par router — ``
 ### Le dashboard comme outil de débogage {#the-dashboard-as-the-debugging-tool}
 
 Rendez-vous sur `https://traefik.localhost` (invite basic-auth, puis le dashboard) pour voir exactement ce que Traefik a découvert : chaque router, la règle à laquelle il correspond, le service vers lequel il pointe, et si ce service se déclare actuellement en bonne santé. Quand une faute de frappe dans un label fait qu'une route ne fonctionne pas silencieusement, c'est sur cette page — pas dans les devinettes, pas dans une relecture du YAML — que se trouve la réponse.
+
+### Quand une route ne répond pas {#when-a-route-doesnt-answer}
+
+Le code de statut vous indique déjà où chercher :
+
+| Ce que vous voyez | Cause probable | Correctif |
+| --- | --- | --- |
+| `404` juste après le démarrage d'un container, puis ça marche | L'image a un health check (c'est le cas d'Open WebUI) et Traefik ignore un container tant qu'il n'est pas *healthy* | Attendez ; `docker ps` affiche `(health: starting)` |
+| `404`, et le router est absent du dashboard | Pas de `traefik.enable=true` sur le container | Ajoutez le label, puis `docker compose up --detach` |
+| `404`, et le router est *disabled* dans le dashboard | Il référence un middleware ou un servers transport qui n'existe pas, souvent une faute de frappe | La page du router nomme celui qui manque |
+| `504` après 30 secondes | Traefik utilise l'adresse du container sur un réseau qu'il ne peut pas atteindre | Mettez le container sur `proxy`, et gardez `providers.docker.network=proxy` |
+| `401` avec le bon mot de passe | Un `$` resté simple dans le hash | Doublez chaque `$` dans `compose.yaml` |
+| Un changement dans `dynamic/` n'a aucun effet | Un seul fichier YAML invalide bloque le rechargement de tout le dossier | `docker logs traefik` nomme le fichier et la ligne |
 
 ### Trois outils, une socket {#three-tools-one-socket}
 

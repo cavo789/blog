@@ -6,6 +6,7 @@ services:
     command:
       # Docker provider: watch the socket, react to container labels
       - --providers.docker=true
+      # A container can sit on several networks: always reach it through this one
       - --providers.docker.network=proxy
       - --providers.docker.exposedbydefault=false
       # File provider: static config that isn't tied to any one container —
@@ -14,6 +15,9 @@ services:
       - --providers.file.watch=true
       # Entrypoints: the two ports Traefik itself listens on
       - --entrypoints.web.address=:80
+      # Redirect every plain-HTTP request to HTTPS
+      - --entrypoints.web.http.redirections.entrypoint.to=websecure
+      - --entrypoints.web.http.redirections.entrypoint.scheme=https
       - --entrypoints.websecure.address=:443
       - --api.dashboard=true
     ports:

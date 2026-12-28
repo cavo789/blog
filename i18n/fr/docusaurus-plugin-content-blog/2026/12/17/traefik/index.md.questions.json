@@ -1,55 +1,75 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-17T07:56:29.017Z",
-  "durationMs": 26947,
+  "generated": "2026-12-28T09:54:14.697Z",
   "source": "index.md",
+  "sourceHash": "0ff8dc3625490a259a56ee50c2b9251b45a2df8c",
+  "durationMs": 94444,
   "locale": "fr",
-  "sourceHash": "e2d2cafac53b7f255b3446b7c6a16184259e7829",
-  "questions": [
+  "rejected": [
     {
-      "question": "traefik docker labels sans config enfin compris",
-      "anchor": ""
+      "question": "utiliser .local avec Traefik sans modifier le fichier hosts sous WSL2",
+      "anchor": "the-problem-it-actually-solves",
+      "reason": "not answered: Article covers .localhost only, never explains .local resolution.",
+      "date": "2026-12-28"
     },
     {
-      "question": "arrêter de retenir des ports docker .local WSL2",
+      "question": "accéder à mes services Traefik depuis un autre appareil du réseau",
+      "anchor": "reaching-the-services-from-another-device",
+      "reason": "not answered: Only outlines home.arpa and defers full setup to a future article.",
+      "date": "2026-12-28"
+    }
+  ],
+  "triage": {
+    "version": 1,
+    "model": "code-quality:latest",
+    "date": "2026-12-28T09:56:33.145Z",
+    "articleHash": "9d75301c554eb469f09bf15ae293395e37d97911",
+    "questionsHash": "2d99de3b3bcad92a",
+    "status": "applied",
+    "rejected": 2,
+    "anchorsMoved": 1
+  },
+  "questions": [
+    {
+      "question": "comment Traefik remplace les ports Docker par un nom d'hôte par service ?",
       "anchor": "the-problem-it-actually-solves"
     },
     {
-      "question": "traefik entrypoints providers routers services explication",
+      "question": "labels Traefik redirection HTTP vers HTTPS et en-têtes X-Forwarded",
+      "anchor": "seeing-it-route"
+    },
+    {
+      "question": "à quoi servent entrypoints, providers, routers et services dans Traefik ?",
       "anchor": "four-concepts-not-a-config-file"
     },
     {
-      "question": "traefik docker network partagé entre projets compose",
+      "question": "installer Traefik",
       "anchor": "setting-traefik-up"
     },
     {
-      "question": "traefik dashboard derrière authentification",
+      "question": "créer un réseau Docker partagé pour Traefik",
+      "anchor": "setting-traefik-up"
+    },
+    {
+      "question": "configurer l'authentification du dashboard Traefik",
       "anchor": "the-dashboard-behind-real-auth"
     },
     {
-      "question": "traefik certificat reconnu localement .local",
+      "question": "comment créer un certificat reconnu localement pour Traefik ?",
       "anchor": "a-locally-trusted-certificate"
     },
     {
-      "question": "router open webui traefik docker labels",
+      "question": "comment router Open WebUI derrière Traefik avec des labels ?",
       "anchor": "routing-a-real-service-open-webui"
     },
     {
-      "question": "traefik portainer reverse proxy cas complexe",
+      "question": "router Portainer avec Traefik, pourquoi c'est plus coriace ?",
       "anchor": "routing-a-trickier-one-portainer"
     },
     {
-      "question": "traefik accéder service docker depuis autre appareil LAN",
-      "anchor": "reaching-the-services-from-another-device"
-    },
-    {
-      "question": "traefik dashboard déboguer un router",
-      "anchor": "the-dashboard-as-the-debugging-tool"
-    },
-    {
-      "question": "traefik lazydocker portainer même socket docker",
-      "anchor": "three-tools-one-socket"
+      "question": "ma route Traefik ne répond pas, que vérifier dans le dashboard ?",
+      "anchor": "when-a-route-doesnt-answer"
     }
   ]
 }

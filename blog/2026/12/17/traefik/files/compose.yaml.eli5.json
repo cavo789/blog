@@ -3,26 +3,27 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-27T23:12:23.792Z",
   "source": "compose.yaml",
-  "sourceHash": "b1764f16e4f7f9025142751a20f14afd0ff2b661",
+  "sourceHash": "54a08cc985ab303b12805cd849065ddcc51ae026",
   "lang": "yaml",
   "textLang": "en",
   "summary": "This Docker Compose configuration sets up Traefik, a reverse proxy that listens on ports 80 and 443. It monitors Docker containers for labels that tell it how to route traffic, reads additional configuration from local files for things like TLS certificates, and exposes its own dashboard on a secure endpoint protected by basic authentication.",
   "explanations": {
     "5": "Unless-stopped means the container will restart automatically if it crashes, but won't restart if you manually stop it.",
     "8": "This tells Traefik to watch the Docker daemon and automatically discover containers that have routing labels attached to them.",
-    "9": "Traefik will only route traffic to containers connected to the 'proxy' network, keeping unrelated containers isolated.",
-    "10": "By default, Traefik ignores all containers; this setting requires containers to explicitly opt in with a label before Traefik exposes them.",
-    "13": "This points to a directory where you can drop configuration files for static settings that don't come from container labels or dynamic sources.",
-    "14": "Watch mode means Traefik will automatically reload if you change files in that directory without needing a restart.",
-    "23": "The read-only Docker socket lets Traefik monitor container events without being able to modify or start containers.",
-    "30": "This label tells Traefik to route requests to traefik.localhost to the dashboard — it's how you access the web UI.",
-    "36": "This is the username and password for accessing the dashboard; the hash starts with $$2y$$ (bcrypt format), and you need to replace it with your own generated password hash."
+    "10": "When a container sits on several networks, Traefik always uses its address on the 'proxy' network; without this line it may pick one it cannot reach.",
+    "11": "By default, Traefik ignores all containers; this setting requires containers to explicitly opt in with a label before Traefik exposes them.",
+    "14": "This points to a directory where you can drop configuration files for static settings that don't come from container labels or dynamic sources.",
+    "15": "Watch mode means Traefik will automatically reload if you change files in that directory without needing a restart.",
+    "19": "Anyone who types http:// is sent to the same address in https://, handled by the 'websecure' entrypoint.",
+    "27": "Gives Traefik access to the Docker API so it can read container labels. The :ro suffix protects the socket file only: the API behind it still accepts commands such as stopping a container.",
+    "34": "This label tells Traefik to route requests to traefik.localhost to the dashboard — it's how you access the web UI.",
+    "40": "This is the username and password for accessing the dashboard; the hash starts with $$2y$$ (bcrypt format), and you need to replace it with your own generated password hash."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:28:37.036Z",
-    "hash": "4b9d904fdbe5dff417c47c2ebe97caff7894ce06",
+    "judged": "2026-12-28T09:54:32.350Z",
+    "hash": "d5fedc47c68289fd58129831e0d58b096a7e7fd1",
     "summary": {
       "verdict": "ok"
     },

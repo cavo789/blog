@@ -1,57 +1,67 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-17T07:53:51.636Z",
-  "durationMs": 16205,
+  "generated": "2026-12-28T09:52:40.217Z",
   "source": "index.md",
-  "sourceHash": "f2d9103c6a696d5131c875b9d9bc1dae7ab0b087",
+  "sourceHash": "6dd3c6fa7da425043792393bd4246b6e22d5b346",
+  "durationMs": 39461,
+  "triage": {
+    "version": 1,
+    "model": "code-quality:latest",
+    "date": "2026-12-28T09:55:33.019Z",
+    "articleHash": "0ae9604668f8895b2bb727e09cd596a6b8d308f7",
+    "questionsHash": "dd316746e3ea99c8",
+    "status": "applied",
+    "rejected": 0,
+    "anchorsMoved": 1
+  },
   "questions": [
     {
-      "question": "traefik docker hostname routing instead of ports",
-      "anchor": ""
-    },
-    {
-      "question": "how does traefik discover containers from docker labels without restart",
+      "question": "traefik route docker containers by hostname with labels — no config file, no restart",
       "anchor": "seeing-it-route"
     },
     {
-      "question": "replace docker ip:port with .localhost hostname traefik",
+      "question": "Why use .local hostnames instead of editing the Windows hosts file in WSL?",
       "anchor": "the-problem-it-actually-solves"
     },
     {
-      "question": "traefik entrypoints providers routers services explained simply",
+      "question": "What do entrypoints, providers, routers, and services actually mean in Traefik labels?",
       "anchor": "four-concepts-not-a-config-file"
     },
     {
-      "question": "traefik compose.yaml shared docker network multiple compose projects",
+      "question": "How do I create a shared Docker network so Traefik can reach services from other compose projects?",
       "anchor": "setting-traefik-up"
     },
     {
-      "question": "secure traefik dashboard password hash compose",
+      "question": "How to secure the Traefik dashboard with a password hash in compose.yaml?",
       "anchor": "the-dashboard-behind-real-auth"
     },
     {
-      "question": "self-signed certificate traefik local https browser trust",
+      "question": "locally trusted HTTPS certificate for Traefik home lab",
       "anchor": "a-locally-trusted-certificate"
     },
     {
-      "question": "route open webui through traefik docker labels",
+      "question": "How to route Open WebUI through Traefik by name instead of its IP:port?",
       "anchor": "routing-a-real-service-open-webui"
     },
     {
-      "question": "traefik routing portainer behind itself docker socket",
+      "question": "What's trickier about routing Portainer through Traefik compared to Open WebUI?",
       "anchor": "routing-a-trickier-one-portainer"
     },
     {
-      "question": "access traefik routed services from phone on same wifi",
+      "question": "How can another device on my home network reach these Traefik-routed services?",
       "anchor": "reaching-the-services-from-another-device"
     },
     {
-      "question": "traefik dashboard debug why router not showing up",
+      "question": "How to use the Traefik dashboard and API router list to debug a route that isn't showing up?",
       "anchor": "the-dashboard-as-the-debugging-tool"
     },
     {
-      "question": "traefik portainer lazydocker all watch docker socket difference",
+      "question": "Traefik route doesn't answer — what to check first?",
+      "anchor": "when-a-route-doesnt-answer"
+    },
+    {
+      "question": "Which three tools watch the Docker socket, and what does each do with it?",
       "anchor": "three-tools-one-socket"
     }
   ]
