@@ -1,110 +1,76 @@
 ---
 slug: ollama-ai-ci
-title: "ai-ci: Ask a Local LLM Why Your GitLab Pipeline Failed"
+title: "ai-ci: Ask a Local LLM Why Your GitHub Actions Run Failed"
 authors: [christophe, claude]
 image: /img/v2/ollama-ai-ci.webp
 mainTag: ai
-tags: [gitlab, git, ai, ollama, zsh]
+tags: [github, gitlab, ai, ollama, zsh]
 date: 2026-12-31
-description: "A zsh function that finds the last GitLab pipeline for the current branch, pulls the log of every failed job through the GitLab API, and asks a local Ollama model what broke and how to fix it — without leaving the terminal or waiting for the GitLab UI to load."
+description: "A zsh function that finds the failed GitHub Actions jobs of your latest commit, reads their logs with the GitHub CLI, and asks a local Ollama model what broke and how to fix it. A GitLab version is included."
 language: en
 ai_assisted: true
 draft: true
 series: "Ollama daily use"
 ---
 
-![ai-ci: Ask a Local LLM Why Your GitLab Pipeline Failed](/img/v2/ollama-ai-ci.webp)
+![ai-ci: Ask a Local LLM Why Your GitHub Actions Run Failed](/img/v2/ollama-ai-ci.webp)
 
-<!-- cspell:ignoreCase ai-test ai-commit ai-ci qwen ollama zshrc phpstan gitlab -->
+<!-- AUTHOR-CHECK(screenshot): la bannière affiche encore « GitLab CI Triage » et le logo GitLab — la refaire pour GitHub Actions. -->
+
+<!-- cspell:ignoreCase ai-ci ollama zshrc gitlab -->
 
 <TLDR>
-This article adds `ai-ci` to the "Ollama daily use" series: it detects the current repository's GitLab project from the `origin` remote, finds the most recent pipeline for a given branch, pulls the log of every failed job through the GitLab API, and asks a local Ollama model to explain what broke and suggest a fix — all without opening a browser tab.
+`ai-ci` finds the failed GitHub Actions jobs of your latest commit, reads their logs with the GitHub CLI, and asks a local Ollama model what broke and how to fix it. No browser, no token to create, and the logs are sent to no AI service. A variant does the same for GitLab.
 </TLDR>
 
-I've covered <Link to="/blog/gitlab-docker-out-of-docker">GitLab Docker-out-of-Docker</Link>, <Link to="/blog/gitlab-using-private-images">private image access</Link>, and <Link to="/blog/gitlab-runner-ssh-key">SSH keys for runners</Link> in previous articles — pipelines are a daily part of my work. And a daily part of *that* is the little ritual after a red pipeline notification: open the browser, find the project, find the pipeline, find the failed job, scroll to the actual error buried under forty lines of Composer/npm noise. Ninety seconds, every time, for something that's usually a one-line explanation once you find it.
+"Run failed", says the e-mail from GitHub. So I open the browser, find the run, find the red job, unfold the red step, and scroll through hundreds of lines to reach the two that matter. The fix itself often takes less time than finding out what to fix.
+
+With `ai-ci`, I type one command in the terminal where I've just pushed, and I read a short explanation instead.
 
 <!-- truncate -->
 
-## Demo
+## What `ai-ci` Does for You
+
+Here is a real failure of this blog, a check on the code files of my articles. The run is designated by its number, the one at the end of its web address:
 
 <Terminal source="./files/terminal_ci.txt" typewriter />
 
-That's a `phpstan` job on the `main` branch, its actual error (a type mismatch on line 42) surfaced directly in the terminal — no browser, no clicking through three levels of GitLab's job UI to find where the log actually stopped scrolling.
+The log of that job is almost 500 lines long, with 252 warnings and only two errors. The answer names the two files and the two lines.
 
-## What It Needs
+Most of the time, you don't need the number:
 
-<Prerequisite
-  name="jq"
-  install="sudo apt update && sudo apt install jq -y"
-  installOutput={`\nReading package lists... Done\nBuilding dependency tree... Done\n0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.`}
-  check="jq --version"
-  checkOutput={`\njq-1.7`}
-  typewriter
-/>
+| Command | What it explains |
+| --- | --- |
+| `ai-ci` | The failed jobs of the latest commit of the current branch |
+| `ai-ci main` | The same, for another branch |
+| `ai-ci 50005245526` | One precise run, even an old one |
 
-A GitLab personal access token with the `read_api` scope, exported once:
+When everything is green, it says so in one line and stops.
 
-```bash title="~/.zshrc"
-export GITLAB_TOKEN="glpat-xxxxxxxxxxxxxxxxxxxx"
-```
+## Why It Works
 
-<AlertBox variant="important" title="Scope it tight">
-`read_api` is enough — this function never writes anything back to GitLab. Generate the token under your GitLab profile's **Access Tokens** settings, and give it an expiry date; there's no reason for a token that only reads job logs to live forever.
-</AlertBox>
-
-## The `ai-ci` Function
-
-No need to copy anything yet: the `.zsh` files shown in this article are here to be read, and [Installing It](#installing-it) at the end creates every one of them in `~/.zsh/fns/` for you.
-
-<Snippet filename="~/.zsh/fns/ai-ci.zsh" source="./files/ai-ci.zsh" defaultOpen={true} />
-
-Step by step:
-
-1. Parse `origin`'s URL — SSH (`git@gitlab.example.com:group/project.git`) or HTTPS — to recover the GitLab host and the `group/project` path. No configuration file, no hardcoded project ID: it reads the same remote `git` already knows about.
-2. Ask the API for the most recent pipeline on the given ref (default: the currently checked-out branch).
-3. List that pipeline's jobs, keep only the ones with `status == "failed"`.
-4. For each failed job, fetch its trace and keep only the **last 6000 characters** — CI logs can run into the hundreds of kilobytes, and the actual error is almost always near the end, not the beginning.
-5. Send that tail to `_ollama_query`, asking specifically for what broke and a concrete fix — not generic troubleshooting advice.
-
-<AlertBox variant="note" title="Why truncate the trace?">
-Sending an entire multi-megabyte log to the model wastes context window on Composer/npm installation noise and slows down the response for no benefit — the actual failure is reliably in the last few thousand characters, right where the job stopped.
-</AlertBox>
-
-## Registered in the `ai` Menu
-
-One line — `AI_COMMANDS[ci]=...` — and it's reachable as `ai ci` or directly as `ai-ci`, alongside every other function in the series.
-
-`_ollama_query` and the `AI_COMMANDS` registry live in the shared `_ollama.zsh` foundation introduced in <Link to="/blog/ollama-test-generator">ai-test</Link>. If you already followed an earlier article in this series, it's already sitting in `~/.zsh/fns/` and sourced by your autoloader — nothing more to do. Starting here instead? It is one of the files created in [Installing It](#installing-it) below.
-
-The model and its reasoning effort are set once for the whole series. `OLLAMA_MODEL` picks the model — `code-fast` when unset, a name you <Link to="/blog/ollama-modelfiles">create yourself with a Modelfile</Link> or replace with any model from `ollama list` — and `OLLAMA_THINK` buys more reasoning, at the cost of speed, when a question deserves it. Each answer starts with a short reminder of both. The details are in <Link to="/blog/ollama-test-generator#model-and-reasoning">which model answers, and how hard it thinks</Link>.
-
-```bash
-OLLAMA_THINK=xhigh ai-ci main
-```
-
-<AlertBox variant="caution" title="Self-hosted GitLab and custom certificates">
-If your GitLab instance sits behind a self-signed certificate, add `--insecure` to the `curl` calls (or better, install the corporate CA properly) — this function assumes a normally-trusted TLS setup.
-</AlertBox>
-
-## Key Takeaways
-
-<StepsCard
-  variant="remember"
-  title="ai-ci quick reference"
-  steps={[
-    { content: "**No configuration file** — the GitLab host and project path are parsed straight from `git remote get-url origin`" },
-    { content: "**`read_api` scope only** — the function never writes anything back to GitLab" },
-    { content: "**Only failed jobs** — a green pipeline gets a one-line \"nothing failed\" and exits" },
-    { content: "**Trace tail, not the full log** — the last 6000 characters, where the actual error almost always lives" },
-    { content: "**Registers into `ai`** — reachable as `ai ci`" }
-  ]}
-/>
+- **It looks at a commit, not at a run.** One push often starts several workflows. The most recent one can be green and hide a red one, so `ai-ci` checks them all.
+- **It sends the useful part of the log only.** A small model reads 6,000 characters better than 60,000, provided the error is in there.
+- **It only reads.** Nothing is restarted or changed on GitHub.
+- **The model runs on your machine.** A log can contain server names or internal paths: it goes from GitHub to your computer, and to no one else.
 
 ## Installing It
 
-Everything runs on your machine: zsh, `curl` and `jq` (which builds the request sent to Ollama), and an Ollama server you can reach — see <Link to="/blog/ollama-installation">installing Ollama</Link> if you don't have one yet.
+You need zsh, `curl`, `jq`, and an Ollama server you can reach: see <Link to="/blog/ollama-installation">installing Ollama</Link> if you don't have one yet. The only new tool is the GitHub CLI, `gh`:
 
-**1. Create the files.** Every function of this series lives in its own file in `~/.zsh/fns/`. The one-liner below creates that folder and the two files in one go — or download the ZIP, or create each file by hand and paste its content. `_ollama.zsh` is the foundation the whole series shares: if an earlier article already gave it to you, the copy here is the same file.
+<Prerequisite
+  name="gh"
+  install="sudo apt update && sudo apt install gh jq -y"
+  check="gh --version"
+/>
+
+On macOS, it's `brew install gh jq`. Then log in once; `gh` keeps the access for you, so there is no token to create or to store in `~/.zshrc`:
+
+```bash
+gh auth login
+```
+
+**1. Create the files.** Every function of this series lives in its own file in `~/.zsh/fns/`. The one-liner below creates that folder and the two files, or you can download the ZIP. `_ollama.zsh` is the foundation the whole series shares: if an earlier article already gave it to you, the copy here is the same file.
 
 <ProjectSetup folderName="~/.zsh/fns">
   <Snippet filename="_ollama.zsh" source="./files/_ollama.zsh" defaultOpen={false} />
@@ -127,8 +93,48 @@ type ai-ci
 
 `ai-ci is a shell function from …/ai-ci.zsh` means you're ready. `ai-ci not found` means step 2 is missing.
 
-From then on, `ai-ci --help` tells you what the function does, which token it needs, and which settings you can change.
+From then on, `ai-ci --help` tells you what the function does, what to do before the first use, and which settings you can change.
+
+The function is also registered in the menu of the series: `ai` lists it, and `ai ci` runs it.
+
+## When the Answer Is Too Vague
+
+`ai-ci` uses `code-fast` by default, a name you <Link to="/blog/ollama-modelfiles">create yourself with a Modelfile</Link> or replace with any model from `ollama list`. For a difficult failure, ask a stronger model and let it think:
+
+```bash
+OLLAMA_MODEL=code-quality OLLAMA_THINK=high ai-ci
+```
+
+Both settings work for every function of the series; see <Link to="/blog/ollama-test-generator#model-and-reasoning">which model answers, and how hard it thinks</Link>.
+
+The model only sees the log. It finds the message and the file at fault well; the fix it suggests is a lead to check, not a patch to apply blindly.
+
+## Using GitLab Instead?
+
+`ai-ci-gitlab` does the same job for the latest pipeline of a branch. Add this file next to the two others:
+
+<Snippet filename="~/.zsh/fns/ai-ci-gitlab.zsh" source="./files/ai-ci-gitlab.zsh" defaultOpen={false} />
+
+It works with gitlab.com and with a self-hosted GitLab: the address comes from the `origin` remote of your repository. It uses the GitLab API directly, so it needs a personal access token with the `read_api` scope, which can read but never write. Give it an expiry date:
+
+```bash title="~/.zshrc"
+export GITLAB_TOKEN="glpat-xxxxxxxxxxxxxxxxxxxx"
+```
+
+<AlertBox variant="caution" title="Behind a company VPN">
+The command needs GitLab **and** Ollama at the same time. Many company VPNs cut access to your home network: if Ollama runs on another computer at home, it can't be reached while the VPN is on. With Ollama on the computer you're working on, there is no problem.
+</AlertBox>
+
+## Under the Hood (skip this if you just want to use it)
+
+The end of a GitHub job log is not where the error is. After a failure, GitHub still runs its cleanup steps, which write enough lines to push the error out of the last 6,000 characters. The function therefore cuts the log after its last `##[error]` line, the marker GitHub writes when a step fails.
+
+A linter adds a second difficulty: it can print its errors first, then hundreds of warnings. When the log is too long, the earlier lines that mention an error are placed before the end of the log, and the warnings are left out of that list.
+
+If a job fails and its log is empty, it has probably expired: GitHub deletes logs after 90 days by default.
 
 ## Conclusion
 
-Ninety seconds of clicking through the GitLab UI to find one line of actual error, replaced by one command that reads the same API the UI does — just faster, and without leaving the terminal I was already in when the pipeline failed. Between `ai-ci`, `ai-fix` for local commands, and `ai-standup` for the morning recap, this series is turning into exactly what I wanted at the start: not one big AI tool, but a handful of small, boring ones that each remove one specific five-minute tax from my day.
+The e-mail still says "Run failed", but I no longer go hunting for two lines among five hundred. I type `ai-ci`, read three sentences, and open the right file.
+
+It's even better when the run doesn't fail at all: <Link to="/blog/act-github-actions-locally">act runs your GitHub Actions locally</Link>, before you push. And for an error that comes from your own terminal rather than from the CI, <Link to="/blog/ollama-ai-explain">ai-explain</Link> does the same job.

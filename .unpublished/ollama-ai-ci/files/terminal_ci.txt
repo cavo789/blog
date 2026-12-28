@@ -1,16 +1,17 @@
-$ ai-ci main
+$ ai-ci 50005245526
 
-→ Analyzing failed job: phpstan (#4821893)
-=== phpstan ===
+→ Reading the log of: Lint the code files articles ship (blog/**/files/)
+=== Lint the code files articles ship (blog/**/files/) ===
 
-💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
+💡 Reasoning: false (model: code-fast). Set it with OLLAMA_THINK:
      false, low   fast, for everyday use (default: false)
      medium       more thinking
      high, xhigh  deepest and slowest: hard bugs, design, big reviews
    e.g. OLLAMA_THINK=xhigh ai-ci   (no effect with code-fast)
 
-The `phpstan` job failed because src/Services/InvoiceCalculator.php:42 passes a
-string where the method signature expects an int for $quantity, which PHPStan
-flags at level 8. Cast the value explicitly with (int) $quantity before calling
-calculateTotal(), or better, validate and convert the input earlier in the
-request handler.
+The job failed due to YAML syntax errors in two files: `labels-openwebui.yaml`
+and `labels-portainer.yaml`. The error message "expected '<document start>', but
+found '<block mapping start>'" indicates that these files likely have incorrect
+indentation or structure at line 16 and 18 respectively. To fix this, review and
+correct the YAML syntax in those specific lines, ensuring proper document
+structure and indentation.
