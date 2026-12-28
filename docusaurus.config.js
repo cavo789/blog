@@ -11,6 +11,10 @@
 // So on local host, isProd will be set to false ("yarn start" will initialize NODE_ENV to "development").
 const isProd = process.env.NODE_ENV === "production";
 
+// An article's `files/` folder holds the snippets it displays, never articles. Without this
+// exclusion the blog plugin turns every .md found there (SKILL.md, README.md…) into a post.
+const NON_ARTICLE_FILES = "**/files/**";
+
 import { existsSync } from "node:fs";
 import { themes as prismThemes } from "prism-react-renderer";
 
@@ -254,7 +258,10 @@ const config = {
           routeBasePath: "/blog",
           editUrl: "https://github.com/cavo789/blog/edit/main/",
           showReadingTime: true,
-          exclude: isProd ? ["**/.unpublished/**"] : [], // only exclude in prod
+          exclude: [
+            NON_ARTICLE_FILES,
+            ...(isProd ? ["**/.unpublished/**"] : []), // only exclude in prod
+          ],
           feedOptions: {
             type: ["atom", "json"],
           },
@@ -538,7 +545,7 @@ const config = {
               postsPerPage: "ALL",
               authorsMapPath: "../blog/authors.yml",
               // plan.md is a private planning note, not an article.
-              exclude: ["plan.md", "**/.gitkeep"],
+              exclude: ["plan.md", "**/.gitkeep", NON_ARTICLE_FILES],
               // Draft articles use tags freely; no need for strict validation here.
               onInlineTags: "ignore",
               onInlineAuthors: "warn",
