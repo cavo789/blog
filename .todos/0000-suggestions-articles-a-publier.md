@@ -192,3 +192,28 @@ Chaque article part du workflow *Latest CI* construit dans le n°1 et y ajoute u
 - **Le lecteur doit voir la différence d'un coup d'œil** : tôt dans l'article, les deux sorties côte à côte sur le même code, puis un tableau Semgrep gratuit / Opengrep, fonctionnalité par fonctionnalité (suivi entre fonctions, entre fichiers, langages, formats de rapport, vitesse). N'y mettre que des lignes testées, y compris celles où Semgrep fait jeu égal ou mieux.
 - Installation : le README propose `curl | bash` en premier ; préférer les binaires signés (Cosign), dans une image Docker.
 - Aucune mention de Semgrep ni d'Opengrep dans le corpus. Plus proches, sans recouvrement réel : `python-qa` (0,65) et `php-jakzal-phpqa` (0,65), centrés sur la qualité. Complète les drafts `betterleaks-secret-scanning` (secrets), `trivy-docker-image-scan` (image) et `zap-api-security-scan` (application en marche) : ici, on lit le code source.
+
+### lnav — lire les logs de production depuis son PC, sans rien installer sur les serveurs
+
+- [lnav](https://github.com/tstack/lnav) tourne dans la console WSL ; les logs arrivent par SSH, à travers le `ProxyJump` de `~/.ssh/config`. Montrer d'abord le résultat : les logs de deux serveurs fusionnés par date dans un seul écran, puis les filtres et une requête SQL.
+- Méthode à retenir, sans rien déposer sur le serveur : une option `-e` par source, `lnav -e "ssh web1 'tail -n 20000 -F /var/log/app.log'" -e "ssh web2 '…'"`. Marche aussi avec `docker logs`. En faire une petite fonction zsh (serveur + fichiers).
+- À comparer avec l'accès distant intégré, `lnav web1:/var/log/app.log` : plus confortable (complétion des chemins avec Tab), mais lnav copie un programme temporaire, `tailer.bin.XXXXXX`, dans le home distant. À dire clairement pour la production.
+- **Testé le 2026-12-28** (lnav 0.14.1, fichiers locaux, sans SSH) : deux `-e` sont bien fusionnés par date, et la colonne SQL `log_path` garde la commande d'origine. En revanche `tail -q a.log b.log | lnav` ne trie pas les lignes entre les fichiers. Reste à tester : SSH réel avec bastion, `tail -F`, gros volumes.
+- Pièges à vérifier : un alias avec `RemoteCommand` refuse une seconde commande (`-o RemoteCommand=none`) ; clé dans l'agent et hôtes déjà connus ; droits de lecture (`sudo -n`) ; des extraits de logs de production restent sur le PC (`lnav -m piper clean`).
+- Aucune mention de lnav dans `blog/` ni `.unpublished/`. Suite de la série SSH : `ssh-config-tips` (0,61) et `vscode-remote-ssh-proxyjump-devcontainer` (0,62). À distinguer du draft `dozzle-docker-logs` (logs Docker dans le navigateur).
+
+### VHS — filmer un programme interactif du terminal à partir d'un script
+
+- **Priorité basse, l'auteur hésite (2026-12-28)** : pour des commandes et leur sortie, le blog a déjà `<Terminal typewriter>`, préférable car le texte se copie. VHS produit une image ou une vidéo, dont rien ne se copie.
+- Seul angle qui le justifie : ce que `<Terminal>` ne sait pas montrer, les interfaces plein écran où l'on navigue au clavier (navi, atuin, lazydocker, fzf). [VHS](https://github.com/charmbracelet/vhs) rejoue un fichier `.tape` : la démo se régénère à l'identique quand l'outil change.
+- Sorties possibles : GIF, MP4, WebM, PNG ; la commande `Screenshot` capture une image fixe, peut-être le vrai gain pour le blog. Image Docker officielle `ghcr.io/charmbracelet/vhs`, rien à installer sur l'hôte ; mais l'outil filmé doit être présent dans le conteneur, donc une image dérivée est à prévoir.
+- À essayer d'abord sur navi : si le résultat n'apporte rien de plus qu'une capture, supprimer cette idée. Rien n'a encore été testé. Comparer le poids GIF / WebM, et avertir que `vhs publish` met la démo en ligne sur `vhs.charm.sh`.
+- Aucune mention de VHS ni d'asciinema dans `blog/` ou `.unpublished/`. Plus proche : `terminal-typewriter-animation` (0,69), à citer comme premier choix pour tout ce qui doit être copié.
+
+### dust — voir d'un coup d'œil ce qui remplit le disque
+
+- [dust](https://github.com/bootandy/dust) remplace `du -h . | sort -rh | head` : une seule commande, les plus gros dossiers en arborescence, avec barres et pourcentages. Montrer d'abord les deux sorties côte à côte sur le même dossier.
+- **Testé le 2026-12-28** (dust 1.2.8) sur le dépôt du blog, 5,3 Gio : on voit aussitôt que `node_modules/.cache/webpack` en occupe 2,9, soit 54 %. Bonne accroche, vraie et inattendue. Ne pas annoncer de gain de vitesse : non mesuré correctement, `du` partait avec le cache déjà chaud.
+- Options utiles : `-n` (nombre de lignes), `-d` (profondeur), `-X` (exclure un dossier), `-x` (rester sur le même système de fichiers ; à tester sous WSL pour ne pas parcourir `/mnt/c`), `-f` (compter les fichiers).
+- Installation : paquet `.deb` et binaire autonome dans les releases GitHub ; le paquet s'appelle `du-dust`, la commande `dust`. Essai possible dans un conteneur jetable. Dire que dust montre mais ne supprime rien ; citer `gdu` ou `ncdu` pour naviguer et supprimer.
+- Aucun article sur dust, ncdu ou gdu. Complète `wsl-docker-vhdx-cleanup` (0,67), qui traite l'espace pris par Docker et le disque virtuel WSL : ici, les dossiers ordinaires. Même famille que `linux-eza` et `ripgrep` (0,65). Article court.
