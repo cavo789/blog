@@ -14,6 +14,9 @@ tags:
   - zsh
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-28
+    note: "Added a note on the limited support of Powerlevel10k, and Starship as an alternative."
 ---
 ![Customize your Linux prompt with Powerlevel10k](/img/v2/customization_prompt.webp)
 
@@ -60,6 +63,10 @@ Running the `docker run` command here above will download a Docker Alpine Linux 
 - And, of course, the visual aspect, which is pretty cool.
 
 And also, because I work in Docker containers on a daily basis, using Powerlevel10k locally gives me a strong visual indication to remind me at all times whether I'm local or in a container.
+
+<AlertBox variant="note" title="Good to know before adopting it">
+The author of Powerlevel10k announces very limited support: no new features, and most bugs will not be fixed. The theme still works very well, and it's still the one I use. [Starship](https://starship.rs/) is the alternative to consider if you want a prompt under active development.
+</AlertBox>
 
 ## Conclusion
 

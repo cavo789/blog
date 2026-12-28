@@ -1,0 +1,2 @@
+$  LC_ALL=C sed -i '/name:password/d' "$HISTFILE"
+$ exec zsh

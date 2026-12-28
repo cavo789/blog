@@ -1,0 +1,12 @@
+$ cd /var/log
+$ cd /etc
+$ cd /usr/share
+
+$ dirs -v
+0	/usr/share
+1	/etc
+2	/var/log
+3	/
+
+$ cd -2
+/var/log

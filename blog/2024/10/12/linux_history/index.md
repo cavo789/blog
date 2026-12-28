@@ -12,12 +12,15 @@ tags:
   - zsh
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-28
+    note: "Corrected two ZSH instructions: HISTORY_IGNORE uses its own pattern syntax, and history -d deletes nothing in ZSH."
 ---
 <!-- cspell:ignore DOSKEY,HISTIGNORE,HISTFILE,gacom -->
 ![Linux - Working with the history of your last fired actions](/img/v2/linux_tips.webp)
 
 <TLDR>
-This article covers working with shell history in Bash/ZSH: locating the history file via `$HISTFILE`, excluding sensitive commands with `HISTIGNORE`/`HISTORY_IGNORE` or a leading space (`hist_ignore_space`), filtering with `history | grep`, fuzzy-searching via <kbd>CTRL</kbd>+<kbd>R</kbd>, using zsh-autosuggestions to sidestep manual history search entirely, and deleting specific entries with `history -d`.
+This article covers working with shell history in Bash/ZSH: locating the history file via `$HISTFILE`, excluding sensitive commands with `HISTIGNORE`/`HISTORY_IGNORE` or a leading space (`hist_ignore_space`), filtering with `history | grep`, fuzzy-searching via <kbd>CTRL</kbd>+<kbd>R</kbd>, using zsh-autosuggestions to sidestep manual history search entirely, and deleting specific entries, with `history -d` in Bash or by editing the history file in ZSH.
 </TLDR>
 
 For me, one of the undeniable strengths of the command line under Linux is the management of the history of previously executed commands.
@@ -59,7 +62,14 @@ Let's take an example: `HISTIGNORE="sudo *"` will prevent all commands starting 
 
 You can also use a pattern like `HISTIGNORE="*password*"` to prevent commands containing the word *password* from being written.
 
-To be able to specify more than one rule, just use the colon `:` character like in `HISTIGNORE="sudo *:*password*"`.
+To be able to specify more than one rule, the syntax depends on your shell:
+
+- **Bash** separates the rules with a colon: `HISTIGNORE="sudo *:*password*"`.
+- **ZSH** expects a single pattern, with the rules between parentheses and separated by a pipe: `HISTORY_IGNORE="(sudo *|*password*)"`.
+
+<AlertBox variant="warning" title="Don't reuse the Bash syntax in ZSH">
+With a colon, ZSH looks for commands matching the whole text, colon included. It finds none, so everything is saved, passwords too, without any error message.
+</AlertBox>
 
 ## Don't put a specific command in the history
 
@@ -109,7 +119,11 @@ Ouch! You've forgotten to add a single space before your confidential instructio
 
 No panic! The history file is ... a file so just run `vi $HISTFILE` and you can edit it.
 
-Or, perhaps easier, just use `history -d` followed by the line number as displayed in the history output.
+Is there a faster way? Yes, but not the same one in Bash and in ZSH.
+
+### In Bash
+
+Just use `history -d` followed by the line number as displayed in the history output.
 
 So if the output of `history` is the one below, I can remove the `vi` line by running `history -d 2130`
 
@@ -124,3 +138,15 @@ But, then the command `history -d 2130` will appear in the history, of course. S
 You can specify a range like `history -d 2100-2130` (Bash 5.1+).
 
 </AlertBox>
+
+### In ZSH
+
+<AlertBox variant="warning" title="history -d deletes nothing in ZSH">
+In ZSH, the `-d` flag displays the time of each command. `history -d 2130` prints a list, without any error, and your password is still in the file.
+</AlertBox>
+
+Remove the line from the file instead, then restart your shell. Here, every command containing `name:password` is deleted:
+
+<Terminal source="./files/terminal_zsh_delete.txt" />
+
+Note the space before `LC_ALL`: without it, this command, and the password it contains, would be saved in turn. As for `exec zsh`, it starts a fresh shell, because the current one still has the deleted command in memory. Do the same in your other open terminals.

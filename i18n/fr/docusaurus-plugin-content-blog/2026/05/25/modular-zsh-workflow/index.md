@@ -12,6 +12,9 @@ tags:
   - zsh
 date: 2026-05-25
 blueskyRecordKey: 3mmnv4igbvk2f
+updates:
+  - date: 2026-12-28
+    note: "Added how to measure the startup time of ZSH, and how to find what slows it down with zprof."
 ---
 ![Modular ZSH Workflow](/img/v2/repo_with_fzf.webp)
 
@@ -29,6 +32,7 @@ Dans cet article, je vais vous montrer pourquoi déplacer votre logique dans des
   links={[
     { label: "Se téléporter dans un projet", to: "#teleporting-to-a-project" },
     { label: "Comment le mettre en place", to: "#how-to-set-it-up" },
+    { label: "Votre shell est lent ?", to: "#is-your-shell-slow-measure-it" },
   ]}
 />
 
@@ -134,6 +138,26 @@ Vous pouvez accélérer votre navigation en passant directement un motif de rech
 <AlertBox variant="info" title="Astuce de pro">
 C'est parfait pour les projets que vous visitez souvent. Si votre motif est suffisamment unique, ça devient un raccourci ultra-rapide !
 </AlertBox>
+
+## Votre shell est lent ? Mesurez-le {#is-your-shell-slow-measure-it}
+
+Avant de déplacer vos fonctions, et à nouveau une fois que c'est fait, mesurez le temps de démarrage de ZSH :
+
+<Terminal source="./files/terminal_startup_time.txt" />
+
+Regardez le dernier nombre : ici, `0.022` seconde avec un Oh-My-ZSH tout neuf. Lancez la commande deux ou trois fois, le premier passage est souvent plus lent.
+
+Si le vôtre approche la seconde, ZSH peut vous dire où part le temps. Ajoutez ceci comme **toute première ligne** de votre `~/.zshrc` :
+
+```zsh title="~/.zshrc"
+zmodload zsh/zprof
+```
+
+Affichez ensuite le rapport :
+
+<Terminal source="./files/terminal_zprof.txt" wrap={false} />
+
+Les fonctions les plus lentes arrivent en premier, et la colonne `self` donne le temps passé dans chacune, en millisecondes. Un plugin que vous n'utilisez jamais en haut de la liste ? Retirez-le de la ligne `plugins` de votre `~/.zshrc`, et mesurez à nouveau. Quand vous avez terminé, supprimez aussi la ligne `zmodload`.
 
 ## Conclusion {#conclusion}
 

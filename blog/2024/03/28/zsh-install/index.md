@@ -18,6 +18,8 @@ updates:
     note: still accurate, no obsolete info
   - date: 2026-08-22
     note: added a Docker-first demo to try Oh-My-Zsh before installing it
+  - date: 2026-12-28
+    note: "Added the folder history (dirs -v, cd -2), a troubleshooting section, how to uninstall, and a note on the limited support of Powerlevel10k."
 ---
 ![How to install Oh-My-ZSH](/img/v2/zsh.webp)
 
@@ -123,6 +125,10 @@ Time to install a template engine called Powerlevel10k ([https://github.com/romk
 
 ### Powerlevel10k
 
+<AlertBox variant="note" title="Powerlevel10k no longer evolves">
+Its author announces very limited support: no new features, and most bugs will not be fixed. It still works very well and I keep using it. If you prefer a prompt under active development, look at [Starship](https://starship.rs/), which also works with Bash, Fish and PowerShell.
+</AlertBox>
+
 Installation is easy too, just run `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k` in your console. You'll then download the template.
 
 The second action to take is to edit the `~/.zshrc` file. Since I'm using VSCode, I just start VSCode, press <kbd>CTRL</kbd>+<kbd>O</kbd> and open the `~/.zshrc` file.
@@ -172,6 +178,12 @@ A second, so stupid but so valuable feature is `cd ..` followed by two or three 
 
 Imagine you're in the folder `/tmp/new_folder/a/b/c/d/e/f` and you want to use `cd ..` to jump back to parent `a`. Using ZSH, I can just type `cd ......` and that's cool. `cd ..` jumps to the first parent, `cd ...` to the grandparent and so on.
 
+Oh-My-ZSH also remembers the folders you've been through in the current terminal. `dirs -v` displays them, numbered, and `cd -2` brings you back to number 2:
+
+<Terminal source="./files/terminal_dirs.txt" />
+
+Even simpler: type `cd -` and press <kbd>TAB</kbd> to pick the folder from the list.
+
 There is also one key feature with ZSH and it's <kbd>TAB</kbd>. Imagine you're in a folder having multiple sub-folders. Just type `cd` (the space is really important) and press <kbd>TAB</kbd>. You'll then get the list of sub-folders. Navigate between suggestions by using <kbd>TAB</kbd> and press <kbd>ENTER</kbd> to select one.
 
 ![ZSH - CD with tab](./images/zsh_cd.webp)
@@ -187,6 +199,32 @@ Then, continue, press <kbd>TAB</kbd> again and you'll be able to select a sub-fo
 In terms of aliases, one I use several times a day is `gst` for `git status`. You can retrieve the list of all aliases for Git in your `/root/.oh-my-zsh/plugins/git/git.plugin.zsh` file. A nice one is `gwip` to commit all your changes as `work in progress` allowing you to store your current work, checkout another branch (f.i. to work on an issue) and when done, checkout back your feature branch and retrieve your work. Easy.
 
 And for sure, there are more — I probably don't even know they're part of ZSH anymore.
+
+## Troubleshooting
+
+| Symptom | What to do |
+| --- | --- |
+| A new terminal still opens Bash | Log out and log in again: `chsh` only applies to new sessions. On WSL, run `wsl --shutdown` from Windows. |
+| `chsh: PAM: Authentication failure` | `chsh` asks for your Linux password, and refused it. On a company server, your account is often managed centrally and `chsh` can't change it: see below. |
+| `Insecure completion-dependent directories detected` | Other users can write to the folders listed: see below. |
+| ZSH is broken after a change in `~/.zshrc` | Run `zsh -f`: it starts ZSH without reading your `~/.zshrc`, so you can repair it. |
+
+**When `chsh` can't be used**, let Bash start ZSH for you, by adding this at the end of your `~/.bashrc`:
+
+```bash title="~/.bashrc"
+# Only for interactive shells, so that scripts, scp and rsync keep working
+if [[ $- == *i* ]] && command -v zsh >/dev/null; then
+  exec zsh
+fi
+```
+
+**For the insecure directories**, remove the write permission of the other users, then restart ZSH:
+
+<Terminal source="./files/terminal_compaudit.txt" />
+
+### Uninstalling Oh-My-ZSH
+
+Run `uninstall_oh_my_zsh`. It removes `~/.oh-my-zsh`, gives you back your previous default shell, and offers to restore the `~/.zshrc` you had before the installation.
 
 ## Conclusion
 

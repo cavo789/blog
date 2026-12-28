@@ -12,6 +12,9 @@ tags:
   - zsh
 date: 2026-05-25
 blueskyRecordKey: 3mmnv4igbvk2f
+updates:
+  - date: 2026-12-28
+    note: "Added how to measure the startup time of ZSH, and how to find what slows it down with zprof."
 ---
 ![Modular ZSH Workflow](/img/v2/repo_with_fzf.webp)
 
@@ -29,6 +32,7 @@ In this article, I'll show you why you should move your logic into standalone fi
   links={[
     { label: "Teleporting to a Project", to: "#teleporting-to-a-project" },
     { label: "How to Set It Up", to: "#how-to-set-it-up" },
+    { label: "Is Your Shell Slow?", to: "#is-your-shell-slow-measure-it" },
   ]}
 />
 
@@ -134,6 +138,26 @@ You can speed up your navigation by passing a search pattern directly to the com
 <AlertBox variant="info" title="Pro Tip">
 This is perfect for projects you visit often. If your pattern is unique enough, it becomes a lightning-fast shortcut!
 </AlertBox>
+
+## Is Your Shell Slow? Measure It
+
+Before moving your functions, and again once it's done, measure how long ZSH takes to start:
+
+<Terminal source="./files/terminal_startup_time.txt" />
+
+Look at the last number: here, `0.022` seconds with a fresh Oh-My-ZSH. Run the command two or three times, as the first run is often slower.
+
+If yours is close to a second, ZSH can tell you where the time goes. Add this as the **very first line** of your `~/.zshrc`:
+
+```zsh title="~/.zshrc"
+zmodload zsh/zprof
+```
+
+Then display the report:
+
+<Terminal source="./files/terminal_zprof.txt" wrap={false} />
+
+The slowest functions come first, and the `self` column gives the time spent in each one, in milliseconds. A plugin you never use at the top of the list? Remove it from the `plugins` line of your `~/.zshrc`, and measure again. When you're done, remove the `zmodload` line too.
 
 ## Conclusion
 
