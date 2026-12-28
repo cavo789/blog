@@ -217,3 +217,11 @@ Chaque article part du workflow *Latest CI* construit dans le n°1 et y ajoute u
 - Options utiles : `-n` (nombre de lignes), `-d` (profondeur), `-X` (exclure un dossier), `-x` (rester sur le même système de fichiers ; à tester sous WSL pour ne pas parcourir `/mnt/c`), `-f` (compter les fichiers).
 - Installation : paquet `.deb` et binaire autonome dans les releases GitHub ; le paquet s'appelle `du-dust`, la commande `dust`. Essai possible dans un conteneur jetable. Dire que dust montre mais ne supprime rien ; citer `gdu` ou `ncdu` pour naviguer et supprimer.
 - Aucun article sur dust, ncdu ou gdu. Complète `wsl-docker-vhdx-cleanup` (0,67), qui traite l'espace pris par Docker et le disque virtuel WSL : ici, les dossiers ordinaires. Même famille que `linux-eza` et `ripgrep` (0,65). Article court.
+
+### Devcontainer — pourquoi je remplace mes Makefile par une cheatsheet
+
+- Retour d'expérience : un vrai Makefile converti en fonctions Bash versionnées dans `.devcontainer/scripts/`, listées à l'ouverture du terminal par `welcome`. Montrer d'abord l'avant/après : l'écran `make help`, puis celui de `welcome`.
+- Ce qu'on gagne : de vrais paramètres Bash, pas de tabulation obligatoire ni de `.PHONY`, une aide visible sans rien taper. Ce qu'on perd : les commandes ne sont plus disponibles hors du devcontainer (CI, collègue sans VS Code), ni la reconstruction selon la date des fichiers.
+- **Cas concret : ce dépôt.** Le `makefile`, plus utilisé, a été supprimé le 2026-12-28 ; dernière version, à montrer comme exemple « avant » : commit `de5e26f69`. À expliquer honnêtement : ce qui construit ou démarre le conteneur se lance depuis l'hôte, avant que la cheatsheet existe. Ici, VS Code (*Reopen in Container*) s'en charge pour le développement, et GitHub Actions construit le site puis l'envoie par SSH : aucune cible à remplacer pour la production.
+- Recouvrement partiel avec `devcontainer-tips` (0,75), dont l'astuce 15 présente `welcome` et `# @cmd` : y renvoyer pour le mécanisme, et se concentrer ici sur la migration et le choix.
+- Fait évoluer `makefile-help` (0,71) et `makefile-using-make` (0,70), de 2023 : y ajouter un lien vers cet article. `just` a été écarté (décision de l'auteur, 2026-12-28) : un outil de plus à installer, sans gain dans un devcontainer ; une phrase suffit.
