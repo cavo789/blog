@@ -17,6 +17,8 @@ updates:
     note: "Rebuilt every image and replaced all sizes and dive scores with measured ones; the starting Dockerfile now contains real waste, and the CI thresholds match the final image."
   - date: 2026-12-27
     note: "Updated the Python packages (Flask 3.1, requests 2.34, NumPy 2.5, pandas 3.1, scikit-learn 1.10) and measured the multi-stage image again."
+  - date: 2026-12-28
+    note: "Added the source of the `/docker-dive-optimization` command."
 ---
 
 <!-- cspell:ignore wagoodman pyc scikit -->
@@ -282,6 +284,14 @@ The command defaults to the project's own Dockerfile, but it accepts a path or a
 
 You can copy the command file into any project's `.claude/commands/` directory — it auto-discovers whether to use `docker compose build` or a plain `docker build`, so no project-specific wiring is needed.
 </AlertBox>
+
+Here is the command file, to save as `.claude/commands/docker-dive-optimization.md`:
+
+<Snippet
+  filename=".claude/commands/docker-dive-optimization.md"
+  source="./files/docker-dive-optimization.md"
+  defaultOpen={false}
+/>
 
 The three-bucket split mirrors the judgment calls in this article. Cleaning apt cache in the same layer is Bucket A — no discussion needed, just merge and verify. Switching to a multi-stage build is Bucket B — real trade-offs to review first. Replacing a niche binary you've never audited is Bucket C — research before touching. Same analysis we did manually, automated.
 
