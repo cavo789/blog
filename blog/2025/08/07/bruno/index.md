@@ -13,11 +13,13 @@ tags:
   - tests
 language: en
 updates:
+  - date: 2026-12-28
+    note: "Replaced the custom Docker image by the official `usebruno/cli` one (tested with version 4.4.0)."
   - date: 2026-07-30
     note: "Bruno v3 released January 2026; official Docker image is now usebruno/cli (the AlertBox custom-image workaround may no longer be needed)."
 blueskyRecordKey: 3lvs336stus2j
 ---
-<!-- cspell:ignore fastapi,uvicorn,hobbyte,keyserver,usebruno,ECONNREFUSED,davidkarlsen -->
+<!-- cspell:ignore fastapi,uvicorn,hobbyte,keyserver,usebruno,ECONNREFUSED -->
 ![Bruno - A postman-like tool - GUI and CLI](/img/v2/api.webp)
 
 <TLDR>
@@ -100,50 +102,25 @@ Very clean structure no?
 
 ## Running Requests From the Command Line
 
-Bruno comes with a [Docker image](https://hub.docker.com/r/alpine/bruno): it'll help us to automate the execution of our requests from the command line.
-
-<AlertBox variant="caution">
-Mid-July 2025, I wasn't able to make this image working as expected. I was facing *Cannot read properties of undefined (reading 'headers')* errors even when, I think, everything was correctly configured.
-
-For that reason, I've searched for another image and I've found that one [davidkarlsen/bruno-image](https://github.com/davidkarlsen/bruno-image) but, no luck, even the last version at that time (version 2.7.0) was giving a problem.
-
-By looking at the [Dockerfile](https://github.com/davidkarlsen/bruno-image/blob/main/Dockerfile), I've seen the file was really easy and a newer version of [Bruno was released](https://github.com/usebruno/bruno/tags); version 2.8.
-
-So, in short, I'll create my own Docker image and check if things are better.
-
-</AlertBox>
-
-### Create our own Bruno CLI image
-
-Let's create a file `bruno.Dockerfile` with the following content:
-
-<Snippet filename="bruno.Dockerfile" source="./files/bruno.Dockerfile" />
-
-We'll create our image like this: `docker build --file bruno.Dockerfile  -t bruno-image .` (we can check our image by running `docker run -it --rm bruno-image --version`; we should see `2.8.0`).
+Bruno has an official Docker image, [usebruno/cli](https://hub.docker.com/r/usebruno/cli): nothing to install, and it lets us automate the execution of our requests from the command line.
 
 As we've just seen, our collection is stored in the `Jokes` folder and our environment is stored in `environments/dev.bru`. A container can't reach `127.0.0.1` on your host though, so create a second environment file, `environments/dev-docker.bru`, pointing at `host.docker.internal`:
 
 ```none
 vars {
-  host: http://host.docker.internal:82
+  root: http://host.docker.internal:82
 }
 ```
 
 Now run the collection with that environment:
 
-<Terminal typewriter>
-$ docker run -it --rm -v "./Jokes":/apps -w /apps \
-  --add-host host.docker.internal:host-gateway \
-  bruno-image run --env=dev-docker
-</Terminal>
-
-![Bruno CLI is working](./images/bruno_cli_is_working.webp)
+<Terminal source="./files/terminal_run.txt" />
 
 ### Under the Hood (skip this if you just want to use it)
 
 Why not just reuse `environments/dev.bru`, the one the GUI already uses? Running it as-is from the CLI fails:
 
-![Running for the first time the collection from the CLI](./images/connection_refused.webp)
+<Terminal source="./files/terminal_connection_refused.txt" />
 
 Look at the `connect ECONNREFUSED 127.0.0.1:82` error message: the Bruno CLI container is trying to reach the `127.0.0.1` webserver, but that address is the container itself, not your host. `environments/dev.bru` looks like this:
 
@@ -173,11 +150,13 @@ Let's update the `Get a random joke.bru` file like this:
 
 <Snippet filename="Get a random joke.bru" source="./files/Get a random joke.bru" />
 
-![Bruno CLI is running assertions](./images/bruno_cli_assertions.webp)
+Run the same command again. The assertions are now checked, and the command returns an error code as soon as one of them fails:
+
+<Terminal source="./files/terminal_assertions.txt" />
 
 ## Conclusion
 
-Bruno gives you a Postman-like workflow — collections, environments, assertions — without leaving your repository: every request is a `.bru` file you can diff, review, and version like the rest of your code. The GUI is where you explore and build a collection; the CLI, wrapped in your own Docker image, is what turns that same collection into a repeatable check.
+Bruno gives you a Postman-like workflow — collections, environments, assertions — without leaving your repository: every request is a `.bru` file you can diff, review, and version like the rest of your code. The GUI is where you explore and build a collection; the CLI, with its official Docker image, is what turns that same collection into a repeatable check.
 
 That repeatability is exactly what a CI pipeline wants. See <Link to="/blog/gitlab-docker-out-of-docker">GitLab - Running Docker-out-of-Docker in your CI</Link> to run this CLI image as a job, and <Link to="/blog/belgif-api-linter">Validate your OpenAPI schema against the Belgif REST standards</Link> to check the API's contract, not just its answers.
 

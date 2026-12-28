@@ -1,0 +1,27 @@
+$ docker run -it --rm -v "./Jokes":/apps -w /apps \
+  --add-host host.docker.internal:host-gateway \
+  usebruno/cli:4.4.0 run --env=dev-docker
+
+Get a random joke (200 OK) - 13 ms
+Assertions
+   ✓ res.status: eq 200
+   ✓ res.headers["content-type"]: isDefined
+   ✓ res.headers["content-type"]: isString
+   ✓ res.headers["content-type"]: contains "application/json"
+   ✓ res.body.joke.length: gt 0
+   ✓ res.body.joke: isString
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✓ PASS    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Passed) │
+├───────────────┼──────────────┤
+│ Tests         │     0/0      │
+├───────────────┼──────────────┤
+│ Assertions    │     6/6      │
+├───────────────┼──────────────┤
+│ Duration (ms) │      71      │
+└───────────────┴──────────────┘

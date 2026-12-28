@@ -41,8 +41,8 @@
       "anchor": "running-requests-from-the-command-line"
     },
     {
-      "question": "comment créer une image Docker pour Bruno CLI ?",
-      "anchor": "create-our-own-bruno-cli-image"
+      "question": "quelle est l'image Docker officielle de Bruno CLI ?",
+      "anchor": "running-requests-from-the-command-line"
     },
     {
       "question": "comment ajouter des assertions dans Bruno pour valider mes tests ?",

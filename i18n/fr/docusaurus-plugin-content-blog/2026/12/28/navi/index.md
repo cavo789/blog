@@ -8,6 +8,9 @@ mainTag: linux
 tags: [bash, fzf, linux, zsh]
 date: 2026-12-28
 ai_assisted: true
+updates:
+  - date: 2026-12-28
+    note: "Added a note: navi is in maintenance mode, and its author now works on ezlo."
 ---
 
 ![navi — votre mémoire de la ligne de commande, cherchable avec fzf](/img/v2/navi.webp)
@@ -120,6 +123,10 @@ Vous ne risquez rien : pour récupérer un fichier, relancez `navi repo add`.
 Tapez `exit` pour quitter le container.
 
 ## Install {#install}
+
+<AlertBox variant="note" title="navi est en mode maintenance">
+navi est stable : il reçoit encore des corrections de bugs, mais aucune nouvelle fonctionnalité n'est prévue. Son auteur travaille désormais sur [ezlo](https://github.com/denisidoro/ezlo), un outil plus ambitieux pour ZSH, encore dans ses premières versions `0.x`. Pour une cheatsheet simple et cherchable, navi fait toujours le travail.
+</AlertBox>
 
 navi a besoin de [`fzf`](https://github.com/junegunn/fzf) pour afficher sa liste, et s'arrête sur une erreur sans lui.
 

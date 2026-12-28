@@ -3,11 +3,11 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-09-01T18:50:13.192Z",
   "source": "Get a random joke.bru",
-  "sourceHash": "6517817aa635873f8c906060fbab2fbd5f1ba0fb",
+  "sourceHash": "f793eb01234d8ffb4154b138507804d61581b3e8",
   "lang": "bru",
   "summary": "This is a test for an API endpoint that fetches a random joke. It makes a GET request to a jokes endpoint and then validates that the response has the correct status code, content type headers, and that the joke data in the response body is a non-empty string.",
   "explanations": {
-    "8": "{{host}} is a variable placeholder that gets replaced with the actual server address when the test runs.",
+    "8": "{{root}} is a variable placeholder that gets replaced with the actual server address when the test runs.",
     "14": "The 'assert' block contains a series of checks that verify the API response meets our expectations; if any check fails, the test fails.",
     "15": "This checks that the HTTP status code is exactly 200 (which means the request succeeded).",
     "16": "This verifies that the response includes a 'content-type' header—basically checking that the server told us what format the data is in.",

@@ -14,6 +14,8 @@ tags:
 language: fr
 review_date: 2026-07-30
 updates:
+  - date: 2026-12-28
+    note: "Added Betterleaks, the successor of Gitleaks, to the list of hooks."
   - date: 2026-08-09
     note: "Restructured for time-to-value: the reformatting proof now comes before the setup steps; added a Conclusion."
 ---
@@ -136,8 +138,9 @@ Ok, l'idée n'était pas de déclencher les hooks pre-commit à la main, non ? L
 
 Il existe énormément de hooks et vous pouvez même créer les vôtres :
 
+- [Betterleaks](https://github.com/betterleaks/betterleaks/blob/main/.pre-commit-hooks.yaml), *Find secrets with Betterleaks, the successor of Gitleaks*
 - [Code spell](https://github.com/codespell-project/codespell/blob/main/.pre-commit-config.yaml#L70), *Check code for common misspellings*
-- [Git leaks](https://github.com/gitleaks/gitleaks/blob/master/.pre-commit-hooks.yaml), *Find secrets with Gitleaks*
+- [Git leaks](https://github.com/gitleaks/gitleaks/blob/master/.pre-commit-hooks.yaml), *Find secrets with Gitleaks (security patches only, prefer Betterleaks for a new project)*
 - [Git lint](https://github.com/jorisroovers/gitlint), *Linting for your git commit messages*
 - [Markdown format](https://github.com/hukkin/mdformat/blob/master/.pre-commit-config.yaml), *CommonMark compliant Markdown formatter*
 - [Markdownlint](https://github.com/markdownlint/markdownlint/blob/main/.pre-commit-hooks.yaml), *Markdown lint tool*

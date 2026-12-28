@@ -12,6 +12,9 @@ tags:
   - docker
 language: fr
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-28
+    note: "Fixed the Structurizr link: the project now lives in a single repository."
 ---
 ![Docker - Des diagrammes en tant que code](/img/v2/diagrams.webp)
 
@@ -97,7 +100,7 @@ Et comme `diagrams` est loin d'être le seul outil texte-vers-image, voici la li
 - [Pikchr](https://pikchr.org/), Pikchr (prononcez « picture ») est un langage de balisage à la PIC pour les diagrammes dans la documentation technique
 - [Plantuml](https://github.com/plantuml/plantuml), génère des diagrammes à partir d'une description textuelle
 - [Sequence diagram](https://sequencediagram.org/) *(semble basé sur Mermaid)*
-- [Structurizr](https://github.com/structurizr/dsl), une façon de créer des modèles d'architecture logicielle Structurizr basés sur le modèle C4, via un langage dédié textuel
+- [Structurizr](https://github.com/structurizr/structurizr), une façon de créer des modèles d'architecture logicielle Structurizr basés sur le modèle C4, via un langage dédié textuel
 - [svgbob](https://github.com/ivanceras/svgbob), transforme vos gribouillis de diagrammes ASCII en jolis petits SVG
 - [Vega](https://vega.github.io/vega/), une grammaire de visualisation
 - [yEd Graph Editor](https://www.yworks.com/products/yed), une interface graphique : il faut glisser-déposer des objets et les redimensionner. Il ne gère pas les fichiers texte comme les autres outils cités ici.

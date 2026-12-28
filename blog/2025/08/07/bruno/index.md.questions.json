@@ -1,21 +1,25 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:28:05.605Z",
-  "durationMs": 53034,
+  "generated": "2026-12-28T15:02:48.807Z",
+  "durationMs": 44439,
   "source": "index.md",
   "sourceHash": "f319f90ee4a0d19f567d693ee74c6715a8971599",
   "questions": [
     {
-      "question": "free Postman alternative that stores collections as plain text files in your repo, with both GUI and CLI",
+      "question": "Postman alternative with GUI and CLI that stores requests as files in your repo",
       "anchor": ""
     },
     {
-      "question": "How do I start Bruno from the command line, then create a collection, an environment, and a first request?",
+      "question": "How do I start Bruno and create my first collection and request in the GUI?",
       "anchor": "run-bruno"
     },
     {
-      "question": "Why does storing collections, environments, and requests as plain text files make Bruno's GUI and CLI stay in sync?",
+      "question": "How do I set up a Bruno environment so I only define the base URL once?",
+      "anchor": "run-bruno"
+    },
+    {
+      "question": "Why does storing Bruno collections as plain text files make them easier to review in version control than Postman?",
       "anchor": "why-it-works"
     },
     {
@@ -23,31 +27,23 @@
       "anchor": "installation"
     },
     {
-      "question": "How do I set up a simple one-minute FastAPI JSON API to use as a test target for Bruno?",
+      "question": "How do I set up a quick sample FastAPI API just to test with Bruno?",
       "anchor": "installation"
     },
     {
-      "question": "When opening a Bruno collection in VSCode, what files are created and where are the environment variables stored?",
+      "question": "Bruno collection folder structure when opening the project in VSCode",
       "anchor": "opening-the-project-with-vscode"
     },
     {
-      "question": "Bruno CLI Docker image: Cannot read properties of undefined (reading 'headers') on version 2.7.0",
+      "question": "How do I run a Bruno collection from the command line with the official Docker image?",
       "anchor": "running-requests-from-the-command-line"
     },
     {
-      "question": "How do I build my own Bruno CLI Docker image with version 2.8 instead of using the official image?",
-      "anchor": "create-our-own-bruno-cli-image"
-    },
-    {
-      "question": "How to create a second Bruno environment file pointing at host.docker.internal and run it with docker run --env=dev-docker --add-host host.docker.internal:host-gateway?",
-      "anchor": "create-our-own-bruno-cli-image"
-    },
-    {
-      "question": "Why does reusing the runtime the Bruno GUI already uses fail when run as-is from the Bruno CLI in Docker?",
+      "question": "Why can't Bruno running in Docker reach an API on localhost on the host?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "How do I add assertions to Bruno requests to validate API responses?",
+      "question": "How do I add assertions to a Bruno request to validate the response?",
       "anchor": "adding-some-assertions"
     }
   ]

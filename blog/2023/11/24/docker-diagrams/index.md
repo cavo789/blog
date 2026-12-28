@@ -12,6 +12,9 @@ tags:
   - docker
 language: en
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-28
+    note: "Fixed the Structurizr link: the project now lives in a single repository."
 ---
 ![Docker - Diagrams as code](/img/v2/diagrams.webp)
 
@@ -97,7 +100,7 @@ And, since `diagrams` is far from being the only text-to-picture tool around, he
 - [Pikchr](https://pikchr.org/), Pikchr (pronounced "picture") is a PIC-like markup language for diagrams in technical documentation
 - [Plantuml](https://github.com/plantuml/plantuml), generate diagrams from textual description
 - [Sequence diagram](https://sequencediagram.org/) *(seems based on Mermaid)*
-- [Structurizr](https://github.com/structurizr/dsl), a way to create Structurizr software architecture models based upon the C4 model using a textual domain specific language
+- [Structurizr](https://github.com/structurizr/structurizr), a way to create Structurizr software architecture models based upon the C4 model using a textual domain specific language
 - [svgbob](https://github.com/ivanceras/svgbob), convert your ascii diagram scribbles into happy little SVG
 - [Vega](https://vega.github.io/vega/), A Visualization Grammar
 - [yEd Graph Editor](https://www.yworks.com/products/yed), a graphical interface: you will need to drag & drop objects and resize them. It does not support text files like the other tools already mentioned here.

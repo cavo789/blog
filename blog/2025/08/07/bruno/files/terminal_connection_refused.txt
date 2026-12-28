@@ -1,0 +1,18 @@
+$ docker run -it --rm -v "./Jokes":/apps -w /apps usebruno/cli:4.4.0 run --env=dev
+
+Get a random joke (connect ECONNREFUSED 127.0.0.1:82)
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✗ FAIL    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Failed) │
+├───────────────┼──────────────┤
+│ Tests         │     0/0      │
+├───────────────┼──────────────┤
+│ Assertions    │     0/0      │
+├───────────────┼──────────────┤
+│ Duration (ms) │      32      │
+└───────────────┴──────────────┘

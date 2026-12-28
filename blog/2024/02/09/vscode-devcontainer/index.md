@@ -15,6 +15,8 @@ tags:
   - vscode
 language: en
 updates:
+  - date: 2026-12-28
+    note: "The original PHP Copy/Paste Detector is no longer maintained: linked to its maintained continuation, `systemsdk/phpcpd`."
   - date: 2026-12-27
     note: "Updated Composer from 2.5.5 to 2.11.4."
   - date: 2024-02-23
@@ -463,7 +465,7 @@ There are still several code analysis tools for PHP:
 
 - [phpstan](https://phpstan.org/),
 - [psalm](https://psalm.dev/),
-- [PHP Copy/Paste Detector](https://github.com/sebastianbergmann/phpcpd),
+- [PHP Copy/Paste Detector](https://github.com/systemsdk/phpcpd) (requires PHP 8.4 or later),
 - [PHP Magic Number Detector](https://github.com/povils/phpmnd),
 - ...
 

@@ -1,0 +1,20 @@
+$ docker run -it --rm -v "./Jokes":/apps -w /apps \
+  --add-host host.docker.internal:host-gateway \
+  usebruno/cli:4.4.0 run --env=dev-docker
+
+Get a random joke (200 OK) - 15 ms
+
+📊 Execution Summary
+┌───────────────┬──────────────┐
+│ Metric        │    Result    │
+├───────────────┼──────────────┤
+│ Status        │    ✓ PASS    │
+├───────────────┼──────────────┤
+│ Requests      │ 1 (1 Passed) │
+├───────────────┼──────────────┤
+│ Tests         │     0/0      │
+├───────────────┼──────────────┤
+│ Assertions    │     0/0      │
+├───────────────┼──────────────┤
+│ Duration (ms) │      43      │
+└───────────────┴──────────────┘
