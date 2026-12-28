@@ -1,67 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:17:46.101Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:33:12.304Z",
+  "durationMs": 15171,
   "source": "index.md",
-  "sourceHash": "fef09faeeadaba95d510d2dbbf5e564d78edf505",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "vérifier le contenu des tables Joomla avant de les supprimer",
-      "anchor": "conclusion",
-      "reason": "not answered: Article only links to another page for viewing table contents.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:00:59.545Z",
-    "articleHash": "fbf391b98b9a7f2133abdaf941ad3bbb47cc4571",
-    "questionsHash": "35af17c5a22743bd",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "fef09faeeadaba95d510d2dbbf5e564d78edf505",
   "questions": [
     {
-      "question": "comment supprimer les tables Joomla correspondant à un préfixe donné",
-      "anchor": "how-to-use-it"
+      "question": "supprimer les tables de la base de données Joomla par préfixe",
+      "anchor": ""
     },
     {
-      "question": "outil PHP pour nettoyer la base de données Joomla par préfixe",
+      "question": "comment nettoyer la base de données Joomla des restes d'un ancien composant désinstallé ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment lister les tables d'une base Joomla qui commencent par un préfixe ?",
       "anchor": "what-the-utility-looks-like"
     },
     {
-      "question": "vider les tables orphelines Joomla après désinstallation d'un composant",
-      "anchor": "how-to-use-it"
-    },
-    {
-      "question": "interface de suppression de tables Joomla sans fichier de configuration",
+      "question": "comment sélectionner plusieurs tables à supprimer selon leur préfixe ?",
       "anchor": "what-the-utility-looks-like"
     },
     {
-      "question": "filtrer les tables Joomla par préfixe avec un champ de saisie",
-      "anchor": "what-the-utility-looks-like"
-    },
-    {
-      "question": "bouton de suppression automatique du script PHP Joomla",
-      "anchor": "what-the-utility-looks-like"
-    },
-    {
-      "question": "où placer le fichier PHP Joomla par rapport à index.php",
+      "question": "comment télécharger l'utilitaire PHP pour supprimer des tables Joomla ?",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "url pour lancer l'utilitaire de suppression de tables Joomla",
+      "question": "comment uploader le script de nettoyage de base Joomla sur le serveur ?",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "comment renommer et supprimer le script PHP Joomla après usage",
+      "question": "comment lancer l'utilitaire de suppression de tables Joomla depuis le navigateur ?",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "alternative à phpMyAdmin pour vider les tables orphelines Joomla",
+      "question": "comment supprimer l'utilitaire PHP du serveur après utilisation ?",
+      "anchor": "how-to-use-it"
+    },
+    {
+      "question": "comment supprimer des tables Joomla par préfixe sans passer par phpMyAdmin ?",
+      "anchor": "conclusion"
+    },
+    {
+      "question": "faut-il sauvegarder la base de données Joomla avant de supprimer des tables par préfixe ?",
       "anchor": "conclusion"
     }
   ]

@@ -1,64 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-20T16:47:05.469Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:20:40.800Z",
+  "durationMs": 20155,
   "source": "index.md",
-  "sourceHash": "230d5ac2e865dcb7d22763a67107cb843bd66917",
-  "durationMs": 154166,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:24:10.556Z",
-    "articleHash": "1b2abd87b3c9c4acc712e34fcd7e45594a9c49c3",
-    "questionsHash": "aeafb440d16170e8",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "230d5ac2e865dcb7d22763a67107cb843bd66917",
   "questions": [
     {
-      "question": "winscp script synchro local distant ftp sftp",
+      "question": "installer WinSCP",
       "anchor": ""
     },
     {
-      "question": "comment automatiser la synchro vers un nas synology avec winscp",
+      "question": "synchroniser un dossier local avec un serveur FTP ou SFTP distant",
       "anchor": ""
     },
     {
-      "question": "où récupérer le fichier de script winscp pour la synchronisation",
+      "question": "créer un script WinSCP pour synchroniser des fichiers",
       "anchor": "the-script"
     },
     {
-      "question": "structure du script winscp pour synchronisation automatique",
+      "question": "sauvegarder automatiquement un dossier vers un NAS Synology avec WinSCP",
       "anchor": "the-script"
     },
     {
-      "question": "exécuter winscp.com /script depuis l'invite de commandes",
+      "question": "configurer le script WinSCP avec les identifiants FTP et les dossiers à synchroniser",
       "anchor": "how-to-use"
     },
     {
-      "question": "configurer host port et identifiants ftp dans le script winscp",
+      "question": "lancer le script WinSCP depuis une session DOS",
       "anchor": "how-to-use"
     },
     {
-      "question": "lancer winscp en mode script sans interface graphique",
-      "anchor": "how-to-use"
-    },
-    {
-      "question": "synchronize winscp supprime-t-il les fichiers distants absents localement",
+      "question": "mettre à jour automatiquement les fichiers modifiés entre le poste local et le serveur distant",
       "anchor": "more-info"
     },
     {
-      "question": "comportement de la commande synchronize winscp local comme maître",
+      "question": "supprimer des fichiers sur le serveur distant quand ils disparaissent en local avec WinSCP",
       "anchor": "more-info"
     },
     {
-      "question": "différence entre local remote et both dans synchronize winscp",
+      "question": "synchronisation locale avec WinSCP : appliquer les changements du serveur distant en local",
       "anchor": "local--remote--both"
     },
     {
-      "question": "synchronisation bidirectionnelle avec winscp synchronize both",
+      "question": "synchronisation bidirectionnelle WinSCP entre le local et le distant",
+      "anchor": "local--remote--both"
+    },
+    {
+      "question": "synchronisation distante avec WinSCP : appliquer les changements locaux sur le serveur",
       "anchor": "local--remote--both"
     }
   ]

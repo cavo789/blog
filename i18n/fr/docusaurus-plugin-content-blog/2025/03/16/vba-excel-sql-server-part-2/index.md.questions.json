@@ -1,65 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:08:10.923Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:51:29.140Z",
+  "durationMs": 19577,
   "source": "index.md",
-  "sourceHash": "55b0fccaeee957175dda5b4e2ce6d1c1206fd635",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "code complet sous-routines connexion Excel SQL Server VBA",
-      "anchor": "the-list-of-features-optional-deep-dive--full-code-for-each-subroutine",
-      "reason": "not answered: Full clsData implementation is on GitHub, not inlined in the article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "limites Excel pour gros volumes de données SQL Server alternative",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a one-line mention with a link to another article for the alternative.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:20:56.318Z",
-    "articleHash": "00aded5a5bb3bd4fb0dfc5a39e1b77f1f3bef07c",
-    "questionsHash": "c8c0e6800a5aa3ab",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "55b0fccaeee957175dda5b4e2ce6d1c1206fd635",
   "questions": [
     {
-      "question": "tutoriel connexion Excel VBA SQL Server Docker",
+      "question": "Comment connecter Excel VBA à SQL Server et afficher les résultats d'une requête SELECT dans une feuille de calcul ?",
       "anchor": ""
     },
     {
-      "question": "Quelle est la différence entre CopyToSheet et AddQueryTable ?",
+      "question": "Pourquoi utiliser une classe VBA qui encapsule ADO plutôt qu'une chaîne de connexion à chaque fois ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "lancer SQL Server dans Docker et créer base test avec SSMS",
+      "question": "installer SQL Server avec Docker",
       "anchor": "download-sql-server-and-create-a-dummy-database"
     },
     {
-      "question": "Comment importer une classe VBA GitHub dans Excel et configurer le VBE ?",
+      "question": "Comment lancer une instance SQL Server dans un container Docker ?",
+      "anchor": "download-sql-server-and-create-a-dummy-database"
+    },
+    {
+      "question": "Comment créer une base de données bidon avec des données d'exemple dans SSMS ?",
+      "anchor": "download-sql-server-and-create-a-dummy-database"
+    },
+    {
+      "question": "Comment configurer la connexion à SQL Server dans le code VBA d'Excel ?",
       "anchor": "the-excel-part"
     },
     {
-      "question": "utiliser CopyToSheet pour exporter requête SQL dans feuille Excel",
+      "question": "Comment créer une nouvelle classe VBA dans un classeur Excel ?",
+      "anchor": "the-excel-part"
+    },
+    {
+      "question": "Comment tester CopyToSheet avec la liste des clients récupérée depuis SQL Server ?",
       "anchor": "lets-play-with-copytosheet"
     },
     {
-      "question": "comment fonctionne la sous-routine CopyToSheet dans le code VBA",
+      "question": "Quelles sous-routines VBA sont disponibles pour récupérer des données SQL Server dans Excel ?",
+      "anchor": "the-list-of-features-optional-deep-dive--full-code-for-each-subroutine"
+    },
+    {
+      "question": "Que fait la sous-routine CopyToSheet dans le code VBA fourni ?",
       "anchor": "copytosheet-subroutine"
     },
     {
-      "question": "configuration AddQueryTable pour actualisation données Excel SQL Server",
+      "question": "Comment mettre à jour les données importées via AddQueryTable avec le bouton Actualiser d'Excel ?",
       "anchor": "addquerytable-subroutine"
     },
     {
-      "question": "exporter résultats requête SQL dans nouveau classeur Excel via VBA",
+      "question": "Comment créer un nouveau classeur avec les résultats d'une requête SQL grâce à RunSQLAndExportNewWorkbook ?",
       "anchor": "runsqlandexportnewworkbook-subroutine"
     }
   ]

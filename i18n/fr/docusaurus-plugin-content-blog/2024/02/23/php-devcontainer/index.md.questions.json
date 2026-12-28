@@ -1,59 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:13:06.992Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:34:08.561Z",
+  "durationMs": 17795,
   "source": "index.md",
-  "sourceHash": "2e603d16b457be76f7aa670f1973629ccf2db8d9",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Comment passer à docker compose avec apache et postgresql après le devcontainer ?",
-      "anchor": "conclusion",
-      "reason": "not answered: Article only links to other posts; no docker-compose/Apache/PostgreSQL instructions given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:59:07.801Z",
-    "articleHash": "edc5258ea446342f3c1eaf8ff86b25e5dbcd08a6",
-    "questionsHash": "4aca7308b5aadc42",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "2e603d16b457be76f7aa670f1973629ccf2db8d9",
   "questions": [
     {
-      "question": "devcontainer php vscode docker setup rapide",
+      "question": "installer un environnement PHP Docker pour VSCode sans rien installer sur la machine hôte",
       "anchor": ""
     },
     {
-      "question": "Quels outils de code quality sont préinstallés dans le squelette php_devcontainer ?",
+      "question": "quels outils d'analyse statique sont préinstallés dans ce devcontainer PHP ?",
       "anchor": "what-the-environment-gives-you"
     },
     {
-      "question": "Comment créer un projet php de zéro avec le template devcontainer ?",
+      "question": "comment créer un projet PHP entièrement nouveau avec un Dev Container prêt à l'emploi ?",
       "anchor": "you-have-nothing-and-wish-to-create-a-fully-new-project"
     },
     {
-      "question": "télécharger extraire php_devcontainer curl tar",
+      "question": "comment installer le squelette php_devcontainer ?",
       "anchor": "1-install-the-php_devcontainer-skeleton"
     },
     {
-      "question": "Ouvrir le répertoire du devcontainer dans vscode depuis le terminal",
+      "question": "comment ouvrir le dossier du projet dans VSCode avant d'entrer dans le container ?",
       "anchor": "2-open-vscode"
     },
     {
-      "question": "passer dans le container vscode via ctrl shift p",
+      "question": "comment passer dans le Dev Container après avoir ouvert le projet dans VSCode ?",
       "anchor": "3-switch-to-the-dev-container"
     },
     {
-      "question": "Comment exécuter php-cs-fixer phpcs et rector dans le terminal du container ?",
+      "question": "comment lancer PHP-CS-Fixer pour reformater un fichier PHP dans le container ?",
       "anchor": "you-are-ready-to-use-tools"
     },
     {
-      "question": "intégrer le devcontainer php à une base de code existante",
+      "question": "comment lancer Rector pour moderniser le code PHP dans le devcontainer ?",
+      "anchor": "you-are-ready-to-use-tools"
+    },
+    {
+      "question": "comment utiliser Composer et PHPCS sans les configurer sur la machine hôte ?",
+      "anchor": "what-the-environment-gives-you"
+    },
+    {
+      "question": "comment ajouter cet environnement PHP Docker à un projet existant déjà cloné ?",
       "anchor": "you-already-have-an-existing-project"
     }
   ]

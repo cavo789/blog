@@ -1,60 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:29:56.470Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:27:39.380Z",
+  "durationMs": 18650,
   "source": "index.md",
-  "sourceHash": "acd2b96d22988c16ee77107a6a3efceb443cacb0",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "utiliser les panneaux divisés avec un profil ssh dans Windows Terminal",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article; no split-pane instructions given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:08:11.736Z",
-    "articleHash": "8733ef891c00c59c945b51b746dade89586eddba",
-    "questionsHash": "bb09634fe04fe951",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "acd2b96d22988c16ee77107a6a3efceb443cacb0",
   "questions": [
     {
-      "question": "comment ajouter un profil ssh à Windows Terminal pour accélérer les connexions serveur",
+      "question": "comment créer un profil SSH dans Windows Terminal pour ne plus taper la commande de connexion à chaque fois ?",
       "anchor": ""
     },
     {
-      "question": "accès direct au serveur via le menu déroulant du terminal",
+      "question": "comment ouvrir une console déjà connectée en SSH en un clic depuis le menu déroulant de Windows Terminal ?",
       "anchor": "the-result"
     },
     {
-      "question": "quels sont les avantages d'un profil ssh personnalisé dans Windows Terminal ?",
+      "question": "à quoi sert un profil SSH dans Windows Terminal ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "procédure d'installation du profil ssh",
-      "anchor": "installation"
-    },
-    {
-      "question": "comment ouvrir les paramètres de Windows Terminal pour modifier les profils",
+      "question": "comment ouvrir les paramètres de Windows Terminal ?",
       "anchor": "open-windows-terminal-settings"
     },
     {
-      "question": "définir la commande ssh dans les propriétés d'un nouveau profil",
+      "question": "comment ajouter un profil SSH pour n'importe quel serveur dans Windows Terminal ?",
       "anchor": "add-a-profile-for-any-ssh-connection"
     },
     {
-      "question": "adapter ce profil ssh à n'importe quel hébergement distant",
+      "question": "comment configurer la ligne de commande d'un profil SSH dans Windows Terminal ?",
       "anchor": "add-a-profile-for-any-ssh-connection"
     },
     {
-      "question": "personnaliser l'apparence d'un profil avec une image de fond",
+      "question": "comment lancer une connexion SSH depuis un profil de Windows Terminal ?",
+      "anchor": "add-a-profile-for-any-ssh-connection"
+    },
+    {
+      "question": "comment ajouter une image de fond à un profil SSH dans Windows Terminal ?",
       "anchor": "adding-a-background-image-optional"
+    },
+    {
+      "question": "comment personnaliser l'apparence d'un profil SSH dans Windows Terminal ?",
+      "anchor": "adding-a-background-image-optional"
+    },
+    {
+      "question": "comment définir le répertoire de départ d'un profil SSH dans Windows Terminal ?",
+      "anchor": "conclusion"
+    },
+    {
+      "question": "comment fermer une session SSH ouverte depuis Windows Terminal ?",
+      "anchor": "conclusion"
     }
   ]
 }

@@ -1,50 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:15:44.141Z",
-  "durationMs": 33716,
+  "think": "medium",
+  "generated": "2026-12-28T11:57:32.545Z",
+  "durationMs": 11496,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "b53723f7f1e516cb91215aabd95eb81b1a7ca7b5",
   "questions": [
     {
-      "question": "Comment automatiser Pylint, Black, mypy et Ruff avec Dagger.io et Python sans écrire de YAML ?",
+      "question": "Comment tester un pipeline CI en local sans push ni YAML ?",
       "anchor": ""
     },
     {
-      "question": "pipeline Dagger sans YAML ni push, comment le lancer directement sur ta machine ?",
+      "question": "Comment lancer un pipeline Dagger directement sur sa machine ?",
       "anchor": "the-result-a-working-pipeline-no-yaml-no-push"
     },
     {
-      "question": "Pourquoi définir les étapes de CI en fonctions Python plutôt qu'en YAML évite les surprises après un push ?",
+      "question": "Pourquoi une fonction Dagger tourne-t-elle pareil en local et sur GitLab ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Comment lancer lint, format, type-check et Ruff en parallèle avec Dagger et s'arrêter au premier échec ?",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "Quelle version de Dagger utiliser pour ce tutoriel, vu que dagger init n'existe plus en Dagger 1.0 ?",
+      "question": "Comment installer Dagger ?",
       "anchor": "installation"
     },
     {
-      "question": "Comment daggeriser une application Python à partir de zéro ?",
+      "question": "Comment initialiser un projet Python avec Dagger ?",
+      "anchor": "we-want-dagger"
+    },
+    {
+      "question": "Comment daggeriser une application Python ?",
       "anchor": "daggerize-our-application"
     },
     {
-      "question": "Comment créer une fonction de linting avec Pylint dans Dagger ?",
+      "question": "Comment créer une fonction de linting avec Dagger et Python ?",
       "anchor": "create-our-linting-function"
     },
     {
-      "question": "Comment exposer les fonctions Dagger via des cibles Makefile ?",
+      "question": "Comment créer un makefile pour Dagger ?",
       "anchor": "create-a-makefile"
     },
     {
-      "question": "Black avec Dagger : comment formater le code dans le pipeline ?",
+      "question": "Comment formater le code avec Black dans un pipeline Dagger ?",
       "anchor": "formatting-the-code-using-black"
     },
     {
-      "question": "Comment partager le socket Docker avec le runner GitLab pour lancer Dagger en CI ?",
+      "question": "Comment configurer une CI GitLab avec Dagger ?",
       "anchor": "implementing-a-gitlab-ci-using-dagger"
     }
   ]

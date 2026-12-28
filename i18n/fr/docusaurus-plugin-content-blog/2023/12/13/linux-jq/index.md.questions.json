@@ -1,51 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-22T07:15:37.722Z",
-  "durationMs": 58664,
+  "think": "medium",
+  "generated": "2026-12-28T12:55:28.881Z",
+  "durationMs": 14647,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "8ff7606a7a470aef23e5c053ebef4c543c1eb6d3",
   "questions": [
     {
-      "question": "jq pipe curl sortie API JSON",
+      "question": "comment mettre en forme du JSON brut depuis le terminal avec jq",
       "anchor": ""
     },
     {
-      "question": "curl --silent https://randomuser.me/api/ | jq",
+      "question": "jq sans filtre, comment embellir la sortie JSON",
       "anchor": "the-same-answer-twice"
     },
     {
-      "question": "jq '.results[0].name' extraire un nœud du tableau",
+      "question": "comment rendre lisible une réponse d'API JSON affichée en une seule ligne",
+      "anchor": "the-same-answer-twice"
+    },
+    {
+      "question": "comment extraire un seul nœud d'un objet JSON avec jq",
       "anchor": "filtering-the-output"
     },
     {
-      "question": "Dockerfile jq sample.json container jetable démo",
+      "question": "comment filtrer la sortie de jq pour ne garder que le nom d'un utilisateur",
+      "anchor": "filtering-the-output"
+    },
+    {
+      "question": "comment tester jq dans un container jetable",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "jq --version vérifier si déjà installé",
+      "question": "comment lancer la démo jq avec Docker sans accès réseau",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "installer jq",
       "anchor": "installing-jq"
     },
     {
-      "question": "jq randomuser.me API gratuite tester",
+      "question": "comment vérifier si jq est déjà installé sur Linux",
+      "anchor": "installing-jq"
+    },
+    {
+      "question": "comment utiliser jq sans argument pour formater un fichier JSON",
       "anchor": "lets-play"
     },
     {
-      "question": "jq API JSON gratuite autre que randomuser.me",
+      "question": "comment afficher un objet JSON complet avec jq à partir d'une API gratuite",
       "anchor": "lets-play"
     },
     {
-      "question": "jq docker logs LLM réponse JSON script shell",
+      "question": "comment intégrer jq dans un script shell pour traiter des réponses JSON",
       "anchor": "conclusion"
-    },
-    {
-      "question": "jq consommer sortie JSON dans un script shell",
-      "anchor": "conclusion"
-    },
-    {
-      "question": "manipuler JSON ligne de commande sans ouvrir un éditeur",
-      "anchor": ""
     }
   ]
 }

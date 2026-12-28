@@ -1,54 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:10:11.803Z",
-  "durationMs": 71793,
+  "think": "medium",
+  "generated": "2026-12-28T12:44:05.781Z",
+  "durationMs": 14366,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "e3d28ffef31186d171d7cfa0633b4342d2621e97",
   "questions": [
     {
-      "question": "automatiser le déploiement d'un blog Docusaurus à chaque push avec GitHub Actions",
+      "question": "comment installer GitHub Actions pour déployer un blog Docusaurus automatiquement à chaque push ?",
       "anchor": ""
     },
     {
-      "question": "comment remplacer un script de synchronisation FTP manuel lancé depuis mon ordinateur par GitHub Actions ?",
+      "question": "comment remplacer un déploiement FTP manuel avec WinSCP par un déploiement automatique ?",
       "anchor": ""
     },
     {
-      "question": "déployer depuis un portable ou l'éditeur web GitHub sans client FTP",
+      "question": "comment suivre l'avancement d'un déploiement GitHub Actions en cours ?",
       "anchor": "what-a-deployment-looks-like-now"
     },
     {
-      "question": "comment voir le détail de chaque étape d'un déploiement en cours sur la page Actions ?",
+      "question": "pourquoi le blog se met à jour sans ouvrir de client FTP ni de script local ?",
       "anchor": "what-a-deployment-looks-like-now"
     },
     {
-      "question": "quels sont les trois ingrédients pour déployer un blog avec GitHub Actions et FTP, sans runner à héberger ?",
+      "question": "quels éléments faut-il pour déployer un site avec GitHub Actions sans héberger de runner ?",
       "anchor": "three-ingredients"
     },
     {
-      "question": "comment créer les secrets de repository pour les identifiants FTP dans Settings ?",
+      "question": "combien de secrets de repository faut-il pour un déploiement FTP avec GitHub Actions ?",
+      "anchor": "three-ingredients"
+    },
+    {
+      "question": "comment créer le fichier de workflow de déploiement dans le repository ?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "comment créer un utilisateur FTP dédié restreint au seul dossier de sortie du déploiement ?",
+      "question": "comment créer les secrets du repository pour stocker les identifiants FTP ?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "le FTP envoie le mot de passe en clair, comment passer en FTPS pour chiffrer le transfert ?",
+      "question": "comment configurer un déploiement FTP automatique avec GitHub Actions ?",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "pourquoi passer du FTP au SSH pour déployer un blog avec GitHub Actions ?",
       "anchor": "why-i-moved-to-ssh"
     },
     {
-      "question": "pourquoi le déploiement FTP prend-il 4 minutes sur un site avec des milliers de fichiers ?",
+      "question": "pourquoi le FTP simple est-il risqué pour les identifiants de déploiement ?",
       "anchor": "why-i-moved-to-ssh"
     },
     {
-      "question": "est-ce risqué de confier ses identifiants FTP à une action GitHub Actions tierce ?",
-      "anchor": "why-i-moved-to-ssh"
-    },
-    {
-      "question": "quand vaut-il mieux passer au SSH plutôt que rester en FTP pour déployer son blog ?",
+      "question": "faut-il rester en FTP si l'hébergeur ne propose pas d'accès SSH ?",
       "anchor": "conclusion"
     }
   ]

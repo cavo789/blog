@@ -1,55 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:27:05.770Z",
-  "durationMs": 41240,
+  "think": "medium",
+  "generated": "2026-12-28T11:13:46.564Z",
+  "durationMs": 11662,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "8579c71f7a4238d8dce492a551f1826759b3eb8a",
   "questions": [
     {
-      "question": "discuter avec mes fichiers Markdown, Quarto, PDF, DOCX, Excel et PowerPoint éparpillés, avec Ollama en local",
+      "question": "discuter avec mes fichiers Markdown, PDF, Excel et PowerPoint éparpillés",
       "anchor": ""
     },
     {
-      "question": "comment retrouver un article de mon blog sans me souvenir de son titre ni des mots-clés, juste avec un souvenir flou ?",
+      "question": "comment poser une question en langage naturel sur un workspace indexé ?",
       "anchor": "seeing-it-work"
     },
     {
-      "question": "AnythingLLM ou Open WebUI pour interroger mes documents avec Ollama, quelle est la différence ?",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "installer AnythingLLM et Ollama en Docker sur une seule machine, par où commencer ?",
+      "question": "installer AnythingLLM sur une seule machine avec Docker",
       "anchor": "install"
     },
     {
-      "question": "comment vérifier que l'embedder d'AnythingLLM discrimine vraiment les documents ?",
+      "question": "comment vérifier que mon embedder discrimine vraiment les documents ?",
       "anchor": "check-that-your-embedder-actually-discriminates"
     },
     {
-      "question": "pourquoi on ne donne pas un chemin de dossier à AnythingLLM quand on ajoute des documents ?",
-      "anchor": "you-dont-give-it-a-path--and-that-surprises-everyone"
+      "question": "configurer AnythingLLM au premier lancement avec Ollama",
+      "anchor": "first-run-setup"
     },
     {
-      "question": "indexer une arborescence entière avec une seule commande dans AnythingLLM",
+      "question": "comment ajouter mes documents PDF et DOCX à un workspace ?",
+      "anchor": "ingest"
+    },
+    {
+      "question": "indexer une arborescence entière de dossiers en une seule fois",
       "anchor": "indexing-a-whole-folder-tree-with-one-command"
     },
     {
-      "question": "le system prompt du workspace AnythingLLM se configure où, il faut le faire à la main ?",
-      "anchor": "one-manual-step-the-workspace-system-prompt"
+      "question": "mettre à jour l'index d'un workspace après modification des documents",
+      "anchor": "keeping-the-index-up-to-date"
     },
     {
-      "question": "ai-blog-search : script portable pour chercher dans AnythingLLM depuis le terminal",
-      "anchor": "ai-blog-search-the-portable-script"
+      "question": "chercher dans mes documents indexés depuis le terminal",
+      "anchor": "search"
     },
     {
-      "question": "garder mes documents sur mon PC de travail et emprunter le GPU de la maison pour Ollama, c'est possible avec AnythingLLM ?",
+      "question": "lancer AnythingLLM avec les documents sur une machine et le GPU Ollama sur une autre",
       "anchor": "two-machines"
     },
     {
-      "question": "que change concrètement dans le compose.yaml quand Ollama n'est plus sur la même machine ?",
-      "anchor": "what-actually-changes-in-the-compose-file"
+      "question": "créer les workspaces pour la configuration documents ici, inférence GPU ailleurs",
+      "anchor": "recreate-the-workspaces-this-time-for-real"
     }
   ]
 }

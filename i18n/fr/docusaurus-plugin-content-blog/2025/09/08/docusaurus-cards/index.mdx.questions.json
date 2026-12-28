@@ -1,38 +1,39 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:46:46.659Z",
-  "durationMs": 35426,
+  "think": "medium",
+  "generated": "2026-12-28T11:38:02.884Z",
+  "durationMs": 18184,
   "source": "index.mdx",
   "locale": "fr",
   "sourceHash": "3cebb98249b0d0dae97579d06e567c0b62b10616",
   "questions": [
     {
-      "question": "afficher les articles de blog Docusaurus en cartes plutôt qu'en liste",
+      "question": "comment afficher les articles de blog Docusaurus sous forme de cartes ?",
       "anchor": ""
     },
     {
-      "question": "quels sont les six fichiers à créer pour le composant Card de Docux ?",
+      "question": "comment créer un composant Card réutilisable pour Docusaurus ?",
       "anchor": "using-the-reusable-card-component-of-docux"
     },
     {
-      "question": "comment tester le composant Card avec un article en .mdx ?",
+      "question": "comment lancer mon blog Docusaurus pour vérifier le composant Card ?",
       "anchor": "using-the-reusable-card-component-of-docux"
     },
     {
-      "question": "comment remplacer la liste verticale des articles d'un tag par des cartes ?",
+      "question": "comment remplacer la liste d'articles d'un tag par des cartes ?",
       "anchor": "nice-it-works-lets-continue-with-a-practical-sample"
     },
     {
-      "question": "comment surcharger la page /blog/tags/tag avec un plugin local ?",
+      "question": "comment surcharger la page d'un tag avec un plugin Docusaurus local ?",
       "anchor": "overriding-the-blogtagstag-page-by-creating-a-plugin"
     },
     {
-      "question": "comment créer TagArticlesPage pour afficher les cartes d'un tag précis ?",
+      "question": "comment créer le composant TagArticlesPage dans Docusaurus ?",
       "anchor": "creating-the-tagarticlespage"
     },
     {
-      "question": "générateur de slug pour les articles de blog Docusaurus",
+      "question": "comment générer le slug d'un article de blog ?",
       "anchor": "the-slug-generator"
     },
     {
@@ -40,11 +41,11 @@
       "anchor": "the-getblogmetadata-function"
     },
     {
-      "question": "comment créer le composant PostCard pour afficher les infos d'un article ?",
+      "question": "comment créer le composant PostCard ?",
       "anchor": "our-postcard-component"
     },
     {
-      "question": "comment charger notre plugin dans la configuration du site ?",
+      "question": "comment charger un plugin local dans Docusaurus ?",
       "anchor": "we-need-to-load-our-plugin"
     }
   ]

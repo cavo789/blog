@@ -1,56 +1,48 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:43:52.244Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:45:49.779Z",
+  "durationMs": 18774,
   "source": "index.md",
-  "sourceHash": "8fe2b9399f50c897e58047fa99f758cbc349ee1b",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:31:42.149Z",
-    "articleHash": "926a586851b2bec8baf2636ed112d9ce3fc6892c",
-    "questionsHash": "a3e98d468bf018b2",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "8fe2b9399f50c897e58047fa99f758cbc349ee1b",
   "questions": [
     {
-      "question": "GitLab CI/CD runner clone projet privé ssh",
+      "question": "comment faire pour qu'un runner GitLab clone un repository privé en SSH ?",
       "anchor": ""
     },
     {
-      "question": "variable ci cd masquée portée clé ssh gitlab",
-      "anchor": "third-i-have-to-create-a-ssh_private_key-ci-variable"
+      "question": "GitLab CI/CD permission denied sur un repo privé, que faire ?",
+      "anchor": ""
     },
     {
-      "question": "pourquoi la clé ssh ne s'écrit pas sur le disque dans GitLab CI/CD",
+      "question": "pourquoi ne pas mettre la clé SSH privée directement dans le repo GitLab ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "ssh-keygen générer clé privée pour GitLab",
+      "question": "comment créer une clé SSH pour accéder à un repo privé depuis GitLab CI ?",
       "anchor": "first-i-need-to-have-an-ssh-key"
     },
     {
-      "question": "comment encoder ma clé ssh en base64 pour la variable ci",
+      "question": "comment encoder une clé privée SSH en base64 avant de l'utiliser dans GitLab ?",
       "anchor": "then-i-will-encode-it-for-better-security"
     },
     {
-      "question": "créer variable SSH_PRIVATE_KEY masquée GitLab CI/CD",
+      "question": "comment créer la variable SSH_PRIVATE_KEY dans les réglages CI/CD de GitLab ?",
       "anchor": "third-i-have-to-create-a-ssh_private_key-ci-variable"
     },
     {
-      "question": "scope variable ci ssh GitLab projet ou groupe",
+      "question": "comment rendre une variable SSH_PRIVATE_KEY disponible pour tous les repos d'un groupe GitLab ?",
       "anchor": "third-i-have-to-create-a-ssh_private_key-ci-variable"
     },
     {
-      "question": "comment adapter .gitlab-ci.yml pour authentifier le runner en ssh",
+      "question": "comment configurer .gitlab-ci.yml pour utiliser la variable SSH_PRIVATE_KEY ?",
       "anchor": "finally-i-have-to-adjust-my-gitlab-ciyml-file"
     },
     {
-      "question": "pourquoi mon job GitLab CI/CD échoue avec une erreur de permission ssh",
-      "anchor": "conclusion"
+      "question": "comment décoder la clé SSH dans un job GitLab CI ?",
+      "anchor": "finally-i-have-to-adjust-my-gitlab-ciyml-file"
     }
   ]
 }

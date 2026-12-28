@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:03:00.588Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:36:00.913Z",
+  "durationMs": 18717,
   "source": "index.md",
-  "sourceHash": "1fd5d974a93c23906a9657d8d3de35b3671ee929",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:55:43.755Z",
-    "articleHash": "9c0a0877750202e76a0e13934da991553c63cb56",
-    "questionsHash": "249d63e9738a6580",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "1fd5d974a93c23906a9657d8d3de35b3671ee929",
   "questions": [
     {
-      "question": "moderniser automatiquement son code PHP avec un outil gratuit",
+      "question": "comment moderniser automatiquement un vieux code PHP avec Rector ?",
       "anchor": ""
     },
     {
-      "question": "comment visualiser le diff de Rector sans écraser mes fichiers",
+      "question": "voir le diff proposé par Rector sans modifier mon code",
+      "anchor": "here-is-what-rector-says-about-it"
+    },
+    {
+      "question": "pourquoi Rector comprend mon code PHP mieux qu'une simple recherche de texte ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Rector utilise-t-il l'arbre syntaxique ou le grep pour analyser le code",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "composer require rector/rector ou image docker jakzal/phpqa",
+      "question": "installer Rector",
       "anchor": "install-rector"
     },
     {
-      "question": "comment créer le fichier rector.php et lancer l'analyse",
+      "question": "comment créer le fichier de configuration de Rector ?",
       "anchor": "install-rector"
     },
     {
-      "question": "SimplifyIfElseToTernaryRector transformer un bloc if en expression ternaire",
+      "question": "comment lancer Rector sur mon projet ?",
+      "anchor": "run-rector"
+    },
+    {
+      "question": "transformer un if else simple en expression ternaire avec Rector",
       "anchor": "simplifyifelsetoternaryrector"
     },
     {
-      "question": "comment supprimer automatiquement une variable inutile avec SimplifyUselessVariableRector",
+      "question": "supprimer une variable inutile avant un return avec Rector",
       "anchor": "simplifyuselessvariablerector"
     },
     {
-      "question": "ReturnTypeFromStrictScalarReturnExprRector ajouter le type de retour strict manquant",
+      "question": "ajouter automatiquement le type de retour d'une fonction PHP avec Rector",
       "anchor": "returntypefromstrictscalarreturnexprrector"
     },
     {
-      "question": "comment utiliser StrictStringParamConcatRector pour gérer la concaténation de chaînes strictes",
+      "question": "Rector remplace-t-il la concaténation de chaînes par une syntaxe plus moderne ?",
       "anchor": "strictstringparamconcatrector"
     },
     {
-      "question": "valider et appliquer les changements de Rector sur le code source",
+      "question": "comment appliquer les changements suggérés par Rector ?",
       "anchor": "last-thing-make-the-change"
     }
   ]

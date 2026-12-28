@@ -1,65 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:10:15.487Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:50:59.528Z",
+  "durationMs": 12295,
   "source": "index.md",
-  "sourceHash": "ea0deaf2f72b4e68067445a4bb4869078196d107",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "0: `composer require laravel/telescope --dev`",
-      "anchor": "",
-      "reason": "not answered: Article links to external docs; the composer command is never stated.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "0: comment installer Telescope en dépendance de développement sur Laravel ?",
-      "anchor": "",
-      "reason": "not answered: Only mentions dev dependency; installation steps deferred to external documentation.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:21:42.690Z",
-    "articleHash": "b7ec903fb4bbf2bbf7f9d56e134c7bd57d3d7db1",
-    "questionsHash": "f2f895e4e4b47dea",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "ea0deaf2f72b4e68067445a4bb4869078196d107",
   "questions": [
     {
-      "question": "0: Telescope affichage requêtes SQL brutes Eloquent",
+      "question": "installer Laravel Telescope",
       "anchor": ""
     },
     {
-      "question": "0: comment suivre les clés Redis lues et créées avec Telescope ?",
+      "question": "à quoi sert Laravel Telescope pour déboguer une application Laravel ?",
       "anchor": ""
     },
     {
-      "question": "0: Telescope contexte exceptions données POST et URL",
+      "question": "comment voir les queries SQL exécutées en temps réel avec Telescope ?",
       "anchor": ""
     },
     {
-      "question": "0: voir les événements déclenchés en temps réel avec Laravel Telescope",
+      "question": "comment retrouver une exception levée avec son message et les données POST ?",
       "anchor": ""
     },
     {
-      "question": "0: Telescope interface web monitoring serveur de test",
+      "question": "comment suivre les clés lues ou créées dans le cache Redis avec Telescope ?",
       "anchor": ""
     },
     {
-      "question": "0: comment accéder à l'interface par défaut de Telescope sur un environnement de test ?",
+      "question": "comment consulter les logs de mon application Laravel dans Telescope ?",
       "anchor": ""
     },
     {
-      "question": "0: Telescope inspection logs cache et modèles Eloquent",
+      "question": "comment voir le SQL brut d'un modèle Eloquent dans Telescope ?",
       "anchor": ""
     },
     {
-      "question": "0: debugger proactivement une application Laravel avec Telescope",
+      "question": "comment surveiller ce que fait un utilisateur sur un serveur de test avec Telescope ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment voir les événements déclenchés par mon application Laravel ?",
+      "anchor": ""
+    },
+    {
+      "question": "Telescope affiche-t-il les requêtes et les modèles en temps réel ?",
       "anchor": ""
     }
   ]

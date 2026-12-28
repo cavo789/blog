@@ -1,59 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:56:37.982Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:33:21.699Z",
+  "durationMs": 15286,
   "source": "index.md",
-  "sourceHash": "e6e7a198a09274c8f6845599a32b0537a26099e9",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:57:12.449Z",
-    "articleHash": "eada24e7ec2359c5df281190f370338bdf7d9c32",
-    "questionsHash": "7ae2b1ff1c17cb81",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "e6e7a198a09274c8f6845599a32b0537a26099e9",
   "questions": [
     {
-      "question": "script vbs batch liste références vba excel",
+      "question": "récupérer la liste des références VBA d'un fichier .xlsm",
       "anchor": ""
     },
     {
-      "question": "comment extraire automatiquement les références vba de plusieurs fichiers xlsm",
+      "question": "comment vérifier les références VBA d'un classeur Excel sans ouvrir l'éditeur VBE à la main ?",
       "anchor": ""
     },
     {
-      "question": "automatiser récupération références vbe pour classeurs .xlam",
+      "question": "lister les références VBA utilisées dans plusieurs fichiers .xlsm et .xlam",
       "anchor": ""
     },
     {
-      "question": "lancer fichier vbs pour lister références modules excel sans activer macros",
+      "question": "comment créer un script VBS pour inventorier les références VBA ?",
       "anchor": ""
     },
     {
-      "question": "récupérer liste références vba dans un dossier excel en masse",
+      "question": "lancer un script pour récupérer les références VBA de tous les fichiers d'un dossier",
       "anchor": ""
     },
     {
-      "question": "outil vbs pour vérifier références vba sur plusieurs classeurs xlsm",
+      "question": "comment automatiser la récupération des références VBA dans des fichiers .xlam ?",
       "anchor": ""
     },
     {
-      "question": "générer liste références vba excel via script .vbs",
+      "question": "obtenir la liste des références VBA de plusieurs classeurs Excel en une fois",
       "anchor": ""
     },
     {
-      "question": "comment lister toutes les références vba d'un dossier xlsm ou xlam sans ouvrir chaque classeur",
+      "question": "vérifier quelles bibliothèques sont référencées dans un add-in Excel VBA",
       "anchor": ""
     },
     {
-      "question": "exécuter script vbs depuis powershell pour extraire références vba",
+      "question": "script VBS liste références VBA Excel",
       "anchor": ""
     },
     {
-      "question": "remplacer vérification manuelle références vba par script excel",
+      "question": "comment afficher la liste des références utilisées par un module VBA ?",
       "anchor": ""
     }
   ]

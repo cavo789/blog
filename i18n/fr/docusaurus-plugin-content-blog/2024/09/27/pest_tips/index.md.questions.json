@@ -1,61 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:30:11.459Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:08:16.851Z",
+  "durationMs": 16150,
   "source": "index.md",
-  "sourceHash": "74e37eede3f2d1acf9e94e312cf4cfebe7efb644",
-  "durationMs": 146737,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:47:55.108Z",
-    "articleHash": "3063821424d28b324722e912ac164f66ef089918",
-    "questionsHash": "c821e7cff6716a8d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "74e37eede3f2d1acf9e94e312cf4cfebe7efb644",
   "questions": [
     {
-      "question": "Pest remplace-t-il PHPUnit ou s'agit-il d'un wrapper et quels sont les avantages ?",
-      "anchor": "why-pest"
+      "question": "pourquoi utiliser Pest plutôt que PHPUnit pour écrire des tests unitaires PHP ?",
+      "anchor": ""
     },
     {
-      "question": "composer require pestphp/pest --dev",
+      "question": "comment installer Pest ?",
       "anchor": "installation"
     },
     {
-      "question": "Comment utiliser les assertions PHPUnit classiques dans un test Pest ?",
-      "anchor": "assertions"
+      "question": "comment lancer les tests Pest ?",
+      "anchor": "result"
     },
     {
-      "question": "différence entre toBe et toEqual avec expect dans Pest",
+      "question": "comment créer mon premier test unitaire avec Pest ?",
       "anchor": "our-first-tests"
     },
     {
-      "question": "passer des datasets inline et partagés à la fonction it",
+      "question": "quelle est la différence entre toBe et toEqual dans Pest ?",
+      "anchor": "our-first-tests"
+    },
+    {
+      "question": "comment utiliser les datasets pour tester plusieurs cas avec Pest ?",
       "anchor": "using-datasets"
     },
     {
-      "question": "tests architecturaux Pest : imposer des règles comme pas de validation dans les controllers",
+      "question": "comment réutiliser un test PHPUnit existant sans le modifier dans Pest ?",
+      "anchor": "reuse-phpunit-tests-cases-without-changes"
+    },
+    {
+      "question": "comment imposer des règles de code avec les tests architecturaux de Pest ?",
       "anchor": "architectural-tests"
     },
     {
-      "question": "comment faire du snapshot testing avec Pest ?",
+      "question": "comment faire un snapshot test avec Pest ?",
       "anchor": "taking-snapshots"
     },
     {
-      "question": "déboguer un test avec dump() et die() dans Pest",
-      "anchor": "dump-and-die"
+      "question": "comment créer des fonctions globales personnalisées pour mes tests Pest ?",
+      "anchor": "write-global-functions"
     },
     {
-      "question": "extensions VSCode pour Pest : Better Pest et Pest Snippets",
+      "question": "comment convertir mes tests PHPUnit vers Pest ?",
+      "anchor": "convert-from-phpunit-to-pest"
+    },
+    {
+      "question": "comment configurer Better Pest dans Visual Studio Code avec Docker ?",
       "anchor": "visual-studio-code-add-on"
-    },
-    {
-      "question": "réutiliser un cas de test PHPUnit existant sans modification dans Pest",
-      "anchor": "reuse-phpunit-tests-cases-without-changes"
     }
   ]
 }

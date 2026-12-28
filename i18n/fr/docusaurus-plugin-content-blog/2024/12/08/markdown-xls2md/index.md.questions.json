@@ -1,60 +1,47 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:39:51.979Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:58:48.308Z",
+  "durationMs": 11257,
   "source": "index.md",
-  "sourceHash": "01fae66dc2ebcf8c3eeafc2ef59c65e979a68388",
-  "durationMs": 170625,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:06:28.009Z",
-    "articleHash": "896ecccd7531ed68b8342c66cdad4c94b99cc542",
-    "questionsHash": "f300c6ea2d259f44",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "01fae66dc2ebcf8c3eeafc2ef59c65e979a68388",
   "questions": [
     {
-      "question": "convertir une plage Excel copiée en tableau Markdown propre",
+      "question": "convertir une plage Excel en tableau Markdown",
       "anchor": ""
     },
     {
-      "question": "XLS2MD affiche-t-il un aperçu HTML en direct lors du collage ?",
+      "question": "comment transformer des cellules Excel copiées en Markdown pour ma documentation ?",
       "anchor": ""
     },
     {
-      "question": "coller des cellules Excel dans un fichier Markdown avec CTRL + C et CTRL + V",
+      "question": "outil en ligne pour convertir Excel en Markdown sans logiciel à installer",
       "anchor": ""
     },
     {
-      "question": "outil gratuit pour exporter une sélection Excel vers Markdown pour Quarto",
+      "question": "comment obtenir un aperçu HTML en direct d'un tableau Markdown depuis Excel ?",
       "anchor": ""
     },
     {
-      "question": "différence entre XLS2MD et Markitdown pour des plages Excel",
+      "question": "copier une plage Excel et la coller en Markdown propre, comment faire ?",
       "anchor": ""
     },
     {
-      "question": "générer un tableau Markdown depuis le presse-papier Excel sans extension",
+      "question": "XLS2MD comment l'utiliser pour convertir mes données Excel ?",
       "anchor": ""
     },
     {
-      "question": "application web VueJS pour transformer des plages Excel en tableaux Markdown",
+      "question": "comment convertir une sélection de colonnes et de lignes Excel en tableau Markdown pour Quarto ?",
       "anchor": ""
     },
     {
-      "question": "où trouver le code source de XLS2MD sur Github",
+      "question": "où trouver le code source de XLS2MD ?",
       "anchor": "source-code"
     },
     {
-      "question": "repository VueJS de XLS2MD",
-      "anchor": "source-code"
-    },
-    {
-      "question": "télécharger le code source de XLS2MD",
+      "question": "XLS2MD est-il open source, où voir son code sur GitHub ?",
       "anchor": "source-code"
     }
   ]

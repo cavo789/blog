@@ -1,54 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:21:51.155Z",
-  "durationMs": 45494,
+  "think": "medium",
+  "generated": "2026-12-28T11:25:01.391Z",
+  "durationMs": 15249,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "d5972ece7e5df9d2892d7916f53e516a745f4944",
   "questions": [
     {
-      "question": "fonctions ZSH interactives pour Docker sans retenir les commandes ni les ID de containers",
+      "question": "comment personnaliser ZSH pour gérer Docker sans retenir les commandes Docker",
       "anchor": ""
     },
     {
-      "question": "comment ouvrir un nouveau terminal dans un container Docker en cours d'exécution sans chercher son nom ?",
+      "question": "lancer un shell dans un container Docker en cours d'exécution sans connaître son nom ni son ID",
       "anchor": "start-a-new-terminal-session-in-a-running-docker-container"
     },
     {
-      "question": "comment ouvrir une session root dans un container Docker avec Ctrl+R pendant la sélection fzf ?",
+      "question": "comment ouvrir une session en root dans un container Docker avec une sélection interactive",
       "anchor": "start-a-new-terminal-session-in-a-running-docker-container"
     },
     {
-      "question": "comment arrêter plusieurs containers Docker en même temps avec Tab dans fzf ?",
+      "question": "arrêter plusieurs containers Docker en même temps de façon interactive",
       "anchor": "stop-one-or-more-running-docker-containers"
     },
     {
-      "question": "comment voir la consommation CPU et mémoire d'un container avant de décider de l'arrêter ?",
+      "question": "comment voir la consommation CPU et mémoire des containers Docker avant de les arrêter",
       "anchor": "stop-one-or-more-running-docker-containers"
     },
     {
-      "question": "comment consulter les logs d'un container Docker arrêté avec une fonction ZSH et fzf ?",
+      "question": "accéder aux logs d'un container Docker, même s'il est arrêté",
       "anchor": "access-logs-of-a-running-docker-container"
     },
     {
-      "question": "nettoyer containers, images, volumes et réseaux Docker inutilisés depuis ZSH",
+      "question": "supprimer les containers, images, volumes et réseaux Docker inutilisés",
       "anchor": "clean-up-unused-docker-containers-images-volumes-and-networks"
     },
     {
-      "question": "comment créer un nouveau container Docker de façon interactive depuis ZSH ?",
+      "question": "créer un nouveau container Docker directement depuis ZSH",
       "anchor": "creating-a-new-container"
     },
     {
-      "question": "une seule fonction ZSH pour gérer tous mes containers Docker ?",
+      "question": "comment regrouper toutes les fonctions de gestion Docker en une seule fonction ZSH",
       "anchor": "one-to-rule-them-all"
     },
     {
-      "question": "installer fzf avec apt sur Debian pour utiliser ces fonctions ZSH Docker",
+      "question": "installer les fonctions ZSH pour gérer Docker",
       "anchor": "how-to-install"
     },
     {
-      "question": "faut-il ajouter ces fonctions dans .zshrc ou dans un fichier séparé ?",
+      "question": "comment ajouter ces fonctions à ma configuration ZSH",
       "anchor": "how-to-install"
     }
   ]

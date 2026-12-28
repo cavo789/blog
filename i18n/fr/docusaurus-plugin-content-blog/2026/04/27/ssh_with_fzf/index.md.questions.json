@@ -1,50 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:23:48.373Z",
-  "durationMs": 66239,
+  "think": "medium",
+  "generated": "2026-12-28T11:21:08.161Z",
+  "durationMs": 20750,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "e4e0d8ac85fa0a021125328022a68c6e530dc43b",
   "questions": [
     {
-      "question": "sélecteur d'hosts SSH filtrable avec fzf, comment choisir un serveur sans retenir toute la liste ?",
+      "question": "comment choisir un host SSH parmi une cinquantaine sans tout retenir ?",
       "anchor": ""
     },
     {
-      "question": "comment se connecter en SSH juste en choisissant un host dans la TUI et en appuyant sur Enter ?",
-      "anchor": ""
-    },
-    {
-      "question": "comment pinger un serveur, modifier sa config ou générer un inventaire depuis le menu sshf avec un raccourci clavier ?",
-      "anchor": ""
-    },
-    {
-      "question": "docker build -t sshf-demo . et docker run --rm -it sshf-demo pour tester sshf sans toucher à ma config",
+      "question": "comment tester la TUI sshf avec Docker sans modifier ma propre machine ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "installer fzf : git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf ; ~/.fzf/install",
+      "question": "installer fzf sur Linux",
       "anchor": "install-fzf"
     },
     {
-      "question": "comment découper ma configuration SSH en un fichier par projet pour éviter un fichier monolithique ?",
+      "question": "comment configurer SSH avec un fichier de configuration par projet ?",
       "anchor": "ssh-configuration"
     },
     {
-      "question": "comment ajouter un doc-block de documentation au-dessus d'un Host dans amazing.conf ?",
+      "question": "comment ajouter un doc-block documentant un host dans amazing.conf ?",
       "anchor": "look-at-the-amazingconf-file"
     },
     {
-      "question": "comment ajouter la fonction sshf à mon shell pour lister mes hosts avec fzf ?",
+      "question": "comment créer la fonction sshf basée sur fzf ?",
       "anchor": "add-the-sshf-function"
     },
     {
-      "question": "comment filtrer les hosts de sshf par nom, projet ou métadonnée en tapant un motif ?",
+      "question": "comment lancer sshf pour ouvrir une session SSH sur l'host choisi ?",
+      "anchor": "add-the-sshf-function"
+    },
+    {
+      "question": "comment filtrer les hosts dans sshf par projet ou par métadonnée ?",
       "anchor": "using-filtering-options"
     },
     {
-      "question": "comment gérer au quotidien une cinquantaine d'hosts SSH avec sshf sans tout retenir par cœur ?",
+      "question": "options de filtrage fzf pour affiner la recherche d'hosts ssh",
+      "anchor": "using-filtering-options"
+    },
+    {
+      "question": "comment pinger un serveur depuis le menu sshf ?",
+      "anchor": "my-real-use-case"
+    },
+    {
+      "question": "comment générer un inventaire système depuis le sélecteur sshf ?",
       "anchor": "my-real-use-case"
     }
   ]

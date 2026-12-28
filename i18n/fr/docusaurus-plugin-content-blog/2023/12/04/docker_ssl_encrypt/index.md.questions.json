@@ -1,52 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:43:12.001Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:57:45.252Z",
+  "durationMs": 21690,
   "source": "index.md",
-  "sourceHash": "ecedc81868eed24030a77a83ead942273446eb3a",
-  "durationMs": 147075,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:16:10.876Z",
-    "articleHash": "7dc9a5cb525a563bdffdecb7c5dd4eddfc877ac1",
-    "questionsHash": "8a8fb78092360352",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "ecedc81868eed24030a77a83ead942273446eb3a",
   "questions": [
     {
-      "question": "comment chiffrer des fichiers sensibles avec docker et openssl",
+      "question": "installer OpenSSL avec Docker pour chiffrer des fichiers sensibles",
+      "anchor": ""
+    },
+    {
+      "question": "chiffrer un fichier texte avec OpenSSL dans Docker",
       "anchor": "what-this-looks-like"
     },
     {
-      "question": "docker run --rm openssl enc aes-256-cbc pbkdf2 salt",
-      "anchor": "what-this-looks-like"
-    },
-    {
-      "question": "pourquoi le chiffrement avec docker openssl ne produit pas le même fichier à chaque fois",
+      "question": "pourquoi le chiffrement AES-256-CBC avec PBKDF2 produit-il un résultat différent à chaque fois ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "script bash et dos pour automatiser le chiffrement docker",
+      "question": "créer un script Linux pour chiffrer des fichiers avec Docker",
       "anchor": "the-scripts"
     },
     {
-      "question": "comment afficher le contenu déchiffré dans la console sans écrire sur le disque",
+      "question": "mettre à jour les scripts pour utiliser mon propre fichier",
+      "anchor": "the-scripts"
+    },
+    {
+      "question": "lancer le script de déchiffrement pour récupérer le contenu d'origine",
+      "anchor": "the-scripts"
+    },
+    {
+      "question": "configurer le script Windows pour demander un mot de passe lors du chiffrement",
+      "anchor": "the-scripts"
+    },
+    {
+      "question": "afficher le contenu déchiffré dans la console sans écrire de fichier sur le disque",
       "anchor": "decrypt-on-the-console-dont-write-a-file"
     },
     {
-      "question": "où stocker des secrets chiffrés pour éviter qu'ils passent en clair dans git",
+      "question": "stocker un fichier confidentiel chiffré dans Git ou sur Google Drive",
       "anchor": "use-case"
     },
     {
-      "question": "signification des arguments enc pbkdf2 salt et -a dans docker",
+      "question": "quels arguments openssl utiliser pour chiffrer un fichier en Base64 ?",
       "anchor": "the-openssl-arguments-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "workflow complet pour chiffrer et déchiffrer avec docker",
+      "question": "faut-il supprimer le fichier original après chiffrement ?",
       "anchor": "conclusion"
     }
   ]

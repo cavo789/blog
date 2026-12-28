@@ -1,60 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:29:22.340Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:51:12.766Z",
+  "durationMs": 16476,
   "source": "index.md",
-  "sourceHash": "ffa5c0aa54ca2af21cbd3dce6ef7cc298a392763",
-  "durationMs": 257575,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:28:24.909Z",
-    "articleHash": "56300bc0fe08bab37888864d85b0da9a5674b795",
-    "questionsHash": "a54130c8095e5206",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "ffa5c0aa54ca2af21cbd3dce6ef7cc298a392763",
   "questions": [
     {
-      "question": "comment ajouter un écran d'aide auto-documenté à un makefile",
+      "question": "comment ajouter un écran d'aide auto-documenté à un Makefile Linux ?",
       "anchor": ""
     },
     {
-      "question": "make help affiche liste targets et descriptions makefile",
-      "anchor": "step-2---adding-the-help-target"
+      "question": "comment lancer make sans argument pour voir la liste des commandes disponibles ?",
+      "anchor": "what-you-will-get"
     },
     {
-      "question": "makefile indentation tabulations vs espaces",
+      "question": "comment installer make sur Linux ?",
       "anchor": "the-starting-point"
     },
     {
-      "question": "makefile cible par défaut première action",
+      "question": "comment créer un fichier makefile de départ avec quelques targets ?",
+      "anchor": "the-starting-point"
+    },
+    {
+      "question": "comment définir une action par défaut dans un Makefile ?",
+      "anchor": "adding-the-default-action"
+    },
+    {
+      "question": "que se passe-t-il si je lance make sans définir d'action par défaut ?",
       "anchor": "step-1---adding-the-default-action"
     },
     {
-      "question": "ajouter target help makefile",
+      "question": "comment créer une target help qui affiche toutes les targets ?",
       "anchor": "step-2---adding-the-help-target"
     },
     {
-      "question": "make help usage makefile",
-      "anchor": "step-2---adding-the-help-target"
-    },
-    {
-      "question": "makefile ajouter description target ##",
+      "question": "comment ajouter une courte description à chaque target d'un Makefile ?",
       "anchor": "step-3---add-a-description-for-each-target"
     },
     {
-      "question": "makefile grouper targets sous en-tête ###",
+      "question": "comment organiser les targets d'un Makefile en sections avec des sous-titres ?",
       "anchor": "step-4---add-a-subtitle-between-each-main-section"
     },
     {
-      "question": "exemple makefile auto-documenté github",
+      "question": "exemple de Makefile avec aide groupée par sections pour un projet de blog ?",
       "anchor": "take-a-look-on-mine-for-this-blog"
     },
     {
-      "question": "avantages makefile aide synchronisée linux",
+      "question": "comment éviter que la documentation d'un Makefile ne soit plus à jour ?",
       "anchor": "conclusion"
     }
   ]

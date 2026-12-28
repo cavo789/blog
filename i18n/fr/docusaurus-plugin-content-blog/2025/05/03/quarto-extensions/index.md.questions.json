@@ -1,51 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:29:11.218Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:48:19.283Z",
+  "durationMs": 16158,
   "source": "index.md",
-  "sourceHash": "d9c5cb436f941bdc1df7b3ae7c6481f42e5b9ed4",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:26:58.216Z",
-    "articleHash": "33b89d004f9b5cf44083cc43ee926bf5d17b0d19",
-    "questionsHash": "1134a2ffebc253bd",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "d9c5cb436f941bdc1df7b3ae7c6481f42e5b9ed4",
   "questions": [
     {
-      "question": "quarto extensions pour documentation et templating",
+      "question": "comment installer Quarto pour générer de la documentation à partir de fichiers Markdown ?",
       "anchor": ""
     },
     {
-      "question": "Comment injecter du contenu spécifique dans un template avec quarto-partials ?",
+      "question": "quelles extensions Quarto utiliser pour améliorer un workflow de documentation doc-as-code ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment réutiliser un même template de page pour plusieurs dizaines de pages de documentation Quarto ?",
       "anchor": "gadenbuiequarto-partials"
     },
     {
-      "question": "quarto-partials yaml frontmatter appel fichier partiel",
+      "question": "comment créer un fichier partiel réutilisable avec quarto-partials et l'injecter dans un document Quarto ?",
       "anchor": "example"
     },
     {
-      "question": "intégrer des icônes Font Awesome dans Quarto HTML et PDF",
+      "question": "comment configurer Font Awesome dans le front matter YAML pour ajouter des icônes dans un document Quarto HTML ou PDF ?",
       "anchor": "quarto-extfontawesome"
     },
     {
-      "question": "inclure un fichier de code externe via quarto-ext/include-code-files",
+      "question": "comment inclure un fichier de code externe dans un document Quarto ?",
       "anchor": "quarto-extinclude-code-files"
     },
     {
-      "question": "Configurer des macros de remplacement globales dans _quarto.yml",
+      "question": "comment définir des constantes de remplacement globales pour tous les documents Quarto ?",
       "anchor": "quarto-extsearch-replace"
     },
     {
-      "question": "Comment remplacer des constantes à la compilation avec quarto-ext/search-replace ?",
+      "question": "comment utiliser une macro de recherche-remplacement Quarto en écrivant simplement le nom d'une constante dans le document ?",
       "anchor": "example-1"
     },
     {
-      "question": "afficher du code en plein écran dans une présentation revealjs avec quarto",
+      "question": "comment injecter des variables dans un template partiel Quarto pour personnaliser chaque page ?",
+      "anchor": "gadenbuiequarto-partials"
+    },
+    {
+      "question": "comment afficher du code en plein écran dans un diaporama reveal.js Quarto ?",
       "anchor": "shafayetshafeecode-fullscreen"
     }
   ]

@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:55:40.301Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:22:01.068Z",
+  "durationMs": 15567,
   "source": "index.md",
-  "sourceHash": "83e984a800cf3bf5a79ce6d62ad20fd9126ba61f",
-  "durationMs": 126797,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:21:50.976Z",
-    "articleHash": "68bf562ce0c7ddd3e7dfdfc946196391ef1d1a00",
-    "questionsHash": "a80444e71570d48a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "83e984a800cf3bf5a79ce6d62ad20fd9126ba61f",
   "questions": [
     {
-      "question": "Comment ajouter un logging horodaté et réutilisable à un script Bash prévu pour le cron ?",
+      "question": "comment ajouter un fichier de log automatique à un script Bash lancé en cron ?",
       "anchor": ""
     },
     {
-      "question": "bash script logging bibliothèque réutilisable jobs parallèles",
+      "question": "bibliothèque réutilisable pour logger un script Bash sans tout réécrire",
       "anchor": ""
     },
     {
-      "question": "Comment afficher le contenu du fichier de log généré directement dans la console ?",
+      "question": "comment afficher le fichier de log généré par un script Bash ?",
       "anchor": "the-result"
     },
     {
-      "question": "commenter ligne affichage console log bash",
+      "question": "comment empêcher l'affichage automatique du log à la fin du script ?",
       "anchor": "the-result"
     },
     {
-      "question": "Comment obtenir la pile d'appels complète (fonction, ligne, appelant) dans un log Bash ?",
+      "question": "comment afficher la fonction et la ligne qui ont appelé une fonction dans un log Bash ?",
       "anchor": "trace"
     },
     {
-      "question": "trace appel fonction ligne bash log débogage",
+      "question": "comment obtenir la trace complète d'une chaîne d'appels de fonctions imbriquées ?",
       "anchor": "trace"
     },
     {
-      "question": "Quelle commande utiliser pour rendre un script Bash exécutable avant de le lancer ?",
+      "question": "comment créer un script Bash exécutable pour tester un système de log ?",
       "anchor": "your-script"
     },
     {
-      "question": "rendre script.sh exécutable bash chmod +x",
+      "question": "comment intégrer un helper de log dans un script Bash existant ?",
       "anchor": "your-script"
     },
     {
-      "question": "Où placer le fichier `log.sh` par rapport au script principal pour que le sourcing fonctionne ?",
+      "question": "comment créer le fichier helper qui génère les entrées horodatées et la trace ?",
       "anchor": "the-log-helper"
     },
     {
-      "question": "comment inclure la bibliothèque de logging dans un script Bash existant sans tout réécrire ?",
+      "question": "comment configurer un log Bash avec horodatage et trace d'appel complète ?",
       "anchor": "the-log-helper"
     }
   ]

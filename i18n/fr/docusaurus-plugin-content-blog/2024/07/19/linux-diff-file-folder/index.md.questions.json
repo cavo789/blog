@@ -1,44 +1,31 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:40:15.801Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:15:39.285Z",
+  "durationMs": 18295,
   "source": "index.md",
-  "sourceHash": "7c937c02f2f47447507b2899a3fda16c5c519d34",
-  "durationMs": 151166,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "utiliser delta pour rendre la sortie de git diff plus lisible",
-      "anchor": "compare-two-folders",
-      "reason": "not answered: Only a link to another blog post, no delta explanation.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:33:42.107Z",
-    "articleHash": "3306f66dd73c65e85a7c24f9af1e2059eb97f7f3",
-    "questionsHash": "067896ca5540929b",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "7c937c02f2f47447507b2899a3fda16c5c519d34",
   "questions": [
     {
-      "question": "comment comparer efficacement des fichiers ou dossiers sous linux avec diff",
+      "question": "comment comparer efficacement deux fichiers ou dossiers entiers sous linux ?",
       "anchor": ""
     },
     {
-      "question": "snippets bash avancés pour comparaison industrielle de fichiers",
+      "question": "script bash pour lancer des comparaisons diff de façon répétée",
       "anchor": ""
     },
     {
-      "question": "afficher uniquement les différences entre deux fichiers avec diff",
+      "question": "comparer deux versions d'un même projet en masse",
+      "anchor": ""
+    },
+    {
+      "question": "comparer deux fichiers linux",
       "anchor": "compare-two-files"
     },
     {
-      "question": "script diff avec variables pour comparer n'importe quel fichier",
+      "question": "comment comparer deux fichiers et n'afficher que les différences ?",
       "anchor": "compare-two-files"
     },
     {
@@ -46,19 +33,19 @@
       "anchor": "compare-two-files"
     },
     {
-      "question": "masquer only in source lors de comparaison d'arborescences avec diff",
+      "question": "snippet bash réutilisable pour comparer deux fichiers",
+      "anchor": "compare-two-files"
+    },
+    {
+      "question": "comparer deux dossiers linux",
       "anchor": "compare-two-folders"
     },
     {
-      "question": "liste des fichiers présents dans un seul des deux dossiers comparés",
+      "question": "comment lister les fichiers présents dans un seul des deux dossiers ou différents ?",
       "anchor": "compare-two-folders"
     },
     {
-      "question": "comparer deux arborescences entières de manière scriptée sous linux",
-      "anchor": "compare-two-folders"
-    },
-    {
-      "question": "diff linux comparer dossiers et voir fichiers présents dans un seul",
+      "question": "masquer les fichiers présents uniquement dans le premier dossier lors d'une comparaison",
       "anchor": "compare-two-folders"
     }
   ]

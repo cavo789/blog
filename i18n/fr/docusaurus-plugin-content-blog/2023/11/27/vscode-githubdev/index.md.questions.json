@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:23:24.120Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:00:31.751Z",
+  "durationMs": 17736,
   "source": "index.md",
-  "sourceHash": "7f599f81de58c41b22659756549df4ee456802d3",
-  "durationMs": 113780,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:11:16.311Z",
-    "articleHash": "4deadb75841602e12c8fbdeb7d61175803a13b73",
-    "questionsHash": "201ff9745ad6b46c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "7f599f81de58c41b22659756549df4ee456802d3",
   "questions": [
     {
-      "question": "github.com remplacer par github.dev url",
+      "question": "installer vscode en ligne depuis github",
       "anchor": ""
     },
     {
-      "question": "comment lancer vscode.dev directement depuis une page github",
+      "question": "comment ouvrir un repository github dans vscode sans l'avoir cloné",
       "anchor": ""
     },
     {
-      "question": "raccourci clavier pour ouvrir un repo dans l'éditeur en ligne",
+      "question": "comment lancer vscode en ligne depuis une page github",
       "anchor": ""
     },
     {
-      "question": "éditer du code sur github sans cloner le projet localement",
-      "anchor": "but-whats-the-point-why-would-i-need-it"
-    },
-    {
-      "question": "modifier l'url github pour accéder à vscode web",
+      "question": "comment éditer un fichier d'un repository github directement dans le navigateur",
       "anchor": ""
     },
     {
-      "question": "corriger une faute de frappe sur son repo depuis un téléphone",
+      "question": "ouvrir vscode.dev depuis github.com",
+      "anchor": ""
+    },
+    {
+      "question": "à quoi sert d'ouvrir vscode en ligne depuis github ?",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     },
     {
-      "question": "mettre à jour le readme.md sans cloner le projet",
+      "question": "comment corriger une faute de frappe dans un repository github sans cloner le projet",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     },
     {
-      "question": "solution légère pour coder en ligne sur github",
+      "question": "comment mettre à jour un readme.md sans cloner le repository sur mon ordinateur",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     },
     {
-      "question": "quand privilégier vscode en ligne plutôt qu'un conteneur Docker",
+      "question": "comment modifier un repository github depuis un smartphone avec juste un navigateur",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     },
     {
-      "question": "proposer une Pull request rapidement depuis le navigateur",
+      "question": "comment faire une petite modification dans un repository github en déplacement",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     }
   ]

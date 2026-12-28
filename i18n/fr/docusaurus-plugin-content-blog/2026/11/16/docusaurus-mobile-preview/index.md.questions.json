@@ -1,58 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-15T09:41:36.360Z",
-  "durationMs": 35824,
+  "think": "medium",
+  "generated": "2026-12-28T11:01:09.381Z",
+  "durationMs": 20498,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "14a1300b711841ea9e46c4838c150ec9f4053d12",
   "questions": [
     {
-      "question": "tester PWA shake gesture sur vrai téléphone sans déployer",
+      "question": "Comment prévisualiser mon site Docusaurus en local sur mon téléphone ?",
       "anchor": ""
     },
     {
-      "question": "docusaurus devcontainer accessible téléphone même wifi sans plugin",
+      "question": "Comment tester une invite d'installation PWA sur un vrai téléphone sans déployer ?",
       "anchor": ""
     },
     {
-      "question": "ipconfig adapter Wi-Fi adresse réseau local",
+      "question": "Comment trouver l'adresse IP locale de mon ordinateur sous Windows ?",
       "anchor": "find-your-computers-ip-then-just-visit-it"
     },
     {
-      "question": "ouvrir site docusaurus local depuis téléphone navigateur",
+      "question": "Comment trouver l'IP de mon Mac pour y accéder depuis mon téléphone ?",
       "anchor": "find-your-computers-ip-then-just-visit-it"
     },
     {
-      "question": "ifconfig vs ipconfig adresse IP joignable par téléphone",
+      "question": "Comment ouvrir mon serveur de développement Docusaurus dans le navigateur de mon téléphone ?",
       "anchor": "find-your-computers-ip-then-just-visit-it"
     },
     {
-      "question": "docusaurus dev server binding 0.0.0.0 toutes interfaces",
+      "question": "Pourquoi mon serveur de développement Docusaurus n'est accessible que depuis mon ordinateur ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker port publié réseau local accessible téléphone",
+      "question": "Comment configurer Docker pour publier le port de mon serveur de développement Docusaurus ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "téléphone ne joint pas serveur local même réseau",
+      "question": "Que faire quand mon téléphone ne parvient pas à joindre mon ordinateur sur le même Wi-Fi ?",
       "anchor": "when-your-phone-cant-reach-it"
     },
     {
-      "question": "partage de connexion téléphone tester site local",
+      "question": "Comment tester mon site local sur téléphone avec le partage de connexion ?",
       "anchor": "when-your-phone-cant-reach-it"
     },
     {
-      "question": "avertissement certificat non fiable docusaurus dev",
+      "question": "D'où vient l'avertissement de certificat non fiable sur mon téléphone ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "origine certificat auto-signé serveur dev docusaurus",
+      "question": "Pourquoi HTTPS est-il indispensable pour tester les API capteurs sur téléphone ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "tester accéléromètre haptique PWA devcontainer",
+      "question": "Comment valider un geste de secousse sur téléphone sans passer par un déploiement ?",
       "anchor": "conclusion"
     }
   ]

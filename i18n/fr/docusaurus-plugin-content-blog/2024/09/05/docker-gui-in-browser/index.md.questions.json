@@ -1,67 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:18:42.513Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:10:05.304Z",
+  "durationMs": 19358,
   "source": "index.md",
-  "sourceHash": "a89f6316213edf4070c1a6c6e4a015332515ecf5",
-  "durationMs": 137596,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "docker run GUI navigateur vs fenêtre bureau sur le poste",
-      "anchor": "conclusion",
-      "reason": "not answered: Window-mode variant only linked to another article, not explained here.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Alternative docker run pour afficher les interfaces graphiques en mode fenêtre",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article; no command or explanation provided.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:44:26.883Z",
-    "articleHash": "eeb9aadae0615fec54b87815d7e41fbf5c6cdabc",
-    "questionsHash": "bbafb17a480369f9",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "a89f6316213edf4070c1a6c6e4a015332515ecf5",
   "questions": [
     {
-      "question": "Comment lancer une app graphique Linux dans Docker et l'accéder via le navigateur ?",
+      "question": "lancer une application graphique Linux dans Docker et l'utiliser dans le navigateur",
       "anchor": ""
     },
     {
-      "question": "docker run interface graphique navigateur sans installation locale",
+      "question": "comment exécuter Firefox et GIMP sans les installer localement ?",
       "anchor": ""
     },
     {
-      "question": "docker run firefox container port 3000 navigateur",
+      "question": "installer Firefox avec Docker",
       "anchor": "start-firefox-in-your-browser"
     },
     {
-      "question": "Comment vérifier l'affichage d'un site sur une version précise de Firefox via Docker ?",
+      "question": "démarrer Firefox dans votre navigateur avec Docker",
       "anchor": "start-firefox-in-your-browser"
     },
     {
-      "question": "Lancer Firefox dans Docker depuis Windows ou MS-DOS",
+      "question": "comment tester un site dans une version précise de Firefox sans l'installer ?",
       "anchor": "start-firefox-in-your-browser"
     },
     {
-      "question": "docker run gimp container port 3000 navigateur",
+      "question": "démarrer GIMP dans le navigateur avec Docker",
       "anchor": "start-gimp-in-your-browser"
     },
     {
-      "question": "Comment partager un sous-dossier local avec GIMP dans Docker ?",
+      "question": "lancer GIMP dans Docker depuis MS-DOS",
       "anchor": "start-gimp-in-your-browser"
     },
     {
-      "question": "Accéder à GIMP dans un onglet de navigateur avec docker run",
+      "question": "créer un sous-dossier pour lancer GIMP dans Docker",
       "anchor": "start-gimp-in-your-browser"
+    },
+    {
+      "question": "comment ouvrir une interface graphique Docker dans Chrome ou Edge ?",
+      "anchor": ""
+    },
+    {
+      "question": "afficher Firefox ou GIMP comme une vraie fenêtre sur le bureau au lieu d'un onglet de navigateur",
+      "anchor": "conclusion"
     }
   ]
 }

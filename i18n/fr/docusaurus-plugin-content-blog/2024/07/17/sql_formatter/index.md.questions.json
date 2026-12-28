@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:37:11.279Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:16:06.705Z",
+  "durationMs": 17376,
   "source": "index.md",
-  "sourceHash": "558c7d3b6cbe17ba895ce3a14550d8072ce277b9",
-  "durationMs": 165176,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "pourquoi il n'y a pas de formateur sql comme pour json ou php",
-      "anchor": "",
-      "reason": "not answered: Article states the gap but gives no reason why",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:32:54.140Z",
-    "articleHash": "3edecefa84415cacad9e6d8ae5506691d23851a0",
-    "questionsHash": "859a5ec3cceba326",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "558c7d3b6cbe17ba895ce3a14550d8072ce277b9",
   "questions": [
     {
-      "question": "coller du sql sur une seule ligne pour le rendre lisible",
+      "question": "reformater une requête SQL legacy illisible écrite sur une ligne",
       "anchor": ""
     },
     {
-      "question": "récupérer les sources sql formatter sur github",
+      "question": "comment formater une requête SQL pour la rendre lisible avant une revue de code ?",
       "anchor": ""
     },
     {
-      "question": "héberger son propre formateur sql en self hosted",
+      "question": "outil de formatage SQL gratuit et self-hosted",
       "anchor": ""
     },
     {
-      "question": "comment préparer du code sql pour une revue de code ?",
+      "question": "comment installer SQL Formatter ?",
       "anchor": ""
     },
     {
-      "question": "transformer du sql compact en sql indenté automatiquement",
+      "question": "comment utiliser SQL Formatter en ligne sans installation ?",
       "anchor": ""
     },
     {
-      "question": "démo en ligne gratuite pour formater du sql",
+      "question": "comment indenter correctement une requête SQL copiée-collée ?",
       "anchor": ""
     },
     {
-      "question": "outil minimaliste dédié au formatage sql",
+      "question": "comment récupérer les sources de SQL Formatter sur GitHub ?",
       "anchor": ""
     },
     {
-      "question": "comment relire un vieux script sql mal indenté ?",
+      "question": "pourquoi y a-t-il si peu d'outils de reformatage pour le SQL comparé au JSON ?",
       "anchor": ""
     },
     {
-      "question": "formater du sql monoligne rapidement sans installation",
+      "question": "comment nettoyer du vieux code SQL de base de données avant de l'étudier ?",
+      "anchor": ""
+    },
+    {
+      "question": "outil self-hosted dédié uniquement au formatage de requêtes SQL",
       "anchor": ""
     }
   ]

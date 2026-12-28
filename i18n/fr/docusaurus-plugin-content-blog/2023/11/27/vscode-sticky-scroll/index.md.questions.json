@@ -1,66 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:26:22.097Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:00:03.963Z",
+  "durationMs": 20649,
   "source": "index.md",
-  "sourceHash": "0831c37a7f3d0273c572f50f7030e642a15a390a",
-  "durationMs": 144738,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "vscode sticky scroll configurer les lignes de contexte",
-      "anchor": "",
-      "reason": "not answered: Article ne détaille pas comment configurer quelles lignes de contexte afficher",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "combiner le sticky scroll avec le folding de code dans vscode",
-      "anchor": "",
-      "reason": "not answered: Mention en passant avec lien vers un autre article, pas d'instructions",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:12:11.454Z",
-    "articleHash": "77ade72d80f5fff84de2032d2203afff0e500fe8",
-    "questionsHash": "c31c7ad91e56b480",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "0831c37a7f3d0273c572f50f7030e642a15a390a",
   "questions": [
     {
-      "question": "comment activer le sticky scroll dans vscode",
+      "question": "activer le sticky scroll dans VS Code",
       "anchor": ""
     },
     {
-      "question": "garder les titres markdown épinglés en haut de l'éditeur",
+      "question": "comment épingler le nom de la classe et de la fonction en haut de l'éditeur ?",
       "anchor": ""
     },
     {
-      "question": "vscode comment suivre le nom de la classe et de la fonction en scrollant",
+      "question": "sticky scroll VS Code pour les titres de section en Markdown",
       "anchor": ""
     },
     {
-      "question": "savoir où on se trouve dans un fichier php ou markdown long",
+      "question": "comment savoir dans quel chapitre je me trouve en défilant dans un long fichier Markdown ?",
       "anchor": ""
     },
     {
-      "question": "activer le sticky scroll dans le fichier de configuration vscode",
+      "question": "garder les lignes de contexte visibles en haut de VS Code pendant le défilement",
       "anchor": ""
     },
     {
-      "question": "lignes de contexte qui restent fixes pendant le défilement vscode",
+      "question": "sticky scroll dans un fichier PHP : afficher la fonction courante en haut",
       "anchor": ""
     },
     {
-      "question": "vscode sticky scroll navigation fichiers longs",
+      "question": "comment naviguer dans un gros fichier JavaScript sans perdre le contexte ?",
       "anchor": ""
     },
     {
-      "question": "perdre le contexte en scrollant dans vscode comment faire",
+      "question": "épingler le début d'une boucle en haut de l'éditeur VS Code",
+      "anchor": ""
+    },
+    {
+      "question": "comment afficher les titres H1, H2 et H3 collés en haut de VS Code ?",
+      "anchor": ""
+    },
+    {
+      "question": "sticky scroll VS Code, à quoi ça sert pour les longs fichiers ?",
       "anchor": ""
     }
   ]

@@ -1,56 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:21:28.566Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:09:35.906Z",
+  "durationMs": 13004,
   "source": "index.md",
-  "sourceHash": "bba839cf7be9a8492eb8d4b966d7ecc1d2e2ff90",
-  "durationMs": 132713,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "exécuter plusieurs gui docker simultanément sur un système wsl2",
-      "anchor": "conclusion",
-      "reason": "not answered: WSL2 mentioned in passing; no guidance on running multiple GUIs simultaneously.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:45:16.422Z",
-    "articleHash": "9277e6fc0b56ad0a165a87575b51b491bab224e4",
-    "questionsHash": "b38d31a03f5e7efc",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "bba839cf7be9a8492eb8d4b966d7ecc1d2e2ff90",
   "questions": [
     {
-      "question": "comment afficher une interface graphique linux depuis un container docker sur la machine hôte",
+      "question": "comment lancer une interface graphique Linux dans un container Docker ?",
       "anchor": ""
     },
     {
-      "question": "xeyes qui suit le curseur dans un container",
+      "question": "xeyes dans un container Docker, est-ce possible ?",
       "anchor": "a-first-look"
     },
     {
-      "question": "quel rôle jouent $DISPLAY et le montage de /tmp/.X11-unix pour le partage d'affichage",
+      "question": "pourquoi une application graphique dans un container peut s'afficher sur la machine hôte ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "commande xhost + et docker build pour lancer xeyes",
+      "question": "comment créer une image Docker pour xeyes ?",
       "anchor": "creating-our-own-xeyes-docker-image"
     },
     {
-      "question": "dockerfile firefox et commande pour démarrer le navigateur avec gui",
+      "question": "comment installer Firefox dans un container Docker ?",
       "anchor": "creating-our-own-firefox-docker-image"
     },
     {
-      "question": "comment créer et exécuter chrome dans un container docker avec affichage natif",
+      "question": "comment démarrer Firefox depuis Docker sous Windows avec WSL2 ?",
+      "anchor": "creating-our-own-firefox-docker-image"
+    },
+    {
+      "question": "comment créer une image Docker pour Chrome ?",
       "anchor": "creating-our-own-chrome-docker-image"
     },
     {
-      "question": "image docker gimp et lancement de l'interface dans une fenêtre hôte",
+      "question": "comment lancer Chrome dans un container Docker ?",
+      "anchor": "creating-our-own-chrome-docker-image"
+    },
+    {
+      "question": "comment créer une image Docker pour GIMP ?",
+      "anchor": "creating-our-own-gimp-docker-image"
+    },
+    {
+      "question": "comment lancer GIMP dans un container Docker ?",
       "anchor": "creating-our-own-gimp-docker-image"
     }
   ]

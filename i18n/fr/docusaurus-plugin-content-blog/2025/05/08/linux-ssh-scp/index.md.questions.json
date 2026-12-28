@@ -1,65 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:32:12.161Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:47:52.309Z",
+  "durationMs": 22082,
   "source": "index.md",
-  "sourceHash": "74222488b13d169d723942d1ab3ea4071b0f4d1e",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "ouvrir une session ssh directement depuis microsoft terminal",
-      "anchor": "running-ssh-from-microsoft-terminal",
-      "reason": "not answered: Only recommends Microsoft Terminal; no command or steps to open SSH session.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "explorer les commandes ssh avancées pour gérer plusieurs hôtes",
-      "anchor": "going-further",
-      "reason": "not answered: Only links to other articles; no advanced multi-host commands explained.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:27:53.777Z",
-    "articleHash": "7113fa2902cc73d442cf5ee606c11db6bb2df610",
-    "questionsHash": "0da2a3c5b8734afb",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "74222488b13d169d723942d1ab3ea4071b0f4d1e",
   "questions": [
     {
-      "question": "comment se connecter à un serveur linux sans mot de passe ssh",
+      "question": "comment lancer un terminal SSH sans avoir à taper mon mot de passe à chaque connexion ?",
       "anchor": ""
     },
     {
-      "question": "commande pour générer une clé ssh ed25519 sur son poste",
+      "question": "authentification SSH sans mot de passe, par où commencer ?",
+      "anchor": "tldr"
+    },
+    {
+      "question": "comment mettre en place une connexion SSH sans mot de passe vers un serveur Linux ?",
+      "anchor": "in-depth"
+    },
+    {
+      "question": "comment créer une paire de clés SSH sur mon ordinateur ?",
       "anchor": "1-creating-the-ssh-key"
     },
     {
-      "question": "utiliser ssh-copy-id pour déployer sa clé publique sur un hôte distant",
+      "question": "comment copier ma clé publique SSH sur le serveur distant ?",
       "anchor": "2-copying-the-key"
     },
     {
-      "question": "se connecter à un serveur linux avec ssh sans être invité au mot de passe",
+      "question": "comment supprimer une ancienne clé SSH autorisée sur le serveur ?",
       "anchor": "3-connect-to-the-server"
     },
     {
-      "question": "scp transférer un fichier local vers un serveur distant en précisant la clé privée",
+      "question": "comment copier un fichier de mon ordinateur vers un serveur distant avec scp ?",
       "anchor": "copying-files-from-your-host-to-the-server"
     },
     {
-      "question": "télécharger un fichier depuis un serveur linux vers sa machine locale via scp",
+      "question": "comment copier un fichier depuis un serveur distant vers mon ordinateur ?",
       "anchor": "copy-files-from-the-server-to-your-host"
     },
     {
-      "question": "scp copier un répertoire entier d'un serveur distant vers son poste en mode récursif",
+      "question": "comment copier un dossier entier vers ou depuis un serveur avec scp ?",
       "anchor": "copying-folders"
     },
     {
-      "question": "configurer des alias de connexion ssh dans le fichier ~/.ssh/config",
+      "question": "comment lancer ssh depuis Microsoft Terminal ?",
+      "anchor": "running-ssh-from-microsoft-terminal"
+    },
+    {
+      "question": "comment configurer le fichier config SSH pour me connecter avec un alias ?",
       "anchor": "using-the-config-file"
     }
   ]

@@ -1,66 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:39:13.818Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:41:16.755Z",
+  "durationMs": 16032,
   "source": "index.md",
-  "sourceHash": "48221db45c981b65b11c93e0b647909c1663aea9",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "intégrer la comparaison .env dans le workflow git",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a passing suggestion to paste before commit; no git integration shown.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "automatiser la vérification de .env.example avant commit",
-      "anchor": "conclusion",
-      "reason": "not answered: No automation steps (hooks, CI) provided; only a manual suggestion.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:45:54.866Z",
-    "articleHash": "eea608f0d623693d2020f627650e31871ac54b9c",
-    "questionsHash": "a9217855bbc72d1c",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "48221db45c981b65b11c93e0b647909c1663aea9",
   "questions": [
     {
-      "question": ".env et .env.example désynchronisés comment les comparer",
+      "question": "Pourquoi ça fonctionne sur ma machine mais casse chez un collègue à cause des fichiers .env ?",
+      "anchor": ""
+    },
+    {
+      "question": "comparer deux fichiers .env dans la console Linux",
+      "anchor": ""
+    },
+    {
+      "question": "comment lire la sortie quand une variable n'existe que dans .env ?",
       "anchor": "the-one-liner-and-its-output"
     },
     {
-      "question": "commande linux pour vérifier les variables d'environnement manquantes",
+      "question": "que signifie le marqueur quand la même clé a deux valeurs différentes dans .env et .env.example ?",
       "anchor": "the-one-liner-and-its-output"
     },
     {
-      "question": "commande bash diff grep sort pour comparer .env",
-      "anchor": "the-one-liner-and-its-output"
-    },
-    {
-      "question": "comment lire la sortie de la comparaison de deux .env dans le terminal",
-      "anchor": "the-one-liner-and-its-output"
-    },
-    {
-      "question": "ignorer commentaires et ordre des lignes avec diff sous linux",
+      "question": "pourquoi un simple diff ne suffit pas pour comparer des fichiers .env ?",
       "anchor": "why-plain-diff-isnt-enough"
     },
     {
-      "question": "filtrer une variable précise lors d'un diff de .env",
+      "question": "comment ignorer les commentaires et les lignes vides lors d'une comparaison de .env ?",
       "anchor": "why-plain-diff-isnt-enough"
     },
     {
-      "question": "créer deux fichiers .env différents pour tester la commande",
+      "question": "comment comparer des .env sans tenir compte de l'ordre des lignes ?",
+      "anchor": "why-plain-diff-isnt-enough"
+    },
+    {
+      "question": "comment créer un test avec deux fichiers .env divergents ?",
       "anchor": "reproduce-it"
     },
     {
-      "question": "ajouter une clé dans .env et vérifier la sortie de diff",
+      "question": "comment lancer la commande de comparaison sur .env et .env.example ?",
       "anchor": "reproduce-it"
+    },
+    {
+      "question": "comment mettre à jour .env.example après avoir ajouté une variable dans .env ?",
+      "anchor": "conclusion"
     }
   ]
 }

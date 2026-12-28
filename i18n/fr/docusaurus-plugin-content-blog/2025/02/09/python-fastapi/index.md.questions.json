@@ -1,54 +1,47 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:39:47.118Z",
-  "durationMs": 127325,
+  "think": "medium",
+  "generated": "2026-12-28T11:53:54.212Z",
+  "durationMs": 19583,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "f6113c7ec809ef26e2ae82415c418086389d4653",
   "questions": [
     {
-      "question": "créer première API JSON Python avec FastAPI et Docker en une minute, sans rien installer sur le host",
+      "question": "installer FastAPI avec Docker pour créer ma première API JSON en une minute",
       "anchor": ""
     },
     {
-      "question": "pourquoi FastAPI transforme une fonction Python en endpoint HTTP sans configuration de serveur à écrire ?",
+      "question": "pourquoi FastAPI transforme une simple fonction Python en endpoint HTTP sans configurer de serveur",
       "anchor": "why-it-works"
     },
     {
-      "question": "quels fichiers créer pour démarrer une API FastAPI dans Docker, et dans quel dossier ?",
+      "question": "comment créer ma première API FastAPI qui retourne une réponse JSON",
       "anchor": "creating-our-first-api"
     },
     {
-      "question": "comment définir une route GET qui retourne un objet JSON avec FastAPI ?",
-      "anchor": "creating-our-first-api"
-    },
-    {
-      "question": "docker build -t python-fastapi . && docker run -p 82:82 python-fastapi",
+      "question": "comment lancer mon API FastAPI avec Docker et vérifier qu'elle répond",
       "anchor": "running-our-api"
     },
     {
-      "question": "où consulter la documentation Swagger générée automatiquement, sur http://127.0.0.1:82/docs ?",
+      "question": "comment accéder à la documentation Swagger et ReDoc générée automatiquement par FastAPI",
       "anchor": "automated-documentation-of-your-api"
     },
     {
-      "question": "ReDoc FastAPI : comment ouvrir la doc alternative sur /redoc au lieu de /docs ?",
-      "anchor": "automated-documentation-of-your-api"
-    },
-    {
-      "question": "comment créer un générateur de blagues FastAPI qui renvoie une blague au hasard ou une blague précise ?",
+      "question": "comment créer un générateur de blagues avec FastAPI qui renvoie une blague au hasard",
       "anchor": "lets-play---creating-a-joke-generator"
     },
     {
-      "question": "docker run -v .:/app ne rafraîchit pas mon main.py : comment recréer l'image Docker pour activer le hot reload avec Uvicorn ?",
+      "question": "mon hot-reload Docker ne rafraîchit pas mon API FastAPI, comment mettre à jour l'image pour le corriger",
       "anchor": "recreating-the-docker-image-for-hot-reload-skip-this-if-docker-run--v-app-already-refreshed-for-you"
     },
     {
-      "question": "comment tester le générateur de blagues terminé dans le navigateur ?",
+      "question": "comment demander une blague précise à mon générateur de blagues FastAPI",
       "anchor": "our-joke-generator"
     },
     {
-      "question": "que découvrir ensuite avec FastAPI après le Hello World et la documentation auto-générée ?",
+      "question": "que peut-on faire avec FastAPI au-delà d'une simple route de test",
       "anchor": "discover-fastapi"
     }
   ]

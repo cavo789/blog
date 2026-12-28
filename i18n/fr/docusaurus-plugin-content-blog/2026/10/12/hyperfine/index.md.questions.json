@@ -1,55 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:38:28.424Z",
-  "durationMs": 45123,
+  "think": "medium",
+  "generated": "2026-12-28T11:05:56.931Z",
+  "durationMs": 15087,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "e1203c48f45c6a32c852bf84aa0cd60bbbdb171a",
   "questions": [
     {
-      "question": "Comment savoir si une commande est vraiment plus rapide qu'une autre, avec des chiffres sur le temps et la mémoire plutôt qu'une seule mesure ?",
+      "question": "comment mesurer le temps d'exécution d'une commande plusieurs fois pour obtenir des statistiques fiables ?",
       "anchor": ""
     },
     {
-      "question": "hyperfine premier benchmark : 'grep -r \"TODO\" .' contre 'git grep \"TODO\"' ?",
+      "question": "comment lancer un premier benchmark pour comparer deux commandes avec hyperfine ?",
       "anchor": "a-first-benchmark"
     },
     {
-      "question": "Comment installer hyperfine 2.0 sur Ubuntu 24.04 ou Debian 13 avec hyperfine-musl_2.0.0_amd64.deb, vu que apt ne donne que la 1.18 / 1.19 ?",
+      "question": "installer hyperfine sur Debian ou Ubuntu",
       "anchor": "install"
     },
     {
-      "question": "À quoi sert --warmup dans hyperfine, et combien de runs de warmup mettre pour ignorer les caches disque froids du premier run ?",
+      "question": "comment ignorer les premiers runs lents dus aux caches froids avec hyperfine ?",
       "anchor": "warmup-runs"
     },
     {
-      "question": "hyperfine --runs 3 pour un docker build lent, et --min-runs 20 dans quel cas ?",
+      "question": "comment limiter le nombre de mesures pour un build Docker lent avec hyperfine ?",
       "anchor": "controlling-run-count"
     },
     {
-      "question": "hyperfine refuse 'seq 100 | sort' avec unquoted shell syntax, comment forcer l'exécution via shell avec --shell=default ?",
+      "question": "pourquoi hyperfine refuse-t-il une commande contenant un pipe ?",
       "anchor": "no-shell-by-default"
     },
     {
-      "question": "exporter hyperfine en Markdown / CSV / JSON ?",
+      "question": "comment benchmarker une commande avec des entrées différentes à chaque run ?",
+      "anchor": "benchmarking-with-variable-inputs"
+    },
+    {
+      "question": "comment exécuter une commande de préparation avant chaque mesure avec hyperfine ?",
+      "anchor": "prepare-and-cleanup"
+    },
+    {
+      "question": "comment exporter les résultats d'hyperfine en CSV ?",
       "anchor": "exporting-results"
     },
     {
-      "question": "Avec hyperfine, 'rg \"TODO\"' est-il vraiment plus rapide que 'grep -r \"TODO\" .' sur un repo ?",
+      "question": "grep est-il vraiment plus lent que ripgrep pour chercher dans un dépôt ?",
       "anchor": "grep-vs-ripgrep--is-the-hype-justified"
     },
     {
-      "question": "Comment comparer deux stratégies de build Docker avec hyperfine pour savoir laquelle est réellement plus rapide ?",
+      "question": "comment comparer deux stratégies de build Docker avec hyperfine ?",
       "anchor": "two-docker-build-strategies"
     },
     {
-      "question": "Comment interpréter la sortie hyperfine : moyenne, écart-type, min, max et comparaison relative à la première commande ?",
-      "anchor": "interpreting-the-output"
-    },
-    {
-      "question": "hyperfine vs time : pourquoi time ne suffit pas pour un benchmark fiable ?",
-      "anchor": "hyperfine-vs-time"
+      "question": "comment mesurer le temps de démarrage de bash et de zsh ?",
+      "anchor": "shell-startup-time"
     }
   ]
 }

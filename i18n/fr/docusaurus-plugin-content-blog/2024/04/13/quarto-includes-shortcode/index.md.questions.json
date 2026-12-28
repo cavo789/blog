@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:37:13.255Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:24:48.327Z",
+  "durationMs": 22453,
   "source": "index.md",
-  "sourceHash": "55d11c8ff76b039e4ac06f44a6d011a1340c63ec",
-  "durationMs": 99247,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:16:50.643Z",
-    "articleHash": "6054b1f1d223eba7a36a648a513e47c5ee09fe06",
-    "questionsHash": "43219b084dbdd22d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "55d11c8ff76b039e4ac06f44a6d011a1340c63ec",
   "questions": [
     {
-      "question": "Comment découper un long document Quarto en plusieurs fichiers markdown ?",
+      "question": "découper un long document Quarto en plusieurs petits fichiers Markdown",
       "anchor": ""
     },
     {
-      "question": "Organiser un projet Quarto avec des fichiers externes",
+      "question": "comment simplifier l'écriture d'un long document Quarto en le séparant en plusieurs fichiers ?",
       "anchor": ""
     },
     {
-      "question": "quarto diviser document long fichiers externes",
+      "question": "quand préférer le short code includes à Mustache templating dans Quarto ?",
       "anchor": ""
     },
     {
-      "question": "syntaxe include quarto chemin relatif",
+      "question": "comment inclure un fichier dans un document Quarto avec le short code includes ?",
       "anchor": "includes-tag"
     },
     {
-      "question": "Comment écrire un include dans un fichier .qmd ?",
+      "question": "comment créer un fichier principal Quarto qui référence des fichiers à inclure ?",
       "anchor": "includes-tag"
     },
     {
-      "question": "quarto short code includes path syntax",
+      "question": "quel chemin indiquer pour inclure un fichier avec le tag includes ?",
       "anchor": "includes-tag"
     },
     {
-      "question": "Inclure un fichier externe dans un document Quarto",
+      "question": "le tag includes de Quarto fonctionne-t-il avec un chemin relatif ?",
       "anchor": "includes-tag"
     },
     {
-      "question": "rendu final des fichiers inclus quarto",
+      "question": "que se passe-t-il lors du rendu d'un document Quarto qui utilise includes ?",
       "anchor": "result"
     },
     {
-      "question": "Comment Quarto fusionne-t-il les fichiers lors du build ?",
+      "question": "comment lancer le rendu d'un document Quarto avec des fichiers inclus ?",
       "anchor": "result"
     },
     {
-      "question": "Est-ce que l'extension du fichier inclus change le traitement dans quarto ?",
+      "question": "quelle extension utiliser pour les fichiers inclus dans Quarto, .md ou .qmd ?",
       "anchor": "result"
     }
   ]

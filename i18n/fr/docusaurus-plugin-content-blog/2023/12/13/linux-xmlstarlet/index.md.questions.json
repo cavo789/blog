@@ -1,57 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:02:31.848Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:55:04.200Z",
+  "durationMs": 14425,
   "source": "index.md",
-  "sourceHash": "da6338d72bc968cc6a95832799f13a2029f85979",
-  "durationMs": 143993,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "utiliser `xmlstarlet` en pipe dans un script bash pour automatiser le traitement XML",
-      "anchor": "conclusion",
-      "reason": "not answered: Mentionné en passant, aucun exemple de script bash concret.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:21:40.676Z",
-    "articleHash": "250395a55ef084e5213d0d7f76bcc956f1829382",
-    "questionsHash": "47ce887bed65a41c",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "da6338d72bc968cc6a95832799f13a2029f85979",
   "questions": [
     {
-      "question": "`xmlstarlet` est-il l'équivalent CLI de `jq` pour le XML sous Linux ?",
+      "question": "xmlstarlet équivalent de jq pour le XML en ligne de commande",
       "anchor": ""
     },
     {
-      "question": "`xmlstarlet sel` extraire une valeur précise d'un XML minifié",
+      "question": "comment extraire le titre d'un livre depuis un fichier XML en ligne de commande",
       "anchor": "a-wall-of-xml-in-one-word-out"
     },
     {
-      "question": "rendre un fichier XML sur une seule ligne plus lisible avec `xmlstarlet format`",
+      "question": "filtrer des nœuds XML par attribut avec une expression XPath",
+      "anchor": "a-wall-of-xml-in-one-word-out"
+    },
+    {
+      "question": "comment embellir un fichier XML tout sur une seule ligne",
       "anchor": "beautifying-the-file"
     },
     {
-      "question": "tester `xmlstarlet` dans un container Docker jetable sans rien installer sur la machine",
+      "question": "formater un XML minifié pour le rendre lisible",
+      "anchor": "beautifying-the-file"
+    },
+    {
+      "question": "lancer xmlstarlet dans un container Docker jetable sans l'installer",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "vérifier si `xmlstarlet` est déjà présent sur le système avec `--version`",
+      "question": "installer xmlstarlet sur Linux",
       "anchor": "installing-xmlstarlet"
     },
     {
-      "question": "configurer un fichier de test local pour exécuter les exemples `xmlstarlet`",
+      "question": "comment vérifier si xmlstarlet est déjà installé",
+      "anchor": "installing-xmlstarlet"
+    },
+    {
+      "question": "créer un fichier XML de test pour essayer xmlstarlet",
       "anchor": "lets-play"
     },
     {
-      "question": "comment fonctionne le préfixe `//` dans une expression XPath ?",
+      "question": "comment lire une expression XPath pour naviguer dans un arbre XML",
       "anchor": "understanding-the-xpath-expression"
+    },
+    {
+      "question": "récupérer tous les titres d'un fichier XML avec XPath",
+      "anchor": "understanding-the-xpath-expression"
+    },
+    {
+      "question": "utiliser xmlstarlet dans un script shell",
+      "anchor": "conclusion"
     }
   ]
 }

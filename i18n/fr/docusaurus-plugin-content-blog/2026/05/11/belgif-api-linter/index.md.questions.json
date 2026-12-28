@@ -1,59 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:12:29.378Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:20:09.381Z",
+  "durationMs": 16208,
   "source": "index.md",
-  "sourceHash": "9d3408ffd2998780fe6ca450f7e94f97b4d15a2a",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:22:32.205Z",
-    "articleHash": "643a51615e9e688e6c9ead4fed08617a65b0cbb3",
-    "questionsHash": "6aec83c58229b89a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "9d3408ffd2998780fe6ca450f7e94f97b4d15a2a",
   "questions": [
     {
-      "question": "comment valider le schéma openapi de fastapi avec les standards belgif sous docker",
+      "question": "comment valider le schéma OpenAPI de mon API FastAPI face aux standards REST Belgif ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment lancer le linter Belgif pour vérifier un fichier OpenAPI ?",
       "anchor": "seeing-the-linter-run"
     },
     {
-      "question": "docker compose run belgif-lint masquer les warnings inutiles",
-      "anchor": "seeing-the-linter-run"
+      "question": "quels sont les standards REST Belgif pour les API du secteur public belge ?",
+      "anchor": "belgif-standards"
     },
     {
-      "question": "commande pour générer la structure de projet dummy fastapi belgif",
+      "question": "comment créer une application FastAPI bidon pour tester le linter Belgif ?",
       "anchor": "installation--create-a-dummy-application"
     },
     {
-      "question": "astuces fastapi pour éviter les conflits de génération de schéma openapi",
+      "question": "comment installer le linter Belgif dans un container Docker ?",
+      "anchor": "adding-the-belgif-linter"
+    },
+    {
+      "question": "comment configurer FastAPI pour générer un schéma OpenAPI conforme à Belgif ?",
       "anchor": "fastapi-tips"
     },
     {
-      "question": "oas-tags comment structurer les tags dans le schéma openapi fastapi",
+      "question": "comment gérer les tags OpenAPI pour passer la validation Belgif oas-tags ?",
       "anchor": "oas-tags---managing-tags"
     },
     {
-      "question": "oas-contra pourquoi éviter openapi 3.1 dans le schéma fastapi",
+      "question": "oas-contra : pourquoi OpenAPI 3.1 n'est pas encore accepté par Belgif ?",
       "anchor": "oas-contra---dont-use-openapi-31-yet"
     },
     {
-      "question": "oas-descr supprimer la propriété title du schéma openapi fastapi",
+      "question": "comment supprimer la propriété title du schéma OpenAPI généré par FastAPI ?",
       "anchor": "oas-descr---title-property-has-to-be-removed"
     },
     {
-      "question": "oas-comp appliquer la notation UpperCamelCase aux noms de composants fastapi",
+      "question": "comment mettre à jour les noms de composants en UpperCamelCase pour Belgif ?",
       "anchor": "oas-comp---component-names-should-use-uppercamelcase-notation"
     },
     {
-      "question": "openapi-opid forcer le lowerCamelCase sur operationId dans fastapi",
+      "question": "comment nommer les operationId en lowerCamelCase ?",
       "anchor": "openapi-opid---lowercamelcase-for-operationid"
     },
     {
-      "question": "script openapi.py pour corriger automatiquement les violations du schéma",
+      "question": "à quoi sert l'utilitaire openapi.py pour corriger les erreurs Belgif ?",
       "anchor": "the-openapipy-helper"
     }
   ]

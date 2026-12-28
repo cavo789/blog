@@ -1,63 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:56:29.690Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:04:49.974Z",
+  "durationMs": 14303,
   "source": "index.md",
-  "sourceHash": "0ceed04969c7619a684322b07c9e095bd970322f",
-  "durationMs": 134922,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "volumes Docker pour rendre les données persistantes",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article; no volume configuration given.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "alternative navigateur pour les GUI Docker sans serveur X",
-      "anchor": "",
-      "reason": "not answered: Only a link to another article; no browser method explained.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:55:03.120Z",
-    "articleHash": "af63af1ecabc785bb24028f983189d3e6a36a724",
-    "questionsHash": "e4a6b0de2047adff",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "0ceed04969c7619a684322b07c9e095bd970322f",
   "questions": [
     {
-      "question": "comment lancer un bureau Lubuntu complet dans Docker sur Windows",
+      "question": "installer Lubuntu dans Docker sous Windows",
       "anchor": ""
     },
     {
-      "question": "à quoi ressemble le bureau Lubuntu une fois le conteneur démarré",
+      "question": "comment lancer une interface graphique Lubuntu dans un container Docker sans machine virtuelle ?",
+      "anchor": ""
+    },
+    {
+      "question": "quel bureau obtient-on en affichant Lubuntu Desktop depuis Docker sur Windows ?",
       "anchor": "result"
     },
     {
-      "question": "mécanisme X Server pour afficher le rendu Docker sous Windows",
+      "question": "pourquoi le rendu graphique d'un container Docker s'affiche-t-il sur l'hôte Windows ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Dockerfile Lubuntu Desktop contenu exact",
+      "question": "créer le Dockerfile d'une image Lubuntu Desktop",
       "anchor": "step-1---create-the-dockerfile"
     },
     {
-      "question": "configuration VcXsrv et écran noir au lancement",
+      "question": "comment construire l'image Lubuntu à partir d'un Dockerfile ?",
+      "anchor": "step-1---create-the-dockerfile"
+    },
+    {
+      "question": "installer VcXsrv sous Windows pour Docker",
       "anchor": "step-2---install-windows-x-server"
     },
     {
-      "question": "commande docker run pour démarrer le bureau et délai d'attente",
+      "question": "comment configurer VcXsrv pour afficher le bureau Lubuntu ?",
+      "anchor": "step-2---install-windows-x-server"
+    },
+    {
+      "question": "démarrer le container Lubuntu une fois l'image construite",
       "anchor": "step-3---start-the-container"
     },
     {
-      "question": "bug d'affichage avec un deuxième écran sous VcXsrv",
+      "question": "combien de temps attendre avant de voir le bureau Lubuntu au premier démarrage ?",
       "anchor": "step-3---start-the-container"
+    },
+    {
+      "question": "Lubuntu dans Docker est-il vraiment jetable sans toucher à la machine hôte ?",
+      "anchor": "conclusion"
     }
   ]
 }

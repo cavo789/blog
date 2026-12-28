@@ -1,61 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T02:16:35.932Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:16:49.709Z",
+  "durationMs": 18167,
   "source": "index.md",
-  "sourceHash": "3a205bc133227983864c37fa8173a331f09f11db",
-  "durationMs": 132823,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:28:25.400Z",
-    "articleHash": "be1c00fc33688862d3bb8effd6957bd02f615059",
-    "questionsHash": "f2d646f405d7379a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "3a205bc133227983864c37fa8173a331f09f11db",
   "questions": [
     {
-      "question": "Comment utiliser git worktree pour travailler sur deux branches simultanément sans stasher ?",
+      "question": "travailler sur deux branches git en même temps sans stash",
       "anchor": ""
     },
     {
-      "question": "git stash fait perdre le contexte des fichiers ouverts et des containers Docker comment éviter",
+      "question": "comment éviter de perdre son contexte en passant d'une branch à une autre avec git stash ?",
+      "anchor": "the-stash-workflow-and-its-pain"
+    },
+    {
+      "question": "qu'est-ce qu'un git worktree et à quoi sert-il ?",
       "anchor": "what-git-worktree-does"
     },
     {
-      "question": "git worktree add créer un worktree sur une nouvelle branche depuis main",
+      "question": "comment créer un worktree pour une branch différente dans un dossier séparé ?",
       "anchor": "add-a-worktree"
     },
     {
-      "question": "git worktree list afficher tous les worktrees actifs d'un repository",
+      "question": "comment lister tous les worktrees d'un dépôt git ?",
       "anchor": "list-all-worktrees"
     },
     {
-      "question": "garder les stacks Docker en route pendant un hotfix en parallèle",
-      "anchor": "docker--worktrees-each-branch-gets-its-own-stack"
+      "question": "comment supprimer un worktree sans supprimer sa branch ?",
+      "anchor": "remove-a-worktree"
     },
     {
-      "question": "Étape par étape comment corriger un bug en production sans quitter sa branche de feature ?",
-      "anchor": "the-hotfix-scenario-step-by-step"
-    },
-    {
-      "question": "Une branche peut-elle être checkoutée dans plusieurs worktrees en même temps ?",
+      "question": "pourquoi git refuse de checkout une branch déjà utilisée dans un autre worktree ?",
       "anchor": "one-constraint-a-branch-can-only-be-in-one-worktree-at-a-time"
     },
     {
-      "question": "fonction zsh pour naviguer rapidement entre les worktrees git",
+      "question": "comment lancer une stack Docker différente pour chaque branch avec git worktree ?",
+      "anchor": "docker--worktrees-each-branch-gets-its-own-stack"
+    },
+    {
+      "question": "comment naviguer rapidement entre plusieurs worktrees sous ZSH ?",
       "anchor": "a-zsh-function-to-navigate-between-worktrees"
     },
     {
-      "question": "Comment ouvrir un worktree git directement dans VS Code ?",
+      "question": "comment ouvrir un worktree dans VS Code ?",
       "anchor": "worktrees-work-with-vs-code"
     },
     {
-      "question": "git worktree remove supprimer un worktree obsolète sans toucher à la branche",
-      "anchor": "remove-a-worktree"
+      "question": "comment nettoyer les worktrees obsolètes d'un dépôt ?",
+      "anchor": "prune-stale-worktrees"
     }
   ]
 }

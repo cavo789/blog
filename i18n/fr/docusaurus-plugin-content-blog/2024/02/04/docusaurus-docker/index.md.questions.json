@@ -1,50 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:31:55.557Z",
-  "durationMs": 53157,
+  "think": "medium",
+  "generated": "2026-12-28T12:37:57.411Z",
+  "durationMs": 17899,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "f805250419e3c5f6344a5999c70ade982e9bb203",
   "questions": [
     {
-      "question": "Comment faire tourner Docusaurus avec Docker sans installer Node.js, npm ni yarn en local ?",
+      "question": "installer Docusaurus avec Docker sans Node.js en local",
       "anchor": ""
     },
     {
-      "question": "docker compose up --detach --build Docusaurus : site accessible sur le port 3000 avec juste trois fichiers",
+      "question": "faire tourner Docusaurus avec Docker à partir de trois fichiers seulement",
       "anchor": "three-files-one-command"
     },
     {
-      "question": "Pourquoi enregistrer un fichier Markdown dans VS Code rafraîchit la page quand Docusaurus tourne dans Docker ?",
+      "question": "pourquoi le rechargement à chaud fonctionne quand Docusaurus tourne dans un container",
       "anchor": "why-it-works"
     },
     {
-      "question": "Quels sont les trois fichiers à préparer dans un dossier vide pour créer sa propre image Docusaurus ?",
+      "question": "comment créer une image Docker Docusaurus sur mesure",
       "anchor": "create-your-own-docusaurus-image"
     },
     {
-      "question": "Comment écrire un Dockerfile de 7 lignes pour lancer Docusaurus avec Docker ?",
+      "question": "créer un fichier Dockerfile pour Docusaurus",
       "anchor": "create-a-dockerfile-file"
     },
     {
-      "question": "Pourquoi exclure node_modules du contexte de build avec .dockerignore pour Docusaurus ?",
+      "question": "que doit contenir un fichier .dockerignore pour éviter de copier node_modules dans l'image Docusaurus",
       "anchor": "create-a-dockerignore-file"
     },
     {
-      "question": "Comment monter un dossier de ma machine dans le container Docusaurus avec compose.yaml ?",
+      "question": "comment configurer un fichier compose.yaml pour synchroniser le dossier blog avec le container",
       "anchor": "create-a-composeyaml-file"
     },
     {
-      "question": "Comment créer trois articles de blog Markdown de test dans le dossier blog de Docusaurus ?",
+      "question": "créer quelques articles de blog simples en Markdown pour tester Docusaurus",
       "anchor": "create-simple-blog-items"
     },
     {
-      "question": "À quoi sert chaque ligne du Dockerfile Docusaurus, ligne par ligne ?",
+      "question": "comment lancer Docusaurus avec Docker",
+      "anchor": "run-docusaurus"
+    },
+    {
+      "question": "comprendre un Dockerfile Docusaurus ligne par ligne",
       "anchor": "under-the-hood--the-dockerfile-line-by-line-skip-this-if-you-just-want-it-running"
     },
     {
-      "question": "Comment arrêter et redémarrer Docusaurus lancé avec docker compose ?",
+      "question": "comment arrêter Docusaurus lancé avec Docker",
       "anchor": "stop-and-restart"
     }
   ]

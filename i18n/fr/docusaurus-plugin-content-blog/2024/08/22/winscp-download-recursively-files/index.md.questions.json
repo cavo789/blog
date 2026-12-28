@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-20T16:49:27.459Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:11:00.470Z",
+  "durationMs": 14000,
   "source": "index.md",
-  "sourceHash": "ed5f00180174d36232827f8ece5c2adb8ec6aeaf",
-  "durationMs": 111947,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:42:41.559Z",
-    "articleHash": "3a333ad825b40ef5bf27302fe5a49439fea872ae",
-    "questionsHash": "98f5f5afa137eaa1",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "ed5f00180174d36232827f8ece5c2adb8ec6aeaf",
   "questions": [
     {
-      "question": "télécharger récursivement fichiers .php serveur FTP WinSCP",
+      "question": "télécharger récursivement des fichiers d'une extension donnée avec WinSCP",
+      "anchor": ""
+    },
+    {
+      "question": "comment récupérer tous les fichiers PHP d'un serveur FTP en local avec WinSCP ?",
+      "anchor": ""
+    },
+    {
+      "question": "WinSCP script pour télécharger seulement certains fichiers sur un serveur FTP/SFTP ?",
+      "anchor": ""
+    },
+    {
+      "question": "créer un script WinSCP pour télécharger récursivement les fichiers d'une extension donnée",
       "anchor": "the-script"
     },
     {
-      "question": "Script WinSCP pour récupérer automatiquement une extension précise sur SFTP",
+      "question": "exemple de script WinSCP pour télécharger tous les fichiers d'un dossier distant et de ses sous-dossiers",
       "anchor": "the-script"
     },
     {
-      "question": "Automatiser le téléchargement de fichiers par type d'extension via WinSCP",
+      "question": "comment filtrer les fichiers par extension dans un script WinSCP ?",
       "anchor": "the-script"
     },
     {
-      "question": "Quelle est la syntaxe du script WinSCP pour filtrer par extension lors d'un téléchargement récursif ?",
-      "anchor": "the-script"
-    },
-    {
-      "question": "Exemple de code WinSCP pour télécharger uniquement les fichiers .php d'un dossier distant",
-      "anchor": "the-script"
-    },
-    {
-      "question": "Comment structurer un script WinSCP qui cible une extension spécifique ?",
-      "anchor": "the-script"
-    },
-    {
-      "question": "exécuter script WinSCP depuis invite de commandes DOS",
+      "question": "configurer un script WinSCP avec mon dossier local et mon dossier distant",
       "anchor": "how-to-use"
     },
     {
-      "question": "Modifier les variables du script WinSCP : chemin local, identifiants et extension cible",
+      "question": "comment lancer un script WinSCP depuis une session DOS ?",
       "anchor": "how-to-use"
     },
     {
-      "question": "Lancer winscp.com en ligne de commande pour télécharger des fichiers récursivement",
+      "question": "modifier le nom d'utilisateur, le mot de passe et l'host dans un script WinSCP",
       "anchor": "how-to-use"
     },
     {
-      "question": "Configuration du script WinSCP : quels paramètres modifier pour FTP ou SFTP ?",
+      "question": "changer l'extension à télécharger dans le script WinSCP fourni",
       "anchor": "how-to-use"
     }
   ]

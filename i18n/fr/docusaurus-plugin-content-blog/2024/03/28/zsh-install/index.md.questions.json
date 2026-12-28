@@ -1,59 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T10:26:49.760Z",
-  "durationMs": 99949,
+  "think": "medium",
+  "generated": "2026-12-28T12:29:30.680Z",
+  "durationMs": 24895,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "c24e59e3a64375524d7a1661cea69f0373714d0a",
   "questions": [
     {
-      "question": "Zsh remplace-t-il Bash comme shell sous Linux ?",
+      "question": "installer Oh-My-ZSH sous Linux",
       "anchor": ""
     },
     {
-      "question": "qu'affiche le prompt Powerlevel10k quand on est dans un repo Git ?",
+      "question": "comment voir la branche Git et les modifications en attente directement dans le prompt ?",
       "anchor": "where-were-going"
     },
     {
-      "question": "quels alias et fonctions Oh-My-ZSH apporte dès l'installation, sans configuration ?",
+      "question": "quels alias Oh-My-Zsh sont disponibles dès l'installation, sans rien configurer ?",
       "anchor": "why-its-worth-the-ten-minutes"
     },
     {
-      "question": "comment lancer le container zsh-demo avec docker run --rm -it zsh-demo ?",
+      "question": "comment lancer un container Docker jetable pour tester Oh-My-Zsh sans changer mon shell ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "installer Oh-My-ZSH sur Linux",
+      "question": "comment changer de shell par défaut vers Zsh ?",
       "anchor": "installation"
     },
     {
-      "question": "mettre à jour les paquets avec sudo apt-get update",
-      "anchor": "installation"
-    },
-    {
-      "question": "comment passer Zsh en shell par défaut avec chsh -s /usr/bin/zsh ?",
-      "anchor": "installation"
-    },
-    {
-      "question": "comment configurer Powerlevel10k sans affichage du nom d'utilisateur et de la machine dans le prompt ?",
+      "question": "comment configurer Powerlevel10k pour Oh-My-ZSH ?",
       "anchor": "powerlevel10k"
     },
     {
-      "question": "comment créer un dossier avec take en une seule commande ?",
+      "question": "comment masquer le nom d'utilisateur et le nom de la machine dans Powerlevel10k ?",
+      "anchor": "powerlevel10k"
+    },
+    {
+      "question": "comment créer un dossier et m'y placer en une seule commande avec take ?",
       "anchor": "some-features-i-use-daily"
     },
     {
-      "question": "comment remonter de cinq dossiers parents d'un coup avec cd ...... ?",
+      "question": "comment remonter de plusieurs dossiers parents d'un coup ?",
       "anchor": "some-features-i-use-daily"
     },
     {
-      "question": "comment autocompléter les dossiers et les branches Git avec TAB sous Zsh ?",
-      "anchor": "some-features-i-use-daily"
-    },
-    {
-      "question": "comment supprimer Oh-My-ZSH de Linux ?",
+      "question": "comment supprimer Oh-My-ZSH de ma machine ?",
       "anchor": "uninstalling-oh-my-zsh"
+    },
+    {
+      "question": "comment booster mon terminal Linux avec Zsh et Powerlevel10k ?",
+      "anchor": ""
     }
   ]
 }

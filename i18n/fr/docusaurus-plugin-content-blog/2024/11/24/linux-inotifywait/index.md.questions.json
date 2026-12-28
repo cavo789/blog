@@ -1,66 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:14:11.706Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:02:04.263Z",
+  "durationMs": 17462,
   "source": "index.md",
-  "sourceHash": "bd7dbe4a10dc1c3ff244c11eeba20e8be55c7908",
-  "durationMs": 122845,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "docker compose up -d volume partagé script host container",
-      "anchor": "setting-up-the-demo-environment-optional--skip-if-you-already-have-python-and-a-folder-to-watch",
-      "reason": "not answered: Article uses docker run, not docker compose up -d",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Comment utiliser un compteur de fichiers comme barre de progression pour un script Python ?",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article, no explanation given",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:00:31.835Z",
-    "articleHash": "7b3616783ed86acac872453e8b4523e928a6fbe7",
-    "questionsHash": "6cd91cbe687da113",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "bd7dbe4a10dc1c3ff244c11eeba20e8be55c7908",
   "questions": [
     {
-      "question": "Comment obtenir un compteur de fichiers mis à jour en temps réel dans un dossier Linux ?",
+      "question": "compteur en continu du nombre de fichiers créés dans un dossier sous Linux",
       "anchor": ""
     },
     {
-      "question": "inotifywait surveiller répertoire fichiers créés bash",
-      "anchor": "creating-the-monitorsh-script"
+      "question": "comment surveiller un répertoire en temps réel avec inotifywait pour compter les nouveaux fichiers ?",
+      "anchor": ""
     },
     {
-      "question": "Quel ordre suivre pour lancer le script de monitoring et le générateur de fichiers dans deux terminaux ?",
+      "question": "comment lancer le script de monitoring dans un terminal séparé ?",
       "anchor": "running-the-scripts"
     },
     {
-      "question": "Comment monter un container Docker pour partager un dossier et un script Python avec l'hôte ?",
+      "question": "comment démarrer le script Python dans une seconde console ?",
+      "anchor": "running-the-scripts"
+    },
+    {
+      "question": "comment mettre en place un environnement Python de démo avec Docker ?",
       "anchor": "setting-up-the-demo-environment-optional--skip-if-you-already-have-python-and-a-folder-to-watch"
     },
     {
-      "question": "Quel est le code minimal pour un script Python qui génère des fichiers en boucle ?",
+      "question": "comment créer un container Docker qui partage un dossier de l'hôte ?",
+      "anchor": "setting-up-the-demo-environment-optional--skip-if-you-already-have-python-and-a-folder-to-watch"
+    },
+    {
+      "question": "comment créer un script Python simple qui génère des fichiers PDF ?",
       "anchor": "create-a-sample-python-script"
     },
     {
-      "question": "inotify-tools installation chmod +x monitor.sh inotifywait --help",
+      "question": "comment installer inotifywait sous Linux ?",
       "anchor": "creating-the-monitorsh-script"
     },
     {
-      "question": "Comment vérifier si inotifywait est installé et rendre le script monitor.sh exécutable ?",
+      "question": "comment créer un script Bash qui affiche le compte des fichiers créés en direct ?",
       "anchor": "creating-the-monitorsh-script"
     },
     {
-      "question": "inotifywait monitor dossier fichiers nouveaux bash script",
+      "question": "comment rendre le script monitor.sh exécutable ?",
       "anchor": "creating-the-monitorsh-script"
     }
   ]

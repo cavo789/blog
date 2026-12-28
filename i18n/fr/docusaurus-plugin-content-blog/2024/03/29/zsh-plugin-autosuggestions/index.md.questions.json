@@ -1,73 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:09:02.633Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:28:55.748Z",
+  "durationMs": 21674,
   "source": "index.md",
-  "sourceHash": "0784b154e51ded7cb2aa4796ac05e4318dd19b31",
-  "durationMs": 149416,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "quel plugin zsh propose des suggestions pour les hosts ssh",
-      "anchor": "conclusion",
-      "reason": "not answered: only a link to another article, no plugin name or details given",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:08:34.990Z",
-    "articleHash": "e43da71254196c120dbc0958b86490dade8398dd",
-    "questionsHash": "c64bb2cf5bdead1e",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "0784b154e51ded7cb2aa4796ac05e4318dd19b31",
   "questions": [
     {
-      "question": "comment activer les suggestions automatiques de commandes dans zsh",
-      "anchor": "installation"
+      "question": "plugin ZSH qui suggère des commandes depuis l'historique pendant que je tape",
+      "anchor": ""
     },
     {
-      "question": "quel plugin Oh-My-Zsh affiche l'historique en gris pendant la frappe",
+      "question": "comment accepter une suggestion affichée en gris dans le terminal ZSH",
       "anchor": "three-characters-and-the-command-is-already-there"
     },
     {
-      "question": "accepter une suggestion zsh avec TAB ou faire défiler avec les flèches",
+      "question": "comment naviguer entre plusieurs suggestions qui commencent par les mêmes lettres",
       "anchor": "three-characters-and-the-command-is-already-there"
     },
     {
-      "question": "comment naviguer entre les suggestions de commandes dans zsh-autosuggestions",
+      "question": "que se passe-t-il si j'ignore une suggestion dans ZSH",
       "anchor": "three-characters-and-the-command-is-already-there"
     },
     {
-      "question": "zsh-autosuggestions fonctionne-t-il sans index ni configuration",
+      "question": "d'où viennent les suggestions de zsh-autosuggestions",
       "anchor": "why-it-works"
     },
     {
-      "question": "pourquoi les suggestions de zsh s'améliorent-elles après plusieurs jours d'utilisation",
+      "question": "les suggestions de zsh-autosuggestions s'améliorent-elles avec le temps",
       "anchor": "why-it-works"
     },
     {
-      "question": "tester zsh-autosuggestions avec un container Docker et un historique pré-rempli",
+      "question": "comment lancer la démo Docker de zsh-autosuggestions sans Oh My Zsh installé",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "Dockerfile pour simuler une démo de zsh-autosuggestions",
+      "question": "comment créer un container jetable avec un historique pré-rempli pour tester les autosuggestions",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "ajouter zsh-autosuggestions à la liste des plugins de ~/.zshrc",
+      "question": "comment installer zsh-autosuggestions",
       "anchor": "installation"
     },
     {
-      "question": "quelles étapes pour cloner le repo et recharger zsh après l'installation",
+      "question": "configurer zsh-autosuggestions dans Oh My Zsh",
       "anchor": "installation"
     },
     {
-      "question": "comment l'historique shell impacte la pertinence des suggestions zsh",
-      "anchor": "why-it-works"
+      "question": "comment recharger ma configuration ZSH après avoir ajouté un plugin",
+      "anchor": "installation"
     }
   ]
 }

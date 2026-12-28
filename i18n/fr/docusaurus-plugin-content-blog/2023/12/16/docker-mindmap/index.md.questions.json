@@ -1,57 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:08:52.976Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:54:05.236Z",
+  "durationMs": 13765,
   "source": "index.md",
-  "sourceHash": "acab7257d751fbd53bae0a39aced953acd0dc8db",
-  "durationMs": 172267,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "quelles options json sont supportées pour configurer le rendu Markmap",
-      "anchor": "go-further",
-      "reason": "not answered: Article only links to external page; no options listed.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:23:13.504Z",
-    "articleHash": "ce371ec9b74af6b96b9f857e4b0d3a881322e119",
-    "questionsHash": "3ec30943d8850107",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "acab7257d751fbd53bae0a39aced953acd0dc8db",
   "questions": [
     {
-      "question": "comment générer une mind map interactive depuis du markdown avec Docker",
+      "question": "installer Markmap avec Docker",
+      "anchor": ""
+    },
+    {
+      "question": "transformer un plan Markdown en mind map interactive",
+      "anchor": ""
+    },
+    {
+      "question": "comment obtenir une mind map SVG zoomable et repliable depuis un simple fichier Markdown",
       "anchor": "what-comes-out"
     },
     {
-      "question": "mind map Markmap SVG interactive branches repliables et zoom",
-      "anchor": "what-comes-out"
-    },
-    {
-      "question": "syntaxe markdown pour mapper les titres en branches et les listes en feuilles",
+      "question": "quelle syntaxe Markdown utiliser pour les branches et les feuilles d'une mind map",
       "anchor": "and-here-is-the-text-that-produced-it"
     },
     {
-      "question": "commande Docker pour convertir un fichier markdown en HTML Markmap",
-      "anchor": "what-comes-out"
+      "question": "créer un fichier Markdown de mind map avec Markmap",
+      "anchor": "doing-it-on-your-machine"
     },
     {
-      "question": "Comment utiliser l'éditeur en ligne de Markmap sans installation locale ?",
+      "question": "lancer la conversion d'un fichier Markdown en page HTML avec Docker",
+      "anchor": "doing-it-on-your-machine"
+    },
+    {
+      "question": "comment ouvrir la mind map générée sous Windows avec WSL2",
+      "anchor": "doing-it-on-your-machine"
+    },
+    {
+      "question": "éditeur Markmap en ligne sans installer Docker",
       "anchor": "without-docker-in-your-browser"
     },
     {
-      "question": "versionner et comparer des mind maps markdown dans un éditeur de texte",
-      "anchor": "conclusion"
+      "question": "comment tester une mind map Markmap dans le navigateur sans créer de fichier",
+      "anchor": "without-docker-in-your-browser"
     },
     {
-      "question": "ouvrir le fichier HTML Markmap dans l'explorer Windows depuis WSL2",
-      "anchor": "doing-it-on-your-machine"
+      "question": "configurer les options d'une mind map Markmap en JSON",
+      "anchor": "go-further"
+    },
+    {
+      "question": "comment créer une mind map versionnable et éditable dans un éditeur de texte",
+      "anchor": "conclusion"
     }
   ]
 }

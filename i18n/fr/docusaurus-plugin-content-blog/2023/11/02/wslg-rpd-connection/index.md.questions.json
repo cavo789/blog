@@ -1,59 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T19:46:44.012Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:06:49.700Z",
+  "durationMs": 17249,
   "source": "index.md",
-  "sourceHash": "43b443916f85dca989f1a4c4c278ebd373784b78",
-  "durationMs": 223735,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Éditer ~/.xsession pour lancer xfce4-session automatiquement lors de la connexion xrdp",
-      "anchor": "get-the-desktop-environment",
-      "reason": "not answered: Article uses /etc/xrdp/startwm.sh, not ~/.xsession",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Alternative légère à un bureau complet sur WSL pour exécuter une seule application graphique",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article, no actual steps",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T11:59:37.061Z",
-    "articleHash": "b81280962418b06b2460ded4e9dd7162c82143f9",
-    "questionsHash": "7cebfc744ac9c556",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "43b443916f85dca989f1a4c4c278ebd373784b78",
   "questions": [
     {
-      "question": "Comment obtenir un vrai bureau graphique sur WSL2 Ubuntu au lieu de la console bash par défaut ?",
-      "anchor": "get-the-desktop-environment"
+      "question": "obtenir un bureau graphique complet dans WSL Ubuntu avec RDP",
+      "anchor": ""
     },
     {
-      "question": "RDP WSL2 bureau Xfce vs fenêtres isolées WSLg",
-      "anchor": "conclusion"
+      "question": "à quoi ressemble une session RDP vers WSL par rapport à la console bash par défaut ?",
+      "anchor": "what-an-rdp-session-into-wsl-actually-looks-like"
     },
     {
-      "question": "Installer xrdp sur Ubuntu et changer le port vers 3390 pour éviter le conflit 3389",
+      "question": "installer xrdp sur Ubuntu WSL",
       "anchor": "get-xrdp-running"
     },
     {
-      "question": "Se connecter à son instance WSL depuis Windows avec mstsc sur un port personnalisé",
+      "question": "comment démarrer le service xrdp après son installation ?",
+      "anchor": "get-xrdp-running"
+    },
+    {
+      "question": "comment changer le port d'écoute de xrdp quand le port par défaut est déjà occupé ?",
+      "anchor": "get-xrdp-running"
+    },
+    {
+      "question": "comment se connecter en RDP à une instance WSL Ubuntu depuis Windows ?",
       "anchor": "connect-from-windows"
     },
     {
-      "question": "Configurer la disposition du clavier en AZERTY dans la session distante WSL",
+      "question": "comment vérifier que xrdp est démarré avant de lancer la connexion depuis Windows ?",
+      "anchor": "connect-from-windows"
+    },
+    {
+      "question": "installer un environnement de bureau Xfce sur WSL",
+      "anchor": "get-the-desktop-environment"
+    },
+    {
+      "question": "comment configurer xrdp pour afficher le bureau Xfce au lieu d'une simple console ?",
+      "anchor": "get-the-desktop-environment"
+    },
+    {
+      "question": "comment configurer le clavier AZERTY dans une session RDP vers Ubuntu ?",
       "anchor": "set-your-keyboard"
     },
     {
-      "question": "Commande pour stopper xrdp et libérer les ressources quand on n'en a plus besoin",
-      "anchor": "get-the-desktop-environment"
+      "question": "WSLg seul ou RDP avec xrdp, quelle différence pour obtenir le bureau complet ?",
+      "anchor": "conclusion"
     }
   ]
 }

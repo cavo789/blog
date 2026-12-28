@@ -1,60 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-20T16:40:11.726Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:34:35.153Z",
+  "durationMs": 15573,
   "source": "index.md",
-  "sourceHash": "f1e56e58d619fabbb0b0df25b876e218988a9efa",
-  "durationMs": 96184,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:58:24.629Z",
-    "articleHash": "0980307cdb1df2b58cb89bcb0040f0ec59fac862",
-    "questionsHash": "f6e6443c740f7bdb",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f1e56e58d619fabbb0b0df25b876e218988a9efa",
   "questions": [
     {
-      "question": "appeler web service SOAP depuis Excel avec VBA",
+      "question": "Comment appeler un web service SOAP depuis Excel avec VBA ?",
       "anchor": ""
     },
     {
-      "question": "Comment valider un numéro de TVA européen via le service VIES dans Excel ?",
+      "question": "Comment valider un numéro de TVA européen avec le service VIES depuis Excel ?",
       "anchor": ""
     },
     {
-      "question": "fichier xml requête SOAP VIES exemple",
+      "question": "Comment créer le message XML de requête pour le web service VIES ?",
       "anchor": "create-the-xml-message"
     },
     {
-      "question": "Quel est le format XML attendu pour la validation TVA du service VIES ?",
+      "question": "Comment préparer un fichier XML avec des placeholders pour une requête SOAP ?",
       "anchor": "create-the-xml-message"
     },
     {
-      "question": "configurer classeur Excel et éditeur VBA pour appel SOAP",
+      "question": "Comment créer un classeur Excel pour envoyer une requête SOAP en VBA ?",
       "anchor": "create-the-excel-workbook"
     },
     {
-      "question": "Comment ajouter la référence MSXML dans l'éditeur Visual Basic d'Excel ?",
+      "question": "Comment lancer la sous-routine VBA qui affiche la réponse SOAP dans un nouveau classeur ?",
       "anchor": "create-the-excel-workbook"
     },
     {
-      "question": "substitution des placeholders dans le fichier xml via VBA",
+      "question": "Comment ajouter la référence nécessaire à l'envoi d'une requête SOAP dans l'éditeur Visual Basic ?",
+      "anchor": "create-the-excel-workbook"
+    },
+    {
+      "question": "Comment remplacer les placeholders du fichier XML par un pays et un numéro de TVA ?",
       "anchor": "about-placeholders"
     },
     {
-      "question": "Où modifier le code VBA pour injecter le numéro de TVA dans la requête ?",
+      "question": "Comment adapter les valeurs d'exemple des placeholders à mes propres données dans le code VBA ?",
       "anchor": "about-placeholders"
     },
     {
-      "question": "commande curl xmlstarlet requête SOAP VIES Linux",
+      "question": "Comment appeler le service VIES en ligne de commande Linux sans Excel ?",
       "anchor": "a-linux-command-line-version"
     },
     {
-      "question": "Comment utiliser curl et xmlstarlet pour tester le service VIES depuis un terminal ?",
+      "question": "Comment envoyer une requête SOAP avec curl depuis une console Linux ?",
       "anchor": "a-linux-command-line-version"
     }
   ]

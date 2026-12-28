@@ -1,60 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:06:06.506Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:35:32.152Z",
+  "durationMs": 18886,
   "source": "index.md",
-  "sourceHash": "097a1a0fae494c49cd723d697ab37c3ec99712ef",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:56:37.637Z",
-    "articleHash": "99e43fa08d44d266dd77bf0d00bc14d4bb893497",
-    "questionsHash": "8241aa32ca88ff69",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "097a1a0fae494c49cd723d697ab37c3ec99712ef",
   "questions": [
     {
-      "question": "comment récupérer l'email d'un compte github quand il est masqué ?",
+      "question": "comment trouver l'adresse email d'un utilisateur GitHub quand elle n'est pas publique sur son profil",
       "anchor": ""
     },
     {
-      "question": "github email lookup outil en ligne",
-      "anchor": "using-web-interface"
-    },
-    {
-      "question": "astuce pour contacter un dev github sans passer par une issue",
+      "question": "comment contacter un utilisateur GitHub sans ouvrir d'issue sur un repository",
       "anchor": ""
     },
     {
-      "question": "copier coller le nom github dans un outil web pour avoir l'email",
+      "question": "trouver l'email d'un compte GitHub avec un outil web",
       "anchor": "using-web-interface"
     },
     {
-      "question": "github email finder site tiers",
+      "question": "comment récupérer les emails associés à un nom d'utilisateur GitHub en ligne",
       "anchor": "using-web-interface"
     },
     {
-      "question": "url events github pour récupérer l'email",
+      "question": "comment récupérer l'email d'un utilisateur GitHub via l'API publique",
       "anchor": "using-parametrized-url"
     },
     {
-      "question": "filtre jq pour récupérer l'email des events github",
+      "question": "comment filtrer une réponse JSON de l'API GitHub pour en extraire les emails",
       "anchor": "using-parametrized-url"
     },
     {
-      "question": "champ json des events github contenant l'email",
-      "anchor": "using-parametrized-url"
-    },
-    {
-      "question": "suffixe .patch url commit github",
+      "question": "comment trouver l'email d'un auteur à partir d'un de ses commits",
       "anchor": "based-on-a-last-commit"
     },
     {
-      "question": "afficher email auteur commit github",
+      "question": "comment voir l'adresse email associée à un commit GitHub public",
       "anchor": "based-on-a-last-commit"
+    },
+    {
+      "question": "comment trouver le dernier commit d'un repository GitHub public",
+      "anchor": "based-on-a-last-commit"
+    },
+    {
+      "question": "comment savoir si un utilisateur GitHub a caché son adresse email",
+      "anchor": ""
     }
   ]
 }

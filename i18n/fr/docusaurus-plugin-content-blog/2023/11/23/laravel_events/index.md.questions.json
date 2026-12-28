@@ -1,57 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:14:23.316Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:01:49.647Z",
+  "durationMs": 15815,
   "source": "index.md",
-  "sourceHash": "9ed50ed23766957eacc04ef24237926473a3350e",
-  "durationMs": 113165,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "implémenter le pattern event listener en PHP pur sans framework",
-      "anchor": "the-same-idea-outside-laravel",
-      "reason": "not answered: Only mentions League\\Event with a link; no implementation shown.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:08:29.925Z",
-    "articleHash": "7068f9eb0d8c06e7fbcac5b9cfac1b2175639858",
-    "questionsHash": "51a475ba2114c0e3",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "9ed50ed23766957eacc04ef24237926473a3350e",
   "questions": [
     {
-      "question": "comment découpler son code avec les events et listeners de Laravel",
+      "question": "à quoi servent les events et les listeners dans Laravel ?",
       "anchor": ""
     },
     {
-      "question": "ajouter une fonctionnalité sans modifier le controller qui déclenche l'event",
+      "question": "comment découpler le code avec les events Laravel ?",
+      "anchor": ""
+    },
+    {
+      "question": "que se passe-t-il si on retire le listener branché sur un event Laravel ?",
       "anchor": "what-an-event-actually-buys-you"
     },
     {
-      "question": "comment le listener reçoit et modifie l'objet transporté par un event Laravel ?",
+      "question": "comment ajouter une fonctionnalité sans modifier le code qui déclenche l'event ?",
+      "anchor": "what-an-event-actually-buys-you"
+    },
+    {
+      "question": "comment un listener Laravel reçoit-il l'objet transporté par l'event ?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "comment créer un event Laravel avec son listener ?",
       "anchor": "building-it"
     },
     {
-      "question": "créer et brancher un event listener dans Laravel étape par étape",
+      "question": "comment configurer le câblage entre un event et son listener dans Laravel ?",
       "anchor": "building-it"
     },
     {
-      "question": "comment commenter un listener dans le fichier de câblage Laravel ?",
+      "question": "comment mettre à jour le nom d'un employé depuis un listener Laravel ?",
       "anchor": "building-it"
     },
     {
-      "question": "pourquoi les setters de l'event doivent être publics pour qu'un listener puisse modifier l'objet ?",
+      "question": "pourquoi un listener doit-il pouvoir accéder aux propriétés de l'event ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "comment les events facilitent l'ajout de fonctionnalités futures ?",
-      "anchor": "why-it-works"
+      "question": "comment faire en sorte qu'un listener ne modifie pas certaines propriétés de l'event ?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "comment reproduire le principe des events en PHP pur, sans Laravel ?",
+      "anchor": "the-same-idea-outside-laravel"
     }
   ]
 }

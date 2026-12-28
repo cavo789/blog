@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T02:02:20.361Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:18:45.165Z",
+  "durationMs": 20831,
   "source": "index.md",
-  "sourceHash": "c80e5c11f4176c92450ce7ee39f5c429e8905115",
-  "durationMs": 184008,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:25:00.265Z",
-    "articleHash": "e22a20522ff213edc604f42971bacf56c26ddc70",
-    "questionsHash": "5ce1a038fd345155",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "c80e5c11f4176c92450ce7ee39f5c429e8905115",
   "questions": [
     {
-      "question": "comment réduire la consommation de tokens dans Claude Code",
+      "question": "comment optimiser la consommation de tokens dans Claude Code",
       "anchor": ""
     },
     {
-      "question": "limiter le contexte envoyé à Claude Code",
+      "question": "comment réduire le contexte de Claude Code pendant une session",
       "anchor": "reducing-context"
     },
     {
-      "question": "quel modèle Claude Code consomme le moins de tokens",
+      "question": "quel modèle choisir dans Claude Code pour consommer moins de tokens",
       "anchor": "model-choice"
     },
     {
-      "question": "optimiser le fichier CLAUDE.md pour économiser des tokens",
+      "question": "comment configurer le fichier CLAUDE.md pour limiter les tokens",
       "anchor": "claudemd-file"
     },
     {
-      "question": "configurer les règles de récupération des données",
+      "question": "comment limiter la lecture de fichiers entiers par Claude Code",
       "anchor": "data-fetching-rules"
     },
     {
-      "question": "activer le mode de sortie agressif dans Claude Code",
+      "question": "comment activer un mode de sortie plus court dans Claude Code",
       "anchor": "output-mode"
     },
     {
-      "question": "ne recevoir que les diffs lors de la génération de code",
+      "question": "comment éviter que Claude Code renvoie tout le fichier à chaque modification de code",
       "anchor": "code-generation"
     },
     {
-      "question": "travailler aux heures creuses pour économiser son quota Claude Code",
+      "question": "heures creuses ou heures de pointe Claude Code, quand le quota dure plus longtemps",
       "anchor": "off-peak-and-peak-hours"
     },
     {
-      "question": "astuce bonus pour économiser des tokens sans installer de dépendances",
-      "anchor": "if-you-dont-want-to-install-caveman"
+      "question": "comment installer caveman pour Claude Code",
+      "anchor": "extra"
     },
     {
-      "question": "alternative à caveman pour Claude Code",
+      "question": "comment créer une alternative à caveman sans l'installer en collant un prompt dans Claude Code",
       "anchor": "if-you-dont-want-to-install-caveman"
     }
   ]

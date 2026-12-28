@@ -1,60 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:21:39.604Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:29:09.012Z",
+  "durationMs": 25004,
   "source": "index.md",
-  "sourceHash": "f302f93833e3c22dcc4995ce0699a18af61335ee",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "adapter la configuration ssh à un autre fournisseur d'hébergement",
-      "anchor": "more-demos",
-      "reason": "not answered: Article renvoie vers la documentation du fournisseur, ne détaille pas l'adaptation.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:05:40.512Z",
-    "articleHash": "3db2750ddc0163a119cb8ac1a1c1fcc419f5a6be",
-    "questionsHash": "37ee06a9da7407b5",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "f302f93833e3c22dcc4995ce0699a18af61335ee",
   "questions": [
     {
-      "question": "comment configurer une connexion ssh sans mot de passe via un alias",
-      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
+      "question": "comment configurer SSH pour se connecter à un serveur d'hébergement sans saisir de mot de passe ?",
+      "anchor": ""
     },
     {
-      "question": "connexion ssh en une commande sans saisie de mot de passe",
+      "question": "comment démarrer une session SSH en une seule commande grâce à un alias ?",
       "anchor": "the-result"
     },
     {
-      "question": "pourquoi la clé publique ssh supprime la demande de mot de passe",
+      "question": "pourquoi l'authentification par clé publique SSH fonctionne sans mot de passe ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "où trouver le port ssh et le nom d'utilisateur sur le tableau de bord PlanetHoster",
+      "question": "comment installer SSH pour se connecter à PlanetHoster ?",
       "anchor": "installation"
     },
     {
-      "question": "ssh -p 5022 john_doe@node30-eu.n0c.com tester la connexion et éviter le blocage ip",
+      "question": "où retrouver les informations de connexion SSH dans le tableau de bord PlanetHoster ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "comment lancer une première connexion SSH manuelle avec un mot de passe ?",
       "anchor": "first-just-try-with-a-manual-ssh-connection"
     },
     {
-      "question": "générer et copier clé publique ssh pour PlanetHoster",
+      "question": "comment créer une clé SSH pour se connecter à PlanetHoster ?",
       "anchor": "create-an-ssh-key-to-connect-to-planethoster"
     },
     {
-      "question": "que faire si ssh timeout ou ip blacklistée après plusieurs tentatives",
-      "anchor": "first-just-try-with-a-manual-ssh-connection"
+      "question": "comment copier ma clé publique SSH sur le serveur d'hébergement ?",
+      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
     },
     {
-      "question": "valider le bon fonctionnement de l'alias ssh en une commande",
-      "anchor": "the-result"
+      "question": "comment créer un alias SSH pour raccourcir la commande de connexion ?",
+      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
+    },
+    {
+      "question": "comment débloquer une adresse IP bloquée après plusieurs échecs de connexion SSH ?",
+      "anchor": "troubleshooting--tips"
+    },
+    {
+      "question": "combien de temps attendre avant de réessayer après un blocage d'IP sur SSH ?",
+      "anchor": "troubleshooting--tips"
     }
   ]
 }

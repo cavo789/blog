@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:12:15.267Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:28:24.038Z",
+  "durationMs": 16586,
   "source": "index.md",
-  "sourceHash": "63ba797a90e70d0309fc39ba8fcb2bf343d9c900",
-  "durationMs": 159382,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:09:28.759Z",
-    "articleHash": "8b0dc82ad57a67928876bf069ace0b4a47ab65f7",
-    "questionsHash": "f944e92cf15e4674",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "63ba797a90e70d0309fc39ba8fcb2bf343d9c900",
   "questions": [
     {
-      "question": "zsh coloration commandes vert rouge pendant frappe",
+      "question": "Comment faire pour que Zsh colore les commandes en vert ou rouge pendant que je tape ?",
+      "anchor": ""
+    },
+    {
+      "question": "À quoi sert le plugin zsh-syntax-highlighting ?",
+      "anchor": ""
+    },
+    {
+      "question": "Pourquoi une commande mal écrite passe en rouge avant d'appuyer sur Entrée dans Zsh ?",
       "anchor": "what-syntax-highlighting-looks-like"
     },
     {
-      "question": "pourquoi ma commande zsh passe-t-elle au rouge avant que j'appuie sur enter ?",
+      "question": "Comment vérifier qu'une commande Zsh existe sans l'exécuter ?",
       "anchor": "what-syntax-highlighting-looks-like"
     },
     {
-      "question": "zsh syntax highlighting détection erreur saisie pendant frappe",
-      "anchor": "what-syntax-highlighting-looks-like"
-    },
-    {
-      "question": "zsh-syntax-highlighting nécessite-t-il une config ou des alias",
+      "question": "Faut-il écrire une configuration pour utiliser zsh-syntax-highlighting ?",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "recharger zsh après ajout plugin syntax highlighting",
-      "anchor": "installation"
-    },
-    {
-      "question": "docker build syntax-demo tester coloration zsh sans config",
+      "question": "Comment tester la coloration syntaxique de Zsh avec Docker sans modifier ma machine ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "cloner zsh-syntax-highlighting oh my zsh plugins .zshrc",
+      "question": "Comment lancer la démo Docker de zsh-syntax-highlighting ?",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "Comment installer zsh-syntax-highlighting ?",
       "anchor": "installation"
     },
     {
-      "question": "comment ajouter zsh-syntax-highlighting à la liste des plugins oh my zsh ?",
+      "question": "Comment configurer zsh-syntax-highlighting avec Oh My Zsh ?",
       "anchor": "installation"
     },
     {
-      "question": "zsh-autosuggestions compagnon naturel zsh-syntax-highlighting",
-      "anchor": "conclusion"
-    },
-    {
-      "question": "quelle est la différence entre la coloration syntaxique et les suggestions dans zsh ?",
+      "question": "Quelle est la différence entre zsh-syntax-highlighting et les autosuggestions Zsh ?",
       "anchor": "conclusion"
     }
   ]

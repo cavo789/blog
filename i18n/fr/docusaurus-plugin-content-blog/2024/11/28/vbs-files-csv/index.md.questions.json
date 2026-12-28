@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:19:08.663Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:01:35.980Z",
+  "durationMs": 16553,
   "source": "index.md",
-  "sourceHash": "347efe2de1fd395b707d2653567bd4ac49ec839d",
-  "durationMs": 263617,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "utiliser le CSV généré par VBScript dans Excel ou Pandas pour analyser les fichiers",
-      "anchor": "",
-      "reason": "not answered: Only mentions the possibility; Pandas details are on a linked page.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:01:28.937Z",
-    "articleHash": "6fcb1547cc9f007e9edac7c506845b3817694989",
-    "questionsHash": "aa84cc06b5c39dc9",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "347efe2de1fd395b707d2653567bd4ac49ec839d",
   "questions": [
     {
-      "question": "comment exporter la liste des fichiers d'un dossier Windows en CSV avec un script",
+      "question": "comment générer un CSV de tous les fichiers d'un dossier Windows avec VBScript ?",
       "anchor": ""
     },
     {
-      "question": "VBScript extraire taille dates modification accès création et propriétaire fichiers CSV",
+      "question": "lister les fichiers d'un dossier et de ses sous-dossiers au format CSV",
       "anchor": ""
     },
     {
-      "question": "exécuter un script VBScript depuis DOS avec cscript pour générer le listing",
+      "question": "comment obtenir la taille, la date de modification et le propriétaire de chaque fichier d'un dossier ?",
       "anchor": ""
     },
     {
-      "question": "enregistrer le code source dans un fichier .vbs et le lancer",
+      "question": "créer un fichier CSV à partir du contenu d'un dossier avec VBScript",
       "anchor": ""
     },
     {
-      "question": "modifier le nom du fichier CSV de sortie dans le script VBScript",
+      "question": "comment parcourir récursivement un dossier Windows avec un script VBS ?",
       "anchor": ""
     },
     {
-      "question": "script windows pour récupérer chemin nom type et taille de tous les fichiers en CSV",
+      "question": "lancer un script VBScript pour inventorier les fichiers d'un dossier",
       "anchor": ""
     },
     {
-      "question": "commande exacte pour lancer un VBScript de listing de répertoire",
+      "question": "comment récupérer le chemin, le nom et le type de chaque fichier dans un fichier CSV ?",
       "anchor": ""
     },
     {
-      "question": "VBScript parcourir sous dossiers et exporter les métadonnées des fichiers",
+      "question": "exporter la liste des fichiers d'un dossier vers Excel avec VBScript",
       "anchor": ""
     },
     {
-      "question": "comment remplacer un script DOS par un VBScript pour lister les fichiers en CSV",
+      "question": "comment générer un inventaire de fichiers avec les dates de création, d'accès et de modification ?",
+      "anchor": ""
+    },
+    {
+      "question": "script VBS pour lister les fichiers d'un dossier à analyser avec Pandas",
       "anchor": ""
     }
   ]

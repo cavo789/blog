@@ -1,60 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:27:30.445Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:28:07.355Z",
+  "durationMs": 17931,
   "source": "index.md",
-  "sourceHash": "f16a6d953fd80bda27caf6a672e38cd376dfd57b",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "basculer le focus entre les panneaux divisés rapidement",
-      "anchor": "keyboard-shortcuts-to-manage-panes",
-      "reason": "not answered: No shortcut for switching focus between panes is mentioned.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:07:24.722Z",
-    "articleHash": "cbac8a5f47cf453efcfc6e1e7d87ba5cb6701dbb",
-    "questionsHash": "9e12fe355ea79639",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f16a6d953fd80bda27caf6a672e38cd376dfd57b",
   "questions": [
     {
-      "question": "comment diviser les panneaux dans Windows Terminal pour faire du multitâche avec WSL",
+      "question": "installer Windows Terminal",
       "anchor": ""
     },
     {
-      "question": "ouvrir settings.json depuis le menu Windows Terminal",
+      "question": "comment configurer Windows Terminal pour un multitâche avec des panneaux divisés",
+      "anchor": ""
+    },
+    {
+      "question": "comment ouvrir les paramètres de Windows Terminal",
       "anchor": "open-windows-terminal-settings"
     },
     {
-      "question": "créer un nouveau profil avec une ligne de commande en dur pour diviser l'écran",
+      "question": "comment ouvrir le fichier JSON de Windows Terminal",
+      "anchor": "open-windows-terminal-settings"
+    },
+    {
+      "question": "créer un profil Windows Terminal avec trois panneaux divisés",
       "anchor": "create-a-new-profile-and-hardcode-the-command-line"
     },
     {
-      "question": "configurer un profil workspace en réutilisant des profils existants",
+      "question": "comment ajouter un quatrième panneau à un profil Windows Terminal",
+      "anchor": "create-a-new-profile-and-hardcode-the-command-line"
+    },
+    {
+      "question": "créer un profil workspace en réutilisant des profils existants",
       "anchor": "create-a-workspace-profile-and-reuse-existing-profiles"
     },
     {
-      "question": "activer le zoom sur un panneau spécifique dans Windows Terminal",
+      "question": "comment réutiliser un profil masqué dans un workspace Windows Terminal",
+      "anchor": "create-a-workspace-profile-and-reuse-existing-profiles"
+    },
+    {
+      "question": "comment zoomer sur un panneau dans Windows Terminal",
       "anchor": "toggle-zoom-for-a-pane"
     },
     {
-      "question": "quels raccourcis clavier utiliser pour gérer les panneaux divisés",
+      "question": "raccourcis clavier pour gérer les panneaux dans Windows Terminal",
       "anchor": "keyboard-shortcuts-to-manage-panes"
     },
     {
-      "question": "diffuser la saisie vers plusieurs panneaux en même temps",
+      "question": "comment lancer la même commande dans tous les panneaux en même temps",
       "anchor": "control-panel-actions"
     },
     {
-      "question": "disposer quatre panneaux en quadrants dans un seul profil Windows Terminal",
-      "anchor": "create-a-new-profile-and-hardcode-the-command-line"
+      "question": "que permet le panneau de contrôle de Windows Terminal",
+      "anchor": "control-panel-actions"
     }
   ]
 }

@@ -1,58 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:48:08.194Z",
-  "durationMs": 34128,
+  "think": "medium",
+  "generated": "2026-12-28T11:15:56.184Z",
+  "durationMs": 16466,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "44ee36b0c6d5a3b71ca737d467e905319645c449",
   "questions": [
     {
-      "question": "easter eggs cachés blog docusaurus suricate",
+      "question": "comment ajouter des easter eggs discrets sur un site Docusaurus sans gêner la lecture",
       "anchor": ""
     },
     {
-      "question": "comment insérer un ascii art en commentaire html juste après le doctype avec un plugin docusaurus",
+      "question": "comment créer un commentaire en ASCII art dans le source HTML d'une page Docusaurus",
       "anchor": "1-the-one-that-started-it-all-an-ascii-art-meerkat-in-the-page-source"
     },
     {
-      "question": "console.log stylisé %c docusaurus",
+      "question": "comment afficher un message stylé en console.log pour les visiteurs des DevTools",
       "anchor": "2-a-consolelog-wink-for-devtools-visitors"
     },
     {
-      "question": "page 404 messages aléatoires docusaurus react",
+      "question": "comment afficher des messages 404 aléatoires et humoristiques sur Docusaurus",
       "anchor": "3-a-404-page-with-a-sense-of-humor"
     },
     {
-      "question": "code konami react easter egg sprite",
+      "question": "comment créer un easter egg déclenché par le code Konami dans React",
       "anchor": "4-the-star-of-the-show-a-konami-code-easter-egg"
     },
     {
-      "question": "composant react hook keydown konami code",
+      "question": "comment configurer un composant React pour détecter la séquence du code Konami",
       "anchor": "the-component"
     },
     {
-      "question": "bug répétition de touche keydown handler konami code",
+      "question": "pourquoi le code Konami se déclenche mal quand on maintient une touche appuyée",
       "anchor": "the-bug-that-nearly-killed-the-fun"
     },
     {
-      "question": "code konami clavier azerty incompatibilité javascript",
+      "question": "pourquoi le code Konami ne fonctionne pas sur un clavier AZERTY",
       "anchor": "the-bug-a-real-user-found-that-automated-testing-missed"
     },
     {
-      "question": "comment changer le titre et la favicon quand l'utilisateur quitte l'onglet",
+      "question": "comment changer le titre et le favicon quand l'utilisateur quitte l'onglet",
       "anchor": "5-tab-away-easter-egg-title-and-favicon-swap"
     },
     {
-      "question": "en-tête http personnalisé docusaurus plugin",
+      "question": "comment ajouter un en-tête HTTP personnalisé sur un site Docusaurus",
       "anchor": "6-a-wink-in-the-http-headers"
     },
     {
-      "question": "@media print docusaurus easter egg",
+      "question": "comment cacher un easter egg dans la feuille de style d'impression",
       "anchor": "7-print-stylesheet-easter-egg"
     },
     {
-      "question": "commentaire caché sitemap.xml docusaurus",
+      "question": "comment ajouter un commentaire caché dans sitemap.xml",
       "anchor": "8-sitemapxml-gets-a-comment-too"
     }
   ]

@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:11:44.731Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:53:41.437Z",
+  "durationMs": 19761,
   "source": "index.md",
-  "sourceHash": "004ff0740510dcbe7ae1de2bf0342ecd229dd995",
-  "durationMs": 138519,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Structurer mes scripts Bash avec une bannière et une fonction de logging",
-      "anchor": "",
-      "reason": "not answered: Logging function is only a link to another article, not shown here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:23:56.536Z",
-    "articleHash": "ef3601032ed6c5103b6b203d31d6440a7c033bf9",
-    "questionsHash": "d56f011c1a54d3f6",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "004ff0740510dcbe7ae1de2bf0342ecd229dd995",
   "questions": [
     {
-      "question": "Comment afficher une bannière ascii art dans un script Bash ?",
+      "question": "ajouter une bannière ASCII art à un script Bash",
       "anchor": ""
     },
     {
-      "question": "bannière ascii art terminal bash",
+      "question": "comment créer une bannière ASCII art pour mes scripts Bash ?",
       "anchor": ""
     },
     {
-      "question": "Intégrer un en-tête visuel au début de mes scripts Bash",
+      "question": "comment afficher une bannière en haut d'un script Bash ?",
       "anchor": ""
     },
     {
-      "question": "utiliser patorjk taag pour créer des bannières shell",
+      "question": "quel outil gratuit pour générer de l'ASCII art pour un script Bash ?",
       "anchor": ""
     },
     {
-      "question": "Afficher du contenu stylisé en haut de la console linux",
+      "question": "comment intégrer une bannière ASCII art générée avec patorjk dans un script Bash ?",
       "anchor": ""
     },
     {
-      "question": "exemple code bannière ascii bash",
+      "question": "à quoi ressemble une bannière ASCII art dans un terminal Bash ?",
       "anchor": ""
     },
     {
-      "question": "générer du ascii art pour l'affichage terminal",
+      "question": "comment personnaliser l'aspect visuel d'un script Bash avec une bannière ?",
       "anchor": ""
     },
     {
-      "question": "Comment personnaliser le début de mes scripts Bash ?",
+      "question": "comment donner un impact visuel plus fort à un script Bash ?",
       "anchor": ""
     },
     {
-      "question": "afficher logo texte bash patorjk taag",
+      "question": "bannière ASCII art script Bash patorjk",
+      "anchor": ""
+    },
+    {
+      "question": "comment mettre une bannière ASCII art en début de script Bash ?",
       "anchor": ""
     }
   ]

@@ -1,61 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T02:10:17.614Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:17:46.296Z",
+  "durationMs": 18094,
   "source": "index.md",
-  "sourceHash": "bf078190b8531d1e8a88e8fb9ca1f6be91f8c2ee",
-  "durationMs": 170235,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:26:42.668Z",
-    "articleHash": "78dfa2ca195ef84b0de5c46228b29b220f28ec05",
-    "questionsHash": "766d05093c6a6aeb",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "bf078190b8531d1e8a88e8fb9ca1f6be91f8c2ee",
   "questions": [
     {
-      "question": "Pourquoi utiliser delta à la place de less pour git diff ?",
+      "question": "comment rendre la sortie de git diff plus lisible avec de la coloration syntaxique ?",
       "anchor": ""
     },
     {
-      "question": "git diff sortie brute trop de bruit visuel",
-      "anchor": "before-and-after"
+      "question": "pourquoi une ligne modifiée dans git diff brut affiche toute la ligne en rouge et en vert ?",
+      "anchor": "a-changed-line-without-delta"
     },
     {
-      "question": "Comment delta met en évidence les mots modifiés ?",
+      "question": "comment delta met-il en évidence uniquement le mot modifié dans une ligne ?",
       "anchor": "the-same-line-with-delta"
     },
     {
-      "question": "tester delta sans installation avec docker",
+      "question": "delta remplace-t-il less comme pager pour git ?",
+      "anchor": "what-is-delta"
+    },
+    {
+      "question": "comment lancer la démo delta dans un container Docker ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "installer delta via le gestionnaire de paquets ou le binaire",
+      "question": "comment installer delta sur Linux ?",
       "anchor": "install"
     },
     {
-      "question": "configurer git core.pager delta dans le shell",
+      "question": "comment configurer git pour utiliser delta ?",
       "anchor": "configure-git-to-use-delta"
     },
     {
-      "question": "Comment activer la vue côte à côte avec delta ?",
+      "question": "comment activer la vue côte à côte dans delta ?",
       "anchor": "side-by-side-mode"
     },
     {
-      "question": "changer le thème de colorisation de delta",
+      "question": "comment changer le thème de delta ?",
       "anchor": "themes"
     },
     {
-      "question": "naviguer entre les hunks de diff avec delta",
+      "question": "comment naviguer d'un hunk à l'autre dans delta ?",
       "anchor": "navigation-between-hunks"
-    },
-    {
-      "question": "delta fonctionne avec git log et git show sans changer de commande",
-      "anchor": "delta-works-everywhere-git-does"
     }
   ]
 }

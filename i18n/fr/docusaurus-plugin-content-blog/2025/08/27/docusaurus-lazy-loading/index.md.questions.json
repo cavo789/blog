@@ -1,59 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:22:39.201Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:39:28.456Z",
+  "durationMs": 19292,
   "source": "index.md",
-  "sourceHash": "9d5fc7c7003f74ea46e4ec28664bb6e73031e3c7",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:44:53.168Z",
-    "articleHash": "ae74fefa4a7f310b052c663387f0b8ba5c52a0ff",
-    "questionsHash": "c3cffa973be4b7a6",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "9d5fc7c7003f74ea46e4ec28664bb6e73031e3c7",
   "questions": [
     {
-      "question": "docusaurus lazy loading images MDXComponents.js",
+      "question": "comment activer le lazy loading des images dans Docusaurus",
       "anchor": ""
     },
     {
-      "question": "comment activer le chargement différé des images dans Docusaurus sans plugin ?",
+      "question": "pourquoi toutes les images d'un article Docusaurus se chargent dès l'ouverture de la page",
       "anchor": ""
     },
     {
-      "question": "surcharger le rendu par défaut des balises img dans Docusaurus",
+      "question": "comment personnaliser le rendu des balises img générées depuis le Markdown",
       "anchor": ""
     },
     {
-      "question": "ajouter loading=\"lazy\" à toutes les images markdown sur un site Docusaurus",
+      "question": "créer le fichier de surcharge des composants dans un projet Docusaurus",
       "anchor": ""
     },
     {
-      "question": "où intercepter la conversion markdown en html pour modifier les balises img ?",
+      "question": "comment configurer la surcharge des images sans créer de composant React",
       "anchor": ""
     },
     {
-      "question": "docusaurus personnaliser sortie images MDXComponents.js override",
+      "question": "comment appliquer des styles CSS personnalisés à toutes les images d'un site Docusaurus",
       "anchor": ""
     },
     {
-      "question": "comment forcer le lazy loading des images en mode dev et build Docusaurus ?",
+      "question": "comment intercepter la conversion du Markdown en HTML pour les images",
       "anchor": ""
     },
     {
-      "question": "modifier le comportement des balises <img> dans Docusaurus via MDXComponents",
+      "question": "la surcharge des balises img fonctionne-t-elle aussi lors de la génération statique du site",
       "anchor": ""
     },
     {
-      "question": "vérifier que les images chargent en différé après modification de MDXComponents.js",
+      "question": "comment vérifier que le chargement différé des images est bien actif dans le navigateur",
       "anchor": ""
     },
     {
-      "question": "améliorer les performances images Docusaurus sans créer de composant complexe",
+      "question": "quand faut-il créer un vrai composant pour les images plutôt qu'une simple surcharge",
       "anchor": ""
     }
   ]

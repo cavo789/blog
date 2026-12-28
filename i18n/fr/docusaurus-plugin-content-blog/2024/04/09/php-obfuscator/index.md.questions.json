@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:31:56.230Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:25:40.402Z",
+  "durationMs": 16215,
   "source": "index.md",
-  "sourceHash": "877d7b03a4745d3d27ca7042a0b2614650a47a1b",
-  "durationMs": 176364,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:15:18.157Z",
-    "articleHash": "f2fa0cbcedc2efc57299ae67d03196e03dbc2819",
-    "questionsHash": "77c83f2fae7c8d72",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "8502265657cac3479d9f005d38ba4a5c23e9068b",
   "questions": [
     {
-      "question": "`php_obfuscator` protège-t-il vraiment le code PHP face à l'IA ?",
+      "question": "L'obfuscation protège-t-elle encore un code PHP propriétaire à l'ère de l'IA ?",
       "anchor": ""
     },
     {
-      "question": "est-ce que l'obfuscation de code propriétaire a encore un intérêt aujourd'hui",
+      "question": "Vaut-il encore la peine d'obfusquer son code PHP ?",
       "anchor": ""
     },
     {
-      "question": "Générer un jeu du pendu en PHP avec Gemini",
+      "question": "Comment créer un jeu du pendu en PHP avec Gemini ?",
       "anchor": "obtaining-a-previously-non-existent-code-ask-gemini"
     },
     {
-      "question": "comment exécuter un script PHP généré par l'IA sur son poste",
+      "question": "Générer un exemple de code PHP avec Gemini",
       "anchor": "obtaining-a-previously-non-existent-code-ask-gemini"
     },
     {
-      "question": "lancer le script PHP hangman créé par Gemini avec la commande `php`",
+      "question": "Comment lancer un script PHP en ligne de commande ?",
       "anchor": "obtaining-a-previously-non-existent-code-ask-gemini"
     },
     {
-      "question": "configurer `php_obfuscator.conf` pour remplacer les identifiants par des chaînes aléatoires",
+      "question": "Comment installer php_obfuscator ?",
       "anchor": "obfuscate"
     },
     {
-      "question": "`php_obfuscator` supprime les espaces et minifie le code PHP",
+      "question": "Comment obfusquer du code PHP ?",
       "anchor": "obfuscate"
     },
     {
-      "question": "comment générer `obfuscated.php` avec le script de l'auteur",
+      "question": "Comment rendre illisible un code PHP en renommant ses fonctions ?",
       "anchor": "obfuscate"
     },
     {
-      "question": "Copilot réécrit du code PHP obfusqué en version commentée et lisible",
+      "question": "Comment désobfusquer du code PHP avec Copilot ?",
       "anchor": "make-the-code-readable-again-ask-copilot"
     },
     {
-      "question": "comment demander à Copilot de désobfusquer un fichier PHP minifié",
+      "question": "Copilot arrive-t-il à rendre lisible à nouveau un code PHP obfusqué ?",
       "anchor": "make-the-code-readable-again-ask-copilot"
     }
   ]

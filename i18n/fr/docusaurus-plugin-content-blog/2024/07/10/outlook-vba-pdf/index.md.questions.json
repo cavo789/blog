@@ -1,61 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:30:20.511Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:17:00.647Z",
+  "durationMs": 15738,
   "source": "index.md",
-  "sourceHash": "e88ea36038ecaa8bae2817fecce79497f78f7d88",
-  "durationMs": 164864,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:30:45.974Z",
-    "articleHash": "47cd53ecec55391243169a7db9a1fd9340986c58",
-    "questionsHash": "2e4623a42d4b837e",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "e88ea36038ecaa8bae2817fecce79497f78f7d88",
   "questions": [
     {
-      "question": "Macro VBA Outlook pour exporter plusieurs emails sélectionnés en PDF",
+      "question": "enregistrer plusieurs emails Outlook en PDF sur disque dur",
       "anchor": ""
     },
     {
-      "question": "Comment sauvegarder automatiquement des messages Outlook en fichier PDF sur le disque ?",
+      "question": "comment créer une macro VBA pour exporter des emails Outlook en PDF",
       "anchor": ""
     },
     {
-      "question": "Fonctionnement de la macro : confirmation, choix du dossier et suppression après export",
+      "question": "comment enregistrer un seul email en PDF depuis Outlook avec une macro",
       "anchor": "result"
     },
     {
-      "question": "La macro génère-t-elle un PDF distinct pour chaque email sélectionné ?",
+      "question": "bouton personnalisé Outlook pour enregistrer les emails sélectionnés en PDF",
       "anchor": "result"
     },
     {
-      "question": "Outlook VBA PDF : faut-il la version bureau ou Office en ligne suffit ?",
+      "question": "une macro VBA Outlook pour exporter en PDF fonctionne-t-elle avec Office en ligne",
       "anchor": "prerequisites"
     },
     {
-      "question": "Word doit-il être installé pour que la macro VBA Outlook fonctionne correctement ?",
+      "question": "quels logiciels doivent être installés pour utiliser une macro VBA Outlook PDF",
       "anchor": "prerequisites"
     },
     {
-      "question": "Importer du code VBA GitHub dans l'éditeur Outlook avec ALT + F11",
+      "question": "comment installer une macro VBA dans Outlook pour enregistrer en PDF",
       "anchor": "installation-steps"
     },
     {
-      "question": "Personnaliser le Ribbon Outlook pour ajouter un bouton de macro VBA",
+      "question": "comment ajouter une macro VBA au ruban Outlook",
       "anchor": "installation-steps"
     },
     {
-      "question": "Choix du dossier de destination et format de nommage dans la macro Outlook",
+      "question": "comment configurer le bouton de la macro PDF dans Outlook",
+      "anchor": "installation-steps"
+    },
+    {
+      "question": "comment choisir le dossier de destination pour les PDF exportés depuis Outlook",
       "anchor": "the-folder-and-naming-dialogs"
     },
     {
-      "question": "La macro propose-t-elle de conserver le sujet du mail comme nom de fichier PDF ?",
-      "anchor": "result"
+      "question": "comment nommer les fichiers PDF à partir du sujet de l'email",
+      "anchor": "the-folder-and-naming-dialogs"
+    },
+    {
+      "question": "comment supprimer les emails d'Outlook après export en PDF",
+      "anchor": "the-folder-and-naming-dialogs"
     }
   ]
 }

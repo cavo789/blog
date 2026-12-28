@@ -1,57 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-20T16:44:01.258Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:26:59.197Z",
+  "durationMs": 13248,
   "source": "index.md",
-  "sourceHash": "c031d3556aba278a056e74fe817dae5a7581e4bd",
-  "durationMs": 199513,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Windows Terminal split panes affichage côte à côte",
-      "anchor": "going-further",
-      "reason": "not answered: Only links to another article; no split-pane instructions given here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:11:59.300Z",
-    "articleHash": "08323c1698f0653cd6936f12166cccdbe2a89598",
-    "questionsHash": "3b8de2f8b3873ba9",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "c031d3556aba278a056e74fe817dae5a7581e4bd",
   "questions": [
     {
-      "question": "Windows Terminal remplacer console DOS classique",
+      "question": "Windows Terminal, par où commencer pour personnaliser ses profils et ses onglets ?",
       "anchor": ""
     },
     {
-      "question": "Comment ajouter une image de fond à un profil dans settings.json ?",
+      "question": "comment personnaliser un profil Windows Terminal avec une image de fond ?",
       "anchor": "customize-your-profile"
     },
     {
-      "question": "installer Windows Terminal via Windows Store ou téléchargement manuel",
+      "question": "installer Windows Terminal sur une version de Windows antérieure à Windows 11",
       "anchor": "installation"
     },
     {
-      "question": "ajouter un profil Docker dans Windows Terminal en copiant un profil existant",
+      "question": "comment créer un nouveau profil Windows Terminal pour un container Docker ?",
       "anchor": "add-a-new-profile"
     },
     {
-      "question": "Comment définir le profil par défaut de Windows Terminal via le GUID ?",
+      "question": "ajouter un profil WSL pour ouvrir directement une distribution Ubuntu précise",
+      "anchor": "add-a-new-profile"
+    },
+    {
+      "question": "comment définir le profil par défaut dans Windows Terminal ?",
       "anchor": "set-the-default-profile"
     },
     {
-      "question": "Windows Terminal définir le dossier par défaut pour Ubuntu",
+      "question": "comment définir le dossier par défaut pour Ubuntu dans Windows Terminal ?",
       "anchor": "set-the-default-folder-for-ubuntu"
     },
     {
-      "question": "configurer l'ouverture de plusieurs onglets au démarrage de Windows Terminal",
+      "question": "comment ouvrir plusieurs onglets au démarrage de Windows Terminal ?",
       "anchor": "open-multiple-tabs-during-the-startup-process"
+    },
+    {
+      "question": "démarrer Windows Terminal avec un onglet Ubuntu et un onglet DOS déjà ouverts",
+      "anchor": "open-multiple-tabs-during-the-startup-process"
+    },
+    {
+      "question": "comment configurer Windows Terminal pour utiliser WSL et Docker dans des onglets séparés ?",
+      "anchor": ""
     }
   ]
 }

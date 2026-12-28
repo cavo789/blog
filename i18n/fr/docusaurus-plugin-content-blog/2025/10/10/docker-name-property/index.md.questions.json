@@ -1,50 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:18:18.976Z",
-  "durationMs": 55631,
+  "think": "medium",
+  "generated": "2026-12-28T11:34:53.231Z",
+  "durationMs": 25150,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "897663e18bcf830e3a0ae64665d89ece5973db4a",
   "questions": [
     {
-      "question": "J'ai une longue liste de containers sous Windows dans Docker Desktop, comment l'organiser ?",
+      "question": "comment regrouper mes containers Docker dans Docker Desktop",
       "anchor": ""
     },
     {
-      "question": "Comment regrouper Heimdall, Memos et Karakeep pour les distinguer de mes projets Docker ?",
+      "question": "comment mettre de l'ordre dans une longue liste de containers Docker Desktop",
       "anchor": ""
     },
     {
-      "question": "regrouper containers Docker Desktop entrée repliable vue compacte",
+      "question": "comment démarrer et arrêter plusieurs containers Docker en même temps",
       "anchor": ""
     },
     {
-      "question": "Où ajouter name: en haut de compose.yaml pour regrouper les services liés ?",
+      "question": "comment configurer le regroupement des services dans un fichier compose.yaml",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "name: fonctionne aussi avec docker-compose.yml ?",
+      "question": "comment lancer un projet avec docker compose pour voir ses containers regroupés dans Docker Desktop",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "Après docker compose up -d, pourquoi le regroupement n'apparaît que dans Docker Desktop et pas avec docker ps ?",
+      "question": "comment convertir une commande docker run en fichier compose.yaml",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "Le --name de docker run regroupe les containers ou nomme juste un seul container ?",
+      "question": "comment créer un fichier compose.yaml pour un outil Docker",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "Comment convertir ma commande docker run en fichier compose.yaml, par exemple avec une IA ?",
+      "question": "comment regrouper les containers d'Heimdall, Memos et Karakeep dans Docker Desktop",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "Les fichiers et volumes d'un outil peuvent-ils rester dans un dossier séparé ?",
+      "question": "comment organiser plusieurs outils Docker dans des dossiers différents",
       "anchor": "tools-can-be-located-in-different-folders"
     },
     {
-      "question": "Un dossier parent avec un répertoire par outil, ça pose un problème pour name: ?",
+      "question": "mes compose.yaml sont dans des dossiers séparés, le regroupement fonctionne-t-il quand même",
       "anchor": "tools-can-be-located-in-different-folders"
     }
   ]

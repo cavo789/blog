@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T09:07:25.401Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:53:11.643Z",
+  "durationMs": 23112,
   "source": "index.md",
-  "sourceHash": "53eca82ecc635aded143dd0cdbaa49b81733c8cd",
-  "durationMs": 76162,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Comment charger automatiquement un fichier .env quand tu fais un cd dans un projet avec direnv ?",
-      "anchor": "",
-      "reason": "not answered: Article only mentions direnv via link, gives no setup instructions.",
-      "date": "2026-12-28"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-12-28T09:11:49.300Z",
-    "articleHash": "64e231832a7eaa397a968b1d3a15608ea29ec672",
-    "questionsHash": "6e81b11c0a63f08c",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "53eca82ecc635aded143dd0cdbaa49b81733c8cd",
   "questions": [
     {
-      "question": "Comment charger les variables d'un fichier .env dans un script Bash ?",
+      "question": "comment charger un fichier .env dans un script Bash ?",
       "anchor": ""
     },
     {
-      "question": "utiliser source pour un .env avec des valeurs contenant des espaces en Bash",
+      "question": "comment accéder aux variables d'un fichier .env depuis un script Bash ?",
       "anchor": ""
     },
     {
-      "question": "Comment créer un fichier test.sh d'exemple en Bash ?",
+      "question": "comment créer un script de test pour vérifier le chargement d'un fichier .env ?",
       "anchor": ""
     },
     {
-      "question": "lancer ./test.sh avec un fichier .env",
+      "question": "comment lancer un script Bash qui utilise les variables d'un fichier .env ?",
       "anchor": ""
     },
     {
-      "question": "Comment réutiliser les variables d'un fichier .env d'une application Laravel dans un script Bash ?",
+      "question": "comment gérer les espaces dans les valeurs d'un fichier .env chargé en Bash ?",
       "anchor": ""
     },
     {
-      "question": "externaliser la configuration d'un script Bash dans un fichier .env",
+      "question": "comment externaliser la configuration d'un script Bash dans un fichier .env ?",
       "anchor": ""
     },
     {
-      "question": "Les variables chargées depuis un .env restent-elles définies une fois le script Bash terminé ?",
+      "question": "comment réutiliser dans un script Bash les variables d'un fichier .env d'une application Laravel ?",
       "anchor": ""
     },
     {
-      "question": "accéder aux variables d'un .env dans un script Bash",
+      "question": "à quoi sert source pour charger un fichier .env en Bash ?",
       "anchor": ""
     },
     {
-      "question": "direnv décharge-t-il le fichier .env quand tu quittes le dossier du projet ?",
+      "question": "comment charger automatiquement un fichier .env quand on entre dans un projet avec direnv ?",
+      "anchor": ""
+    },
+    {
+      "question": "les variables chargées depuis un fichier .env restent-elles disponibles après la fin du script Bash ?",
       "anchor": ""
     }
   ]

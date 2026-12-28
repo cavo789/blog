@@ -1,60 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:53:32.722Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:23:39.552Z",
+  "durationMs": 21420,
   "source": "index.md",
-  "sourceHash": "a4d9941dcfbd5e7be3de8ebcd564854a9b5187e4",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:16:15.401Z",
-    "articleHash": "e3ca70a57855f99cef9e74568f484eeaaaad8a02",
-    "questionsHash": "e1279f28a994b3eb",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "a4d9941dcfbd5e7be3de8ebcd564854a9b5187e4",
   "questions": [
     {
-      "question": "Lovable.dev reconstructeur app full-stack Docker-first prompt unique",
+      "question": "Peut-on reconstruire une application full-stack de prise de notes à partir d'un seul prompt avec Lovable.dev ?",
       "anchor": ""
     },
     {
-      "question": "Comment utiliser Lovable.dev pour cloner une application de prise de notes existante ?",
-      "anchor": "the-actual-path-there-successive-versions-and-errors"
+      "question": "installer Marknotes avec Lovable.dev",
+      "anchor": ""
     },
     {
-      "question": "Mise en cache Redis du rendu HTML Markdown dans l'app générée par Lovable",
-      "anchor": "the-result-after-one-hour-and-a-half"
-    },
-    {
-      "question": "Comment tester le moteur de recherche Meilisearch et l'API REST du clone Marknotes ?",
-      "anchor": "the-result-after-one-hour-and-a-half"
-    },
-    {
-      "question": "Prompt Lovable.dev pour architecture Python/FastAPI React et parcours de fichiers récursif",
+      "question": "comment créer une application dockerisée avec un backend Python/FastAPI et un frontend React avec Lovable.dev ?",
       "anchor": "the-objective"
     },
     {
-      "question": "Comment spécifier la conversion Markdown vers HTML avec cache Redis dans un prompt IA ?",
+      "question": "comment configurer une architecture Docker-first avec Redis et Meilisearch dans Lovable.dev ?",
       "anchor": "the-objective"
     },
     {
-      "question": "Correction itérative erreur Dockerfile frontend avec Lovable.dev",
+      "question": "comment demander à Lovable.dev de convertir le Markdown en HTML une seule fois ?",
+      "anchor": "the-objective"
+    },
+    {
+      "question": "comment afficher le contenu d'un fichier Markdown à côté de la liste des fichiers et des dossiers ?",
+      "anchor": "the-result-after-one-hour-and-a-half"
+    },
+    {
+      "question": "comment rechercher du texte dans des fichiers Markdown avec Meilisearch ?",
+      "anchor": "the-result-after-one-hour-and-a-half"
+    },
+    {
+      "question": "pourquoi le contenu d'un fichier déjà affiché est-il récupéré depuis Redis au lieu d'être régénéré ?",
+      "anchor": "the-result-after-one-hour-and-a-half"
+    },
+    {
+      "question": "comment lancer l'application générée par Lovable.dev uniquement avec Docker ?",
       "anchor": "the-actual-path-there-successive-versions-and-errors"
     },
     {
-      "question": "Comment itérer sur les versions de l'app Lovable quand docker compose échoue ?",
+      "question": "que faire quand le Dockerfile du frontend génère une erreur dans Lovable.dev ?",
       "anchor": "the-actual-path-there-successive-versions-and-errors"
     },
     {
-      "question": "Délai réel pour faire fonctionner une app Marknotes générée par IA avec Lovable.dev",
+      "question": "combien de temps faut-il pour restaurer Marknotes avec Lovable.dev ?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "Fonctionnalités finales de l'app : navigation récursive, rendu Markdown et recherche Meilisearch",
-      "anchor": "the-result-after-one-hour-and-a-half"
     }
   ]
 }

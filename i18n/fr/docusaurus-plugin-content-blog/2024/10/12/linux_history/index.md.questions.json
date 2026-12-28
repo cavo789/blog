@@ -1,54 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T10:24:19.524Z",
-  "durationMs": 82507,
+  "think": "medium",
+  "generated": "2026-12-28T12:06:33.200Z",
+  "durationMs": 16654,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "c8979ef6b80ca21d609924ec96b5f7cab3c95da8",
   "questions": [
     {
-      "question": "historique des commandes Linux, astuces Bash et ZSH",
+      "question": "comment retrouver une commande déjà tapée dans le terminal Linux ?",
       "anchor": ""
     },
     {
-      "question": "comment lancer history pour afficher la liste des commandes déjà saisies ?",
+      "question": "comment lancer l'affichage de l'historique de mes dernières commandes ?",
       "anchor": "getting-your-history"
     },
     {
-      "question": "comment afficher HISTFILE pour localiser le fichier d'historique ?",
+      "question": "où est stocké l'historique des commandes sous Bash et sous ZSH ?",
       "anchor": "location-of-your-history"
     },
     {
-      "question": "comment configurer HISTIGNORE sous Bash pour ignorer les commandes contenant password ?",
+      "question": "comment configurer HISTIGNORE pour exclure certaines commandes de l'historique ?",
       "anchor": "histignore--history_ignore-variables"
     },
     {
-      "question": "espace au début de la commande pour ne pas l'enregistrer dans l'historique sous ZSH",
+      "question": "comment empêcher une commande précise d'être enregistrée dans l'historique ?",
       "anchor": "dont-put-a-specific-command-in-the-history"
     },
     {
-      "question": "comment retrouver une commande passée avec history | grep -i ?",
+      "question": "comment filtrer l'historique avec grep pour retrouver une commande ?",
       "anchor": "using-grep-to-filter-your-history"
     },
     {
-      "question": "comment chercher rapidement une commande dans l'historique avec CTRL-R ?",
+      "question": "comment rechercher rapidement dans l'historique avec CTRL-R ?",
       "anchor": "ctrl-r-is-your-friend"
     },
     {
-      "question": "comment utiliser zsh-autosuggestions dans la console ZSH ?",
+      "question": "comment installer zsh-autosuggestions pour avoir des suggestions dans la console ?",
       "anchor": "autosuggestions-in-the-console-using-zsh"
     },
     {
-      "question": "comment supprimer une instruction précise de votre historique ?",
+      "question": "peut-on supprimer une seule instruction de l'historique sans tout effacer ?",
       "anchor": "delete-an-instruction-from-your-history"
     },
     {
-      "question": "supprimer une commande de l'historique sous Bash avec history -d",
+      "question": "comment supprimer une commande de l'historique sous Bash ?",
       "anchor": "in-bash"
     },
     {
-      "question": "comment supprimer une entrée de .zsh_history en éditant le fichier sous ZSH ?",
+      "question": "comment supprimer une commande de l'historique sous ZSH ?",
       "anchor": "in-zsh"
     }
   ]

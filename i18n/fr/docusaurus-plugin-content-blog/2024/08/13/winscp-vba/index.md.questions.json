@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:06:14.253Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:11:53.863Z",
+  "durationMs": 16716,
   "source": "index.md",
-  "sourceHash": "eb358500f85306a073fad57d21fa1f2ba3a992b8",
-  "durationMs": 118707,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Alternative au VBA pour automatiser WinSCP avec son propre langage",
-      "anchor": "",
-      "reason": "not answered: Article only links to other blog posts for the alternative.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:40:54.826Z",
-    "articleHash": "30a378324621ba05bf7918c4d6df3fccf8185cd3",
-    "questionsHash": "53959a16d1d2bfca",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "eb358500f85306a073fad57d21fa1f2ba3a992b8",
   "questions": [
     {
-      "question": "Comment appeler la DLL WinSCP depuis un script VBA dans Excel ?",
+      "question": "installer WinSCP pour l'utiliser depuis VBA",
       "anchor": ""
     },
     {
-      "question": "winscp vba sftp transfert automatisé",
+      "question": "comment appeler les DLL WinSCP depuis VBA dans Excel ?",
       "anchor": ""
     },
     {
-      "question": "Exemple de code VBA pour uploader un fichier sur serveur distant",
+      "question": "comment configurer une connexion SFTP WinSCP depuis VBA avec l'host et les identifiants ?",
       "anchor": ""
     },
     {
-      "question": "Comment gérer les erreurs de connexion SFTP avec l'objet WinSCP en VBA ?",
+      "question": "comment démarrer une session SFTP WinSCP depuis VBA ?",
       "anchor": ""
     },
     {
-      "question": "winscp com excel ftp scp webdav",
+      "question": "comment vérifier l'empreinte de la clé SSH lors d'une connexion SFTP avec WinSCP ?",
       "anchor": ""
     },
     {
-      "question": "Vérifier l'empreinte clé SSH lors de l'initialisation de la session WinSCP",
+      "question": "comment envoyer un fichier sur un serveur distant avec WinSCP depuis Excel ?",
       "anchor": ""
     },
     {
-      "question": "Comment parcourir les résultats de chaque transfert dans une macro VBA ?",
+      "question": "comment télécharger un fichier depuis un serveur FTP avec du code VBA et WinSCP ?",
       "anchor": ""
     },
     {
-      "question": "Intégrer WinSCP dans une application MS Office pour synchronisation fichiers",
+      "question": "comment gérer les erreurs lors d'un transfert WinSCP en VBA ?",
       "anchor": ""
     },
     {
-      "question": "winscp vba credentials empreinte ssh connexion",
+      "question": "comment vérifier que chaque transfert de fichier a bien réussi dans WinSCP ?",
+      "anchor": ""
+    },
+    {
+      "question": "exemple de code VBA pour automatiser un transfert SFTP avec WinSCP",
       "anchor": ""
     }
   ]

@@ -1,54 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:33:53.829Z",
-  "durationMs": 44212,
+  "think": "medium",
+  "generated": "2026-12-28T10:58:53.141Z",
+  "durationMs": 18199,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "a7c4406d2e2070056c027f321f09f3210e0297e7",
   "questions": [
     {
-      "question": "Comment documenter et tester automatiquement un dossier de scripts Python avec un modèle Ollama local, sans que le code quitte ma machine ?",
+      "question": "générer automatiquement des docstrings et des tests pytest pour mes scripts Python",
       "anchor": ""
     },
     {
-      "question": "Que produit ai-agent sur un script de manipulation de fichiers qui n'a ni docstring ni test ?",
+      "question": "comment ai-agent documente et teste un dossier de scripts Python en quelques secondes",
       "anchor": "what-ai-agent-does-for-you"
     },
     {
-      "question": "Pourquoi la docstring générée est-elle insérée sans réécrire le reste du code source ?",
+      "question": "pourquoi les tests générés par ai-agent sont-ils exécutés immédiatement après leur création",
       "anchor": "why-it-works"
     },
     {
-      "question": "construire image cavo789/ai-agent:latest avec make build",
+      "question": "comment installer ai-agent",
       "anchor": "build-the-image"
     },
     {
-      "question": "Comment lancer ai-agent sur mon propre projet, sur un seul fichier ou sur tout un dossier ?",
+      "question": "lancer ai-agent sur mon propre projet Python",
       "anchor": "run-it-on-your-own-project"
     },
     {
-      "question": "Que se passe-t-il si je relance la commande sur des fichiers qui ont déjà une docstring ou un test ?",
+      "question": "relancer ai-agent sur un projet déjà partiellement traité sans tout régénérer",
       "anchor": "running-it-again"
     },
     {
-      "question": "ai-agent scripts Python avec imports tiers",
+      "question": "ai-agent gère-t-il les scripts Python qui utilisent des imports tiers",
       "anchor": "scripts-with-third-party-imports"
     },
     {
-      "question": "Comment lancer ai-agent sans make, directement en Docker ?",
+      "question": "exécuter ai-agent sans make",
       "anchor": "without-make"
     },
     {
-      "question": "Quel est le pipeline suivi par ai-agent, de la lecture du fichier Python à l'exécution de pytest ?",
+      "question": "comment le pipeline d'ai-agent passe-t-il d'un script Python à un test exécuté",
       "anchor": "the-pipeline"
     },
     {
-      "question": "flags docker run ai-agent : montage du dossier, utilisateur, lecture seule",
+      "question": "à quoi servent les flags de docker run pour ai-agent",
       "anchor": "the-docker-run-flags"
     },
     {
-      "question": "À quoi sert agent.yaml avec make compose-run ?",
+      "question": "configurer ai-agent avec agent.yaml",
       "anchor": "agentyaml-and-make-compose-run"
     }
   ]

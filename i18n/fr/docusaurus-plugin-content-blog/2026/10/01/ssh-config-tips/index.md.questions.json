@@ -1,58 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:37:38.292Z",
-  "durationMs": 55303,
+  "think": "medium",
+  "generated": "2026-12-28T11:07:25.005Z",
+  "durationMs": 25824,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "3e83f42e47e19bfe52ddae7971223457aaac95a1",
   "questions": [
     {
-      "question": "comment centraliser ProxyJump et IdentityFile pour dix serveurs derrière une VM Windows en bastion ?",
+      "question": "comment fonctionne un fichier de config ssh avec plusieurs stanzas ?",
       "anchor": ""
     },
     {
-      "question": "ssh alias court et FQDN sans -i ni -J — ~/.ssh/config Windows WSL Linux",
+      "question": "comment créer une config ssh avec un bastion unique pour tous mes serveurs ?",
       "anchor": "the-config"
     },
     {
-      "question": "pourquoi c'est la première valeur qui gagne dans ~/.ssh/config et pas la dernière ?",
+      "question": "pourquoi ssh lit ses stanzas de haut en bas et garde la première valeur ?",
       "anchor": "how-ssh-reads-a-config-file"
     },
     {
-      "question": "le pattern d'une stanza Host correspond-il à l'argument tapé ou au hostname résolu ?",
-      "anchor": "how-ssh-reads-a-config-file"
-    },
-    {
-      "question": "comment définir le User par suffixe de domaine pour les connexions en FQDN ?",
+      "question": "comment configurer les alias courts et les noms de domaine dans ma config ssh ?",
       "anchor": "the-five-sections"
     },
     {
-      "question": "ajouter un alias court SSH, quelles deux lignes HostName et User faut-il ajouter ?",
-      "anchor": "the-five-sections"
-    },
-    {
-      "question": "comment renforcer la section 5 des valeurs par défaut globales sans changer la logique du wildcard ?",
+      "question": "comment renforcer les réglages par défaut globaux de ma config ssh ?",
       "anchor": "hardening-section-5-optional"
     },
     {
-      "question": "pourquoi chaque alias court doit-il répéter sa ligne User alors que le FQDN fonctionne sans ?",
+      "question": "pourquoi mon alias ssh court utilise le mauvais nom d'utilisateur ?",
       "anchor": "why-each-alias-needs-its-own-user-line-skip-if-the-config-just-works-for-you"
     },
     {
-      "question": "comment limiter le wildcard Host * sur une machine qui mélange SSH pro et perso ?",
+      "question": "comment limiter un wildcard ssh à mes serveurs professionnels uniquement ?",
       "anchor": "one-caveat-the-wildcard-is-truly-universal-skip-if-this-machine-is-corporate-only"
     },
     {
-      "question": "comment utiliser RemoteCommand pour arriver directement en tant qu'utilisateur applicatif ?",
+      "question": "comment lancer une connexion ssh directement en tant qu'utilisateur applicatif avec RemoteCommand ?",
       "anchor": "bonus-log-in-directly-as-another-user"
     },
     {
-      "question": "générateur config SSH complète — bastion, alias et wildcard",
+      "question": "comment générer ma config ssh complète pour plusieurs serveurs sans répétition ?",
       "anchor": "generate-your-complete-config"
     },
     {
-      "question": "quels risques du wildcard Host * en production, avant de généraliser cette config SSH ?",
+      "question": "quels sont les risques d'une config ssh wildcard en production ?",
       "anchor": "production-environment-warning"
     }
   ]

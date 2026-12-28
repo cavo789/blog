@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:36:28.012Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:59:15.454Z",
+  "durationMs": 16318,
   "source": "index.md",
-  "sourceHash": "8418730cd6ff00ed6169b4ec1aa7f27ac0ad75d1",
-  "durationMs": 173855,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:05:36.760Z",
-    "articleHash": "736c881e3023b9c853f194caf505c187ac6c288d",
-    "questionsHash": "fc3bff81cf04b119",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "8418730cd6ff00ed6169b4ec1aa7f27ac0ad75d1",
   "questions": [
     {
-      "question": "comment convertir du CSV en tableau Markdown avec csv2md",
+      "question": "convertir un CSV en tableau Markdown",
       "anchor": ""
     },
     {
-      "question": "csv2md délimiteur transposition tableau",
+      "question": "comment convertir du contenu CSV collé en tableau Markdown propre et bien formaté ?",
+      "anchor": ""
+    },
+    {
+      "question": "coller un CSV dans CSV2MD pour générer un tableau Markdown",
+      "anchor": ""
+    },
+    {
+      "question": "comment changer le délimiteur d'un CSV dans CSV2MD ?",
+      "anchor": ""
+    },
+    {
+      "question": "transposer un tableau CSV en Markdown avec CSV2MD",
+      "anchor": ""
+    },
+    {
+      "question": "convertir un CSV délimité par point-virgule en tableau Markdown",
+      "anchor": ""
+    },
+    {
+      "question": "quel outil en ligne gratuit convertit un CSV en tableau Markdown ?",
+      "anchor": ""
+    },
+    {
+      "question": "convertir un fichier CSV en Markdown sans passer par Excel",
+      "anchor": ""
+    },
+    {
+      "question": "où trouver le code source de CSV2MD sur GitHub ?",
       "anchor": "source-code"
     },
     {
-      "question": "coller du CSV dans csv2md.avonture.be et obtenir du Markdown",
-      "anchor": ""
-    },
-    {
-      "question": "formater un CSV en tableau Markdown propre",
-      "anchor": ""
-    },
-    {
-      "question": "alternative en ligne à XLS2MD pour les fichiers CSV",
-      "anchor": ""
-    },
-    {
-      "question": "convertir CSV en Markdown sans logiciel installé",
-      "anchor": ""
-    },
-    {
-      "question": "où trouver le code source de csv2md",
-      "anchor": "source-code"
-    },
-    {
-      "question": "lien vers le dépôt GitHub csv2md.avonture.be",
-      "anchor": "source-code"
-    },
-    {
-      "question": "cloner csv2md depuis GitHub",
-      "anchor": "source-code"
-    },
-    {
-      "question": "accès au code source csv2md",
+      "question": "CSV2MD est-il open source et où consulter son code ?",
       "anchor": "source-code"
     }
   ]

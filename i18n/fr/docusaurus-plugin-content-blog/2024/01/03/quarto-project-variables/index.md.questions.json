@@ -1,63 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:22:27.659Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:46:24.559Z",
+  "durationMs": 14627,
   "source": "index.md",
-  "sourceHash": "2edd77dd82ca09695b4dbe2e7074780fa2d89d0a",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "commande quarto render pour appliquer le fichier de configuration",
-      "anchor": "setting-it-up",
-      "reason": "not answered: Article donne quarto preview, pas quarto render",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:37:01.880Z",
-    "articleHash": "f95cf8de62edb378fe0027e9dbf0a781f4a50527",
-    "questionsHash": "6cca8eda10fa6649",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "2edd77dd82ca09695b4dbe2e7074780fa2d89d0a",
   "questions": [
     {
-      "question": "quarto éviter hardcoding IP chemins emails doc technique",
+      "question": "Comment éviter de coder en dur les adresses IP et les chemins dans une documentation Quarto ?",
       "anchor": ""
     },
     {
-      "question": "Comment centraliser les valeurs récurrentes dans un projet Quarto ?",
+      "question": "À quoi servent les variables dans une documentation Quarto ?",
       "anchor": "what-quarto-variables-do-for-you"
     },
     {
-      "question": "syntaxe shortcodes {{< var key >}} et {{< meta key >}} dans le markdown",
-      "anchor": "setting-it-up"
-    },
-    {
-      "question": "Mettre à jour automatiquement vingt occurrences dans ma doc Quarto avec un seul fichier",
+      "question": "Comment centraliser un numéro de version et un email de support pour toute une documentation ?",
       "anchor": "what-quarto-variables-do-for-you"
     },
     {
-      "question": "configurer _quarto.yml pour charger des variables externes",
+      "question": "Comment mettre à jour une valeur utilisée dans plusieurs pages sans modifier chaque occurrence ?",
+      "anchor": "what-quarto-variables-do-for-you"
+    },
+    {
+      "question": "Comment installer Quarto avec Docker pour rendre un projet Markdown ?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "docker run --env-file .env pour passer des variables à Quarto",
+      "question": "Comment configurer des variables externes réutilisables dans un projet Quarto ?",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "Comment créer un fichier de variables clé-valeur pour Quarto ?",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "Comment lancer le rendu Quarto d'un document qui utilise des variables externes ?",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "Comment utiliser des variables d'environnement dans Quarto ?",
       "anchor": "environment-variables"
     },
     {
-      "question": "réutiliser le fichier .env de Laravel dans la doc Quarto",
+      "question": "Comment charger des variables d'environnement avant le rendu Quarto avec Docker ?",
       "anchor": "environment-variables"
     },
     {
-      "question": "variables Quarto ou templating Mustache quand utiliser quoi",
-      "anchor": "conclusion"
+      "question": "Comment réutiliser les mêmes variables d'environnement pour une application Laravel et sa documentation Quarto ?",
+      "anchor": "environment-variables"
     },
     {
-      "question": "coût en fichiers des variables Quarto est-ce rentable",
+      "question": "Quand faut-il préférer un template Mustache plutôt que des variables Quarto ?",
       "anchor": "conclusion"
     }
   ]

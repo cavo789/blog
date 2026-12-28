@@ -1,65 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T08:59:01.565Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:05:36.763Z",
+  "durationMs": 12593,
   "source": "index.mdx",
-  "sourceHash": "bbd98089d78357ac5f483978c5f76cb521e06a7a",
-  "durationMs": 46419,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-12-28T09:13:49.598Z",
-    "articleHash": "8b674103d4d1da929b96a750a6d24bc2d2b95b6a",
-    "questionsHash": "8b351eaa06c27bc1",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "bbd98089d78357ac5f483978c5f76cb521e06a7a",
   "questions": [
     {
       "question": "installer Joomla avec Docker en une seule commande",
-      "anchor": "result"
+      "anchor": ""
     },
     {
-      "question": "comment créer les trois fichiers de configuration pour un site Joomla persistant ?",
+      "question": "comment créer les trois fichiers de configuration pour un site Joomla avec Docker ?",
       "anchor": "create-the-three-configuration-files"
     },
     {
-      "question": "comment configurer les volumes persistants de Joomla et MySQL dans compose.yaml ?",
+      "question": "comment configurer compose.yaml pour un site Joomla persistant avec Docker ?",
       "anchor": "our-orchestration-file-composeyaml"
     },
     {
-      "question": "comment lancer Joomla avec le makefile au lieu des commandes docker compose ?",
+      "question": "à quoi sert le fichier .env pour choisir la version de Joomla et le port ?",
+      "anchor": "well-use-a-configuration-file-called-env"
+    },
+    {
+      "question": "simplifier les commandes Docker avec un makefile pour Joomla",
       "anchor": "lets-make-our-lives-simpler-and-lazier-using-a-makefile"
     },
     {
-      "question": "comment vérifier la configuration de compose.yaml et du .env ?",
-      "anchor": "check-our-configuration"
+      "question": "comment démarrer le site Joomla une fois la configuration Docker terminée ?",
+      "anchor": "time-to-starting-the-website"
     },
     {
-      "question": "comment supprimer les containers Joomla en gardant les fichiers ?",
+      "question": "comment supprimer les containers d'un site Joomla Docker sans perdre les données ?",
       "anchor": "-or-lets-ask-him-to-remove-containers-free-more-memory"
     },
     {
-      "question": "comment supprimer les containers et les fichiers d'un projet Joomla ?",
+      "question": "comment supprimer complètement un projet Joomla Docker, containers et fichiers ?",
       "anchor": "-or-lets-ask-him-to-suicide-remove-containers-and-files"
     },
     {
-      "question": "comment mettre à jour compose.yaml pour la configuration avancée de Joomla ?",
+      "question": "mettre à jour compose.yaml pour une configuration avancée de Joomla",
       "anchor": "updated-composeyaml"
     },
     {
-      "question": "comment lancer Joomla sans passer par l'assistant d'installation ?",
+      "question": "lancer Joomla avec Docker sans passer par l'assistant d'installation",
       "anchor": "running-the-website-and-skip-the-installation-process"
     },
     {
-      "question": "comment démarrer trois projets Joomla différents en une seule commande ?",
+      "question": "comment démarrer trois projets Joomla de versions différentes en même temps sur la même machine ?",
       "anchor": "start-all-three-projects-in-just-one-command"
-    },
-    {
-      "question": "comment consulter les logs Docker d'un site Joomla ?",
-      "anchor": "under-the-hood-docker-logs"
     }
   ]
 }

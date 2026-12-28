@@ -1,72 +1,47 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:44:27.700Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:23:50.606Z",
+  "durationMs": 13939,
   "source": "index.md",
-  "sourceHash": "d135b1739ee85a23aea8be9f50f7ac2989cc73ce",
-  "durationMs": 249051,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "alternative aux images pour partager du code dans un article",
-      "anchor": "",
-      "reason": "not answered: Article only links to another page for the alternative.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:18:31.532Z",
-    "articleHash": "ab0e82fda0cc2278b7f56ffd806f1dd341ebd43d",
-    "questionsHash": "9b653428da4cc4ef",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "d135b1739ee85a23aea8be9f50f7ac2989cc73ce",
   "questions": [
     {
-      "question": "comment prendre une belle capture de code dans VS Code",
+      "question": "installer CodeSnap dans VS Code",
       "anchor": ""
     },
     {
-      "question": "extension VS Code pour screenshots de snippets",
+      "question": "comment prendre de belles captures d'écran de code directement dans VS Code",
       "anchor": ""
     },
     {
-      "question": "lancer CodeSnap avec CTRL - SHIFT - P",
+      "question": "comment lancer CodeSnap pour capturer un snippet de code",
       "anchor": ""
     },
     {
-      "question": "pourquoi éviter les screenshots pour un blog",
+      "question": "comment partager un extrait de code formaté depuis VS Code",
       "anchor": ""
     },
     {
-      "question": "sélectionner des lignes dans l'aperçu en direct",
+      "question": "comment choisir les lignes de code à inclure dans l'aperçu CodeSnap",
       "anchor": "result"
     },
     {
-      "question": "à quoi ressemble le rendu final de CodeSnap",
+      "question": "comment enregistrer l'image de code générée par CodeSnap",
       "anchor": "result"
     },
     {
-      "question": "fenêtre d'aperçu verticale CodeSnap",
+      "question": "à quoi ressemble une capture CodeSnap d'un code source PHP",
       "anchor": "result"
     },
     {
-      "question": "enregistrer l'image après sélection dans CodeSnap",
+      "question": "comment mettre à jour l'aperçu en direct en modifiant la sélection",
       "anchor": "result"
     },
     {
-      "question": "police de caractères dans les captures CodeSnap",
-      "anchor": "result"
-    },
-    {
-      "question": "exemple de capture php avec CodeSnap",
-      "anchor": "result"
-    },
-    {
-      "question": "bouton pour sauvegarder le résultat CodeSnap",
+      "question": "pourquoi le nom de la police apparaît sur les captures CodeSnap",
       "anchor": "result"
     }
   ]

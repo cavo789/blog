@@ -1,54 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:36:01.536Z",
-  "durationMs": 45644,
+  "think": "medium",
+  "generated": "2026-12-28T11:55:41.557Z",
+  "durationMs": 16317,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "04cc79862314db977b628914f2d167cd80d8478b",
   "questions": [
     {
-      "question": "Comment éviter qu'un pipeline CI/CD échoue à cause d'un espace en fin de ligne ou de mauvaises quotes après un push ?",
+      "question": "comment éviter qu'un pipeline CI/CD échoue à cause du formatage du code ?",
       "anchor": ""
     },
     {
-      "question": "Comment pre-commit corrige-t-il une incohérence de quotes dans main.py avant même que le commit n'existe ?",
+      "question": "comment corriger automatiquement une incohérence de quotes avant le commit ?",
       "anchor": "the-result-a-commit-reformatted-before-it-even-happens"
     },
     {
-      "question": "Comment un hook pre-commit peut-il annuler complètement la création d'un commit s'il échoue ?",
+      "question": "à quoi sert un hook pre-commit dans Git ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Démarrer la démo : comment faire `git init` puis `docker compose up --detach --build` dans `/tmp/hooks` ?",
-      "anchor": "installation"
-    },
-    {
-      "question": "installer pre-commit projet Python",
+      "question": "installer pre-commit",
       "anchor": "installing-pre-commit"
     },
     {
-      "question": "Comment ajouter le fichier de configuration pre-commit à son projet ?",
+      "question": "comment créer le fichier de configuration des hooks pre-commit ?",
       "anchor": "adding-a-configuration-file"
     },
     {
-      "question": "Que fait `pre-commit run --all-files` pour lancer les hooks manuellement sur tous les fichiers ?",
+      "question": "comment lancer pre-commit manuellement ?",
       "anchor": "manually-fire-the-hook"
     },
     {
-      "question": "Comment installer les hooks pre-commit une fois la configuration en place, pour qu'ils se déclenchent à chaque commit ?",
+      "question": "comment installer les hooks définis dans la configuration ?",
       "anchor": "install-hooks"
     },
     {
-      "question": "configuration pre-commit Python 3.13 prête à l'emploi",
+      "question": "quelle configuration pre-commit prête à l'emploi utiliser pour un projet Python 3.13 ?",
       "anchor": "a-ready-made-python-313-config"
     },
     {
-      "question": "Où trouver des hooks pre-commit existants, et comment écrire un hook personnalisé ?",
+      "question": "où trouver des hooks pre-commit pour d'autres langages ?",
       "anchor": "search-for-hooks-and-write-your-own"
     },
     {
-      "question": "Quand est-il légitime d'utiliser `--no-verify` pour passer outre un hook pre-commit ?",
+      "question": "comment contourner un hook pre-commit en cas de blocage ?",
       "anchor": "tip---no-verify"
     }
   ]

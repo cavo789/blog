@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:14:37.810Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:19:11.607Z",
+  "durationMs": 19906,
   "source": "index.md",
-  "sourceHash": "cbb0a5cb6e83fd8dc810fd16e116c9f4515c57a7",
-  "durationMs": 188280,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:26:31.492Z",
-    "articleHash": "c6bbdc76f20f44c0fd7865ec1f8896b38386ae6d",
-    "questionsHash": "1087a86bfbc23dde",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "cbb0a5cb6e83fd8dc810fd16e116c9f4515c57a7",
   "questions": [
     {
-      "question": "comment lier une feuille Excel aux données de ma base Joomla sans passer par le CMS",
-      "anchor": "from-within-excel-retrieve-our-joomla-data"
-    },
-    {
-      "question": "requête SQL Joomla affichage tableau HTML lien Excel",
+      "question": "comment exécuter une requête SQL personnalisée sur la base de données Joomla en dehors de Joomla et afficher le résultat en HTML ?",
       "anchor": ""
     },
     {
-      "question": "où copier le fichier pour tester l'export Joomla vers Excel",
+      "question": "installer Joomla pour tester l'exemple du script SQL externe",
       "anchor": "lets-create-an-example"
     },
     {
-      "question": "quel est le mot de passe par défaut du script d'export",
+      "question": "comment lancer le script dans le navigateur pour afficher la liste des utilisateurs Joomla ?",
       "anchor": "lets-create-an-example"
     },
     {
-      "question": "comment passer de la liste des utilisateurs à celle des articles dans le script",
+      "question": "comment afficher la liste des articles au lieu de la liste des utilisateurs ?",
       "anchor": "show-the-list-of-articles"
     },
     {
-      "question": "quelles lignes modifier dans le fichier pour activer la requête articles",
+      "question": "comment exporter la liste des articles vers Excel depuis le script ?",
       "anchor": "show-the-list-of-articles"
     },
     {
-      "question": "importer un tableau HTML Joomla dans Excel avec Obtenir les données à partir du Web",
+      "question": "comment récupérer les données Joomla dans Excel à partir d'une page web ?",
       "anchor": "from-within-excel-retrieve-our-joomla-data"
     },
     {
-      "question": "pourquoi ajouter ?raw=1 à l'url du script pour Excel",
+      "question": "comment mettre à jour les données Joomla dans Excel sans réimporter le tableau ?",
       "anchor": "from-within-excel-retrieve-our-joomla-data"
     },
     {
-      "question": "changer le mot de passe par défaut du script d'export Joomla",
+      "question": "comment éviter que Excel ajoute des filtres et des tris à l'import du tableau Joomla ?",
+      "anchor": "from-within-excel-retrieve-our-joomla-data"
+    },
+    {
+      "question": "comment changer le mot de passe par défaut pour protéger le tableau HTML ?",
       "anchor": "using-another-password"
     },
     {
-      "question": "écrire sa propre requête SQL dans le script d'export Joomla",
+      "question": "comment créer votre propre requête SQL pour afficher vos données Joomla en dehors de Joomla ?",
       "anchor": "creating-your-own-sql"
     }
   ]

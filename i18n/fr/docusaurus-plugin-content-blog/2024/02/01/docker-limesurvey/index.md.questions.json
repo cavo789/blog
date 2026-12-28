@@ -1,64 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T09:01:29.500Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:38:59.216Z",
+  "durationMs": 24304,
   "source": "index.md",
-  "sourceHash": "8a7d112e63558986a517d76857b9da3e4393ed9a",
-  "durationMs": 79269,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-12-28T09:11:03.757Z",
-    "articleHash": "645558d64e33ded9b0320e7155e82dfd73bf8e40",
-    "questionsHash": "090a64e6271aac1b",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "8a7d112e63558986a517d76857b9da3e4393ed9a",
   "questions": [
     {
       "question": "installer LimeSurvey avec Docker Compose",
+      "anchor": ""
+    },
+    {
+      "question": "comment accéder à LimeSurvey sur le port 8080 après l'installation Docker ?",
+      "anchor": "limesurvey-running-in-two-minutes"
+    },
+    {
+      "question": "comment créer le fichier de configuration Docker Compose de LimeSurvey et MySQL ?",
       "anchor": "lets-play"
     },
     {
-      "question": "comment accéder à LimeSurvey sur le port 8080 une fois les containers démarrés ?",
+      "question": "comment vérifier que les deux containers LimeSurvey et MySQL tournent correctement ?",
       "anchor": "lets-play"
     },
     {
-      "question": "comment créer le dossier de travail dans le dossier temporaire pour LimeSurvey ?",
+      "question": "comment consulter les logs de LimeSurvey quand l'installation semble bloquée ?",
       "anchor": "lets-play"
     },
     {
-      "question": "créer le fichier docker-compose.yml pour LimeSurvey et MySQL",
-      "anchor": "lets-play"
-    },
-    {
-      "question": "comment lancer docker compose up --detach pour LimeSurvey et MySQL ?",
-      "anchor": "lets-play"
-    },
-    {
-      "question": "comment vérifier que les deux containers sont démarrés après docker compose up --detach ?",
-      "anchor": "lets-play"
-    },
-    {
-      "question": "première connexion à LimeSurvey sur le port 8080, quels identifiants utiliser ?",
+      "question": "comment se connecter à l'interface d'administration de LimeSurvey après l'installation ?",
       "anchor": "first-login"
     },
     {
-      "question": "comment mettre à jour le fichier docker-compose.yml avec des volumes gérés par Docker ?",
+      "question": "quels sont les identifiants par défaut de LimeSurvey avec Docker Compose ?",
+      "anchor": "first-login"
+    },
+    {
+      "question": "comment configurer des volumes Docker pour que les sondages de LimeSurvey survivent au redémarrage des containers ?",
       "anchor": "using-volumes"
     },
     {
-      "question": "comment conserver mes sondages et ma configuration après un redémarrage des containers LimeSurvey ?",
+      "question": "que se passe-t-il si j'arrête les containers LimeSurvey sans volumes ?",
       "anchor": "using-volumes"
     },
     {
-      "question": "comment télécharger une ancienne version de LimeSurvey avec Docker Compose ?",
+      "question": "comment télécharger une ancienne version de LimeSurvey avec Docker ?",
       "anchor": "download-an-old-version"
     },
     {
-      "question": "comment configurer des versions précises de LimeSurvey et MySQL dans docker-compose.yml ?",
+      "question": "comment figer les versions de LimeSurvey et de MySQL pour reproduire un ancien environnement de production ?",
       "anchor": "download-an-old-version"
     }
   ]

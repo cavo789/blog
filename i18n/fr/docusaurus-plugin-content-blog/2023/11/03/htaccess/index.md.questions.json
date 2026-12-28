@@ -1,68 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T19:53:23.188Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:05:46.864Z",
+  "durationMs": 16402,
   "source": "index.md",
-  "sourceHash": "04bd93bf379118841a511404560396ad65b8aef8",
-  "durationMs": 153966,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Comment configurer .htaccess pour tester des redirections Apache en local avec Docker ?",
-      "anchor": "",
-      "reason": "not answered: Docker setup is a link to another article, not provided here",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:01:38.510Z",
-    "articleHash": "0ee845c5fb36f9f403b04ccaa55acb5b44088341",
-    "questionsHash": "6868164285e7ff9f",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "04bd93bf379118841a511404560396ad65b8aef8",
   "questions": [
     {
-      "question": "Exemples de règles Content Security Policy pour Apache",
+      "question": "comment configurer un fichier .htaccess Apache pour sécuriser un site",
+      "anchor": ""
+    },
+    {
+      "question": "ajouter une Content Security Policy CSP dans un .htaccess",
       "anchor": "csp---content-security-policy"
     },
     {
-      "question": "Bloquer l'accès à des fichiers par leur nom exact dans .htaccess",
+      "question": "bloquer l'accès à un fichier précis par son nom avec .htaccess",
       "anchor": "block-access-to-some-files-based-on-their-names"
     },
     {
-      "question": "Comment empêcher l'accès aux fichiers et dossiers cachés (préfixe point) sous Apache ?",
+      "question": "interdire l'accès aux fichiers selon leur extension dans .htaccess",
+      "anchor": "block-access-to-some-files-based-on-their-extensions"
+    },
+    {
+      "question": "bloquer l'accès aux fichiers et dossiers cachés dans .htaccess",
       "anchor": "block-access-to-hidden-files--directories"
     },
     {
-      "question": "Forcer le HTTPS et le www avec HSTS preload dans .htaccess",
-      "anchor": "force-display"
+      "question": "forcer la redirection en https et www avec .htaccess",
+      "anchor": "force"
     },
     {
-      "question": "Désactiver les erreurs Apache en production via .htaccess",
-      "anchor": "disable-error-reporting"
+      "question": "compresser les fichiers avec gzip dans un .htaccess",
+      "anchor": "compress-files-based-on-their-type-or-extensions"
     },
     {
-      "question": "Ajouter des en-têtes expires et activer les ETags pour la mise en cache",
-      "anchor": "add-expiration-expires-headers"
+      "question": "refuser tout accès à un dossier sauf mon adresse IP",
+      "anchor": "deny-all-access-except-you"
     },
     {
-      "question": "Refuser l'accès à un dossier entier dans .htaccess",
-      "anchor": "deny-all-access"
+      "question": "protéger un dossier par mot de passe avec htpasswd et .htaccess",
+      "anchor": "htpasswd"
     },
     {
-      "question": "Activer la protection XSS des navigateurs et bloquer le clickjacking avec Apache",
-      "anchor": "avoid-clickjacking-and-enable-xss-protection-for-browsers"
+      "question": "rediriger un site entier vers un autre domaine avec .htaccess",
+      "anchor": "redirect-an-entire-site"
     },
     {
-      "question": "Configurer une redirection permanente ou temporaire vers un sous-dossier dans .htaccess",
-      "anchor": "redirect-a-subfolder"
-    },
-    {
-      "question": "Comment empêcher les moteurs de recherche d'indexer un répertoire via .htaccess ?",
+      "question": "interdire l'indexation d'un dossier par les moteurs de recherche",
       "anchor": "disallow-indexing"
     }
   ]

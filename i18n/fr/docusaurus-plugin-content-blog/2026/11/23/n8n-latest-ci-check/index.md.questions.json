@@ -1,50 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:50:42.287Z",
-  "durationMs": 53994,
+  "think": "medium",
+  "generated": "2026-12-28T11:00:14.554Z",
+  "durationMs": 18962,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "c364abe34f663508e2f90d817d89b9a4e7a53340",
   "questions": [
     {
-      "question": "Comment vérifier le dernier run CI d'un repository de façon planifiée, sans écrire de code, avec n8n ?",
+      "question": "vérifier le dernier run CI sans écrire de code",
       "anchor": ""
     },
     {
-      "question": "n8n peut-il appeler n'importe quelle API web quand aucun node intégré ne convient ?",
+      "question": "comment n8n connecte une API web à un service de messagerie dans un éditeur visuel ?",
       "anchor": "what-n8n-does-for-you"
     },
     {
-      "question": "Pourquoi préférer n8n à un job cron et quelques lignes de Bash pour surveiller ma CI ?",
+      "question": "pourquoi utiliser n8n plutôt qu'un simple script pour surveiller ma CI ?",
       "anchor": "why-not-just-a-script"
     },
     {
-      "question": "installer n8n avec Docker en self-hosted",
+      "question": "comment installer n8n ?",
       "anchor": "install-n8n"
     },
     {
-      "question": "Comment créer mon premier workflow n8n et son trigger planifié dans l'éditeur ?",
+      "question": "comment démarrer un premier workflow dans l'éditeur n8n ?",
       "anchor": "1-create-the-workflow-and-its-trigger"
     },
     {
-      "question": "récupérer le dernier run CI d'un repository GitHub dans n8n",
+      "question": "comment récupérer le dernier run CI d'un repository dans n8n ?",
       "anchor": "2-fetch-the-latest-run"
     },
     {
-      "question": "Comment ne garder que les champs essentiels d'une réponse API dans n8n ?",
+      "question": "comment ne garder que les champs essentiels d'une réponse API dans un workflow n8n ?",
       "anchor": "3-keep-only-what-matters"
     },
     {
-      "question": "Comment séparer les succès et les échecs d'un run CI dans un workflow n8n ?",
+      "question": "comment séparer les succès et les échecs d'un run CI dans n8n ?",
       "anchor": "4-split-success-and-failure"
     },
     {
-      "question": "trouver l'ID d'un workflow n8n pour l'exécuter depuis le terminal",
-      "anchor": "1-find-the-workflow-id"
+      "question": "quelles bases connaître pour configurer un node dans l'éditeur n8n ?",
+      "anchor": "5-two-things-worth-knowing-in-the-editor"
     },
     {
-      "question": "exporter un workflow n8n dans un fichier",
+      "question": "comment exécuter un workflow n8n de façon planifiée ?",
+      "anchor": "run-it-on-a-schedule"
+    },
+    {
+      "question": "comment lancer un workflow n8n depuis le terminal ?",
+      "anchor": "run-it-from-the-terminal"
+    },
+    {
+      "question": "comment exporter un workflow n8n dans un fichier ?",
       "anchor": "3-export-it-as-a-file"
     }
   ]

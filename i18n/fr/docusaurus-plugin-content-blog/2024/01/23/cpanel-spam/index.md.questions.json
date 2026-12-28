@@ -1,51 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:36:08.466Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:42:16.868Z",
+  "durationMs": 19924,
   "source": "index.md",
-  "sourceHash": "b8bff82d9dd96bed5f83b69075b5366070ea4936",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:44:19.737Z",
-    "articleHash": "4ff5cf57ab9204ad60d45fc273124b4952fdfd9e",
-    "questionsHash": "0b4094b5b8657e0b",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "b8bff82d9dd96bed5f83b69075b5366070ea4936",
   "questions": [
     {
-      "question": "0: bloquer le spam directement chez l'hébergeur avec cPanel et SpamAssassin",
+      "question": "SpamAssassin cPanel : comment configurer le filtre anti-spam",
       "anchor": ""
     },
     {
-      "question": "0: comment configurer les blacklist et whitelist dans l'interface SpamAssassin de cPanel ?",
+      "question": "comment blacklister un domaine pour bloquer ses emails sur le serveur",
       "anchor": ""
     },
     {
-      "question": "0: syntaxe des motifs de domaines pour filtrer les emails entrants sur cPanel",
+      "question": "comment whitelister un domaine de confiance dans SpamAssassin",
       "anchor": ""
     },
     {
-      "question": "0: où trouver et modifier le fichier user_prefs de SpamAssassin via FTP ?",
+      "question": "comment gérer les règles blacklist et whitelist en masse sans l'interface web",
       "anchor": ""
     },
     {
-      "question": "0: éditer en masse les règles anti-spam de cPanel pour supprimer les doublons",
+      "question": "comment éditer le fichier user_prefs de SpamAssassin",
       "anchor": ""
     },
     {
-      "question": "0: pourquoi préférer le filtrage serveur au spam plutôt que le marquage client sur smartphone ?",
+      "question": "où se trouve le fichier user_prefs chez mon hébergeur",
       "anchor": ""
     },
     {
-      "question": "0: blacklist un domaine entier avec le filtre SpamAssassin de cPanel",
+      "question": "comment trier les règles de user_prefs par ordre alphabétique",
       "anchor": ""
     },
     {
-      "question": "0: gérer les whitelist et blacklist SpamAssassin directement sur le serveur sans passer par le web",
+      "question": "comment supprimer les doublons de la blacklist et de la whitelist",
+      "anchor": ""
+    },
+    {
+      "question": "comment mettre à jour mes filtres anti-spam depuis cPanel",
+      "anchor": ""
+    },
+    {
+      "question": "comment bloquer le spam directement chez l'hébergeur plutôt que sur chaque appareil",
       "anchor": ""
     }
   ]

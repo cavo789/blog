@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:37:06.638Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:07:25.412Z",
+  "durationMs": 17428,
   "source": "index.md",
-  "sourceHash": "735def68f80a37778266a0a635d8bbf3fb97dd4f",
-  "durationMs": 202610,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:49:32.130Z",
-    "articleHash": "55c673570e92cf0e1dc7491241fc1b7dffc623fa",
-    "questionsHash": "3d5e021a9c83e1b9",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "735def68f80a37778266a0a635d8bbf3fb97dd4f",
   "questions": [
     {
-      "question": "lancer des jobs concurrents en bash",
+      "question": "lancer des appels API en parallèle depuis un script Bash",
       "anchor": ""
     },
     {
-      "question": "Comment optimiser un script bash pour traiter un fichier CSV et appeler une API en parallèle ?",
+      "question": "comment traiter un fichier CSV ligne par ligne avec des appels API POST en Bash",
+      "anchor": ""
+    },
+    {
+      "question": "comment lancer des jobs concurrents en Bash sans attendre la fin de chaque tâche",
       "anchor": "now-the-optimized-version"
     },
     {
-      "question": "utiliser tous les cœurs CPU disponibles dans un script bash",
+      "question": "comment connaître le nombre de cœurs CPU disponibles sous Linux pour dimensionner un pool de jobs",
       "anchor": "now-the-optimized-version"
     },
     {
-      "question": "calculer le nombre maximum de threads avec nproc",
+      "question": "comment limiter le nombre de processus simultanés pour respecter une limite de débit d'API",
       "anchor": "now-the-optimized-version"
     },
     {
-      "question": "limiter le nombre de processus bash pour respecter les limites de débit de l API",
+      "question": "comment réduire le temps d'exécution d'une boucle séquentielle de 10 appels qui attend 3 secondes chacun",
       "anchor": "now-the-optimized-version"
     },
     {
-      "question": "lancer une fonction en arrière-plan avec le caractère &",
+      "question": "comment suivre les identifiants de processus des jobs lancés en arrière-plan en Bash",
       "anchor": "in-depth"
     },
     {
-      "question": "garder le pid de chaque appel et utiliser wait pour contrôler la concurrence",
+      "question": "comment vérifier combien de jobs sont encore en cours d'exécution en Bash",
       "anchor": "in-depth"
     },
     {
-      "question": "Comment vérifier le nombre de jobs actifs avant de lancer un nouveau processus en bash ?",
+      "question": "comment éviter de lancer 1000 processus en même temps et de saturer la machine",
       "anchor": "in-depth"
     },
     {
-      "question": "calculer le temps écoulé en secondes avec la commande date dans bash",
-      "anchor": "how-many-seconds-would-i-have-waited"
-    },
-    {
-      "question": "mesurer le gain de temps entre une boucle séquentielle et parallèle en bash",
+      "question": "comment mesurer le temps d'exécution d'un script Bash en secondes",
       "anchor": "how-many-seconds-would-i-have-waited"
     }
   ]

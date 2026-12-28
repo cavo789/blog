@@ -1,55 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-29T09:03:16.022Z",
-  "durationMs": 28164,
+  "think": "medium",
+  "generated": "2026-12-28T10:59:14.928Z",
+  "durationMs": 11007,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "e2b260e60fe59b8d7b6b86dae6b4d73caec959b0",
   "questions": [
     {
-      "question": "act github actions local sans push",
+      "question": "comment tester un workflow GitHub Actions en local sans rien pousser ?",
       "anchor": ""
     },
     {
-      "question": "tester workflow prettier eslint dans un container docker jetable avec act",
+      "question": "lancer act dans un container Docker jetable pour essayer un workflow Prettier et ESLint",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "act simule le runner github actions ou c'est la vraie CI",
+      "question": "pourquoi act donne-t-il le même résultat qu'un vrai runner GitHub Actions ?",
       "anchor": "why-it-feels-like-the-real-ci"
     },
     {
-      "question": "lancer act sur mon propre repository github",
+      "question": "comment utiliser act sur mon propre repository ?",
       "anchor": "use-it-on-your-own-repository"
     },
     {
-      "question": "Dockerfile act github actions image reconstruisible",
+      "question": "comment installer act ?",
       "anchor": "give-act-a-permanent-home"
     },
     {
-      "question": "fonction shell act github actions .bashrc",
+      "question": "comment créer une image Docker permanente pour act ?",
+      "anchor": "give-act-a-permanent-home"
+    },
+    {
+      "question": "comment créer une commande act courte utilisable dans tous mes dossiers ?",
       "anchor": "optional-make-it-an-act-command"
     },
     {
-      "question": "act options -j -l docker.sock",
+      "question": "comment lister les jobs d'un workflow avec act ?",
       "anchor": "the-options-you-need"
     },
     {
-      "question": "workflow github actions lint prettier eslint local act",
+      "question": "comment vérifier le formatage et le lint d'un site avec act ?",
       "anchor": "example-this-blogs-quality-checks"
     },
     {
-      "question": "act workflow déploiement docker local",
+      "question": "comment tester un workflow de déploiement en local avant de le pousser ?",
       "anchor": "example-a-deploy-workflow"
     },
     {
-      "question": "act reusable workflow github actions local",
+      "question": "comment lancer un workflow réutilisable avec act ?",
       "anchor": "a-workflow-you-can-reuse"
-    },
-    {
-      "question": "arrêter les commits fix ci avant de pousser github actions",
-      "anchor": "conclusion"
     }
   ]
 }

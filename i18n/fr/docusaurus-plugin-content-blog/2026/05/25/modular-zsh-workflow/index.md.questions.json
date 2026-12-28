@@ -1,58 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T10:31:00.540Z",
-  "durationMs": 98573,
+  "think": "medium",
+  "generated": "2026-12-28T11:19:16.493Z",
+  "durationMs": 20512,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "15adcd4556ab53b698680118b585ccba8399bffe",
   "questions": [
     {
-      "question": "Pourquoi déplacer mes fonctions ZSH dans des fichiers séparés plutôt que de tout garder dans ~/.zshrc ?",
+      "question": "mon .zshrc fait 1500 lignes et ralentit mon terminal, comment organiser mes fonctions ZSH ?",
       "anchor": ""
     },
     {
-      "question": "repo : cd direct sans sélecteur fzf quand un seul projet correspond au fragment tapé",
+      "question": "comment se téléporter dans un projet sans taper le chemin complet ?",
       "anchor": "teleporting-to-a-project"
     },
     {
-      "question": "Comment démarrer ZSH plus vite quand ~/.zshrc parse toutes mes fonctions à chaque nouvel onglet ?",
+      "question": "pourquoi mon shell démarre lentement quand j'ai beaucoup de fonctions dans mon .zshrc ?",
       "anchor": "the-problem-with-the-monolith"
     },
     {
-      "question": "fpath et autoload ZSH : chargement paresseux des fonctions sans les sourcer au démarrage",
+      "question": "comment utiliser fpath et autoload pour charger mes fonctions ZSH à la demande ?",
       "anchor": "the-secret-sauce-fpath-and-autoload"
     },
     {
-      "question": "La fonction repo peut-elle chercher dans tous mes repositories Git sous un même dossier ?",
+      "question": "installer la fonction repo pour naviguer dans mes projets",
       "anchor": "-the-super-function-repo-universal-project-navigator"
     },
     {
-      "question": "Pourquoi est-il plus simple de corriger une fonction ZSH rangée dans son propre fichier que dans ~/.zshrc ?",
-      "anchor": "why-this-is-better-in-a-standalone-file"
+      "question": "comment créer un navigateur de projets universel avec fzf et ZSH ?",
+      "anchor": "-the-super-function-repo-universal-project-navigator"
     },
     {
-      "question": "Comment installer la fonction repo dans ZSH ?",
+      "question": "comment mettre en place des fonctions ZSH dans des fichiers séparés ?",
       "anchor": "how-to-set-it-up"
     },
     {
-      "question": "Comment créer le dossier qui contiendra mes fonctions ZSH autonomes ?",
-      "anchor": "1-create-the-structure"
-    },
-    {
-      "question": "Comment configurer fpath et autoload dans ~/.zshrc ?",
+      "question": "comment configurer ~/.zshrc pour charger mes fonctions depuis un dossier dédié ?",
       "anchor": "2-configure-your-zshrc"
     },
     {
-      "question": "Comment créer le fichier de la fonction repo dans le dossier de fpath ?",
+      "question": "comment créer le fichier de la fonction repo pour naviguer entre mes projets git ?",
       "anchor": "3-create-the-repo-function-file"
     },
     {
-      "question": "Comment lancer repo pour ouvrir le projet choisi dans VS Code, Cursor ou Neovim ?",
+      "question": "comment lancer la fonction repo pour ouvrir un projet et mon éditeur ?",
       "anchor": "4-use-it"
     },
     {
-      "question": "Comment mesurer le temps de démarrage de ZSH quand mon shell est lent ?",
+      "question": "comment faire une recherche rapide fuzzy find dans mes fichiers avec fzf ?",
+      "anchor": "fast-search-fuzzy-find"
+    },
+    {
+      "question": "comment mesurer le temps de démarrage de mon shell ZSH ?",
       "anchor": "is-your-shell-slow-measure-it"
     }
   ]

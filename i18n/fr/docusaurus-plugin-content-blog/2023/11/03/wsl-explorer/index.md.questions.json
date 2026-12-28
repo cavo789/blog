@@ -1,66 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:05:26.931Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:03:18.176Z",
+  "durationMs": 19721,
   "source": "index.md",
-  "sourceHash": "3b6191804b8a48a74a29fcdd529ddaa0633667f3",
-  "durationMs": 152477,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "[1] regedit AllowUnsafeRemotes wsl localhost",
-      "anchor": "wsl-localhost-is-not-accessible",
-      "reason": "not answered: article covers ProviderOrder/HwOrder, not AllowUnsafeRemotes",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "[1] comment ajouter wsl.localhost à AllowUnsafeRemotes ?",
-      "anchor": "wsl-localhost-is-not-accessible",
-      "reason": "not answered: article covers ProviderOrder/HwOrder, not AllowUnsafeRemotes",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:05:49.414Z",
-    "articleHash": "1efe13829fb400c49b5ded8c3f1687d992548f3a",
-    "questionsHash": "71a7b60ee237c610",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "3b6191804b8a48a74a29fcdd529ddaa0633667f3",
   "questions": [
     {
-      "question": "[0] `explorer.exe .` wsl explorateur windows",
+      "question": "ouvrir le dossier courant WSL dans l'Explorateur Windows",
       "anchor": ""
     },
     {
-      "question": "[0] comment ouvrir le dossier courant de WSL dans l'explorateur ?",
+      "question": "comment lancer un programme Windows depuis une console Linux WSL ?",
       "anchor": ""
     },
     {
-      "question": "[0] chemin UNC wsl windows 11 vs windows 10",
+      "question": "comment ouvrir un fichier Linux avec l'application Windows associée par défaut ?",
       "anchor": ""
     },
     {
-      "question": "[0] lancer un programme windows depuis la console wsl",
+      "question": "quel est le chemin UNC pour accéder à WSL sous Windows 11 ?",
       "anchor": ""
     },
     {
-      "question": "[0] préfixe réseau wsl.localhost et wsl$ différence",
+      "question": "quel préfixe UNC utiliser pour accéder à WSL sous Windows 10 ?",
       "anchor": ""
     },
     {
-      "question": "[1] corriger wsl.localhost is not accessible registry",
+      "question": "comment gérer ses fichiers Linux avec l'Explorateur Windows ?",
+      "anchor": ""
+    },
+    {
+      "question": "erreur « wsl.localhost is not accessible » dans l'Explorateur Windows",
       "anchor": "wsl-localhost-is-not-accessible"
     },
     {
-      "question": "[1] erreur wsl.localhost inaccessible clé de registre",
+      "question": "comment corriger l'erreur wsl.localhost is not accessible sous Windows 11 ?",
       "anchor": "wsl-localhost-is-not-accessible"
     },
     {
-      "question": "[1] redémarrer pc après modification registre wsl localhost",
+      "question": "comment configurer le registre Windows pour rendre wsl.localhost accessible ?",
+      "anchor": "wsl-localhost-is-not-accessible"
+    },
+    {
+      "question": "pourquoi l'accès à wsl.localhost échoue alors que ce n'est pas un problème de permissions ?",
       "anchor": "wsl-localhost-is-not-accessible"
     }
   ]

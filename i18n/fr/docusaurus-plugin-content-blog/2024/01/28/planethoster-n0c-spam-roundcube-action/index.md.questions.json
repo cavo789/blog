@@ -1,60 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:45:55.743Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:39:31.741Z",
+  "durationMs": 22476,
   "source": "index.md",
-  "sourceHash": "60a9fe6bf0fc32a20ec9be06430a35ddfd4eb387",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:49:55.670Z",
-    "articleHash": "dc2951203c923b110bc68f9892b653205f969964",
-    "questionsHash": "ff1e0b46744ecc73",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 6
-  },
+  "sourceHash": "60a9fe6bf0fc32a20ec9be06430a35ddfd4eb387",
   "questions": [
     {
-      "question": "comment automatiser la génération et le déploiement des filtres sieve roundcube avec GitHub Actions",
-      "anchor": "adding-github-actions"
+      "question": "comment installer Roundcube avec des filtres Sieve automatisés pour bloquer le spam ?",
+      "anchor": ""
     },
     {
-      "question": "voir le fichier sieve arriver automatiquement sur le compte d'hébergement après le push",
-      "anchor": "everything-is-now-in-place-for-automation"
+      "question": "comment générer un fichier de filtres Roundcube à partir d'une simple liste de domaines ?",
+      "anchor": "what-you-get"
     },
     {
-      "question": "transformer une liste de domaines et un template sieve en règles de filtrage automatiques",
-      "anchor": "create-the-generation-script"
+      "question": "comment fonctionne un fichier sieve pour bloquer des domaines dans Roundcube ?",
+      "anchor": "the-idea"
     },
     {
-      "question": "initialiser le dossier de travail et le script Bash pour le générateur anti-spam",
-      "anchor": "create-the-generation-script"
+      "question": "comment créer un générateur de filtres anti-spam en Bash ?",
+      "anchor": "building-the-generator"
     },
     {
-      "question": "structure JSON pour stocker les domaines bloqués dans le projet",
+      "question": "comment stocker la liste des domaines à bloquer dans un fichier JSON ?",
       "anchor": "storing-the-list-of-values-in-a-json-file"
     },
     {
-      "question": "script Bash avec jq pour convertir le JSON en fichier sieve roundcube",
+      "question": "comment créer un template Sieve pour générer les filtres Roundcube ?",
+      "anchor": "create-our-template"
+    },
+    {
+      "question": "comment lancer le script de génération des filtres sieve ?",
       "anchor": "create-the-generation-script"
     },
     {
-      "question": "déployer le fichier sieve sur l'hébergement N0C de PlanetHoster via FTP",
+      "question": "comment installer jq si le script de génération échoue ?",
+      "anchor": "create-the-generation-script"
+    },
+    {
+      "question": "comment déployer le fichier sieve généré par FTP sur un hébergement N0C PlanetHoster ?",
       "anchor": "deploying-the-file-by-ftp"
     },
     {
-      "question": "configurer le workflow GitHub Actions pour reconstruire et pousser les filtres automatiquement",
-      "anchor": "adding-github-actions"
+      "question": "comment automatiser le déploiement des filtres Sieve avec GitHub Actions ?",
+      "anchor": "automating-it-with-github-actions-optional"
     },
     {
-      "question": "déclencher le déploiement automatique des règles sieve lors d'un push sur main",
-      "anchor": "adding-github-actions"
+      "question": "comment créer un repository GitHub pour automatiser mes filtres anti-spam ?",
+      "anchor": "create-your-own-github-repository"
     },
     {
-      "question": "supprimer la gestion manuelle des filtres roundcube pour gagner du temps sur le spam",
-      "anchor": "conclusion"
+      "question": "comment mettre à jour ma liste de domaines bloqués sans modifier les filtres dans Roundcube ?",
+      "anchor": "everything-is-now-in-place-for-automation"
     }
   ]
 }

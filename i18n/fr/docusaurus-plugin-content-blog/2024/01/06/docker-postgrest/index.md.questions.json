@@ -1,60 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T10:52:58.973Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:45:05.159Z",
+  "durationMs": 14360,
   "source": "index.md",
-  "sourceHash": "c754f1460f30f001f4ebe19b1de0bcc65fe9d43d",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:39:31.105Z",
-    "articleHash": "4e77821b62cc2726e1fc1c8d5292981198156451",
-    "questionsHash": "29cf8d57359857c3",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "c754f1460f30f001f4ebe19b1de0bcc65fe9d43d",
   "questions": [
     {
-      "question": "migrer de Laravel vers PostgreSQL et PostgREST pour supprimer les requêtes",
+      "question": "comment exposer une base PostgreSQL comme API REST sans écrire de backend ?",
       "anchor": ""
     },
     {
-      "question": "PostgREST transforme le schéma de la base en endpoints API",
+      "question": "une table PostgreSQL devient-elle automatiquement un endpoint PostgREST ?",
+      "anchor": "what-postgrest-does-for-you"
+    },
+    {
+      "question": "comment supprimer les requêtes SQL et les modèles de mon code avec PostgREST ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker run PostgreSQL et psql pour peupler une table avec un utilisateur dédié",
+      "question": "comment créer et alimenter une base PostgreSQL de démonstration avec Docker ?",
       "anchor": "step-1---create-and-populate-our-postgresql-database"
     },
     {
-      "question": "télécharger PostgREST v14.16 et le démarrer avec tutorial.conf",
+      "question": "comment installer PostgREST ?",
       "anchor": "step-2---install-and-execute-postgrest"
     },
     {
-      "question": "comment filtrer les données retournées par PostgREST",
+      "question": "comment configurer PostgREST pour changer son port d'écoute ?",
+      "anchor": "step-2---install-and-execute-postgrest"
+    },
+    {
+      "question": "comment lancer PostgREST à partir de son fichier de configuration ?",
+      "anchor": "step-2---install-and-execute-postgrest"
+    },
+    {
+      "question": "comment filtrer les données retournées par PostgREST ?",
       "anchor": "using-a-filter"
     },
     {
-      "question": "gestion des permissions PostgREST via le rôle anonyme PostgreSQL",
+      "question": "quelles permissions faut-il accorder en PostgreSQL pour sécuriser l'API PostgREST ?",
       "anchor": "permissions-required"
     },
     {
-      "question": "générer automatiquement la spec OpenAPI depuis PostgREST",
-      "anchor": "openapi"
-    },
-    {
-      "question": "requêter une inner join avec PostgREST",
+      "question": "comment faire une jointure inner join entre deux tables avec PostgREST ?",
       "anchor": "using-inner-join"
     },
     {
-      "question": "forcer le format de sortie en CSV ou texte",
+      "question": "comment demander une réponse CSV au lieu de JSON avec PostgREST ?",
       "anchor": "output-format"
-    },
-    {
-      "question": "comment utiliser le casting dans les requêtes PostgREST",
-      "anchor": "casting"
     }
   ]
 }

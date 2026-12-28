@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:07:23.918Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:42:08.544Z",
+  "durationMs": 12266,
   "source": "index.md",
-  "sourceHash": "89f950c750466a90254775fdb5896117b459ced7",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:39:09.228Z",
-    "articleHash": "2fb57d6ccfe53445a58def89913e64c96f1eea7f",
-    "questionsHash": "0fc146a27ddb1d3f",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "89f950c750466a90254775fdb5896117b459ced7",
   "questions": [
     {
-      "question": "comment générer une mindmap html attrayante depuis du markdown",
+      "question": "comment transformer une liste Markdown en mindmap interactive",
       "anchor": ""
     },
     {
-      "question": "visualiser du markdown en mindmap en ligne sans installation",
+      "question": "créer une mindmap à partir d'un fichier Markdown",
+      "anchor": ""
+    },
+    {
+      "question": "tester une mindmap en ligne à partir de Markdown",
       "anchor": "render-the-markmap-online"
     },
     {
-      "question": "markmap preview markdown en ligne",
+      "question": "aperçu en ligne d'une mindmap Markmap depuis du Markdown",
       "anchor": "render-the-markmap-online"
     },
     {
-      "question": "installer l'extension Markmap dans VSCode",
+      "question": "comment installer Markmap dans VSCode",
       "anchor": "installing-the-vscode-extension"
     },
     {
-      "question": "VSCode Markmap lancer l'aperçu avec CTRL + SHIFT + P",
+      "question": "afficher une mindmap directement dans VSCode depuis un fichier Markdown",
       "anchor": "installing-the-vscode-extension"
     },
     {
-      "question": "personnaliser le thème Markmap VSCode via .vscode/markmap.json",
+      "question": "configurer l'apparence d'une mindmap Markmap dans VSCode",
       "anchor": "configuring-the-rendering"
     },
     {
-      "question": "configurer les paramètres par défaut de l'extension Markmap",
+      "question": "personnaliser les couleurs et le style d'une mindmap générée par Markmap",
       "anchor": "configuring-the-rendering"
     },
     {
-      "question": "lancer Quarto via un script shell avec Docker",
+      "question": "générer une page HTML autonome à partir d'une mindmap Markdown avec Quarto",
       "anchor": "rendering-as-an-html-page-using-quarto"
     },
     {
-      "question": "Quarto Docker télécharger l'image et générer le dossier _site",
+      "question": "lancer Quarto avec Docker pour convertir une mindmap en HTML",
       "anchor": "rendering-as-an-html-page-using-quarto"
     },
     {
-      "question": "copier le rendu HTML de la mindmap Quarto dans Word ou un email",
+      "question": "peut-on personnaliser davantage une page HTML générée par Quarto pour une mindmap",
       "anchor": "conclusion"
     }
   ]

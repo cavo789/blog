@@ -1,54 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:29:19.165Z",
-  "durationMs": 44273,
+  "think": "medium",
+  "generated": "2026-12-28T11:12:23.170Z",
+  "durationMs": 15156,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "8197cc186a42bac21c63998a60bc57fd90a34092",
   "questions": [
     {
-      "question": "Comment arrêter de réexpliquer à Claude Code à chaque session ce qu'est un bon script Bash ou ce qu'un Dockerfile ne doit jamais faire ?",
+      "question": "comment installer Claude Code ?",
       "anchor": ""
     },
     {
-      "question": "Quelles sont les cinq couches de .claude/ — commands, hooks, skills, agents et rules — et lesquelles se déclenchent sans intervention humaine ?",
+      "question": "à quoi servent les commands, hooks, skills, agents et rules dans Claude Code ?",
       "anchor": "what-five-layers-look-like-in-practice"
     },
     {
-      "question": "Pourquoi séparer commands, hooks, skills, agents et rules plutôt que tout mettre dans un seul prompt ?",
+      "question": "pourquoi organiser mon workflow Claude Code en couches plutôt que tout réexpliquer dans le chat ?",
       "anchor": "why-a-layered-setup-works"
     },
     {
-      "question": "Comment créer ta première slash command dans .claude/ ?",
+      "question": "créer ma première slash command Claude Code",
       "anchor": "start-here-your-first-slash-command"
     },
     {
-      "question": "hook Claude Code pour bloquer ou approuver automatiquement un appel d'outil",
+      "question": "configurer un hook Claude Code pour bloquer une action automatiquement",
       "anchor": "draw-a-hard-line-hooks"
     },
     {
-      "question": "Comment encoder tes standards dans une skill et la faire vérifier par un agent en contexte isolé ?",
+      "question": "comment faire vérifier mes standards par un agent reviewer en lecture seule ?",
       "anchor": "encode-your-standards-skills-checked-by-agents"
     },
     {
-      "question": "Avec /review:reader git-precommit, comment vérifier que la première vraie preuve d'un article arrive avant le seuil vert de 15 % ?",
+      "question": "comment mesurer le Time-to-Value d'un article avant sa publication ?",
       "anchor": "a-concrete-case-this-blogs-own-time-to-value-check"
     },
     {
-      "question": "Comment mettre en place une rule qui s'active toute seule à l'ouverture d'un fichier correspondant ?",
+      "question": "créer une rule Claude Code qui s'applique sans que je l'invoque",
       "anchor": "always-on-no-invocation-needed-rules"
     },
     {
-      "question": "Comment relier une command, un agent et une skill dans un seul workflow de revue ?",
+      "question": "comment enchaîner une command, un agent et une skill dans Claude Code ?",
       "anchor": "wiring-it-all-together"
     },
     {
-      "question": "Pourquoi les agents reviewers de Claude Code doivent-ils rester en lecture seule ?",
+      "question": "comment une skill Claude Code peut-elle se charger toute seule sans command ?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "pourquoi un agent reviewer ne doit-il pas pouvoir éditer les fichiers ?",
       "anchor": "why-the-reviewer-agents-cant-edit"
     },
     {
-      "question": "Prochain ID libre du backlog : script Bash déterministe ou question posée au modèle ?",
+      "question": "quand préférer un script Bash déterministe à une question posée à Claude Code ?",
       "anchor": "the-zero-token-script-one-more-time"
     }
   ]

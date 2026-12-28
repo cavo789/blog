@@ -1,59 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:40:13.807Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:36:34.851Z",
+  "durationMs": 12295,
   "source": "index.md",
-  "sourceHash": "836c5bab79a165a481ce2e70bfbcc5246d331d0b",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:50:42.942Z",
-    "articleHash": "3915c80182ba8dbb0f7af6b3add750f27ecf9536",
-    "questionsHash": "5395f98a7ffe8561",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "836c5bab79a165a481ce2e70bfbcc5246d331d0b",
   "questions": [
     {
-      "question": "Comment garantir une terminologie cohérente sur un site Docusaurus sans modifier les fichiers Markdown sources ?",
+      "question": "installer un plugin de recherche/remplacement pour Docusaurus",
       "anchor": ""
     },
     {
-      "question": "Plugin Docusaurus pour remplacer automatiquement des termes dans le rendu HTML final",
+      "question": "comment normaliser la casse des termes dans tout mon site Docusaurus sans modifier mes fichiers Markdown",
       "anchor": ""
     },
     {
-      "question": "Appliquer un recherche/remplacement sur l'arbre syntaxique de Docusaurus",
+      "question": "comment créer un plugin remark personnalisé pour Docusaurus",
       "anchor": "the-plugin"
     },
     {
-      "question": "Comment structurer un plugin remark qui traverse l'AST Markdown avant le rendu HTML ?",
+      "question": "comment remplacer un mot uniquement dans le texte brut et pas dans les blocs de code",
       "anchor": "the-plugin"
     },
     {
-      "question": "Créer un fichier JS pour le remplacement de chaînes dans Docusaurus",
+      "question": "comment éviter le remplacement dans les URL et les noms de fichiers avec un plugin remark",
       "anchor": "the-plugin"
     },
     {
-      "question": "Comment empêcher le plugin de modifier du texte dans les blocs de code ou les URLs ?",
+      "question": "comment parcourir l'AST Markdown pour faire des remplacements ciblés",
       "anchor": "the-plugin"
     },
     {
-      "question": "Quelle est la syntaxe pour définir les paires recherche/remplacement dans le plugin remark ?",
-      "anchor": "the-plugin"
-    },
-    {
-      "question": "Où déclarer le plugin custom dans docusaurus.config.js ?",
+      "question": "comment configurer un plugin remark personnalisé dans Docusaurus",
       "anchor": "adding-the-plugin-in-your-configuration"
     },
     {
-      "question": "Redémarrer le serveur Docusaurus pour appliquer les modifications du plugin remark",
+      "question": "comment enregistrer un plugin remark dans la configuration de Docusaurus",
       "anchor": "adding-the-plugin-in-your-configuration"
     },
     {
-      "question": "Comment vérifier dans la console que les remplacements ont bien été appliqués au démarrage ?",
+      "question": "comment lancer le plugin après l'avoir ajouté à la configuration",
+      "anchor": "adding-the-plugin-in-your-configuration"
+    },
+    {
+      "question": "comment vérifier que le plugin de recherche/remplacement fonctionne au démarrage du serveur",
       "anchor": "adding-the-plugin-in-your-configuration"
     }
   ]

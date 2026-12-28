@@ -1,64 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:17:30.763Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:18:40.774Z",
+  "durationMs": 14278,
   "source": "index.md",
-  "sourceHash": "95aa9146d0d7cb9aeca378ea503e5288bc710492",
-  "durationMs": 139610,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "outils similaires à compose-viz pour les schémas d'infrastructure",
-      "anchor": "a-more-complex-example",
-      "reason": "not answered: Only links to other articles; no tool details provided.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:27:21.993Z",
-    "articleHash": "f3636e93784c87fa6e770ec8cbdfb2cfa8a4a835",
-    "questionsHash": "67e9a5a821302d7a",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "95aa9146d0d7cb9aeca378ea503e5288bc710492",
   "questions": [
     {
-      "question": "visualiser architecture docker compose graphe dépendances",
+      "question": "comment visualiser l'architecture d'un Docker Compose sous forme de graphe ?",
       "anchor": ""
     },
     {
-      "question": "comment générer un diagramme des services et ports depuis compose.yaml",
+      "question": "comment afficher les services, leurs dépendances et les ports exposés d'un compose.yaml ?",
+      "anchor": ""
+    },
+    {
+      "question": "installer compose-viz",
+      "anchor": ""
+    },
+    {
+      "question": "comment créer un fichier compose.yaml simple pour tester compose-viz ?",
       "anchor": "reproduce-it-yourself"
     },
     {
-      "question": "lancer compose-viz pour avoir un png",
+      "question": "comment lancer compose-viz pour générer l'image d'un compose.yaml ?",
       "anchor": "reproduce-it-yourself"
     },
     {
-      "question": "exporter en svg avec compose-viz",
+      "question": "comment générer un SVG au lieu d'un PNG avec compose-viz ?",
       "anchor": "reproduce-it-yourself"
     },
     {
-      "question": "créer un compose.yaml minimal pour tester le rendu",
+      "question": "quels formats d'image compose-viz peut-il générer depuis un compose.yaml ?",
       "anchor": "reproduce-it-yourself"
     },
     {
-      "question": "interpréter un graphe compose-viz avec volumes et ports multiples",
+      "question": "comment visualiser un compose.yaml avec plusieurs services, volumes et dépendances ?",
       "anchor": "a-more-complex-example"
     },
     {
-      "question": "mapper les dépendances et les ports exposés dans un schéma docker",
+      "question": "comment voir d'un coup d'œil les ports exposés et les dépendances entre services dans un gros compose.yaml ?",
       "anchor": "a-more-complex-example"
     },
     {
-      "question": "docker compose config fusionner fichiers yaml et variables",
+      "question": "comment fusionner plusieurs fichiers compose.yaml avant de visualiser le graphe ?",
       "anchor": "docker-config"
     },
     {
-      "question": "afficher la version résolue de compose.yaml avec docker compose config",
+      "question": "comment résoudre les variables d'environnement d'un compose.yaml avant de le passer à compose-viz ?",
       "anchor": "docker-config"
     }
   ]

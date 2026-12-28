@@ -1,61 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:03:15.905Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:21:08.442Z",
+  "durationMs": 17600,
   "source": "index.md",
-  "sourceHash": "0c6625a02dc7437b730029a836bd13e15d88d0f5",
-  "durationMs": 153307,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:23:24.560Z",
-    "articleHash": "b82bd7fce78550eda17e8c6749209a50a9400822",
-    "questionsHash": "58981acec8928d6f",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "0c6625a02dc7437b730029a836bd13e15d88d0f5",
   "questions": [
     {
-      "question": "Comment utiliser Postman comme outil de tests unitaires pour ses API ?",
+      "question": "installer Postman",
       "anchor": ""
     },
     {
-      "question": "Configurer un environnement Postman avec des variables globales",
+      "question": "comment utiliser Postman comme outil de tests unitaires pour valider une API",
+      "anchor": ""
+    },
+    {
+      "question": "comment créer un environnement dans Postman pour définir des variables globales",
       "anchor": "creating-an-environment"
     },
     {
-      "question": "Partager des tests par défaut sur une collection Postman",
+      "question": "comment créer une collection dans Postman pour regrouper plusieurs requêtes",
       "anchor": "creating-a-collection"
     },
     {
-      "question": "Comment envoyer une requête SOAP avec un corps XML dans Postman ?",
+      "question": "comment créer une requête SOAP dans Postman avec un corps XML",
       "anchor": "creating-a-request"
     },
     {
-      "question": "Exporter et importer une collection Postman au format json",
+      "question": "comment exporter une collection Postman",
       "anchor": "exporting--importing-a-collection"
     },
     {
-      "question": "Tester un service SOAP de validation de numéro de TVA avec Postman",
-      "anchor": "real-world-example"
+      "question": "comment importer une collection dans Postman",
+      "anchor": "exporting--importing-a-collection"
     },
     {
-      "question": "Vérifier la métrique responseTime d'une requête API",
+      "question": "comment contrôler le temps de réponse d'une requête dans Postman",
       "anchor": "check-some-metrics-like-the-responsetime"
     },
     {
-      "question": "Contrôler le code de statut HTTP renvoyé par une API",
+      "question": "comment vérifier le code de statut HTTP d'une réponse dans Postman",
       "anchor": "controls-the-http-status-code"
     },
     {
-      "question": "S'assurer que la réponse renvoie le bon content-type",
-      "anchor": "ensure-the-response-returns-a-content-type"
+      "question": "comment vérifier qu'une réponse Postman est une chaîne XML valide",
+      "anchor": "assert-the-response-is-a-valid-xml-string"
     },
     {
-      "question": "Valider qu'un corps de réponse est une chaîne XML bien formée",
-      "anchor": "assert-the-response-is-a-valid-xml-string"
+      "question": "comment vérifier la valeur d'un nœud XML précis dans Postman",
+      "anchor": "for-xml-check-the-value-of-a-given-node"
     }
   ]
 }

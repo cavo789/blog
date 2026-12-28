@@ -1,55 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:52:58.635Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:33:51.028Z",
+  "durationMs": 19281,
   "source": "index.md",
-  "sourceHash": "0abda9c57d3f82ecb79aea674b95f8a805c978b7",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:56:27.165Z",
-    "articleHash": "63a0a9296777d68cc8a678337b9f5223df60d611",
-    "questionsHash": "3ffab84474244d4d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "0abda9c57d3f82ecb79aea674b95f8a805c978b7",
   "questions": [
     {
-      "question": "[0] `CaesiumCLT` pour compresser des images en ligne de commande",
+      "question": "comment réduire la taille de mes images directement sur ma machine sans outil en ligne ?",
       "anchor": ""
     },
     {
-      "question": "[0] Convertir des PNG en WEBP avec une seule commande CLI",
+      "question": "CaesiumCLT permet-il de compresser des images avec ou sans perte ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment convertir des fichiers PNG en WEBP avec CaesiumCLT ?",
       "anchor": "run-the-optimization-tool"
     },
     {
-      "question": "[1] Lancer `CaesiumCLT` sur un répertoire d'images",
+      "question": "comment lancer CaesiumCLT dans le dossier qui contient mes images ?",
       "anchor": "run-the-optimization-tool"
     },
     {
-      "question": "[1] Flag pour compresser récursivement les sous-dossiers avec `CaesiumCLT`",
+      "question": "comment lancer la compression de manière récursive dans les sous-dossiers ?",
       "anchor": "run-the-optimization-tool"
     },
     {
-      "question": "[2] Installer `CaesiumCLT` avec `Homebrew` sur `Apple Silicon`",
+      "question": "comment installer CaesiumCLT ?",
       "anchor": "installation"
     },
     {
-      "question": "[2] Ajouter `CaesiumCLT` au `PATH` dans `.bashrc`",
+      "question": "comment installer CaesiumCLT avec Homebrew sur Apple Silicon ?",
       "anchor": "installation"
     },
     {
-      "question": "[3] Commande pour additionner la taille des fichiers par dossier",
+      "question": "comment finaliser l'installation de CaesiumCLT après l'avoir téléchargé ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "comment repérer les dossiers les plus volumineux de mon disque ?",
       "anchor": "how-to-determine-the-biggest-folders-on-your-disk"
     },
     {
-      "question": "[3] Repérer les dossiers contenant les images les plus lourdes",
-      "anchor": "how-to-determine-the-biggest-folders-on-your-disk"
-    },
-    {
-      "question": "[3] Lister les répertoires par taille de fichiers sous `linux`",
+      "question": "comment trouver les répertoires qui contiennent les images les plus lourdes ?",
       "anchor": "how-to-determine-the-biggest-folders-on-your-disk"
     }
   ]

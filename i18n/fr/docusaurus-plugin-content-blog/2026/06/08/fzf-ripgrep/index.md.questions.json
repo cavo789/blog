@@ -1,64 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T02:06:54.020Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:18:14.288Z",
+  "durationMs": 17951,
   "source": "index.md",
-  "sourceHash": "f5fd9814c04ee09d329a659f997c470821814899",
-  "durationMs": 240300,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:25:52.793Z",
-    "articleHash": "e7ac2c4d5ca6507275ef508ad007e1bbd6358d6f",
-    "questionsHash": "0dd7530882f29d5b",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f5fd9814c04ee09d329a659f997c470821814899",
   "questions": [
     {
-      "question": "comment configurer une recherche de code interactive dans le terminal avec fzf et ripgrep",
+      "question": "recherche de code interactive dans le terminal avec aperçu en direct",
       "anchor": ""
     },
     {
-      "question": "fzf affiche un panneau de prévisualisation qui se met à jour quand je navigue dans les résultats",
-      "anchor": "seeing-the-preview-panel"
-    },
-    {
-      "question": "pourquoi utiliser ripgrep plutôt que grep pour les gros projets",
+      "question": "pourquoi utiliser ripgrep plutôt que grep pour chercher dans un gros projet ?",
       "anchor": "why-ripgrep-instead-of-grep"
     },
     {
-      "question": "installer ripgrep sur linux ou wsl2",
+      "question": "installer ripgrep",
       "anchor": "ripgrep"
     },
     {
-      "question": "installer bat pour la coloration syntaxique dans le terminal",
+      "question": "comment installer bat pour afficher un aperçu coloré dans fzf ?",
       "anchor": "bat"
     },
     {
-      "question": "tester rgf avec docker sans installer les dépendances localement",
+      "question": "comment lancer la démo rgf avec Docker sans installer les outils ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "brancher la sortie de ripgrep sur fzf pour le filtrage interactif",
+      "question": "comment brancher ripgrep sur fzf pour chercher dans les fichiers du projet ?",
       "anchor": "step-1--connect-ripgrep-to-fzf"
     },
     {
-      "question": "configurer le preview panel bat dans fzf pour voir le contexte du code",
+      "question": "comment configurer un panneau d'aperçu en direct dans fzf ?",
       "anchor": "step-2--add-a-bat-preview-panel"
     },
     {
-      "question": "créer la fonction zsh rgf qui combine rg fzf et bat",
+      "question": "comment créer une fonction rgf dans zsh pour ouvrir le résultat dans VSCode ?",
       "anchor": "step-3--the-rgf-function"
     },
     {
-      "question": "chercher tous les TODO et FIXME dans un projet avec rgf",
+      "question": "comment trouver tous les TODO d'un projet avec fzf et ripgrep ?",
       "anchor": "find-all-todos-in-the-project"
     },
     {
-      "question": "mapper rgf à un raccourci clavier dans .zshrc",
+      "question": "comment retrouver où une fonction est appelée dans le code ?",
+      "anchor": "track-down-where-a-function-is-called"
+    },
+    {
+      "question": "comment chercher uniquement dans un dossier précis avec rgf ?",
+      "anchor": "search-within-a-specific-folder"
+    },
+    {
+      "question": "comment associer rgf à un raccourci clavier ?",
       "anchor": "bind-rgf-to-a-keyboard-shortcut"
     }
   ]

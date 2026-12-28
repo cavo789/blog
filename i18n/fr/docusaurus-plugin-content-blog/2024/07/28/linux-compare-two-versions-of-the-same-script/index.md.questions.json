@@ -1,66 +1,47 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:47:13.963Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:14:41.932Z",
+  "durationMs": 18268,
   "source": "index.md",
-  "sourceHash": "aaf58c3d815b12893f1a9b6ace750f9e65f6bd3f",
-  "durationMs": 155674,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "signification des indicateurs > < et ! dans le résultat de diff sur des fonctions",
-      "anchor": "result",
-      "reason": "not answered: Article explains >, <, | but not the ! indicator.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "comment repérer les fonctions renommées entre deux versions d'un script bash ?",
-      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other",
-      "reason": "not answered: Mentions \"renommées\" in TLDR but gives no method to identify renames.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:35:33.844Z",
-    "articleHash": "b2317f1f6cf296d186c8fab63f60f3326b0c9dc3",
-    "questionsHash": "312f18ab16159244",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "aaf58c3d815b12893f1a9b6ace750f9e65f6bd3f",
   "questions": [
     {
-      "question": "comment comparer deux versions d'un script bash pour identifier les fonctions ajoutées ou supprimées",
-      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
+      "question": "Comment comparer deux versions du même script Bash pour repérer les fonctions ajoutées ou supprimées ?",
+      "anchor": ""
     },
     {
-      "question": "outil en ligne de commande pour voir l'évolution des fonctions entre deux fichiers .sh",
-      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
+      "question": "Comment visualiser les fonctions de deux versions d'un script côte à côte pour voir les différences ?",
+      "anchor": "result"
     },
     {
-      "question": "comment savoir quelles fonctions sont absentes d'un seul côté après un diff",
-      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
-    },
-    {
-      "question": "créer deux fichiers de test pour reproduire la comparaison de fonctions bash",
+      "question": "Comment créer deux fichiers d'exemple pour tester la comparaison de scripts Bash ?",
       "anchor": "create-some-files-for-this-blog-post"
     },
     {
-      "question": "regex grep pour extraire les noms de fonctions d'un fichier .sh",
+      "question": "Comment obtenir la liste des fonctions déclarées dans un script Bash ?",
       "anchor": "get-the-list-of-functions-in-a-bash-script"
     },
     {
-      "question": "comment extraire et trier les noms de toutes les fonctions déclarées dans un script bash ?",
+      "question": "Comment trier les fonctions d'un script Bash par ordre alphabétique ?",
       "anchor": "get-the-list-of-functions-in-a-bash-script"
     },
     {
-      "question": "pipeline bash pour comparer les fonctions de deux scripts sans tenir compte de l'ordre",
+      "question": "Comment savoir quelles fonctions sont présentes dans un script Bash et pas dans l'autre ?",
       "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
     },
     {
-      "question": "comparer automatiquement les fonctions de tous les scripts de deux dossiers",
+      "question": "Comment détecter une fonction renommée entre deux versions d'un script Bash ?",
+      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
+    },
+    {
+      "question": "Comment lancer la comparaison de deux versions d'un script Bash quand l'ordre des fonctions diffère ?",
+      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
+    },
+    {
+      "question": "Comment comparer les scripts Bash de deux dossiers entiers ?",
       "anchor": "compare-bash-scripts-in-two-folders"
     }
   ]

@@ -1,56 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:54:59.790Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:43:52.814Z",
+  "durationMs": 19460,
   "source": "index.md",
-  "sourceHash": "32901178f744a21c5eeebb81a04d6c67ee1a0ad6",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:35:32.109Z",
-    "articleHash": "4a6dfe3abcdd1f09ffd08eb11f26982f27662a0b",
-    "questionsHash": "fdaa4a808e129aa9",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "32901178f744a21c5eeebb81a04d6c67ee1a0ad6",
   "questions": [
     {
-      "question": "comment versionner le code VBA et les formulaires MS Access avec Git",
+      "question": "comment versionner le code VBA d'une base MS Access avec GitHub ?",
       "anchor": ""
     },
     {
-      "question": "exporter les objets d'une base Access vers des fichiers plats pour GitHub",
-      "anchor": "description"
+      "question": "comment extraire les formulaires, modules, requêtes et rapports d'une base MS Access ?",
+      "anchor": ""
     },
     {
-      "question": "structure du dossier et des fichiers générés après l'export",
+      "question": "à quoi ressemble le résultat d'un export des objets d'une base MS Access ?",
       "anchor": "sample"
     },
     {
-      "question": "comment le script démarre Access en arrière-plan et traite chaque objet",
+      "question": "comment créer une sauvegarde du code d'une base MS Access en fichiers plats ?",
+      "anchor": "sample"
+    },
+    {
+      "question": "quels objets de code un script VBS peut-il exporter depuis MS Access ?",
       "anchor": "description"
     },
     {
-      "question": "où placer le fichier .vbs et le fichier de configuration par rapport à la base",
+      "question": "comment exporter les objets MS Access sans ouvrir l'interface d'Access ?",
+      "anchor": "description"
+    },
+    {
+      "question": "comment installer le script d'export des objets MS Access ?",
       "anchor": "install"
     },
     {
-      "question": "commande DOS pour lancer l'export en spécifiant le nom de la base",
-      "anchor": "sample"
+      "question": "où placer le script VBS avant d'exporter une base MS Access ?",
+      "anchor": "install"
     },
     {
-      "question": "quel paramètre unique le script VBS attend-il au lancement",
+      "question": "comment lancer l'export d'une base MS Access avec le script VBS ?",
       "anchor": "usage"
     },
     {
-      "question": "git commit et suivi des diffs sur le code Access après l'export",
-      "anchor": "conclusion"
+      "question": "comment configurer le lancement de l'export pour une base MS Access précise ?",
+      "anchor": "usage"
     },
     {
-      "question": "transformer les formulaires et modules Access en fichiers texte pour le versioning",
-      "anchor": "description"
+      "question": "comment committer les fichiers exportés d'une base MS Access sur GitHub ?",
+      "anchor": "conclusion"
     }
   ]
 }

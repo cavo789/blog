@@ -1,69 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:15:47.036Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:30:05.800Z",
+  "durationMs": 14898,
   "source": "index.md",
-  "sourceHash": "f3d1750654bc40ab4e58c6cedf16c81172f535a0",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "enrichir le deck avec de nouvelles démos et sections",
-      "anchor": "more-demos",
-      "reason": "not answered: Article shows editing existing content, not adding new demos or sections.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "quelles sont les étapes finales pour automatiser le cycle de vie des slides ?",
-      "anchor": "conclusion",
-      "reason": "not answered: No automation, CI/CD, or lifecycle steps are described.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:03:46.841Z",
-    "articleHash": "6dd98c6e1218e3d63246265fe2002a2e8303d7a6",
-    "questionsHash": "14091e90d5a7e6bd",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "f3d1750654bc40ab4e58c6cedf16c81172f535a0",
   "questions": [
     {
-      "question": "workflow pour créer des slides reveal.js en Markdown avec Quarto et les DevContainers",
+      "question": "comment créer un slideshow reveal.js en Markdown sans PowerPoint ?",
       "anchor": ""
     },
     {
-      "question": "comment prévisualiser le rendu des slides en temps réel dans le navigateur",
-      "anchor": "preview-the-slideshow"
+      "question": "comment voir mes slides en direct dans le navigateur pendant que j'écris ?",
+      "anchor": "the-result"
     },
     {
-      "question": "Pourquoi utiliser Quarto et Decktape plutôt que PowerPoint pour des exports multiples ?",
+      "question": "pourquoi passer par Quarto plutôt que reveal.js directement pour mes présentations ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "prerequisites Docker et VSCode",
+      "question": "installer Quarto avec Docker et un devcontainer",
       "anchor": "installation"
     },
     {
-      "question": "initialiser le projet Quarto avec le template fourni",
+      "question": "comment utiliser un projet Quarto existant pour mes slides ?",
       "anchor": "we-need-a-quarto-project"
     },
     {
-      "question": "lancer `code .` et utiliser `Dev containers: Rebuild and Reopen in Devcontainer` dans VSCode",
+      "question": "comment configurer un devcontainer pour Quarto et Decktape ?",
       "anchor": "open-the-devcontainer"
     },
     {
-      "question": "lancer le preview server et suivre les changements Markdown",
+      "question": "d'autres démos de présentations Quarto reveal.js existent-elles ?",
+      "anchor": "more-demos"
+    },
+    {
+      "question": "comment lancer l'aperçu de mon slideshow Quarto ?",
       "anchor": "preview-the-slideshow"
     },
     {
-      "question": "exporter la présentation en PDF paysage avec Decktape",
+      "question": "comment exporter un slideshow reveal.js en PDF avec Decktape ?",
       "anchor": "export-a-pdf"
     },
     {
-      "question": "compiler le projet Quarto en site HTML statique pour un déploiement SFTP",
+      "question": "comment exporter ma présentation Quarto en site HTML statique ?",
       "anchor": "export-as-static-html-site"
     }
   ]

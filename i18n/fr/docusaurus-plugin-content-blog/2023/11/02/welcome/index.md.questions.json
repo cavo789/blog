@@ -1,68 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T19:42:27.215Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:07:18.235Z",
+  "durationMs": 17502,
   "source": "index.md",
-  "sourceHash": "8d78c9f85bf7ef45e55ed446bbcb098bf4b17da4",
-  "durationMs": 189047,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "automatiser le push markdown vers github avec docusaurus",
-      "anchor": "",
-      "reason": "not answered: Workflow described but no automation steps; links to another article",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "lancer docusaurus dans un conteneur docker sans node.js",
-      "anchor": "",
-      "reason": "not answered: Only a link to another page; no Docker instructions given",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "blog de notes personnelles devops et php avec docusaurus",
-      "anchor": "",
-      "reason": "not answered: PHP is never mentioned in the article",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T11:58:37.235Z",
-    "articleHash": "80f3ec65213b62d0c3676c2baccedc63383fd1c8",
-    "questionsHash": "e5edbef7c23a6f7b",
-    "status": "applied",
-    "rejected": 3,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "8d78c9f85bf7ef45e55ed446bbcb098bf4b17da4",
   "questions": [
     {
-      "question": "site statique react docusaurus pour docs techniques",
+      "question": "installer Docusaurus",
       "anchor": ""
     },
     {
-      "question": "docusaurus react ssg open source équipe facebook",
+      "question": "créer un site avec Docusaurus à partir de fichiers Markdown",
       "anchor": ""
     },
     {
-      "question": "générateur de site statique gratuit pour développeur",
+      "question": "lancer Docusaurus avec Docker",
       "anchor": ""
     },
     {
-      "question": "conserver son workflow markdown github avec docusaurus",
+      "question": "publier un fichier .md sur GitHub et le voir en ligne instantanément",
       "anchor": ""
     },
     {
-      "question": "gestion des environnements de travail documentation docusaurus",
+      "question": "comment ce premier article du blog de Christophe Avonture a été écrit ?",
       "anchor": ""
     },
     {
-      "question": "pourquoi choisir docusaurus pour archiver ses notes",
+      "question": "notes personnelles sur Docker, PHP et DevOps de Christophe Avonture",
       "anchor": ""
     },
     {
-      "question": "publication instantanée site web markdown docusaurus",
+      "question": "workflow Markdown vers GitHub vers publication avec Docusaurus",
+      "anchor": ""
+    },
+    {
+      "question": "Docusaurus générateur de site statique basé sur React, à quoi ça sert pour la documentation ?",
+      "anchor": ""
+    },
+    {
+      "question": "faire tourner son propre Docusaurus sans Node.js",
+      "anchor": ""
+    },
+    {
+      "question": "où trouver les notes accumulées sur Markdown et Docker d'un développeur DevOps ?",
       "anchor": ""
     }
   ]

@@ -1,56 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:14:40.305Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:19:42.448Z",
+  "durationMs": 15143,
   "source": "index.md",
-  "sourceHash": "3721bed15c6663673f2afddf6224a0002a08dbf9",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Vérifier la connexion réseau Ollama et dépanner si les conteneurs Docker ne se joignent pas",
-      "anchor": "double-checking-the-connection",
-      "reason": "not answered: Docker troubleshooting steps are on a linked page, not in this article",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:23:26.788Z",
-    "articleHash": "bab32b0fbc4d260dde9dd29585afc9c81bfe3684",
-    "questionsHash": "bcde92eea2ec9435",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "3721bed15c6663673f2afddf6224a0002a08dbf9",
   "questions": [
     {
-      "question": "Comment mettre en place un serveur Ollama local pour y accéder depuis un autre ordinateur ?",
+      "question": "installer Ollama sur un serveur dédié accessible en réseau local",
       "anchor": ""
     },
     {
-      "question": "Réseau local Ollama connexion Wi-Fi ou switch D-Link DGS-108 pour faible latence",
+      "question": "comment mettre en place un assistant IA privé et gratuit avec Ollama sans passer par le cloud",
+      "anchor": ""
+    },
+    {
+      "question": "comment utiliser mon réseau local pour accéder à Ollama sans envoyer de données sur Internet",
       "anchor": "using-a-local-network"
     },
     {
-      "question": "Trouver l'adresse IP du serveur Windows 11 avec Powershell",
+      "question": "comment trouver l'adresse IP de mon serveur Ollama sous Windows 11",
       "anchor": "finding-your-servers-ip-address"
     },
     {
-      "question": "Tester la connectivité réseau client-serveur Ollama avec ping",
+      "question": "comment configurer un ordinateur client pour accéder à un serveur Ollama sur le même réseau",
       "anchor": "setting-up-the-client-computer"
     },
     {
-      "question": "Ouvrir Open WebUI sur le navigateur du poste client pour voir les modèles IA",
+      "question": "comment vérifier que mon ordinateur client peut joindre mon serveur Ollama",
+      "anchor": "setting-up-the-client-computer"
+    },
+    {
+      "question": "comment lancer Open WebUI depuis un autre ordinateur du réseau local",
       "anchor": "running-open-webui"
     },
     {
-      "question": "Configurer VSCode pour utiliser Ollama comme backend d'assistant IA",
+      "question": "comment ouvrir l'interface Open WebUI de mon serveur Ollama depuis mon portable",
+      "anchor": "running-open-webui"
+    },
+    {
+      "question": "comment vérifier la connexion à Ollama avant d'utiliser VSCode",
+      "anchor": "double-checking-the-connection"
+    },
+    {
+      "question": "comment configurer VSCode pour utiliser Ollama comme backend IA",
       "anchor": "configure-your-code-editor-vscode"
     },
     {
-      "question": "Remplacer GitHub Copilot par une solution IA locale gratuite et privée",
-      "anchor": "conclusion"
+      "question": "comment connecter une extension VSCode à mon serveur Ollama local",
+      "anchor": "configure-your-code-editor-vscode"
     }
   ]
 }

@@ -1,54 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:47:05.841Z",
-  "durationMs": 48628,
+  "think": "medium",
+  "generated": "2026-12-28T10:56:03.546Z",
+  "durationMs": 17638,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "5f3d3d7acad09e819503d84941760e261e325bfb",
   "questions": [
     {
-      "question": "Recherche statique gratuite sans compte externe pour un blog Docusaurus, ça existe ?",
+      "question": "pourquoi la recherche Algolia DocSearch ne trouve pas les blocs de code sur un blog technique Docusaurus ?",
       "anchor": ""
     },
     {
-      "question": "Retrouver un article en cherchant un terme présent uniquement dans un bloc de code",
+      "question": "chercher un nom d'outil ou une commande CLI dans un bloc de code renvoie zéro résultat avec DocSearch, comment Pagefind change-t-il ça ?",
       "anchor": "the-fix-proven"
     },
     {
-      "question": "Pagefind indexe le HTML généré au moment du build, quelle différence avec le crawler d'Algolia DocSearch ?",
+      "question": "comment installer Pagefind sur un site Docusaurus ?",
       "anchor": "enter-pagefind"
     },
     {
-      "question": "Pourquoi DocSearch ne trouve ni les flags CLI ni les noms d'images Docker ?",
+      "question": "comment lancer l'indexation Pagefind au moment du build Docusaurus ?",
+      "anchor": "enter-pagefind"
+    },
+    {
+      "question": "pourquoi l'index Algolia DocSearch reste-t-il obsolète entre deux passages du crawler ?",
       "anchor": "why-algolia-docsearch-fails-on-technical-blogs"
     },
     {
-      "question": "Migrer d'Algolia DocSearch vers Pagefind sur Docusaurus, quelles sont les quatre choses à changer ?",
+      "question": "comment migrer de Algolia DocSearch vers Pagefind sur Docusaurus sans compte externe ?",
       "anchor": "migration-what-changed"
     },
     {
-      "question": "Dans package.json, quelles dépendances faut-il retirer et ajouter pour passer à Pagefind ?",
+      "question": "comment supprimer Algolia DocSearch des dépendances de mon projet Docusaurus ?",
       "anchor": "1-packagejson"
     },
     {
-      "question": "Comment ajouter Pagefind au tableau plugins de docusaurus.config.js ?",
+      "question": "comment configurer le plugin Pagefind dans docusaurus.config.js ?",
       "anchor": "2-docusaurusconfigjs--plugins-array"
     },
     {
-      "question": "Que supprimer dans le themeConfig de docusaurus.config.js quand on abandonne DocSearch ?",
+      "question": "comment supprimer la configuration DocSearch du themeConfig dans docusaurus.config.js ?",
       "anchor": "3-docusaurusconfigjs--themeconfig"
     },
     {
-      "question": "Faut-il garder les surcharges CSS de DocSearch dans src/css/custom.css après la migration vers Pagefind ?",
+      "question": "comment supprimer les surcharges CSS DocSearch de custom.css ?",
       "anchor": "4-srccsscustomcss"
     },
     {
-      "question": "La recherche Pagefind ne fonctionne pas en mode dev, c'est normal ?",
+      "question": "pourquoi la recherche Pagefind ne fonctionne pas en mode dev Docusaurus ?",
       "anchor": "one-caveat-search-does-not-work-in-dev-mode"
     },
     {
-      "question": "Une Content Security Policy qui bloque le WebAssembly de Pagefind, comment faire pour que la recherche fonctionne ?",
+      "question": "pourquoi une Content Security Policy bloque-t-elle la recherche Pagefind basée sur WebAssembly ?",
       "anchor": "another-caveat-content-security-policy-blocks-webassembly"
     }
   ]

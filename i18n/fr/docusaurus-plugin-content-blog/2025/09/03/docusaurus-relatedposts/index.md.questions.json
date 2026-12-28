@@ -1,52 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:28:24.565Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:38:29.719Z",
+  "durationMs": 16785,
   "source": "index.md",
-  "sourceHash": "04e8756cea50979cf4f1c756ffc22f0df9ffbbc0",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:46:53.164Z",
-    "articleHash": "1ed8381369c0458bab6eb4f277b2b84335667e5e",
-    "questionsHash": "3da11205e6f08a17",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "04e8756cea50979cf4f1c756ffc22f0df9ffbbc0",
   "questions": [
     {
-      "question": "comment ajouter une section articles liés sous les billets Docusaurus ?",
+      "question": "Comment afficher des articles liés sous chaque article de mon blog Docusaurus ?",
       "anchor": ""
     },
     {
-      "question": "logique de correspondance sur mainTag",
+      "question": "Pourquoi baser les articles liés sur un seul tag principal plutôt que sur une sélection manuelle ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "où placer les fichiers du composant Card ?",
+      "question": "Comment créer un composant Card réutilisable pour afficher une liste d'articles ?",
       "anchor": "we-need-a-card-component"
     },
     {
-      "question": "parser le front matter YAML pour récupérer slug et image",
+      "question": "Comment extraire les informations du front matter de mes articles Markdown ?",
       "anchor": "we-need-a-way-to-extract-information-from-blog-posts"
     },
     {
-      "question": "code du composant React RelatedPosts",
+      "question": "Comment créer un composant RelatedPosts qui affiche les articles du même sujet ?",
       "anchor": "our-relatedposts-component"
     },
     {
-      "question": "surcharger le template BlogPostItem via docusaurus theme override",
+      "question": "Comment surcharger le template BlogPostItem pour ajouter un composant en bas de l'article ?",
       "anchor": "overriding-the-blogpostitem-template"
     },
     {
-      "question": "comment ajouter mainTag dans le front matter des fichiers markdown ?",
+      "question": "Quels fichiers puis-je supprimer après avoir surchargé le thème Docusaurus ?",
+      "anchor": "overriding-the-blogpostitem-template"
+    },
+    {
+      "question": "Comment éditer mes articles de blog pour indiquer leur sujet principal ?",
       "anchor": "editing-our-blog-posts"
     },
     {
-      "question": "relancer le serveur de développement après la surcharge de thème",
-      "anchor": "overriding-the-blogpostitem-template"
+      "question": "Comment lancer Docusaurus en local après une surcharge de thème ?",
+      "anchor": "conclusion"
+    },
+    {
+      "question": "Comment vérifier que les articles liés s'affichent bien sous chaque article ?",
+      "anchor": "conclusion"
     }
   ]
 }

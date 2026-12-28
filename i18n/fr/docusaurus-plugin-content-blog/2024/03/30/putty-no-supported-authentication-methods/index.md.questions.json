@@ -1,70 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:19:18.827Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:27:29.396Z",
+  "durationMs": 19243,
   "source": "index.md",
-  "sourceHash": "78434e5966a9f9d02925fb0f155ee07bffd41b59",
-  "durationMs": 124259,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "configurer KeePass pour lancer PuTTY automatiquement avec identifiants",
-      "anchor": "",
-      "reason": "not answered: answer is in a linked article, not this one",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "ajouter profil SSH Windows Terminal à la place de PuTTY",
-      "anchor": "",
-      "reason": "not answered: answer is in a linked article, not this one",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "récupérer mot de passe WinSCP enregistré",
-      "anchor": "",
-      "reason": "not answered: answer is in a linked article, not this one",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "passer à l'authentification par clé SSH pour éviter les mots de passe",
-      "anchor": "",
-      "reason": "not answered: answer is in a linked article, not this one",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:11:16.687Z",
-    "articleHash": "759a2b8223ecd756c9fd2590c0ce73e5b63fdacf",
-    "questionsHash": "4804676de7f4276c",
-    "status": "applied",
-    "rejected": 4,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "78434e5966a9f9d02925fb0f155ee07bffd41b59",
   "questions": [
     {
-      "question": "PuTTY No supported authentication methods available registre",
+      "question": "PuTTY « No supported authentication methods available » au démarrage, que faire ?",
       "anchor": ""
     },
     {
-      "question": "comment réinitialiser les paramètres par défaut de PuTTY sous Windows",
+      "question": "comment réinitialiser les paramètres par défaut de PuTTY après les avoir sauvegardés ?",
       "anchor": ""
     },
     {
-      "question": "PuTTY se connecte au mauvais serveur au démarrage comment corriger",
+      "question": "pourquoi PuTTY essaie de se connecter à un autre serveur que celui que je choisis ?",
       "anchor": ""
     },
     {
-      "question": "supprimer clé de registre PuTTY sessions par défaut",
+      "question": "comment supprimer l'entrée du registre qui bloque PuTTY ?",
       "anchor": ""
     },
     {
-      "question": "PuTTY erreur fatale après modification taille police par défaut",
+      "question": "erreur fatale PuTTY après avoir changé la taille de police par défaut",
       "anchor": ""
     },
     {
-      "question": "comment vider la session par défaut de PuTTY dans le registre",
+      "question": "comment lancer l'éditeur du registre pour corriger la configuration PuTTY ?",
+      "anchor": ""
+    },
+    {
+      "question": "PuTTY server sent: publickey, gssapi-keyex, gssapi-with-mic, keyboard-interactive, comment résoudre ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment démarrer une session PuTTY directement depuis une entrée KeePass ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment créer un profil SSH dans Windows Terminal sans passer par PuTTY ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment récupérer un mot de passe stocké et oublié dans WinSCP ?",
       "anchor": ""
     }
   ]

@@ -1,58 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:44:06.115Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:39:55.850Z",
+  "durationMs": 14068,
   "source": "index.md",
-  "sourceHash": "c31bdd557c07a85a6ed5dce59cbd12e5684ac02f",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:49:03.628Z",
-    "articleHash": "2f88b973eae0a18df07cefba4e2547d40c7bffbf",
-    "questionsHash": "74b628128a7fafdc",
-    "status": "held",
-    "wouldReject": 7
-  },
+  "sourceHash": "c31bdd557c07a85a6ed5dce59cbd12e5684ac02f",
   "questions": [
     {
-      "question": "auto-héberger Matomo gratuitement sur un sous-domaine",
+      "question": "installer Matomo",
       "anchor": ""
     },
     {
-      "question": "Comment créer la base de données MySQL sur PlanetHoster ?",
+      "question": "comment auto-héberger Matomo gratuitement ?",
       "anchor": ""
     },
     {
-      "question": "télécharger et décompresser la release Matomo via SSH",
+      "question": "créer une base de données MySQL pour Matomo",
       "anchor": ""
     },
     {
-      "question": "suivre l'assistant d'installation Matomo étape par étape",
+      "question": "lancer l'assistant d'installation de Matomo",
       "anchor": ""
     },
     {
-      "question": "récupérer le script de tracking une fois le dashboard configuré",
+      "question": "comment configurer la base de données MySQL dans Matomo ?",
       "anchor": ""
     },
     {
-      "question": "installer le plugin Matomo pour Docusaurus",
+      "question": "ajouter le script de tracking de Matomo à mes pages",
+      "anchor": ""
+    },
+    {
+      "question": "télécharger la release de Matomo via SSH",
+      "anchor": ""
+    },
+    {
+      "question": "installer un plugin Matomo pour Docusaurus",
       "anchor": "docusaurus"
     },
     {
-      "question": "Comment intégrer le tracking à un site Docusaurus ?",
+      "question": "intégrer Matomo dans un site construit avec Docusaurus",
       "anchor": "docusaurus"
     },
     {
-      "question": "ajouter le code de suivi Matomo aux pages Docusaurus",
-      "anchor": "docusaurus"
-    },
-    {
-      "question": "configurer le plugin analytics Docusaurus avec Matomo",
-      "anchor": "docusaurus"
-    },
-    {
-      "question": "où trouver le plugin de tracking pour Docusaurus ?",
+      "question": "mettre en place le tracking Matomo sur mon blog Docusaurus",
       "anchor": "docusaurus"
     }
   ]

@@ -1,65 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:33:52.753Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:16:34.001Z",
+  "durationMs": 17254,
   "source": "index.md",
-  "sourceHash": "323034f75d138f48a9affa7656e2a824b8a98f7e",
-  "durationMs": 178883,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "makefile cible help auto-documentée",
-      "anchor": "self-documenting-makefile",
-      "reason": "not answered: implementation is in a linked article, not provided here",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:31:53.270Z",
-    "articleHash": "a0d257ed5db9c21bc325c2857c3da19bbae6b648",
-    "questionsHash": "4849c92fb64c0ee9",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "940d5337e2d372c9f763ecb464d62b1992b73ff8",
   "questions": [
     {
-      "question": "comment automatiser des tâches récurrentes avec un makefile",
+      "question": "installer make",
       "anchor": ""
     },
     {
-      "question": "makefile vérifier existence fichier",
+      "question": "comment vérifier si un fichier existe dans un Makefile ?",
       "anchor": "how-to-check-if-a-file-exists-or-not"
     },
     {
-      "question": "makefile enchaîner targets dépendantes",
+      "question": "vérifier si un dossier existe dans un Makefile",
+      "anchor": "how-to-check-if-a-folder-exists-or-not"
+    },
+    {
+      "question": "comment lancer des targets dépendantes avec make ?",
       "anchor": "running-dependent-targets"
     },
     {
-      "question": "comment masquer l'affichage des commandes dans make",
+      "question": "masquer l'affichage des commandes dans un Makefile",
       "anchor": "dont-echo-the-command"
     },
     {
-      "question": "makefile conditions ifeq ifdef",
+      "question": "comment utiliser des conditions dans un Makefile ?",
       "anchor": "using-conditional-statements"
     },
     {
-      "question": "comment ignorer une erreur shell make",
+      "question": "ignorer une erreur dans une recette Makefile",
       "anchor": "ignore-error"
     },
     {
-      "question": "makefile docker compose",
-      "anchor": "working-with-docker"
+      "question": "comment définir la target par défaut d'un Makefile ?",
+      "anchor": "set-the-default-target"
     },
     {
-      "question": "makefile charger variables .env",
-      "anchor": "getting-information-from-the-env-file"
+      "question": "configurer Visual Studio Code pour éditer un Makefile",
+      "anchor": "configure-visual-studio-code"
     },
     {
-      "question": "makefile mode verbeux",
-      "anchor": "verbose-mode"
+      "question": "mettre à jour les vendors d'un projet PHP avec make",
+      "anchor": "working-with-php-project-and-vendors"
+    },
+    {
+      "question": "comment supprimer des dossiers avec une target Makefile ?",
+      "anchor": "clean-folders"
+    },
+    {
+      "question": "créer un Makefile auto-documenté",
+      "anchor": "self-documenting-makefile"
     }
   ]
 }

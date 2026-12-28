@@ -1,67 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:53:09.590Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:13:40.587Z",
+  "durationMs": 15375,
   "source": "index.md",
-  "sourceHash": "127504d3bfa3497a4a842dc489f727f16ebe12e1",
-  "durationMs": 128943,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "réordonner les fonctions par ordre alphabétique dans un script bash",
-      "anchor": "going-further",
-      "reason": "not answered: Only a link to another article; no script or method provided here.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "transformer un dossier de fichiers markdown en site de documentation avec quarto",
-      "anchor": "going-further",
-      "reason": "not answered: Only a link to another article; no Quarto instructions given here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:37:12.792Z",
-    "articleHash": "4e591bff38210c7b8ea63274d78bb45c0b4708c4",
-    "questionsHash": "c2f5e9f27a4c6b09",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "127504d3bfa3497a4a842dc489f727f16ebe12e1",
   "questions": [
     {
-      "question": "comment générer automatiquement la documentation de scripts bash sous linux",
+      "question": "générer automatiquement la documentation de scripts Bash à partir des commentaires des fonctions",
       "anchor": ""
     },
     {
-      "question": "équivalent bash à phpDocumentor pour extraire les blocs de doc",
+      "question": "y a-t-il un équivalent de phpDocumentor pour Bash ?",
       "anchor": ""
     },
     {
-      "question": "script maison pour parser les commentaires php docblock dans les fichiers sh",
-      "anchor": "how-to-reproduce-it"
+      "question": "comment écrire un bloc de doc au-dessus d'une fonction Bash ?",
+      "anchor": ""
     },
     {
-      "question": "quel est le format du readme.md créé avec la table des matières ?",
+      "question": "un fichier Markdown est-il créé pour chaque script Bash trouvé ?",
       "anchor": "result"
     },
     {
-      "question": "génération d'un fichier markdown par script bash analysé",
+      "question": "comment la table des matières est-elle ajoutée à la documentation générée ?",
       "anchor": "result"
     },
     {
-      "question": "rendre le script exécutable et lancer la génération de doc dans la console",
+      "question": "que contient le fichier récapitulatif généré après traitement des scripts ?",
+      "anchor": "result"
+    },
+    {
+      "question": "comment créer le script qui parcourt un dossier de fichiers .sh et extrait les blocs de doc ?",
       "anchor": "how-to-reproduce-it"
     },
     {
-      "question": "comment analyser un dossier complet de fichiers sh pour produire la documentation ?",
+      "question": "comment lancer le script de génération de documentation une fois créé ?",
       "anchor": "how-to-reproduce-it"
     },
     {
-      "question": "commande exacte pour exécuter le générateur de documentation bash",
+      "question": "comment reproduire la génération des fichiers Markdown depuis un dossier de scripts ?",
       "anchor": "how-to-reproduce-it"
+    },
+    {
+      "question": "comment réordonner les fonctions d'un script Bash par ordre alphabétique ?",
+      "anchor": "going-further"
+    },
+    {
+      "question": "comment transformer des fichiers Markdown générés en site de documentation publié ?",
+      "anchor": "going-further"
     }
   ]
 }

@@ -1,60 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:20:28.343Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:39:55.409Z",
+  "durationMs": 16916,
   "source": "index.md",
-  "sourceHash": "98ee71e174f4152eb97df83372e25c0c27112916",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:44:07.545Z",
-    "articleHash": "22e88ce763ae2fed25974ae059a234e8a4e3745c",
-    "questionsHash": "f3fcec17757671de",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "98ee71e174f4152eb97df83372e25c0c27112916",
   "questions": [
     {
-      "question": "Comment personnaliser le rendu des balises `<img>` dans Docusaurus avec un composant React ?",
+      "question": "Comment personnaliser le rendu des images dans Docusaurus ?",
       "anchor": ""
     },
     {
-      "question": "docusaurus remplacer images markdown par composant custom lazy loading css",
+      "question": "comment intercepter la conversion des images Markdown en HTML dans Docusaurus ?",
       "anchor": ""
     },
     {
-      "question": "Créer le fichier et les props du composant Image dans Docusaurus",
+      "question": "Comment créer un composant Image React pour Docusaurus ?",
       "anchor": "1-creation-of-our-image-component"
     },
     {
-      "question": "Comment ajouter un CSS module et forcer le lazy loading sur un composant d'image personnalisé ?",
+      "question": "comment forcer le lazy loading des images avec un composant personnalisé ?",
       "anchor": "1-creation-of-our-image-component"
     },
     {
-      "question": "Mapper les images markdown vers un composant React dans docusaurus.config.js",
-      "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
+      "question": "Comment configurer Docusaurus pour utiliser mon composant Image ?",
+      "anchor": "2-tell-docusaurus-about-our-component"
     },
     {
-      "question": "Syntaxe MDX pour appeler le composant Image dans un article de blog",
+      "question": "comment déclarer un composant personnalisé à Docusaurus ?",
+      "anchor": "2-tell-docusaurus-about-our-component"
+    },
+    {
+      "question": "Comment utiliser le composant Image dans un article de blog ?",
       "anchor": "3-using-the-image-component"
     },
     {
-      "question": "Gérer les chemins relatifs lors de l'import du composant Image dans Docusaurus",
+      "question": "comment utiliser le composant Image quand l'image est dans un sous-dossier de l'article ?",
       "anchor": "3-using-the-image-component"
     },
     {
-      "question": "Écrire un plugin Remark pour intercepter et remplacer automatiquement les balises `<img>`",
+      "question": "Comment écrire un plugin Remark pour remplacer les images Markdown par un composant ?",
       "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
     },
     {
-      "question": "Ignorer la première image de l'article et enregistrer le plugin dans la config Docusaurus",
+      "question": "Comment enregistrer un plugin Remark personnalisé dans la configuration de Docusaurus ?",
       "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
     },
     {
-      "question": "Bénéfices du contrôle total sur le rendu des images avec ce plugin Docusaurus",
-      "anchor": "conclusion"
+      "question": "Comment ignorer la première image d'un article avec un plugin Remark ?",
+      "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
     }
   ]
 }

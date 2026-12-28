@@ -1,67 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:58:43.007Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:49:43.894Z",
+  "durationMs": 16531,
   "source": "index.md",
-  "sourceHash": "dd3b61b40cd7104fb8064d0030b83fd165bdbb0a",
-  "durationMs": 139610,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "consulter la documentation swagger openapi des endpoints exposés",
-      "anchor": "swagger",
-      "reason": "not answered: Swagger section only links to an external blog post, no in-article explanation.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "valider le schéma openapi généré contre les standards belgif",
-      "anchor": "further-reading",
-      "reason": "not answered: Only a link to another article; no validation steps provided here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:24:39.495Z",
-    "articleHash": "aa32e2a9c3c86576f6af46bf74647251c5b0698e",
-    "questionsHash": "b7ada0f7d3433f86",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "dd3b61b40cd7104fb8064d0030b83fd165bdbb0a",
   "questions": [
     {
-      "question": "exposer une base oracle en api restful avec ords dans docker",
+      "question": "transformer une base Oracle en API REST OpenData avec ORDS",
       "anchor": ""
     },
     {
-      "question": "Quels sont les prérequis techniques avant de déployer ords ?",
+      "question": "quels prérequis pour installer Oracle REST Data Services dans Docker ?",
       "anchor": "some-prerequisites"
     },
     {
-      "question": "docker pull container-registry.oracle.com/database/ords-developer:latest",
+      "question": "télécharger l'image Docker officielle d'ORDS sans identifiant Oracle",
       "anchor": "download-a-docker-image-for-oracle-rest-data-services"
     },
     {
-      "question": "créer un volume docker pour stocker les secrets et la config d'ords",
+      "question": "créer un volume Docker pour les fichiers de configuration ORDS",
       "anchor": "create-a-volume-for-the-ords-configuration"
     },
     {
-      "question": "comment configurer le fichier conn_string.txt pour la chaîne de connexion ?",
+      "question": "configurer la chaîne de connexion entre ORDS et Oracle Database",
       "anchor": "configure-the-connection-string"
     },
     {
-      "question": "lancer le container ords avec ORDDISABLEAPEX=true",
+      "question": "lancer le container ORDS sans APEX",
       "anchor": "create-the-container"
     },
     {
-      "question": "créer un utilisateur oracle dédié pour l'accès rest",
+      "question": "créer un utilisateur Oracle autorisé à exposer des tables en REST",
       "anchor": "we-need-to-create-our-user-in-our-database"
     },
     {
-      "question": "appliquer pagination filtrage et tri via querystring dans les requêtes ords",
+      "question": "utiliser la pagination, le filtrage et le tri dans les paramètres d'URL d'une requête ORDS",
       "anchor": "using-paging-filtering-and-ordering-options-on-the-querystring-optional--skip-if-the-default-endpoint-is-enough"
+    },
+    {
+      "question": "accéder à la documentation Swagger des endpoints ORDS générés automatiquement",
+      "anchor": "swagger"
+    },
+    {
+      "question": "valider le schéma OpenAPI généré par ORDS contre les standards REST Belgif",
+      "anchor": "further-reading"
     }
   ]
 }

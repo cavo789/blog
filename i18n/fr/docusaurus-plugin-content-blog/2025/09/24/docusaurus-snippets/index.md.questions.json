@@ -1,64 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T10:55:59.605Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:36:11.687Z",
+  "durationMs": 14535,
   "source": "index.md",
-  "sourceHash": "f88a4e8825c187004e8063091446436060d9cef4",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Assembler plusieurs snippets en arborescence avec ProjectSetup",
-      "anchor": "go-further-with-projectsetup",
-      "reason": "not answered: Only a link to another article, no actual instructions or code provided.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:51:50.139Z",
-    "articleHash": "0ff95725ad993debb1654a9b2a2daaefbdae3237",
-    "questionsHash": "97226a8edcfd61a7",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "f88a4e8825c187004e8063091446436060d9cef4",
   "questions": [
     {
-      "question": "docusaurus afficher des snippets de code dynamiques dans le blog",
+      "question": "comment afficher des snippets de code dynamiques dans un blog Docusaurus ?",
       "anchor": ""
     },
     {
-      "question": "Comment utiliser l'élément summary pour masquer du code dans un article ?",
+      "question": "afficher un bloc de code repliable avec l'élément summary en HTML",
       "anchor": "the-summary-element"
     },
     {
-      "question": "fichier jsx et css pour créer le composant Snippets",
+      "question": "comment créer un composant React Snippets personnalisé pour Docusaurus ?",
       "anchor": "creation-of-our-snippets-component"
     },
     {
-      "question": "Quelle syntaxe pour appeler le composant LogoIcon de Docux ?",
+      "question": "comment configurer Docusaurus pour reconnaître un composant personnalisé ?",
+      "anchor": "creation-of-our-snippets-component"
+    },
+    {
+      "question": "comment afficher une icône SVG selon le langage d'un fichier avec LogoIcon ?",
       "anchor": "logoicon-of-docux"
     },
     {
-      "question": "insérer un bloc Snippets dans un fichier markdown",
+      "question": "comment utiliser le composant Snippets dans un article de blog Docusaurus ?",
       "anchor": "using-the-snippets-component"
     },
     {
-      "question": "Comment charger le code directement depuis le disque sans copier coller ?",
+      "question": "comment éviter de copier/coller du code dans un article Docusaurus ?",
       "anchor": "dont-copypaste-content-anymore"
     },
     {
-      "question": "plugin remark pour lire les fichiers sources dans docusaurus",
+      "question": "comment mettre à jour automatiquement un snippet quand son fichier source est modifié ?",
+      "anchor": "dont-copypaste-content-anymore"
+    },
+    {
+      "question": "comment créer un plugin remark pour charger des snippets depuis le disque dans Docusaurus ?",
       "anchor": "to-make-this-work-we-need-a-plugin"
     },
     {
-      "question": "exemple de snippet avec du contenu codé en dur dans le jsx",
+      "question": "comment enregistrer un plugin remark dans la configuration du site Docusaurus ?",
+      "anchor": "to-make-this-work-we-need-a-plugin"
+    },
+    {
+      "question": "comment afficher un snippet avec du contenu en dur dans le composant Snippets ?",
       "anchor": "demo-hardcoded-content"
     },
     {
-      "question": "configurer les chemins relatifs et absolus pour charger du code externe",
-      "anchor": "dont-copypaste-content-anymore"
+      "question": "comment récupérer le contenu d'un fichier source pour l'afficher dans un article ?",
+      "anchor": "demo-get-content-from-the-disk"
     }
   ]
 }

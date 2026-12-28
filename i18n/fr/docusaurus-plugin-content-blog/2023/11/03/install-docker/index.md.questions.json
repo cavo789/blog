@@ -1,53 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T19:56:26.201Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:05:20.424Z",
+  "durationMs": 21508,
   "source": "index.md",
-  "sourceHash": "911878c903961d073b025e9224cfa546e3d549b2",
-  "durationMs": 149857,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:02:32.076Z",
-    "articleHash": "9586ec07c4a2c2a626608468ba61cbd21ecb66bb",
-    "questionsHash": "861c66db8e83202b",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "911878c903961d073b025e9224cfa546e3d549b2",
   "questions": [
     {
-      "question": "installer docker desktop et lancer php apache sans configuration locale",
-      "anchor": "setting-it-up"
+      "question": "installer Docker sur Windows, Mac ou Linux",
+      "anchor": ""
     },
     {
-      "question": "Quelle commande docker pour démarrer un serveur php 8.3 apache en local ?",
+      "question": "comment lancer PHP avec Apache en local sans installer PHP ni Apache sur mon ordinateur ?",
+      "anchor": ""
+    },
+    {
+      "question": "démarrer un serveur PHP fonctionnel avec une seule commande Docker",
       "anchor": "one-command-a-working-php-server"
     },
     {
-      "question": "Pourquoi privilégier les images docker php plutôt que wamp ou easyphp ?",
+      "question": "comment faire tourner un site PHP en local avec Docker au lieu de WAMP ou EasyPHP ?",
+      "anchor": "one-command-a-working-php-server"
+    },
+    {
+      "question": "pourquoi passer par les images Docker pour faire tourner PHP plutôt que d'installer Apache et PHP à l'ancienne ?",
       "anchor": "why-docker-images"
     },
     {
-      "question": "docker run php apache première fois téléchargement et exécution cross-platform",
+      "question": "comment configurer l'accès à un container PHP+Apache depuis le navigateur en mappant un port ?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "docker exec -it bash créer un fichier index.php dans le container",
+      "question": "comment lister les images et les containers Docker en ligne de commande ?",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "créer un script PHP dans un container Docker",
       "anchor": "creating-our-php-script"
     },
     {
-      "question": "Comment passer de php 7.4 à 8.1 dans docker sans toucher au système ?",
+      "question": "comment ouvrir une console Linux dans un container Docker pour y ajouter un fichier ?",
+      "anchor": "creating-our-php-script"
+    },
+    {
+      "question": "comment changer de version de PHP avec Docker sans conflit entre les versions installées en local ?",
       "anchor": "changing-the-php-version-in-one-word"
     },
     {
-      "question": "docker run --detach --name -p 80:80 php:8.3-apache explication des arguments",
-      "anchor": "setting-it-up"
+      "question": "comment lancer une version différente de PHP sur un autre port avec Docker ?",
+      "anchor": "changing-the-php-version-in-one-word"
     },
     {
-      "question": "Développer en php localement avec docker pour éviter les conflits de versions",
-      "anchor": "changing-the-php-version-in-one-word"
+      "question": "à quoi sert l'option --detach dans docker run ?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     }
   ]
 }

@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:18:05.132Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:40:22.668Z",
+  "durationMs": 17217,
   "source": "index.mdx",
-  "sourceHash": "06de5b3869a03913a1d102954d0a8a91906515cd",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:43:14.419Z",
-    "articleHash": "5f2edabc2c9fbb01fc32f2443b093e8cdf3265f6",
-    "questionsHash": "6486f4da843d326f",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "06de5b3869a03913a1d102954d0a8a91906515cd",
   "questions": [
     {
-      "question": "comment intégrer les commentaires et les compteurs bluesky dans un blog docusaurus",
+      "question": "comment installer Bluesky dans un blog Docusaurus pour afficher les commentaires directement sous les articles ?",
       "anchor": ""
     },
     {
-      "question": "facepile avatars fusionnés pour regrouper likes reposts et commentaires bluesky",
-      "anchor": "46-our-component-for-getting-the-number-of-likes-and-reposts"
+      "question": "afficher les likes, reposts et commentaires Bluesky dans une seule facepile sous un article, c'est possible ?",
+      "anchor": "what-youll-get"
     },
     {
-      "question": "quelle est la structure du fichier composant react générique pour bluesky",
+      "question": "comment créer la structure d'un composant React Bluesky générique pour Docusaurus ?",
       "anchor": "16-the-layout-of-our-bluesky-generic-component"
     },
     {
-      "question": "centraliser le fetch des likes reposts et commentaires bluesky dans un hook react",
+      "question": "comment centraliser la récupération des likes, reposts et commentaires Bluesky dans un hook partagé ?",
       "anchor": "26-the-shared-data-fetching-hook"
     },
     {
-      "question": "intégrer un bouton like share or comment on bluesky dans les posts markdown",
+      "question": "comment créer un bouton « Like, share or comment » pour un article de blog Docusaurus ?",
       "anchor": "36-our-like-share-or-comment-button"
     },
     {
-      "question": "gérer la déduplication et le tri des avatars likers reposteurs commentateurs bluesky",
-      "anchor": "26-the-shared-data-fetching-hook"
+      "question": "comment afficher le nombre de likes et de reposts Bluesky avec les avatars dédoublonnés ?",
+      "anchor": "46-our-component-for-getting-the-number-of-likes-and-reposts"
     },
     {
-      "question": "comment récupérer et afficher la liste complète des commentaires bluesky sur un article",
+      "question": "comment récupérer tous les commentaires d'un post Bluesky lié à un article Docusaurus ?",
       "anchor": "56-retrieving-all-comments"
     },
     {
-      "question": "css pour styliser la facepile et les badges de compteurs bluesky",
+      "question": "comment styliser le composant Bluesky et sa facepile avec du CSS dans Docusaurus ?",
       "anchor": "66-our-new-css"
     },
     {
-      "question": "configurer le handle bluesky et la clé front matter dans docusaurus.config",
+      "question": "comment configurer Docusaurus avec son handle Bluesky ?",
       "anchor": "update-the-docusaurus-configuration-file"
     },
     {
-      "question": "arborescence complète des fichiers du composant bluesky pour docusaurus",
+      "question": "comment mettre à jour le fichier de configuration Docusaurus pour le composant Bluesky ?",
+      "anchor": "update-the-docusaurus-configuration-file"
+    },
+    {
+      "question": "tous les fichiers du composant Bluesky pour Docusaurus, où les retrouver en un coup d'œil ?",
       "anchor": "all-files-at-a-glance"
     }
   ]

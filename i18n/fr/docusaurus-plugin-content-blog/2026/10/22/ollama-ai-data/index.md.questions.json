@@ -1,51 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:31:03.175Z",
-  "durationMs": 55615,
+  "think": "medium",
+  "generated": "2026-12-28T11:04:40.910Z",
+  "durationMs": 26359,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "286bec98b36fad0dba30450b232176d6d7ea9b78",
   "questions": [
     {
-      "question": "ai-data Ollama local : 5 commandes jq/awk adaptées à un fichier JSON ou CSV, choisies dans fzf",
+      "question": "Comment générer des commandes jq ou awk adaptées à un fichier JSON ou CSV avec Ollama ?",
       "anchor": ""
     },
     {
-      "question": "Dans la démo JSON, comment ai-data construit-elle ses 5 suggestions à partir des vrais noms de champs du fichier ?",
+      "question": "Quels filtres jq ai-data propose-t-il pour un fichier JSON ?",
       "anchor": "demo--json"
     },
     {
-      "question": "Comment ai-data repère-t-elle toute seule la colonne intéressante pour un regroupement dans un CSV ?",
+      "question": "Comment regrouper une colonne CSV avec awk sans connaître la syntaxe par cœur ?",
       "anchor": "demo--csv"
     },
     {
-      "question": "Pour une jointure ou une fonction de fenêtrage sur un CSV, ai-data propose-t-elle une ligne SQL DuckDB exécutée directement sur le fichier ?",
+      "question": "Comment choisir une suggestion de commande pour un CSV avec fzf ?",
       "anchor": "demo--csv"
     },
     {
-      "question": "Pourquoi ai-data dépose-t-elle la commande choisie sur ton prompt zsh au lieu de l'exécuter directement ?",
+      "question": "Pourquoi ai-data ne doit pas exécuter la commande choisie directement ?",
       "anchor": "the-idea--suggestions-not-answers"
     },
     {
-      "question": "Combien d'exemples ai-data envoie-t-elle au modèle local pour un tableau JSON et pour un CSV ?",
+      "question": "Comment ai-data choisit entre jq, awk et Miller selon le fichier ?",
       "anchor": "the-ai-data-function"
     },
     {
-      "question": "Quand Miller est installé, comment ai-data adapte-t-elle ses propositions d'agrégation pour un CSV ?",
-      "anchor": "the-ai-data-function"
-    },
-    {
-      "question": "Pourquoi ai-data demande-t-elle exactement 5 commandes, une par ligne avec un triple pipe, plutôt qu'une réponse JSON ?",
-      "anchor": "the-ai-data-function"
-    },
-    {
-      "question": "Comment lancer ai-data depuis le menu ai une fois qu'elle y est enregistrée ?",
+      "question": "Comment lancer ai-data depuis le menu ai ?",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "Comment installer ai-data pour qu'elle crée les fichiers nécessaires ?",
+      "question": "ai-data envoie-t-il tout le fichier au modèle ou seulement un échantillon ?",
+      "anchor": "key-takeaways"
+    },
+    {
+      "question": "installer ai-data",
       "anchor": "installing-it"
+    },
+    {
+      "question": "À quoi sert ai-data pour quelqu'un qui débute avec jq et awk ?",
+      "anchor": "conclusion"
     }
   ]
 }

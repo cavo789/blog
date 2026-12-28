@@ -1,59 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:13:17.641Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:30:40.005Z",
+  "durationMs": 24167,
   "source": "index.md",
-  "sourceHash": "b0f6618f1f9283c5a21a0d5677ece3eb96ad8473",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:02:49.359Z",
-    "articleHash": "bd5c1f5da0a99b63b15f96e455143dc5ab8cee67",
-    "questionsHash": "67b7ba82f49e65e8",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "b0f6618f1f9283c5a21a0d5677ece3eb96ad8473",
   "questions": [
     {
-      "question": "comment personnaliser le flux rss de docusaurus pour un contenu complet et des images ?",
+      "question": "Le flux RSS de mon blog Docusaurus affiche seulement les titres, comment y inclure le contenu complet des articles et leurs images ?",
       "anchor": ""
     },
     {
-      "question": "où se trouve le fichier rss.xml généré par docusaurus",
+      "question": "À quoi sert le fichier rss.xml et où Docusaurus le génère-t-il par défaut ?",
       "anchor": "what-is-the-rssxml-file"
     },
     {
-      "question": "pourquoi le flux rss par défaut de docusaurus manque-t-il de contenu html et d'images ?",
-      "anchor": "what-is-the-rssxml-file"
+      "question": "comment voir à quoi ressemble mon flux RSS dans Inoreader ?",
+      "anchor": "viewing-the-rss-using-inoreader"
     },
     {
-      "question": "dépendances yarn pour plugin rss personnalisé docusaurus cheerio feed front-matter",
+      "question": "comment Docusaurus génère-t-il les flux RSS et Atom par défaut ?",
+      "anchor": "how-docusaurus-is-managing-feeds"
+    },
+    {
+      "question": "comment installer les dépendances nécessaires avant de créer un plugin RSS pour Docusaurus ?",
       "anchor": "prepare-your-system"
     },
     {
-      "question": "code plugin docusaurus pour remplacer le générateur rss natif",
+      "question": "comment créer un plugin Docusaurus qui génère un rss.xml enrichi ?",
       "anchor": "create-the-plugin"
     },
     {
-      "question": "configurer docusaurus.config.js désactiver rss atom ajouter plugin custom",
+      "question": "comment mettre à jour la configuration de Docusaurus pour utiliser le plugin RSS personnalisé ?",
       "anchor": "update-your-configuration"
     },
     {
-      "question": "lancer yarn run build pour générer le nouveau rss.xml",
+      "question": "comment supprimer le flux RSS intégré de Docusaurus au profit d'un plugin ?",
+      "anchor": "update-your-configuration"
+    },
+    {
+      "question": "comment lancer la génération du site pour que le plugin produise le nouveau rss.xml ?",
       "anchor": "run-the-plugin"
     },
     {
-      "question": "comment vérifier le rendu du flux rss enrichi localement après le build ?",
-      "anchor": "run-the-plugin"
+      "question": "comment vérifier le nouveau rendu du flux RSS dans un lecteur après personnalisation ?",
+      "anchor": "visualize-the-new-lookfeel"
     },
     {
-      "question": "avantages plugin rss personnalisé vs flux natif docusaurus",
-      "anchor": "why-is-this-better"
+      "question": "comment configurer les options du plugin RSS personnalisé ?",
+      "anchor": "configuration-options-of-the-plugin"
     },
     {
-      "question": "validateur xml en ligne pour fichier rss.xml docusaurus",
+      "question": "comment valider le fichier rss.xml généré par mon plugin Docusaurus ?",
       "anchor": "validation-tools"
     }
   ]

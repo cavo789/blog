@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:43:05.073Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:48:50.163Z",
+  "durationMs": 14523,
   "source": "index.md",
-  "sourceHash": "c547876673dd5adf92f2ceb5b8ae979ca7579df8",
-  "durationMs": 117331,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:32:39.516Z",
-    "articleHash": "3bf6af4af7052faf58ee38b35426f19fffa7a84c",
-    "questionsHash": "c42f5e7ad6812e64",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "c547876673dd5adf92f2ceb5b8ae979ca7579df8",
   "questions": [
     {
-      "question": "Comment générer la documentation d'un projet PHP avec Docker sans rien installer ?",
+      "question": "installer phpDocumentor avec Docker",
+      "anchor": ""
+    },
+    {
+      "question": "générer la documentation d'un projet PHP sans rien installer localement",
+      "anchor": ""
+    },
+    {
+      "question": "lancer phpDocumentor depuis la racine d'un projet PHP",
       "anchor": "one-command-a-full-documentation-website"
     },
     {
-      "question": "phpDocumentor docker image pour créer un site de doc PHP",
+      "question": "générer un site HTML navigable avec les namespaces, les classes et les docblocks",
       "anchor": "one-command-a-full-documentation-website"
     },
     {
-      "question": "docker run phpdoc/phpdoc:3 commande exacte pour analyser le code",
+      "question": "comment phpDocumentor récupère les informations des classes et de leurs méthodes",
       "anchor": "one-command-a-full-documentation-website"
     },
     {
-      "question": "Comment utiliser le flag `-v .:/data` avec l'image phpdoc/phpdoc:3 ?",
-      "anchor": "one-command-a-full-documentation-website"
-    },
-    {
-      "question": "docker run --rm phpDocumentor suppression automatique du container",
-      "anchor": "one-command-a-full-documentation-website"
-    },
-    {
-      "question": "Où placer le fichier de configuration XML phpDocumentor dans un projet PHP ?",
+      "question": "configurer phpDocumentor avec un fichier de configuration XML",
       "anchor": "the-configuration-file"
     },
     {
-      "question": "Comment configurer phpDocumentor pour définir le dossier source et le répertoire de sortie dans le fichier XML ?",
+      "question": "créer le fichier de configuration de phpDocumentor",
       "anchor": "the-configuration-file"
     },
     {
-      "question": "WSL2 explorer.exe . ouvrir la documentation HTML générée",
+      "question": "ouvrir la documentation générée sous WSL2",
       "anchor": "the-configuration-file"
     },
     {
-      "question": "La qualité de la documentation HTML dépend de quel élément du code PHP ?",
-      "anchor": "conclusion"
+      "question": "télécharger WordPress pour tester la génération de documentation",
+      "anchor": "the-configuration-file"
     },
     {
-      "question": "Comment identifier les parties mal documentées d'un projet PHP existant grâce à phpDocumentor ?",
+      "question": "pourquoi la qualité des docblocks influence la documentation générée",
       "anchor": "conclusion"
     }
   ]

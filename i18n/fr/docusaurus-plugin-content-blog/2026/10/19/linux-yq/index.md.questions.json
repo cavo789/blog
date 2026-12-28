@@ -1,59 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:20:34.454Z",
-  "durationMs": 42079,
+  "think": "medium",
+  "generated": "2026-12-28T11:05:08.430Z",
+  "durationMs": 17484,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "6a6e575d6774443b9312371fcd7bf7768b19ebb8",
   "questions": [
     {
-      "question": "comment interroger un docker-compose.yaml avec yq, le jq du YAML ?",
+      "question": "yq, c'est quoi et à quoi ça sert pour manipuler du YAML en ligne de commande ?",
       "anchor": ""
     },
     {
-      "question": "sur Debian/Ubuntu, pourquoi apt installe une autre version de yq que celle de MikeFarah ?",
+      "question": "quelle version de yq faut-il utiliser, celle installée par défaut sur Debian ou la version Go ?",
       "anchor": "what-yq-is--and-which-one"
     },
     {
-      "question": "comment essayer yq dans un container jetable yq-demo sans rien installer ?",
+      "question": "comment lancer yq dans un container Docker sans rien installer sur la machine ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "comment créer une fonction shell yq avec Docker qui monte le répertoire courant et conserve mon UID ?",
+      "question": "installer yq",
       "anchor": "install--or-just-alias"
     },
     {
-      "question": "comment lire une valeur imbriquée comme .services.db.environment.POSTGRES_DB avec yq ?",
+      "question": "comment créer un alias yq basé sur Docker pour zsh ou bash ?",
+      "anchor": "install--or-just-alias"
+    },
+    {
+      "question": "comment lire une valeur imbriquée dans un fichier YAML avec yq ?",
       "anchor": "reading-values"
     },
     {
-      "question": "comment modifier une valeur sur place dans un fichier YAML avec yq ?",
+      "question": "comment modifier une valeur directement dans un fichier YAML avec yq ?",
       "anchor": "editing-in-place"
     },
     {
-      "question": "comment extraire tous les mappings de ports de tous les services d'un compose.yaml avec yq ?",
+      "question": "comment lire du YAML depuis stdin et chaîner plusieurs commandes yq ?",
+      "anchor": "reading-from-stdin-and-piping"
+    },
+    {
+      "question": "comment extraire tous les mappings de ports d'un fichier Docker Compose ?",
       "anchor": "extract-all-port-mappings"
     },
     {
-      "question": "comment vérifier qu'une clé existe dans un YAML avant de l'utiliser avec yq ?",
-      "anchor": "check-if-a-key-exists-before-using-it"
-    },
-    {
-      "question": "comment mettre à jour une version dans tout un fichier CI avec yq au lieu d'une one-liner sed ?",
+      "question": "comment mettre à jour une version dans tout un fichier CI avec yq ?",
       "anchor": "update-a-version-across-a-ci-file"
     },
     {
-      "question": "merger deux fichiers YAML avec yq",
+      "question": "comment fusionner deux fichiers YAML avec yq ?",
       "anchor": "merge-two-yaml-files"
     },
     {
-      "question": "convertir un fichier YAML en JSON avec yq",
+      "question": "comment convertir un fichier YAML en JSON avec yq ?",
       "anchor": "convert-yaml-to-json"
-    },
-    {
-      "question": "une fois un YAML converti en JSON avec yq, comment le filtrer ensuite avec jq ?",
-      "anchor": "the-jq-crossover"
     }
   ]
 }

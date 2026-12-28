@@ -1,52 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:34:39.919Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:47:19.422Z",
+  "durationMs": 17037,
   "source": "index.md",
-  "sourceHash": "d9f9f756132293252dfa851f226704e651bd3e4d",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:28:55.197Z",
-    "articleHash": "8aec04feb634280b95dc075a0ea859068472c7d5",
-    "questionsHash": "f5a50522f964fa65",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "d9f9f756132293252dfa851f226704e651bd3e4d",
   "questions": [
     {
-      "question": "Comment utiliser Mustache dans Quarto pour structurer une documentation statique ?",
+      "question": "comment installer quarto-partials pour utiliser Mustache dans Quarto ?",
       "anchor": ""
     },
     {
-      "question": "`quarto-partials` installation Docker et configuration `quarto.yml`",
+      "question": "comment créer un projet Quarto de test avec des partials Mustache ?",
       "anchor": "create-some-files"
     },
     {
-      "question": "Syntaxe `{{variable}}` pour injecter le frontmatter YAML dans un template partial",
+      "question": "comment configurer _quarto.yml pour charger l'extension quarto-partials ?",
+      "anchor": "create-some-files"
+    },
+    {
+      "question": "comment injecter une variable du frontmatter YAML dans un partial Mustache ?",
       "anchor": "lets-discover-the-basics"
     },
     {
-      "question": "Quel est le flux de rendu HTML entre le Markdown source et un fichier partial inclus ?",
+      "question": "comment lancer le rendu du site après avoir créé un partial ?",
       "anchor": "lets-discover-the-basics"
     },
     {
-      "question": "génération site statique 80 fonctions structure identique pipeline Quarto",
+      "question": "quarto-partials réutiliser un template sur plusieurs pages",
+      "anchor": "what-have-we-just-done"
+    },
+    {
+      "question": "comment documenter des dizaines de fonctions similaires avec la même structure de page ?",
       "anchor": "my-use-case"
     },
     {
-      "question": "Comment tester la présence d'une variable dans un template Mustache sans logique ?",
+      "question": "comment afficher un chapitre seulement si une variable est définie dans le frontmatter ?",
       "anchor": "testing-if-a-variable-is-defined-or-not-optional--skip-if-your-templates-dont-need-conditionals"
     },
     {
-      "question": "Comment afficher du texte brut sans échappement dans un template Quarto ?",
-      "anchor": "raw-contents-optional--skip-unless-a-rendered-value-looks-wrongly-escaped"
+      "question": "comment afficher un contenu alternatif quand une variable n'est pas définie ?",
+      "anchor": "testing-if-a-variable-is-defined-or-not-optional--skip-if-your-templates-dont-need-conditionals"
     },
     {
-      "question": "avantages templating partials maintenance site statique Quarto vs Markdown isolé",
-      "anchor": "conclusion"
+      "question": "comment afficher du contenu brut sans échappement HTML dans un template Mustache ?",
+      "anchor": "raw-contents-optional--skip-unless-a-rendered-value-looks-wrongly-escaped"
     }
   ]
 }

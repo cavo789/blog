@@ -1,63 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:52:07.862Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:44:20.863Z",
+  "durationMs": 18007,
   "source": "index.md",
-  "sourceHash": "8ac835a78e357a3cb41ae1ee07b2cae987ac3649",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "quelles sont les prochaines étapes après la configuration initiale ?",
-      "anchor": "conclusion",
-      "reason": "not answered: Conclusion only says possibilities are vast; no concrete next steps listed.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:34:38.992Z",
-    "articleHash": "f2ab7767a651b9dbdd692227c6813afe8588c737",
-    "questionsHash": "a0772b99210b3ef1",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "8ac835a78e357a3cb41ae1ee07b2cae987ac3649",
   "questions": [
     {
-      "question": "Pentaho Data Integration et interface Spoon : fonctionnement ETL",
+      "question": "Comment charger un fichier Excel dans une base PostgreSQL avec Pentaho ?",
+      "anchor": ""
+    },
+    {
+      "question": "Spoon permet-il de prévisualiser les lignes Excel avant d'exécuter le flux complet ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "installer PDI sous Linux au lieu de Windows",
+      "question": "Comment installer Pentaho sous Linux ?",
       "anchor": "installation-on-linux"
     },
     {
-      "question": "comment ajouter Pentaho à la variable PATH de Linux",
+      "question": "Comment mettre à jour le PATH pour lancer Pentaho depuis n'importe quel dossier ?",
       "anchor": "adding-pentaho-to-the-path"
     },
     {
-      "question": "préparation du fichier Excel avec les colonnes ID, Firstname, Lastname et City",
+      "question": "Comment créer la table cible PostgreSQL avant de charger les données ?",
+      "anchor": "lets-prepare-our-environment"
+    },
+    {
+      "question": "fichier Excel d'exemple Pentaho à télécharger",
       "anchor": "first-we-need-an-excel-file-to-load"
     },
     {
-      "question": "configurer un conteneur PostgreSQL via Docker pour l'import de données",
+      "question": "Comment configurer PostgreSQL avec Docker pour Pentaho ?",
       "anchor": "then-we-need-a-postgresql-database"
     },
     {
-      "question": "écrire un makefile pour automatiser les commandes Docker du projet",
+      "question": "Comment créer un makefile pour automatiser l'environnement Pentaho ?",
       "anchor": "and-for-our-easiness-lets-create-a-makefile"
     },
     {
-      "question": "relier l'étape de lecture Excel à la sortie PostgreSQL dans le canevas de Spoon",
+      "question": "Comment lancer le container Docker PostgreSQL ?",
+      "anchor": "lets-run-our-docker-container"
+    },
+    {
+      "question": "Comment créer un flux ETL qui charge un fichier Excel dans PostgreSQL ?",
+      "anchor": "the-pieces-of-the-jigsaw-are-in-place-create-our-flow"
+    },
+    {
+      "question": "Comment créer un nouveau fichier de transformation dans Spoon ?",
       "anchor": "we-need-to-create-a-new-transformation-file"
     },
     {
-      "question": "comment générer un nouveau fichier de transformation vierge dans PDI",
-      "anchor": "we-need-to-create-a-new-transformation-file"
-    },
-    {
-      "question": "télécharger le fichier de transformation exemple du guide",
+      "question": "où télécharger le fichier de transformation Pentaho tout fait ?",
       "anchor": "download-the-transformation-file"
     }
   ]

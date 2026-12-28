@@ -1,60 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:09:43.737Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:41:45.474Z",
+  "durationMs": 19741,
   "source": "index.md",
-  "sourceHash": "b56cba697ac7dac597c0abee8ef46b2ab18fec00",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "documentation et configuration avancée memos",
-      "anchor": "more-info",
-      "reason": "not answered: only links to external documentation, no content provided",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:40:00.258Z",
-    "articleHash": "fcf67febdea284c363fa82efd55422cead42d1c6",
-    "questionsHash": "17cfe7f7be8ac5b3",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "b56cba697ac7dac597c0abee8ef46b2ab18fec00",
   "questions": [
     {
-      "question": "quelle application de notes auto-hébergée déployer rapidement avec docker",
+      "question": "quelle appli de prise de notes auto-hébergée simple pour remplacer ma boîte mail en pense-bête ?",
       "anchor": ""
     },
     {
-      "question": "docker compose memos volume persistant id utilisateur",
+      "question": "comment créer une note en Markdown dans memos ?",
+      "anchor": ""
+    },
+    {
+      "question": "installer memos avec Docker",
       "anchor": "lets-install-memos"
     },
     {
-      "question": "memos créer note markdown checklist",
+      "question": "comment configurer la persistance des données de memos avec Docker ?",
       "anchor": "lets-install-memos"
     },
     {
-      "question": "comment filtrer les notes memos par tag",
+      "question": "comment démarrer memos une fois la configuration Docker prête ?",
+      "anchor": "lets-install-memos"
+    },
+    {
+      "question": "comment supprimer une note dans memos ?",
+      "anchor": "lets-install-memos"
+    },
+    {
+      "question": "comment créer une tâche avec checklist dans memos ?",
+      "anchor": "lets-create-a-few-more-tasks"
+    },
+    {
+      "question": "comment ajouter un tag à une note memos ?",
+      "anchor": "lets-create-a-few-more-tasks"
+    },
+    {
+      "question": "comment filtrer mes notes par tag dans memos ?",
       "anchor": "filtering-using-tags"
     },
     {
-      "question": "créer un shortcut pour accéder à un filtre",
+      "question": "comment créer un shortcut de filtrage dans memos ?",
       "anchor": "creating-shortcuts"
     },
     {
-      "question": "coller une capture d écran directement dans memos",
+      "question": "comment coller une capture d'écran dans une note memos ?",
       "anchor": "pasting-images"
     },
     {
-      "question": "changer la langue et personnaliser l interface memos",
+      "question": "comment changer la langue de l'interface de memos ?",
       "anchor": "customization"
-    },
-    {
-      "question": "pourquoi memos remplace la boîte mail en pense bête",
-      "anchor": "conclusions"
     }
   ]
 }

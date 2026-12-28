@@ -1,69 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:05:04.172Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:51:55.826Z",
+  "durationMs": 16643,
   "source": "index.md",
-  "sourceHash": "43981c20e655fc341e28e4ad7e3bc0fc1cf33b3d",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "bloquer un commit git si des marqueurs TODO ou TEMPORARY sont encore présents",
-      "anchor": "",
-      "reason": "not answered: Only links to another article; no hook setup instructions given.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "extension vscode pour afficher les erreurs et warnings inline comme Error Lens",
-      "anchor": "",
-      "reason": "not answered: Passing mention with a link; no installation or configuration details.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "exporter la liste de ses extensions VSCode pour les réinstaller sur une autre machine",
-      "anchor": "",
-      "reason": "not answered: Mentions custom tags exist but gives no configuration instructions.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "dashboard des corrections à faire et des annotations de code dans VSCode",
-      "anchor": "",
-      "reason": "not answered: Only a link to another article; no export steps provided.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:19:52.333Z",
-    "articleHash": "8984a0b3f62f3df0ae1d33d173d55828199602e6",
-    "questionsHash": "5cfb8c8643e90635",
-    "status": "applied",
-    "rejected": 4,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "43981c20e655fc341e28e4ad7e3bc0fc1cf33b3d",
   "questions": [
     {
-      "question": "extension vscode todo tree pour lister les FIXME et TODO",
+      "question": "installer Todo Tree",
       "anchor": ""
     },
     {
-      "question": "comment afficher les annotations de code dans la barre latérale de VSCode ?",
+      "question": "comment voir tous les TODO, FIXME et TEMPORARY de mon workspace dans VSCode",
       "anchor": ""
     },
     {
-      "question": "regrouper les tâches TODO, FIXME et TEMPORARY dans un tableau de bord VSCode",
+      "question": "extension VSCode lister les annotations de code dans une vue arborescente",
       "anchor": ""
     },
     {
-      "question": "naviguer directement vers le code d’un todo en un clic sur VSCode",
+      "question": "comment naviguer directement vers le code concerné en cliquant sur un TODO",
       "anchor": ""
     },
     {
-      "question": "configurer des tags personnalisés pour les todo dans l’extension Todo Tree",
+      "question": "où se trouve l'icône Todo Tree dans la barre latérale après l'installation",
       "anchor": ""
     },
     {
-      "question": "garder une trace des bidouilles temporaires et des blocs de code commentés pendant le debug",
+      "question": "comment configurer des tags personnalisés dans Todo Tree",
+      "anchor": ""
+    },
+    {
+      "question": "comment ajouter un commentaire TEMPORARY avant une ligne commentée à retirer",
+      "anchor": ""
+    },
+    {
+      "question": "comment lancer la vue Todo Tree pour retrouver mes tâches en attente",
+      "anchor": ""
+    },
+    {
+      "question": "comment empêcher un commit Git qui contient encore un marqueur TODO",
+      "anchor": ""
+    },
+    {
+      "question": "comment supprimer les commentaires temporaires laissés pendant une session de debug",
       "anchor": ""
     }
   ]

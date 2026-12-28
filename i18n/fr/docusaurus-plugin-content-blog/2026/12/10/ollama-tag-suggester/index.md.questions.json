@@ -1,55 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:45:26.858Z",
-  "durationMs": 53714,
+  "think": "medium",
+  "generated": "2026-12-28T10:57:54.542Z",
+  "durationMs": 15696,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "7943ff9bc7486c5b6dc4004b07257422c9b69876",
   "questions": [
     {
-      "question": "Comment éviter d'oublier un tag pertinent ou d'en garder un injustifié quand mon catalogue dépasse quelques dizaines d'entrées ?",
+      "question": "comment vérifier les tags d'un article de blog avec un modèle local sans que rien soit modifié automatiquement",
       "anchor": ""
     },
     {
-      "question": "Un script Node.js peut-il envoyer le frontmatter et le catalogue de tags à Ollama local, en suggestion uniquement et sans rien réécrire ?",
-      "anchor": ""
-    },
-    {
-      "question": "tags:suggest confirme-t-il les tags déjà posés et suggère-t-il ceux qui manquent sur un article ?",
+      "question": "comment suggérer des tags manquants pour un article à partir de son frontmatter",
       "anchor": "what-tagssuggest-does-for-you"
     },
     {
-      "question": "Pourquoi l'article dont la description mentionne Docker dès la première phrase ne remonte-t-il que cinq tags manquants ?",
+      "question": "quels tags déjà présents tiennent vraiment et lesquels manquent sur un article ?",
       "anchor": "what-tagssuggest-does-for-you"
     },
     {
-      "question": "Pourquoi tags:suggest s'appuie-t-il sur les descriptions des tags du catalogue plutôt que sur des explications inventées par le modèle ?",
+      "question": "pourquoi baser la suggestion de tags sur la description des tags plutôt que sur une explication inventée par le modèle ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Comment tags:suggest empêche-t-il une mauvaise suggestion d'atterrir silencieusement dans le frontmatter publié ?",
+      "question": "comment limiter les suggestions de tags à cinq pour privilégier la précision au lieu du rappel ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Comment lancer Suggest tags (Ollama) sur l'article ouvert dans VS Code sans taper le chemin à la main ?",
+      "question": "installer tags:suggest sur mon propre blog",
       "anchor": "add-it-to-your-own-blog"
     },
     {
-      "question": "Faut-il une instance Ollama locale joignable, et le script reste-t-il en Node.js pur hormis la dépendance pour parser le catalogue de tags ?",
+      "question": "comment configurer une tâche VS Code pour lancer la suggestion de tags sur l'article ouvert ?",
       "anchor": "add-it-to-your-own-blog"
     },
     {
-      "question": "Comment tags:suggest repère-t-il un tag posé par habitude, comme Docusaurus, sur un article qui n'a rien de spécifique à Docusaurus ?",
+      "question": "comment créer un script package pour lancer la suggestion de tags ?",
+      "anchor": "add-it-to-your-own-blog"
+    },
+    {
+      "question": "comment repérer un tag posé par habitude mais qui n'est plus justifié par le contenu de l'article ?",
       "anchor": "more-demos"
     },
     {
-      "question": "Que répond tags:suggest sur un article déjà correctement tagué, au lieu d'inventer un ajout ?",
+      "question": "comment savoir qu'un article est déjà correctement tagué et qu'il ne manque aucun tag ?",
       "anchor": "more-demos"
     },
     {
-      "question": "Pourquoi le format de réponse demandé à Ollama compte-t-il plus qu'il n'y paraît ?",
+      "question": "comment obtenir une réponse structurée d'Ollama pour la suggestion de tags ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "comment utiliser tags:suggest comme un simple second avis avant de publier un article ?",
+      "anchor": "conclusion"
     }
   ]
 }

@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:34:41.701Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:50:11.447Z",
+  "durationMs": 20532,
   "source": "index.md",
-  "sourceHash": "8790fade61fc78ae13d010410a3fc9e9c0448747",
-  "durationMs": 129148,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:30:01.055Z",
-    "articleHash": "aafa9a126def620a44d0b18ccb15d476f4b7190e",
-    "questionsHash": "2e49b04c62341abd",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "8790fade61fc78ae13d010410a3fc9e9c0448747",
   "questions": [
     {
-      "question": "quarto convertir markdown en powerpoint",
+      "question": "comment convertir un fichier Markdown en présentation PowerPoint (.pptx) avec Quarto ?",
+      "anchor": ""
+    },
+    {
+      "question": "créer un diaporama PowerPoint à partir de sa documentation Markdown",
+      "anchor": ""
+    },
+    {
+      "question": "lancer le rendu d'un fichier Markdown en .pptx avec Quarto",
       "anchor": "from-markdown-to-powerpoint-in-one-command"
     },
     {
-      "question": "comment transformer sa doc markdown en diaporama pptx ?",
+      "question": "quels titres Markdown deviennent des titres de slide avec Quarto ?",
       "anchor": "from-markdown-to-powerpoint-in-one-command"
     },
     {
-      "question": "quarto render slides.md --to pptx",
+      "question": "comment démarrer une nouvelle slide dans un fichier Markdown Quarto ?",
       "anchor": "from-markdown-to-powerpoint-in-one-command"
     },
     {
-      "question": "flag quarto pour exporter en pptx",
-      "anchor": "from-markdown-to-powerpoint-in-one-command"
-    },
-    {
-      "question": "lancer quarto render pour générer un fichier pptx",
-      "anchor": "from-markdown-to-powerpoint-in-one-command"
-    },
-    {
-      "question": "syntaxe markdown pour créer des slides quarto",
-      "anchor": "from-markdown-to-powerpoint-in-one-command"
-    },
-    {
-      "question": "saut de ligne pour nouvelle slide quarto markdown",
-      "anchor": "from-markdown-to-powerpoint-in-one-command"
-    },
-    {
-      "question": "comment structurer un fichier md pour quarto presentation",
+      "question": "quelle structure doit avoir le fichier source Markdown pour un diaporama Quarto ?",
       "anchor": "the-source-file"
     },
     {
-      "question": "quarto render revealjs",
+      "question": "exemple de fichier Markdown qui génère plusieurs slides PowerPoint avec Quarto",
+      "anchor": "the-source-file"
+    },
+    {
+      "question": "mettre à jour une présentation PowerPoint générée par Quarto sans copier/coller",
       "anchor": "conclusion"
     },
     {
-      "question": "garder documentation et diaporama synchronisés avec quarto",
+      "question": "comment convertir le même fichier Markdown en diaporama reveal.js en ligne avec Quarto ?",
+      "anchor": "conclusion"
+    },
+    {
+      "question": "comment consulter un diaporama Quarto dans un navigateur ?",
       "anchor": "conclusion"
     }
   ]

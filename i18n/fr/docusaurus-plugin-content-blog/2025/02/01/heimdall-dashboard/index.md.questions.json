@@ -1,56 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T13:52:15.417Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:54:21.242Z",
+  "durationMs": 16204,
   "source": "index.md",
-  "sourceHash": "56620e4f86b2337dbb6596e1d60407338ec9f74e",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Où trouver la dernière version du compose.yaml pour Heimdall ?",
-      "anchor": "continue-your-journey",
-      "reason": "not answered: Latest compose.yaml content must come from the external Docker Hub page.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:15:25.549Z",
-    "articleHash": "5e3a6b88043301be56e46c28a3a6cd44906b6a0d",
-    "questionsHash": "2a206090b0a0cce7",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "56620e4f86b2337dbb6596e1d60407338ec9f74e",
   "questions": [
     {
-      "question": "dashboard web auto-hébergé docker remplacer favoris navigateur",
+      "question": "installer Heimdall",
       "anchor": ""
     },
     {
-      "question": "Comment configurer les variables UID et GID dans le compose.yaml ?",
+      "question": "auto-héberger un dashboard web pour remplacer les favoris du navigateur",
+      "anchor": ""
+    },
+    {
+      "question": "comment créer le fichier de configuration Docker pour Heimdall",
       "anchor": "creating-your-dashboard"
     },
     {
-      "question": "Quelle commande docker compose exacte pour démarrer le container ?",
+      "question": "lancer le dashboard Heimdall une fois le fichier prêt",
       "anchor": "running-the-dashboard"
     },
     {
-      "question": "accéder à l'interface sur http://localhost:8080 et changer le fond d'écran",
+      "question": "configurer l'image de fond de Heimdall au premier lancement",
       "anchor": "first-run"
     },
     {
-      "question": "Comment mapper le dossier config de Heimdall sur le host avec Docker ?",
+      "question": "comment sauvegarder la configuration de Heimdall sur le disque",
       "anchor": "saving-the-configuration-on-disk"
     },
     {
-      "question": "Faut-il créer les tags avant d'ajouter des liens sur le dashboard ?",
+      "question": "supprimer le container Heimdall sans perdre ses réglages",
+      "anchor": "saving-the-configuration-on-disk"
+    },
+    {
+      "question": "créer des tags pour organiser les liens dans Heimdall",
       "anchor": "adding-some-links"
     },
     {
-      "question": "organiser les applications dans des dossiers et personnaliser l'affichage",
+      "question": "ajouter mes premières applications dans Heimdall",
       "anchor": "adding-some-links"
+    },
+    {
+      "question": "personnaliser davantage l'apparence de mon dashboard Heimdall",
+      "anchor": "more-customizations"
     }
   ]
 }

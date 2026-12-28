@@ -1,63 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T10:50:03.887Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:03:48.782Z",
+  "durationMs": 20573,
   "source": "index.md",
-  "sourceHash": "b62ac668acbe6d586454d0ad1929e97bf1b6905d",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "créer des zones repliables personnalisées vscode markdown",
-      "anchor": "",
-      "reason": "not answered: Only links to another article; no instructions given here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:05:04.388Z",
-    "articleHash": "65fa4c8cd42144e664eff7ceb3610519b22eef91",
-    "questionsHash": "027e4d00c31a3840",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "b62ac668acbe6d586454d0ad1929e97bf1b6905d",
   "questions": [
     {
-      "question": "folding markdown vscode ne marche pas",
+      "question": "Le folding ne fonctionne pas dans VS Code pour les fichiers Markdown",
       "anchor": ""
     },
     {
-      "question": "comment activer le repli des titres dans VS Code",
+      "question": "Pourquoi mes titres Markdown ne se replient plus dans VS Code ?",
       "anchor": ""
     },
     {
-      "question": "extension markdown intégrée désactivée vscode",
+      "question": "Comment activer le folding des blocs de code dans un fichier Markdown ?",
       "anchor": ""
     },
     {
-      "question": "sticky scroll ne s'affiche plus dans les fichiers markdown",
+      "question": "Le sticky scroll ne fonctionne plus dans mes fichiers Markdown, que faire ?",
       "anchor": ""
     },
     {
-      "question": "vscode repli code markdown activé",
+      "question": "Comment configurer les éléments repliables dans VS Code ?",
       "anchor": ""
     },
     {
-      "question": "comment faire fonctionner le folding en mode markdown",
+      "question": "Comment créer des régions repliables personnalisées dans VS Code ?",
       "anchor": ""
     },
     {
-      "question": "activer l'extension native markdown vscode",
+      "question": "Comment définir des blocs repliables dans un type de fichier que VS Code ne gère pas nativement ?",
       "anchor": ""
     },
     {
-      "question": "vscode markdown folding désactivé solution",
+      "question": "Comment replier un bloc de code Markdown dans VS Code ?",
       "anchor": ""
     },
     {
-      "question": "pourquoi le repli ne fonctionne pas dans l'éditeur markdown vscode",
+      "question": "Comment vérifier que le folding Markdown est activé dans VS Code ?",
+      "anchor": ""
+    },
+    {
+      "question": "Pourquoi le folding et le sticky scroll cessent-ils de fonctionner en même temps en Markdown ?",
       "anchor": ""
     }
   ]

@@ -1,63 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:18:02.252Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:01:22.786Z",
+  "durationMs": 17077,
   "source": "index.md",
-  "sourceHash": "b76e94b4948f4ae74855483723bfc2b6e2afb717",
-  "durationMs": 185756,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "trouver la liste des icônes aws/Azure/GCP/K8S pour diagrams",
-      "anchor": "icons-and-other-tools-reference-skip-this-for-now",
-      "reason": "not answered: icon lists live on external diagrams.mingrammer.com pages, not in article",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "retrouver le code source de gtramontina/diagrams et les exemples officiels",
-      "anchor": "conclusion",
-      "reason": "not answered: source code and official examples are on external GitHub/docs pages",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:09:40.986Z",
-    "articleHash": "5c5610b7581dbeba80691bd678ba998b1b1f1ed0",
-    "questionsHash": "a0b3061f6d981eee",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "b76e94b4948f4ae74855483723bfc2b6e2afb717",
   "questions": [
     {
-      "question": "comment générer des diagrammes d'infrastructure en tant que code avec diagrams et docker",
+      "question": "installer diagrams avec Docker",
       "anchor": ""
     },
     {
-      "question": "commande docker run -i --rm pour exporter team.py en schéma",
+      "question": "comment générer un diagramme d'architecture depuis un simple fichier Python ?",
       "anchor": "what-comes-out"
     },
     {
-      "question": "à quoi servent les flags -v $(pwd):/out et -u 1000:1000 dans le conteneur",
+      "question": "le diagramme généré par le container Docker se retrouve où ?",
+      "anchor": "what-comes-out"
+    },
+    {
+      "question": "pourquoi exécuter diagrams dans un container Docker plutôt que sur ma machine ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "adapter la commande docker pour un environnement windows",
+      "question": "comment faire pour que l'image générée appartienne à mon utilisateur et pas à root ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "créer team.py et exécuter le pipeline diagrams sous linux",
+      "question": "comment créer un premier diagramme avec la librairie diagrams ?",
       "anchor": "the-source"
     },
     {
-      "question": "dessiner une vraie architecture cloud avec le script diagrams python",
+      "question": "comment lancer la conversion d'un fichier Python en diagramme avec Docker ?",
+      "anchor": "the-source"
+    },
+    {
+      "question": "comment représenter une vraie infrastructure AWS avec diagrams ?",
       "anchor": "a-real-architecture"
     },
     {
-      "question": "liste des outils Mermaid PlantUML Graphviz Kroki DBML-renderer Structurizr",
+      "question": "quelles icônes AWS, Azure et GCP sont disponibles avec diagrams ?",
       "anchor": "icons-and-other-tools-reference-skip-this-for-now"
+    },
+    {
+      "question": "quels autres outils diagram-as-code existent en plus de diagrams, comme Mermaid ou PlantUML ?",
+      "anchor": "icons-and-other-tools-reference-skip-this-for-now"
+    },
+    {
+      "question": "comment mettre à jour la version de l'image Docker diagrams pour avoir la plus récente ?",
+      "anchor": "conclusion"
     }
   ]
 }

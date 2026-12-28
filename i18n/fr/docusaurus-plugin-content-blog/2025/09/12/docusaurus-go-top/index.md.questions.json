@@ -1,50 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:47:37.131Z",
-  "durationMs": 50397,
+  "think": "medium",
+  "generated": "2026-12-28T11:37:07.070Z",
+  "durationMs": 22185,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "becb1f7330774556bd0d9a71e31ffb71b2f04216",
   "questions": [
     {
-      "question": "Comment ajouter un bouton « retour en haut » à tous les articles de mon blog Docusaurus avec un composant React personnalisé ?",
+      "question": "Comment ajouter un bouton « retour en haut » à ses articles de blog Docusaurus ?",
       "anchor": ""
     },
     {
-      "question": "Le bouton retour en haut s'affiche-t-il en bas à droite, en forme de bouton rond flottant ?",
+      "question": "bouton retour en haut Docusaurus avec composant React ?",
+      "anchor": ""
+    },
+    {
+      "question": "À partir de quel défilement le bouton retour en haut apparaît-il ?",
       "anchor": "what-it-looks-like"
     },
     {
-      "question": "bouton retour en haut Docusaurus invisible avant 300 px de défilement",
+      "question": "À quoi ressemble un bouton retour en haut flottant sur un article Docusaurus ?",
       "anchor": "what-it-looks-like"
     },
     {
-      "question": "Combien de fichiers créer pour le composant retour en haut, et de quoi il est constitué ?",
+      "question": "Comment créer un composant React pour un bouton retour en haut dans Docusaurus ?",
       "anchor": "how-it-works"
     },
     {
-      "question": "Comment remplacer l'icône importée du composant par ma propre image carrée ?",
+      "question": "Comment configurer l'icône du bouton retour en haut ?",
       "anchor": "how-it-works"
     },
     {
-      "question": "Comment surcharger BlogPostItem et y ajouter les deux lignes pour injecter le bouton en bas de chaque article ?",
+      "question": "Comment surcharger BlogPostItem pour injecter le bouton retour en haut ?",
       "anchor": "overriding-the-blogpostitem-page"
     },
     {
-      "question": "Pourquoi faut-il redémarrer Docusaurus après la surcharge BlogPostItem, et que faire si je l'utilise via Docker ?",
+      "question": "Comment redémarrer le serveur Docusaurus après avoir surchargé BlogPostItem ?",
       "anchor": "overriding-the-blogpostitem-page"
     },
     {
-      "question": "Comment ajouter le bouton retour en haut à l'archive du blog ou à une page personnalisée en swizzlant la page ?",
+      "question": "Comment ajouter le bouton retour en haut à l'archive du blog ?",
       "anchor": "you-can-do-this-for-other-pages-for-sure"
     },
     {
-      "question": "ajouter bouton retour en haut sur page déjà swizzlée sans reswizzler",
+      "question": "Comment mettre à jour une page personnalisée pour y ajouter le bouton retour en haut ?",
       "anchor": "you-can-do-this-for-other-pages-for-sure"
     },
     {
-      "question": "Quel composant Docusaurus ajouter après le bouton retour en haut en réutilisant la même surcharge BlogPostItem ?",
+      "question": "Peut-on réutiliser la même surcharge BlogPostItem pour d'autres fonctionnalités comme les articles liés ?",
       "anchor": "conclusion"
     }
   ]

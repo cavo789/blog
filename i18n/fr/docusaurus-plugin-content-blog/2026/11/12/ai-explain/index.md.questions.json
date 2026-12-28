@@ -1,54 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:32:39.596Z",
-  "durationMs": 66391,
+  "think": "medium",
+  "generated": "2026-12-28T11:01:32.655Z",
+  "durationMs": 13239,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "879835c777823cb9e385d592c439463ed7a3b1b5",
   "questions": [
     {
-      "question": "Comment obtenir une explication en langage clair d'un script ou d'une erreur, 100 % en local avec Ollama ?",
+      "question": "ai-explain explique les scripts et les erreurs en langage clair, 100 % local, comment ça marche ?",
       "anchor": ""
     },
     {
-      "question": "Comment faire expliquer un script Bash hérité sans aucun commentaire avant de le modifier ?",
+      "question": "comment expliquer un script bash inconnu sans commentaire avec ai-explain",
       "anchor": "explain-a-script-you-didnt-write"
     },
     {
-      "question": "Si je passe à la fois un fichier et un pipe à ai-explain, lequel est pris en compte en premier ?",
+      "question": "pourquoi ai-explain privilégie l'entrée en pipe à un fichier quand les deux sont donnés",
       "anchor": "why-it-works"
     },
     {
-      "question": "ai-explain installation zsh Ollama local",
+      "question": "installer ai-explain",
       "anchor": "installing-it"
     },
     {
-      "question": "Comment vérifier qu'ai-explain est bien chargé après avoir ouvert un nouveau terminal ?",
+      "question": "comment créer les fichiers nécessaires à ai-explain",
       "anchor": "installing-it"
     },
     {
-      "question": "Comment expliquer une stack trace React minifiée ou une erreur PHP avec ai-explain ?",
+      "question": "comment expliquer une stack trace PHP ou React avec ai-explain",
       "anchor": "explain-a-stack-trace"
     },
     {
-      "question": "Pourquoi faut-il ajouter 2>&1 avant ai-explain pour que les erreurs d'une commande pipée arrivent jusqu'à lui ?",
+      "question": "comment envoyer la sortie d'une commande qui échoue à ai-explain",
       "anchor": "pipe-any-command-output"
     },
     {
-      "question": "À quoi sert de passer la sortie par tail -50 avant ai-explain quand la commande produit beaucoup de lignes ?",
-      "anchor": "pipe-any-command-output"
-    },
-    {
-      "question": "Comment utiliser ai-explain via le dispatcher ai ?",
+      "question": "comment lancer ai-explain depuis le dispatcher ai",
       "anchor": "use-from-the-ai-dispatcher"
     },
     {
-      "question": "ai-explain, quel modèle Ollama utiliser et quel effort de raisonnement régler ?",
+      "question": "comment configurer le modèle et l'effort de raisonnement d'ai-explain",
       "anchor": "model-and-reasoning-effort"
     },
     {
-      "question": "Quand ai-explain est-il vraiment utile, plutôt que de lire le code ou la stack trace soi-même ?",
+      "question": "quand ai-explain est-il le plus utile pour comprendre une erreur",
       "anchor": "when-ai-explain-is-most-useful"
     }
   ]

@@ -1,60 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:50:20.763Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:34:18.038Z",
+  "durationMs": 16965,
   "source": "index.md",
-  "sourceHash": "bba43914f183a40609a1fa63dafaf2513064e330",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:55:39.850Z",
-    "articleHash": "c89367f21a587776f5fa330bd79f84d71038befc",
-    "questionsHash": "ba5c4f5749b4bd79",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "bba43914f183a40609a1fa63dafaf2513064e330",
   "questions": [
     {
-      "question": "comment construire une seule image docker de base pour la prod et les devcontainers",
+      "question": "une seule image Docker pour la production et le devcontainer, c'est possible ?",
       "anchor": ""
     },
     {
-      "question": "pourquoi faut-il exclure les linters et formateurs de l'image de déploiement finale",
+      "question": "qu'est-ce qu'on doit retirer d'une image Docker de production pour réduire la surface d'attaque ?",
       "anchor": "what-does-a-perfect-separation-of-environments-mean"
     },
     {
-      "question": "structure de dossiers pour initialiser le projet docker prod",
-      "anchor": "lets-create-our-production-files"
+      "question": "créer une image Docker de production minimale et sécurisée sans outils de développement",
+      "anchor": "step-1---we-have-to-create-the-production-docker-image"
     },
     {
-      "question": "dockerfile minimal rootless surface d'attaque production",
-      "anchor": "lets-create-our-production-files"
+      "question": "comment construire l'image Docker de production définie dans le Dockerfile ?",
+      "anchor": "creating-the-docker-production-image"
     },
     {
-      "question": "docker run container prod port 8000 hello fastapi",
+      "question": "lancer un container de production depuis une image Docker minimale",
       "anchor": "running-a-production-container"
     },
     {
-      "question": "étendre image docker prod via override pour devcontainer",
+      "question": "comment vérifier qui est l'utilisateur courant dans un container de production ?",
+      "anchor": "and-just-to-be-sure-checking-who-is-the-current-user-for-prod"
+    },
+    {
+      "question": "comment étendre une image Docker de production pour en faire une image devcontainer sans copier-coller ?",
       "anchor": "step-2---override-or-extend-the-production-image-and-get-a-devcontainer-ready-one"
     },
     {
-      "question": "dockerfile devcontainer utilisateur host synchronisation fichiers",
+      "question": "créer les fichiers de configuration d'un devcontainer basé sur une image de production",
       "anchor": "lets-create-our-devcontainer-files"
     },
     {
-      "question": "vscode devcontainer bouton ouvrir le dossier dans le container",
+      "question": "installer un devcontainer VS Code à partir d'une image Docker de production",
       "anchor": "opening-the-container-using-vscode"
     },
     {
-      "question": "débogage devcontainer docker configuration vscode",
+      "question": "configurer le débogage dans un devcontainer Docker",
       "anchor": "lets-debug"
-    },
-    {
-      "question": "optimisation surface d'attaque et isolation dev/prod",
-      "anchor": "what-does-a-perfect-separation-of-environments-mean"
     }
   ]
 }

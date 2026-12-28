@@ -1,55 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:21:52.665Z",
-  "durationMs": 49333,
+  "think": "medium",
+  "generated": "2026-12-28T10:54:27.318Z",
+  "durationMs": 22008,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "7162934ea9d7b2d0d988266ce7baf55e86d287e6",
   "questions": [
     {
-      "question": "Comment retrouver une commande fréquente sans retenir sa syntaxe, avec une recherche floue et des variables à remplir au moment de l'exécution ?",
+      "question": "retrouver une commande oubliée avec navi et fzf",
       "anchor": ""
     },
     {
-      "question": "navi essayer dans un container Docker jetable sans l'installer",
+      "question": "essayer navi dans un container Docker jetable",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "Comment builder l'image et démarrer navi dans le container de démo ?",
+      "question": "comment créer le projet de démonstration navi",
+      "anchor": "1-create-the-project"
+    },
+    {
+      "question": "démarrer navi dans le container Docker",
       "anchor": "2-build-the-image-and-start-navi"
     },
     {
-      "question": "Dans l'écran de navi, à quoi correspondent les tags à gauche et le champ en bas de l'écran ?",
-      "anchor": "3-read-the-screen"
-    },
-    {
-      "question": "Comment afficher les premières lignes d'un fichier avec navi en choisissant le fichier dans la liste proposée ?",
+      "question": "lancer ma première commande avec navi",
       "anchor": "4-run-your-first-command"
     },
     {
-      "question": "Comment passer de 4 à environ 600 commandes en important les cheatsheets partagées ?",
-      "anchor": "5-go-from-4-to-600-commands"
+      "question": "supprimer les cheatsheets navi dont je n'ai pas besoin",
+      "anchor": "6-keep-only-the-cheatsheets-you-need"
     },
     {
-      "question": "navi télécharger les cheatsheets de la communauté",
+      "question": "comment installer navi",
+      "anchor": "install"
+    },
+    {
+      "question": "télécharger les cheatsheets de la communauté pour navi",
       "anchor": "download-community-cheatsheets"
     },
     {
-      "question": "Comment écrire un snippet dans un fichier .cheat avec sa description au-dessus et une variable entre chevrons ?",
+      "question": "quel est le format d'un fichier .cheat",
       "anchor": "the-cheat-file-format"
     },
     {
-      "question": "Comment lancer navi avec CTRL+G dans ZSH ?",
+      "question": "comment écrire ma propre cheatsheet navi",
+      "anchor": "writing-your-own-cheatsheet"
+    },
+    {
+      "question": "configurer l'intégration ZSH de navi avec CTRL+G",
       "anchor": "zsh-integration-with-ctrlg"
     },
     {
-      "question": "Comment faire pour que navi affiche la commande sur le prompt au lieu de l'exécuter directement ?",
+      "question": "afficher la commande que navi va lancer avant son exécution",
       "anchor": "optional-tip-show-the-command-navi-runs"
-    },
-    {
-      "question": "navi ou alias, lequel vaut mieux pour mes commandes que je réutilise souvent ?",
-      "anchor": "navi-vs-aliases"
     }
   ]
 }

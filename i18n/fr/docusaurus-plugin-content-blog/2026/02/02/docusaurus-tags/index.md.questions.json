@@ -1,54 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:21:00.657Z",
-  "durationMs": 62077,
+  "think": "medium",
+  "generated": "2026-12-28T11:26:44.840Z",
+  "durationMs": 14159,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "658ca95b3a75de291400c677de651e9e8a3a24f2",
   "questions": [
     {
-      "question": "Plus de 200 articles et un chaos de tags sur Docusaurus, comment automatiser le nettoyage sans tout faire à la main ?",
+      "question": "comment nettoyer les doublons de tags dans un blog Docusaurus avec des centaines d'articles ?",
       "anchor": ""
     },
     {
-      "question": "make tags-manager ARGS=\"list\" doublons probables tags Docusaurus",
+      "question": "comment afficher les suggestions de nettoyage des tags Docusaurus ?",
       "anchor": "seeing-the-suggestions"
     },
     {
-      "question": "Comment renommer ou supprimer un tag Docusaurus sans casser le formatage du frontmatter YAML ?",
+      "question": "comment lister tous les tags d'un site Docusaurus par fréquence d'utilisation ?",
       "anchor": "the-solution-a-smart-tag-manager"
     },
     {
-      "question": "Comment repérer les variations de casse, de singulier/pluriel et les sous-chaînes entre les tags ?",
+      "question": "comment détecter les tags en double à cause de la casse, du singulier/pluriel ou des sous-chaînes ?",
       "anchor": "smart-suggestions"
     },
     {
-      "question": "Comment exécuter le gestionnaire de tags dans Docker sans installer les dépendances Python sur la machine hôte ?",
+      "question": "comment lancer le gestionnaire de tags Python avec Docker sans installer Python sur la machine hôte ?",
       "anchor": "how-to-run-it-docker-first"
     },
     {
-      "question": "Comment utiliser la cible Makefile tags-manager au lieu de retenir la longue commande docker run ?",
-      "anchor": "how-to-run-it-docker-first"
-    },
-    {
-      "question": "script Python complet .scripts/tags-manager.py gestion des tags Docusaurus",
+      "question": "comment installer le script de gestion des tags Docusaurus ?",
       "anchor": "the-script"
     },
     {
-      "question": "make tags-manager ARGS=\"rename snippets,snippet\" fusionner deux tags",
+      "question": "comment renommer un tag Docusaurus pour fusionner deux tags similaires ?",
       "anchor": "more-examples"
     },
     {
-      "question": "Comment supprimer un tag inutile avec make tags-manager ARGS=\"delete draft\" ?",
+      "question": "comment supprimer un tag inutile dans Docusaurus ?",
       "anchor": "more-examples"
     },
     {
-      "question": "Comment configurer Docusaurus nativement pour imposer des règles plus strictes sur les tags ?",
+      "question": "comment configurer Docusaurus pour imposer une liste de tags autorisés ?",
       "anchor": "more-examples"
     },
     {
-      "question": "Comment auditer rapidement ses tags et garder le catalogue propre au fil du temps ?",
+      "question": "comment éviter que le catalogue de tags d'un blog Docusaurus se dégrade avec le temps ?",
       "anchor": "conclusion"
     }
   ]

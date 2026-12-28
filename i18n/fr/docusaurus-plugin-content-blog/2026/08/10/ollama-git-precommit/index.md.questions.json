@@ -1,50 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:25:54.500Z",
-  "durationMs": 43913,
+  "think": "medium",
+  "generated": "2026-12-28T11:14:11.966Z",
+  "durationMs": 14580,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "7f53c550b62d761c78a487b57e80a7974638013c",
   "questions": [
     {
-      "question": "ai-review ai-secrets ai-commit vérifications zsh Ollama avant git commit",
+      "question": "comment revoir mon diff stagé avec une IA en local avant de faire un git commit ?",
       "anchor": ""
     },
     {
-      "question": "ai-review repère-t-il les nombres magiques et les paramètres illisibles dans le diff stagé ?",
+      "question": "ai-review détecte quels problèmes de nommage, de SOLID et de nombres magiques dans un diff stagé ?",
       "anchor": "what-ai-review-catches-before-you-even-write-a-commit-message"
     },
     {
-      "question": "ai-review modifie-t-il le diff ou bloque-t-il un commit ?",
-      "anchor": "what-ai-review-catches-before-you-even-write-a-commit-message"
-    },
-    {
-      "question": "Pourquoi ai-commit ne fait jamais de commit tout seul et attend-il y ou e ?",
+      "question": "pourquoi ai-secrets lance d'abord une regex avant d'appeler le modèle ?",
       "anchor": "why-its-built-this-way"
     },
     {
-      "question": "Comment installer les trois fonctions dans le dossier sourcé par .zshrc et vérifier qu'elles répondent ?",
+      "question": "installer ai-review, ai-secrets et ai-commit dans zsh",
       "anchor": "installing-the-three-functions"
     },
     {
-      "question": "ai-secrets sépare-t-il les vrais identifiants en dur des faux positifs ?",
+      "question": "comment configurer zsh pour charger les fonctions ai-* à l'ouverture d'un terminal ?",
+      "anchor": "installing-the-three-functions"
+    },
+    {
+      "question": "comment repérer un vrai identifiant en dur dans mon diff sans me noyer dans les faux positifs ?",
       "anchor": "ai-secrets-catching-real-credentials"
     },
     {
-      "question": "Comment ai-commit écrit-il un message Conventional Commits pour le diff que tu viens de nettoyer ?",
+      "question": "comment rédiger un message Conventional Commits à partir du diff que je viens de nettoyer ?",
       "anchor": "ai-commit-writing-the-message-for-the-diff-youve-just-cleaned-up"
     },
     {
-      "question": "Que vérifie _git_staged_diff avant de renvoyer le diff stagé aux trois fonctions ?",
+      "question": "comment les trois fonctions lisent-elles le même diff stagé sans répéter les mêmes vérifications ?",
       "anchor": "under-the-hood-_git_staged_diff-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "Quel modèle Ollama et quel effort de raisonnement utiliser pour ai-review, ai-secrets et ai-commit ?",
+      "question": "quel modèle Ollama et quel effort de raisonnement utiliser pour ai-review et ai-secrets ?",
       "anchor": "model-and-reasoning-effort"
     },
     {
-      "question": "Dans quel ordre lancer ai-review, ai-secrets et ai-commit avant de committer ?",
+      "question": "dans quel ordre lancer ai-review, ai-secrets et ai-commit avant un commit ?",
       "anchor": "running-them-together"
     }
   ]

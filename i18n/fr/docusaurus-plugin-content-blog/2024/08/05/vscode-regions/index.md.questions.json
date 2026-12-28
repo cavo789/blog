@@ -1,57 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:59:49.145Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:12:51.674Z",
+  "durationMs": 15273,
   "source": "index.md",
-  "sourceHash": "d3f0e56f8ccf3ae22c3709677cafc9f17221a248",
-  "durationMs": 174458,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:39:13.313Z",
-    "articleHash": "6fafb6c5e3e518866f6f3fd335db9e52861c84cf",
-    "questionsHash": "8568c0301c40015f",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "d3f0e56f8ccf3ae22c3709677cafc9f17221a248",
   "questions": [
     {
-      "question": "comment activer le code folding avec les regions dans vscode",
-      "anchor": "code-folding-in-php"
+      "question": "comment replier des blocs de code dans VSCode avec les regions ?",
+      "anchor": ""
     },
     {
-      "question": "regions vscode replier blocs logiques sur une ligne",
+      "question": "à quoi servent les regions dans VSCode ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment voir la structure d'un fichier sans scroller grâce au code folding ?",
       "anchor": "regions-in-action"
     },
     {
-      "question": "syntaxe tags region php vscode",
+      "question": "comment créer des regions en PHP pour replier des blocs logiques ?",
       "anchor": "code-folding-in-php"
     },
     {
-      "question": "activer le code folding dans un dockerfile vscode",
+      "question": "comment replier la préparation, l'exécution et le retour d'une query en PHP dans VSCode ?",
+      "anchor": "code-folding-in-php"
+    },
+    {
+      "question": "pourquoi le code folding ne fonctionne pas par défaut dans un Dockerfile dans VSCode ?",
       "anchor": "what-to-do-when-vscode-didnt-support-these-tags-by-default"
     },
     {
-      "question": "`CTRL + P` vscode recharger la fenêtre après installation dune extension",
+      "question": "comment configurer VSCode pour activer les regions dans un Dockerfile ?",
       "anchor": "what-to-do-when-vscode-didnt-support-these-tags-by-default"
     },
     {
-      "question": "extension auto fold vscode configurer le repli automatique",
+      "question": "quelle extension installer pour ajouter le support des regions à un Dockerfile ?",
+      "anchor": "what-to-do-when-vscode-didnt-support-these-tags-by-default"
+    },
+    {
+      "question": "comment installer l'extension Auto fold ?",
       "anchor": "auto-fold-extension"
     },
     {
-      "question": "ou trouver le paramètre auto fold dans vscode",
+      "question": "comment faire pour que VSCode replie automatiquement les regions à l'ouverture d'un fichier ?",
       "anchor": "auto-fold-extension"
     },
     {
-      "question": "combien de tags region suffisent pour le folding dans vscode",
+      "question": "quels langages gèrent les regions nativement dans VSCode ?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "étendre le folding aux fichiers non supportés par défaut vscode",
-      "anchor": "what-to-do-when-vscode-didnt-support-these-tags-by-default"
     }
   ]
 }

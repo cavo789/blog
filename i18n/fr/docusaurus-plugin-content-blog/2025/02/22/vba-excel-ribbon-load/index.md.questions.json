@@ -1,64 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:00:26.191Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:52:57.230Z",
+  "durationMs": 20090,
   "source": "index.md",
-  "sourceHash": "52b279fc195858afb5925b73acad71e3832f4d4a",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:18:01.068Z",
-    "articleHash": "71b018fc70a93c804d8310521b7f5d44e780c2db",
-    "questionsHash": "1f71a5aa21719b37",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "52b279fc195858afb5925b73acad71e3832f4d4a",
   "questions": [
     {
-      "question": "comment charger une liste déroulante dans un ruban personnalisé depuis une plage excel",
+      "question": "comment créer une liste déroulante dynamique dans un ruban Excel VBA alimentée par une plage de feuille ?",
       "anchor": ""
     },
     {
-      "question": "template ruban personnalisé excel plage dynamique vba xml",
-      "anchor": ""
-    },
-    {
-      "question": "comment fonctionne le callback getItems pour un ruban excel",
+      "question": "pourquoi utiliser une plage nommée plutôt que des valeurs codées en dur pour alimenter une liste déroulante de ruban ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "pourquoi la liste du ruban se met à jour automatiquement quand je modifie la plage excel",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "comment nommer une plage excel pour un ruban personnalisé",
+      "question": "comment nommer une plage de données dans Excel pour l'utiliser dans un ruban VBA ?",
       "anchor": "lets-play"
     },
     {
-      "question": "préparer le classeur pour un dropdown dynamique vba cellule de sortie",
+      "question": "comment créer une liste de périodes YYYYMM dans une feuille pour un ruban Excel ?",
       "anchor": "lets-play"
     },
     {
-      "question": "comment ajouter un ruban personnalisé avec Custom UI Editor",
+      "question": "comment préparer une cellule nommée pour recevoir la valeur choisie dans une liste déroulante de ruban ?",
+      "anchor": "lets-play"
+    },
+    {
+      "question": "comment ajouter un ruban personnalisé à un classeur Excel ?",
       "anchor": "adding-a-ribbon"
     },
     {
-      "question": "xml ribbon dropdown getItems onChange structure",
+      "question": "comment configurer le XML Custom UI d'un contrôle liste déroulante de ruban ?",
       "anchor": "adding-a-ribbon"
     },
     {
-      "question": "comment écrire le code vba getItems et onChange pour un ruban",
+      "question": "comment démarrer le Custom UI Editor pour ouvrir un classeur Excel ?",
+      "anchor": "adding-a-ribbon"
+    },
+    {
+      "question": "comment écrire en VBA le callback qui charge les éléments d'une liste déroulante de ruban ?",
       "anchor": "time-to-add-our-vba-code"
     },
     {
-      "question": "ajouter un module vba pour les callbacks du ruban excel",
+      "question": "comment écrire en VBA la valeur sélectionnée dans une liste déroulante de ruban dans une cellule ?",
       "anchor": "time-to-add-our-vba-code"
-    },
-    {
-      "question": "avantages d'utiliser une plage excel dynamique dans un ruban vba",
-      "anchor": "why-it-works"
     }
   ]
 }

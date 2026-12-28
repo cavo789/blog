@@ -1,56 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:15:14.669Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:33:39.803Z",
+  "durationMs": 17460,
   "source": "index.md",
-  "sourceHash": "3aa6bf6f24705bfbf788f83483bd8ca9938e90fd",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "utiliser Rector pour appliquer des refactorings automatiques sur tout le code source",
-      "anchor": "other-extensions",
-      "reason": "not answered: Article only links to another page for Rector usage.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:59:54.719Z",
-    "articleHash": "a0b939d18e5161c0bc302c3823b299661d93ef9f",
-    "questionsHash": "9a447072a640d3d0",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "3aa6bf6f24705bfbf788f83483bd8ca9938e90fd",
   "questions": [
     {
-      "question": "comment refacturer du code php dans vscode gratuitement",
+      "question": "comment faire du refactoring de code PHP dans VSCode sans extension payante ?",
       "anchor": ""
     },
     {
-      "question": "créer les fichiers d'exemple php dans un dossier temporaire sous linux",
+      "question": "comment créer les fichiers d'exemple PHP pour tester le refactoring dans VSCode ?",
       "anchor": "create-sample-files"
     },
     {
-      "question": "lancer le script php dans un conteneur Docker avec php:8.2",
+      "question": "comment lancer l'exemple PHP dans Docker pour vérifier que le code fonctionne ?",
       "anchor": "run-the-example"
     },
     {
-      "question": "installer PHP Refactor Tool dans vscode via CTRL-SHIFT-X",
+      "question": "comment installer PHP Refactor Tool dans VSCode ?",
       "anchor": "refactoring"
     },
     {
-      "question": "renommer un symbole php dans vscode en appuyant sur F2",
+      "question": "comment renommer une fonction PHP dans VSCode sans modifier chaque fichier à la main ?",
       "anchor": "rename-a-symbol"
     },
     {
-      "question": "renommer une classe php et mettre à jour automatiquement toutes les références croisées",
+      "question": "comment mettre à jour automatiquement les appels d'une méthode renommée dans les autres fichiers PHP ?",
+      "anchor": "rename-a-symbol"
+    },
+    {
+      "question": "comment renommer une classe PHP et son fichier dans VSCode ?",
       "anchor": "rename-a-class"
     },
     {
-      "question": "extraire vers une nouvelle méthode un bloc de code php dans vscode",
+      "question": "renommer un fichier PHP depuis l'explorateur VSCode met-il à jour le code qui l'utilise ?",
+      "anchor": "rename-a-class"
+    },
+    {
+      "question": "comment extraire un bloc de code PHP vers une nouvelle méthode dans VSCode ?",
       "anchor": "extract-to-a-new-method"
+    },
+    {
+      "question": "quelles variables locales deviennent des paramètres quand on extrait une méthode PHP ?",
+      "anchor": "extract-to-a-new-method"
+    },
+    {
+      "question": "quelles autres extensions gratuites existent pour le refactoring PHP dans VSCode ?",
+      "anchor": "other-extensions"
     }
   ]
 }

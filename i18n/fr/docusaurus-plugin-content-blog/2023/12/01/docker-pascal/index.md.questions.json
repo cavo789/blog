@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:40:11.691Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:58:13.844Z",
+  "durationMs": 18549,
   "source": "index.md",
-  "sourceHash": "1612f001e833bdc179387382f63dc834c97631f4",
-  "durationMs": 173835,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:15:22.146Z",
-    "articleHash": "e8f1b8a54346f0466d86b5948e5f70c030e4ac04",
-    "questionsHash": "703e66069457025c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "1612f001e833bdc179387382f63dc834c97631f4",
   "questions": [
     {
-      "question": "Comment compiler du Turbo Pascal 7.0 avec Docker sans installation locale ?",
-      "anchor": "hello-world"
-    },
-    {
-      "question": "Image Docker fpc pour exécuter du code Pascal vieux de 30 ans",
-      "anchor": "hello-world"
-    },
-    {
-      "question": "Récupérer du code TP7 dans l'archive SWAG et le faire tourner en 2023",
+      "question": "installer Pascal avec Docker sans rien installer en local",
       "anchor": ""
     },
     {
-      "question": "Commande docker run complète avec les flags -it --rm -v -w pour Free Pascal",
+      "question": "comment exécuter du code Turbo Pascal vieux de 30 ans aujourd'hui ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment compiler d'anciens programmes Turbo Pascal avec Free Pascal Compiler ?",
+      "anchor": ""
+    },
+    {
+      "question": "créer un Hello world en Pascal avec Docker",
       "anchor": "hello-world"
     },
     {
-      "question": "Générer un Hello.exe à partir d'un source TP7 via l'image fpc",
+      "question": "comment compiler un Hello world Pascal en exécutable Windows ?",
       "anchor": "hello-world"
     },
     {
-      "question": "Compiler un programme MS-DOS en 2023 avec fpc et docker",
+      "question": "lancer le Hello world Pascal compilé avec Docker",
       "anchor": "hello-world"
     },
     {
-      "question": "Flags docker run pour partager le dossier courant et définir le répertoire de travail dans le container",
+      "question": "démarrer Docker pour compiler du code Pascal sans installation locale",
       "anchor": "hello-world"
     },
     {
-      "question": "Fonction Pascal pour convertir un nombre en binaire avec l'opérateur shl",
+      "question": "convertir un nombre en octet en binaire avec Turbo Pascal",
       "anchor": "convert-a-number-to-a-byte"
     },
     {
-      "question": "Compiler Byte2Bin.exe et obtenir la représentation binaire d'un octet",
+      "question": "comment afficher la représentation binaire d'un nombre positif en Pascal ?",
       "anchor": "convert-a-number-to-a-byte"
     },
     {
-      "question": "Exécuter un ancien devoir scolaire TP7 de 1992 dans un conteneur Docker",
+      "question": "fonction Pascal conversion nombre en binaire",
       "anchor": "convert-a-number-to-a-byte"
     }
   ]

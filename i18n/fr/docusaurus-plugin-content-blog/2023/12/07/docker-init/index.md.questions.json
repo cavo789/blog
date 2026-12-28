@@ -1,52 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:48:58.794Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:56:49.021Z",
+  "durationMs": 13239,
   "source": "index.md",
-  "sourceHash": "ca6fa7134f3894629aa59362d4ece877b1adc1b7",
-  "durationMs": 143613,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:17:55.748Z",
-    "articleHash": "ecdff7b621a2e5027a7d730898436e443a996530",
-    "questionsHash": "a925e6f19c52a9c2",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "ca6fa7134f3894629aa59362d4ece877b1adc1b7",
   "questions": [
     {
-      "question": "comment utiliser docker init pour php apache sous docker desktop 4.26",
+      "question": "comment installer PHP avec Docker et Apache ?",
       "anchor": ""
     },
     {
-      "question": "docker init template php apache assistant interactif",
+      "question": "docker init PHP comment l'utiliser ?",
       "anchor": ""
     },
     {
-      "question": "mapper le port 8080 dans compose.yaml",
+      "question": "que contient le compose.yaml généré par docker init pour PHP ?",
       "anchor": "composeyaml"
     },
     {
-      "question": "corriger le bug COPY dans le Dockerfile généré par docker init",
+      "question": "comment configurer le port du container PHP dans compose.yaml ?",
+      "anchor": "composeyaml"
+    },
+    {
+      "question": "comment mettre à jour le Dockerfile généré par docker init pour corriger l'erreur COPY ?",
       "anchor": "dockerfile"
     },
     {
-      "question": "docker compose up php retourne 404 comment ajouter index.php",
+      "question": "quelle image PHP Apache utilise le Dockerfile généré par docker init ?",
+      "anchor": "dockerfile"
+    },
+    {
+      "question": "comment lancer le container PHP créé avec docker init ?",
       "anchor": "run-the-container"
     },
     {
-      "question": "lancer le container php en arrière plan avec docker compose up -d",
+      "question": "comment créer un fichier index.php pour tester l'application PHP dans le container ?",
       "anchor": "run-the-container"
     },
     {
-      "question": "entrer dans le shell du container docker avec docker compose exec",
+      "question": "comment entrer dans le container PHP en cours d'exécution ?",
       "anchor": "enter-in-the-container"
     },
     {
-      "question": ".dockerignore ignore les fichiers locaux dans l'image construite",
+      "question": "pourquoi certains fichiers ne sont pas copiés dans l'image Docker PHP ?",
       "anchor": "dockerignore"
     }
   ]

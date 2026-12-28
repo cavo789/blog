@@ -1,50 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:29:37.534Z",
-  "durationMs": 36515,
+  "think": "medium",
+  "generated": "2026-12-28T11:05:31.004Z",
+  "durationMs": 12531,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "a910cb821474daa5318a052109f3eea831d40c5d",
   "questions": [
     {
-      "question": "Comment transformer, avec Ollama et zsh, une phrase en langage naturel ou un docker-compose.yaml existant en bloc de code Mermaid prêt à coller dans un Markdown sans écrire de parser ?",
+      "question": "transformer une description en langage naturel en diagramme Mermaid sans écrire de parser",
       "anchor": ""
     },
     {
-      "question": "flowchart Mermaid depuis une simple phrase, avec ramification uniquement sur la validation",
+      "question": "comment créer un flowchart à partir d'une phrase sur un processus de validation",
       "anchor": "demo--plain-english-description"
     },
     {
-      "question": "Comment ai-diagram lit-il un docker-compose.yaml pour y intégrer les images, les ports publiés, les dépendances et le volume nommé dans les labels ?",
+      "question": "générer un diagramme Mermaid depuis un docker-compose.yaml existant",
       "anchor": "demo--an-existing-config-file"
     },
     {
-      "question": "Quelles phrases prêtes à copier puis-je essayer avec ai-diagram et ouvrir ensuite dans le Mermaid Live Editor ?",
+      "question": "quelles phrases essayer pour tester ai-diagram en langage naturel",
       "anchor": "more-sentences-to-try"
     },
     {
-      "question": "diagramme Mermaid du tri des tickets de support avec ai-diagram",
+      "question": "diagramme de tri de tickets de support avec ai-diagram",
       "anchor": "support-ticket-triage"
     },
     {
-      "question": "Comment visualiser un processus de connexion avec verrouillage de compte en flowchart Mermaid ?",
+      "question": "comment représenter un verrouillage de compte après plusieurs échecs de connexion en Mermaid",
       "anchor": "login-with-a-lockout"
     },
     {
-      "question": "Tu peux me montrer une commande e-commerce transformée en diagramme Mermaid par ai-diagram ?",
+      "question": "modéliser une commande e-commerce en diagramme Mermaid",
       "anchor": "an-e-commerce-order"
     },
     {
-      "question": "ai-diagram ou docker-python-mermaid pour un diagramme de compose.yaml qui doit rester synchronisé à chaque changement ?",
+      "question": "quand utiliser ai-diagram plutôt que docker-python-mermaid pour un compose.yaml",
       "anchor": "where-this-actually-sits-next-to-docker-python-mermaid"
     },
     {
-      "question": "Comment ai-diagram choisit-il entre le mode fichier et le mode texte libre, et comment déduit-il le type de diagramme à partir du contexte ?",
+      "question": "comment ai-diagram choisit le type de diagramme Mermaid selon l'entrée",
       "anchor": "the-ai-diagram-function"
     },
     {
-      "question": "Comment installer ai-diagram pour qu'il crée tous les fichiers nécessaires à ta place ?",
+      "question": "comment lancer ai-diagram depuis le menu ai",
+      "anchor": "registered-in-the-ai-menu"
+    },
+    {
+      "question": "comment installer ai-diagram",
       "anchor": "installing-it"
     }
   ]

@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-20T16:38:05.517Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:35:03.222Z",
+  "durationMs": 18023,
   "source": "index.md",
-  "sourceHash": "82abfa4a4c1aecdc2f6aecfacbf72e6f1bea21ca",
-  "durationMs": 112378,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:57:32.448Z",
-    "articleHash": "52c3e0151d79cfcdfe4a9f17c8f47fafe6e755fb",
-    "questionsHash": "4aa4965f280c841e",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "82abfa4a4c1aecdc2f6aecfacbf72e6f1bea21ca",
   "questions": [
     {
-      "question": "`docker compose` extra_hosts pour résoudre un alias hôte dans un autre container",
+      "question": "un container Docker ne peut pas joindre un autre container, comment résoudre ça ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment configurer extra_hosts dans docker compose pour résoudre un alias d'hôte dans un container ?",
       "anchor": "the-two-line-fix"
     },
     {
-      "question": "comment ajouter une entrée hosts dans un service `docker compose` ?",
-      "anchor": "the-two-line-fix"
-    },
-    {
-      "question": "pourquoi un container docker ne voit pas le fichier hosts de la machine hôte ?",
+      "question": "pourquoi un container sur le réseau par défaut ne peut pas accéder à un container sur un autre réseau Docker ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "créer un réseau docker personnalisé et y attacher un container avec `docker run`",
+      "question": "comment démarrer un container Apache sur son propre réseau Docker ?",
       "anchor": "some-preparation-work"
     },
     {
-      "question": "comment lancer un second container avec `docker compose` pour tester la connexion à un autre service ?",
+      "question": "comment créer un second container pour tester l'accès à un site local depuis Docker ?",
       "anchor": "creating-our-second-container"
     },
     {
-      "question": "pourquoi `curl` échoue-t-il vers `127.0.0.1:8080` depuis un container docker ?",
-      "anchor": "why-it-works"
+      "question": "curl depuis un second container échoue avec Failed to connect, pourquoi ?",
+      "anchor": "when-it-doesnt-work-and-why"
     },
     {
-      "question": "connecter un container docker au même réseau qu'un autre service",
+      "question": "comment lancer un second container sur le même réseau Docker qu'un premier container ?",
       "anchor": "we-need-to-run-the-second-container-on-the-same-network"
     },
     {
-      "question": "comment récupérer l'adresse IP de la gateway d'un réseau docker ?",
+      "question": "comment trouver l'adresse IP de la gateway d'un réseau Docker ?",
       "anchor": "we-need-to-find-the-ip-of-the-network"
     },
     {
-      "question": "tester la connexion entre deux containers après les avoir mis sur le même réseau",
+      "question": "comment vérifier que deux containers sur le même réseau Docker peuvent enfin communiquer ?",
       "anchor": "try-again"
     },
     {
-      "question": "comment réutiliser un alias défini dans le fichier hosts de l'hôte dans un container docker ?",
+      "question": "comment réutiliser dans un container un alias défini dans le fichier hosts de la machine hôte ?",
       "anchor": "extra-use-case---aliases"
     }
   ]

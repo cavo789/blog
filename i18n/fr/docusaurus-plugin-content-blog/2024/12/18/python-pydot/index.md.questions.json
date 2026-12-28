@@ -1,68 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:45:06.960Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:58:27.006Z",
+  "durationMs": 15292,
   "source": "index.md",
-  "sourceHash": "b24010b31905a171ce32a7ab2a04e479e344a026",
-  "durationMs": 281622,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:07:13.961Z",
-    "articleHash": "0a0123725f09d190b1c68949115a051393f560f9",
-    "questionsHash": "d17cf5297d539075",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "b24010b31905a171ce32a7ab2a04e479e344a026",
   "questions": [
     {
-      "question": "Comment générer un diagramme ETL avec pydot et Docker ?",
+      "question": "installer pydot",
       "anchor": ""
     },
     {
-      "question": "pydot diagram as code python docker png",
+      "question": "comment générer un flowchart ETL en Python avec pydot ?",
       "anchor": ""
     },
     {
-      "question": "graphviz documentation exemples python pydot",
+      "question": "créer un diagramme as code avec pydot et Docker",
+      "anchor": ""
+    },
+    {
+      "question": "comment lancer un script pydot pour obtenir une image PNG ?",
+      "anchor": ""
+    },
+    {
+      "question": "où trouver des exemples de diagrammes pydot avec le rendu ?",
       "anchor": "some-other-examples"
     },
     {
-      "question": "Où trouver des scripts pydot prêts à l'emploi sur Internet ?",
+      "question": "exemples pydot tirés de la documentation Graphviz",
       "anchor": "some-other-examples"
     },
     {
-      "question": "pydot générer schéma classes POO python",
+      "question": "comment dessiner un diagramme de classes POO avec pydot ?",
       "anchor": "oop-classes"
     },
     {
-      "question": "Comment lier les classes entre elles dans un diagramme pydot ?",
-      "anchor": "oop-classes"
-    },
-    {
-      "question": "pydot flux de données python script",
+      "question": "flux de données pydot exemple",
       "anchor": "data-flow"
     },
     {
-      "question": "Transformer un flux de données en image avec pydot",
-      "anchor": "data-flow"
-    },
-    {
-      "question": "pydot flux de décision python exemple",
+      "question": "comment créer un flux de décision avec pydot ?",
       "anchor": "decision-flow"
     },
     {
-      "question": "Comment créer un schéma de flux de décision à partir de code Python ?",
-      "anchor": "decision-flow"
-    },
-    {
-      "question": "pydot arbre de décision python png output",
-      "anchor": "decision-tree"
-    },
-    {
-      "question": "Générer un arbre de décision avec la bibliothèque pydot",
+      "question": "arbre de décision en Python avec pydot",
       "anchor": "decision-tree"
     }
   ]

@@ -1,54 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:33:30.811Z",
-  "durationMs": 52408,
+  "think": "medium",
+  "generated": "2026-12-28T13:02:20.420Z",
+  "durationMs": 19723,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "96d60583323a308faea50a652adb2097ade48310",
   "questions": [
     {
-      "question": "Mon site WordPress local repart à zéro quand j'arrête le container avec docker compose, comment éviter de perdre mes données et celles de la base de données ?",
+      "question": "comment conserver les données d'un container Docker après un redémarrage",
       "anchor": ""
     },
     {
-      "question": "docker compose exec counter /counter.sh repart à 1 après un redémarrage, comment faire reprendre le compteur là où il s'était arrêté ?",
+      "question": "pourquoi les données d'un container Docker sont perdues quand on le redémarre",
       "anchor": "what-a-volume-changes"
     },
     {
-      "question": "Quelle différence entre aucun volume, un volume géré par Docker et un bind mount, et lequel choisir selon le cas ?",
+      "question": "comment lancer un container Docker avec un volume pour ne pas perdre ses données",
+      "anchor": "what-a-volume-changes"
+    },
+    {
+      "question": "quand choisir un volume géré par Docker plutôt qu'un volume monté",
       "anchor": "why-it-works"
     },
     {
-      "question": "Comment mettre en place la démo du compteur et construire l'image demo/counter pour tester la persistance ?",
+      "question": "comment créer l'image du compteur pour tester la persistance avec Docker",
       "anchor": "setting-up-the-demo"
     },
     {
-      "question": "Comment déclarer un volume géré par Docker pour que les données survivent à docker compose down sans être stockées dans mon projet ?",
+      "question": "comment installer un volume géré par Docker dans docker compose",
       "anchor": "volumes-managed-by-docker"
     },
     {
-      "question": "bind mount Docker : comment synchroniser les données du container directement dans un dossier de mon projet ?",
+      "question": "comment configurer un volume monté pour synchroniser les fichiers du container avec son projet",
       "anchor": "mounted-volumes"
     },
     {
-      "question": "Sous le capot, pourquoi un container éphémère peut être redémarré sans perdre les données d'un volume ?",
+      "question": "comment un volume monté fonctionne sous le capot, notamment avec WSL",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "Comment récupérer mes propres fichiers depuis un volume monté, pas seulement ceux générés par le container ?",
+      "question": "comment récupérer ses propres fichiers depuis un volume monté",
       "anchor": "getting-your-own-files-back-from-a-mounted-volume"
     },
     {
-      "question": "Où sont stockés les volumes gérés par Docker sur mon disque, comment trouver leur emplacement ?",
+      "question": "où sont stockés les fichiers d'un volume géré par Docker",
       "anchor": "location-of-the-volumes-managed-by-docker"
     },
     {
-      "question": "Accéder aux fichiers d'un volume géré avec Docker Desktop, comment faire ?",
+      "question": "comment accéder aux fichiers d'un volume avec Docker Desktop",
       "anchor": "accessing-files-in-the-volume-using-docker-desktop"
     },
     {
-      "question": "Comment voir les fichiers d'un volume Docker avec l'extension Docker de VSCode ?",
+      "question": "comment ouvrir les fichiers d'un volume depuis VSCode",
       "anchor": "accessing-files-in-the-volume-using-vscode"
     }
   ]

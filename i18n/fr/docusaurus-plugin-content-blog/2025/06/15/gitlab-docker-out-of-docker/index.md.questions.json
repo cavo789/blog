@@ -1,68 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:49:23.993Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:44:50.950Z",
+  "durationMs": 20039,
   "source": "index.md",
-  "sourceHash": "7c247139521de2a0a5094ae2a9cb8c91a2a6508e",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:33:32.988Z",
-    "articleHash": "1388de2bd784d4b5513181856d21f7dfd072b8d3",
-    "questionsHash": "531d0303113f170b",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 10
-  },
+  "sourceHash": "7c247139521de2a0a5094ae2a9cb8c91a2a6508e",
   "questions": [
     {
-      "question": "comment exécuter docker run dans un job gitlab ci",
-      "anchor": "running-docker-out-of-docker"
+      "question": "docker run dans un job GitLab CI : Cannot connect to the Docker daemon",
+      "anchor": ""
     },
     {
-      "question": "erreur cannot connect to the docker daemon dans le pipeline gitlab",
-      "anchor": "running-docker-out-of-docker"
+      "question": "installer Docker-out-of-Docker dans GitLab CI",
+      "anchor": ""
     },
     {
-      "question": "docker socket passthrough gitlab runner",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "comment faire communiquer le job ci avec le démon docker de l'host",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "modifier config.toml pour monter /var/run/docker.sock et /builds",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "où ajouter les volumes dans config.toml du runner gitlab",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "exemple pipeline gitlab ci avec executor docker et php lint",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "comment le runner docker monte les fichiers du projet dans le job",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "lancer des containers imbriqués avec Dagger.io dans gitlab",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "configurer le runner pour exécuter des outils de static analysis dans un job ci",
-      "anchor": "running-docker-out-of-docker"
-    },
-    {
-      "question": "avantages de Docker-out-of-Docker par rapport à Docker-in-Docker",
+      "question": "pourquoi un job GitLab CI peut-il parler au démon Docker de l'host sans Docker-in-Docker ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "pourquoi éviter un moteur Docker-in-Docker dans le pipeline",
+      "question": "comment partager les fichiers du projet avec un container démarré depuis la CI ?",
       "anchor": "why-it-works"
+    },
+    {
+      "question": "comment configurer le GitLab Runner pour utiliser Docker comme executor ?",
+      "anchor": "the-runner-configuration-file"
+    },
+    {
+      "question": "comment mettre à jour la configuration du GitLab Runner pour autoriser Docker dans les jobs ?",
+      "anchor": "the-runner-configuration-file"
+    },
+    {
+      "question": "comment créer un job GitLab CI simple basé sur une image Docker PHP ?",
+      "anchor": "understanding-the-process"
+    },
+    {
+      "question": "comment lancer docker run depuis un container GitLab CI ?",
+      "anchor": "running-docker-out-of-docker"
+    },
+    {
+      "question": "comment exécuter un container imbriqué dans un container Dagger lancé par GitLab CI ?",
+      "anchor": "running-docker-out-of-docker"
+    },
+    {
+      "question": "Docker Socket Passthrough remplace-t-il Docker-in-Docker dans GitLab CI ?",
+      "anchor": "conclusion"
     }
   ]
 }

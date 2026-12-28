@@ -1,78 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:49:37.939Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:38:24.869Z",
+  "durationMs": 16419,
   "source": "index.md",
-  "sourceHash": "413d400dbff2d44c49bf9d5f42cfd9cca25f493d",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Quelle syntaxe utiliser dans .markdownlint.json pour désactiver des règles précises ?",
-      "anchor": "ignore-some-errors",
-      "reason": "not answered: Article links to external docs for syntax, doesn't show it.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": ".markdownlint.json configuration désactiver règles markdownlint",
-      "anchor": "ignore-some-errors",
-      "reason": "not answered: Article links to external docs for syntax, doesn't show it.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Comment ajouter une cible dans un Makefile pour exécuter le linting markdown sans retenir la commande complète ?",
-      "anchor": "make-it-easy",
-      "reason": "not answered: Article links to external Makefile, doesn't show the target syntax.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Makefile cible linting markdown docker",
-      "anchor": "make-it-easy",
-      "reason": "not answered: Article links to external Makefile, doesn't show the target syntax.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:51:37.773Z",
-    "articleHash": "c85f2df3d76516ae6ffb1a3cb61ebe4d0ec69044",
-    "questionsHash": "a38d366fde62983b",
-    "status": "applied",
-    "rejected": 4,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "413d400dbff2d44c49bf9d5f42cfd9cca25f493d",
   "questions": [
     {
-      "question": "Comment utiliser l'image Docker de markdownlint pour scanner et nettoyer automatiquement mes fichiers .md ?",
-      "anchor": "put-all-together"
+      "question": "installer markdownlint",
+      "anchor": ""
     },
     {
-      "question": "docker markdownlint auto-formatage fichiers markdown",
-      "anchor": "some-errors-can-be-fixed-automagically"
+      "question": "comment vérifier les erreurs de formatage dans tous mes fichiers Markdown d'un projet avec Docker",
+      "anchor": ""
     },
     {
-      "question": "Comment créer un .markdownlintignore pour exclure node_modules et vendor du parcours ?",
+      "question": "comment ignorer les dossiers node_modules et vendor lors du scan de mes fichiers .md",
       "anchor": "ignore-some-filesfolders"
     },
     {
-      "question": ".markdownlintignore ignorer dossiers markdownlint docker",
+      "question": "créer un fichier pour exclure certains dossiers du lint Markdown",
       "anchor": "ignore-some-filesfolders"
     },
     {
-      "question": "Comment utiliser le flag --fix de markdownlint pour corriger les fichiers .md tout en conservant la propriété ?",
+      "question": "comment désactiver la règle contre le HTML inline dans markdownlint",
+      "anchor": "ignore-some-errors"
+    },
+    {
+      "question": "configurer markdownlint pour ignorer certaines erreurs de formatage",
+      "anchor": "ignore-some-errors"
+    },
+    {
+      "question": "comment corriger automatiquement les lignes vides multiples et les espaces en fin de ligne dans mes fichiers Markdown",
       "anchor": "some-errors-can-be-fixed-automagically"
     },
     {
-      "question": "markdownlint docker --fix auto-correction fichiers md",
+      "question": "mettre à jour mes fichiers .md après une correction automatique avec markdownlint",
       "anchor": "some-errors-can-be-fixed-automagically"
     },
     {
-      "question": "Quelle est la commande docker complète pour combiner le scan, les exclusions et les corrections automatiques ?",
+      "question": "quelle commande lancer pour scanner, ignorer et corriger mes fichiers Markdown en une seule fois",
       "anchor": "put-all-together"
     },
     {
-      "question": "commande docker markdownlint pour publication blog avec --fix et exclusions",
-      "anchor": "put-all-together"
+      "question": "comment créer un target Makefile pour lancer markdownlint sans retenir la commande complète",
+      "anchor": "make-it-easy"
     }
   ]
 }

@@ -1,65 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:44:46.619Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:35:20.323Z",
+  "durationMs": 17050,
   "source": "index.md",
-  "sourceHash": "5f8ca60768a322a9cbce2e14a5901f43ae1c2d8d",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Ajouter last_update au front matter pour masquer l'avertissement",
-      "anchor": "marking-a-reviewed-post",
-      "reason": "not answered: L'article utilise review_date et updates, pas last_update",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Extraire la première image d'un billet pour réorganiser l'affichage dans Docusaurus",
-      "anchor": "position-of-the-warning",
-      "reason": "not answered: Reporté à un article futur, pas de code fourni",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:53:48.681Z",
-    "articleHash": "a4f1cebb02ef7aba38d83237070bf9c4ef070dae",
-    "questionsHash": "8a6bc15a88f2a615",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "5f8ca60768a322a9cbce2e14a5901f43ae1c2d8d",
   "questions": [
     {
-      "question": "Comment afficher une bannière d'avertissement sur Docusaurus quand un billet a plus d'un an ?",
+      "question": "bannière d'avertissement si un article de blog a plus d'un an sur Docusaurus",
       "anchor": ""
     },
     {
-      "question": "docusaurus vérifier âge article front matter bannière",
+      "question": "comment prévenir le lecteur qu'un billet de blog est vieux sur Docusaurus",
+      "anchor": ""
+    },
+    {
+      "question": "comment créer un composant React qui affiche l'ancienneté d'un article Docusaurus",
       "anchor": "create-the-component"
     },
     {
-      "question": "Créer le composant React pour calculer l'ancienneté d'un billet",
+      "question": "composant Docusaurus qui détecte l'âge d'un billet à partir du front matter",
       "anchor": "create-the-component"
     },
     {
-      "question": "Comment lire le champ date dans le front matter YAML de Docusaurus ?",
-      "anchor": "create-the-component"
-    },
-    {
-      "question": "docusaurus swizzle BlogPostPage template",
+      "question": "comment surcharger le template BlogPostPage pour y ajouter un composant personnalisé",
       "anchor": "override-blogpostpage-template"
     },
     {
-      "question": "Injecter un composant personnalisé dans le fichier swizzlé de Docusaurus",
+      "question": "comment swizzler BlogPostPage dans Docusaurus",
       "anchor": "override-blogpostpage-template"
     },
     {
-      "question": "Comment afficher une bannière verte de confirmation sur un article relu dans Docusaurus ?",
+      "question": "comment marquer un vieux billet de blog comme relu pour remplacer l'avertissement orange",
       "anchor": "marking-a-reviewed-post"
     },
     {
-      "question": "Déplacer la bannière d'âge avant le corps du texte",
+      "question": "bannière verte quand un article Docusaurus a été relu récemment",
+      "anchor": "marking-a-reviewed-post"
+    },
+    {
+      "question": "que se passe-t-il si la relecture d'un billet Docusaurus a elle-même plus d'un an",
+      "anchor": "marking-a-reviewed-post"
+    },
+    {
+      "question": "où placer l'avertissement d'ancienneté dans la page d'un billet Docusaurus",
+      "anchor": "position-of-the-warning"
+    },
+    {
+      "question": "afficher l'avertissement avant le contenu du billet et après la première image",
       "anchor": "position-of-the-warning"
     }
   ]

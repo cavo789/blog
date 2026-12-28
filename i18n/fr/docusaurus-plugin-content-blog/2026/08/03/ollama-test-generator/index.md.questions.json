@@ -1,55 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:27:30.319Z",
-  "durationMs": 63039,
+  "think": "medium",
+  "generated": "2026-12-28T11:14:38.515Z",
+  "durationMs": 15718,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "0c6abf6620b200a805662e258a2f638967a010a7",
   "questions": [
     {
-      "question": "générer les tests unitaires manquants d'un script Bash, PHP ou Python avec Ollama en local, sans quitter zsh",
+      "question": "comment générer les tests unitaires manquants depuis le terminal avec un LLM local ?",
       "anchor": ""
     },
     {
-      "question": "une seule commande suffit-elle pour générer, relire et exécuter en vert une suite Bats complète pour un script Bash ?",
+      "question": "ai-test affiche uniquement les cas de test manquants, comment détecte-t-il ce qui existe déjà ?",
       "anchor": "what-ai-test-does-for-you"
     },
     {
-      "question": "pourquoi le modèle Ollama ne voit-il jamais un path, et comment le prompt transporte-t-il la structure du projet ?",
+      "question": "pourquoi l'extension du fichier décide-t-elle du framework de test à utiliser ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "installer ai-test : deux fichiers à déposer dans le shell, dépendance pour le payload JSON vers Ollama, Docker requis uniquement pour lancer la suite",
+      "question": "installer ai-test",
       "anchor": "installing-it"
     },
     {
-      "question": "la variable de modèle désigne-t-elle un rôle plutôt qu'un LLM précis, et comment régler à quel point il réfléchit ?",
+      "question": "comment choisir le modèle Ollama qui répond à ai-test et régler son niveau de réflexion ?",
       "anchor": "model-and-reasoning"
     },
     {
-      "question": "comment invoquer ai-test via le seul point d'entrée `ai` ?",
+      "question": "quelle est la commande unique pour lancer ai-test ?",
       "anchor": "one-entry-point-ai"
     },
     {
-      "question": "sur un vrai script déjà partiellement testé, ai-test ajoute-t-il uniquement les cas manquants au fichier de tests existant ?",
+      "question": "comment compléter les tests manquants d'un vrai script Bash avec ai-test ?",
       "anchor": "a-real-script-and-the-gaps-it-fills"
     },
     {
-      "question": "en PHP et en Python, ai-test bascule-t-il automatiquement sur Pest et Pytest selon l'extension du fichier ?",
+      "question": "comment créer des tests Pest pour du PHP et des tests Pytest pour du Python avec ai-test ?",
       "anchor": "the-same-command-in-php-and-in-python"
     },
     {
-      "question": "dans quel ordre ai-test lit-il le fichier, calcule la destination, interroge Ollama, demande la confirmation d'enregistrement puis lance la suite ?",
-      "anchor": "the-logic-step-by-step"
+      "question": "quel prompt faut-il donner à Ollama pour générer une suite de tests complète ?",
+      "anchor": "the-one-instruction-that-makes-the-difference"
     },
     {
-      "question": "où ai-test enregistre-t-il le fichier de test, selon la convention de nommage de Bats, Pest ou Pytest ?",
+      "question": "où ai-test enregistre-t-il le fichier de test généré ?",
       "anchor": "where-the-file-gets-saved"
     },
     {
-      "question": "comment lancer la suite générée dans un container Docker jetable sans installer Bats, Pest ou Pytest sur la machine ?",
+      "question": "comment lancer la suite de tests sans installer de test runner ?",
       "anchor": "running-the-suite-without-installing-a-test-runner"
+    },
+    {
+      "question": "comment configurer le modèle par défaut pour toutes les fonctions de la série ?",
+      "anchor": "choosing-your-model"
     }
   ]
 }

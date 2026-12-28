@@ -1,52 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:02:03.057Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:22:07.643Z",
+  "durationMs": 18427,
   "source": "index.md",
-  "sourceHash": "6d3f597fa19c126dbf02021cca582180e44dda2f",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:19:00.024Z",
-    "articleHash": "f231f57eeada768af9d336a81c22062659748f83",
-    "questionsHash": "402d5ceba158d442",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "6d3f597fa19c126dbf02021cca582180e44dda2f",
   "questions": [
     {
-      "question": "pipeline léger pour minifier css et js sans node",
+      "question": "minifier CSS et JS sans Node.js avec Docker, Bash et YAML",
       "anchor": ""
     },
     {
-      "question": "quelle commande unique pour lancer le pipeline de build ?",
+      "question": "comment lancer le pipeline de minification en une seule commande",
       "anchor": "running-it"
     },
     {
-      "question": "pourquoi privilégier une approche docker first pour la minification frontend",
+      "question": "minifier ses assets sans Webpack ni Vite, sans dépendance Node",
       "anchor": "why-this-approach"
     },
     {
-      "question": "workflow concaténation fichiers et minification via docker",
+      "question": "comment Bash lit un manifeste YAML et appelle Docker pour compresser les fichiers",
       "anchor": "the-architecture"
     },
     {
-      "question": "comment structurer manifest.yaml pour définir les bundles d'entrée et de sortie",
+      "question": "comment configurer manifest.yaml pour définir des bundles CSS et JS",
       "anchor": "1-the-configuration-manifestyaml"
     },
     {
-      "question": "comment build.sh utilise yq pour parser le fichier yaml et appeler le minifieur",
+      "question": "comment créer build.sh pour concaténer les fichiers avant minification",
       "anchor": "2-the-orchestrator-script-buildsh"
     },
     {
-      "question": "quels sont les prérequis et la commande chmod pour exécuter le script ?",
+      "question": "comment installer yq pour parser un fichier YAML en Bash",
       "anchor": "3-how-to-run-it"
     },
     {
-      "question": "avantages du pipeline assets reproductible pour les runners ci cd",
-      "anchor": "why-this-approach"
+      "question": "comment démarrer la concaténation et la minification avec build.sh",
+      "anchor": "3-how-to-run-it"
+    },
+    {
+      "question": "comment ajouter un fichier à un bundle CSS dans manifest.yaml",
+      "anchor": "1-the-configuration-manifestyaml"
+    },
+    {
+      "question": "pipeline de minification frontend léger sans polluer sa machine hôte",
+      "anchor": "conclusion"
     }
   ]
 }

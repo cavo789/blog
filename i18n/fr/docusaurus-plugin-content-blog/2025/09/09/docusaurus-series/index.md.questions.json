@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:34:06.541Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:37:34.664Z",
+  "durationMs": 17554,
   "source": "index.md",
-  "sourceHash": "f8282d56edd490ef26dd7335d6985fbabe2bad14",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:48:58.477Z",
-    "articleHash": "0ba90717e5baffb31e87cc41e6d627e13df0ef9f",
-    "questionsHash": "394832b80200772c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "f8282d56edd490ef26dd7335d6985fbabe2bad14",
   "questions": [
     {
-      "question": "Comment organiser mes articles Docusaurus en série pour améliorer le maillage interne et la navigation ?",
+      "question": "regrouper des articles de blog Docusaurus en série, comment faire ?",
       "anchor": ""
     },
     {
-      "question": "Créer le composant SeriesPosts pour afficher la bannière de série sur chaque article",
-      "anchor": "12-our-seriesposts-component"
+      "question": "créer un composant SeriesPosts pour afficher une bannière de série sur un article",
+      "anchor": "part-1---creation-of-the-seriesposts-component"
     },
     {
-      "question": "Helpers pour scanner le front matter et extraire series et seriesOrder depuis les fichiers Markdown",
+      "question": "comment récupérer les métadonnées des articles Markdown pour un composant de série ?",
       "anchor": "11-we-need-some-helpers"
     },
     {
-      "question": "Code React du composant SeriesPosts qui récupère et affiche la liste des articles liés",
+      "question": "comment créer le composant SeriesPosts en React dans Docusaurus ?",
       "anchor": "12-our-seriesposts-component"
     },
     {
-      "question": "Comment ajouter series et seriesOrder dans le front matter de mes articles ?",
+      "question": "comment indiquer à Docusaurus qu'un article fait partie d'une série ?",
       "anchor": "13-editing-our-articles"
     },
     {
-      "question": "Swizzle de BlogPostItem pour injecter automatiquement la bannière de série",
+      "question": "surcharger BlogPostItem pour injecter le composant de série, comment procéder ?",
       "anchor": "14-overriding-the-blogpostitem-template"
     },
     {
-      "question": "Ajouter une page /series qui liste toutes les séries sous forme de cartes",
+      "question": "créer une page listant toutes les séries de mon blog Docusaurus",
       "anchor": "21-adding-a-new-page-to-show-all-series"
     },
     {
-      "question": "Implémenter le composant SeriesCards pour afficher les séries en grille",
+      "question": "créer un composant SeriesCards pour afficher les séries en cartes",
       "anchor": "22-creation-of-the-seriescards-component"
     },
     {
-      "question": "Gérer la route dynamique /series/slug pour afficher les détails d'une série spécifique",
-      "anchor": "25-handling-the-seriesslug-url"
+      "question": "comment créer une carte d'article pour la page des séries ?",
+      "anchor": "23-creation-of-the-postcard-component"
     },
     {
-      "question": "Configurer /src/data/series.js pour définir les descriptions et images par défaut de chaque série",
+      "question": "ajouter un lien vers la page des séries dans la navigation du blog",
+      "anchor": "24-adding-an-entry-for-the-series-page-to-your-blog"
+    },
+    {
+      "question": "comment configurer les descriptions et les images personnalisées de mes séries Docusaurus ?",
       "anchor": "part-3---adding-a-srcdataseriesjs-file-for-customization"
     }
   ]

@@ -1,56 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:02:53.809Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:03:59.236Z",
+  "durationMs": 17266,
   "source": "index.md",
-  "sourceHash": "175466b21c7b85646742a94d88fe215efb9da5f1",
-  "durationMs": 131229,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:56:55.039Z",
-    "articleHash": "7aafb4e3f78855ac21860a1c8b7f8387688ad1a3",
-    "questionsHash": "56fe2a832b08212e",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "175466b21c7b85646742a94d88fe215efb9da5f1",
   "questions": [
     {
-      "question": "Comment automatiser des transferts SFTP en ligne de commande sous Linux ?",
-      "anchor": "running-commands-on-the-sftp-server-then-exit"
-    },
-    {
-      "question": "sftp ligne de commande sshpass proxy http port personnalisé",
+      "question": "connexion sftp depuis le terminal linux, comment faire ?",
       "anchor": ""
     },
     {
-      "question": "commande pour se connecter à un serveur SFTP en saisissant le mot de passe automatiquement",
+      "question": "comment ouvrir une connexion sftp vers un serveur distant ?",
       "anchor": "how-to-run-an-sftp-connection"
     },
     {
-      "question": "sftp sshpass connexion non interactive Linux",
+      "question": "installer sshpass sous linux",
       "anchor": "how-to-run-an-sftp-connection"
     },
     {
-      "question": "comment router une connexion sftp via un proxy HTTP avec nc ?",
+      "question": "automatiser la connexion sftp sans saisir le mot de passe à chaque fois",
+      "anchor": "how-to-run-an-sftp-connection"
+    },
+    {
+      "question": "configurer sftp pour passer par un serveur proxy",
       "anchor": "using-a-proxy-server"
     },
     {
-      "question": "sftp -o ProxyCommand nc --proxy-type http --proxy %h %p",
+      "question": "comment utiliser un proxy HTTP avec la commande sftp ?",
       "anchor": "using-a-proxy-server"
     },
     {
-      "question": "quel paramètre passer à sftp pour utiliser un port autre que le 22 ?",
+      "question": "définir un port personnalisé pour un serveur sftp",
       "anchor": "setting-the-port-number-to-use-for-the-sftp-server"
     },
     {
-      "question": "sftp spécifier port non standard -P",
+      "question": "serveur sftp sur un port autre que le port par défaut, comment s'y connecter ?",
       "anchor": "setting-the-port-number-to-use-for-the-sftp-server"
     },
     {
-      "question": "comment utiliser un here-document pour lancer des commandes SFTP comme lcd et mget *.zip ?",
+      "question": "exécuter des commandes sur un serveur sftp sans ouvrir de session interactive",
+      "anchor": "running-commands-on-the-sftp-server-then-exit"
+    },
+    {
+      "question": "télécharger tous les fichiers zip d'un dossier distant avec sftp",
+      "anchor": "running-commands-on-the-sftp-server-then-exit"
+    },
+    {
+      "question": "automatiser des commandes sftp dans un script",
       "anchor": "running-commands-on-the-sftp-server-then-exit"
     }
   ]

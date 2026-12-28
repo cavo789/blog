@@ -1,50 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:48:36.102Z",
-  "durationMs": 58870,
+  "think": "medium",
+  "generated": "2026-12-28T11:32:06.289Z",
+  "durationMs": 26211,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "74650db68b8623ddcba0e6f2341ca6c0e1e37a66",
   "questions": [
     {
-      "question": "changelog Docusaurus blog, plusieurs entrées datées dans le frontmatter",
+      "question": "comment afficher l'historique des modifications d'un article de blog Docusaurus ?",
       "anchor": ""
     },
     {
-      "question": "à quoi ressemble le résultat une fois le composant Updated branché ?",
+      "question": "changelog Docusaurus avec plusieurs dates au lieu d'une seule",
       "anchor": "the-result"
     },
     {
-      "question": "pourquoi lire un tableau dans le frontmatter évite un fichier de changelog séparé et un appel manuel par article ?",
+      "question": "pourquoi lire le changelog dans le frontmatter évite-t-il un fichier séparé à maintenir ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "quelles sont les étapes d'installation pour un changelog affiché automatiquement ?",
+      "question": "comment installer un changelog détaillé pour les articles Docusaurus ?",
       "anchor": "installation"
     },
     {
-      "question": "comment créer le composant Updated qui vérifie le frontmatter YAML de l'article ?",
+      "question": "comment créer un composant React qui lit un tableau de mises à jour dans le frontmatter YAML ?",
       "anchor": "create-the-updated-component"
     },
     {
-      "question": "format du tableau dans le frontmatter : une date et une description par entrée",
+      "question": "comment configurer un composant pour afficher la date et la description de chaque mise à jour ?",
       "anchor": "create-the-updated-component"
     },
     {
-      "question": "comment swizzler BlogPostPage quand le fichier n'a pas encore été personnalisé ?",
+      "question": "comment surcharger le template BlogPostPage pour afficher un composant sur tous les articles ?",
       "anchor": "override-the-blogpostpage-template"
     },
     {
-      "question": "où ajouter les lignes minimales pour injecter Updated dans BlogPostPage ?",
-      "anchor": "override-the-blogpostpage-template"
+      "question": "où voir une démo du rendu d'un changelog sur un article ?",
+      "anchor": "more-demos"
     },
     {
-      "question": "comment ajouter une entrée dans le frontmatter d'un article existant pour voir le changelog ?",
+      "question": "comment ajouter une entrée datée de changelog dans le frontmatter d'un article existant ?",
       "anchor": "use-the-component"
     },
     {
-      "question": "comment le changelog Updated complète l'avertissement sur les articles de plus d'un an ?",
+      "question": "comment mettre à jour un ancien article et indiquer aux lecteurs ce qui a changé ?",
       "anchor": "conclusion"
     }
   ]

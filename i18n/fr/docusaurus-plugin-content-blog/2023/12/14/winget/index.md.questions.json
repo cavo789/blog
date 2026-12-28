@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:05:27.428Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:54:38.741Z",
+  "durationMs": 22465,
   "source": "index.md",
-  "sourceHash": "3eaa93bdbd52e55ff8eb3255cbbaaef19bb2cef2",
-  "durationMs": 142308,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Lancer le scan et l'installation des patches en arrière-plan sur Windows",
-      "anchor": "",
-      "reason": "not answered: Article ne décrit pas l'exécution en arrière-plan, seulement en console.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:22:25.611Z",
-    "articleHash": "298988b91cb7116f848604a3a8f8bdccf3f6f4f9",
-    "questionsHash": "240a5bca31349d19",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "3eaa93bdbd52e55ff8eb3255cbbaaef19bb2cef2",
   "questions": [
     {
-      "question": "Comment faire un upgrade batch de tous les programmes Windows avec winget ?",
+      "question": "Comment mettre à jour tous les programmes Windows obsolètes en une fois ?",
       "anchor": ""
     },
     {
-      "question": "winget mettre à jour tous les softs obsolètes en une commande",
+      "question": "Quel est l'équivalent de apt upgrade sous Windows ?",
       "anchor": ""
     },
     {
-      "question": "Étendre la détection des mises à jour avec winget pour ne rien rater",
+      "question": "Comment mettre à jour aussi les programmes que winget ne reconnaît pas ?",
       "anchor": ""
     },
     {
-      "question": "Lister les paquets installés et les updates disponibles via winget",
+      "question": "Comment lancer winget avec les droits administrateur ?",
+      "anchor": ""
+    },
+    {
+      "question": "Comment obtenir la liste des logiciels installés sur ma machine avec winget ?",
       "anchor": "getting-the-list-of-software"
     },
     {
-      "question": "winget list trié alphabétiquement dans PowerShell",
+      "question": "Comment voir uniquement les logiciels ayant une mise à jour disponible ?",
       "anchor": "getting-the-list-of-software"
     },
     {
-      "question": "Comment voir quels programmes ont une version plus récente sur le disque ?",
+      "question": "Comment afficher la liste des logiciels triée par nom sous PowerShell ?",
       "anchor": "getting-the-list-of-software"
     },
     {
-      "question": "Mettre à jour un seul soft par son nom avec winget",
-      "anchor": "upgrade-just-one-application"
+      "question": "winget liste des logiciels installés",
+      "anchor": "getting-the-list-of-software"
     },
     {
-      "question": "Commande winget pour upgrader un paquet spécifique sans toucher aux autres",
-      "anchor": "upgrade-just-one-application"
+      "question": "Comment vérifier si une version plus récente de mes programmes est disponible ?",
+      "anchor": "getting-the-list-of-software"
     },
     {
-      "question": "Comment faire un upgrade ciblé d'une application installée ?",
+      "question": "Comment mettre à jour une seule application avec winget ?",
       "anchor": "upgrade-just-one-application"
     }
   ]

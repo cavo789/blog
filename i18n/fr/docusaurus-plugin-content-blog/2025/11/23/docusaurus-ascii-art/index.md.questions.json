@@ -1,66 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:08:15.447Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:31:30.043Z",
+  "durationMs": 15185,
   "source": "index.md",
-  "sourceHash": "8e929a54bc6e1782a395a75dec17682e3b09d128",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "trouver d'autres exemples de plugins modifiant le html généré",
-      "anchor": "more-demos",
-      "reason": "not answered: Only a link to another article; no other examples provided.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "générer des bannières ascii art en ligne de commande avec bash",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article; no bash commands given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:00:55.366Z",
-    "articleHash": "dc7c42386df09d2c1a013689dd8fdcabf249bd23",
-    "questionsHash": "f1975c4d8b473663",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "8e929a54bc6e1782a395a75dec17682e3b09d128",
   "questions": [
     {
-      "question": "injecter une bannière ascii art dans le code source de docusaurus",
+      "question": "comment injecter une bannière ASCII art dans le code source de chaque page HTML générée par Docusaurus ?",
       "anchor": ""
     },
     {
-      "question": "comment vérifier que le commentaire html est bien inséré après le body",
-      "anchor": "time-to-test"
+      "question": "comment voir l'ASCII art injecté juste après la balise head dans le code source d'une page ?",
+      "anchor": "the-result"
     },
     {
-      "question": "comprendre le fonctionnement du hook postBuild sur les fichiers html générés",
+      "question": "pourquoi un plugin Docusaurus ajoute-t-il l'ASCII art dans le HTML généré plutôt que dans le Markdown ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "configurer docusaurus.config.js pour charger un plugin postBuild",
-      "anchor": "create-the-plugin-and-load-it"
+      "question": "comment installer un plugin Docusaurus qui injecte de l'ASCII art après la génération du site ?",
+      "anchor": "installation"
     },
     {
-      "question": "où placer le fichier contenant la bannière ascii et comment le nommer",
+      "question": "comment créer un logo ASCII art personnalisé pour mon site Docusaurus ?",
       "anchor": "create-your-personalized-logo"
     },
     {
-      "question": "exemple de code pour un plugin docusaurus qui modifie le html après le build",
+      "question": "comment créer un plugin Docusaurus personnalisé pour insérer une bannière ASCII ?",
       "anchor": "create-the-plugin-and-load-it"
     },
     {
-      "question": "lancer yarn docusaurus build et yarn docusaurus serve pour tester le résultat",
+      "question": "comment configurer Docusaurus pour charger mon plugin ASCII art ?",
+      "anchor": "create-the-plugin-and-load-it"
+    },
+    {
+      "question": "comment tester si l'ASCII art est présent dans les pages statiques générées ?",
       "anchor": "time-to-test"
     },
     {
-      "question": "pourquoi le plugin ne fonctionne qu'en mode build et pas en preview",
+      "question": "pourquoi l'ASCII art n'apparaît pas quand je lance Docusaurus en mode preview ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "comment afficher visiblement une bannière ASCII art sur toutes les pages HTML générées ?",
+      "anchor": ""
     }
   ]
 }

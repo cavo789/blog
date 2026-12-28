@@ -1,60 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:37:45.991Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:41:46.907Z",
+  "durationMs": 19139,
   "source": "index.md",
-  "sourceHash": "393815cef34601423a089922c51fa95697eac09a",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:45:07.130Z",
-    "articleHash": "c3e0f01a0735359340bd5912a589a7929cbca8be",
-    "questionsHash": "1e2d72fa6aa6cdcf",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "393815cef34601423a089922c51fa95697eac09a",
   "questions": [
     {
-      "question": "sed mettre à jour variable .env si existe sinon ajouter",
+      "question": "comment mettre à jour une variable dans un fichier de config avec sed",
+      "anchor": ""
+    },
+    {
+      "question": "comment éditer un fichier de configuration dynamiquement depuis un script avec sed",
+      "anchor": ""
+    },
+    {
+      "question": "one-liner sed pour ajouter une variable absente dans un .env",
       "anchor": "the-one-liner"
     },
     {
-      "question": "commande grep -q et sed -i pour .env idempotent",
+      "question": "comment lancer le même bloc sed plusieurs fois sans dupliquer la ligne",
       "anchor": "the-one-liner"
     },
     {
-      "question": "comment faire un rechercher remplacer ou insérer en une ligne bash ?",
+      "question": "comment rendre une commande sed idempotente pour un script de déploiement",
       "anchor": "the-one-liner"
     },
     {
-      "question": "à quoi sert grep -q dans un script bash",
+      "question": "à quoi sert grep -q dans une condition && || avec sed",
       "anchor": "why-it-works"
     },
     {
-      "question": "sed -i s modifier une ligne existante dans un fichier",
+      "question": "comment remplacer une valeur existante dans un fichier .env avec sed",
       "anchor": "search-and-replace"
     },
     {
-      "question": "signification du flag -i dans sed",
+      "question": "que fait le flag -i de sed",
       "anchor": "search-and-replace"
     },
     {
-      "question": "sed ajouter ligne à la fin du fichier si absente",
+      "question": "comment ajouter une ligne à la fin d'un fichier avec sed si la clé est absente",
       "anchor": "dont-replace-but-add-if-not-found"
     },
     {
-      "question": "comment utiliser $a dans sed pour insérer du texte",
+      "question": "comment vérifier si une clé existe dans un fichier de configuration avec grep",
       "anchor": "dont-replace-but-add-if-not-found"
     },
     {
-      "question": "combiner grep et sed pour mettre à jour ou créer une variable",
+      "question": "comment combiner un remplacement sed et un ajout de ligne en une seule commande",
       "anchor": "combine-both"
-    },
-    {
-      "question": "pourquoi cette approche sed est idempotente pour les scripts de déploiement",
-      "anchor": "why-it-works"
     }
   ]
 }

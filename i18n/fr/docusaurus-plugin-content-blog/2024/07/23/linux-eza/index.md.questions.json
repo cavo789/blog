@@ -1,72 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:44:04.944Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:15:10.951Z",
+  "durationMs": 18976,
   "source": "index.md",
-  "sourceHash": "c204664f130c32bdff5af6e0c7aebc43e63474f3",
-  "durationMs": 195796,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "configurer l'alias eza dans .zshrc plutôt que .bashrc",
-      "anchor": "install-eza",
-      "reason": "not answered: Only links to another article for ZSH-specific setup; no .zshrc steps shown.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:34:33.265Z",
-    "articleHash": "2759b1c3e17c16885bf3a19f0d561d0eb3995c1f",
-    "questionsHash": "080b9c048599aa44",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "c204664f130c32bdff5af6e0c7aebc43e63474f3",
   "questions": [
     {
-      "question": "eza est-il le successeur de exa pour remplacer ls ?",
+      "question": "eza, le remplaçant moderne de ls, qu'est-ce qui change par rapport à ls ?",
       "anchor": ""
     },
     {
-      "question": "comment configurer un alias pour utiliser eza à la place de ls",
-      "anchor": "install-eza"
-    },
-    {
-      "question": "eza : alternative moderne à la commande ls sous Linux",
+      "question": "exa est devenu eza, pourquoi changer de nom ?",
       "anchor": ""
     },
     {
-      "question": "quel rendu donne eza avec --all --long --group-directories-first --icons",
+      "question": "quelle alternative à ls -alh pour afficher les fichiers avec des icônes sous Linux ?",
+      "anchor": ""
+    },
+    {
+      "question": "à quoi ressemble un listing de fichiers avec eza et des icônes ?",
       "anchor": "result"
     },
     {
-      "question": "comment afficher un header et des dates au format long-iso avec eza",
-      "anchor": "install-eza"
+      "question": "comment afficher les dossiers en premier dans le listing de eza ?",
+      "anchor": "result"
     },
     {
-      "question": "alias ls vers eza pour grouper les dossiers en premier",
-      "anchor": "install-eza"
-    },
-    {
-      "question": "tester eza dans un container Docker jetable sans installation locale",
+      "question": "comment tester eza dans un container Docker jetable ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "docker build et docker run pour simuler un listing eza",
+      "question": "comment lancer l'alias eza dans Docker sans modifier son .bashrc ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "Dockerfile pour tester eza avec fichiers cachés et sous-dossiers",
-      "anchor": "seeing-it-in-action-with-docker"
-    },
-    {
-      "question": "installer eza sur son poste de développement",
+      "question": "comment installer eza ?",
       "anchor": "install-eza"
     },
     {
-      "question": "quelle commande exacte copier-coller pour l'alias ls vers eza",
+      "question": "comment configurer un alias pour que ls utilise eza ?",
+      "anchor": "install-eza"
+    },
+    {
+      "question": "comment mettre à jour son .bashrc pour utiliser eza par défaut ?",
+      "anchor": "install-eza"
+    },
+    {
+      "question": "comment créer un fichier séparé pour l'alias eza sous ZSH ?",
       "anchor": "install-eza"
     }
   ]

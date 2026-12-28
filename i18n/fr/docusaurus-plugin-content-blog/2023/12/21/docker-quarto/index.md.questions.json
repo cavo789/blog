@@ -1,68 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:18:35.274Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:52:38.496Z",
+  "durationMs": 22997,
   "source": "index.md",
-  "sourceHash": "32ce58e96315b979f188ead5167292de7911cbad",
-  "durationMs": 162538,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Comment configurer le YAML frontmatter d'un fichier source Quarto ?",
-      "anchor": "the-source-file",
-      "reason": "not answered: Article ne montre aucun frontmatter YAML ni sa configuration.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Comment masquer les logs inutiles avec l'option --quiet de Quarto ?",
-      "anchor": "going-further",
-      "reason": "not answered: Article mentionne --log-level warning, jamais l'option --quiet.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "quarto render --quiet output suppression",
-      "anchor": "going-further",
-      "reason": "not answered: L'option --quiet n'est jamais mentionnée dans l'article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:25:44.853Z",
-    "articleHash": "5de4538b828357291a113e509c852228fd8ca24d",
-    "questionsHash": "6124ffa8606667d8",
-    "status": "applied",
-    "rejected": 3,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "32ce58e96315b979f188ead5167292de7911cbad",
   "questions": [
     {
-      "question": "Comment exécuter Quarto dans Docker pour faire du doc-as-code sans installation locale ?",
+      "question": "comment installer Quarto via Docker ?",
       "anchor": ""
     },
     {
-      "question": "quarto docker doc-as-code markdown rendering",
+      "question": "quelles sorties puis-je générer à partir d'un fichier Markdown avec Quarto ?",
       "anchor": ""
     },
     {
-      "question": "docker run quarto render pdf -v .:/input -u $(id -u):$(id -g)",
+      "question": "générer un PDF depuis un fichier Markdown avec Quarto dans Docker",
       "anchor": "render-your-first-pdf-without-installing-anything"
     },
     {
-      "question": "Quelle commande pour générer un PDF Quarto sans rien installer ?",
+      "question": "lancer Quarto dans Docker sans construire d'image moi-même",
       "anchor": "render-your-first-pdf-without-installing-anything"
     },
     {
-      "question": "Comment passer de --to pdf à --to html ou --to slides avec Quarto ?",
+      "question": "comment supprimer automatiquement le container après un rendu Quarto ?",
+      "anchor": "render-your-first-pdf-without-installing-anything"
+    },
+    {
+      "question": "comment écrire le fichier source Markdown pour Quarto ?",
+      "anchor": "the-source-file"
+    },
+    {
+      "question": "rendre le même fichier Markdown en HTML avec Quarto",
       "anchor": "the-same-file-as-html-and-as-a-slideshow"
     },
     {
-      "question": "quarto --to slides --- syntaxe saut de slide",
+      "question": "comment créer un slideshow Reveal.js à partir d'un fichier Markdown Quarto ?",
       "anchor": "the-same-file-as-html-and-as-a-slideshow"
     },
     {
-      "question": "Quand build sa propre image Docker pour Quarto au lieu de ghcr.io/quarto-dev/quarto:latest ?",
+      "question": "comment séparer les slides dans un fichier Markdown Quarto ?",
+      "anchor": "the-same-file-as-html-and-as-a-slideshow"
+    },
+    {
+      "question": "construire ma propre image Docker pour Quarto",
       "anchor": "build-your-own-image-optional--skip-it-if-the-official-one-is-enough"
     }
   ]

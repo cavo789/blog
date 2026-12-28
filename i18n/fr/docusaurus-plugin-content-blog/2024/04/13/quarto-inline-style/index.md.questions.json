@@ -1,66 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:39:45.315Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:24:14.961Z",
+  "durationMs": 14308,
   "source": "index.md",
-  "sourceHash": "f0a10276935299a3e0b8e8f5b67e21c33077fd79",
-  "durationMs": 118711,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "pourquoi le style css inline de quarto ne s'affiche pas en pdf",
-      "anchor": "",
-      "reason": "not answered: Article states it is ignored in PDF but gives no reason why.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "pourquoi quarto ignore le style inline []{} dans word",
-      "anchor": "",
-      "reason": "not answered: Article states it is ignored in Word but gives no reason why.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:17:43.162Z",
-    "articleHash": "b8db04f8065760746e49f0321a165acce9de4e7c",
-    "questionsHash": "0f4206f4b8c22aa7",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f0a10276935299a3e0b8e8f5b67e21c33077fd79",
   "questions": [
     {
-      "question": "syntaxe []{} pour appliquer du css inline dans quarto",
+      "question": "mettre en évidence un texte en Quarto sans classe CSS",
       "anchor": ""
     },
     {
-      "question": "comment mettre en évidence un mot sans écrire de classe css",
+      "question": "comment appliquer un style CSS inline dans un document Quarto HTML ?",
       "anchor": ""
     },
     {
-      "question": "comment utiliser les spans css inline dans quarto pour du html",
+      "question": "créer un span pour styler un bout de texte en Quarto",
       "anchor": ""
     },
     {
-      "question": "mettre en forme du texte dans quarto sans fichier css externe",
+      "question": "comment mettre un texte en rouge avec Quarto ?",
       "anchor": ""
     },
     {
-      "question": "quand utiliser conditional display plutôt que le style inline dans quarto",
+      "question": "changer la couleur d'un mot dans Quarto HTML",
       "anchor": ""
     },
     {
-      "question": "où écrire les propriétés css dans la syntaxe []{} de quarto",
+      "question": "appliquer une couleur de fond à un texte inline en Quarto",
       "anchor": ""
     },
     {
-      "question": "le style inline de quarto fonctionne-t-il uniquement en html",
+      "question": "le style inline Quarto fonctionne-t-il en PDF ou en Word ?",
       "anchor": ""
     },
     {
-      "question": "syntaxe span css quarto pour documents html uniquement",
+      "question": "pourquoi mon style inline disparaît-il en export Word ?",
+      "anchor": ""
+    },
+    {
+      "question": "différence entre style inline et classe CSS dans Quarto",
+      "anchor": ""
+    },
+    {
+      "question": "comment colorer une partie d'un paragraphe Quarto sans CSS externe ?",
       "anchor": ""
     }
   ]

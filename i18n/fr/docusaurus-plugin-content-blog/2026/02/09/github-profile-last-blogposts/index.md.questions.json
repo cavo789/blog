@@ -1,59 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:37:58.832Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:26:19.916Z",
+  "durationMs": 16823,
   "source": "index.md",
-  "sourceHash": "61debc0ada2db93b516fdd6ea02df9d7a8a710be",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:10:44.898Z",
-    "articleHash": "5b3bce73d8052731f0a0ca74e458d37ffcfb9f94",
-    "questionsHash": "a63780aa8cf24fd3",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "61debc0ada2db93b516fdd6ea02df9d7a8a710be",
   "questions": [
     {
-      "question": "comment mettre à jour automatiquement le README GitHub avec un flux RSS Docusaurus",
+      "question": "installer une GitHub Action pour afficher mes derniers articles de blog dans mon README de profil",
       "anchor": ""
     },
     {
-      "question": "GitHub Actions pour injecter les derniers articles de blog dans le profil",
+      "question": "comment automatiser la mise à jour de mon README GitHub avec mes articles de blog ?",
       "anchor": ""
     },
     {
-      "question": "à quoi ressemble la liste dynamique injectée dans le README via ce workflow",
+      "question": "à quoi ressemble un README de profil alimenté automatiquement par un flux RSS ?",
       "anchor": "the-result"
     },
     {
-      "question": "template HTML pour formater les articles RSS dans le README.md",
-      "anchor": "step-by-step-explanations"
-    },
-    {
-      "question": "où placer le fichier workflow YAML et configurer le cron hebdomadaire",
+      "question": "comment créer le fichier YAML d'un workflow GitHub Actions planifié ?",
       "anchor": "create-the-workflow-yaml-file"
     },
     {
-      "question": "structure des dossiers GitHub Actions pour planifier une mise à jour automatique",
+      "question": "workflow GitHub Actions planifié pour mettre à jour un README",
       "anchor": "create-the-workflow-yaml-file"
     },
     {
-      "question": "comment ajouter un déclencheur manuel et les permissions d'écriture dans le bloc jobs",
+      "question": "comment configurer un cron pour lancer un workflow GitHub Actions chaque semaine ?",
       "anchor": "step-by-step-explanations"
     },
     {
-      "question": "paramètres de l'action RSS : rss-url, max-articles, tag et template",
+      "question": "comment démarrer manuellement un workflow GitHub Actions planifié ?",
       "anchor": "step-by-step-explanations"
     },
     {
-      "question": "quel tag en commentaire HTML ajouter dans le README.md pour marquer l'emplacement d'injection",
+      "question": "comment configurer une GitHub Action pour récupérer les articles d'un flux RSS ?",
+      "anchor": "step-by-step-explanations"
+    },
+    {
+      "question": "comment mettre à jour le fichier README.md avec les derniers articles de mon flux RSS ?",
       "anchor": "updating-the-readmemd-file"
     },
     {
-      "question": "remplacer automatiquement une section du README.md via le workflow GitHub Actions",
+      "question": "comment marquer dans le README.md l'endroit où injecter la liste des articles ?",
       "anchor": "updating-the-readmemd-file"
     }
   ]

@@ -1,52 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:08:28.976Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:20:10.603Z",
+  "durationMs": 15170,
   "source": "index.md",
-  "sourceHash": "f58edfee4db05efc9f29837b3ed865d663d601e9",
-  "durationMs": 123432,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:24:53.872Z",
-    "articleHash": "8dabe7c6042efe735cc4baaaf416b360402a378e",
-    "questionsHash": "e6b9a4b180f5b531",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f58edfee4db05efc9f29837b3ed865d663d601e9",
   "questions": [
     {
-      "question": "comment installer ubuntu 24.04 desktop proprement depuis zéro",
+      "question": "installer Ubuntu Desktop 24.04 from scratch en remplaçant Windows",
       "anchor": ""
     },
     {
-      "question": "erreur secure boot key not valid ubuntu pilotes nvidia",
+      "question": "erreur \"The Secure Boot key is not valid\" pendant l'installation d'Ubuntu sur une carte NVIDIA, que faire ?",
       "anchor": "result"
     },
     {
-      "question": "comment désactiver bitlocker windows avant de passer à ubuntu",
+      "question": "comment désactiver Bitlocker avant d'installer Ubuntu ?",
       "anchor": "turn-off-bitlocker-first"
     },
     {
-      "question": "graver iso ubuntu 24.04 sur clé usb avec balenaEtcher",
+      "question": "télécharger l'ISO d'Ubuntu Desktop 24.04, où la trouver ?",
       "anchor": "download-ubuntu-and-create-your-bootable-usb-stick"
     },
     {
-      "question": "brancher câble ethernet avant installation ubuntu pour télécharger les pilotes",
+      "question": "créer une clé USB bootable Ubuntu 24.04 à partir d'une ISO",
+      "anchor": "download-ubuntu-and-create-your-bootable-usb-stick"
+    },
+    {
+      "question": "faut-il brancher un câble Ethernet avant d'installer Ubuntu 24.04 ?",
       "anchor": "think-to-plug-an-ethernet-cable-before-installing-ubuntu"
     },
     {
-      "question": "booter sur clé usb ubuntu via bios f12 ou del",
+      "question": "comment lancer l'assistant d'installation d'Ubuntu depuis une clé USB ?",
       "anchor": "start-the-installation-wizard"
     },
     {
-      "question": "activer ubuntu pro après le premier redémarrage de l'installation",
+      "question": "comment installer Ubuntu 24.04 en effaçant tout le disque avec chiffrement LVM ?",
+      "anchor": "start-the-installation-wizard"
+    },
+    {
+      "question": "comment activer Ubuntu Pro après l'installation d'Ubuntu 24.04 ?",
       "anchor": "reboot-and-enable-ubuntu-pro"
     },
     {
-      "question": "installer firefox thunderbird libreoffice vscode docker et gimp en snap",
+      "question": "quels logiciels snap installer après une installation d'Ubuntu Desktop 24.04 ?",
       "anchor": "time-to-add-software"
     }
   ]

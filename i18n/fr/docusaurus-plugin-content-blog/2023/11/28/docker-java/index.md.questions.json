@@ -1,57 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:29:51.163Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:59:33.279Z",
+  "durationMs": 15764,
   "source": "index.md",
-  "sourceHash": "46e0058a16b0b059b794cb37f61db20855ad0642",
-  "durationMs": 175842,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:12:59.745Z",
-    "articleHash": "856ca03370d5e3db3c5b32f6d751f87d6c834f89",
-    "questionsHash": "951e1eda9239251c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "46e0058a16b0b059b794cb37f61db20855ad0642",
   "questions": [
     {
-      "question": "lancer java avec docker sans installer jdk localement",
+      "question": "comment installer Java avec Docker sans rien installer sur ma machine",
+      "anchor": ""
+    },
+    {
+      "question": "comment configurer un environnement de développement Java avec Docker en quelques secondes",
+      "anchor": ""
+    },
+    {
+      "question": "comment compiler un fichier Main.java avec Docker",
       "anchor": "two-commands-and-java-runs"
     },
     {
-      "question": "Quelle commande docker run utiliser pour compiler Main.java ?",
+      "question": "comment lancer une application Java compilée dans un container Docker",
       "anchor": "two-commands-and-java-runs"
     },
     {
-      "question": "executer le fichier compilé java dans un container eclipse-temurin:21",
-      "anchor": "two-commands-and-java-runs"
-    },
-    {
-      "question": "Comment docker partage le dossier courant et gere les permissions avec -u 1000:1000 ?",
+      "question": "pourquoi javac et java sont disponibles dans l'image eclipse-temurin sans JDK installé localement",
       "anchor": "why-it-works"
     },
     {
-      "question": "compiler Main.java dans le container et verifier le fichier .class",
+      "question": "comment créer un fichier Main.java pour tester Java avec Docker",
       "anchor": "the-source"
     },
     {
-      "question": "Appeler une api rest depuis java et recuperer le JSON dans docker",
+      "question": "comment appeler une API REST depuis du code Java exécuté avec Docker",
       "anchor": "a-slightly-more-difficult-example-calling-a-rest-api"
     },
     {
-      "question": "signification des flags -it --rm -v -w -u 1000:1000 dans docker run",
+      "question": "comment afficher une réponse JSON d'une API REST depuis un programme Java dans Docker",
+      "anchor": "a-slightly-more-difficult-example-calling-a-rest-api"
+    },
+    {
+      "question": "comment supprimer automatiquement le container Docker après l'exécution d'un programme Java",
       "anchor": "under-the-hood-the-docker-run-flags-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "Pourquoi docker run --rm supprime le container apres execution ?",
+      "question": "à quoi sert le flag -v pour partager un dossier avec un container Docker",
       "anchor": "under-the-hood-the-docker-run-flags-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "configurer zero dockerfile pour compiler et executer java avec eclipse-temurin:21",
-      "anchor": "two-commands-and-java-runs"
+      "question": "à quoi sert le flag -u dans docker run pour les fichiers créés dans le container",
+      "anchor": "under-the-hood-the-docker-run-flags-skip-this-if-you-just-want-to-use-it"
     }
   ]
 }

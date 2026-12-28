@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:37:43.810Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:49:39.902Z",
+  "durationMs": 15007,
   "source": "index.md",
-  "sourceHash": "b81cf3d42f97dc4198db44fdb4a2a85ab89e860e",
-  "durationMs": 148784,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "docker run pgadmin network link container postgresql",
-      "anchor": "run-pgadmin",
-      "reason": "not answered: Section only notes pgadmin is for PostgreSQL; no docker run command given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:30:49.830Z",
-    "articleHash": "f437b9036bc0dfb8f838d7d7e50ce9e3b1a3f38a",
-    "questionsHash": "e15b743f058f729e",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "b81cf3d42f97dc4198db44fdb4a2a85ab89e860e",
   "questions": [
     {
-      "question": "docker run interface web gestion base de données container éphémère",
+      "question": "comment accéder à une base de données MySQL dans un container Docker depuis un navigateur",
+      "anchor": ""
+    },
+    {
+      "question": "afficher les tables d'un container PostgreSQL sans modifier son docker-compose",
       "anchor": "one-command-your-database-in-a-browser"
     },
     {
-      "question": "Comment accéder à une base SQL dans un container Docker sans toucher au fichier docker compose ?",
-      "anchor": "one-command-your-database-in-a-browser"
-    },
-    {
-      "question": "docker run --rm --network --link -p port adminer commande unique",
-      "anchor": "one-command-your-database-in-a-browser"
-    },
-    {
-      "question": "docker ps liste containers docker inspect jq NetworkSettings.Networks",
+      "question": "comment trouver le nom du réseau d'un container Docker",
       "anchor": "find-your-container-and-its-network"
     },
     {
-      "question": "Comment récupérer le nom du réseau docker d'un container avec docker inspect et jq ?",
+      "question": "comment lister les containers Docker pour trouver celui de ma base de données",
       "anchor": "find-your-container-and-its-network"
     },
     {
-      "question": "adminer docker run --link db:nom_service --rm",
+      "question": "comment installer Adminer avec Docker",
       "anchor": "run-adminer"
     },
     {
-      "question": "Champs de connexion adminer : que mettre dans server, username, password et database ?",
+      "question": "comment lancer Adminer pour se connecter à un container MariaDB",
       "anchor": "run-adminer"
     },
     {
-      "question": "docker run phpmyadmin --link db:db -p 8089:80",
+      "question": "quel serveur indiquer dans Adminer pour un container Docker",
+      "anchor": "run-adminer"
+    },
+    {
+      "question": "comment lancer pgadmin avec Docker pour gérer un container PostgreSQL",
+      "anchor": "run-pgadmin"
+    },
+    {
+      "question": "comment lancer phpmyadmin pour accéder à un container MySQL",
       "anchor": "run-phpmyadmin"
     },
     {
-      "question": "docker compose prévoir service database admin au cas où ou en urgence",
+      "question": "faut-il ajouter un service d'administration dans le docker-compose pour gérer ma base de données",
       "anchor": "conclusion"
     }
   ]

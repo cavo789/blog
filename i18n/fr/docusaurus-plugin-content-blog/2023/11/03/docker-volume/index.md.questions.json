@@ -1,72 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T09:04:37.170Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:06:21.425Z",
+  "durationMs": 23498,
   "source": "index.md",
-  "sourceHash": "98cee616ed85058ffa5a9c3ed4537e1cc089dafb",
-  "durationMs": 118478,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Qu'est-ce qu'un bind mount avec -v $(pwd):/var/www/html par rapport aux volumes gérés par Docker ?",
-      "anchor": "the-same-container-before-the-file-existed",
-      "reason": "not answered: Article only defines briefly and defers comparison to linked page.",
-      "date": "2026-12-28"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-12-28T09:10:40.506Z",
-    "articleHash": "ad5c63d0f60076ff2727bac17a1c09c9156a8065",
-    "questionsHash": "1596c2090dc081ed",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "98cee616ed85058ffa5a9c3ed4537e1cc089dafb",
   "questions": [
     {
-      "question": "Pourquoi les fichiers créés par un script PHP dans un container Docker sans -v n'apparaissent-ils pas sur mon disque ?",
+      "question": "Comment activer la persistance des données dans Docker ?",
       "anchor": ""
     },
     {
-      "question": "Comment lancer un container php:8.3-apache avec --name step_1_2 --detach -v $(pwd):/var/www/html et -p 81:80 ?",
+      "question": "À quoi sert -v dans docker run ?",
       "anchor": "what--v-does-for-you"
     },
     {
-      "question": "Comment créer un fichier dans le dossier courant pour qu'il soit servi sur http://127.0.0.1:81/ sans rebuild ?",
+      "question": "Comment lancer un container PHP et Apache en partageant mon dossier courant ?",
       "anchor": "what--v-does-for-you"
     },
     {
-      "question": "En quoi le partage avec -v est-il bi-directionnel entre l'éditeur sur l'hôte et le script PHP dans le container ?",
+      "question": "Comment créer un fichier sur ma machine pour qu'il soit visible immédiatement dans le container ?",
+      "anchor": "what--v-does-for-you"
+    },
+    {
+      "question": "Pourquoi les données écrites par un container disparaissent-elles quand je supprime le container ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Supprimer un container sans -v entraîne-t-il la perte des fichiers écrits en mémoire ?",
+      "question": "Comment configurer le partage pour que les fichiers créés par le container m'appartiennent ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Pourquoi les fichiers créés par le container dans /var/www/html n'appartiennent-ils pas toujours à mon utilisateur sur l'hôte ?",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "Comment adapter la commande docker run avec -v $(pwd) sous Windows ?",
+      "question": "Comment démarrer le container avec un volume partagé sous Windows ?",
       "anchor": "doing-it-yourself"
     },
     {
-      "question": "Comment démarrer Visual Studio Code depuis la console Linux pour le projet partagé avec le container php:8.3-apache ?",
+      "question": "Comment ouvrir Visual Studio Code sur mon dossier partagé depuis la console Linux ?",
       "anchor": "doing-it-yourself"
     },
     {
-      "question": "Comment créer un dossier temporaire pour le projet du container php:8.3-apache ?",
-      "anchor": "doing-it-yourself"
-    },
-    {
-      "question": "Pourquoi Apache affiche-t-il une page Forbidden sur http://127.0.0.1:81/ avant la création du fichier dans /var/www/html ?",
+      "question": "Pourquoi je tombe sur une page Forbidden avant d'avoir créé mon premier fichier ?",
       "anchor": "the-same-container-before-the-file-existed"
     },
     {
-      "question": "Pourquoi exécuter un script PHP non fiable dans un container sans -v est-il plus sûr pour l'ordinateur hôte ?",
+      "question": "Quelle est la différence entre un bind mount et un volume géré par Docker ?",
+      "anchor": "the-same-container-before-the-file-existed"
+    },
+    {
+      "question": "Comment exécuter un script PHP non fiable sans écrire de fichiers sur mon disque ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     }
   ]

@@ -1,59 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-29T08:11:55.973Z",
-  "durationMs": 29995,
+  "think": "medium",
+  "generated": "2026-12-28T11:03:35.616Z",
+  "durationMs": 20050,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "3a8e886cb57c66f0e398c3a966e3b48c57f08ac9",
   "questions": [
     {
-      "question": "widget feedback Docusaurus sélection de texte sans base de données",
+      "question": "comment installer un widget de feedback pour Docusaurus",
       "anchor": ""
     },
     {
-      "question": "API PHP feedback blog statique Docusaurus sans Node",
+      "question": "comment faire pour qu'un lecteur signale une erreur en sélectionnant du texte dans un article",
+      "anchor": "see-it-in-action"
+    },
+    {
+      "question": "comment créer une API PHP sans base de données pour un site Docusaurus statique",
       "anchor": "part-1--the-php-api"
     },
     {
-      "question": "protéger fichiers JSON .htaccess signalements",
-      "anchor": "protect-the-json-files"
+      "question": "comment protéger les requêtes du widget de feedback avec un nonce HMAC",
+      "anchor": "the-script"
     },
     {
-      "question": "générer NONCE_SECRET IP_HASH_SALT openssl rand hex 32",
+      "question": "comment configurer les secrets de l'API PHP du widget de feedback",
       "anchor": "secrets"
     },
     {
-      "question": "composant React SSR-safe Docusaurus ne rend rien avant sélection",
+      "question": "comment rendre un composant React SSR-safe dans Docusaurus",
       "anchor": "ssr-safety-first"
     },
     {
-      "question": "machine à états React popover feedback",
-      "anchor": "state-machine"
-    },
-    {
-      "question": "4 types feedback lecteur faute typo info incorrecte contenu obsolète",
+      "question": "quels types de problèmes un lecteur peut-il signaler avec ce widget",
       "anchor": "feedback-types"
     },
     {
-      "question": "positionner tooltip sous sélection texte React",
-      "anchor": "tooltip-positioning"
-    },
-    {
-      "question": "intégrer composant feedback Docusaurus",
+      "question": "comment intégrer un composant React personnalisé dans Docusaurus",
       "anchor": "part-3--wiring-into-docusaurus"
     },
     {
-      "question": "nonce HMAC anti-spam API PHP",
-      "anchor": "layer-3--hmac-nonce"
+      "question": "comment mettre en place un dashboard admin pour relire les signalements de feedback",
+      "anchor": "part-4--the-admin-dashboard"
     },
     {
-      "question": "déduplication signalements feedback JSON",
-      "anchor": "layer-7--deduplication"
+      "question": "comment déployer le widget de feedback sur un hébergement mutualisé",
+      "anchor": "deployment"
     },
     {
-      "question": "limitations widget feedback Docusaurus NAT hébergement mutualisé",
-      "anchor": "known-limitations"
+      "question": "comment mettre en place un rate limit global sur une API PHP de feedback",
+      "anchor": "layer-5--global-rate-limit"
+    },
+    {
+      "question": "pourquoi le tooltip de feedback déborde-t-il sur le bord gauche de l'écran",
+      "anchor": "tooltip-overflow-on-the-left-edge"
     }
   ]
 }

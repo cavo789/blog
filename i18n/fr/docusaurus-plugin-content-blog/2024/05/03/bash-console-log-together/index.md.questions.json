@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:00:09.263Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:21:35.460Z",
+  "durationMs": 16978,
   "source": "index.md",
-  "sourceHash": "591a00e2750bb16d8ca689c7f329748dd71c0f86",
-  "durationMs": 235619,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:22:37.565Z",
-    "articleHash": "720294b79c189ed9e5bb8be7de7b05870f98074d",
-    "questionsHash": "ab87b5f34d776b34",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "591a00e2750bb16d8ca689c7f329748dd71c0f86",
   "questions": [
     {
-      "question": "comment afficher la sortie d'un script bash sur la console et dans un fichier log en même temps ?",
-      "anchor": "why-it-works"
+      "question": "Comment afficher la sortie d'une commande Bash sur la console et dans un fichier de log en même temps ?",
+      "anchor": ""
     },
     {
-      "question": "bash script sortie console et fichier log simultané",
-      "anchor": "why-it-works"
+      "question": "Script Bash silencieux pendant une commande longue, comment voir la sortie en direct ?",
+      "anchor": ""
     },
     {
-      "question": "éviter le buffering de sortie dans un script bash long",
-      "anchor": "why-it-works"
+      "question": "Comment lancer une commande de longue durée en Bash sans que l'écran reste vide ?",
+      "anchor": ""
     },
     {
-      "question": "afficher ligne par ligne console et log bash",
-      "anchor": "why-it-works"
+      "question": "Comment écrire la sortie d'une commande Bash ligne par ligne dans un fichier de log en temps réel ?",
+      "anchor": ""
     },
     {
-      "question": "vérifier que la sortie console et le fichier log sont synchronisés en temps réel",
+      "question": "Comment vérifier que les mêmes lignes apparaissent sur la console et dans le fichier de log ?",
       "anchor": "result"
     },
     {
-      "question": "résultat affichage double sortie bash script",
+      "question": "Résultat d'une commande Bash affichée sur la console et dans un fichier de log, à quoi ressemble-t-il ?",
       "anchor": "result"
     },
     {
-      "question": "comment savoir si le script écrit bien sur les deux sorties en même temps ?",
-      "anchor": "result"
-    },
-    {
-      "question": "pourquoi la boucle while read empêche le buffering en bash",
+      "question": "Pourquoi rediriger la sortie d'une commande Bash vers un fichier la rend invisible pendant l'exécution ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "mécanisme affichage temps réel console log bash",
+      "question": "Comment éviter le tamponnement de la sortie d'une commande Bash avant l'affichage ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "comment forcer l'écriture immédiate ligne par ligne bash",
+      "question": "Pourquoi afficher chaque ligne dès réception garde la console et le fichier de log synchronisés ?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "Comment garder une trace dans un fichier de log d'un script Bash lancé dans un cron ?",
       "anchor": "why-it-works"
     }
   ]

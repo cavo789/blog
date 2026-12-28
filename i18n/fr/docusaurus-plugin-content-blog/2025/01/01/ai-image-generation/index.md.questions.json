@@ -1,63 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T13:38:17.973Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:56:45.171Z",
+  "durationMs": 22321,
   "source": "index.md",
-  "sourceHash": "812b91aff73cc6b6e669396b9219e7e1562f1b66",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Convertir une image IA lourde en WebP avec CaesiumCLT",
-      "anchor": "",
-      "reason": "not answered: Actual command is in a linked article, not provided here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:11:05.772Z",
-    "articleHash": "bd2f959d52aa5aa64601a1b85a04b59a8f019a96",
-    "questionsHash": "2113f3aa3327d9a9",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "812b91aff73cc6b6e669396b9219e7e1562f1b66",
   "questions": [
     {
-      "question": "recraft.ai fine-tuning et variations depuis un seul prompt",
+      "question": "Comment créer des variations d'une même image sur recraft.ai ?",
       "anchor": ""
     },
     {
-      "question": "Comment définir des dimensions personnalisées dans un générateur d'images IA ?",
+      "question": "Comment affiner les détails d'une image avec le fine-tuning de recraft.ai ?",
       "anchor": ""
     },
     {
-      "question": "Outil IA pour générer du texte exact dans les images sans erreur de frappe",
+      "question": "Comment définir une taille personnalisée pour une image générée sur recraft.ai ?",
       "anchor": ""
     },
     {
-      "question": "Utiliser le prompt \"Realistic photo\" pour un rendu photoréaliste",
+      "question": "Comment générer une image avec du texte sans fautes de frappe sur recraft.ai ?",
       "anchor": ""
     },
     {
-      "question": "Éditeur en ligne pour faire pivoter et redimensionner des images IA",
+      "question": "Comment ajouter du texte à une image depuis l'éditeur de recraft.ai ?",
       "anchor": ""
     },
     {
-      "question": "recraft.ai vs Bing précision texte et tailles personnalisées",
+      "question": "Comment redimensionner une image générée avec recraft.ai ?",
       "anchor": ""
     },
     {
-      "question": "recraft.ai ajouter du texte directement dans l'interface de création",
+      "question": "Comment faire une rotation d'image dans recraft.ai ?",
       "anchor": ""
     },
     {
-      "question": "Générateur d'images IA précision texte et dimensions custom",
+      "question": "Comment obtenir une image réaliste comme une vraie photo avec recraft.ai ?",
       "anchor": ""
     },
     {
-      "question": "Comment obtenir des variations d'une même image IA sans recommencer le prompt ?",
+      "question": "recraft.ai vs Bing pour la génération d'images, quelle différence ?",
+      "anchor": ""
+    },
+    {
+      "question": "Comment générer une bannière avec des mots dessus sur recraft.ai ?",
       "anchor": ""
     }
   ]

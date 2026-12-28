@@ -1,50 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:41:05.370Z",
-  "durationMs": 40225,
+  "think": "medium",
+  "generated": "2026-12-28T11:03:05.527Z",
+  "durationMs": 17035,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "168734876106bd1ae22a0c2f6427dfc3b57253b5",
   "questions": [
     {
-      "question": "Docker a rempli mon disque Windows via WSL2, comment libérer l'espace occupé par le VHDX ?",
+      "question": "Pourquoi Windows affiche 2 Go libres alors que Docker a libéré 180 Go de build cache ?",
       "anchor": ""
     },
     {
-      "question": "Pourquoi un prune du build cache ne fait-il pas diminuer la taille du fichier VHDX dans l'Explorateur ?",
+      "question": "Pourquoi un prune Docker ne libère pas l'espace sur le disque Windows ?",
       "anchor": "why-pruning-alone-is-not-enough"
     },
     {
-      "question": "docker builder prune -a -f : vider tout le build cache sans confirmation",
+      "question": "comment supprimer tout le build cache Docker ?",
       "anchor": "step-1--clear-the-build-cache"
     },
     {
-      "question": "fstrim sous WSL2 après le prune, comment indiquer au VHDX que les blocs libérés sont libres ?",
+      "question": "comment signaler à WSL2 que les blocs libérés par le prune sont vides ?",
       "anchor": "step-2--tell-the-vhdx-which-blocks-are-free-fstrim"
     },
     {
-      "question": "wsl --shutdown avant le compactage du VHDX : faut-il arrêter Docker Desktop avant ou après ?",
+      "question": "faut-il arrêter Docker Desktop et WSL avant de compacter le VHDX ?",
       "anchor": "step-3--shut-down-docker-and-wsl"
     },
     {
-      "question": "Avec un compte administrateur local, comment compacter le VHDX Docker existant sans le recréer ?",
+      "question": "comment compacter le VHDX de Docker Desktop quand on a les droits administrateur local ?",
       "anchor": "compact-admin"
     },
     {
-      "question": "Sans droits administrateur, comment repartir d'un VHDX neuf avec Reset to factory defaults dans Docker Desktop ?",
+      "question": "comment récupérer l'espace occupé par le build cache Docker sans être administrateur local ?",
       "anchor": "compact-non-admin"
     },
     {
-      "question": "comment activer sparseVhd sur WSL 3.0.2 ou plus récent pour éviter que le VHDX grossisse sans jamais rétrécir ?",
+      "question": "comment configurer sparseVhd pour éviter que le VHDX de WSL ne grossisse indéfiniment ?",
       "anchor": "1-enable-sparsevhd"
     },
     {
-      "question": "prune Docker hebdomadaire automatique via le Planificateur de tâches Windows",
+      "question": "comment créer un prune automatique hebdomadaire de Docker avec le Planificateur de tâches Windows ?",
       "anchor": "3-weekly-automatic-prune-via-windows-task-scheduler"
     },
     {
-      "question": "Erreur Wsl/Service/E_UNEXPECTED après l'arrêt de WSL, comment débloquer le service WSL ?",
+      "question": "que faire quand WSL affiche l'erreur Wsl/Service/E_UNEXPECTED ?",
       "anchor": "wslservicee_unexpected--the-wsl-service-is-stuck"
     }
   ]

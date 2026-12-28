@@ -1,55 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:46:11.157Z",
-  "durationMs": 100250,
+  "think": "medium",
+  "generated": "2026-12-28T11:38:58.284Z",
+  "durationMs": 17835,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "e84788e0222062e08f62c3d2834171e766f18e22",
   "questions": [
     {
-      "question": "test navigateur Pest v4 : page de login, remplir les champs et soumettre le formulaire",
+      "question": "comment installer Pest v4 pour faire des tests fonctionnels dans un navigateur ?",
       "anchor": ""
     },
     {
-      "question": "comment tester la recherche sur la page d'accueil avec Pest, en cliquant sur le premier élément visible et en vérifiant le texte de la nouvelle page ?",
+      "question": "Pest v4 peut-il cliquer sur des boutons et remplir des formulaires comme Cypress ?",
       "anchor": ""
     },
     {
-      "question": "pas d'image Docker prête pour Pest v4, comment créer son propre Dockerfile et un Makefile ?",
+      "question": "comment voir ce que le navigateur a vu quand un test Pest échoue ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment créer un projet temporaire pour essayer Pest v4 avec Docker ?",
       "anchor": "lets-create-a-temporary-project"
     },
     {
-      "question": "make build, make up, make start : dans quel ordre les lancer pour démarrer le projet temporaire ?",
+      "question": "comment configurer un Makefile pour simplifier les commandes Docker de Pest ?",
       "anchor": "lets-create-a-temporary-project"
     },
     {
-      "question": "make build ne marche pas sans make installé, quelle commande sudo apt-get utiliser ?",
+      "question": "comment écrire un premier test navigateur Pest qui visite une page et vérifie un texte ?",
+      "anchor": "lets-create-a-temporary-project"
+    },
+    {
+      "question": "comment créer une image Docker pour Pest v4 ?",
       "anchor": "create-the-image"
     },
     {
-      "question": "build de l'image Pest v4 lent et image finale d'environ 2 GB, c'est normal ?",
+      "question": "pourquoi il n'existe pas d'image Docker prête à l'emploi pour Pest v4 ?",
       "anchor": "create-the-image"
     },
     {
-      "question": "make up — docker run --detach -v ./tests:/var/www/html/tests --name demo_pest pestphp",
+      "question": "comment créer un container Docker à partir de l'image Pest ?",
       "anchor": "create-the-container"
     },
     {
-      "question": "comment lancer tous les tests Pest avec make start une fois le container créé ?",
+      "question": "comment démarrer l'environnement de test Pest dans un container ?",
+      "anchor": "create-the-container"
+    },
+    {
+      "question": "comment lancer les tests fonctionnels Pest et voir tous les résultats ?",
       "anchor": "run-tests"
     },
     {
-      "question": "Pest prend un screenshot automatiquement quand un test échoue, où est indiqué le fichier créé ?",
+      "question": "comment mettre à jour un scénario Pest après un screenshot d'échec ?",
       "anchor": "run-tests"
-    },
-    {
-      "question": "après avoir corrigé le script de test, comment relancer make start sans reconstruire l'image ni recréer le container ?",
-      "anchor": "run-tests"
-    },
-    {
-      "question": "pour aller plus loin avec Pest v4, comment Playwright intervient-il dans le browser testing ?",
-      "anchor": "in-depth-skip-this-if-you-just-want-to-use-it"
     }
   ]
 }

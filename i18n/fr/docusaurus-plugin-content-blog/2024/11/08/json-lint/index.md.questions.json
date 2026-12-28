@@ -1,60 +1,47 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:05:09.851Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:03:31.927Z",
+  "durationMs": 26222,
   "source": "index.md",
-  "sourceHash": "2136b79f739936ce6fa520805c8fde85b00489f8",
-  "durationMs": 102682,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:57:46.564Z",
-    "articleHash": "e38b7612cb25e01c27e0f6d822a9448dca8bbbc8",
-    "questionsHash": "1a60e96af3120865",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "2136b79f739936ce6fa520805c8fde85b00489f8",
   "questions": [
     {
-      "question": "vérifier syntaxe JSON en ligne sans installation",
+      "question": "Comment vérifier la syntaxe d'une chaîne JSON en ligne ?",
       "anchor": ""
     },
     {
-      "question": "coller chaîne JSON pour voir l'arborescence repliable",
+      "question": "afficher un JSON sous forme d'arborescence en ligne",
       "anchor": ""
     },
     {
-      "question": "quel outil web pour inspecter une réponse API JSON ?",
+      "question": "Comment analyser une réponse d'API en JSON de façon lisible ?",
       "anchor": ""
     },
     {
-      "question": "trouver les erreurs de format dans un JSON brut",
+      "question": "Comment replier le code d'une arborescence JSON pour mieux la parcourir ?",
       "anchor": ""
     },
     {
-      "question": "jsonlint.avonture.be code source github",
+      "question": "À quoi sert JSON Linter pour vérifier le JSON que j'écris ?",
       "anchor": ""
     },
     {
-      "question": "extension Chrome qui formate automatiquement les pages JSON",
+      "question": "Comment inspecter rapidement du JSON sans passer par une console ?",
+      "anchor": ""
+    },
+    {
+      "question": "Comment installer l'extension Chrome JSON Formatter ?",
       "anchor": "chrome-addon"
     },
     {
-      "question": "comment installer JSON Formatter sur Chrome ?",
+      "question": "Comment formater automatiquement une page JSON dans Chrome ?",
       "anchor": "chrome-addon"
     },
     {
-      "question": "afficher une réponse JSON brute sous forme d'arbre dans Chrome",
-      "anchor": "chrome-addon"
-    },
-    {
-      "question": "complément navigateur pour rendre le JSON lisible instantanément",
-      "anchor": "chrome-addon"
-    },
-    {
-      "question": "remplacer le texte brut JSON par une vue arborescente Chrome",
+      "question": "Que s'affiche-t-il à la place d'une page JSON brute avec JSON Formatter ?",
       "anchor": "chrome-addon"
     }
   ]

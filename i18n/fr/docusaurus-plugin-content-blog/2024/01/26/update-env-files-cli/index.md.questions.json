@@ -1,66 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:41:00.468Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:40:49.758Z",
+  "durationMs": 15863,
   "source": "index.md",
-  "sourceHash": "837dc688482029af45328db128e5a42de46d81db",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "où coller la fonction updateEnv pour qu'elle soit permanente",
-      "anchor": "the-function",
-      "reason": "not answered: Article dit copier/coller en console, ne dit pas où la rendre permanente.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "workflow déploiement .env après docker compose",
-      "anchor": "conclusion",
-      "reason": "not answered: Aucune mention de docker compose dans l'article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:46:55.572Z",
-    "articleHash": "04c8de2c618a260ab627c7630a9b6524c401d287",
-    "questionsHash": "8d013dd221978541",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "837dc688482029af45328db128e5a42de46d81db",
   "questions": [
     {
-      "question": "mise à jour automatique fichier .env sans éditeur",
+      "question": "comment mettre à jour plusieurs variables d'un fichier .env en masse sans ouvrir d'éditeur ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment garder un fichier .env cohérent entre un serveur de test, un serveur UAT et un serveur de production ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment savoir quelles variables d'un .env ont été mises à jour et lesquelles ont été ajoutées ?",
       "anchor": "what-updateenv-does-for-you"
     },
     {
-      "question": "déployer variables d'environnement cohérentes sur plusieurs serveurs linux",
-      "anchor": "conclusion"
-    },
-    {
-      "question": "updateEnv bash retour statut mise à jour variables",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "comment vérifier quelles clés ont été ajoutées ou modifiées après updateEnv",
+      "question": "comment mettre à jour un .env en décrivant l'état cible sous forme de liste ?",
       "anchor": "what-updateenv-does-for-you"
     },
     {
-      "question": "sed remplacer ou ajouter variable en début de ligne .env",
+      "question": "comment éviter qu'une variable soit confondue avec une autre dont le nom commence de la même façon ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "pourquoi sed ne match pas les variables en milieu de ligne .env",
+      "question": "comment ajouter une variable absente ou remplacer sa valeur si elle existe déjà dans un .env ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "fonction bash updateEnv arguments et sous-shell",
+      "question": "comment créer une fonction Bash réutilisable pour modifier un fichier .env ?",
       "anchor": "the-function"
     },
     {
-      "question": "drapeau skip pour ne pas créer variable absente .env",
+      "question": "comment définir une variable dans un fichier .env avec une fonction Bash ?",
+      "anchor": "the-function"
+    },
+    {
+      "question": "comment ignorer une variable absente lors de la mise à jour d'un fichier d'environnement ?",
       "anchor": "adding-a-skip-boolean"
+    },
+    {
+      "question": "comment ajouter un paramètre pour choisir si une variable absente doit être ajoutée au .env ?",
+      "anchor": "adding-a-skip-boolean"
+    },
+    {
+      "question": "comment lancer la mise à jour du .env juste après le clone d'un dépôt ?",
+      "anchor": "conclusion"
     }
   ]
 }

@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:59:31.654Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:32:55.581Z",
+  "durationMs": 13523,
   "source": "index.md",
-  "sourceHash": "bdfc252fe6d7c1af6f2b4221909368b3e93a122f",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:58:15.076Z",
-    "articleHash": "2aa9bf730c9e6789ec4961c3aec08a0017194680",
-    "questionsHash": "fcae44150558e8d2",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "bdfc252fe6d7c1af6f2b4221909368b3e93a122f",
   "questions": [
     {
-      "question": "configurer un devcontainer Quarto portable avec VSCode",
+      "question": "installer Quarto dans un devcontainer portable avec VSCode",
       "anchor": ""
     },
     {
-      "question": "Où télécharger un projet Quarto de base pour tester les devcontainers ?",
+      "question": "comment démarrer un projet Quarto simple dans VSCode avant de le convertir en devcontainer",
       "anchor": "lets-get-a-simple-quarto-project-first"
     },
     {
-      "question": "rôle de devcontainer.json et Dockerfile pour optimiser le cache Docker",
+      "question": "quels fichiers créer pour rendre un projet Quarto portable avec un devcontainer",
       "anchor": "well-need-to-create-three-files"
     },
     {
-      "question": "installer sudo dans l'image Docker du devcontainer",
+      "question": "comment installer sudo dans l'image Docker d'un devcontainer Quarto",
       "anchor": "installation-of-sudo"
     },
     {
-      "question": "Comment passer des arguments de build personnalisés au Dockerfile Quarto ?",
-      "anchor": "build-arguments-optional--read-only-the-ones-you-need"
-    },
-    {
-      "question": "installer Chromium dans le devcontainer pour les exports PDF Quarto",
+      "question": "comment installer Chromium dans un devcontainer Quarto",
       "anchor": "installation-of-chromium"
     },
     {
-      "question": "configurer les pre-commit-hooks pour un projet Quarto dans VSCode",
-      "anchor": "what-is-pre-commit"
+      "question": "comment configurer Code Spell Checker dans un devcontainer Quarto",
+      "anchor": "installation-of-code-spell-checker"
     },
     {
-      "question": "ouvrir un dossier local comme devcontainer dans VSCode",
+      "question": "comment installer GraphViz dans un devcontainer Quarto",
+      "anchor": "installation-of-graphviz"
+    },
+    {
+      "question": "comment mettre en place les pre-commit-hooks dans un devcontainer Quarto",
+      "anchor": "installation-of-pre-commit-hooks"
+    },
+    {
+      "question": "comment ouvrir un projet Quarto existant comme devcontainer dans VSCode",
       "anchor": "opening-our-project-as-a-devcontainer"
     },
     {
-      "question": "activer la régénération automatique de la doc Quarto à la sauvegarde",
-      "anchor": "writing-our-documentation"
+      "question": "comment utiliser le terminal dans un devcontainer Quarto",
+      "anchor": "using-the-terminal"
     },
     {
-      "question": "Qu'est-ce que pre-commit et comment l'intégrer à un workflow Quarto ?",
+      "question": "à quoi servent les pre-commit hooks pour un projet de documentation Quarto",
       "anchor": "what-is-pre-commit"
     }
   ]

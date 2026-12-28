@@ -1,61 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:36:44.632Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:58:42.071Z",
+  "durationMs": 18190,
   "source": "index.md",
-  "sourceHash": "6291379028453e5d58d0d79d194739c1536a195d",
-  "durationMs": 194020,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:14:35.546Z",
-    "articleHash": "0071f2dfbe39260f18743d1535352b1b8e1bf953",
-    "questionsHash": "227697b95a44d522",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "6291379028453e5d58d0d79d194739c1536a195d",
   "questions": [
     {
-      "question": "comment assembler un hello world en x86 avec docker sans installation locale",
-      "anchor": "lets-play-in-ms-dos"
-    },
-    {
-      "question": "image docker pour exécuter du code assembleur vintage sur linux et windows",
-      "anchor": "lets-play-in-ms-dos"
-    },
-    {
-      "question": "esolang/x86asm-nasm docker",
-      "anchor": "lets-play-in-ms-dos"
-    },
-    {
-      "question": "alternative à l'installation locale pour jouer avec l'assembleur x86",
+      "question": "installer x86asm-nasm avec Docker sans installation locale",
       "anchor": ""
     },
     {
-      "question": "faire tourner un fichier asm dans un environnement docker moderne",
+      "question": "comment assembler un Hello World en Assembleur x86 avec Docker ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment exécuter un fichier .asm sans assembleur installé localement ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment lancer un programme Assembleur x86 sous MS-DOS avec Docker ?",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "commande docker run pour exécuter hello.asm dans une console dos",
+      "question": "comment créer un fichier hello.asm pour afficher Hello, World! en Assembleur x86 ?",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "monter le répertoire courant dans un conteneur x86asm-nasm sous windows",
+      "question": "comment démarrer une console DOS pour lancer Docker ?",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "docker volume %CD%:/code pour assembler sous dos",
+      "question": "comment créer un dossier pour le code dans une console DOS ?",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "remplacer %CD% par $(pwd) dans la commande docker run pour linux",
+      "question": "comment adapter la commande Docker de DOS vers Linux ?",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "exécuter un fichier asm avec x86asm-nasm et docker sous dos",
+      "question": "comment lancer Docker depuis PowerShell pour assembler du code x86 ?",
       "anchor": "lets-play-in-ms-dos"
+    },
+    {
+      "question": "quelle image Docker utiliser pour du code Assembleur x86 avec NASM ?",
+      "anchor": ""
     }
   ]
 }

@@ -1,59 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T16:11:48.849Z",
-  "durationMs": 26093,
+  "think": "medium",
+  "generated": "2026-12-28T11:06:20.591Z",
+  "durationMs": 12875,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "18197d5578ba1d8b0b0f9a219fc5f09552d5991a",
   "questions": [
     {
-      "question": "visualiser liens entre articles blog docusaurus graphe force-directed",
+      "question": "comment visualiser tous les articles de mon blog Docusaurus sous forme de graphe ?",
       "anchor": ""
     },
     {
-      "question": "filtrer un graphe d'articles par tag pour repérer les orphelins docusaurus",
+      "question": "filtrer une carte de blog par tag pour repérer les articles orphelins",
       "anchor": "what-the-map-page-shows-you"
     },
     {
-      "question": "d3-force au build dans Node pas dans le navigateur docusaurus",
+      "question": "comment garder une page de graphe utilisable sans JavaScript avec un fallback en liste ?",
+      "anchor": "what-the-map-page-shows-you"
+    },
+    {
+      "question": "pourquoi calculer le layout force-directed au build plutôt que dans le navigateur ?",
       "anchor": "why-computing-the-layout-at-build-time-changes-everything"
     },
     {
-      "question": "construire carte interactive blog docusaurus plugin + composant canvas",
+      "question": "comment éviter de charger d3-force côté navigateur ?",
+      "anchor": "why-computing-the-layout-at-build-time-changes-everything"
+    },
+    {
+      "question": "comment créer une page carte interactive pour un site Docusaurus ?",
       "anchor": "building-it"
     },
     {
-      "question": "plugin docusaurus extraire liens inline et frontmatter de tout le corpus",
+      "question": "comment créer un plugin Docusaurus qui calcule le graphe des articles au build ?",
       "anchor": "the-plugin"
     },
     {
-      "question": "composant react canvas dessiner graphe force-directed pré-calculé sans animation",
+      "question": "comment dessiner un graphe d'articles sur un canvas React ?",
       "anchor": "the-component"
     },
     {
-      "question": "trois types d'arêtes graphe blog : liens inline, voisins de série, tags partagés",
+      "question": "quels types de connexions relier entre articles : liens inline, séries et tags partagés ?",
       "anchor": "the-three-kinds-of-connection"
     },
     {
-      "question": "layout force-directed déterministe : même build même positions docusaurus",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-the-map"
-    },
-    {
-      "question": "filtre deux nœuds canvas géant et vide graphe docusaurus",
+      "question": "pourquoi mon canvas devient géant et vide quand je filtre sur seulement deux nœuds ?",
       "anchor": "a-two-node-filter-got-a-giant-empty-canvas"
     },
     {
-      "question": "libellés qui s'empilent les uns sur les autres canvas graphe d'articles",
+      "question": "comment éviter que les libellés des nœuds se chevauchent sur un graphe ?",
       "anchor": "labels-stacking-on-top-of-each-other"
     },
     {
-      "question": "canvas ne réagit pas au changement de thème dark mode docusaurus",
+      "question": "comment mettre à jour un canvas quand le thème clair ou sombre change ?",
       "anchor": "canvas-cannot-hear-a-theme-change"
-    },
-    {
-      "question": "mascotte suricate sur les bulles du graphe blog docusaurus",
-      "anchor": "the-meerkats"
     }
   ]
 }

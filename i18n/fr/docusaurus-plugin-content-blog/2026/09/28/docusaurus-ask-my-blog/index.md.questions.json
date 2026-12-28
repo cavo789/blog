@@ -1,54 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:49:48.216Z",
-  "durationMs": 35886,
+  "think": "medium",
+  "generated": "2026-12-28T11:07:53.806Z",
+  "durationMs": 18761,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "0cf53d6301b2b93958d4509e47612dcd09c112f1",
   "questions": [
     {
-      "question": "index de questions généré au build, interrogé en BM25 dans le navigateur sans embeddings ni base vectorielle",
+      "question": "comment installer Ask My Blog pour transformer mes articles en questions cherchables ?",
       "anchor": ""
     },
     {
-      "question": "hub Ask My Blog : cartes par tag Docker, AI, Bash, WSL et nombre de questions par sujet",
+      "question": "comment organiser les questions d'un blog par sujet et afficher combien il y en a par tag ?",
       "anchor": "what-you-get"
     },
     {
-      "question": "pourquoi peux-tu faire la recherche sans modèle dans le navigateur alors que le lecteur ne tape pas les mêmes mots que dans l'article ?",
+      "question": "pourquoi peut-on chercher sans embeddings ni modèle dans le navigateur ?",
       "anchor": "why-this-works-without-a-model-in-the-browser"
     },
     {
-      "question": "comment générer 8 à 12 questions par article avec Ollama local et les écrire dans un sidecar JSON à côté de l'article ?",
+      "question": "comment créer des questions de recherche pour un article avec Ollama en local ?",
       "anchor": "generating-the-questions"
     },
     {
-      "question": "de quelles trois manières l'index de 2 160 questions est-il servi ?",
+      "question": "comment servir le même index de questions en page de sujet, en recherche et en CLI ?",
       "anchor": "serving-2160-questions-three-different-ways"
     },
     {
-      "question": "interroger l'index de questions depuis la ligne de commande",
+      "question": "comment configurer le plugin qui génère l'index au build ?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-the-questions"
+    },
+    {
+      "question": "comment lancer une recherche dans l'index de questions depuis la ligne de commande ?",
       "anchor": "querying-the-index-from-the-command-line"
     },
     {
-      "question": "implémenter BM25 en quarante lignes pour scorer les questions dans le navigateur",
+      "question": "comment mettre en place BM25 en quarante lignes de code ?",
       "anchor": "bm25-in-forty-lines"
     },
     {
-      "question": "comment le problème des doublons est-il traité dans les questions générées ?",
+      "question": "comment supprimer les doublons quand un LLM génère les mêmes questions ?",
       "anchor": "the-duplicate-problem"
     },
     {
-      "question": "je peux modifier les fichiers sidecar à la main après leur génération ?",
+      "question": "comment éditer manuellement un fichier sidecar de questions sans casser le build ?",
       "anchor": "sidecars-are-meant-to-be-hand-edited"
     },
     {
-      "question": "comment détecter la dérive des questions générées par rapport aux articles ?",
+      "question": "comment mettre à jour les questions quand le contenu d'un article change ?",
       "anchor": "detecting-drift"
     },
     {
-      "question": "les pages de sujet embarquent-elles des données structurées FAQ basées sur les questions générées ?",
+      "question": "comment ajouter un balisage FAQ structuré aux pages de sujet ?",
       "anchor": "the-topic-pages-carry-faq-structured-data"
     }
   ]

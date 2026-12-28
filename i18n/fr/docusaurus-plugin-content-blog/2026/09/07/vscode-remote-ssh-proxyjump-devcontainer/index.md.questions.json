@@ -1,58 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:32:58.979Z",
-  "durationMs": 81591,
+  "think": "medium",
+  "generated": "2026-12-28T11:10:56.421Z",
+  "durationMs": 22740,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "ddab29172fdd09e6e6ef36afe91a454d419fcc28",
   "questions": [
     {
-      "question": "Je dois écrire un script Bash qui récupère des fichiers sur un serveur SFTP et envoie des POST à une API sécurisée, uniquement joignables depuis un serveur Linux précis — comment travailler dessus depuis mon portable avec VSCode ?",
+      "question": "comment ouvrir un devcontainer sur un serveur Linux distant depuis VSCode ?",
       "anchor": ""
     },
     {
-      "question": "VSCode sur mon portable en un clic, devcontainer sur le serveur Linux et VM Windows relais invisible",
+      "question": "devcontainer sur un serveur distant, il hérite du réseau du serveur pour joindre un SFTP privé invisible depuis mon portable ?",
       "anchor": "what-you-get-at-the-end"
     },
     {
-      "question": "Mon test ssh -J part en timeout ou est refusé sur le port 22, je dois utiliser ProxyJump ou l'approche de repli sur la VM Windows ?",
+      "question": "comment lancer un test de connexion via ProxyJump pour savoir si je peux passer par ma VM Windows ?",
       "anchor": "which-approach-works-for-you"
     },
     {
-      "question": "Pourquoi le devcontainer hérite-t-il du réseau du serveur Linux distant et peut-il joindre des services invisibles depuis mon portable ?",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "Comment configurer ProxyJump dans le fichier de configuration SSH pour passer par la VM Windows ?",
+      "question": "comment configurer SSH avec ProxyJump pour passer par une VM Windows vers un serveur Linux ?",
       "anchor": "configure-ssh"
     },
     {
-      "question": "Comment ouvrir le devcontainer directement depuis mon portable avec ProxyJump, sans passer par VSCode sur la VM Windows ?",
+      "question": "comment installer OpenSSH Server sur une VM Windows pour utiliser ProxyJump ?",
       "anchor": "recommended-approach--proxyjump-from-your-laptop"
     },
     {
-      "question": "Si je ne peux pas joindre le serveur Linux directement depuis mon portable, comment ouvrir le devcontainer avec VSCode sur la VM Windows ?",
+      "question": "comment utiliser VSCode sur une VM Windows intermédiaire pour ouvrir un devcontainer sur un serveur Linux ?",
       "anchor": "fallback-approach--vscode-on-the-windows-vm"
     },
     {
-      "question": "Comment me connecter au serveur Linux distant avec Remote - SSH en passant par la VM Windows en relais ?",
+      "question": "comment se connecter avec VSCode Remote SSH à un serveur distant via un hôte de saut ?",
       "anchor": "connect-with-vscode"
     },
     {
-      "question": "Comment vérifier que la connexion ProxyJump est bien établie avant d'ouvrir le devcontainer ?",
+      "question": "comment vérifier que la connexion SSH via ProxyJump fonctionne avant d'ouvrir le devcontainer ?",
       "anchor": "verify-the-connection"
     },
     {
-      "question": "rouvrir le projet dans le devcontainer sur le serveur Linux distant depuis VSCode",
+      "question": "comment ouvrir le devcontainer sur le serveur distant une fois connecté en Remote SSH ?",
       "anchor": "open-the-devcontainer"
     },
     {
-      "question": "Sous le capot, que se passe-t-il quand Remote - SSH enchaîne sur Dev Containers pour ouvrir le devcontainer distant ?",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+      "question": "installer Dev Containers pour rouvrir un projet distant dans un container",
+      "anchor": ""
     },
     {
-      "question": "one-liners ssh -J pour lancer une commande sur le serveur Linux via la VM Windows",
+      "question": "à quoi sert ssh -J pour enchaîner deux connexions SSH ?",
       "anchor": "bonus---ssh--j-one-liners"
     }
   ]

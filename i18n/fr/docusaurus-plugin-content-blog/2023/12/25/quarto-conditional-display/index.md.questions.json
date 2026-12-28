@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:31:59.312Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:50:45.233Z",
+  "durationMs": 22762,
   "source": "index.md",
-  "sourceHash": "74a930aee9507a3198b510cb55ef2f689faaca53",
-  "durationMs": 123681,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:29:17.953Z",
-    "articleHash": "5a512a29dfdf8607e7c480df6fd73c4f04779fbe",
-    "questionsHash": "eb9a929c30c128e5",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "74a930aee9507a3198b510cb55ef2f689faaca53",
   "questions": [
     {
-      "question": "Comment générer un seul fichier markdown pour pdf html et slides avec quarto",
+      "question": "Comment masquer un tableau trop large dans le PDF tout en le gardant en HTML avec Quarto ?",
       "anchor": ""
     },
     {
-      "question": "Masquer les tableaux trop larges dans la sortie pdf quarto",
+      "question": "Comment afficher un long listing de code en HTML mais pas dans un diaporama ?",
       "anchor": ""
     },
     {
-      "question": "Quarto : ajouter une slide de clôture uniquement pour reveal.js",
+      "question": "Comment générer HTML, PDF, Word et slides depuis un seul fichier Markdown Quarto ?",
       "anchor": ""
     },
     {
-      "question": "Retirer automatiquement les listings de code longs des diaporamas quarto",
+      "question": "Comment ajouter une slide de clôture « Merci / Des questions ? » uniquement pour reveal.js ?",
       "anchor": ""
     },
     {
-      "question": "Unifier la documentation technique en markdown pour pdf Word et slides",
+      "question": "Comment masquer du contenu dans certains formats avec content-hidden ?",
       "anchor": ""
     },
     {
-      "question": "Syntaxe du bloc content-visible avec le filtre when dans quarto",
+      "question": "Comment utiliser content-visible when pour afficher un contenu selon le format de sortie ?",
       "anchor": "content-visible-when"
     },
     {
-      "question": "Comment utiliser content-visible when pour masquer du texte en pdf",
+      "question": "Comment créer un bloc conditionnel content-visible when dans un fichier Markdown ?",
       "anchor": "content-visible-when"
     },
     {
-      "question": "Quel est le bloc opposé à content-visible dans quarto pour cacher du contenu",
+      "question": "Comment lancer la conversion d'un fichier Markdown Quarto vers HTML, PDF ou Word ?",
       "anchor": "content-visible-when"
     },
     {
-      "question": "Exemple concret de content-visible when quarto markdown",
+      "question": "Comment afficher un paragraphe uniquement dans la sortie Word avec Quarto ?",
       "anchor": "content-visible-when"
     },
     {
-      "question": "Filtrer dynamiquement le contenu quarto selon le format de sortie avec content-visible",
+      "question": "Comment limiter un paragraphe à la sortie HTML avec content-visible when ?",
       "anchor": "content-visible-when"
     }
   ]

@@ -1,66 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:42:39.233Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:40:23.857Z",
+  "durationMs": 17965,
   "source": "index.md",
-  "sourceHash": "e4cc9b3be5ed48dfefe897f834090be451e03e68",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "déployer les règles de spam automatiquement avec GitHub Actions",
-      "anchor": "stay-in-touch",
-      "reason": "not answered: GitHub Actions workflow is in a separate linked article, not shown here.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "trouver le workflow Exterminate them all pour bloquer le spam",
-      "anchor": "special-thanks",
-      "reason": "not answered: The workflow content is in a separate linked article, not in this one.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:47:56.166Z",
-    "articleHash": "0de6030e72957e80b6a5be0423fa15c2206bb62c",
-    "questionsHash": "26dc66ca080d16da",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "e4cc9b3be5ed48dfefe897f834090be451e03e68",
   "questions": [
     {
-      "question": "comment bloquer le spam sur PlanetHoster N0C sans SpamAssassin",
+      "question": "comment lutter contre le spam sur PlanetHoster N0C sans SpamAssassin ?",
       "anchor": ""
     },
     {
-      "question": "automatiser les règles de filtrage email sur l'infrastructure N0C",
-      "anchor": "stay-in-touch"
+      "question": "filtrage anti-spam PlanetHoster N0C avec RoundCube",
+      "anchor": ""
     },
     {
-      "question": "utiliser RoundCube pour filtrer les emails sur PlanetHoster même sans client mail",
+      "question": "comment créer une règle de filtrage anti-spam dans RoundCube ?",
       "anchor": "you-need-to-use-roundcube-for-the-filtering"
     },
     {
-      "question": "accès interface filtres RoundCube hébergement N0C",
+      "question": "comment bloquer tous les emails venant d'un pays avec RoundCube ?",
       "anchor": "you-need-to-use-roundcube-for-the-filtering"
     },
     {
-      "question": "exporter les règles RoundCube vers un fichier .sieve",
+      "question": "comment générer un fichier .sieve à partir d'une liste d'adresses à bloquer ?",
       "anchor": "too-many-manual-actions"
     },
     {
-      "question": "générer un fichier .sieve automatiquement depuis une liste JSON",
+      "question": "comment automatiser la création de règles Sieve pour bloquer beaucoup de spam ?",
+      "anchor": "too-many-manual-actions"
+    },
+    {
+      "question": "où placer le fichier .sieve généré sur le serveur FTP PlanetHoster ?",
+      "anchor": "where-to-put-our-file"
+    },
+    {
+      "question": "comment uploader un fichier .sieve sur PlanetHoster N0C ?",
+      "anchor": "where-to-put-our-file"
+    },
+    {
+      "question": "comment déployer automatiquement des règles Sieve avec GitHub Actions ?",
       "anchor": "stay-in-touch"
     },
     {
-      "question": "dossier ftp où uploader le fichier .sieve sur PlanetHoster",
-      "anchor": "where-to-put-our-file"
-    },
-    {
-      "question": "comment forcer les fins de ligne Unix dans un fichier .sieve pour PlanetHoster",
-      "anchor": "where-to-put-our-file"
+      "question": "comment mettre à jour les règles anti-spam sans les saisir une par une dans RoundCube ?",
+      "anchor": "stay-in-touch"
     }
   ]
 }

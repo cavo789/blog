@@ -1,55 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:28:31.008Z",
-  "durationMs": 55211,
+  "think": "medium",
+  "generated": "2026-12-28T11:08:54.948Z",
+  "durationMs": 18968,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "da9c8ff1679b86c3c0a9800f56ca2cce9a377494",
   "questions": [
     {
-      "question": "Comment traduire ou résumer un document Word, PDF, PowerPoint ou Excel en local, sans qu'un octet ne quitte la machine ?",
+      "question": "traduire un document Word, PDF ou Excel en local sans envoyer de données vers un service cloud",
       "anchor": ""
     },
     {
-      "question": "ai-translate démo : contrat traduit en français et en néerlandais, titres et termes en gras conservés ?",
+      "question": "comment traduire un contrat en français avec ai-translate tout en gardant les titres et les termes en gras",
       "anchor": "demo--ai-translate"
     },
     {
-      "question": "ai-summarize : comment condenser un contrat en quelques points clés (délais, paiement, résiliation) sans le lire en entier ?",
+      "question": "résumer un contrat en points clés essentiels sans lire le document complet",
       "anchor": "demo--ai-summarize"
     },
     {
-      "question": "Comment les deux fonctions partagent-elles l'extraction Docling en Markdown en local, avec Docker ?",
+      "question": "extraire le texte d'un document PowerPoint en Markdown en local avec Docling",
       "anchor": "reusing-docling-for-extraction"
     },
     {
-      "question": "Un fichier .md ou .txt passé en entrée contourne-t-il Docling ?",
-      "anchor": "reusing-docling-for-extraction"
-    },
-    {
-      "question": "Comment ai-translate choisit-il la langue de traduction, le français étant la valeur par défaut ?",
+      "question": "traduire un document vers le néerlandais avec ai-translate en conservant les listes et les tableaux",
       "anchor": "ai-translate"
     },
     {
-      "question": "ai-translate préserve-t-il titres, listes et tableaux Markdown au lieu de produire un pavé de texte ?",
-      "anchor": "ai-translate"
-    },
-    {
-      "question": "ai-summarize répond-il dans la langue du document source plutôt qu'en anglais ?",
+      "question": "comment résumer un document avec ai-summarize en privilégiant les décisions, les chiffres et les échéances",
       "anchor": "ai-summarize"
     },
     {
-      "question": "ai-summarize privilégie-t-il décisions, chiffres, échéances et actions, avec 5 points clés par défaut ?",
-      "anchor": "ai-summarize"
-    },
-    {
-      "question": "Comment lancer ai-translate et ai-summarize depuis le menu ai en zsh ?",
+      "question": "comment lancer ai-summarize directement depuis le menu ai",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "Comment installer ai-translate et ai-summarize pour que tous les fichiers soient créés automatiquement ?",
+      "question": "quels types de documents confidentiels conviennent à ai-translate et ai-summarize plutôt qu'à un traducteur en ligne",
+      "anchor": "key-takeaways"
+    },
+    {
+      "question": "comment installer ai-translate et ai-summarize",
       "anchor": "installing-it"
+    },
+    {
+      "question": "quelle est la différence entre ai-translate et ai-summarize pour un même document",
+      "anchor": "conclusion"
     }
   ]
 }

@@ -1,63 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:28:42.820Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:31:25.900Z",
+  "durationMs": 16545,
   "source": "index.md",
-  "sourceHash": "cba79ea9b8e0b9bc06e39adebb9be4fab2fbb1f1",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "audit taille des champs access avec un script vbs",
-      "anchor": "do-it-yourself",
-      "reason": "not answered: The article links to another page for the actual VBS script.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:04:22.381Z",
-    "articleHash": "eadcd82e3d01545fb58905e8524729af0b59f20a",
-    "questionsHash": "0daf275ab49b54ef",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "cba79ea9b8e0b9bc06e39adebb9be4fab2fbb1f1",
   "questions": [
     {
-      "question": "comment accélérer une base msaccess existante sans tout refaire",
+      "question": "Ma base MS Access existante est très lente, comment améliorer ses performances sans tout reconstruire ?",
       "anchor": ""
     },
     {
-      "question": "lancer l'analyseur de performance access 2016",
+      "question": "Comment lancer l'analyse des performances dans MS Access 2016 ?",
       "anchor": "ms-access---analyze-performance"
     },
     {
-      "question": "ajouter clé primaire et index sur une table access",
+      "question": "Quelles optimisations faire soi-même sur une base Access existante sans ré-architecture ?",
+      "anchor": "do-it-yourself"
+    },
+    {
+      "question": "Comment ajouter une clé primaire à une table Access existante ?",
       "anchor": "tables"
     },
     {
-      "question": "faut-il surindexer les tables msaccess",
+      "question": "Comment créer un index sur un champ souvent filtré dans Access ?",
       "anchor": "tables"
     },
     {
-      "question": "remplacer les fonctions vba par du sql natif dans access",
+      "question": "Comment réduire la taille des champs surdimensionnés dans Access ?",
+      "anchor": "tables"
+    },
+    {
+      "question": "Comment créer des relations entre tables dans Access pour accélérer les requêtes ?",
+      "anchor": "tables"
+    },
+    {
+      "question": "Comment optimiser une requête Access lente en privilégiant le SQL natif ?",
       "anchor": "queries"
     },
     {
-      "question": "placer le where avant le group by dans une requête access",
-      "anchor": "queries"
-    },
-    {
-      "question": "convertir des macros en modules vba sous access",
+      "question": "Comment convertir des macros Access en modules VBA ?",
       "anchor": "macros"
     },
     {
-      "question": "compiler le code vba pour améliorer les performances",
+      "question": "Comment compiler le code VBA d'une base Access ?",
       "anchor": "modules"
     },
     {
-      "question": "compacter une base de données access pour libérer de l'espace",
+      "question": "Comment compacter une base de données MS Access pour la rendre plus rapide ?",
       "anchor": "database"
     }
   ]

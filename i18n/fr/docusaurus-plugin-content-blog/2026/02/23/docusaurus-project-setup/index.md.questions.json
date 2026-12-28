@@ -1,60 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:42:44.279Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:25:24.252Z",
+  "durationMs": 12826,
   "source": "index.md",
-  "sourceHash": "3528ab13b1d0d99ff877114a39b5f860e2f06bd3",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:12:38.393Z",
-    "articleHash": "706cb671c912e8bf5c8626ea02812afd85402841",
-    "questionsHash": "84a1ac4b3b712f66",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "3528ab13b1d0d99ff877114a39b5f860e2f06bd3",
   "questions": [
     {
-      "question": "docusaurus partager arborescence projet interactive",
+      "question": "comment partager une arborescence de projet dans un article de blog Docusaurus de façon interactive ?",
       "anchor": ""
     },
     {
-      "question": "comment installer ProjectSetup dans un projet Docusaurus ?",
-      "anchor": "2-installing-projectsetup"
+      "question": "comment configurer ProjectSetup dans un article Markdown Docusaurus ?",
+      "anchor": "seeing-it-work"
     },
     {
-      "question": "composant React Docusaurus affichage arborescence fichiers",
+      "question": "à quoi sert le composant ProjectSetup pour un blog Docusaurus ?",
       "anchor": "what-is-projectsetup"
     },
     {
-      "question": "générer un script bash automatique pour recréer un dossier projet",
+      "question": "comment afficher les fichiers d'un projet avec des snippets repliables ?",
       "anchor": "core-features"
     },
     {
-      "question": "dépendances LogoIcon et Snippet pour ProjectSetup",
+      "question": "comment générer un script d'installation pour recréer toute l'arborescence d'un projet ?",
+      "anchor": "core-features"
+    },
+    {
+      "question": "comment proposer le téléchargement ZIP d'un projet à mes lecteurs ?",
+      "anchor": "core-features"
+    },
+    {
+      "question": "de quels composants ProjectSetup dépend-il avant l'installation ?",
       "anchor": "dependencies"
     },
     {
-      "question": "étapes pour installer les composants complémentaires",
-      "anchor": "installing-the-rest"
-    },
-    {
-      "question": "npm install pour ajouter le composant Snippet",
+      "question": "installer Snippet pour Docusaurus",
       "anchor": "1-installing-snippet"
     },
     {
-      "question": "commande d'installation du package ProjectSetup",
+      "question": "installer ProjectSetup",
       "anchor": "2-installing-projectsetup"
     },
     {
-      "question": "page d'aide project_setup configuration des options",
+      "question": "comment créer la page d'aide project_setup dans Docusaurus ?",
       "anchor": "3-the-project_setup-help-page"
-    },
-    {
-      "question": "avantages de ProjectSetup pour la documentation technique",
-      "anchor": "conclusion"
     }
   ]
 }

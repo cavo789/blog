@@ -1,50 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:34:40.415Z",
-  "durationMs": 40821,
+  "think": "medium",
+  "generated": "2026-12-28T12:57:13.523Z",
+  "durationMs": 13433,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "a29ee84ed4ccadbafb93f4d78048061bdda32bb3",
   "questions": [
     {
-      "question": "installer Uptime Kuma avec Docker en une commande",
+      "question": "installer Uptime Kuma avec Docker",
       "anchor": ""
     },
     {
-      "question": "Comment auto-héberger Uptime Kuma gratuitement pour surveiller les sites de mes clients ?",
+      "question": "comment démarrer Uptime Kuma avec une seule commande Docker",
       "anchor": ""
     },
     {
-      "question": "tester Uptime Kuma sur le site de démonstration sans l'installer",
+      "question": "comment créer un compte admin sur Uptime Kuma",
       "anchor": ""
     },
     {
-      "question": "Comment lancer Uptime Kuma avec un volume Docker pour conserver les sites surveillés après un redémarrage ?",
+      "question": "comment ajouter un site à surveiller dans Uptime Kuma",
       "anchor": ""
     },
     {
-      "question": "Puis-je essayer Uptime Kuma une fois sans rien écrire sur le disque ?",
+      "question": "comment configurer les notifications quand un site est down",
       "anchor": ""
     },
     {
-      "question": "notification Mattermost quand un site est down Uptime Kuma",
+      "question": "comment configurer une notification Mattermost dans Uptime Kuma",
       "anchor": ""
     },
     {
-      "question": "Comment configurer une notification par email quand un site est down, dans les paramètres d'un site ?",
+      "question": "comment configurer une notification par email quand un site tombe",
       "anchor": ""
     },
     {
-      "question": "paramètres globaux Uptime Kuma Profile -> Settings",
+      "question": "comment conserver les sites surveillés après un redémarrage d'Uptime Kuma",
       "anchor": ""
     },
     {
-      "question": "Comment mettre l'interface d'Uptime Kuma en français ?",
+      "question": "comment changer la langue de l'interface d'Uptime Kuma en français",
       "anchor": ""
     },
     {
-      "question": "Comment savoir si un site est en ligne ou down avec Uptime Kuma ?",
+      "question": "outil de monitoring auto-hébergé gratuit pour surveiller la disponibilité de sites web",
+      "anchor": ""
+    },
+    {
+      "question": "comment vérifier si mes sites clients sont en ligne ou down avec un outil auto-hébergé",
       "anchor": ""
     }
   ]

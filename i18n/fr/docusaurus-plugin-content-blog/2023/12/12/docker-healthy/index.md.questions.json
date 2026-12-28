@@ -1,74 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:55:44.416Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:55:58.013Z",
+  "durationMs": 19096,
   "source": "index.md",
-  "sourceHash": "8e7948d67a337fae08f8416f2b63b4cac5a25ebb",
-  "durationMs": 157099,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Que signifient les états healthy, unhealthy et sleeping dans docker ps ?",
-      "anchor": "the-one-glance-overview",
-      "reason": "not answered: unhealthy et sleeping non explicitement définis comme états docker ps",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Comment afficher uniquement la colonne de santé des containers avec docker ?",
-      "anchor": "the-one-glance-overview",
-      "reason": "not answered: aucune commande docker ps --format pour isoler la colonne Health",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "outil monitoring notification quand service tombe docker",
-      "anchor": "conclusion",
-      "reason": "not answered: seul un lien vers un autre article, pas d'explication ici",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "troubleshooting container docker injoignable depuis un autre",
-      "anchor": "conclusion",
-      "reason": "not answered: seul un lien vers un autre article, pas de diagnostic fourni",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:19:49.290Z",
-    "articleHash": "cd39d6381c227bb1c21be13a2b23962452e8f934",
-    "questionsHash": "ca3b23e9d6afde72",
-    "status": "applied",
-    "rejected": 4,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "8e7948d67a337fae08f8416f2b63b4cac5a25ebb",
   "questions": [
     {
-      "question": "Comment vérifier l'état de santé de tous mes containers Docker en une seule commande ?",
-      "anchor": "the-script-that-produces-it"
+      "question": "comment vérifier rapidement la santé de tous mes containers Docker ?",
+      "anchor": ""
     },
     {
-      "question": "script bash afficher statut santé containers docker",
-      "anchor": "the-script-that-produces-it"
+      "question": "script bash pour voir l'état de santé de mes containers en cours d'exécution",
+      "anchor": ""
     },
     {
-      "question": "docker ps colonne Health comment l'interpréter ?",
+      "question": "comment voir en un coup d'œil quels containers Docker sont sains ou en mauvaise santé ?",
       "anchor": "the-one-glance-overview"
     },
     {
-      "question": "Comment créer un script bash qui utilise docker inspect pour lire le champ Health ?",
+      "question": "comment savoir quels containers Docker n'ont pas de healthcheck configuré ?",
+      "anchor": "the-one-glance-overview"
+    },
+    {
+      "question": "comment distinguer les containers healthy des containers en pause ?",
+      "anchor": "the-one-glance-overview"
+    },
+    {
+      "question": "comment créer un script bash qui affiche la santé de mes containers Docker ?",
       "anchor": "the-script-that-produces-it"
     },
     {
-      "question": "rendre le script exécutable avec chmod +x et le lancer",
+      "question": "comment lancer un script bash de vérification de santé Docker ?",
       "anchor": "the-script-that-produces-it"
     },
     {
-      "question": "script bash parcourt containers et affiche champ Health",
+      "question": "comment afficher uniquement le statut des containers avec docker ps ?",
       "anchor": "the-script-that-produces-it"
     },
     {
-      "question": "gagner du temps sur vérification santé containers bash",
+      "question": "comment vérifier si tout va bien sur ma machine sans vérifier chaque container un par un ?",
+      "anchor": "conclusion"
+    },
+    {
+      "question": "comment adapter un script bash de santé Docker à mes besoins ?",
       "anchor": "conclusion"
     }
   ]

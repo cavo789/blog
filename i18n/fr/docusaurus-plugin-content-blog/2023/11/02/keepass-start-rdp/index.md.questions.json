@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T19:00:44.587Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:07:44.690Z",
+  "durationMs": 16416,
   "source": "index.md",
-  "sourceHash": "dc858fc03594f13f332c2330da10a5e25db0bd0b",
-  "durationMs": 178566,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "utiliser KeePassUrlHost et KeePassUrlPath dans l'entrée KeePass pour WinSCP",
-      "anchor": "start-winscp-from-keepass",
-      "reason": "not answered: Article uses {S:ip}/{S:path}, not KeePassUrlHost/KeePassUrlPath",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T11:57:30.114Z",
-    "articleHash": "1c4d4e676451a27295ebe12c65495b3433bd6ac9",
-    "questionsHash": "032652fec0b79913",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "dc858fc03594f13f332c2330da10a5e25db0bd0b",
   "questions": [
     {
-      "question": "détourner le champ URL de KeePass pour lancer un exécutable",
+      "question": "comment détourner le champ URL de KeePass pour lancer un programme au lieu d'un navigateur ?",
       "anchor": ""
     },
     {
-      "question": "KeePass ouvrir programme externe au lieu de navigateur web",
+      "question": "comment configurer le champ URL de KeePass pour une application externe ?",
       "anchor": ""
     },
     {
-      "question": "comment configurer le champ URL de KeePass pour exécuter des commandes ?",
-      "anchor": ""
-    },
-    {
-      "question": "ajouter putty.exe au PATH pour que KeePass le trouve",
+      "question": "comment installer PuTTY ?",
       "anchor": "start-putty-from-keepass"
     },
     {
-      "question": "lancer PuTTY avec les identifiants KeePass automatiquement",
+      "question": "démarrer PuTTY depuis une entrée KeePass",
       "anchor": "start-putty-from-keepass"
     },
     {
-      "question": "syntaxe URL KeePass pour PuTTY",
+      "question": "comment mettre à jour une entrée KeePass pour PuTTY avec les identifiants enregistrés ?",
       "anchor": "start-putty-from-keepass"
     },
     {
-      "question": "ouvrir WinSCP sur chemin SFTP depuis KeePass",
+      "question": "lancer WinSCP depuis KeePass",
       "anchor": "start-winscp-from-keepass"
     },
     {
-      "question": "lancer mstsc.exe depuis KeePass pour une connexion bureau à distance",
+      "question": "ouvrir WinSCP directement sur un chemin SFTP depuis KeePass",
+      "anchor": "start-winscp-from-keepass"
+    },
+    {
+      "question": "comment mettre à jour une entrée KeePass pour WinSCP ?",
+      "anchor": "start-winscp-from-keepass"
+    },
+    {
+      "question": "démarrer une connexion Bureau à distance depuis KeePass",
       "anchor": "start-an-rdpts-connection-from-keepass"
     },
     {
-      "question": "URL KeePass pour démarrer une session RDP/TS automatique",
+      "question": "lancer une session RDP vers un hôte enregistré depuis KeePass",
       "anchor": "start-an-rdpts-connection-from-keepass"
     }
   ]

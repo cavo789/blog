@@ -1,63 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:33:00.410Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:43:15.280Z",
+  "durationMs": 20376,
   "source": "index.md",
-  "sourceHash": "f0a1945b05800ca24c61b933b29be06d9080ea81",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "alternative Sticky scroll in vscode pour la navigation",
-      "anchor": "",
-      "reason": "not answered: Only a link to another article; no explanation of sticky scroll.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:42:48.048Z",
-    "articleHash": "9a3d52a09b34fe302329f5fa785fb1e7d1d5fea4",
-    "questionsHash": "0146ec53c039d272",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f0a1945b05800ca24c61b933b29be06d9080ea81",
   "questions": [
     {
-      "question": "comment activer l'autosave dans VSCode",
+      "question": "activer autosave VS Code",
       "anchor": ""
     },
     {
-      "question": "VSCode enregistrement automatique onFocusChange",
+      "question": "comment configurer l'autosave dans VS Code pour que les fichiers soient enregistrés automatiquement",
       "anchor": ""
     },
     {
-      "question": "configurer files.autoSave dans settings.json",
+      "question": "VS Code n'enregistre pas mes modifications tout seul, comment faire",
       "anchor": ""
     },
     {
-      "question": "comment faire pour que VSCode sauvegarde automatiquement mes fichiers",
+      "question": "comment éviter d'oublier d'enregistrer un fichier dans VS Code",
       "anchor": ""
     },
     {
-      "question": "activer l'enregistrement automatique via les paramètres VSCode",
+      "question": "mes changements ne sont pas pris en compte après avoir modifié un fichier dans VS Code",
       "anchor": ""
     },
     {
-      "question": "VSCode sauvegarde automatique quand je change de fenêtre",
+      "question": "comment activer la sauvegarde automatique quand l'éditeur perd le focus",
       "anchor": ""
     },
     {
-      "question": "raccourci CTRL + , VSCode paramètres autosave",
+      "question": "activer autosave VS Code sans utiliser la page des paramètres",
       "anchor": ""
     },
     {
-      "question": "comment éviter de perdre du code non sauvegardé dans VSCode",
+      "question": "comment configurer l'autosave pour un Search & Replace sur plusieurs fichiers",
       "anchor": ""
     },
     {
-      "question": "paramètre files.autoSave onFocusChange vs manual save",
+      "question": "autosave VS Code modifications perdues après actualisation de la page",
+      "anchor": ""
+    },
+    {
+      "question": "comment mettre en place l'autosave dans VS Code pour ne plus enregistrer manuellement",
       "anchor": ""
     }
   ]

@@ -1,51 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:30:36.370Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:30:59.311Z",
+  "durationMs": 20010,
   "source": "index.md",
-  "sourceHash": "2d450ecf134daf5df65b0fc4445aab6309c1f88e",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:05:18.135Z",
-    "articleHash": "965ba4aa005c83558bbfc7fabce9fad293811110",
-    "questionsHash": "d1cc216d5c6a5a11",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "2d450ecf134daf5df65b0fc4445aab6309c1f88e",
   "questions": [
     {
-      "question": "comment optimiser la structure d'une base MS Access avec un script vbs",
-      "anchor": "what-to-do-with-the-numbers"
+      "question": "comment récupérer la liste de tous les champs de toutes les tables d'une base MS Access avec un script VBS ?",
+      "anchor": ""
     },
     {
-      "question": "à quoi ressemble le fichier Excel généré par le script d'audit MS Access",
+      "question": "script VBS pour exporter vers Excel la liste des champs d'une base Access",
+      "anchor": ""
+    },
+    {
+      "question": "quelles informations obtient-on pour chaque champ dans le rapport Excel généré ?",
       "anchor": "the-report-youll-get"
     },
     {
-      "question": "comment interpréter les colonnes FieldSize et LongestSize dans le rapport",
+      "question": "à quoi correspondent les colonnes FieldSize, ShortestSize et LongestSize du rapport ?",
       "anchor": "understand-the-report"
     },
     {
-      "question": "procédure pour lancer l'analyse des tables MS Access depuis l'explorateur",
+      "question": "comment lancer l'analyse des champs d'une base MS Access avec ce script ?",
       "anchor": "how-to-reproduce-it"
     },
     {
-      "question": "où télécharger le code source de access_get_fields_list.vbs",
+      "question": "comment créer le fichier access_get_fields_list.vbs ?",
       "anchor": "access_get_fields_listvbs"
     },
     {
-      "question": "comment modifier le chemin de la base de données dans access_get_fields_list.cmd",
+      "question": "comment indiquer le nom de ma base de données dans le fichier access_get_fields_list.cmd ?",
       "anchor": "access_get_fields_listcmd"
     },
     {
-      "question": "comment réduire la taille d'un champ texte grâce aux valeurs ShortestSize et LongestSize",
+      "question": "comment repérer un champ texte surdimensionné grâce aux tailles réelles des valeurs stockées ?",
       "anchor": "what-to-do-with-the-numbers"
     },
     {
-      "question": "pourquoi automatiser l'audit des champs MS Access avec vbs plutôt que manuellement",
+      "question": "peut-on réduire sans risque la taille d'un champ défini à 255 caractères si les valeurs ne dépassent jamais 50 ?",
+      "anchor": "what-to-do-with-the-numbers"
+    },
+    {
+      "question": "à quoi sert d'analyser la taille réelle des valeurs pour optimiser la structure d'une base MS Access ?",
       "anchor": "conclusion"
     }
   ]

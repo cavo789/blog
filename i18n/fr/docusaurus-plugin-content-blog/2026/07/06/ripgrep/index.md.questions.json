@@ -1,55 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:47:05.288Z",
-  "durationMs": 30027,
+  "think": "medium",
+  "generated": "2026-12-28T11:16:21.498Z",
+  "durationMs": 14497,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "1bd6850ab2060842ff01307b441ac53211155d09",
   "questions": [
     {
-      "question": "ripgrep vs grep performance gros codebase",
+      "question": "ripgrep est-il vraiment plus rapide que grep sur un gros projet ?",
       "anchor": ""
     },
     {
-      "question": "installer ripgrep WSL2 ubuntu",
+      "question": "pourquoi passer de grep à ripgrep sans accumuler les flags ?",
+      "anchor": "ripgrep-vs-grep--a-side-by-side-look"
+    },
+    {
+      "question": "comment installer ripgrep sur Ubuntu sous WSL2 ?",
       "anchor": "installation-on-ubuntu--wsl2"
     },
     {
-      "question": "fichier .ripgreprc configurer par défaut",
+      "question": "comment configurer ripgrep avec un fichier de configuration global ?",
       "anchor": "configuration--ripgreprc"
     },
     {
-      "question": "alias rg .zshrc",
+      "question": "comment configurer mon shell pour utiliser ripgrep au quotidien ?",
       "anchor": "shell-setup--zshrc-or-bashrc"
     },
     {
-      "question": "rgf fzf recherche interactive",
+      "question": "comment créer des fonctions shell autour de ripgrep ?",
+      "anchor": "shell-functions--zshfns-or-bashfns"
+    },
+    {
+      "question": "comment lancer une recherche interactive avec fzf et ripgrep ?",
       "anchor": "rgf--interactive-search-with-fzf"
     },
     {
-      "question": "trouver toute la dette technique TODO FIXME d'un coup",
+      "question": "comment remonter tous les TODO et FIXME d'un projet avec ripgrep ?",
       "anchor": "rgtodo--surface-all-technical-debt-at-once"
     },
     {
-      "question": "rgenv variables d'environnement",
-      "anchor": "rgenv--track-down-environment-variable-usage"
-    },
-    {
-      "question": "chercher définition fonction PHP avec rg",
-      "anchor": "finding-a-function-definition-across-a-php-project"
-    },
-    {
-      "question": "référence image docker compose tous les fichiers",
+      "question": "comment chercher une image Docker dans tous les fichiers docker compose d'un projet ?",
       "anchor": "searching-all-docker-compose-files-for-an-image-reference"
     },
     {
-      "question": "renommage en masse rg + sed",
-      "anchor": "bulk-rename-with-rg--sed"
+      "question": "comment afficher le contexte autour d'une correspondance ripgrep ?",
+      "anchor": "context-lines--understanding-code-around-a-match"
     },
     {
-      "question": "limiter profondeur recherche ripgrep",
-      "anchor": "limiting-search-depth"
+      "question": "comment renommer en masse avec ripgrep et sed ?",
+      "anchor": "bulk-rename-with-rg--sed"
     }
   ]
 }

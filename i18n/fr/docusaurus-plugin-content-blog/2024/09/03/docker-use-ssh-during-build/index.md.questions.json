@@ -1,65 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:15:51.572Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:10:36.424Z",
+  "durationMs": 21075,
   "source": "index.md",
-  "sourceHash": "05364aae1134a8cbce0d05e32ef7a2a6bd8bbd4c",
-  "durationMs": 187147,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "ssh-add -l identifier la clé privée exacte liée à github",
-      "anchor": "which-key-to-use",
-      "reason": "not answered: Article uses ls and cat, never mentions ssh-add -l",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:43:38.057Z",
-    "articleHash": "f04885e5d35a33fb770ec0bc071732e97fb3bc60",
-    "questionsHash": "6573a63d44066d6e",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "05364aae1134a8cbce0d05e32ef7a2a6bd8bbd4c",
   "questions": [
     {
-      "question": "Comment cloner un repository github privé pendant le build docker sans inscrire la clé ssh dans l'image finale ?",
+      "question": "comment installer Docker secrets pour cloner un repository GitHub privé pendant un build Docker ?",
       "anchor": ""
     },
     {
-      "question": "Vérifier qu'aucune trace de la clé ssh n'apparaît dans l'image après le build",
-      "anchor": "create-the-image-and-jump-in-the-container"
+      "question": "docker secrets SSH : la clé est-elle vraiment absente de l'image finale ?",
+      "anchor": "preview"
     },
     {
-      "question": "Pourquoi le montage éphémère de BuildKit évite les fuites contrairement à la suppression dans un layer ?",
+      "question": "pourquoi une clé SSH supprimée dans un layer suivant reste-t-elle dangereuse ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Fichiers compose.yaml et Dockerfile nécessaires pour configurer le secret",
+      "question": "comment identifier la bonne clé SSH privée liée à mon compte GitHub parmi plusieurs clés ?",
+      "anchor": "which-key-to-use"
+    },
+    {
+      "question": "quels fichiers faut-il créer pour utiliser une clé SSH pendant le build Docker ?",
       "anchor": "creating-files"
     },
     {
-      "question": "Ajouter la directive secrets et l'argument build dans compose.yaml",
+      "question": "comment configurer compose.yaml pour déclarer un secret SSH pour le build ?",
       "anchor": "composeyaml"
     },
     {
-      "question": "Syntaxe RUN --mount=type=secret pour authentifier git clone pendant le build",
+      "question": "comment configurer le Dockerfile pour cloner un repository privé pendant le build ?",
       "anchor": "dockerfile"
     },
     {
-      "question": "docker compose up construire l'image et entrer dans le container avec le secret actif",
+      "question": "comment créer l'image Docker avec Docker secrets SSH ?",
       "anchor": "create-the-image-and-jump-in-the-container"
     },
     {
-      "question": "Bind mount du dossier ssh local dans le container en cours d'exécution pour travailler en continu",
-      "anchor": "sharing-your-keys-also-with-the-container"
+      "question": "comment entrer dans le container après le build pour vérifier le projet cloné ?",
+      "anchor": "create-the-image-and-jump-in-the-container"
     },
     {
-      "question": "Résumé de la méthode pour sécuriser les accès git privé lors des builds docker",
-      "anchor": "conclusion"
+      "question": "comment partager ma clé SSH avec un container en cours d'exécution pour lancer git pull à l'intérieur ?",
+      "anchor": "sharing-your-keys-also-with-the-container"
     }
   ]
 }

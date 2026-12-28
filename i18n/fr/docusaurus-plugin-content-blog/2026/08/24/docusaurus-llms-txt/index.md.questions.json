@@ -1,57 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T02:42:13.827Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:13:24.859Z",
+  "durationMs": 20592,
   "source": "index.md",
-  "sourceHash": "898a7ea31d42618fc2560d2f08e2e505d1c11c26",
-  "durationMs": 158694,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:36:50.803Z",
-    "articleHash": "d9584e5dad0f8e1201718de4f1a0f0dbc241e36d",
-    "questionsHash": "758cd1c61b861dab",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "898a7ea31d42618fc2560d2f08e2e505d1c11c26",
   "questions": [
     {
-      "question": "comment rendre un site lisible par les assistants IA avec llms.txt",
+      "question": "comment rendre un blog lisible pour les assistants IA ?",
       "anchor": ""
     },
     {
-      "question": "générer un index llms.txt et des bundles full-text par série",
+      "question": "qu'est-ce qu'un fichier llms.txt contient pour un site Docusaurus ?",
       "anchor": "what-gets-generated"
     },
     {
-      "question": "pourquoi le HTML rendu perd des informations comparé à la source MDX",
+      "question": "comment créer un miroir en Markdown pur de chaque article ?",
+      "anchor": "what-gets-generated"
+    },
+    {
+      "question": "comment générer un bundle full-text par série d'articles ?",
+      "anchor": "what-gets-generated"
+    },
+    {
+      "question": "pourquoi dégrader la source MDX en Markdown plutôt que convertir le HTML rendu ?",
       "anchor": "why-the-source-and-never-the-html"
     },
     {
-      "question": "plugin docusaurus pour exporter le markdown pur au build",
+      "question": "les accordéons fermés font-ils perdre du contenu quand on convertit le HTML en Markdown ?",
+      "anchor": "why-the-source-and-never-the-html"
+    },
+    {
+      "question": "comment installer llms.txt sur un site Docusaurus ?",
       "anchor": "building-it"
     },
     {
-      "question": "table de dégradation composants MDX vers markdown",
+      "question": "comment configurer un plugin de build pour exporter les articles en Markdown ?",
+      "anchor": "building-it"
+    },
+    {
+      "question": "comment dégrader un composant JSX en Markdown dans une table de dégradation ?",
       "anchor": "the-degradation-table"
     },
     {
-      "question": "comment orchestrer le build pour créer les bundles full-text par série",
+      "question": "comment lancer la génération du miroir Markdown pendant le build ?",
       "anchor": "the-orchestrator"
     },
     {
-      "question": "règle de repli composants inconnus export markdown",
+      "question": "comment empêcher un composant inconnu de faire échouer l'export Markdown ?",
       "anchor": "the-one-rule-that-makes-this-safe"
     },
     {
-      "question": "rendre le fichier llms.txt et les bundles markdown découvrables",
+      "question": "comment rendre un index llms.txt découvrable par les assistants IA ?",
       "anchor": "making-it-discoverable"
-    },
-    {
-      "question": "pourquoi exporter son contenu en markdown plutôt que de convertir le HTML",
-      "anchor": "why-the-source-and-never-the-html"
     }
   ]
 }

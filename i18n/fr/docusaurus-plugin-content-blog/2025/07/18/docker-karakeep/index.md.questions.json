@@ -1,50 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:16:54.378Z",
-  "durationMs": 41392,
+  "think": "medium",
+  "generated": "2026-12-28T11:42:32.985Z",
+  "durationMs": 14395,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "34b7f050aba60de6feec7c031e834c5a4e7754f0",
   "questions": [
     {
-      "question": "alternative auto-hébergée à Heimdall pour retrouver un favoris avec une recherche globale",
+      "question": "Quel gestionnaire de favoris auto-hébergé permet de rechercher en même temps favoris, notes et images ?",
       "anchor": ""
     },
     {
-      "question": "comment ajouter un favori dans karakeep sans ajouter de vignette à la main ?",
+      "question": "comment ajouter un lien dans karakeep sans ajouter de vignette à la main ?",
       "anchor": "add-a-bookmark"
     },
     {
-      "question": "pourquoi regrouper favoris, notes et images dans les mêmes listes hiérarchiques avec karakeep ?",
+      "question": "pourquoi choisir karakeep plutôt qu'un outil de favoris avec une recherche basique ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "installer karakeep avec docker compose : comment créer le fichier .env et générer les secrets avec openssl rand ?",
+      "question": "installer karakeep",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "docker-compose.yml karakeep : comment remplacer l'UID/GID 1000 par les miens avec id -u et id -g ?",
+      "question": "comment configurer docker-compose.yml pour stocker les données de karakeep sur le disque de l'hôte ?",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "comment faire tourner karakeep sur le port 2000 et créer le premier utilisateur ?",
+      "question": "comment définir les bonnes permissions utilisateur pour les fichiers de karakeep sur l'hôte ?",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "karakeep refuse de démarrer à cause de Meilisearch et d'une base de données d'une version plus ancienne, que faire ?",
+      "question": "comment lancer karakeep avec Docker Compose ?",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "comment organiser ses favoris, notes et images en listes hiérarchiques dans karakeep ?",
+      "question": "comment créer le premier utilisateur de karakeep après l'installation ?",
+      "anchor": "lets-install-karakeep"
+    },
+    {
+      "question": "comment ajouter un élément à une liste hiérarchique dans karakeep ?",
       "anchor": "adding-to-a-list"
     },
     {
-      "question": "astuce karakeep : faut-il sélectionner une liste avant d'ajouter un nouvel élément ?",
+      "question": "comment sélectionner une liste avant d'ajouter un élément dans karakeep ?",
       "anchor": "tips---select-a-list-before-adding-an-item"
     },
     {
-      "question": "comment importer / exporter ses favoris et notes dans karakeep ?",
+      "question": "comment exporter les données de karakeep ?",
       "anchor": "import--export"
     }
   ]

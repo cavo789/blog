@@ -1,60 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:10:21.032Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:31:04.819Z",
+  "durationMs": 14779,
   "source": "index.md",
-  "sourceHash": "4f57909449f5e5c645f4de5eae8192c9743ddfc5",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:01:49.703Z",
-    "articleHash": "7cee1f760e97be39b61e71c688c0f9b447c7d079",
-    "questionsHash": "ed54e1b39ebed11c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "4f57909449f5e5c645f4de5eae8192c9743ddfc5",
   "questions": [
     {
-      "question": "Zorin OS 18 installation clé USB démarrage F12",
+      "question": "installer Zorin OS 18 sur un ancien PC",
       "anchor": ""
     },
     {
-      "question": "Comment quitter Windows pour Zorin OS sans réapprendre l'interface ?",
+      "question": "Zorin OS 18 est-il gratuit ?",
       "anchor": ""
     },
     {
-      "question": "Zorin Core gratuit ou Pro moins de 50 euros",
+      "question": "quelle édition de Zorin OS choisir entre Core et Pro ?",
       "anchor": ""
     },
     {
-      "question": "Exécuter des logiciels Windows sur Zorin via WINE",
+      "question": "créer une clé USB bootable pour installer Zorin OS",
+      "anchor": ""
+    },
+    {
+      "question": "démarrer sur une clé USB depuis le BIOS pour installer Zorin OS",
+      "anchor": ""
+    },
+    {
+      "question": "configurer la langue et le clavier lors de l'installation de Zorin OS",
+      "anchor": ""
+    },
+    {
+      "question": "installer des applications Windows sur Zorin OS",
       "anchor": "what-can-make-the-differences"
     },
     {
-      "question": "Zorin OS 18 support gaming et compatibilité jeux",
+      "question": "Zorin OS est-il adapté pour jouer ?",
       "anchor": "what-can-make-the-differences"
     },
     {
-      "question": "Clé USB formatée sous Linux incompatible Windows comment réparer",
+      "question": "quels logiciels sont préinstallés sur Zorin OS ?",
       "anchor": "what-can-make-the-differences"
     },
     {
-      "question": "Lancer l'utilitaire DOS pour reflasher une clé Zorin",
-      "anchor": "what-can-make-the-differences"
-    },
-    {
-      "question": "Zorin OS intègre-t-il OneDrive nativement ?",
-      "anchor": "what-can-make-the-differences"
-    },
-    {
-      "question": "WINE couche de compatibilité open source pour applications Windows",
-      "anchor": "what-can-make-the-differences"
-    },
-    {
-      "question": "Zorin OS installateur automatique clic et reboot",
-      "anchor": "what-can-make-the-differences"
+      "question": "reformater une clé USB utilisée pour installer Zorin OS pour la réutiliser sous Windows",
+      "anchor": ""
     }
   ]
 }

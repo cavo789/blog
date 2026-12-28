@@ -1,51 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:26:22.845Z",
-  "durationMs": 39570,
+  "think": "medium",
+  "generated": "2026-12-28T11:15:29.681Z",
+  "durationMs": 16267,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "7bda932058f5a169ce7256807c2068684e4041b2",
   "questions": [
     {
-      "question": "Comment ajouter des tooltips générés par Claude au survol des lignes de code délicates de mon blog Docusaurus, sans clé API ni latence côté navigateur ?",
+      "question": "comment ajouter des tooltips au survol sur les lignes de code délicates d'un blog Docusaurus",
       "anchor": ""
     },
     {
-      "question": "Les badges n'apparaissent-ils que sur les lignes non triviales, les lignes vides et accolades fermantes étant ignorées ?",
+      "question": "quelles lignes de code reçoivent un badge d'explication et lesquelles sont ignorées",
       "anchor": "what-it-looks-like"
     },
     {
-      "question": "Pourquoi générer les explications au moment de la rédaction plutôt qu'à la lecture, et comment les fichiers JSON sont-ils ensuite embarqués dans le site ?",
-      "anchor": "architecture"
-    },
-    {
-      "question": "Comment le script d'annotation nettoie-t-il la réponse de Claude pour qu'une réponse JSON malformée ne casse pas le build ?",
+      "question": "créer un script qui envoie un fichier source à Claude pour générer des explications ligne par ligne",
       "anchor": "step-1--the-annotation-script"
     },
     {
-      "question": "Dans le fichier JSON de sortie, que signifient les lignes absentes pour le plugin remark et le composant React ?",
-      "anchor": "the-output-format"
-    },
-    {
-      "question": "script par lot Docusaurus : annoter tout un répertoire en une seule passe ?",
+      "question": "lancer l'annotation de tous les articles d'un coup plutôt que fichier par fichier",
       "anchor": "step-2--the-batch-script"
     },
     {
-      "question": "Comment éviter de régénérer les annotations déjà présentes et de rappeler l'API Claude inutilement ?",
-      "anchor": "the-skip-rule--idempotent-by-design"
-    },
-    {
-      "question": "dry-run du script par lot : comment auditer les fichiers à annoter avant de lancer la génération ?",
+      "question": "auditer les fichiers à annoter avant de lancer la génération des explications",
       "anchor": "phase-1--audit-with-dry-run"
     },
     {
-      "question": "Comment étendre mon plugin remark existant pour injecter automatiquement les annotations dans les blocs de code ?",
+      "question": "étendre le plugin remark pour injecter automatiquement les annotations dans les blocs de code",
       "anchor": "step-3--extend-the-remark-plugin"
     },
     {
-      "question": "Comment le renderer React du composant Snippet superpose-t-il les badges et affiche le tooltip au survol ?",
-      "anchor": "how-the-renderer-works"
+      "question": "mettre à jour le composant Snippet pour afficher les badges au survol de la souris",
+      "anchor": "step-4--update-the-snippet-component"
+    },
+    {
+      "question": "ajouter le CSS nécessaire pour afficher les tooltips de code",
+      "anchor": "step-5--add-the-css"
+    },
+    {
+      "question": "créer un compte Anthropic pour utiliser l'API Claude",
+      "anchor": "step-1--create-an-anthropic-account-and-get-an-api-key"
+    },
+    {
+      "question": "installer les dépendances nécessaires au script d'annotation",
+      "anchor": "step-3--install-dependencies"
+    },
+    {
+      "question": "quel modèle Claude utiliser pour générer des explications simples des lignes de code",
+      "anchor": "what-claude-model-to-use"
     }
   ]
 }

@@ -1,71 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T15:42:20.310Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:35:46.326Z",
+  "durationMs": 15965,
   "source": "index.md",
-  "sourceHash": "22c619f1147d09f6fc32d326b78faa7677e0b929",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "optimiser son workflow avec la limite de 10 images par jour sur le plan gratuit Gemini",
-      "anchor": "",
-      "reason": "not answered: mentions the limit but gives no optimization strategy",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "compresser automatiquement les visuels générés en WebP avec CaesiumCLT",
-      "anchor": "",
-      "reason": "not answered: only mentions CaesiumCLT; details are in a linked article",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "migrer de recraft.ai vers Gemini pour créer une mascotte clipart",
-      "anchor": "",
-      "reason": "not answered: mentions recraft.ai in passing, no migration steps given",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "ajouter un badge contenu assisté par IA dans Docusaurus",
-      "anchor": "",
-      "reason": "not answered: links to another article for the actual implementation",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "générer des résumés TL;DR automatisés pour un blog technique avec Gemini",
-      "anchor": "",
-      "reason": "not answered: links to another article for TL;DR generation details",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:52:50.167Z",
-    "articleHash": "8b8102892f23d0ba9352827eedee074bbd4ace9c",
-    "questionsHash": "923549e4f9ccd0b8",
-    "status": "applied",
-    "rejected": 5,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "22c619f1147d09f6fc32d326b78faa7677e0b929",
   "questions": [
     {
-      "question": "gemini image to image pose sheet suricate",
+      "question": "créer une mascotte suricate en style clipart avec Google Gemini Nano Banana",
       "anchor": ""
     },
     {
-      "question": "comment maintenir la cohérence du style entre les bannières de blog avec Gemini",
+      "question": "comment générer toutes les bannières personnalisées d'un blog avec Gemini ?",
       "anchor": ""
     },
     {
-      "question": "forcer le format 16:9 dans les prompts Gemini pour les illustrations",
+      "question": "comment générer plusieurs poses d'une même mascotte avec Gemini ?",
       "anchor": ""
     },
     {
-      "question": "pourquoi Gemini échoue sur le texte des images et comment le corriger",
+      "question": "comment garder une cohérence de style entre plusieurs images générées par Gemini ?",
       "anchor": ""
     },
     {
-      "question": "itérer sur un prompt Gemini pour orienter la posture et l'ambiance d'une illustration",
+      "question": "comment obtenir une image horizontale avec Google Gemini Nano Banana ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment itérer sur un prompt pour améliorer une image générée par Gemini ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment faire afficher un texte précis sans fautes dans une image Gemini ?",
+      "anchor": ""
+    },
+    {
+      "question": "combien d'images peut-on générer par jour avec le plan gratuit de Gemini ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment compresser une image générée par IA en WebP avant de la publier ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment utiliser Gemini pour générer des résumés TL;DR automatisés ?",
       "anchor": ""
     }
   ]

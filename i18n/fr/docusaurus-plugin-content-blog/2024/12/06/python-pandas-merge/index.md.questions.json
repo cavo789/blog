@@ -1,8 +1,9 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:14:41.565Z",
-  "durationMs": 42585,
+  "think": "medium",
+  "generated": "2026-12-28T11:59:45.128Z",
+  "durationMs": 19629,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "b3fbc9bb175f8d839f99d85b35cb2e2a44670ffb",
@@ -12,44 +13,44 @@
       "anchor": ""
     },
     {
-      "question": "alternative à VLOOKUP dans Excel pour fusionner des listes d'employés année par année",
+      "question": "comment consolider les salaires des employés année par année dans un seul fichier ?",
       "anchor": ""
     },
     {
-      "question": "comment obtenir un seul fichier consolidé avec les salaires de 2020 à 2024 pour 10 employés ?",
+      "question": "comment créer un fichier unique avec les salaires de cinq années sans perdre les employés arrivés ou partis ?",
       "anchor": "the-result-five-years-of-salaries-one-file"
     },
     {
-      "question": "comment gérer les employés présents une seule année quand on fusionne des fichiers annuels ?",
+      "question": "comment mettre à jour le fichier consolidé quand un nouveau fichier annuel arrive ?",
+      "anchor": "the-result-five-years-of-salaries-one-file"
+    },
+    {
+      "question": "comment fusionner des fichiers CSV quand un employé n'est pas présent dans toutes les années ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "installer les packages et créer des fichiers CSV factices de 2020 à 2024 pour tester",
+      "question": "installer Pandas",
       "anchor": "installation"
     },
     {
-      "question": "comment boucler sur les fichiers 2021 à 2024 et fusionner chaque année avec le DataFrame précédent ?",
+      "question": "comment créer des fichiers CSV factices pour tester la fusion ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "comment lancer le script de fusion sur des fichiers CSV annuels ?",
       "anchor": "more-demos-the-merge-script-line-by-line"
     },
     {
-      "question": "faire une jointure en SQL pur avec DuckDB directement sur les fichiers CSV sans passer par Pandas",
-      "anchor": "more-demos-the-merge-script-line-by-line"
-    },
-    {
-      "question": "que se passe-t-il sous le capot pendant la fusion des DataFrame ?",
+      "question": "comment fonctionne la fusion Pandas sous le capot ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "outer join vs inner vs left join pour ne pas perdre les embauchés et les départs",
+      "question": "pourquoi certains employés disparaissent quand on fusionne avec un inner ou left join ?",
       "anchor": "why-outer-and-not-inner-or-left"
     },
     {
-      "question": "renommer les colonnes annuelles avant la fusion pour éviter les collisions",
+      "question": "comment éviter les collisions de colonnes quand chaque fichier a une colonne salaire ?",
       "anchor": "why-the-columns-dont-collide"
-    },
-    {
-      "question": "comment relancer la fusion l'année prochaine avec un nouveau fichier annuel ?",
-      "anchor": "conclusion"
     }
   ]
 }

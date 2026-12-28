@@ -1,60 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:14:56.844Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:50:10.770Z",
+  "durationMs": 16832,
   "source": "index.md",
-  "sourceHash": "f520bdf4b2d53d6c070be02d4d5c14165362fc01",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:23:24.751Z",
-    "articleHash": "a0079dc0e63c2e712a8f854620d662568669a012",
-    "questionsHash": "a0909e81dac60093",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f520bdf4b2d53d6c070be02d4d5c14165362fc01",
   "questions": [
     {
-      "question": "Comment faire tourner Oracle Database Server dans un container Docker localement ?",
+      "question": "installer Oracle Database Server dans un container Docker",
       "anchor": ""
     },
     {
-      "question": "Générer un token SSO et une Secret Key sur oracle.com",
+      "question": "docker pull container-registry.oracle.com/database/enterprise:latest renvoie unauthorized, que faire ?",
+      "anchor": "download-a-docker-image-for-oracledb"
+    },
+    {
+      "question": "créer un compte gratuit sur oracle.com pour télécharger l'image OracleDB",
+      "anchor": "creation-of-a-free-account-on-oraclecom"
+    },
+    {
+      "question": "générer un token d'authentification Oracle pour Docker",
       "anchor": "generate-a-token"
     },
     {
-      "question": "docker login container-registry.oracle.com",
+      "question": "accepter les termes de la licence Oracle avant de récupérer l'image Docker",
+      "anchor": "accept-license-terms"
+    },
+    {
+      "question": "configurer Docker pour utiliser le registre Oracle",
       "anchor": "configure-your-local-docker-environment"
     },
     {
-      "question": "docker pull container-registry.oracle.com/database/enterprise:latest",
+      "question": "récupérer l'image Oracle Database une fois la licence acceptée",
       "anchor": "finally-you-can-pull-the-image"
     },
     {
-      "question": "Quelle différence entre CDB et PDB dans Oracle 12 ?",
+      "question": "quelle est la différence entre un CDB et un PDB dans Oracle 12c et les versions suivantes ?",
       "anchor": "container-database-cdb-versus-pluggable-database-pdb"
     },
     {
-      "question": "Créer le volume Docker OracleDBData",
+      "question": "créer un volume Docker persistant pour les données OracleDB",
       "anchor": "create-the-oracledbdata-volume"
     },
     {
-      "question": "Commande docker run complète pour lancer le container Oracle",
-      "anchor": "ready-to-create-the-container"
-    },
-    {
-      "question": "Accéder au shell interactif du container de la base",
+      "question": "lancer une console interactive dans le container de la base Oracle",
       "anchor": "running-an-interactive-console-in-the-db-container"
     },
     {
-      "question": "Comment ouvrir Oracle Enterprise Manager Database Express dans le navigateur ?",
+      "question": "accéder à Oracle Enterprise Manager Database Express depuis le navigateur",
       "anchor": "accessing-the-oracle-enterprise-manager-database-express"
-    },
-    {
-      "question": "Se connecter à Oracle DB avec SQL Developer ou en ligne de commande",
-      "anchor": "accessing-our-database-using-oracle-tools"
     }
   ]
 }

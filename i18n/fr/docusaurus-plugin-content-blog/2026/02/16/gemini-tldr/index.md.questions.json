@@ -1,55 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:40:23.656Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:25:52.331Z",
+  "durationMs": 18034,
   "source": "index.md",
-  "sourceHash": "dba844c7f089efae48568918d5245e49db32655a",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:11:43.557Z",
-    "articleHash": "fb534b50c8fe9821465bc027224bb9f24d6341b6",
-    "questionsHash": "286375dc67e93fdf",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "dba844c7f089efae48568918d5245e49db32655a",
   "questions": [
     {
-      "question": "comment automatiser la génération de résumés TL;DR pour un blog avec Gemini AI et Python ?",
+      "question": "comment automatiser les résumés TL;DR de mes articles de blog avec Gemini AI et Python ?",
       "anchor": ""
     },
     {
-      "question": "comparaison avant et après de la réduction des premiers paragraphes",
+      "question": "comment installer Gemini AI pour générer des résumés TL;DR de mes articles ?",
+      "anchor": ""
+    },
+    {
+      "question": "exemple avant/après d'un résumé TL;DR généré automatiquement",
       "anchor": "before-and-after"
     },
     {
-      "question": "workflow script Python lecture dossier Markdown envoi à Gemini AI réinjection",
+      "question": "comment fonctionne la génération de résumés TL;DR à partir de fichiers Markdown ?",
       "anchor": "the-concept"
     },
     {
-      "question": "code du composant React pour afficher le résumé dans Docusaurus",
+      "question": "comment créer un composant React pour afficher un TL;DR dans Docusaurus ?",
       "anchor": "the-react-component"
     },
     {
-      "question": "où configurer la clé API Google Gemini et structurer le dossier du script Python",
+      "question": "comment créer un script Python qui résume des articles avec Gemini AI ?",
+      "anchor": "the-automation-script"
+    },
+    {
+      "question": "comment configurer la clé d'API Google Gemini pour ce script de résumés ?",
+      "anchor": "the-automation-script"
+    },
+    {
+      "question": "comment lancer le script de résumés dans un container Docker ?",
       "anchor": "running-with-docker"
     },
     {
-      "question": "commande docker run avec .env, montage .:/app et installation de google-genai python-dotenv",
-      "anchor": "running-with-docker"
-    },
-    {
-      "question": "exécuter le script Python pour injecter automatiquement les résumés dans les fichiers Markdown",
+      "question": "comment générer les résumés TL;DR de tous les articles d'un dossier ?",
       "anchor": "generating-summaries"
     },
     {
-      "question": "gérer le quota dépassé et l'erreur 429 RESOURCE_EXHAUSTED lors de l'appel à Gemini AI",
+      "question": "erreur 429 RESOURCE_EXHAUSTED avec Gemini AI, comment la résoudre ?",
       "anchor": "error---429-resource_exhausted"
     },
     {
-      "question": "finaliser l'intégration du générateur de résumé dans le workflow de publication Docusaurus",
+      "question": "comment intégrer la génération automatique de résumés dans le workflow de mon blog Docusaurus ?",
       "anchor": "conclusion"
     }
   ]

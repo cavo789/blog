@@ -1,63 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T13:57:36.236Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:53:23.741Z",
+  "durationMs": 16467,
   "source": "index.md",
-  "sourceHash": "5929549a1dddedb1a6210d39b7c11d42fb97bfa1",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "ssh TAB completion ~/.ssh/config zsh",
-      "anchor": "use-it",
-      "reason": "duplicate of: zsh ssh config TAB completion plugin",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:17:03.410Z",
-    "articleHash": "42b0b02efc78b1804371a51e2c721b9de9d7b4f7",
-    "questionsHash": "b05d584bbc0ee9db",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "5929549a1dddedb1a6210d39b7c11d42fb97bfa1",
   "questions": [
     {
-      "question": "Comment activer les autosuggestions ssh dans zsh ?",
-      "anchor": "installation-of-the-zsh-ssh-config-suggestions-plugin"
-    },
-    {
-      "question": "zsh ssh config TAB completion plugin",
+      "question": "comment avoir des autosuggestions pour ssh dans zsh ?",
       "anchor": ""
     },
     {
-      "question": "Pourquoi le plugin zsh-ssh-config-suggestions ne crée pas de liste séparée ?",
+      "question": "comment éviter de mémoriser les IP et les noms de serveurs pour me connecter en SSH ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment le plugin zsh-ssh-config-suggestions récupère-t-il les alias SSH ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "zsh complétion ssh config automatique",
+      "question": "faut-il maintenir une liste séparée des serveurs SSH pour l'autocomplétion dans zsh ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Comment tester le plugin ssh sans se connecter à un vrai serveur avec docker ?",
+      "question": "comment tester le plugin zsh-ssh-config-suggestions sans serveur réel avec Docker ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "docker build ssh-suggest-demo zsh",
+      "question": "comment lancer la démo Docker du plugin ssh pour zsh ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "Où cloner le dépôt zsh-ssh-config-suggestions et comment l'activer dans ~/.zshrc ?",
+      "question": "comment installer zsh-ssh-config-suggestions ?",
       "anchor": "installation-of-the-zsh-ssh-config-suggestions-plugin"
     },
     {
-      "question": "Oh-My-Zsh plugins zsh-ssh-config-suggestions installation",
+      "question": "comment configurer Oh-My-Zsh pour activer le plugin zsh-ssh-config-suggestions ?",
       "anchor": "installation-of-the-zsh-ssh-config-suggestions-plugin"
     },
     {
-      "question": "Quelle touche faut-il appuyer après un espace pour voir les hôtes ssh ?",
+      "question": "comment activer le plugin ssh après l'avoir installé dans zsh ?",
+      "anchor": "installation-of-the-zsh-ssh-config-suggestions-plugin"
+    },
+    {
+      "question": "comment afficher tous les alias de mon fichier de configuration SSH en tapant ssh dans zsh ?",
       "anchor": "use-it"
     }
   ]

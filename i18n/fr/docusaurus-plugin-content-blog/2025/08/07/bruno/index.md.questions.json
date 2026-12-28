@@ -1,55 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:44:30.826Z",
-  "durationMs": 94227,
+  "think": "medium",
+  "generated": "2026-12-28T11:41:14.931Z",
+  "durationMs": 12241,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "f7b861a397e149d27cb957c6b2225f45fdf06cf1",
   "questions": [
     {
-      "question": "Quelle alternative libre et gratuite à Postman stocke ses collections en fichiers dans le repo ?",
-      "anchor": ""
-    },
-    {
-      "question": "comment lancer l'interface Bruno depuis la ligne de commande ?",
-      "anchor": "run-bruno"
-    },
-    {
-      "question": "comment créer un environnement Bruno pour ne définir l'URL racine qu'une seule fois ?",
-      "anchor": "run-bruno"
-    },
-    {
-      "question": "pourquoi une collection Bruno se diff et se relit comme du code, sans base de données ni compte cloud ?",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "installer la GUI de Bruno sur Ubuntu",
+      "question": "comment installer Bruno sur Ubuntu ?",
       "anchor": "installation"
     },
     {
-      "question": "comment créer une API FastAPI de test en une minute pour essayer Bruno ?",
+      "question": "lancer Bruno depuis le terminal",
+      "anchor": "run-bruno"
+    },
+    {
+      "question": "comment créer une collection dans Bruno ?",
+      "anchor": "run-bruno"
+    },
+    {
+      "question": "comment créer un environnement Bruno pour définir l'URL racine une seule fois ?",
+      "anchor": "run-bruno"
+    },
+    {
+      "question": "comment créer une API FastAPI de test à interroger avec Bruno ?",
       "anchor": "installation"
     },
     {
-      "question": "quels fichiers trouve-t-on dans le dossier d'une collection Bruno quand on ouvre le projet dans VSCode ?",
+      "question": "ouvrir une collection Bruno dans VSCode, comment voir ses fichiers ?",
       "anchor": "opening-the-project-with-vscode"
     },
     {
-      "question": "Bruno CLI Docker : Cannot read properties of undefined (reading 'headers')",
+      "question": "comment exécuter des requêtes Bruno depuis la ligne de commande avec Docker ?",
       "anchor": "running-requests-from-the-command-line"
     },
     {
-      "question": "comment exécuter des requêtes Bruno en CLI avec Docker quand le container ne peut pas joindre l'API sur le host ?",
+      "question": "pourquoi mon container Bruno ne peut pas joindre l'API sur mon host ?",
       "anchor": "running-requests-from-the-command-line"
     },
     {
-      "question": "comment créer sa propre image Docker pour le Bruno CLI à partir d'un Dockerfile, avec la version 2.8 ?",
+      "question": "comment créer une image Docker pour Bruno CLI ?",
       "anchor": "create-our-own-bruno-cli-image"
     },
     {
-      "question": "comment ajouter des assertions pour valider des requêtes Bruno ?",
+      "question": "comment ajouter des assertions dans Bruno pour valider mes tests ?",
       "anchor": "adding-some-assertions"
+    },
+    {
+      "question": "Bruno stocke-t-il les collections en fichiers texte dans le repo, contrairement à Postman ?",
+      "anchor": "why-it-works"
     }
   ]
 }

@@ -1,64 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:22:30.250Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:01:09.390Z",
+  "durationMs": 15365,
   "source": "index.md",
-  "sourceHash": "e5c671a77f96d89a43a420df8d58eda82fb803eb",
-  "durationMs": 168228,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:02:22.740Z",
-    "articleHash": "22e7b40187f6c08f50c7752791f6781b25fa2b32",
-    "questionsHash": "c272c4ffc8e9abf5",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "e5c671a77f96d89a43a420df8d58eda82fb803eb",
   "questions": [
     {
-      "question": "comment configurer un devcontainer python sous windows sans installer python localement",
+      "question": "installer Python sous Windows avec Docker sans installation locale",
       "anchor": ""
     },
     {
-      "question": "console ms-dos dossier projet commandes de départ",
+      "question": "comment configurer un environnement de développement Python sous Windows avec des devcontainers VSCode ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment lancer les commandes Docker depuis une console MS-DOS dans le dossier du projet ?",
       "anchor": "time-to-start"
     },
     {
-      "question": "docker build image python",
+      "question": "comment créer l'image Docker Python ?",
       "anchor": "build-the-python-docker-image"
     },
     {
-      "question": "comment créer le container docker une fois par jour",
+      "question": "comment créer un container Docker Python et le réveiller le lendemain ?",
       "anchor": "create-a-docker-container"
     },
     {
-      "question": "entrer dans le container python en cours d'exécution",
+      "question": "comment entrer dans un container Docker déjà démarré ?",
       "anchor": "entering-the-container"
     },
     {
-      "question": "lancer vscode dans le container avec code .",
+      "question": "comment démarrer VSCode dans un devcontainer Docker sous Windows ?",
       "anchor": "starting-vscode-and-start-your-developer-journey"
     },
     {
-      "question": "extensions python vscode devcontainer",
+      "question": "comment ajouter des extensions Python dans VSCode avec un devcontainer ?",
       "anchor": "can-i-add-pythons-addons-in-vscode"
     },
     {
-      "question": "comment organiser la structure de fichiers et dossiers du projet",
+      "question": "comment créer une structure de fichiers et de dossiers pour un projet Python sous Docker ?",
       "anchor": "create-a-filefolder-structure"
     },
     {
-      "question": "créer fichier batch dos à la place de GNU Make",
+      "question": "comment créer un fichier batch DOS pour remplacer GNU Make sous Windows ?",
       "anchor": "create-our-dos-batch-file"
     },
     {
-      "question": "vérifier la configuration actuelle des fichiers du devcontainer",
-      "anchor": "our-configuration-right-now"
-    },
-    {
-      "question": "changer de version python dans le dockerfile",
+      "question": "comment utiliser une autre version de Python dans le devcontainer Docker ?",
       "anchor": "can-i-use-another-version-of-python"
     }
   ]

@@ -1,63 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:26:29.609Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:48:51.071Z",
+  "durationMs": 20966,
   "source": "index.md",
-  "sourceHash": "5aaaf63f60c33776a4fba5fe25afb08993cbe78a",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "utiliser Recraft.ai pour générer une image de fond Windows Terminal",
-      "anchor": "",
-      "reason": "not answered: Mentions Recraft.ai in passing; links to another article for details.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:26:15.328Z",
-    "articleHash": "d67ee33cffe335c45cfe9b854416aa69177517c0",
-    "questionsHash": "5589f7546bb56d29",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "5aaaf63f60c33776a4fba5fe25afb08993cbe78a",
   "questions": [
     {
-      "question": "comment mettre une image de fond dans Windows Terminal",
+      "question": "comment mettre une image de fond dans Windows Terminal ?",
       "anchor": ""
     },
     {
-      "question": "Windows Terminal paramètres image de fond profil",
+      "question": "configurer l'apparence de Windows Terminal avec une image de fond",
       "anchor": ""
     },
     {
-      "question": "comment voir les modifications en direct dans les paramètres du terminal",
+      "question": "démarrer Windows Terminal",
       "anchor": ""
     },
     {
-      "question": "où trouver l'accordéon image de fond dans l'interface de Windows Terminal",
+      "question": "comment changer le fond noir de la console Windows Terminal ?",
       "anchor": ""
     },
     {
-      "question": "Windows Terminal garder l'onglet paramètres ouvert pendant que je travaille",
+      "question": "comment choisir une image de fond pour un profil Windows Terminal ?",
       "anchor": ""
     },
     {
-      "question": "comment parcourir et charger une image personnalisée pour le fond du terminal",
+      "question": "où trouver les réglages de l'image de fond dans Windows Terminal ?",
       "anchor": ""
     },
     {
-      "question": "configurer le fond d'un profil précis sans toucher aux autres consoles",
+      "question": "comment appliquer une image de fond à Windows Terminal ?",
       "anchor": ""
     },
     {
-      "question": "remplacer l'écran noir par défaut de Windows Terminal par une image",
+      "question": "personnaliser Windows Terminal avec une photo en arrière-plan",
       "anchor": ""
     },
     {
-      "question": "guide étape par étape pour définir une image de fond dans Windows Terminal",
+      "question": "comment ajuster l'apparence de l'image de fond dans Windows Terminal ?",
+      "anchor": ""
+    },
+    {
+      "question": "Windows Terminal image de fond profil Powershell",
       "anchor": ""
     }
   ]

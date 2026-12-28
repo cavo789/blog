@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:57:24.385Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:43:22.541Z",
+  "durationMs": 12812,
   "source": "index.md",
-  "sourceHash": "0106d6314858d13d0f57ddecb2e87e24ed43eb42",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:36:29.104Z",
-    "articleHash": "e2be9c047089db148a4dc25d448a5d4a3951de13",
-    "questionsHash": "3dcc069fe59f96e1",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "0106d6314858d13d0f57ddecb2e87e24ed43eb42",
   "questions": [
     {
-      "question": "lancer vscode dans le navigateur avec docker",
+      "question": "utiliser VSCode sans l'avoir installé sur mon ordinateur",
       "anchor": ""
     },
     {
-      "question": "comment coder sans installer vscode localement",
+      "question": "éditeur de code dans le navigateur sans installer VSCode",
+      "anchor": ""
+    },
+    {
+      "question": "pourquoi VSCode fonctionne dans le navigateur avec Docker",
       "anchor": "why-it-works"
     },
     {
-      "question": "où est stockée la config de code-server",
+      "question": "comment éviter les problèmes de permissions quand on édite des fichiers avec code-server",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "comment installer code-server avec Docker",
       "anchor": "installation"
     },
     {
-      "question": "docker code-server éviter les problèmes de permissions fichiers",
+      "question": "comment lancer VSCode dans le navigateur avec Docker",
       "anchor": "installation"
     },
     {
-      "question": "commande docker run code-server port 8080",
+      "question": "comment ouvrir un projet local dans code-server",
       "anchor": "installation"
     },
     {
-      "question": "comment mapper l'utilisateur local avec le flag -u",
+      "question": "comment configurer code-server pour garder la même configuration entre plusieurs projets",
       "anchor": "installation"
     },
     {
-      "question": "monter son dossier projet dans le container code-server",
-      "anchor": "installation"
-    },
-    {
-      "question": "docker logs container code-server récupérer le mot de passe",
+      "question": "où trouver le mot de passe de code-server",
       "anchor": "getting-the-password"
     },
     {
-      "question": "ouvrir l'interface web de code-server sur localhost",
-      "anchor": "installation"
+      "question": "comment récupérer le mot de passe généré par code-server",
+      "anchor": "getting-the-password"
     },
     {
-      "question": "démarrer son environnement de développement dans le navigateur",
+      "question": "est-ce que je peux coder sur un autre ordinateur sans mon VSCode habituel",
       "anchor": "conclusion"
     }
   ]

@@ -1,59 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T14:37:51.515Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:46:52.347Z",
+  "durationMs": 17278,
   "source": "index.mdx",
-  "sourceHash": "f70c8880c5d703b7669c49c50f08f4e0e9e131a9",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:29:53.805Z",
-    "articleHash": "86454ea83bee184de729f9b9704880ef3cae3f49",
-    "questionsHash": "32d47aeaf9b1b0b1",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
+  "sourceHash": "f70c8880c5d703b7669c49c50f08f4e0e9e131a9",
   "questions": [
     {
-      "question": "bonnes pratiques pour concevoir une api rest propre et évolutive",
+      "question": "comment concevoir une API REST propre et évolutive ?",
       "anchor": ""
     },
     {
-      "question": "principes de notation et de hiérarchie dans le design rest",
+      "question": "quelles sont les bonnes pratiques essentielles pour écrire une API REST ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment éviter les endpoints sémantiquement incorrects quand on développe une API REST ?",
+      "anchor": "main-concepts"
+    },
+    {
+      "question": "quelle notation utiliser pour les segments de path et les paramètres de query d'une API REST ?",
       "anchor": "uniform-resource-identifier"
     },
     {
-      "question": "notation des uri en lowerCamelCase et suppression des slashes finaux",
+      "question": "faut-il nommer les collections au singulier ou au pluriel dans une URI REST ?",
       "anchor": "uniform-resource-identifier"
     },
     {
-      "question": "comment mapper GET POST PUT PATCH DELETE aux opérations métier ?",
+      "question": "comment organiser la hiérarchie entre deux collections dans une URI REST ?",
+      "anchor": "uniform-resource-identifier"
+    },
+    {
+      "question": "quel verbe HTTP utiliser pour créer un nouvel élément via une API REST ?",
       "anchor": "verbs"
     },
     {
-      "question": "structurer les réponses json et gérer les codes statut http",
+      "question": "quel verbe HTTP utiliser pour mettre à jour un élément existant ?",
+      "anchor": "verbs"
+    },
+    {
+      "question": "quel verbe HTTP utiliser pour supprimer un élément ?",
+      "anchor": "verbs"
+    },
+    {
+      "question": "comment structurer une réponse JSON d'erreur dans une API REST ?",
       "anchor": "responses"
     },
     {
-      "question": "exemples d endpoints rest pour une ressource employé",
-      "anchor": "verbs"
+      "question": "quels codes de statut HTTP retourner selon la situation dans une API REST ?",
+      "anchor": "responses"
     },
     {
-      "question": "documentation et rfc recommandées pour valider son api",
-      "anchor": "some-lectures"
-    },
-    {
-      "question": "pourquoi utiliser le pluriel plutôt que le singulier dans les urls ?",
-      "anchor": "uniform-resource-identifier"
-    },
-    {
-      "question": "éviter les verbes dans les urls et passer par les en têtes http",
-      "anchor": "uniform-resource-identifier"
-    },
-    {
-      "question": "gérer les erreurs et la pagination dans les réponses rest",
+      "question": "comment gérer la pagination dans les réponses JSON d'une API REST ?",
       "anchor": "responses"
     }
   ]

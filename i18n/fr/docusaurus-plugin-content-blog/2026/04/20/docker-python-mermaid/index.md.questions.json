@@ -1,50 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T16:16:31.745Z",
-  "durationMs": 36134,
+  "think": "medium",
+  "generated": "2026-12-28T11:21:39.180Z",
+  "durationMs": 20975,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "73d8123c478a0b75e331a7eb567909c461a3a8c4",
+  "sourceHash": "d061e74e7078042a8f6604bf397941dc47c62b01",
   "questions": [
     {
-      "question": "doc as code diagrammes architecture python mermaid docker",
+      "question": "comment automatiser la documentation d'infrastructure avec Docker, Python et Mermaid ?",
       "anchor": ""
     },
     {
-      "question": "mindmap PNG depuis compose.yaml sans outil de dessin",
+      "question": "comment mettre à jour un diagramme d'architecture automatiquement quand le fichier compose.yaml change ?",
       "anchor": "the-result"
     },
     {
-      "question": "mermaid cli pseudocode vers image png",
+      "question": "comment lancer la génération d'un diagramme PNG avec une seule commande ?",
+      "anchor": "the-result"
+    },
+    {
+      "question": "pourquoi choisir Mermaid plutôt qu'un outil de dessin manuel pour documenter une architecture ?",
       "anchor": "why-mermaid"
     },
     {
-      "question": "Dockerfile python mermaid cli docker build -t",
+      "question": "comment installer Mermaid dans une image Docker équipée de Python ?",
       "anchor": "installation--lets-create-the-docker-image"
     },
     {
-      "question": "mermaid puppeteer.json thème police couleurs",
+      "question": "comment créer une image Docker avec Python et le CLI Mermaid ?",
+      "anchor": "installation--lets-create-the-docker-image"
+    },
+    {
+      "question": "comment configurer le rendu Mermaid avec Puppeteer et une mise en forme personnalisée ?",
       "anchor": "prepare-mermaid-rendering"
     },
     {
-      "question": "script python générer pseudocode mermaid",
+      "question": "comment créer un script Python qui génère du pseudocode Mermaid ?",
       "anchor": "finally-we-need-a-python-script"
     },
     {
-      "question": "lire docker compose.yaml générer mindmap",
+      "question": "comment créer une mindmap à partir d'un fichier compose.yaml Docker ?",
       "anchor": "well-read-a-docker-composeyaml-and-create-a-mindmap"
     },
     {
-      "question": "mermaid pie chart python docker exemple",
-      "anchor": "more-examples"
-    },
-    {
-      "question": "mermaid diagramme arborescence dossiers python",
-      "anchor": "another-example"
-    },
-    {
-      "question": "tous les fichiers docker python mermaid",
+      "question": "comment retrouver tous les fichiers nécessaires pour reproduire l'exemple complet ?",
       "anchor": "all-needed-files"
     }
   ]

@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T08:57:34.167Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:07:50.661Z",
+  "durationMs": 15214,
   "source": "index.md",
-  "sourceHash": "b0358291ff268e578a2c5b300518aba813ecd969",
-  "durationMs": 127766,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-12-28T09:12:23.750Z",
-    "articleHash": "97f1c276f96c0fdd831e5f1c53971960e65e05d7",
-    "questionsHash": "2dbdec8c0e407419",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "b0358291ff268e578a2c5b300518aba813ecd969",
   "questions": [
     {
-      "question": "installer Joomla avec Docker ?",
+      "question": "installer Joomla avec Docker",
       "anchor": ""
     },
     {
-      "question": "snippet officiel Joomla sur Docker Hub ?",
+      "question": "comment démarrer un projet Joomla avec Docker Compose ?",
       "anchor": ""
     },
     {
-      "question": "Comment copier le snippet officiel Joomla depuis Docker Hub si le bouton n'apparaît qu'au survol du texte ?",
+      "question": "comment trouver la configuration Docker officielle de Joomla sur Docker Hub ?",
       "anchor": ""
     },
     {
-      "question": "Comment créer le fichier docker-compose.yml à partir du snippet Joomla de Docker Hub ?",
+      "question": "comment créer le fichier de configuration Docker pour Joomla ?",
       "anchor": ""
     },
     {
-      "question": "Dans quel dossier ouvrir la console après la création du fichier docker-compose.yml ?",
+      "question": "comment lancer Joomla avec Docker depuis la console ?",
       "anchor": ""
     },
     {
-      "question": "Comment lancer docker compose up depuis la console ?",
+      "question": "comment accéder à l'administration de Joomla lancé sous Docker ?",
       "anchor": ""
     },
     {
-      "question": "Que télécharge Docker la première fois pour Joomla avec Docker Compose ?",
+      "question": "comment configurer un volume Docker pour que le site Joomla survive à un redémarrage ?",
       "anchor": ""
     },
     {
-      "question": "Comment démarrer les containers Joomla, PHP, Apache et MySQL téléchargés par Docker ?",
+      "question": "comment visualiser la base de données de Joomla avec Adminer sous Docker ?",
       "anchor": ""
     },
     {
-      "question": "ouvrir le site Joomla après docker compose up ?",
+      "question": "comment augmenter la taille maximale d'upload de fichiers dans Joomla sous Docker ?",
       "anchor": ""
     },
     {
-      "question": "Quels identifiants admin par défaut sont définis dans le fichier yaml de Joomla ?",
+      "question": "mettre en place Joomla, PHP, Apache et MySQL avec Docker",
       "anchor": ""
     }
   ]

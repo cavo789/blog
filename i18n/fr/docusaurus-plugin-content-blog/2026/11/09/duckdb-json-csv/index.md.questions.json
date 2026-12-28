@@ -1,51 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:43:31.901Z",
-  "durationMs": 84878,
+  "think": "medium",
+  "generated": "2026-12-28T11:02:01.259Z",
+  "durationMs": 17811,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "b57fbb4cdab100341f333d0f87b245252bc84acb",
   "questions": [
     {
-      "question": "awk et jq ne suffisent plus pour une jointure entre CSV et JSON, quelle alternative SQL sans serveur ?",
+      "question": "DuckDB peut-il remplacer awk et jq pour une jointure entre un CSV et un JSON ?",
       "anchor": ""
     },
     {
-      "question": "Démo DuckDB : fonction de fenêtrage et filtre sur un JSON, sans écrire de script",
+      "question": "comment faire une jointure entre un CSV et un JSON dans une même requête DuckDB ?",
       "anchor": "demo"
     },
     {
-      "question": "Comment DuckDB déduit-il les types de colonnes en échantillonnant le fichier, sans schéma ni import ?",
+      "question": "DuckDB a-t-il besoin d'un import ou d'un schéma défini avant d'interroger un fichier CSV ?",
       "anchor": "what-makes-duckdb-different"
     },
     {
-      "question": "Épingler une version de DuckDB dans le Dockerfile pour un build reproductible",
+      "question": "installer DuckDB",
       "anchor": "installation"
     },
     {
-      "question": "Comment essayer DuckDB en deux minutes avec `docker build -t duckdb-cli .` et les trois fichiers de démo ?",
+      "question": "comment créer l'image Docker de DuckDB pour essayer les fichiers de démo ?",
       "anchor": "try-it-in-two-minutes"
     },
     {
-      "question": "Comment rendre la fonction shell `duckdb` disponible depuis n'importe quel dossier, sans qu'elle disparaisse au redémarrage ?",
+      "question": "comment mettre à jour la version de DuckDB utilisée dans l'image Docker ?",
+      "anchor": "try-it-in-two-minutes"
+    },
+    {
+      "question": "comment configurer DuckDB pour l'utiliser depuis n'importe quel dossier dans zsh ou bash ?",
       "anchor": "make-duckdb-available-everywhere"
     },
     {
-      "question": "zsh vs bash : où placer le fichier de la fonction `duckdb` et comment le charger au démarrage ?",
-      "anchor": "make-duckdb-available-everywhere"
-    },
-    {
-      "question": "Une fois la fonction installée, comment appeler `duckdb` sur un fichier depuis un autre dossier ?",
+      "question": "comment lancer une requête SQL avec GROUP BY sur un fichier JSON avec DuckDB ?",
       "anchor": "working-with-duckdb"
     },
     {
-      "question": "Console interactive DuckDB : comment y entrer pour tester plusieurs requêtes à la suite ?",
+      "question": "comment démarrer la console interactive de DuckDB ?",
       "anchor": "the-interactive-console"
     },
     {
-      "question": "--write DuckDB : comment faire un UPDATE ou un DELETE alors qu'il est en lecture seule par défaut ?",
+      "question": "comment faire un UPDATE ou un DELETE avec DuckDB alors qu'il est en lecture seule par défaut ?",
       "anchor": "update-and-delete-read-only-by-default---write-when-you-mean-it"
+    },
+    {
+      "question": "comment supprimer DuckDB de son shell sans toucher au reste de sa configuration ?",
+      "anchor": "make-duckdb-available-everywhere"
     }
   ]
 }

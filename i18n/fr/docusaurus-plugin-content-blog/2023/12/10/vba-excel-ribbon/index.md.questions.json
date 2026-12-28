@@ -1,61 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T20:52:34.077Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:56:25.738Z",
+  "durationMs": 17689,
   "source": "index.md",
-  "sourceHash": "84edba64cb2846e4c392f37a249a2c7fab6511f6",
-  "durationMs": 181985,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:18:50.490Z",
-    "articleHash": "8fb2c481c6af84b9bc2842e161cb665394521bdb",
-    "questionsHash": "5cdee5893aacb2fe",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "84edba64cb2846e4c392f37a249a2c7fab6511f6",
   "questions": [
     {
-      "question": "comment créer un ruban personnalisé dans Excel avec XML et VBA",
+      "question": "comment créer un ruban personnalisé dans Excel avec VBA ?",
       "anchor": ""
     },
     {
-      "question": "XML onglet bouton champ saisie Excel",
-      "anchor": "add-features"
-    },
-    {
-      "question": "pourquoi un classeur xlsm est une archive ZIP et comment y injecter customUI.xml",
+      "question": "pourquoi un ruban Excel peut-il être stocké directement dans le classeur ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "outil gratuit éditer manifeste ruban Office",
+      "question": "télécharger gratuitement un éditeur pour créer un ruban MS Office",
       "anchor": "download-the-editor-for-free"
     },
     {
-      "question": "ouvrir xlsm dans l'éditeur de ruban sans conflit avec Excel",
+      "question": "comment créer un fichier Excel vide prenant en charge les macros pour y ajouter un ruban ?",
+      "anchor": "create-an-empty-file"
+    },
+    {
+      "question": "ajouter un ruban à un classeur Excel existant sans interface WYSIWYG",
       "anchor": "add-a-ribbon-in-ms-office"
     },
     {
-      "question": "namespace racine customUI fichier manifeste",
+      "question": "comment lire le manifeste XML d'un ruban balise par balise ?",
+      "anchor": "under-the-hood--the-manifest-tag-by-tag-skip-this-if-you-just-want-a-ribbon"
+    },
+    {
+      "question": "quel namespace utiliser pour le nœud racine customUI d'un ruban ?",
       "anchor": "the-root-customui-node-and-the-namespace"
     },
     {
-      "question": "balise XML définition onglet personnalisé",
+      "question": "comment définir un onglet personnalisé dans le ruban Excel ?",
       "anchor": "define-the-tab"
     },
     {
-      "question": "identifiants icônes standard contrôles Office",
+      "question": "ajouter un bouton et une zone de saisie aux fonctionnalités d'un ruban Excel",
+      "anchor": "add-features"
+    },
+    {
+      "question": "trouver les icônes standard à utiliser sur les boutons d'un ruban",
       "anchor": "find-images"
     },
     {
-      "question": "lier un clic de bouton du ruban à une subroutine VBA avec onAction",
+      "question": "comment assigner un callback VBA à un bouton de ruban ?",
       "anchor": "assign-callbacks"
-    },
-    {
-      "question": "recharger le ruban après modification XML classeur",
-      "anchor": "add-features"
     }
   ]
 }

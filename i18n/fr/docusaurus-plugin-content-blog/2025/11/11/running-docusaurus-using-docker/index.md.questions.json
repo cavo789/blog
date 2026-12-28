@@ -1,60 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:03:19.512Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:32:32.012Z",
+  "durationMs": 15686,
   "source": "index.md",
-  "sourceHash": "f8cd7e7bc190d805f14846a970b1b101482bac44",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:59:09.075Z",
-    "articleHash": "aa61418a47f7a4bf1c9cc0cf57520e3063e84a1d",
-    "questionsHash": "3085eaf76019acaf",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "f8cd7e7bc190d805f14846a970b1b101482bac44",
   "questions": [
     {
-      "question": "Comment simplifier le développement d'un blog Docusaurus avec Docker et les DevContainers ?",
+      "question": "installer Docusaurus avec Docker",
       "anchor": ""
     },
     {
-      "question": "Lancer un blog Docusaurus en local avec une image Docker",
+      "question": "comment récupérer un exemple de blog Docusaurus existant pour tester avec Docker ?",
+      "anchor": "retrieve-a-docusaurus-blog"
+    },
+    {
+      "question": "comment créer une image Docker de base pour un blog Docusaurus ?",
+      "anchor": "create-the-base-docker-image"
+    },
+    {
+      "question": "quels fichiers créer à la racine du projet pour faire tourner Docusaurus avec Docker ?",
+      "anchor": "create-required-files"
+    },
+    {
+      "question": "comment lancer le blog Docusaurus en production avec Docker ?",
       "anchor": "build-and-run-the-production-image"
     },
     {
-      "question": "TARGET=production make build et make up pour générer le site statique",
-      "anchor": "build-and-run-the-production-image"
-    },
-    {
-      "question": "vscode devcontainer environnement développement isolé",
+      "question": "comment démarrer un environnement de développement Docusaurus avec les Dev Containers de VS Code ?",
       "anchor": "using-devcontainers-for-development"
     },
     {
-      "question": "configurer le dossier .devcontainer et devcontainer.json",
+      "question": "comment créer la configuration d'un Dev Container pour Docusaurus ?",
       "anchor": "create-the-devcontainer-folder"
     },
     {
-      "question": "Ouvrir le terminal intégré dans un DevContainer VS Code",
+      "question": "comment utiliser le terminal depuis un devcontainer Docusaurus ?",
       "anchor": "running-the-terminal-from-the-devcontainer"
     },
     {
-      "question": "Ajouter LanguageTool à VS Code pour la relecture du contenu",
+      "question": "quels sont les avantages de séparer l'environnement de production et l'environnement de développement avec Docker ?",
+      "anchor": "what-are-the-advantages-of-such-approach"
+    },
+    {
+      "question": "comment configurer LanguageTool dans VS Code pour relire un blog Docusaurus ?",
       "anchor": "using-languagetool-in-vscode"
     },
     {
-      "question": "code spell checker vscode correction markdown",
+      "question": "comment configurer Code Spell Checker dans VS Code pour vérifier l'orthographe du contenu ?",
       "anchor": "code-spell-checker"
     },
     {
-      "question": "markdown lint vscode validation syntaxe",
+      "question": "comment configurer Markdown lint dans VS Code pour vérifier les articles Docusaurus ?",
       "anchor": "markdown-lint"
-    },
-    {
-      "question": "Fichiers dockerfile et docker-compose requis pour le projet",
-      "anchor": "create-required-files"
     }
   ]
 }

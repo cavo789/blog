@@ -1,59 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:37:39.692Z",
-  "durationMs": 98078,
+  "think": "medium",
+  "generated": "2026-12-28T11:54:47.243Z",
+  "durationMs": 15127,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "53a60065157aa8f8779d484aafca0bdb93646611",
   "questions": [
     {
-      "question": "Comment faire un git push depuis mon devcontainer sans devoir revenir sur l'host ?",
+      "question": "comment installer Git dans un container Docker ?",
       "anchor": ""
     },
     {
-      "question": "installer git dans un container Docker en partageant .gitconfig et la clé SSH de l'host",
+      "question": "utiliser Git dans un devcontainer sans quitter le container",
       "anchor": ""
     },
     {
-      "question": "Pourquoi monter .gitconfig et la clé SSH dans le container plutôt que de les copier dans l'image Docker ?",
+      "question": "pourquoi Git dans un container utilise-t-il la même identité que sur la machine hôte ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Comment créer le container de démonstration avec un Dockerfile et un docker-compose.yml dans un dossier temporaire ?",
+      "question": "pourquoi monter la configuration Git fonctionne-t-il mieux que de la copier dans l'image ?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "créer un container de démonstration pour tester Git dans Docker",
       "anchor": "creating-a-demo-container"
     },
     {
-      "question": "Que modifier dans docker-compose.yml si ma clé privée SSH est id_ed25519 et non id_rsa ?",
+      "question": "comment créer un exemple fonctionnel avec Docker Compose pour Git ?",
       "anchor": "creating-a-demo-container"
     },
     {
-      "question": "docker compose up --detach --build puis entrer dans le container",
+      "question": "lancer un container Docker avec Git installé dedans",
       "anchor": "running-it"
     },
     {
-      "question": "Comment vérifier avec git --version que git est bien installé dans le container ?",
+      "question": "démarrer un container et vérifier que Git y est bien installé",
       "anchor": "running-it"
     },
     {
-      "question": "Comment monter mon ~/.gitconfig vers /root/.gitconfig quand le container est lancé en root ?",
+      "question": "configurer Git dans un container pour utiliser la configuration de l'hôte",
       "anchor": "sharing-your-configuration"
     },
     {
-      "question": "Comment vérifier avec git config --list que le container voit la même configuration git que l'host ?",
+      "question": "partager la configuration Git de mon host avec mon container Docker",
       "anchor": "sharing-your-configuration"
     },
     {
-      "question": "Comment partager ma clé SSH en lecture seule avec le container pour m'authentifier avec git ?",
+      "question": "partager ma clé SSH avec un container Docker en cours d'exécution",
       "anchor": "share-your-credentials"
     },
     {
-      "question": "Partager une clé SSH avec un container en cours d'exécution est-il différent de l'utiliser pendant le build de l'image ?",
+      "question": "comment authentifier Git dans un container avec ma clé SSH de l'hôte ?",
       "anchor": "share-your-credentials"
-    },
-    {
-      "question": "Une fois git installé et la config et la clé SSH partagées, quelles commandes git puis-je lancer sans quitter le container ?",
-      "anchor": "conclusion"
     }
   ]
 }

@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:29:22.661Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:00:10.450Z",
+  "durationMs": 15287,
   "source": "index.md",
-  "sourceHash": "325623a872e25f17a1bff6f21ecda81acae33958",
-  "durationMs": 142908,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:03:54.813Z",
-    "articleHash": "a7bb4d071f413e7134251148134f44459d48dd5d",
-    "questionsHash": "ddc0501ccbb88871",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "325623a872e25f17a1bff6f21ecda81acae33958",
   "questions": [
     {
-      "question": "0: vscode dev containers python assistant automatique",
+      "question": "installer Python avec Docker et VSCode sans rien créer à la main",
       "anchor": ""
     },
     {
-      "question": "0: comment générer un devcontainer python sans fichier de config manuel",
+      "question": "comment créer un devcontainer Python prêt à l'emploi sous Windows, Linux ou Mac",
       "anchor": ""
     },
     {
-      "question": "0: commande Dev Containers: Add Dev Container Configuration files... dans la palette",
+      "question": "comment démarrer un devcontainer Python depuis VSCode",
       "anchor": ""
     },
     {
-      "question": "0: ouvrir un projet python dans un conteneur Docker sur Windows Linux Mac",
+      "question": "comment configurer un environnement Python reproductible avec Docker",
       "anchor": ""
     },
     {
-      "question": "0: cliquer sur Reopen in Container après la génération automatique",
+      "question": "devcontainer Python VSCode génération automatique de la configuration",
       "anchor": ""
     },
     {
-      "question": "0: lancer un script python dans le terminal du devcontainer",
+      "question": "comment ouvrir un projet Python dans un conteneur Docker avec VSCode",
       "anchor": ""
     },
     {
-      "question": "0: dev containers extension vscode python version la plus récente",
+      "question": "environnement Python Docker VSCode sans écrire les fichiers de configuration",
       "anchor": ""
     },
     {
-      "question": "0: environnement de développement python reproductible avec Docker",
+      "question": "comment tester Python dans un devcontainer une fois démarré",
       "anchor": ""
     },
     {
-      "question": "0: configuration automatique d'un devcontainer python via vscode",
+      "question": "comment choisir la version de Python lors de la création d'un devcontainer",
       "anchor": ""
     },
     {
-      "question": "0: comment passer en mode conteneur Docker pour python sans installation préalable",
+      "question": "comment lancer un script Python dans le terminal d'un devcontainer",
       "anchor": ""
     }
   ]

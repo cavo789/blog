@@ -1,54 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T10:28:40.180Z",
-  "durationMs": 69596,
+  "think": "medium",
+  "generated": "2026-12-28T12:46:55.554Z",
+  "durationMs": 19929,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "1ead1a2bfaa2de3961b0bf26bed00a510de6763b",
   "questions": [
     {
-      "question": "personnaliser son prompt Zsh sous Linux avec Powerlevel10k",
+      "question": "essayer Powerlevel10k dans un container Docker jetable",
       "anchor": ""
     },
     {
-      "question": "à quoi ressemble le prompt Powerlevel10k une fois l'assistant passé ?",
+      "question": "comment personnaliser le prompt Zsh sous Linux ou WSL ?",
+      "anchor": ""
+    },
+    {
+      "question": "à quoi ressemble le prompt Powerlevel10k après l'assistant de configuration ?",
       "anchor": "what-powerlevel10k-looks-like"
     },
     {
-      "question": "Powerlevel10k affiche-t-il la branche git et les fichiers modifiés non commités à gauche du prompt ?",
+      "question": "le prompt Powerlevel10k affiche-t-il la branche git et les fichiers modifiés non commités ?",
       "anchor": "what-powerlevel10k-looks-like"
     },
     {
-      "question": "lancer Powerlevel10k dans un container Docker Alpine",
+      "question": "comment lancer Powerlevel10k dans Docker sans rien installer ?",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "configurer Powerlevel10k avec son assistant de configuration",
+      "question": "comment configurer Powerlevel10k avec son assistant de configuration ?",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "le container de test Powerlevel10k laisse-t-il des traces sur le disque ?",
+      "question": "que reste-t-il sur le disque après avoir quitté le container de test ?",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "Powerlevel10k affiche-t-il la durée d'exécution de la commande précédente ?",
+      "question": "Powerlevel10k affiche-t-il la durée d'exécution et le code d'erreur d'une commande ?",
       "anchor": "why-i-kept-it"
     },
     {
-      "question": "comment voir le code d'erreur d'une commande échouée dans Powerlevel10k ?",
+      "question": "Powerlevel10k fonctionne-t-il bien avec Windows Terminal sous WSL ?",
       "anchor": "why-i-kept-it"
     },
     {
-      "question": "Powerlevel10k fonctionne-t-il avec Windows Terminal sous WSL ?",
+      "question": "quelle alternative à Powerlevel10k choisir si on veut un prompt en développement actif ?",
       "anchor": "why-i-kept-it"
     },
     {
-      "question": "Starship est-il l'alternative à Powerlevel10k si l'on veut un prompt en développement actif ?",
-      "anchor": "why-i-kept-it"
-    },
-    {
-      "question": "installer Powerlevel10k",
+      "question": "comment installer Powerlevel10k pour de vrai sur son disque ?",
       "anchor": "conclusion"
     }
   ]

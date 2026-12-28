@@ -1,55 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:41:34.078Z",
-  "durationMs": 106879,
+  "think": "medium",
+  "generated": "2026-12-28T11:50:36.392Z",
+  "durationMs": 15581,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "792cc7fbd23bed39d74b16e2c574e903d928cf39",
   "questions": [
     {
-      "question": "Cypress vs Behat pour les tests fonctionnels front-end, lequel est le plus simple à mettre en place ?",
+      "question": "installer Cypress",
       "anchor": ""
     },
     {
-      "question": "comment être sûr que les formulaires et les liens d'un site fonctionnent toujours avec des tests fonctionnels Cypress ?",
+      "question": "Quelle est la différence entre les tests fonctionnels et les tests unitaires ?",
       "anchor": ""
     },
     {
-      "question": "Cypress attend-il le chargement complet de la page avant de lancer les assertions ?",
-      "anchor": ""
-    },
-    {
-      "question": "quels sont les cinq fichiers à créer pour lancer un premier test Cypress dans Docker ?",
+      "question": "créer un premier test fonctionnel avec Cypress",
       "anchor": "lets-create-some-files-and-run-a-first-test"
     },
     {
-      "question": "docker build -t cypress-test . && docker run --rm cypress-test",
+      "question": "lancer Cypress dans un container Docker",
       "anchor": "lets-create-some-files-and-run-a-first-test"
     },
     {
-      "question": "comment configurer cypress.config.js sans fichier de support et en changeant le port par défaut ?",
+      "question": "Comment écrire un test Cypress qui vérifie qu'une page contient un texte attendu ?",
       "anchor": "lets-create-some-files-and-run-a-first-test"
     },
     {
-      "question": "à quoi sert le .dockerignore dans l'image Docker Cypress ?",
-      "anchor": "lets-create-some-files-and-run-a-first-test"
-    },
-    {
-      "question": "comment synchroniser les fichiers de tests entre le host et le container Cypress ?",
+      "question": "synchroniser les fichiers de tests entre la machine hôte et le container Docker",
       "anchor": "synchronize-files-between-our-host-and-the-container"
     },
     {
-      "question": "comment éviter de reconstruire l'image Docker à chaque modification d'un test Cypress ?",
+      "question": "Comment obtenir un retour rapide quand on modifie ses tests Cypress en local ?",
       "anchor": "synchronize-files-between-our-host-and-the-container"
     },
     {
-      "question": "où retrouver les screenshots Cypress quand un test échoue dans un container Docker ?",
+      "question": "récupérer les screenshots d'erreur depuis le container Docker",
       "anchor": "retrieve-screenshots"
     },
     {
-      "question": "comment configurer Docker pour récupérer automatiquement les screenshots d'erreur Cypress vers la machine hôte ?",
+      "question": "configurer Docker pour récupérer automatiquement les screenshots Cypress",
       "anchor": "retrieve-screenshots"
+    },
+    {
+      "question": "Cypress est-il adapté pour tester un site généré par un CMS ?",
+      "anchor": "conclusion"
     }
   ]
 }

@@ -1,58 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:22:37.131Z",
-  "durationMs": 40973,
+  "think": "medium",
+  "generated": "2026-12-28T11:23:07.389Z",
+  "durationMs": 17085,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "5ff956e8af8122e7acabe7035f749314e530be6f",
   "questions": [
     {
-      "question": "Comment avoir une IA locale gratuite avec Ollama et Docker, sans quotas ni facture ?",
+      "question": "comment avoir une IA locale gratuite et privée sur sa machine ?",
       "anchor": ""
     },
     {
-      "question": "Pourquoi le premier ollama run llama3.1:8b prend du temps et le second est immédiat ?",
+      "question": "comment lancer une conversation avec Ollama dans le terminal ?",
       "anchor": "try-it-in-your-terminal"
     },
     {
-      "question": "Faut-il parler anglais à Ollama ou je peux lui écrire en français ?",
+      "question": "faut-il parler anglais pour utiliser un modèle Ollama ?",
       "anchor": "should-i-speak-english-with-the-model"
     },
     {
-      "question": "Un LLM local vaut-il le coup pour garder ma codebase privée et automatiser sans quota ?",
-      "anchor": "do-you-need-a-local-llm"
-    },
-    {
-      "question": "Comment installer et lancer Ollama en container Docker avec docker compose ?",
+      "question": "installer Ollama avec Docker",
       "anchor": "installing-and-running-ollama"
     },
     {
-      "question": "Comment télécharger un modèle avec ollama pull llama3.1:8b quand Ollama est dans Docker ?",
+      "question": "comment créer le fichier docker-compose d'Ollama ?",
+      "anchor": "installing-and-running-ollama"
+    },
+    {
+      "question": "comment télécharger un modèle LLM avec Ollama ?",
       "anchor": "download-an-llm-model"
     },
     {
-      "question": "Comment afficher la liste des modèles déjà téléchargés dans Ollama ?",
-      "anchor": "getting-the-list-of-models"
+      "question": "quel modèle Ollama choisir selon la RAM disponible sur ma machine ?",
+      "anchor": "more-power-needed"
     },
     {
-      "question": "Comment utiliser Open WebUI pour discuter avec Ollama depuis une interface web ?",
+      "question": "comment utiliser Ollama via une interface web ?",
       "anchor": "using-a-web-interface"
     },
     {
-      "question": "Comment brancher l'extension Continue de VSCode sur Ollama en local ?",
+      "question": "comment configurer l'extension Continue de VSCode avec Ollama ?",
       "anchor": "using-a-vscode-extension"
     },
     {
-      "question": "Quel modèle Ollama choisir pour une autocomplétion de code rapide dans VSCode ?",
+      "question": "comment activer l'autocomplétion de code avec Ollama ?",
       "anchor": "using-autocompletion"
     },
     {
-      "question": "Comment libérer la RAM prise par Ollama avec ollama stop ?",
+      "question": "comment libérer de la RAM occupée par Ollama ?",
       "anchor": "freeing-up-ram-with-ollama-stop"
     },
     {
-      "question": "Comment supprimer un modèle Ollama que je n'utilise plus ?",
+      "question": "comment supprimer un modèle téléchargé dans Ollama ?",
       "anchor": "remove-a-model"
     }
   ]

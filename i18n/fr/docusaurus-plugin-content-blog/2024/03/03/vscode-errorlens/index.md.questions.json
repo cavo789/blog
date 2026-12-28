@@ -1,65 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T18:22:32.440Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:32:19.891Z",
+  "durationMs": 18140,
   "source": "index.md",
-  "sourceHash": "311e6c30c04c706e2feff45c87783ad07f243cb8",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "extension VSCode pour gérer les TODO et FIXME avec Todo Tree",
-      "anchor": "",
-      "reason": "not answered: Only a passing mention with a link to another article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "installer error lens par défaut dans un devcontainer PHP",
-      "anchor": "",
-      "reason": "not answered: States it is installed; actual steps are in a linked article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:02:40.304Z",
-    "articleHash": "0edbd3609467c26a8e7ec3b713a1ad823a39fdb0",
-    "questionsHash": "efecd6062fe611e5",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "311e6c30c04c706e2feff45c87783ad07f243cb8",
   "questions": [
     {
-      "question": "error lens vscode",
+      "question": "installer Error Lens",
       "anchor": ""
     },
     {
-      "question": "comment afficher les erreurs et avertissements directement dans l'éditeur ?",
+      "question": "comment afficher les erreurs directement dans l'éditeur de VSCode ?",
       "anchor": ""
     },
     {
-      "question": "pourquoi les diagnostics restent cachés dans le panneau Problems ?",
+      "question": "extension VSCode pour afficher les notices et avertissements inline",
       "anchor": ""
     },
     {
-      "question": "où se trouve le panneau Problems dans la barre de statut VSCode ?",
+      "question": "pourquoi les problèmes de VSCode sont difficiles à repérer dans un gros fichier ?",
       "anchor": ""
     },
     {
-      "question": "error lens devcontainer PHP linter",
+      "question": "comment repérer une faute de frappe dans une classe CSS ?",
       "anchor": ""
     },
     {
-      "question": "détecter les fautes de frappe dans les noms de classes CSS PHP",
+      "question": "comment détecter une variable mal orthographiée en PHP ?",
       "anchor": ""
     },
     {
-      "question": "error lens minimap blocs bleus",
+      "question": "comment voir les diagnostics des linters dans un devcontainer PHP ?",
       "anchor": ""
     },
     {
-      "question": "améliorer la qualité du code avec des outils VSCode",
+      "question": "Error Lens, comment ça s'affiche dans la minimap ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment afficher les problèmes de VSCode avec un fond sur toute la ligne ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment ne plus rater les avertissements cachés dans le panneau Problems ?",
       "anchor": ""
     }
   ]

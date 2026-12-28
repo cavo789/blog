@@ -1,59 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:25:30.716Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:45:59.890Z",
+  "durationMs": 20921,
   "source": "index.md",
-  "sourceHash": "cd0e0d55dc5251722bac19e8e74ba1488c125847",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:37:52.250Z",
-    "articleHash": "f6d7eed924fe4d23b71c0e0ffa9980f8018f8cad",
-    "questionsHash": "155abd3db20fb74e",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "cd0e0d55dc5251722bac19e8e74ba1488c125847",
   "questions": [
     {
-      "question": "astuces quarto pour améliorer un diaporama reveal.js",
+      "question": "comment installer Quarto pour mes présentations reveal.js",
       "anchor": ""
     },
     {
-      "question": "comment créer une slide de titre avec quarto ?",
+      "question": "comment créer une slide de titre dans Quarto reveal.js ?",
       "anchor": "create-a-title-slide"
     },
     {
-      "question": "positionner logo quarto en haut à gauche puis en bas à droite",
+      "question": "logo en haut à gauche sur la première slide, puis en bas à droite sur les autres : comment faire ?",
       "anchor": "display-a-logo-top-left-on-the-first-slide-then-bottom-right"
     },
     {
-      "question": "quarto reveal.js background-size contain cover",
+      "question": "comment ajouter une image de fond à une slide ?",
       "anchor": "adding-a-background-image-to-a-slide"
     },
     {
-      "question": "quarto reveal.js slide-level",
+      "question": "comment configurer le niveau de slide dans Quarto ?",
       "anchor": "slide-level"
     },
     {
-      "question": "comment mettre en page des colonnes dans une slide quarto ?",
+      "question": "texte en très grand sur une slide Quarto reveal.js",
+      "anchor": "big-text"
+    },
+    {
+      "question": "comment afficher une image à la pression d'une touche dans reveal.js ?",
+      "anchor": "show-an-image-on-key-press"
+    },
+    {
+      "question": "comment créer des colonnes dans une présentation Quarto ?",
       "anchor": "creating-columns"
     },
     {
-      "question": "charger un fichier css externe dans quarto",
+      "question": "comment créer un short code personnalisé dans Quarto ?",
+      "anchor": "creating-our-own-short-code-easily"
+    },
+    {
+      "question": "comment utiliser un css personnalisé pour un diaporama Quarto ?",
       "anchor": "use-a-custom-css"
     },
     {
-      "question": "personnaliser le style des callouts quarto",
-      "anchor": "callout-can-be-stylized"
-    },
-    {
-      "question": "donner un slug personnalisé à une slide quarto",
-      "anchor": "define-a-name-for-your-slide"
-    },
-    {
-      "question": "activer les notes du présentateur dans quarto reveal.js",
+      "question": "comment ajouter des notes du présentateur à mes slides Quarto ?",
       "anchor": "using-speaker-notes"
     }
   ]

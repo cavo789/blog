@@ -1,51 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:30:22.815Z",
-  "durationMs": 58646,
+  "think": "medium",
+  "generated": "2026-12-28T11:11:57.977Z",
+  "durationMs": 16555,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "0d76d2374a7bd91d1117a1eb1965c3a05868d40a",
   "questions": [
     {
-      "question": "Comment créer un analyseur d'articles de blog qui génère des tags puis suggère des liens internes, sans API cloud ni tagging manuel ?",
+      "question": "comment générer automatiquement des tags pour des articles Markdown avec un LLM local ?",
       "anchor": ""
     },
     {
-      "question": "Pourquoi les articles 002 et 004 sont-ils suggérés comme liés dans l'exemple, alors que 001 et 003 sont laissés de côté ?",
+      "question": "comment comparer les tags entre articles de blog ?",
       "anchor": "the-result"
     },
     {
-      "question": "Pourquoi séparer la génération des tags et la suggestion de liens en deux scripts Python distincts ?",
+      "question": "pourquoi baser les suggestions de liens uniquement sur les tags partagés ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Est-ce que ces scripts fonctionnent uniquement avec Docusaurus, ou sur n'importe quel dossier de fichiers Markdown ?",
-      "anchor": "why-it-works"
+      "question": "installer Ollama dans un devcontainer Docker",
+      "anchor": "installation"
     },
     {
-      "question": "ouvrir le projet dans un devcontainer Visual Studio Code Ctrl + Shift + P ?",
+      "question": "comment copier la structure de répertoires et les fichiers du tutoriel ?",
       "anchor": "copy-the-directory-structure-and-files"
     },
     {
-      "question": "Comment télécharger le modèle llama3:8b avec ollama pull dans le container tags-ollama-1 ?",
+      "question": "comment télécharger un modèle LLM pour Ollama ?",
       "anchor": "download-the-llm-model"
     },
     {
-      "question": "curl --silent http://localhost:11444/api/tags | jq pour tester Ollama ?",
+      "question": "comment vérifier que le service Ollama fonctionne ?",
       "anchor": "test-the-ollama-service"
     },
     {
-      "question": "Comment lancer le script qui envoie chaque article Markdown au modèle local et enregistre les tags générés en JSON ?",
+      "question": "comment lancer le script de génération des tags ?",
       "anchor": "run-the-tag-generation-script"
     },
     {
-      "question": "lancer le script d'analyse et de liaison pour comparer les tags entre articles ?",
+      "question": "comment lancer le script d'analyse et de liaison des articles ?",
       "anchor": "run-the-analyze-and-link-script"
     },
     {
-      "question": "Quel modèle Ollama choisir pour cette génération de tags, et llama3:8b est-il adapté ?",
-      "anchor": "choosing-the-right-model"
+      "question": "comment choisir le bon modèle pour un analyseur d'articles local ?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     }
   ]
 }

@@ -1,56 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:07:59.339Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:02:55.663Z",
+  "durationMs": 14055,
   "source": "index.md",
-  "sourceHash": "3545803e12e2c61b02b9c27f0f462b66f41b3698",
-  "durationMs": 136129,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Intégrer drawdb-app dans un pipeline Documentation as Code",
-      "anchor": "conclusion",
-      "reason": "not answered: Only links to other articles for pipeline integration details.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:58:36.018Z",
-    "articleHash": "202b386451d7fda4d968f0e245d9d1da565ebf06",
-    "questionsHash": "59ff044b542ee5e5",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "3545803e12e2c61b02b9c27f0f462b66f41b3698",
   "questions": [
     {
-      "question": "drawdb-app générer diagramme ER visuel depuis un fichier sql",
+      "question": "comment générer un diagramme ER visuel à partir d'un fichier SQL avec drawdb-app ?",
       "anchor": ""
     },
     {
-      "question": "Comment charger un fichier .sql PostgreSQL dans drawdb-app ?",
+      "question": "installer drawdb-app",
+      "anchor": ""
+    },
+    {
+      "question": "comment créer un fichier sql de test PostgreSQL pour drawdb-app ?",
       "anchor": "create-and-import-a-dummy-sql-file"
     },
     {
-      "question": "lancer drawdb-app en auto-hébergement avec Docker",
+      "question": "comment importer un fichier .sql dans drawdb-app ?",
+      "anchor": "create-and-import-a-dummy-sql-file"
+    },
+    {
+      "question": "comment auto-héberger drawdb-app avec Docker ?",
       "anchor": "you-can-self-host-the-application-thanks-to-docker-if-you-want"
     },
     {
-      "question": "Quelle option choisir pour exporter un schéma en Mermaid et Markdown ?",
+      "question": "comment lancer drawdb-app en local avec Docker ?",
+      "anchor": "you-can-self-host-the-application-thanks-to-docker-if-you-want"
+    },
+    {
+      "question": "comment exporter un modèle de base de données en PNG avec drawdb-app ?",
       "anchor": "playing-with-exportation-feature"
     },
     {
-      "question": "drawdb.app génère automatiquement la documentation des tables",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+      "question": "comment exporter la documentation de ma base en Markdown avec drawdb-app ?",
+      "anchor": "playing-with-exportation-feature"
     },
     {
-      "question": "Visualiser les types de colonnes et les clés primaires d'une table",
+      "question": "comment exporter un schéma en Mermaid depuis drawdb-app ?",
+      "anchor": "playing-with-exportation-feature"
+    },
+    {
+      "question": "comment voir la structure des tables et de leurs colonnes générée par drawdb-app ?",
       "anchor": "table-structure"
     },
     {
-      "question": "Comment afficher les relations et les clés étrangères entre les tables ?",
+      "question": "comment visualiser les relations entre les tables dans drawdb-app ?",
       "anchor": "relationships"
     }
   ]

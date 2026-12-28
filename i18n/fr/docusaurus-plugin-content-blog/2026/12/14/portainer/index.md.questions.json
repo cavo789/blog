@@ -1,50 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:46:12.717Z",
-  "durationMs": 40856,
+  "think": "medium",
+  "generated": "2026-12-28T10:57:28.800Z",
+  "durationMs": 19180,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "e4077933c3ef0f04c52d266bf81b2a7ec1a8d8b6",
   "questions": [
     {
-      "question": "dashboard Docker dans le navigateur, accessible depuis mon téléphone sans terminal ouvert",
+      "question": "dashboard web pour Docker accessible depuis le navigateur, alternative à lazydocker",
       "anchor": ""
     },
     {
-      "question": "L'API REST de Portainer renvoie-t-elle exactement la même liste de containers que la page Containers ?",
+      "question": "voir containers, images, volumes et réseaux d'un host Docker dans une seule interface web",
       "anchor": "seeing-what-portainer-sees"
     },
     {
-      "question": "Portainer Community Edition gère-t-il Kubernetes, ou c'est réservé à la Business Edition ?",
+      "question": "Portainer Community Edition ou Business Edition, laquelle choisir pour un seul host Docker ?",
       "anchor": "what-portainer-actually-is"
     },
     {
-      "question": "installer Portainer CE : docker run avec l'image officielle, sans rien builder",
+      "question": "installer Portainer avec Docker Compose",
       "anchor": "setting-it-up"
     },
     {
-      "question": "Comment créer le compte admin sur https://localhost:9443 juste après le premier lancement ?",
+      "question": "démarrer Portainer pour la première fois",
       "anchor": "first-run"
     },
     {
-      "question": "logs en direct, stats et shell dans un container, directement depuis Portainer",
+      "question": "créer le compte admin de Portainer au premier démarrage",
+      "anchor": "first-run"
+    },
+    {
+      "question": "consulter les logs en direct d'un container dans Portainer",
       "anchor": "containers-logs-stats-and-a-shell"
     },
     {
-      "question": "Comment déployer un compose.yaml en le collant dans une Stack Portainer, sans passer par docker compose en ligne de commande ?",
+      "question": "ouvrir un shell dans un container depuis l'interface web de Portainer",
+      "anchor": "containers-logs-stats-and-a-shell"
+    },
+    {
+      "question": "déployer une stack depuis le navigateur avec Portainer",
       "anchor": "stacks-deploy-a-composeyaml-from-the-browser"
     },
     {
-      "question": "Portainer, lazydocker ou Docker Desktop : qui fait quoi pour gérer mes containers ?",
+      "question": "différence entre Portainer, lazydocker et Docker Desktop",
       "anchor": "docker-desktop-lazydocker-portainer-who-does-what"
     },
     {
-      "question": "exposer Portainer en dehors du LAN, bonne ou mauvaise idée ?",
+      "question": "exposer Portainer sur le réseau local sans l'ouvrir à Internet",
       "anchor": "a-word-on-exposure"
     },
     {
-      "question": "ajouter une autre machine Docker à gérer depuis Portainer",
+      "question": "gérer une autre machine Docker depuis Portainer",
       "anchor": "managing-another-machine"
     }
   ]

@@ -1,73 +1,56 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T01:26:26.407Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:00:43.981Z",
+  "durationMs": 23496,
   "source": "index.md",
-  "sourceHash": "3bea5abcea02dc3ccf1c147af2160014b0dc1824",
-  "durationMs": 202820,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "intégrer PHP-CS-Fixer dans VSCode",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Mentions VSCode extensions exist but gives no integration steps.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "configurer PHP_CodeSniffer pour un projet PHP",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Names the tool only; no configuration instructions provided.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "image Docker pour l'analyse statique PHP avec jakzal/phpqa",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Links to another article; no Docker image details here.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "configurer pre-commit-hooks pour formater le code PHP avant commit",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Links to another article; no pre-commit configuration steps.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "pipeline distant formater PHP automatiquement",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Mentions pipeline in passing; no setup instructions given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T14:03:11.197Z",
-    "articleHash": "608695d9db18a3fab8f42d53f9487d94bed88341",
-    "questionsHash": "64717b3e6ad96923",
-    "status": "applied",
-    "rejected": 5,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "3bea5abcea02dc3ccf1c147af2160014b0dc1824",
   "questions": [
     {
-      "question": "comment formater du code PHP en ligne sans rien installer",
+      "question": "formater du code PHP en ligne sans rien installer",
       "anchor": ""
     },
     {
-      "question": "outil en ligne pour nettoyer du code PHP copié-collé d'un forum",
+      "question": "comment nettoyer rapidement du vieux code PHP en vrac ?",
       "anchor": ""
     },
     {
-      "question": "Pint-express comment ça marche pour le code PHP",
+      "question": "outil en ligne pour reformatage instantané du code PHP par copier-coller",
       "anchor": ""
     },
     {
-      "question": "linter PHP en ligne gratuit pour le code mal formaté",
+      "question": "comment rendre plus propre un extrait de code PHP mal formaté en cinq secondes ?",
       "anchor": ""
     },
     {
-      "question": "transformer du code PHP en vrac en code propre rapidement",
+      "question": "comment utiliser Pint-express pour embellir du code PHP non Laravel ?",
       "anchor": ""
+    },
+    {
+      "question": "comment formater du code PHP collé depuis une question de forum mal formatée ?",
+      "anchor": ""
+    },
+    {
+      "question": "comment configurer PHP-CS-Fixer dans son éditeur pour ses projets PHP ?",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "comment intégrer PHP_CodeSniffer dans un pipeline CI ?",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "comment lancer un contrôle de formatage PHP avant chaque commit ?",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "comment installer PHP-CS-Fixer dans un projet PHP suivi ?",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "comment utiliser jakzal/phpqa pour analyser du code PHP sans rien installer ?",
+      "anchor": "if-youre-a-php-developer"
     }
   ]
 }

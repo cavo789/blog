@@ -1,60 +1,43 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:10:56.169Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:19:44.574Z",
+  "durationMs": 22000,
   "source": "index.md",
-  "sourceHash": "bd3ecbb457a3f565f4d83e5f782cee156753ca2e",
-  "durationMs": 113912,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:25:40.147Z",
-    "articleHash": "6e95bc3dda734d1f23405242d289334cc44e9fb8",
-    "questionsHash": "0d7d94fa702505f2",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "bd3ecbb457a3f565f4d83e5f782cee156753ca2e",
   "questions": [
     {
-      "question": "0: comment supprimer un dossier FTP en quelques secondes sans SSH",
+      "question": "supprimer un dossier entier via FTP sans accès SSH",
       "anchor": ""
     },
     {
-      "question": "0: script PHP pour vider un répertoire via le navigateur",
+      "question": "comment vider un site web complet en quelques secondes ?",
       "anchor": ""
     },
     {
-      "question": "0: contourner la lenteur de la suppression de fichiers FTP",
+      "question": "créer un script PHP pour supprimer un dossier sur le serveur",
       "anchor": ""
     },
     {
-      "question": "0: exécuter un script PHP à distance pour effacer un site complet",
+      "question": "lancer un script de suppression depuis le navigateur",
       "anchor": ""
     },
     {
-      "question": "0: script PHP qui s'autodétruit après suppression d'un dossier FTP",
+      "question": "comment supprimer des fichiers via FTP sans les traiter un par un ?",
       "anchor": ""
     },
     {
-      "question": "0: comment supprimer tous les fichiers d'un site web FTP rapidement",
+      "question": "supprimer le script PHP après vidage d'un dossier pour sécuriser le site",
       "anchor": ""
     },
     {
-      "question": "0: supprimer un répertoire serveur sans accès SSH",
+      "question": "script PHP qui vide un dossier entier et s'auto-supprime",
       "anchor": ""
     },
     {
-      "question": "0: lancer un script PHP par URL pour vider un dossier FTP",
-      "anchor": ""
-    },
-    {
-      "question": "0: suppression massive de fichiers FTP sans client lourd",
-      "anchor": ""
-    },
-    {
-      "question": "0: exécuter un script PHP pour vider un dossier FTP en une fois",
+      "question": "un script de vidage de dossier demande-t-il une confirmation avant d'effacer tout ?",
       "anchor": ""
     }
   ]

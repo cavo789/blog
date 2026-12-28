@@ -1,64 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T19:59:07.946Z",
+  "think": "medium",
+  "generated": "2026-12-28T13:04:48.878Z",
+  "durationMs": 19467,
   "source": "index.md",
-  "sourceHash": "9651c94b44be0b702acf1b3e2ee4c199d4e6f4eb",
-  "durationMs": 128636,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "comment changer l'emplacement par défaut de WSL sur Windows",
-      "anchor": "",
-      "reason": "not answered: Article déplace une distro existante, ne définit pas un emplacement par défaut.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T12:03:19.414Z",
-    "articleHash": "3b545916c419f2fc25903dcc06f5cd4f9170e780",
-    "questionsHash": "8ce76ef78678dfd6",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "9651c94b44be0b702acf1b3e2ee4c199d4e6f4eb",
   "questions": [
     {
-      "question": "comment déplacer sa distro WSL2 du disque C: vers D:",
+      "question": "comment déplacer WSL vers le disque D pour libérer de l'espace sur C:",
       "anchor": ""
     },
     {
-      "question": "libérer de l'espace sur C: en déplaçant WSL",
+      "question": "installer WSL sur un autre disque que le disque C",
       "anchor": ""
     },
     {
-      "question": "commandes wsl --export et wsl --import pour changer le chemin d'installation",
+      "question": "comment exporter une distribution WSL avant de la déplacer",
       "anchor": ""
     },
     {
-      "question": "déplacer la partition Docker vers un autre disque",
+      "question": "comment importer une distribution WSL sur un second disque",
       "anchor": ""
     },
     {
-      "question": "étapes pour exporter et réimporter une distribution Linux WSL",
+      "question": "comment supprimer l'ancienne distribution WSL après l'export",
       "anchor": ""
     },
     {
-      "question": "wsl --export suivi de wsl --import sur un second lecteur",
+      "question": "comment arrêter WSL avant de déplacer une distribution",
       "anchor": ""
     },
     {
-      "question": "faut-il redémarrer après avoir déplacé WSL vers un autre emplacement ?",
+      "question": "comment créer un dossier temporaire pour stocker l'export WSL",
       "anchor": ""
     },
     {
-      "question": "déplacer WSL sans perdre ses dossiers et configurations",
+      "question": "que donne la commande wsl --list dans PowerShell",
       "anchor": ""
     },
     {
-      "question": "commande PowerShell pour arrêter WSL avant le déplacement",
+      "question": "comment déplacer la partition Docker Desktop de WSL vers un autre disque",
+      "anchor": ""
+    },
+    {
+      "question": "faut-il redémarrer l'ordinateur après un déplacement de distribution WSL",
       "anchor": ""
     }
   ]

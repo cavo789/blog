@@ -1,58 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:36:19.786Z",
-  "durationMs": 52684,
+  "think": "medium",
+  "generated": "2026-12-28T10:55:15.103Z",
+  "durationMs": 16980,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "b0e3ee6c06fbd11194ae15b609e33223e28f1498",
   "questions": [
     {
-      "question": "Comment donner un nom stable à un rôle Ollama pour appeler code-fast dans tes scripts au lieu d'un nom de LLM précis ?",
+      "question": "installer Ollama avec Docker pour y créer des Modelfiles",
       "anchor": ""
     },
     {
-      "question": "code-fast, code-quality, task-tiny : à quoi sert chaque nom au quotidien ?",
+      "question": "comment donner un nom stable à un rôle Ollama pour que mes scripts n'appellent jamais un modèle précis ?",
       "anchor": "three-names-three-roles"
     },
     {
-      "question": "Un Modelfile, c'est quoi : un entraînement, une copie du modèle, ou juste des instructions et des réglages ?",
+      "question": "qu'est-ce qu'un Modelfile Ollama et quelles instructions contient-il ?",
       "anchor": "what-a-modelfile-is"
     },
     {
-      "question": "Pourquoi utiliser trois modèles Ollama différents plutôt qu'un seul modèle pour tout ?",
-      "anchor": "why-three-models"
+      "question": "comment configurer le prompt système et la température d'un Modelfile ?",
+      "anchor": "the-three-modelfiles"
     },
     {
-      "question": "code-fast : comment avoir des réponses courtes et stables, sans préambule, pour un message de commit ?",
+      "question": "comment obtenir des réponses courtes et stables pour un message de commit avec code-fast ?",
       "anchor": "code-fast-stable-short-answers"
     },
     {
-      "question": "code-quality : comment faire une revue de code classée par gravité, sans résumé ni reformulation du code ?",
+      "question": "comment faire relire un diff par code-quality sans reformulation du code ?",
       "anchor": "code-quality-the-reviewer"
     },
     {
-      "question": "task-tiny : pourquoi choisir un petit modèle exprès pour les titres et les tags Open WebUI ?",
+      "question": "pourquoi utiliser un petit modèle volontairement pour les titres et tags de fond ?",
       "anchor": "task-tiny-small-on-purpose"
     },
     {
-      "question": "Comment créer les trois modèles avec ollama create depuis leurs Modelfiles quand Ollama tourne dans Docker ?",
+      "question": "comment créer les Modelfiles code-fast, code-quality et task-tiny ?",
       "anchor": "creating-them"
     },
     {
-      "question": "Comment passer un diff en pipe à ollama run code-quality dans Docker sans que Docker refuse l'appel ?",
+      "question": "comment utiliser un nom de Modelfile dans un script qui passe un diff en pipe ?",
       "anchor": "using-them"
     },
     {
-      "question": "Un Modelfile peut-il désactiver le raisonnement d'un modèle, ou faut-il s'attendre à ce piège ?",
+      "question": "pourquoi Docker refuse-t-il un appel Ollama quand l'entrée arrive par un pipe ?",
       "anchor": "two-traps"
     },
     {
-      "question": "Pourquoi revoir ses Modelfiles chaque trimestre au lieu de les laisser figés ?",
-      "anchor": "why-review-them-every-quarter"
-    },
-    {
-      "question": "Comment changer de LLM derrière code-fast en ne modifiant que la ligne FROM et en recréant le modèle ?",
+      "question": "comment mettre à jour un Modelfile quand un meilleur LLM sort, sans modifier mes scripts ?",
       "anchor": "how-to-update-them"
     }
   ]

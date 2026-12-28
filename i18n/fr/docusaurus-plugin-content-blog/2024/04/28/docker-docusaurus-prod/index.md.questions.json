@@ -1,50 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:12:35.567Z",
-  "durationMs": 39477,
+  "think": "medium",
+  "generated": "2026-12-28T12:22:29.483Z",
+  "durationMs": 17503,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "5700a91738797d400f770ea530829d88fe549482",
   "questions": [
     {
-      "question": "Comment empaqueter tout un site Docusaurus dans une seule image Docker autonome ?",
+      "question": "installer Docusaurus dans une image Docker multi-stage",
       "anchor": ""
     },
     {
-      "question": "lancer le blog de démonstration Docusaurus hors ligne en une seule commande",
+      "question": "comment obtenir un site Docusaurus fonctionnant hors ligne avec Docker",
       "anchor": "result"
     },
     {
-      "question": "Comment créer un blog bidon Docusaurus avec quelques articles si je n'ai pas encore d'installation ?",
+      "question": "créer un site Docusaurus de test avec des articles bidon",
       "anchor": "create-a-dummy-blog-if-needed"
     },
     {
-      "question": "préparer une installation Docusaurus existante pour Docker",
+      "question": "configurer une installation Docusaurus existante pour Docker",
       "anchor": "prepare-our-docusaurus-installation-for-docker"
     },
     {
-      "question": "Comment écrire un Dockerfile multi-stage en 3 stages pour un site Docusaurus ?",
+      "question": "comment créer un Dockerfile multi-stage qui réduit la taille de l'image Docusaurus",
       "anchor": "create-a-dockerfile-file"
     },
     {
-      "question": "Que doit contenir le fichier .dockerignore d'un projet Docusaurus ?",
+      "question": "créer un fichier .dockerignore pour un projet Docusaurus Docker",
       "anchor": "create-a-dockerignore-file"
     },
     {
-      "question": "Comment construire l'image Docker de son site Docusaurus une fois le Dockerfile prêt ?",
+      "question": "comment construire l'image Docker de mon site Docusaurus",
       "anchor": "build-our-docker-image"
     },
     {
-      "question": "Comment lancer le container et faire tourner le site depuis l'image construite ?",
+      "question": "lancer l'image Docker de mon site Docusaurus",
       "anchor": "run-the-image-ie-create-a-container-and-run-the-site"
     },
     {
-      "question": "Comment démarrer une session shell interactive dans le container Docusaurus en cours d'exécution ?",
+      "question": "démarrer une session shell interactive dans le container Docusaurus",
       "anchor": "start-an-interactive-shell-session"
     },
     {
-      "question": "Comment publier son image Docusaurus sur Docker Hub ?",
+      "question": "publier une image Docker Docusaurus sur Docker Hub",
       "anchor": "push-it-on-docker"
     },
     {

@@ -1,60 +1,51 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T23:50:27.299Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:14:12.700Z",
+  "durationMs": 21168,
   "source": "index.md",
-  "sourceHash": "1fee68eb63a56f56af1ddce30ea676c0e20a7333",
-  "durationMs": 159985,
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:36:23.339Z",
-    "articleHash": "39597a3c6f0e1ba0a87ba6b4cca838629e3c6b1e",
-    "questionsHash": "1a70d63677321a38",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
+  "sourceHash": "1fee68eb63a56f56af1ddce30ea676c0e20a7333",
   "questions": [
     {
-      "question": "comment vérifier si les fonctions d'un script Bash sont définies dans l'ordre alphabétique ?",
-      "anchor": "get-the-list-of-functions-in-a-bash-script"
+      "question": "Comment vérifier si les fonctions d'un script Bash sont déclarées dans l'ordre alphabétique ?",
+      "anchor": ""
     },
     {
-      "question": "utiliser diff et sort pour comparer l'ordre des fonctions dans un fichier .sh",
-      "anchor": "get-the-list-of-functions-in-a-bash-script"
+      "question": "Comment savoir quelles fonctions déplacer pour les trier alphabétiquement dans un script ?",
+      "anchor": ""
     },
     {
-      "question": "que signifient les lignes qui ne correspondent pas dans le diff des fonctions ?",
+      "question": "Comment afficher la différence entre l'ordre de déclaration et l'ordre trié des fonctions ?",
       "anchor": "result"
     },
     {
-      "question": "afficher un message de confirmation quand toutes les fonctions sont bien rangées",
-      "anchor": "get-the-list-of-functions-in-a-bash-script"
-    },
-    {
-      "question": "créer un fichier .sh de test avec des fonctions vides dans le désordre",
-      "anchor": "create-a-simple-bash-script-to-play-with-this-blog-post"
-    },
-    {
-      "question": "générer un script Bash minimal pour pratiquer la vérification du tri des fonctions",
-      "anchor": "create-a-simple-bash-script-to-play-with-this-blog-post"
-    },
-    {
-      "question": "extraire les noms de fonctions d'un script et les comparer à une liste triée avec diff",
-      "anchor": "get-the-list-of-functions-in-a-bash-script"
-    },
-    {
-      "question": "corriger l'ordre des fonctions dans un script shell pour éliminer les différences",
+      "question": "Comment obtenir la confirmation que les fonctions d'un script sont bien ordonnées ?",
       "anchor": "result"
     },
     {
-      "question": "scanner un dossier complet pour vérifier automatiquement si les fonctions sont triées dans les fichiers .sh",
+      "question": "Comment créer un script Bash de test avec des fonctions vides ?",
+      "anchor": "create-a-simple-bash-script-to-play-with-this-blog-post"
+    },
+    {
+      "question": "Comment obtenir la liste des fonctions d'un script Bash ?",
+      "anchor": "get-the-list-of-functions-in-a-bash-script"
+    },
+    {
+      "question": "Comment trier la liste des fonctions affichée dans la console ?",
+      "anchor": "get-the-list-of-functions-in-a-bash-script"
+    },
+    {
+      "question": "Comment lancer la vérification de l'ordre des fonctions d'un script en ligne de commande ?",
+      "anchor": "get-the-list-of-functions-in-a-bash-script"
+    },
+    {
+      "question": "Comment créer un script qui parcourt tous les fichiers .sh d'un dossier ?",
       "anchor": "process-all-scripts-from-a-specific-folder"
     },
     {
-      "question": "script bash pour industrialiser le contrôle de l'ordre alphabétique des fonctions sur plusieurs fichiers",
+      "question": "Comment vérifier l'ordre des fonctions dans tous les scripts d'un dossier donné ?",
       "anchor": "process-all-scripts-from-a-specific-folder"
     }
   ]

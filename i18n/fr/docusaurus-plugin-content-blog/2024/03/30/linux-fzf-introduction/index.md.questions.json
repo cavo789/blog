@@ -1,65 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:16:41.220Z",
+  "think": "medium",
+  "generated": "2026-12-28T12:27:57.407Z",
+  "durationMs": 17095,
   "source": "index.md",
-  "sourceHash": "f64325a21dcd1547e4db6a0f2f0cc9b73df0d86c",
-  "durationMs": 232648,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "pourquoi la recherche floue de fzf est plus rapide que ctrl+r natif",
-      "anchor": "",
-      "reason": "not answered: Article explains flexibility, not speed advantage over native ctrl+r",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:10:31.077Z",
-    "articleHash": "6a70623a16f449b8eff870c4451dc236da4166bc",
-    "questionsHash": "2ad46875583ed38a",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "f64325a21dcd1547e4db6a0f2f0cc9b73df0d86c",
   "questions": [
     {
-      "question": "fzf linux recherche floue historique bash",
+      "question": "fzf, c'est quoi et à quoi ça sert dans le terminal Linux ?",
       "anchor": ""
     },
     {
-      "question": "lancer un environnement de test fzf avec docker",
+      "question": "comment améliorer la recherche dans l'historique du terminal avec une correspondance floue ?",
+      "anchor": ""
+    },
+    {
+      "question": "essayer fzf dans un container Docker jetable sans rien installer sur sa machine",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "installer fzf sur linux via le script officiel",
+      "question": "comment lancer la démo Docker de fzf pour tester CTRL+R, CTRL+T et ALT+C ?",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "comment installer fzf ?",
       "anchor": "installation"
     },
     {
-      "question": "retrouver une commande bash oubliée avec ctrl+r et la correspondance floue",
+      "question": "que faut-il faire après l'installation de fzf pour que ses raccourcis clavier fonctionnent ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "comment retrouver une commande dans l'historique avec CTRL+R sans connaître l'ordre exact des mots ?",
       "anchor": "playing-with-the-history"
     },
     {
-      "question": "sélectionner plusieurs fichiers dans le terminal avec fzf et tab",
+      "question": "recherche floue dans l'historique bash : taper des lettres dans n'importe quel ordre",
+      "anchor": "playing-with-the-history"
+    },
+    {
+      "question": "comment sélectionner un fichier interactivement avec CTRL+T ?",
       "anchor": "getting-a-list-of-files"
     },
     {
-      "question": "changer de dossier rapidement avec alt+c dans fzf",
+      "question": "comment sélectionner plusieurs fichiers d'un coup avec fzf ?",
+      "anchor": "getting-a-list-of-files"
+    },
+    {
+      "question": "quels raccourcis clavier fzf ajoute-t-il au terminal ?",
       "anchor": "keybindings"
     },
     {
-      "question": "docker build fzf-demo terrain de jeu local",
-      "anchor": "seeing-it-in-action-with-docker"
-    },
-    {
-      "question": "configurer bashrc après l'installation de fzf",
-      "anchor": "installation"
-    },
-    {
-      "question": "sélectionner plusieurs fichiers avec fzf et valider avec enter",
-      "anchor": "getting-a-list-of-files"
+      "question": "comment sauter dans un dossier sans taper son chemin complet avec ALT+C ?",
+      "anchor": "keybindings"
     }
   ]
 }

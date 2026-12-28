@@ -1,51 +1,52 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-14T16:10:52.835Z",
-  "durationMs": 50987,
+  "think": "medium",
+  "generated": "2026-12-28T11:06:49.139Z",
+  "durationMs": 18506,
   "source": "index.md",
   "locale": "fr",
   "sourceHash": "8f7c107275d58dd58d3edde94280ca510d6e6aeb",
   "questions": [
     {
-      "question": "bulle chat flottante docusaurus index questions",
+      "question": "Comment ajouter un point d'entrée à une recherche que les visiteurs ne trouvent pas ?",
       "anchor": ""
     },
     {
-      "question": "comment ajouter un bouton flottant qui monte le composant de recherche existant dans docusaurus",
+      "question": "Comment proposer trois accès au même index de questions sans changer les résultats ?",
       "anchor": "what-changed"
     },
     {
-      "question": "trois points d'entrée même index questions docusaurus justifié",
+      "question": "Pourquoi ajouter une bulle flottante si une palette de commandes existe déjà ?",
       "anchor": "why-three-doors-is-not-redundancy"
     },
     {
-      "question": "composant react panneau flottant lazy mount corpus 468ko focus",
+      "question": "Comment créer une bulle de chat flottante en React sur un site Docusaurus ?",
       "anchor": "building-the-bubble"
     },
     {
-      "question": "deux overlays flottants indépendants s'ouvrent en même temps pub-sub",
+      "question": "Comment éviter de charger la recherche tant que le panneau flottant est fermé ?",
+      "anchor": "building-the-bubble"
+    },
+    {
+      "question": "Comment gérer le focus quand on ouvre et ferme un panneau flottant ?",
+      "anchor": "building-the-bubble"
+    },
+    {
+      "question": "Comment empêcher deux dialogues flottants de s'ouvrir en même temps ?",
       "anchor": "the-two-overlays-problem"
     },
     {
-      "question": "hint première visite une seule fois raccourci clavier docusaurus",
+      "question": "Comment afficher un indice sur le raccourci clavier uniquement à la première visite ?",
       "anchor": "a-hint-that-is-allowed-to-appear-exactly-once-skip-this-if-you-just-want-the-bubble"
     },
     {
-      "question": "ajout point d'entrée fonctionnalité déjà construite docusaurus rapport effort",
+      "question": "Comment limiter un message d'aide à une seule apparition ?",
+      "anchor": "a-hint-that-is-allowed-to-appear-exactly-once-skip-this-if-you-just-want-the-bubble"
+    },
+    {
+      "question": "Quand vaut-il la peine d'ajouter une quatrième porte d'entrée à une fonctionnalité ?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "bulle flottante qui suit le lecteur n'importe quelle page docusaurus",
-      "anchor": "what-changed"
-    },
-    {
-      "question": "composant volontairement mince rien monté quand panneau fermé docusaurus",
-      "anchor": "building-the-bubble"
-    },
-    {
-      "question": "synchroniser deux modales flottantes docusaurus ne pas ouvrir en même temps",
-      "anchor": "the-two-overlays-problem"
     }
   ]
 }

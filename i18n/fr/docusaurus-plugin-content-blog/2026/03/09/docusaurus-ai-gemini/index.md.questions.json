@@ -1,60 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T16:48:05.023Z",
+  "think": "medium",
+  "generated": "2026-12-28T11:24:36.102Z",
+  "durationMs": 20181,
   "source": "index.md",
-  "sourceHash": "ae959a0ff5c87f9f5a29f97191cb1cfdb32df4cb",
   "locale": "fr",
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:14:20.220Z",
-    "articleHash": "052b23f919e052004f3a690579ac900789e5a082",
-    "questionsHash": "d5548018957c183e",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "ae959a0ff5c87f9f5a29f97191cb1cfdb32df4cb",
   "questions": [
     {
-      "question": "ajouter un indicateur de contenu assisté par IA dans un blog Docusaurus",
+      "question": "comment signaler un article écrit avec l'aide d'une IA sur un blog Docusaurus",
       "anchor": ""
     },
     {
-      "question": "à quoi ressemble exactement le rendu de l'icône AI Assisted dans l'en-tête ?",
+      "question": "icône AI Assisted à côté de la date et du temps de lecture Docusaurus",
       "anchor": "the-result"
     },
     {
-      "question": "pourquoi est-il nécessaire de rendre visible l'usage de l'IA dès le header des articles ?",
+      "question": "pourquoi indiquer qu'un article de blog a été assisté par une IA ?",
       "anchor": "why-do-this"
     },
     {
-      "question": "comment utiliser le flag ai_assisted dans le front matter YAML d'un post ?",
+      "question": "comment marquer un article Docusaurus comme assisté par une IA dans le front matter ?",
       "anchor": "step-1-the-ai_assisted-front-matter"
     },
     {
-      "question": "écrire un composant React basique pour l'icône AIIcon",
+      "question": "comment créer un composant React pour afficher un badge AI Assisted dans Docusaurus ?",
       "anchor": "step-2-creating-the-aiicon-component"
     },
     {
-      "question": "lancer le swizzling du thème Docusaurus pour copier les fichiers originaux",
+      "question": "comment afficher un composant personnalisé dans l'en-tête des articles de blog Docusaurus ?",
       "anchor": "step-3-displaying-the-icon-with-swizzling"
     },
     {
-      "question": "importer AIIcon et ajouter la logique conditionnelle dans src/theme/BlogPostItem/index.js",
+      "question": "comment décider d'afficher l'icône AI Assisted selon le front matter dans BlogPostItem ?",
       "anchor": "31-modify-srcthemeblogpostitemindexjs"
     },
     {
-      "question": "afficher la prop AI dans src/theme/BlogPostItem/Header/Info/index.js",
+      "question": "comment transmettre une information personnalisée du composant BlogPostItem vers son Header ?",
+      "anchor": "32-modify-srcthemeblogpostitemheaderindexjs"
+    },
+    {
+      "question": "comment afficher une icône personnalisée dans la zone date et temps de lecture d'un article ?",
       "anchor": "33-modify-srcthemeblogpostitemheaderinfoindexjs"
     },
     {
-      "question": "configurer Google Gemini comme co-auteur dans le fichier authors.yml",
+      "question": "comment ajouter Google Gemini comme co-auteur automatique dans Docusaurus ?",
+      "anchor": "step-4-adding-google-gemini-as-an-author"
+    },
+    {
+      "question": "comment définir un auteur IA dans la configuration des auteurs de mon blog ?",
       "anchor": "41-define-the-ai-author"
     },
     {
-      "question": "modifier src/theme/BlogPostItem/Header/Authors/index.js pour afficher automatiquement l'auteur IA",
-      "anchor": "43-modify-srcthemeblogpostitemheaderauthorsindexjs"
+      "question": "comment personnaliser le composant Authors pour y ajouter un auteur automatique ?",
+      "anchor": "42-swizzle-the-authors-component"
     }
   ]
 }

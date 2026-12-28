@@ -1,50 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:19:23.508Z",
-  "durationMs": 34506,
+  "think": "medium",
+  "generated": "2026-12-28T11:08:25.938Z",
+  "durationMs": 22086,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "8e53a1f42b6b67a0fbdcb257028f456237c95775",
+  "sourceHash": "313ab7e73db4fdcb5a7111b5d3a5c137f1f67e87",
   "questions": [
     {
-      "question": "inspecter les layers d'une image Docker et repérer l'espace gaspillé",
+      "question": "pourquoi les fichiers supprimés dans un layer Docker restent-ils dans l'image finale ?",
       "anchor": ""
     },
     {
-      "question": "pourquoi un fichier supprimé dans un layer supérieur reste compté dans la taille de l'image ?",
+      "question": "comment naviguer dans les layers d'une image Docker avec dive ?",
       "anchor": "what-is-dive"
     },
     {
-      "question": "lancer dive sans installation avec docker run wagoodman/dive:latest",
+      "question": "lancer dive sans installation avec Docker",
       "anchor": "running-dive--no-installation-needed"
     },
     {
-      "question": "comment interpréter le score d'efficacité et l'espace gaspillé affichés par dive ?",
+      "question": "comment installer dive ?",
+      "anchor": "running-dive--no-installation-needed"
+    },
+    {
+      "question": "exemple de Dockerfile Flask qui dépasse 1 Go",
+      "anchor": "the-patient-a-deliberately-terrible-dockerfile"
+    },
+    {
+      "question": "à quoi sert le score d'efficacité affiché par dive ?",
       "anchor": "the-diagnosis-what-dive-reveals"
     },
     {
-      "question": "comment nettoyer le cache apt dans le même RUN que l'installation ?",
+      "question": "comment supprimer le cache apt sans que l'image reste gonflée ?",
       "anchor": "fix-1--clean-up-the-apt-mess-in-the-same-layer"
     },
     {
-      "question": "fusionner plusieurs RUN en un seul pour réduire le nombre de layers",
+      "question": "comment réduire le nombre de layers créés par un Dockerfile ?",
       "anchor": "fix-2--fewer-layers-less-overhead"
     },
     {
-      "question": "comment un build multi-stage réduit l'image de plus de moitié ?",
+      "question": "comment créer un build multi-stage pour alléger une image Python ?",
       "anchor": "fix-3--the-multi-stage-build"
     },
     {
-      "question": "FROM scratch : une image avec un seul binaire et rien d'autre, ça marche vraiment ?",
+      "question": "quelle est la plus petite image Docker possible, avec un seul binaire ?",
       "anchor": "bonus--from-scratch-the-absolute-minimum"
     },
     {
-      "question": "comment utiliser dive comme garde-fou qualité en CI ?",
+      "question": "comment intégrer dive dans une pipeline CI pour bloquer les images trop grosses ?",
       "anchor": "dive-as-a-ci-quality-gate"
     },
     {
-      "question": "automatiser toute la boucle d'analyse et de correction avec Claude Code ?",
+      "question": "comment automatiser l'analyse et la correction d'images avec Claude Code ?",
       "anchor": "claude-code--automate-the-entire-loop"
     }
   ]
