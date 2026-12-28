@@ -57,7 +57,7 @@ By default, Docusaurus’s built-in blog feed may include UI artifacts or miss c
 
 - **stripSelectors** (string[], default: merged with defaults): Additional CSS selectors to remove from the article HTML. Critical selectors (`header`, `svg`) are always removed.
 
-- **ignorePatterns** (string[], default: [`"**/_archived/**"`]): Glob patterns for excluding certain blog files.
+- **ignorePatterns** (string[], default: [`"**/_archived/**"`, `"**/files/**"`]): Glob patterns for excluding certain blog files.
 
 ## Benefits
 

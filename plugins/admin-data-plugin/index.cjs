@@ -91,8 +91,6 @@ module.exports = function adminDataPlugin(context) {
       const outputDir = path.join(outDir, "admin-data");
       fs.ensureDirSync(outputDir);
       fs.writeJsonSync(path.join(outputDir, "drafts.json"), drafts, { spaces: 2 });
-
-      console.log(`[admin-data-plugin] ${drafts.length} draft/unlisted post(s) indexed.`);
     },
   };
 };

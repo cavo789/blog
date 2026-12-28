@@ -61,9 +61,6 @@ export default function asciiInjectorPlugin(context, options) {
       const commentBanner = `<!--\n${rawBanner}\n-->\n\n`;
 
       const htmlFiles = await collectHtmlFiles(outDir);
-      console.log(
-        `[ascii-injector] Preparing to inject banner into ${htmlFiles.length} HTML files...`,
-      );
 
       const results = await Promise.allSettled(
         htmlFiles.map(async (filePath) => {
@@ -95,20 +92,17 @@ export default function asciiInjectorPlugin(context, options) {
         }),
       );
 
-      const ok = results.filter(
-        (r) => r.status === "fulfilled" && r.value && r.value.status === "ok",
-      ).length;
-      const skipped = results.filter(
-        (r) => r.status === "fulfilled" && r.value && r.value.status === "skipped",
-      ).length;
       const failed =
         results.filter(
           (r) => r.status === "fulfilled" && r.value && r.value.status === "error",
         ).length + results.filter((r) => r.status === "rejected").length;
 
-      console.log(
-        `[ascii-injector] Injection complete — ok: ${ok}, skipped: ${skipped}, failed: ${failed}`,
-      );
+      // Silent on success: only a failure is worth a line in the build output.
+      if (failed > 0) {
+        console.warn(
+          `[ascii-injector] Banner injection failed for ${failed}/${htmlFiles.length} HTML files.`,
+        );
+      }
     },
   };
 }

@@ -64,3 +64,4 @@
 - [Updates Entry](feedback_updates_entry.md) — modifier un article publié (même `files/`) = ajouter une entrée `updates:`
 - [No Cost On Drafts](feedback_no_cost_on_drafts.md) — `.unpublished/` : ni traduction FR, ni ELI5, ni aucun appel payant avant publication
 - [GitLab VPN, No Ollama](project_gitlab_vpn_no_ollama.md) — GitLab au bureau via VPN = pas d'Ollama ; partir de GitHub Actions
+- [Silent On Success](feedback_silent_on_success.md) — plugins de build muets si tout va bien ; warn/error seulement en cas de souci

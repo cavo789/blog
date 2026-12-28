@@ -77,9 +77,6 @@ module.exports = function i18nHtaccess() {
       }
 
       fs.writeFileSync(file, content, "utf-8");
-      console.log(
-        `[i18n-htaccess] ${path.relative(process.cwd(), file)} now targets ${base}`,
-      );
     },
   };
 };

@@ -138,8 +138,6 @@ module.exports = function i18nSeoGuard(context, options = {}) {
       // contradictory signal ("here is the French version" + "do not index it"). Strip just
       // those alternates and leave the rest of the page untouched.
       if (currentLocale === defaultLocale) {
-        let stripped = 0;
-
         for (const otherLocale of (locales ?? []).filter((l) => l !== defaultLocale)) {
           const translatedThere = new Set(manifest[otherLocale] ?? []);
 
@@ -157,13 +155,9 @@ module.exports = function i18nSeoGuard(context, options = {}) {
             if (cleaned === html) continue;
 
             fs.writeFileSync(file, cleaned, "utf-8");
-            stripped += 1;
           }
         }
 
-        console.log(
-          `i18n-seo-guard [${currentLocale}]: ${stripped} hreflang alternate(s) removed for untranslated articles.`,
-        );
         return;
       }
 
@@ -171,7 +165,6 @@ module.exports = function i18nSeoGuard(context, options = {}) {
       const siteUrl = siteConfig.url.replace(/\/$/, "");
 
       const pages = findArticlePages(path.join(outDir, "blog"));
-      let guarded = 0;
 
       for (const { slug, file } of pages) {
         if (translated.has(slug)) continue;
@@ -181,14 +174,12 @@ module.exports = function i18nSeoGuard(context, options = {}) {
         if (guardedHtml === null) continue;
 
         fs.writeFileSync(file, guardedHtml, "utf-8");
-        guarded += 1;
       }
 
       // `postsPerPage` comes from docusaurus.config.js, where the blog plugin reads the same
       // constant — the two must not drift. Without it there is no way to know where this
       // locale's content stops, so the listing pass is simply skipped.
       const { postsPerPage } = options;
-      let listingsGuarded = 0;
 
       if (postsPerPage) {
         const lastPageWithContent = Math.max(
@@ -203,15 +194,8 @@ module.exports = function i18nSeoGuard(context, options = {}) {
           if (guardedHtml === null) continue;
 
           fs.writeFileSync(file, guardedHtml, "utf-8");
-          listingsGuarded += 1;
         }
       }
-
-      console.log(
-        `i18n-seo-guard [${currentLocale}]: ${guarded} untranslated article(s) marked noindex; ` +
-          `${translated.size} translation(s) left indexable; ` +
-          `${listingsGuarded} surplus listing page(s) marked noindex.`,
-      );
     },
   };
 };

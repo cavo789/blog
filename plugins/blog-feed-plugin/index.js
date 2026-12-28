@@ -248,7 +248,6 @@ function computeSlug(attributes, relativeFilePath) {
  * @param {object} params.authorsData - parsed `blog/authors.yml`.
  * @param {boolean} params.includeContent - emit `<content:encoded>` bodies.
  * @param {boolean} params.includeImages - emit `<enclosure>` and inline `<img>`.
- * @param {boolean} [params.verbose] - per-item logging (site-wide feed only).
  * @returns {string} the complete RSS 2.0 document.
  */
 function buildRssXml({
@@ -260,7 +259,6 @@ function buildRssXml({
   authorsData,
   includeContent,
   includeImages,
-  verbose = false,
 }) {
   const feed = new Feed({
     title: channel.title,
@@ -304,15 +302,6 @@ function buildRssXml({
         .map((a) => `<dc:creator><![CDATA[${cleanProblemChars(a.name)}]]></dc:creator>`)
         .join(""),
     );
-
-    // Log to confirm data is ready
-    if (verbose && rssAuthors.length > 0) {
-      console.log(
-        `[BlogFeedPlugin] ✍️ Post "${
-          item.title
-        }" - Found authors: ${rssAuthors.map((a) => a.name).join(", ")}`,
-      );
-    }
 
     // Handle enclosure image and description injection
     const postImageUrl = item.frontMatter?.image;
@@ -373,10 +362,6 @@ function buildRssXml({
   // In XML mode, the path is typically rss > channel > item
   const xmlItems = $("channel > item");
 
-  if (verbose) {
-    console.log(`[BlogFeedPlugin] 🔧 Injecting DC tags into ${xmlItems.length} items...`);
-  }
-
   // 4. Inject each item's dc:creator. Positional matching is safe: the feed
   //    library serializes items in the order they were added, which is the
   //    order of `items` — and so of `creatorMarkup`.
@@ -409,7 +394,7 @@ module.exports = function blogFeedPlugin(context, options = {}) {
     includeContent = true,
     includeImages = true,
     stripSelectors = [],
-    ignorePatterns = ["**/_archived/**"],
+    ignorePatterns = ["**/_archived/**", "**/files/**"],
     emitTopicFeeds = true,
     topicMaxItems = 10,
     minPostsPerTagFeed = 1,
@@ -422,8 +407,6 @@ module.exports = function blogFeedPlugin(context, options = {}) {
       try {
         // AJOUTEZ CETTE LIGNE ICI 👇
         const { Feed } = await import("feed");
-
-        console.log(`[BlogFeedPlugin] 🚀 Generating RSS feed...`);
 
         const blogDir = path.join(siteDir, "blog");
         const baseUrl = siteConfig.baseUrl || "/";
@@ -447,7 +430,6 @@ module.exports = function blogFeedPlugin(context, options = {}) {
         let authorsData = {};
         if (fs.existsSync(authorsFile)) {
           authorsData = yaml.load(fs.readFileSync(authorsFile, "utf8"));
-          console.log(`[BlogFeedPlugin] Loaded authors from ${authorsFile}`);
         }
 
         // --- Load Tags ---
@@ -499,7 +481,7 @@ module.exports = function blogFeedPlugin(context, options = {}) {
 
         const metadataItems = rawMetadataItems.filter(Boolean);
         if (!metadataItems.length) {
-          console.log(`[BlogFeedPlugin] No blog posts found.`);
+          console.warn(`[BlogFeedPlugin] No blog posts found.`);
           return;
         }
 
@@ -538,8 +520,12 @@ module.exports = function blogFeedPlugin(context, options = {}) {
           publishedFeedItems = publishedFeedItems.filter((item) =>
             translated.has(item.finalSlug),
           );
-          console.log(
-            `[BlogFeedPlugin] locale ${currentLocale}: ${publishedFeedItems.length} translated article(s) in the feed.`,
+        }
+
+        // An empty feed is still valid XML, so nothing downstream would notice it.
+        if (!publishedFeedItems.length) {
+          console.warn(
+            `[BlogFeedPlugin] The RSS feed is empty (locale ${currentLocale}).`,
           );
         }
 
@@ -568,12 +554,7 @@ module.exports = function blogFeedPlugin(context, options = {}) {
             authorsData,
             includeContent,
             includeImages,
-            verbose: true,
           }),
-        );
-
-        console.log(
-          `[BlogFeedPlugin] ✅ RSS feed written to ${rssPath} (${finalFeedItems.length} items).`,
         );
 
         if (!emitTopicFeeds) return;
@@ -662,10 +643,6 @@ module.exports = function blogFeedPlugin(context, options = {}) {
               }),
             );
           }),
-        );
-
-        console.log(
-          `[BlogFeedPlugin] ✅ ${topicFeeds.length} per-topic feeds written (tags + series).`,
         );
       } catch (err) {
         console.error(`[BlogFeedPlugin] RSS feed generation failed:`, err);

@@ -72,7 +72,6 @@ export default function sitemapEasterEggPlugin() {
 
       const updated = xml.replace(urlsetTag, (m) => `${m}${comment}`);
       await fs.writeFile(sitemapPath, updated, "utf8");
-      console.log("[sitemap-easter-egg] Comment injected into sitemap.xml");
     },
   };
 }

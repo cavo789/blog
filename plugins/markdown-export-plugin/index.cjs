@@ -292,9 +292,6 @@ module.exports = function markdownExportPlugin() {
           const match = String(post.permalink ?? "").match(/blog\/([^/]+)\/?$/);
           return match ? translated.has(match[1]) : false;
         });
-        console.log(
-          `[markdown-export] locale ${currentLocale}: ${localeFiltered.length} translated article(s).`,
-        );
       }
 
       // Only mirror posts that actually got a live route — this is what makes
@@ -317,13 +314,15 @@ module.exports = function markdownExportPlugin() {
         liveRoutes.has(withBaseUrl(post.permalink)),
       );
 
-      console.log(
-        `[markdown-export] Mirroring ${live.length}/${posts.length} blog posts to Markdown…`,
-      );
+      // Zero mirrors once shipped with a green build (see above), so only that is worth a line.
+      if (live.length === 0) {
+        console.warn(
+          `[markdown-export] No blog post mirrored to Markdown (locale ${currentLocale}).`,
+        );
+      }
 
       const unknownAll = new Set();
       const indexable = [];
-      let failed = 0;
 
       for (const post of live) {
         let markdown;
@@ -338,7 +337,6 @@ module.exports = function markdownExportPlugin() {
           // One broken article must never take the whole `yarn build` down —
           // the "one rule" in degrade.cjs already prevents almost every crash;
           // this is the last-resort net for whatever it doesn't catch.
-          failed += 1;
           console.error(
             `[markdown-export] Failed to degrade ${post.file}: ${err.message}`,
           );
@@ -368,11 +366,6 @@ module.exports = function markdownExportPlugin() {
               .join("\n"),
         );
       }
-
-      console.log(
-        `[markdown-export] Done — ${indexable.length} article(s) in /llms.txt, ` +
-          `${live.length - failed}/${live.length} mirrored, ${failed} failed.`,
-      );
     },
   };
 };

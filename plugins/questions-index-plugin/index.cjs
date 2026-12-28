@@ -107,7 +107,7 @@ function dedupeAcrossCorpus(entries) {
   const kept = entries.filter(
     (entry) => counts.get(normalizeForDedupe(entry.question)) === 1,
   );
-  return { kept, droppedCount: entries.length - kept.length };
+  return kept;
 }
 
 /**
@@ -165,12 +165,7 @@ function collectEntries(blogDir, siteDir) {
     }
   }
 
-  const { kept, droppedCount } = dedupeAcrossCorpus(entries);
-  if (droppedCount > 0) {
-    console.log(
-      `questions-index-plugin: dropped ${droppedCount} cross-article duplicate question(s).`,
-    );
-  }
+  const kept = dedupeAcrossCorpus(entries);
 
   return { entries: kept, articlesWithQuestions };
 }
