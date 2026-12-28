@@ -62,3 +62,4 @@
 - [Shell Help](feedback_shell_help.md) — fonctions ai-* : `--help` pédagogique ; synchroniser article ET ~/.zsh/fns
 - [Commit On Main](feedback_commit_on_main.md) — committer sur `main` ; ne stager que ses propres fichiers
 - [Updates Entry](feedback_updates_entry.md) — modifier un article publié (même `files/`) = ajouter une entrée `updates:`
+- [No Cost On Drafts](feedback_no_cost_on_drafts.md) — `.unpublished/` : ni traduction FR, ni ELI5, ni aucun appel payant avant publication
