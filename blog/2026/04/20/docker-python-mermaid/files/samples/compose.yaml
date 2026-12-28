@@ -8,9 +8,9 @@ services:
   api-gateway:
     build: ./services/gateway
     depends_on: [auth-service, user-service]
-    networks: [frontend, backend]
+    networks: [frontend, backend, database]
     environment:
-      - DB_URL=postgres://db:5432/app
+      - DB_URL=postgres://db-primary:5432/app
 
   auth-service:
     image: node:18
@@ -21,7 +21,7 @@ services:
     image: python:3.11
     networks: [backend, database]
     environment:
-      - REDIS_URL=redis:6379
+      - REDIS_URL=redis-cache:6379
 
   db-primary:
     image: postgres:15

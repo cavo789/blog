@@ -13,6 +13,11 @@ series: Diagrams as code
 date: 2026-04-20
 ai_assisted: true
 blueskyRecordKey: 3mjwbgrn2os2o
+updates:
+  - date: 2026-12-27
+    note: "Updated Node.js from 20 to 24."
+  - date: 2026-12-28
+    note: "Fixed the sample compose.yaml: the database and cache URLs now use the names of the services."
 ---
 
 ![Documentation as Code : transformez votre infrastructure en diagrammes soignés avec Python et Mermaid](/img/v2/docker-python-mermaid.webp)

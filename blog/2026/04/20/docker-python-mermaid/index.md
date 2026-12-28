@@ -16,6 +16,8 @@ blueskyRecordKey: 3mjwbgrn2os2o
 updates:
   - date: 2026-12-27
     note: "Updated Node.js from 20 to 24."
+  - date: 2026-12-28
+    note: "Fixed the sample compose.yaml: the database and cache URLs now use the names of the services."
 ---
 
 ![Documentation as Code: Transform Your Infrastructure into Beautiful Diagrams with Python and Mermaid](/img/v2/docker-python-mermaid.webp)

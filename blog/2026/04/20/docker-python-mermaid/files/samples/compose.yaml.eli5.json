@@ -3,7 +3,7 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-27T23:10:59.506Z",
   "source": "compose.yaml",
-  "sourceHash": "d40782bbbebc879dde6259c736085dec5c673e07",
+  "sourceHash": "4ffaab170a7417b529ac02d91aad8061a2224647",
   "lang": "yaml",
   "textLang": "en",
   "summary": "This is a Docker Compose configuration that defines a multi-service application architecture. It sets up an nginx reverse proxy on the frontend, connects it to an API gateway that depends on authentication and user services, and includes a PostgreSQL database and Redis cache on the backend for persistence and caching. The services are organized into three separate networks to control which components can communicate with each other.",
@@ -18,8 +18,8 @@
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:35:42.782Z",
-    "hash": "980660bc7d7c3b166b251051b0eb294a72a1863c",
+    "judged": "2026-12-28T08:25:36.056Z",
+    "hash": "55517a95e4230fafd48c24a0727f4a093b25daa6",
     "summary": {
       "verdict": "ok"
     },

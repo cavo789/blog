@@ -3,22 +3,22 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-27T23:10:58.341Z",
   "source": "compose.yaml",
-  "sourceHash": "d40782bbbebc879dde6259c736085dec5c673e07",
+  "sourceHash": "4ffaab170a7417b529ac02d91aad8061a2224647",
   "lang": "yaml",
   "textLang": "fr",
   "summary": "Ce fichier Docker Compose définit une architecture microservices avec six services : un proxy nginx en façade, une passerelle API, deux services métier (authentification et utilisateurs), une base de données PostgreSQL et un cache Redis. Les services communiquent via trois réseaux distincts qui isolent le trafic front-end, back-end et base de données.",
   "explanations": {
     "10": "depends_on démarre auth-service et user-service avant api-gateway. Il ne règle que l'ordre de démarrage : il n'attend pas que ces services soient prêts à répondre.",
-    "13": "DB_URL est une variable d'environnement passée au conteneur : l'adresse de la base PostgreSQL, sous la forme hôte (db), port (5432) et nom de la base (app).",
+    "13": "DB_URL est une variable d'environnement passée au conteneur : l'adresse de la base PostgreSQL, sous la forme hôte (db-primary, le nom du service), port (5432) et nom de la base (app).",
     "18": "Les volumes nommés comme auth_data:/data créent un stockage persistant : auth_data persiste sur l'hôte tandis que /data est le chemin dans le conteneur.",
-    "24": "REDIS_URL est une variable d'environnement qui donne à l'application l'adresse du serveur Redis : son nom d'hôte et son port, 6379.",
+    "24": "REDIS_URL donne à l'application l'adresse du serveur Redis : redis-cache, le nom du service, et son port, 6379. Docker traduit ce nom en adresse sur le réseau partagé.",
     "41": "Le driver: bridge crée un réseau de type bridge pour database, ce qui permet l'isolation réseau tout en autorisant la communication entre services connectés à ce réseau."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:35:39.787Z",
-    "hash": "07ec6f9938b04e5f5872f7962d1f0f43cd4f061d",
+    "judged": "2026-12-28T08:25:33.227Z",
+    "hash": "15a180b5230d128d5a504249cc3d5d5ab51b8451",
     "summary": {
       "verdict": "ok"
     },
