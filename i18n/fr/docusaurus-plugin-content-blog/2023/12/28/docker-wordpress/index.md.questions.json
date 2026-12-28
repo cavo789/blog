@@ -1,53 +1,61 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T21:53:17.384Z",
+  "generated": "2026-12-28T09:00:10.198Z",
   "source": "index.md",
   "sourceHash": "d96762da2ef9f8016ea6dc19c1a69dfc712c8cef",
-  "durationMs": 183363,
+  "durationMs": 68589,
   "locale": "fr",
   "triage": {
     "version": 1,
     "model": "code-quality:latest",
-    "date": "2026-09-24T12:35:10.305Z",
+    "date": "2026-12-28T09:14:18.407Z",
     "articleHash": "2edd5aa2dfa476981e261298c8b352c0f07c5ed1",
-    "questionsHash": "20a1df430bc9d16f",
+    "questionsHash": "2b30d338fb62fd3f",
     "status": "applied",
     "rejected": 0,
-    "anchorsMoved": 2
+    "anchorsMoved": 1
   },
   "questions": [
     {
-      "question": "comment installer wordpress avec docker en 3 commandes sans docker compose",
+      "question": "installer WordPress avec Docker en trois commandes",
       "anchor": "three-commands-one-wordpress-site"
     },
     {
-      "question": "quelles commandes exécuter pour avoir l'assistant d'installation wordpress sur le port 8080",
+      "question": "Comment lancer WordPress avec Docker sans docker-compose ?",
       "anchor": "three-commands-one-wordpress-site"
     },
     {
-      "question": "docker network create wordpress pour relier les containers",
+      "question": "Sur quel port le site WordPress est-il accessible après le lancement des containers ?",
+      "anchor": "three-commands-one-wordpress-site"
+    },
+    {
+      "question": "créer un réseau Docker : docker network create wordpress",
       "anchor": "first-step-we-need-a-network"
     },
     {
-      "question": "lancer un container mysql 8 ou mariadb 11 avec les variables MYSQL_DATABASE et MYSQL_USER",
+      "question": "Comment démarrer un container MySQL 8.4 ou MariaDB 11.4 pour WordPress ?",
       "anchor": "second-step-we-need-a-database-container"
     },
     {
-      "question": "mapper le port 8080 sur le container wordpress et configurer WORDPRESS_DB_HOST",
+      "question": "Comment configurer la base de données WordPress avec les variables d'environnement MYSQL_DATABASE et MYSQL_USER ?",
+      "anchor": "second-step-we-need-a-database-container"
+    },
+    {
+      "question": "Comment lancer le container WordPress wordpress:php8.3-apache sur le port 8080 ?",
       "anchor": "third-step-we-need-wordpress"
     },
     {
-      "question": "démarrer phpmyadmin en complément d'une installation wordpress docker existante",
+      "question": "Quelle valeur mettre dans WORDPRESS_DB_HOST pour relier WordPress à db_wordpress ?",
+      "anchor": "third-step-we-need-wordpress"
+    },
+    {
+      "question": "Comment démarrer phpMyAdmin pour accéder à la base de données WordPress ?",
       "anchor": "optional-start-phpmyadmin"
     },
     {
-      "question": "comment arrêter et supprimer les containers wordpress et le réseau associé",
+      "question": "Comment supprimer les containers créés pour WordPress ?",
       "anchor": "remove-containers"
-    },
-    {
-      "question": "docker run en ligne de commande ou docker compose pour un site jetable",
-      "anchor": "three-commands-one-wordpress-site"
     }
   ]
 }

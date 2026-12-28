@@ -1,54 +1,60 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:08:31.172Z",
-  "durationMs": 40806,
+  "generated": "2026-12-28T08:58:15.112Z",
   "source": "index.mdx",
-  "locale": "fr",
   "sourceHash": "04b7744cde38a2565513fdfe57dba802fa0df712",
+  "durationMs": 40911,
+  "locale": "fr",
+  "triage": {
+    "version": 1,
+    "model": "code-quality:latest",
+    "date": "2026-12-28T09:13:06.175Z",
+    "articleHash": "908f3428e310da3cf3424727e4b3bd98f54e6cd9",
+    "questionsHash": "6d7c83107c2f2c8c",
+    "status": "applied",
+    "rejected": 0,
+    "anchorsMoved": 2
+  },
   "questions": [
     {
-      "question": "installer Joomla en local avec Docker sans rien installer sur le disque",
-      "anchor": ""
-    },
-    {
-      "question": "docker compose up -d puis ouvrir http://localhost:8080, c'est tout pour démarrer ?",
+      "question": "installer Joomla avec Docker en local",
       "anchor": "two-minutes-one-file-your-joomla-is-running"
     },
     {
-      "question": "quand je lance docker compose up -d, Docker crée un réseau et deux containers, c'est ça ?",
+      "question": "docker compose up -d : comment lancer Joomla en local ?",
+      "anchor": "two-minutes-one-file-your-joomla-is-running"
+    },
+    {
+      "question": "docker compose : comment créer le réseau et les containers Joomla et MySQL ?",
       "anchor": "what-just-happened"
     },
     {
-      "question": "comment configurer docker compose pour que Apache, PHP et MySQL communiquent ensemble ?",
-      "anchor": "docker-compose"
+      "question": "comment configurer le fichier docker-compose.yml avec les services Joomla et MySQL ?",
+      "anchor": "two-minutes-one-file-your-joomla-is-running"
     },
     {
-      "question": "l'image Docker de Joomla 6.1 embarque déjà PHP et Apache, il faut vraiment installer autre chose ?",
-      "anchor": "docker-images"
+      "question": "télécharger les images Docker Joomla et MySQL avec docker compose",
+      "anchor": "download-images"
     },
     {
-      "question": "une fois les containers lancés, comment finir l'installation de Joomla dans le navigateur ?",
+      "question": "que répondre à l'installateur web de Joomla sur localhost:8080 ?",
       "anchor": "install-joomla"
     },
     {
-      "question": "tout se passe en RAM avec Docker, comment éviter de perdre mon site quand j'arrête le container ?",
-      "anchor": "everything-is-done-in-ram"
-    },
-    {
-      "question": "comment synchroniser les fichiers Joomla du container avec mon ordinateur ?",
+      "question": "comment synchroniser les fichiers de Joomla avec votre ordinateur pour ne pas tout perdre en RAM ?",
       "anchor": "synchronize-with-your-computer"
     },
     {
-      "question": "comment lancer une commande CLI à l'intérieur du container Joomla ?",
+      "question": "comment lancer une commande CLI dans le container Joomla ?",
       "anchor": "start-a-cli-command"
     },
     {
-      "question": "comment utiliser un autre port que 8080 pour lancer un deuxième site Joomla ?",
+      "question": "comment changer le port 8080 par un autre port pour Joomla ?",
       "anchor": "using-another-port"
     },
     {
-      "question": "comment remplacer MySQL par PostgreSQL ou MariaDB dans mon docker compose Joomla ?",
+      "question": "PostgreSQL ou MariaDB pour Joomla : comment utiliser une autre base de données que MySQL ?",
       "anchor": "did-you-prefer-postgresql-or-mariadb"
     },
     {

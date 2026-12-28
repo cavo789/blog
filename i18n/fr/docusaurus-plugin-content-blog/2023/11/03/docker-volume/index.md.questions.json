@@ -1,65 +1,73 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T19:50:16.126Z",
+  "generated": "2026-12-28T09:04:37.170Z",
   "source": "index.md",
   "sourceHash": "98cee616ed85058ffa5a9c3ed4537e1cc089dafb",
-  "durationMs": 179052,
+  "durationMs": 118478,
   "locale": "fr",
+  "rejected": [
+    {
+      "question": "Qu'est-ce qu'un bind mount avec -v $(pwd):/var/www/html par rapport aux volumes gérés par Docker ?",
+      "anchor": "the-same-container-before-the-file-existed",
+      "reason": "not answered: Article only defines briefly and defers comparison to linked page.",
+      "date": "2026-12-28"
+    }
+  ],
   "triage": {
     "version": 1,
     "model": "code-quality:latest",
-    "date": "2026-09-24T12:00:30.998Z",
+    "date": "2026-12-28T09:10:40.506Z",
     "articleHash": "ad5c63d0f60076ff2727bac17a1c09c9156a8065",
-    "questionsHash": "29c8a9612f897faa",
+    "questionsHash": "1596c2090dc081ed",
     "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
+    "rejected": 1,
+    "anchorsMoved": 1
   },
   "questions": [
     {
-      "question": "docker persister les données entre l'hôte et le container",
+      "question": "Pourquoi les fichiers créés par un script PHP dans un container Docker sans -v n'apparaissent-ils pas sur mon disque ?",
+      "anchor": ""
+    },
+    {
+      "question": "Comment lancer un container php:8.3-apache avec --name step_1_2 --detach -v $(pwd):/var/www/html et -p 81:80 ?",
       "anchor": "what--v-does-for-you"
     },
     {
-      "question": "comment synchroniser un dossier local avec un container php en cours d'exécution",
+      "question": "Comment créer un fichier dans le dossier courant pour qu'il soit servi sur http://127.0.0.1:81/ sans rebuild ?",
       "anchor": "what--v-does-for-you"
     },
     {
-      "question": "docker run -v $(pwd):/var/www/html sert à quoi exactement",
+      "question": "En quoi le partage avec -v est-il bi-directionnel entre l'éditeur sur l'hôte et le script PHP dans le container ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "synchroniser dossier local et container apache en direct",
-      "anchor": "what--v-does-for-you"
+      "question": "Supprimer un container sans -v entraîne-t-il la perte des fichiers écrits en mémoire ?",
+      "anchor": "why-it-works"
     },
     {
-      "question": "comment éviter que les fichiers créés par docker appartiennent à root sur l'hôte",
+      "question": "Pourquoi les fichiers créés par le container dans /var/www/html n'appartiennent-ils pas toujours à mon utilisateur sur l'hôte ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "différence entre stockage en mémoire et bind mount dans docker",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "remplacer $(pwd) par %cd% sous windows pour le volume docker",
+      "question": "Comment adapter la commande docker run avec -v $(pwd) sous Windows ?",
       "anchor": "doing-it-yourself"
     },
     {
-      "question": "lancer vscode depuis le terminal linux pour éditer un fichier monté dans docker",
+      "question": "Comment démarrer Visual Studio Code depuis la console Linux pour le projet partagé avec le container php:8.3-apache ?",
       "anchor": "doing-it-yourself"
     },
     {
-      "question": "pourquoi apache renvoie forbidden quand le dossier monté est vide",
+      "question": "Comment créer un dossier temporaire pour le projet du container php:8.3-apache ?",
+      "anchor": "doing-it-yourself"
+    },
+    {
+      "question": "Pourquoi Apache affiche-t-il une page Forbidden sur http://127.0.0.1:81/ avant la création du fichier dans /var/www/html ?",
       "anchor": "the-same-container-before-the-file-existed"
     },
     {
-      "question": "exécuter un script php non fiable dans docker sans toucher au disque hôte",
+      "question": "Pourquoi exécuter un script PHP non fiable dans un container sans -v est-il plus sûr pour l'ordinateur hôte ?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "récapitulatif commande docker volume pour développement local php apache",
-      "anchor": "conclusion"
     }
   ]
 }

@@ -86,7 +86,17 @@ const LANGUAGES = {
 - Write every question in natural French, the way a French-speaking developer would type it
   (tutoiement or impersonal phrasing, never a word-for-word translation of English).
 - Keep product names, commands, file names and flags exactly as written (Docker, \`docker
-  compose\`, \`.bashrc\`) — never translate them.`,
+  compose\`, \`.bashrc\`) — never translate them.
+- The search is lexical: it knows no synonyms. For each action the article really teaches, at
+  least one question must contain its most common French verb in the infinitive: "installer",
+  "configurer", "lancer" or "démarrer", "créer", "mettre à jour", "supprimer". Other questions
+  may use synonyms ("déployer", "mettre en place").
+- When the article gets a product up and running, even with Docker, readers search for
+  "installer <product>": one question must say exactly that, with the product's name. This is
+  for the product the article is about, never for a tool it merely uses or assumes is already
+  there (no "installer Docker" in an article about Docker volumes).
+- One action per question: never chain several verbs, and never add a question about an action
+  the article does not cover just to place a verb.`,
   },
 };
 

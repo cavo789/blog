@@ -1,23 +1,37 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:33:53.153Z",
-  "durationMs": 49171,
+  "generated": "2026-12-28T09:06:09.203Z",
   "source": "index.md",
-  "locale": "fr",
   "sourceHash": "60d74d46571bc596810416599444595410b07e8d",
+  "durationMs": 91996,
+  "locale": "fr",
+  "triage": {
+    "version": 1,
+    "model": "code-quality:latest",
+    "date": "2026-12-28T09:14:47.897Z",
+    "articleHash": "041d56546025dca64965fe07b65ccc7d3cad50bf",
+    "questionsHash": "9000ed6c34cb3af1",
+    "status": "applied",
+    "rejected": 0,
+    "anchorsMoved": 1
+  },
   "questions": [
     {
-      "question": "Mon CTRL+R ne retrouve plus les commandes tapées il y a des semaines, comment améliorer l'historique de mon shell avec horodatage et contexte ?",
-      "anchor": ""
+      "question": "Comment retrouver une commande tapée il y a trois semaines avec CTRL+R ?",
+      "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "Quelles métadonnées Atuin stocke-t-il dans SQLite pour chaque commande : durée, code de sortie, répertoire de travail et host ?",
+      "question": "Quelles informations Atuin enregistre-t-il dans sa base SQLite pour chaque commande ?",
       "anchor": "what-is-atuin"
     },
     {
-      "question": "Comment essayer Atuin avec Docker sans modifier la configuration de mon shell ?",
+      "question": "lancer le container de démo Atuin avec docker run --rm -it atuin-demo",
       "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "Comment installer Atuin ?",
+      "anchor": "installing-atuin"
     },
     {
       "question": "installer Atuin avec Homebrew",
@@ -28,11 +42,7 @@
       "anchor": "on-windows-winget"
     },
     {
-      "question": "Comment installer Atuin sans gestionnaire de packages ?",
-      "anchor": "without-a-package-manager"
-    },
-    {
-      "question": "one-liner officiel Atuin en dernier recours",
+      "question": "one-liner officiel pour installer Atuin",
       "anchor": "last-resort-the-official-one-liner"
     },
     {
@@ -40,19 +50,19 @@
       "anchor": "bash"
     },
     {
-      "question": "Comment brancher Atuin sur ZSH ?",
+      "question": "brancher Atuin sur ZSH",
       "anchor": "zsh"
     },
     {
-      "question": "Comment importer mon historique existant dans Atuin sans le perdre ?",
+      "question": "Comment importer mon historique existant dans Atuin ?",
       "anchor": "import-your-existing-history"
     },
     {
-      "question": "Comment configurer Atuin une fois installé ?",
+      "question": "Comment configurer Atuin après l'installation ?",
       "anchor": "configuring-atuin"
     },
     {
-      "question": "Atuin ou FZF + history pour chercher dans l'historique, lequel vaut mieux ?",
+      "question": "Quelle est la différence entre Atuin et FZF history pour chercher une commande ?",
       "anchor": "atuin-vs-fzf-history"
     }
   ]
