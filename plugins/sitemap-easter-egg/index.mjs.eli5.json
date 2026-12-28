@@ -1,30 +1,22 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-09-01T19:09:02.391Z",
+  "generated": "2026-12-28T20:46:43.483Z",
   "source": "index.mjs",
-  "sourceHash": "ef12e4581b0e97e52f0d50f18be79e11090ac938",
+  "sourceHash": "6ee1ebfb7028c58f919a5ffdd4c8ff096c667579",
   "lang": "javascript",
-  "summary": "This Docusaurus plugin adds a hidden Easter egg comment into the generated sitemap.xml file. It waits for the sitemap to be created, then injects a witty comment right after the opening <urlset> tag—a spot that XML parsers ignore, so it won't break search engine indexing.",
+  "textLang": "en",
+  "summary": "This Docusaurus plugin adds a hidden Easter egg comment to the sitemap.xml file right after the opening tag. It waits for the sitemap file to be created, reads it, inserts a fun comment that search engines ignore, and writes it back — all without breaking anything because XML parsers skip comments.",
   "explanations": {
-    "23": "These constants define how many times we'll try to read the sitemap file and how long to wait between attempts, since the sitemap might not exist yet when this plugin runs.",
-    "27": "We loop up to POLL_ATTEMPTS times, trying to read the file each iteration.",
-    "31": "We only re-throw the error if it's something other than 'file not found' (ENOENT), or if we've exhausted all attempts; otherwise we pause and try again.",
-    "34": "We pause for POLL_INTERVAL_MS milliseconds before the next attempt by wrapping setTimeout in a Promise.",
-    "47": "This digs through the config object to find the sitemap filename (like 'sitemap.xml'), using optional chaining so it won't crash if the config structure is missing any intermediate properties.",
-    "63": "We check if the comment is already in the file to avoid injecting it multiple times if the plugin runs again.",
-    "67": "This regex pattern matches the <urlset> opening tag with any attributes, using the 'i' flag to ignore capitalization.",
-    "68": "We test if the regex finds a match; if not, the file doesn't look like a valid sitemap so we bail out.",
-    "73": "We use the regex match handler to insert the comment right after the closing '>' of the urlset tag."
-  },
-  "judge": {
-    "promptVersion": 1,
-    "model": "code-quality:latest",
-    "judged": "2026-12-27T22:57:14.528Z",
-    "hash": "9256ef846ef80874272a2981f110943c1c224914",
-    "summary": {
-      "verdict": "ok"
-    },
-    "explanations": {}
+    "23": "These constants control how many times we try to read the file and how long we wait between attempts, since the sitemap might not exist yet when this plugin runs.",
+    "26": "This helper function tries to read a file, but if it doesn't exist yet, it waits a bit and tries again up to 15 times before giving up.",
+    "31": "We only throw an error if it's something other than 'file not found' (ENOENT), or if we've exhausted all our retry attempts.",
+    "34": "We pause execution for 300 milliseconds using a Promise that resolves after a delay, giving Docusaurus time to write the sitemap before we try again.",
+    "40": "This exports the plugin as a function that returns an object — Docusaurus expects plugins to follow this exact shape.",
+    "44": "The postBuild hook is a Docusaurus lifecycle method that runs after the site is built, giving us access to the output directory and config.",
+    "47": "This tries to read the custom sitemap filename from deep within the config object, but falls back to 'sitemap.xml' if that path doesn't exist using the `||` operator.",
+    "63": "We check if the comment is already in the file to avoid adding it twice if the plugin runs multiple times.",
+    "67": "This creates a regex pattern that matches the opening `<urlset>` tag, case-insensitive, with any attributes inside it.",
+    "73": "The replace method finds the first `<urlset>` tag and inserts our comment immediately after it, so the XML stays valid."
   }
 }

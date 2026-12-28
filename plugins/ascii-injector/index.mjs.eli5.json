@@ -1,37 +1,24 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-27T23:12:25.475Z",
+  "generated": "2026-12-28T20:45:57.608Z",
   "source": "index.mjs",
-  "sourceHash": "44fd34ce8821cd169edaa2e56e944c0b8557a558",
+  "sourceHash": "2cdc8ae2e33509edc32029e8aa5df64cb36e2325",
   "lang": "javascript",
   "textLang": "en",
-  "summary": "This is a Docusaurus plugin that reads an ASCII art banner from a file and injects it as an HTML comment into every HTML file generated during the build process. It recursively finds all HTML files in the output directory, reads the banner text, and inserts it right after the doctype declaration (or at the top if no doctype exists), using atomic file operations to avoid conflicts with other build plugins.",
+  "summary": "This Docusaurus plugin reads an ASCII art banner from a file and injects it as an HTML comment into every generated HTML file in the build output. It does this after the build completes by walking through all HTML files, inserting the banner either right after the doctype declaration or at the very beginning of the file, and uses a temporary file strategy to avoid conflicts with other plugins.",
   "explanations": {
-    "22": "This function recursively walks through a directory tree to find all HTML files; it needs to be async because reading directories is an I/O operation.",
-    "23": "readdir with withFileTypes: true returns entry objects that tell us whether each item is a file or folder, rather than just file names.",
-    "24": "Promise.all waits for all the recursive calls to complete so we have all the results before moving on.",
-    "27": "If the entry is a directory, we call the function recursively on that directory; if it's a file ending in .html, we return it in an array.",
-    "32": "flat() collapses nested arrays into one flat list—since folders return arrays of arrays, we need to flatten them all.",
-    "43": "This validates that the plugin was given the required bannerPath option; without it, we can't know where to find the banner file.",
-    "50": "postBuild is a Docusaurus hook that runs after the entire site is built; outDir is where the HTML files are, siteDir is the project root.",
-    "51": "We resolve the bannerPath relative to siteDir using path.resolve so users can write it as a relative path in their config.",
-    "61": "We wrap the banner text in HTML comment delimiters and add extra newlines for readability in the generated HTML.",
-    "68": "Promise.allSettled lets us try to update all files in parallel and collect the results, even if some fail—we don't want one error to stop the others.",
-    "78": "This regex matches the doctype declaration of an HTML file, whatever its case thanks to the i flag.",
-    "80": "The replace callback receives the matched doctype string and returns it plus the comment on the next line.",
-    "88": "We write to a temporary file first, then atomically rename it over the original; this ensures other plugins reading the file don't see a half-written file.",
-    "98": "We filter the results to count how many updates succeeded; we're looking for fulfilled promises with an 'ok' status inside.",
-    "104": "Failed count includes both rejected promises (crashed during update) and fulfilled promises that returned an error status."
-  },
-  "judge": {
-    "promptVersion": 1,
-    "model": "code-quality:latest",
-    "judged": "2026-12-27T23:37:29.697Z",
-    "hash": "fcda857f238cdb95910155fcb1dd949a247a6da8",
-    "summary": {
-      "verdict": "ok"
-    },
-    "explanations": {}
+    "23": "fs.readdir with withFileTypes returns objects that tell you whether each item is a directory or file, rather than just names as strings.",
+    "24": "Promise.all waits for all the async mapping operations to finish and collects their results into an array.",
+    "27": "If we find a directory, we recursively call this same function on it to look for HTML files inside.",
+    "32": "flat() flattens the nested arrays (each recursive call returns an array, and each file match is wrapped in an array) into a single flat list.",
+    "43": "This checks both that options exists and that it has a bannerPath property that's a string; if not, the plugin won't work so we stop immediately.",
+    "50": "postBuild is a Docusaurus hook that runs after the entire site is built; outDir is where the finished HTML lives, siteDir is the project root.",
+    "61": "We wrap the banner text in HTML comment syntax (<!-- and -->) so browsers won't render it as text.",
+    "65": "Promise.allSettled runs all the file updates in parallel but doesn't stop if some fail—it collects both successes and failures so we can report what went wrong.",
+    "75": "This regex looks for the opening doctype tag in an HTML file; the case-insensitive flag (i) means <!DOCTYPE or <!doctype both match.",
+    "77": "The replace callback (the function m) lets us reference the matched doctype and insert our banner right after it.",
+    "85": "We write to a temporary file first, then rename it to replace the original—this is atomic on most systems and prevents corruption if the process crashes mid-write.",
+    "97": "We're counting failures by looking for Promise.allSettled results that either rejected (the Promise threw) or fulfilled but contain an error status we set ourselves."
   }
 }
