@@ -3,20 +3,20 @@
   "model": "claude-haiku-4-5-20251001",
   "generated": "2026-12-27T23:09:10.037Z",
   "source": "makefile.part39",
-  "sourceHash": "577ba5a91a4aa92bbd2619c062dfe7ff7baa2cea",
+  "sourceHash": "f3742ecf5beac2f965a0193ea0018f341c30c12e",
   "lang": "part39",
   "textLang": "fr",
   "summary": "Ce snippet définit une cible Makefile appelée git_wip qui enregistre rapidement un travail en cours : elle ajoute tous les fichiers modifiés, crée un commit « wip » et pousse les changements vers le dépôt distant.",
   "explanations": {
     "1": "git_wip: est une cible Makefile, c'est-à-dire un ensemble de commandes exécutées quand tu tapes 'make git_wip' dans le terminal.",
     "2": "git add . ajoute tous les fichiers modifiés ou nouveaux dans la zone de staging, prêts à être committés.",
-    "3": "L'option -m donne le message du commit. Pour que --no-verify saute les hooks de pré-commit, il doit se trouver après le guillemet fermant : git commit -m \"wip\" --no-verify."
+    "3": "L'option -m donne le message du commit. --no-verify dit à git de sauter les hooks de pré-commit (des vérifications automatiques), pour que le commit passe immédiatement."
   },
   "judge": {
     "promptVersion": 1,
     "model": "code-quality:latest",
-    "judged": "2026-12-27T23:32:44.585Z",
-    "hash": "47b8809d199e03619c156c6a3fde419eb3ec3b71",
+    "judged": "2026-12-28T08:25:27.952Z",
+    "hash": "2ac7fd2e266935182dc29d6496d5bef50b1a5cfb",
     "summary": {
       "verdict": "ok"
     },

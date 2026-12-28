@@ -11,6 +11,9 @@ tags:
   - makefile
 language: fr
 review_date: 2026-07-30
+updates:
+  - date: 2026-12-28
+    note: "Fixed the git_wip target: a closing quote was missing, so the commit failed."
 ---
 <!-- cspell:ignore ifeq,ifneq,ifdef,Oups,phplint,infile,recipeprefix,sonarqube,testme,findstring,toplevel,concat,outfile -->
 <!-- cspell:ignore runsql,regexes -->
