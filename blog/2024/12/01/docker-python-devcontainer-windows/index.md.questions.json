@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:59:13.172Z",
-  "durationMs": 43145,
+  "generated": "2026-12-28T15:52:02.096Z",
+  "durationMs": 54361,
   "source": "index.md",
   "sourceHash": "d662e76135dbb7fe86d725c57bc24c2ff10a99ac",
   "questions": [
     {
-      "question": "How to set up Python on Windows without installing Python locally using Docker and VSCode devcontainers?",
+      "question": "Python development environment on Windows without installing Python locally using Docker and VSCode devcontainers",
       "anchor": ""
     },
     {
-      "question": "python docker setup on Windows - run commands from MS-DOS prompt in project folder",
+      "question": "Where do I need to be, and in which console, to run the Python Docker setup commands on Windows?",
       "anchor": "time-to-start"
     },
     {
-      "question": "build Python Docker image once for Windows devcontainer setup",
+      "question": "build Python Docker image on Windows for the first time",
       "anchor": "build-the-python-docker-image"
     },
     {
-      "question": "How often do I need to start the Docker container, and how do I wake it up the next morning after shutting down?",
+      "question": "How do I start the Python Docker container again the next morning after shutting down my PC?",
       "anchor": "create-a-docker-container"
     },
     {
-      "question": "How to enter the running Docker container from DOS and run a Python script inside it?",
+      "question": "How do I enter a running Python Docker container from Windows and run a Python script inside it?",
       "anchor": "entering-the-container"
     },
     {
-      "question": "open VSCode inside Docker container on Windows - devcontainer command from MS-DOS",
+      "question": "How do I open VSCode attached to the Python Docker container from the Windows command prompt?",
       "anchor": "starting-vscode-and-start-your-developer-journey"
     },
     {
-      "question": "Why use / instead of \\ when running a script in the VSCode terminal inside the container?",
+      "question": "Why do file paths look different in the VSCode devcontainer terminal compared with Windows?",
       "anchor": "starting-vscode-and-start-your-developer-journey"
     },
     {
-      "question": "How to add Python extensions/addons in VSCode devcontainer with CTRL+SHIFT+X?",
+      "question": "Can I install Python addons/extensions in VSCode when it's running inside a devcontainer?",
       "anchor": "can-i-add-pythons-addons-in-vscode"
     },
     {
-      "question": "create file/folder structure for the Python devcontainer project in Documents on Windows",
+      "question": "How do I create the initial folder structure for the Python devcontainer project on Windows?",
       "anchor": "create-a-filefolder-structure"
     },
     {
-      "question": "DOS batch file instead of GNU Make for Docker Python commands on Windows",
+      "question": "How do I replace GNU Make with a DOS batch file so the same Docker commands work from an MS-DOS prompt?",
       "anchor": "create-our-dos-batch-file"
     },
     {
-      "question": "Can I use another version of Python with this Docker devcontainer setup?",
+      "question": "Can I use a different Python version in this Windows Docker devcontainer setup?",
       "anchor": "can-i-use-another-version-of-python"
     }
   ]

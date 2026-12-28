@@ -1,68 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:03:16.923Z",
+  "generated": "2026-12-28T15:07:15.178Z",
+  "durationMs": 55597,
   "source": "index.md",
   "sourceHash": "2fa7b1348970f417955f7f6fb3914203b9698fb7",
-  "durationMs": 31566,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:05:33.698Z",
-    "articleHash": "19819f4dbde4041e1c4bc3dfd0beda412c1dd49c",
-    "questionsHash": "eb2d6d5bc2e0e938",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "bats bash unit testing",
+      "question": "how to make a Bash function library testable",
       "anchor": ""
     },
     {
-      "question": "run bats tests in docker container without installing bats",
+      "question": "first simple bats test example that prints hello",
       "anchor": "lets-start-with-a-little-hors-doeuvre"
     },
     {
-      "question": "bats assert a command is expected to fail",
-      "anchor": "asserting-a-failure"
-    },
-    {
-      "question": "unit test shell function that checks if binary is installed bats",
+      "question": "How do I unit test a Bash function that checks if a binary is installed?",
       "anchor": "some-real-world-use-cases"
     },
     {
-      "question": "bats assert_equal verify function return value matches expected",
+      "question": "assert_equal example checking the length of an array in bats",
       "anchor": "assert_equal"
     },
     {
-      "question": "bats test output contains ANSI color codes",
+      "question": "bats assert_failure for a failing check",
+      "anchor": "assert_failure"
+    },
+    {
+      "question": "How do I verify a command's exact output in bats?",
+      "anchor": "assert_output"
+    },
+    {
+      "question": "how to check that a bats run was a success",
+      "anchor": "assert_success"
+    },
+    {
+      "question": "testing ANSI colored output in bats",
       "anchor": "check-for-ansi-colors"
     },
     {
-      "question": "bats assert multi-line output matches expected string",
+      "question": "How do I assert multi-line output in a bats test?",
       "anchor": "check-for-multi-line-output"
     },
     {
-      "question": "bats compare command output against expected file",
+      "question": "bats check output against a file",
       "anchor": "check-against-a-file"
     },
     {
-      "question": "bats regex match against file contents in test",
+      "question": "How do I match output against a file using a regex in bats?",
       "anchor": "check-against-a-file-using-a-regex"
     },
     {
-      "question": "bats assert value is NOT present in a file",
+      "question": "how to assert a value is NOT in a file in bats",
       "anchor": "check-that-a-value-is-not-in-a-file"
-    },
-    {
-      "question": "bats setup and teardown fixture functions",
-      "anchor": "some-special-functions"
-    },
-    {
-      "question": "how to run a bats test suite from the command line",
-      "anchor": "running-the-tests"
     }
   ]
 }

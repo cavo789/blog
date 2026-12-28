@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:40:50.551Z",
+  "generated": "2026-12-28T16:29:33.036Z",
+  "durationMs": 51711,
   "source": "index.md",
   "sourceHash": "1c72ce29eed437dd0eb95bfb35e21751bd425eb1",
-  "durationMs": 31749,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:01:21.448Z",
-    "articleHash": "3e404df474006875a28b89582e7bc158abda8bd6",
-    "questionsHash": "9db1c44ea6bb8e72",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "bash function too many parameters clean code",
+      "question": "How many parameters is too many for a Bash function under clean code?",
       "anchor": ""
     },
     {
-      "question": "how to pass multiple values to a bash function without positional arguments",
+      "question": "clean code Bash - keeping function parameters small",
       "anchor": ""
     },
     {
-      "question": "bash associative array as function parameter instead of multiple args",
+      "question": "How do I pass an object with properties to a function in Bash like in PHP?",
       "anchor": ""
     },
     {
-      "question": "bash equivalent of passing an object to a function",
+      "question": "passing surname, first name, date of birth and gender to a bash function without a mess of arguments",
       "anchor": ""
     },
     {
-      "question": "avoid positional argument order confusion in bash scripts",
+      "question": "How do I pass a single associative array to a Bash function instead of separate parameters?",
       "anchor": ""
     },
     {
-      "question": "bash function add new parameter without breaking existing callers",
+      "question": "bash function with url, HTTP method and proxy arguments getting confusing",
       "anchor": ""
     },
     {
-      "question": "declare -A pass to function bash",
+      "question": "How can I add a new parameter to a Bash function without breaking existing call sites?",
       "anchor": ""
     },
     {
-      "question": "clean code bash reduce function parameters",
+      "question": "Why does using many positional parameters make Bash code less robust?",
       "anchor": ""
     },
     {
-      "question": "why positional arguments are fragile in bash and what to use instead",
+      "question": "How to sort Bash functions so they're easy to find in a script?",
       "anchor": ""
     },
     {
-      "question": "bash function 5 arguments how to clean up",
+      "question": "Should I cover Bash functions with bats unit tests before refactoring them?",
       "anchor": ""
     }
   ]

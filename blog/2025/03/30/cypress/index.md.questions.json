@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:00:42.989Z",
-  "durationMs": 45558,
+  "generated": "2026-12-28T15:25:49.909Z",
+  "durationMs": 47612,
   "source": "index.md",
   "sourceHash": "1e8e43a0a7f5a901c44c0b38a35e6c8a5ac821a4",
   "questions": [
     {
-      "question": "Cypress vs Behat for functional testing — which is easier to set up and why?",
+      "question": "Cypress vs Behat for front-end functional tests",
       "anchor": ""
     },
     {
-      "question": "Does Cypress automatically wait for a page to fully load before running assertions?",
+      "question": "How does Cypress handle page-load waiting compared to Behat?",
       "anchor": ""
     },
     {
-      "question": "What is the difference between a functional test and a unit test?",
+      "question": "functional tests vs unit tests for websites",
       "anchor": ""
     },
     {
-      "question": "docker build -t cypress-test . && docker run --rm cypress-test",
+      "question": "Can a passing Cypress test prove a CMS site's database and PHP backend worked?",
+      "anchor": ""
+    },
+    {
+      "question": "What files do you need to run a first Cypress test in a Docker container?",
       "anchor": "lets-create-some-files-and-run-a-first-test"
     },
     {
-      "question": "How do I write a first Cypress test that visits a site and checks that expected text appears on the page?",
+      "question": "How to set Cypress's base URL and change its default port in the config?",
       "anchor": "lets-create-some-files-and-run-a-first-test"
     },
     {
-      "question": "What Cypress config needs changing for the local engine URL, port, and support file when running in Docker?",
+      "question": "How to write a first Cypress test that visits a page and asserts some text is present?",
       "anchor": "lets-create-some-files-and-run-a-first-test"
     },
     {
-      "question": "How to synchronize Cypress test files between host and Docker container?",
+      "question": "How to build and run a custom Docker image to execute Cypress tests?",
+      "anchor": "lets-create-some-files-and-run-a-first-test"
+    },
+    {
+      "question": "How to synchronize Cypress test files between the host and a Docker container so edits are picked up without rebuilding?",
       "anchor": "synchronize-files-between-our-host-and-the-container"
     },
     {
-      "question": "edit Cypress spec on host and rerun in container without rebuilding the image",
-      "anchor": "synchronize-files-between-our-host-and-the-container"
-    },
-    {
-      "question": "How to retrieve Cypress error screenshots from inside the Docker container to your host?",
-      "anchor": "retrieve-screenshots"
-    },
-    {
-      "question": "docker run --rm cypress-test — how to keep Cypress error screenshots after the container exits?",
+      "question": "How to get Cypress error screenshots out of a Docker container onto the host for debugging?",
       "anchor": "retrieve-screenshots"
     }
   ]

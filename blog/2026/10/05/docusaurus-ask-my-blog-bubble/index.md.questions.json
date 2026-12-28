@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-12T10:38:36.937Z",
-  "durationMs": 44873,
+  "generated": "2026-12-28T13:45:09.305Z",
+  "durationMs": 51813,
   "source": "index.md",
   "sourceHash": "f95b1df80e4d4a2562afb8094f2d5df77b39a65b",
   "questions": [
     {
-      "question": "docusaurus floating chat bubble search",
+      "question": "how do readers find a question index if they don't know it exists yet",
       "anchor": ""
     },
     {
-      "question": "visitor can't find my search feature docusaurus",
-      "anchor": ""
-    },
-    {
-      "question": "add floating button that opens existing search component docusaurus",
+      "question": "third entry point into the same question index — bubble, palette, and standalone page with the same results",
       "anchor": "what-changed"
     },
     {
-      "question": "is a floating search button redundant if I already have a Ctrl+K palette and a search page",
+      "question": "why add a chat bubble when a command palette already does the search",
       "anchor": "why-three-doors-is-not-redundancy"
     },
     {
-      "question": "lazy mount search component only when floating panel opens react",
+      "question": "when is a new entry point not just redundancy — how to tell if it reaches a different reader",
+      "anchor": "why-three-doors-is-not-redundancy"
+    },
+    {
+      "question": "where should a floating bubble be mounted so it shows on every Docusaurus page",
       "anchor": "building-the-bubble"
     },
     {
-      "question": "docusaurus swizzle floating component layout",
+      "question": "how to keep the question corpus from loading until someone opens the bubble",
       "anchor": "building-the-bubble"
     },
     {
-      "question": "two independent floating dialogs both open at same time react",
+      "question": "floating button colliding with scroll-to-top button on pages where it isn't present",
+      "anchor": "building-the-bubble"
+    },
+    {
+      "question": "how to prevent the command palette and the bubble panel from opening at the same time",
       "anchor": "the-two-overlays-problem"
     },
     {
-      "question": "prevent two overlays from stacking docusaurus pub-sub",
-      "anchor": "the-two-overlays-problem"
-    },
-    {
-      "question": "show keyboard shortcut hint exactly once per visitor docusaurus",
+      "question": "first-visit hint that mentions the keyboard shortcut only once",
       "anchor": "a-hint-that-is-allowed-to-appear-exactly-once-skip-this-if-you-just-want-the-bubble"
     },
     {
-      "question": "highest leverage feature to add to existing docusaurus search",
+      "question": "adding entry points to a feature you've already built vs building a new feature",
       "anchor": "conclusion"
     }
   ]

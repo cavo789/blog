@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T10:22:56.982Z",
-  "durationMs": 69463,
+  "generated": "2026-12-28T16:04:13.249Z",
+  "durationMs": 70119,
   "source": "index.md",
   "sourceHash": "57871216d85ce915699003c4552f804423343e99",
   "questions": [
     {
-      "question": "bash vs zsh history tricks: HISTIGNORE, CTRL-R, autosuggestions and deleting entries",
+      "question": "linux bash and zsh history tips for viewing, locating, filtering and cleaning up old commands",
       "anchor": ""
     },
     {
-      "question": "How do I print the full list of commands I've already run in this shell?",
+      "question": "How do I display all the commands I've entered earlier in a Linux console?",
       "anchor": "getting-your-history"
     },
     {
-      "question": "Where is my history file stored by default, and how do I check the HISTFILE variable to find it?",
+      "question": "Where is my command history stored by default, and how can I check another user's history on a server to see how they called a script?",
       "anchor": "location-of-your-history"
     },
     {
-      "question": "How do I prevent commands containing the word 'password' from being written to my shell history?",
+      "question": "How do I prevent commands starting with a certain prefix or containing a word like \"password\" from being saved to my history in Bash and ZSH?",
       "anchor": "histignore--history_ignore-variables"
     },
     {
-      "question": "Why does HISTIGNORE colon-separated syntax silently fail in zsh, and what parentheses-and-pipe syntax should HISTORY_IGNORE use instead?",
-      "anchor": "histignore--history_ignore-variables"
-    },
-    {
-      "question": "How do I run a command with a plaintext password in zsh without it being saved to .zsh_history?",
+      "question": "How do I run a one-off command with a password in ZSH without saving it to history?",
       "anchor": "dont-put-a-specific-command-in-the-history"
     },
     {
-      "question": "history | grep -i filter past commands case-insensitively",
+      "question": "How can I filter my recent history to find only commands matching a word, ignoring case?",
       "anchor": "using-grep-to-filter-your-history"
     },
     {
-      "question": "CTRL-R reverse search: find git commands by typing partial letters like 'gacom'",
+      "question": "What does Ctrl-R do for searching Bash or ZSH history interactively?",
       "anchor": "ctrl-r-is-your-friend"
     },
     {
-      "question": "CTRL-R only shows a flat history with no timestamps, exit codes or working directory — how does Atuin improve on that?",
-      "anchor": "ctrl-r-is-your-friend"
-    },
-    {
-      "question": "zsh-autosuggestions show commands from history as I type instead of searching manually",
+      "question": "zsh suggest previous commands automatically as I type",
       "anchor": "autosuggestions-in-the-console-using-zsh"
     },
     {
-      "question": "How do I delete a specific entry from my bash history without clearing everything?",
+      "question": "Can I delete just one entry from my shell history instead of clearing everything?",
+      "anchor": "delete-an-instruction-from-your-history"
+    },
+    {
+      "question": "How do I delete a specific numbered entry from Bash history?",
       "anchor": "in-bash"
     },
     {
-      "question": "How do I remove a single command from zsh history by editing its history file?",
+      "question": "How do I remove a specific past command from ZSH history after closing the terminal?",
       "anchor": "in-zsh"
     }
   ]

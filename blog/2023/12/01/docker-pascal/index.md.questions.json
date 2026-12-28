@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:18:13.073Z",
+  "generated": "2026-12-28T18:04:18.329Z",
+  "durationMs": 85742,
   "source": "index.md",
   "sourceHash": "8598a6ab85ff14eed2cbc5e2a7f4f4016665b4e8",
-  "durationMs": 18146,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:46:39.308Z",
-    "articleHash": "5dc12b142e80bc90fb22f5e286aafeacd1d62167",
-    "questionsHash": "2c52a979db03a287",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
   "questions": [
     {
-      "question": "run turbo pascal 7.0 code without installing anything on your machine",
+      "question": "Can 30-year-old Turbo Pascal 7 code still be compiled and run today?",
+      "anchor": ""
+    },
+    {
+      "question": "Where can I find old Turbo Pascal source code from the early 1990s?",
+      "anchor": ""
+    },
+    {
+      "question": "run legacy Pascal programs with Docker and FPC without installing anything locally",
+      "anchor": ""
+    },
+    {
+      "question": "How do I compile a Pascal Hello World program using Docker?",
       "anchor": "hello-world"
     },
     {
-      "question": "docker image free pascal compiler legacy .pas files",
+      "question": "What does each part of the docker run command do when building Pascal code with the FPC image?",
       "anchor": "hello-world"
     },
     {
-      "question": "how to compile 30-year-old pascal source in 2023 with zero local setup",
+      "question": "Why doesn't the FPC Docker image require specifying the compiler executable?",
       "anchor": "hello-world"
     },
     {
-      "question": "docker fpc hello world pascal compile to exe",
+      "question": "How do I execute the program after compiling Pascal source inside Docker?",
       "anchor": "hello-world"
     },
     {
-      "question": "run a .pas file in a docker container and get a windows executable",
-      "anchor": "hello-world"
-    },
-    {
-      "question": "fpc docker image mount current folder workdir compile",
-      "anchor": "hello-world"
-    },
-    {
-      "question": "pascal byte2bin docker run old school assignment",
+      "question": "Pascal byte to binary conversion for a positive number",
       "anchor": "convert-a-number-to-a-byte"
     },
     {
-      "question": "convert a number to its byte binary representation in pascal via docker",
+      "question": "How does the shift instruction help display a number's binary representation in Pascal?",
       "anchor": "convert-a-number-to-a-byte"
     },
     {
-      "question": "run a 1992 pascal function that shifts bytes in a modern container",
+      "question": "How do I compile and run the 1992 SWAG byte conversion example with Docker?",
       "anchor": "convert-a-number-to-a-byte"
-    },
-    {
-      "question": "free pascal docker no install compile run exe",
-      "anchor": "hello-world"
     }
   ]
 }

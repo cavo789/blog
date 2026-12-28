@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:01:34.294Z",
+  "generated": "2026-12-28T18:25:46.298Z",
+  "durationMs": 44825,
   "source": "index.md",
   "sourceHash": "8ce2daa1874378783c591f8e9377de24ec043abb",
-  "durationMs": 30209,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:31:49.443Z",
-    "articleHash": "3e12d6a423b2e45bde72a28c0d80296ea7167249",
-    "questionsHash": "d016304980279f9c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "RDP into WSL2 Ubuntu full desktop",
+      "question": "How do I get a full Ubuntu desktop from WSL2 in Windows instead of just individual WSLg windows?",
       "anchor": ""
     },
     {
-      "question": "how to get a complete Linux desktop from WSL on Windows",
-      "anchor": ""
-    },
-    {
-      "question": "what does RDP to WSL look like with Xfce",
+      "question": "What does an RDP session into WSL look like compared to the default bash console?",
       "anchor": "what-an-rdp-session-into-wsl-actually-looks-like"
     },
     {
-      "question": "xrdp port 3389 already in use WSL",
+      "question": "xrdp install on WSL2 Ubuntu",
       "anchor": "get-xrdp-running"
     },
     {
-      "question": "start xrdp service WSL2 systemctl",
+      "question": "Why does mstsc report the default RDP port as already in use, and how do I avoid that conflict?",
       "anchor": "get-xrdp-running"
     },
     {
-      "question": "mstsc localhost:3390 WSL connection refused",
+      "question": "How do I connect to my WSL instance from Windows Remote Desktop?",
       "anchor": "connect-from-windows"
     },
     {
-      "question": "connect to WSL from Windows RDP client",
+      "question": "check if xrdp is running in WSL",
       "anchor": "connect-from-windows"
     },
     {
-      "question": "xrdp shows only bash console not desktop WSL",
+      "question": "How do I install a full Xfce desktop in WSL for use over RDP?",
       "anchor": "get-the-desktop-environment"
     },
     {
-      "question": "configure xrdp xfce4-session .xsession WSL",
+      "question": "After installing Xfce, how do I configure xrdp to start the desktop instead of dropping me to a console?",
       "anchor": "get-the-desktop-environment"
     },
     {
-      "question": "keyboard layout wrong in RDP WSL",
+      "question": "fix wrong keyboard layout in Xfce RDP session",
       "anchor": "set-your-keyboard"
     },
     {
-      "question": "WSLg vs xrdp full desktop which is better",
+      "question": "If I only need a single graphical Linux app, is there a lighter alternative to a full WSL RDP desktop?",
       "anchor": "conclusion"
     }
   ]

@@ -1,45 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:37:13.581Z",
-  "durationMs": 48386,
+  "generated": "2026-12-28T15:49:07.679Z",
+  "durationMs": 86216,
   "source": "index.md",
   "sourceHash": "15411914bdc6054b3b69931745f91bff58c8660f",
   "questions": [
     {
-      "question": "merge multiple csv files python pandas",
+      "question": "merge several CSV or Excel files into one DataFrame in Python when some records only appear in some files",
       "anchor": ""
     },
     {
-      "question": "pandas combine 5 yearly employee salary csvs into one consolidated output file",
+      "question": "example output merging yearly employee salary CSVs into one file",
       "anchor": "the-result-five-years-of-salaries-one-file"
     },
     {
-      "question": "pandas merge csv keep employees who joined or left mid-period",
+      "question": "how to merge yearly files without keeping VLOOKUP formulas and helper rows for missing employees?",
       "anchor": "why-it-works"
     },
     {
-      "question": "pip install pandas numpy create sample csv files python",
+      "question": "what do I need to install first to run the script that creates the sample yearly files?",
       "anchor": "installation"
     },
     {
-      "question": "pandas script loop over csv files rename column merge step by step",
+      "question": "how to merge more than two CSV files in pandas, not just two?",
       "anchor": "more-demos-the-merge-script-line-by-line"
     },
     {
-      "question": "how pandas merge works internally when joining dataframes",
+      "question": "DuckDB one-off merge of CSV files in plain SQL instead of a reusable pandas script",
+      "anchor": "more-demos-the-merge-script-line-by-line"
+    },
+    {
+      "question": "pandas function to merge yearly salary DataFrames loaded from separate CSV files",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "pandas outer join vs inner join merging files with different employee lists",
+      "question": "which join type keeps rows that don't have a match in the other file when merging yearly salary DataFrames?",
       "anchor": "why-outer-and-not-inner-or-left"
     },
     {
-      "question": "pandas merge same column name salary in multiple csvs avoid collision",
+      "question": "how to stop the salary column from colliding when every yearly file uses the same column name?",
       "anchor": "why-the-columns-dont-collide"
     },
     {
-      "question": "pandas merge csv rerun script when next year file added",
+      "question": "can I add a new year's file next year and rerun the same merge to update the consolidated file?",
       "anchor": "conclusion"
     }
   ]

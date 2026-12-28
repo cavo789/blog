@@ -1,68 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T09:52:40.217Z",
+  "generated": "2026-12-28T13:22:20.434Z",
+  "durationMs": 82875,
   "source": "index.md",
   "sourceHash": "6dd3c6fa7da425043792393bd4246b6e22d5b346",
-  "durationMs": 39461,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-12-28T09:55:33.019Z",
-    "articleHash": "0ae9604668f8895b2bb727e09cd596a6b8d308f7",
-    "questionsHash": "dd316746e3ea99c8",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "traefik route docker containers by hostname with labels — no config file, no restart",
+      "question": "how does Traefik route Docker containers by hostname instead of port, just from labels?",
+      "anchor": ""
+    },
+    {
+      "question": "how can I prove Traefik actually proxied a request and forced HTTPS instead of serving it directly?",
       "anchor": "seeing-it-route"
     },
     {
-      "question": "Why use .local hostnames instead of editing the Windows hosts file in WSL?",
+      "question": "WSL + Docker: every new service means another hosts file line I can't save without admin rights — how get service names to resolve instead?",
       "anchor": "the-problem-it-actually-solves"
     },
     {
-      "question": "What do entrypoints, providers, routers, and services actually mean in Traefik labels?",
+      "question": "what's the difference between a Traefik router and a service, and where does an entrypoint fit in?",
       "anchor": "four-concepts-not-a-config-file"
     },
     {
-      "question": "How do I create a shared Docker network so Traefik can reach services from other compose projects?",
+      "question": "Traefik in its own Compose project reaching containers from other Compose projects",
       "anchor": "setting-traefik-up"
     },
     {
-      "question": "How to secure the Traefik dashboard with a password hash in compose.yaml?",
+      "question": "how put real authentication in front of the Traefik dashboard instead of leaving it exposed?",
       "anchor": "the-dashboard-behind-real-auth"
     },
     {
-      "question": "locally trusted HTTPS certificate for Traefik home lab",
+      "question": "locally trusted HTTPS certificate for Traefik on a home network",
       "anchor": "a-locally-trusted-certificate"
     },
     {
-      "question": "How to route Open WebUI through Traefik by name instead of its IP:port?",
+      "question": "how expose Open WebUI through Traefik by name instead of remembering its port?",
       "anchor": "routing-a-real-service-open-webui"
     },
     {
-      "question": "What's trickier about routing Portainer through Traefik compared to Open WebUI?",
+      "question": "why is Portainer trickier to route through Traefik than Open WebUI?",
       "anchor": "routing-a-trickier-one-portainer"
     },
     {
-      "question": "How can another device on my home network reach these Traefik-routed services?",
+      "question": "access Traefik-routed Docker services from another device on the home network",
       "anchor": "reaching-the-services-from-another-device"
     },
     {
-      "question": "How to use the Traefik dashboard and API router list to debug a route that isn't showing up?",
-      "anchor": "the-dashboard-as-the-debugging-tool"
-    },
-    {
-      "question": "Traefik route doesn't answer — what to check first?",
+      "question": "a Traefik route isn't answering — how inspect what it discovered and figure out which piece is missing?",
       "anchor": "when-a-route-doesnt-answer"
-    },
-    {
-      "question": "Which three tools watch the Docker socket, and what does each do with it?",
-      "anchor": "three-tools-one-socket"
     }
   ]
 }

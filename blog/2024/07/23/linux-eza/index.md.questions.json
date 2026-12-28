@@ -1,65 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:45:13.093Z",
+  "generated": "2026-12-28T16:24:29.036Z",
+  "durationMs": 63475,
   "source": "index.md",
   "sourceHash": "87fbf268e85a785f1993bcb7fda3e70d4173ec82",
-  "durationMs": 17894,
-  "rejected": [
-    {
-      "question": "exa renamed to eza what changed",
-      "anchor": "",
-      "reason": "not answered: Only confirms the rename; does not explain what changed.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "set up eza as ls in zsh .zshrc separate alias file",
-      "anchor": "install-eza",
-      "reason": "not answered: Only links to another blog post for the zsh setup.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:05:50.990Z",
-    "articleHash": "665948ed01a2c00aff518e24c583648a47943918",
-    "questionsHash": "88440a81b8fa23e4",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "modern ls replacement linux with icons and colors",
+      "question": "exa abandoned, what replaced exa for ls?",
       "anchor": ""
     },
     {
-      "question": "what does ls output look like after aliasing to eza with all flags",
+      "question": "modern ls replacement with icons and better defaults than typing ls -alh",
+      "anchor": ""
+    },
+    {
+      "question": "is eza the ls equivalent of ripgrep for grep and delta for diff?",
+      "anchor": ""
+    },
+    {
+      "question": "what does a plain ls look like once it is aliased to eza?",
       "anchor": "result"
     },
     {
-      "question": "eza listing grouped folders first human-readable dates",
-      "anchor": "result"
-    },
-    {
-      "question": "try eza in docker container without installing on host machine",
+      "question": "how to test the eza ls alias in Docker without installing eza on my host?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "dockerfile demo eza ls alias throwaway",
+      "question": "docker demo folder with a hidden file, subfolders and files of different sizes for eza",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "install eza and replace ls with alias",
+      "question": "how to build and run the eza demo container and try ls inside it?",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "how to install eza on Linux?",
       "anchor": "install-eza"
     },
     {
-      "question": "eza alias --all --long --group --group-directories-first --icons --header --time-style long-iso",
+      "question": "how to alias ls to eza so plain ls shows hidden files, icons and folders first by default?",
       "anchor": "install-eza"
     },
     {
-      "question": "how to make plain ls show icons header and permissions by default",
+      "question": "on zsh, should the eza ls alias go in its own file instead of one big shell config?",
       "anchor": "install-eza"
     }
   ]

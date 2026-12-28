@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:30:03.669Z",
-  "durationMs": 38793,
+  "generated": "2026-12-28T14:53:59.703Z",
+  "durationMs": 53064,
   "source": "index.md",
   "sourceHash": "047a616c708f93662a6c582da091d68722854f78",
   "questions": [
     {
-      "question": "How do I add a \"go to the top\" button to my Docusaurus blog posts?",
+      "question": "How to add a \"go to the top\" button to Docusaurus blog posts?",
       "anchor": ""
     },
     {
-      "question": "Docusaurus back-to-top button bottom right corner?",
+      "question": "Where does the back-to-top button appear when you scroll down a Docusaurus post?",
       "anchor": "what-it-looks-like"
     },
     {
-      "question": "How far do I need to scroll before the Docusaurus go-to-top button appears?",
+      "question": "How to keep the Docusaurus back-to-top button hidden until the reader scrolls down?",
       "anchor": "what-it-looks-like"
     },
     {
-      "question": "What two files do I need to create for the Docusaurus scroll-to-top component?",
+      "question": "Docusaurus back-to-top button React component and CSS setup",
       "anchor": "how-it-works"
     },
     {
-      "question": "How do I use my own square image as the icon in the Docusaurus back-to-top component?",
+      "question": "How to change the icon used by the Docusaurus back-to-top component to my own image?",
       "anchor": "how-it-works"
     },
     {
-      "question": "How do I override BlogPostItem to inject the back-to-top button at the bottom of every Docusaurus post?",
+      "question": "How to override BlogPostItem in Docusaurus to inject a back-to-top button at the bottom of every post?",
       "anchor": "overriding-the-blogpostitem-page"
     },
     {
-      "question": "Restart Docusaurus in Docker after BlogPostItem override?",
+      "question": "Back-to-top button still not showing after overriding BlogPostItem in Docusaurus — what step is missing?",
       "anchor": "overriding-the-blogpostitem-page"
     },
     {
-      "question": "How do I add the same go-to-top button to the Docusaurus blog archive page?",
+      "question": "How to add the back-to-top button to the Docusaurus blog archive page?",
       "anchor": "you-can-do-this-for-other-pages-for-sure"
     },
     {
-      "question": "Can I add the back-to-top button to custom src/pages pages without swizzling them first?",
+      "question": "Adding a back-to-top button to custom pages in Docusaurus",
       "anchor": "you-can-do-this-for-other-pages-for-sure"
     },
     {
-      "question": "Which Docusaurus component reuses the same BlogPostItem override file as the scroll-to-top button?",
+      "question": "What can I add next that reuses the same BlogPostItem override as the back-to-top button?",
       "anchor": "conclusion"
     }
   ]

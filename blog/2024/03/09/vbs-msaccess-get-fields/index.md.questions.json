@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:13:14.044Z",
+  "generated": "2026-12-28T16:58:46.457Z",
+  "durationMs": 46519,
   "source": "index.md",
   "sourceHash": "b364e1a8978e75cbc853402a38fc1c8960f6a522",
-  "durationMs": 28400,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:36:15.434Z",
-    "articleHash": "0aacab0c75f349705450f777bc67bed1c79a8391",
-    "questionsHash": "e6c402c51a7cb285",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "vbscript list all fields in access database",
+      "question": "ms access vbscript list all fields in all tables",
       "anchor": ""
     },
     {
-      "question": "access field report excel fieldsize longestsize columns",
+      "question": "How to find the actual shortest and longest values stored in each Access text field?",
+      "anchor": ""
+    },
+    {
+      "question": "Which two columns in the report are the key ones for spotting oversized fields?",
+      "anchor": "the-report-youll-get"
+    },
+    {
+      "question": "Is the Excel output organized as one line per field for every table in the database?",
+      "anchor": "the-report-youll-get"
+    },
+    {
+      "question": "What does the Occurrences column mean in the field report?",
       "anchor": "understand-the-report"
     },
     {
-      "question": "what does occurrences column mean in access field report",
+      "question": "access field report Position ShortestSize LongestSize meaning",
       "anchor": "understand-the-report"
     },
     {
-      "question": "access field report shortestsize longestsize what do they mean",
-      "anchor": "understand-the-report"
-    },
-    {
-      "question": "how to run access field scanner vbscript double click cmd",
+      "question": "How to reproduce this Access field report on my own database?",
       "anchor": "how-to-reproduce-it"
     },
     {
-      "question": "access_get_fields_list.vbs github source code",
+      "question": "Where do I download access_get_fields_list.vbs?",
       "anchor": "access_get_fields_listvbs"
     },
     {
-      "question": "edit database path in access_get_fields_list.cmd before running",
+      "question": "What needs to be changed in access_get_fields_list.cmd before running it?",
       "anchor": "access_get_fields_listcmd"
     },
     {
-      "question": "access text field 255 but longest value only 10 reduce size",
+      "question": "How do I know if it's safe to shrink a text field based on the report numbers?",
       "anchor": "what-to-do-with-the-numbers"
     },
     {
-      "question": "how to find oversized fields in ms access using actual data length",
+      "question": "What does a very small LongestSize suggest about the data stored in a field?",
       "anchor": "what-to-do-with-the-numbers"
-    },
-    {
-      "question": "vbs and cmd pair to audit access database field sizes",
-      "anchor": "conclusion"
     }
   ]
 }

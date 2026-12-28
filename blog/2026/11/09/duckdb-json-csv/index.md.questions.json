@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:03:41.892Z",
-  "durationMs": 54808,
+  "generated": "2026-12-28T13:34:46.087Z",
+  "durationMs": 40149,
   "source": "index.md",
   "sourceHash": "7581faa7d1b2179168ae69d228ae42bcf53809af",
   "questions": [
     {
-      "question": "one SQL query instead of a pandas script to merge CSV and JSON files",
+      "question": "SQL query across CSV and JSON files without a database server or import step",
       "anchor": ""
     },
     {
-      "question": "How do I JOIN a CSV file and a JSON file in the same DuckDB query?",
+      "question": "How do I join a CSV file with a JSON file in a single DuckDB query?",
       "anchor": "demo"
     },
     {
-      "question": "window function query on a CSV file, no script needed",
+      "question": "DuckDB window function example on CSV data",
       "anchor": "demo"
     },
     {
-      "question": "Does DuckDB infer column types by sampling a file so I don't define a schema?",
+      "question": "Does DuckDB infer column types from CSV/JSON files automatically so I don't have to define a schema?",
       "anchor": "what-makes-duckdb-different"
     },
     {
-      "question": "query Parquet files directly as tables without importing them",
-      "anchor": "what-makes-duckdb-different"
-    },
-    {
-      "question": "How do I install DuckDB via Docker instead of the PyPI duckdb-cli package?",
+      "question": "How to pin a specific DuckDB version when building the Docker image instead of tracking latest?",
       "anchor": "installation"
     },
     {
-      "question": "docker build -t duckdb-cli . with the three demo files",
+      "question": "How to quickly try DuckDB in Docker with sample CSV and JSON files?",
       "anchor": "try-it-in-two-minutes"
     },
     {
-      "question": "How do I load the duckdb function folder from my shell rc file so it works in both zsh and bash?",
+      "question": "How to make a Dockerized duckdb command available from any folder in zsh and bash?",
       "anchor": "make-duckdb-available-everywhere"
     },
     {
-      "question": "How does the duckdb function mount the current folder so SQL paths are relative to where I am?",
+      "question": "Why does my duckdb Docker command disappear after reboot and how to fix it?",
+      "anchor": "make-duckdb-available-everywhere"
+    },
+    {
+      "question": "How to run a one-off DuckDB query against files in the current folder using relative paths?",
       "anchor": "working-with-duckdb"
     },
     {
-      "question": "open interactive DuckDB SQL shell with no arguments",
+      "question": "How to use DuckDB interactively in the terminal instead of passing a single query?",
       "anchor": "the-interactive-console"
     },
     {
-      "question": "Why can't I run UPDATE or DELETE by default, and when do I use --write?",
+      "question": "Can DuckDB modify CSV/JSON files or is it read-only, and how do I allow writes when I intend to?",
       "anchor": "update-and-delete-read-only-by-default---write-when-you-mean-it"
     }
   ]

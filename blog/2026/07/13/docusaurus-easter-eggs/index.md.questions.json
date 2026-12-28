@@ -1,53 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:39:33.064Z",
-  "durationMs": 27134,
+  "generated": "2026-12-28T14:05:32.968Z",
+  "durationMs": 36644,
   "source": "index.md",
   "sourceHash": "b943de7be0b4cfc820c3633d1e743df08ede8c7f",
   "questions": [
     {
-      "question": "docusaurus blog hidden easter eggs discoverable",
+      "question": "hidden easter eggs for a Docusaurus blog that don't get in readers' way",
       "anchor": ""
     },
     {
-      "question": "inject ascii art comment after doctype in docusaurus build output",
+      "question": "how to put ASCII art inside an HTML comment in the page source of a Docusaurus site?",
       "anchor": "1-the-one-that-started-it-all-an-ascii-art-meerkat-in-the-page-source"
     },
     {
-      "question": "docusaurus console.log %c styled message once per mount",
+      "question": "styled console.log easter egg that shows once per visit, not on every Docusaurus page navigation?",
       "anchor": "2-a-consolelog-wink-for-devtools-visitors"
     },
     {
-      "question": "docusaurus 404 page random rotating messages react",
+      "question": "rotating random messages on a Docusaurus 404 page",
       "anchor": "3-a-404-page-with-a-sense-of-humor"
     },
     {
-      "question": "how to add a konami code easter egg to a docusaurus site",
+      "question": "Konami code easter egg that makes a sprite run across the page?",
       "anchor": "4-the-star-of-the-show-a-konami-code-easter-egg"
     },
     {
-      "question": "keydown repeat event breaking konami code sequence",
+      "question": "React component for handling a Konami code key sequence in Docusaurus",
+      "anchor": "the-component"
+    },
+    {
+      "question": "Konami code handler breaking when a key is held down and repeats",
       "anchor": "the-bug-that-nearly-killed-the-fun"
     },
     {
-      "question": "konami code AZERTY keyboard layout arrow keys not matching",
+      "question": "Konami code works on QWERTY but not on AZERTY keyboards",
       "anchor": "the-bug-a-real-user-found-that-automated-testing-missed"
     },
     {
-      "question": "document visibilitychange favicon swap docusaurus",
+      "question": "page title and favicon change when switching away from the tab?",
       "anchor": "5-tab-away-easter-egg-title-and-favicon-swap"
     },
     {
-      "question": "docusaurus custom http response header",
+      "question": "easter egg hidden in HTTP response headers",
       "anchor": "6-a-wink-in-the-http-headers"
     },
     {
-      "question": "docusaurus print stylesheet hidden footer text",
+      "question": "how to add a print-only easter egg that only shows when printing a Docusaurus page?",
       "anchor": "7-print-stylesheet-easter-egg"
     },
     {
-      "question": "add html comment to sitemap.xml in docusaurus build",
+      "question": "adding a hidden comment to a Docusaurus sitemap.xml",
       "anchor": "8-sitemapxml-gets-a-comment-too"
     }
   ]

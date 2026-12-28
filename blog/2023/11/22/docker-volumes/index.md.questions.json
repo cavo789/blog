@@ -1,54 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:48:00.521Z",
-  "durationMs": 59786,
+  "generated": "2026-12-28T18:16:06.303Z",
+  "durationMs": 71244,
   "source": "index.md",
   "sourceHash": "6f2aafa8d6a0f8fc6bfa9c91e225784cf36fb7f1",
   "questions": [
     {
-      "question": "Why does my localhost WordPress or Joomla site disappear after docker compose down if I haven't set up any persistence?",
+      "question": "Why does my localhost WordPress site disappear when I stop its Docker container?",
       "anchor": ""
     },
     {
-      "question": "Why does the execution counter reset to 1 after stopping and starting the container without a volume?",
+      "question": "docker counter resets after restart",
       "anchor": "what-a-volume-changes"
     },
     {
-      "question": "When should I pick no volume, a Docker-managed volume, or a mounted bind volume for a local dev site?",
+      "question": "Why does data survive a restart with a Docker-managed volume but not in a regular container?",
       "anchor": "why-it-works"
     },
     {
-      "question": "How do I build the small alpine demo/counter image and start it from a compose file with no volume declared?",
+      "question": "setting up the counter demo to test Docker volumes",
       "anchor": "setting-up-the-demo"
     },
     {
-      "question": "How do I declare a Docker-managed volume in docker-compose.yml so data survives docker compose down and up?",
+      "question": "How do I create a volume that Docker manages itself for a container?",
       "anchor": "volumes-managed-by-docker"
     },
     {
-      "question": "docker bind mount volume files in local project folder",
+      "question": "bind mount container files into my project folder",
       "anchor": "mounted-volumes"
     },
     {
-      "question": "What happens under the hood with Docker-managed volumes, and is that part safe to skip if I just want to use them?",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "How do I get my files back from a mounted volume after the container has written to it?",
+      "question": "How do I get my files back out of a mounted volume?",
       "anchor": "getting-your-own-files-back-from-a-mounted-volume"
     },
     {
-      "question": "docker-managed volume storage location on disk",
+      "question": "where does Docker store Docker-managed volumes on my disk?",
       "anchor": "location-of-the-volumes-managed-by-docker"
     },
     {
-      "question": "How do I browse files inside a Docker-managed volume using Docker Desktop?",
+      "question": "How do I browse a volume's files in Docker Desktop?",
       "anchor": "accessing-files-in-the-volume-using-docker-desktop"
     },
     {
-      "question": "How do I access files in a Docker-managed volume with the VS Code Docker extension?",
+      "question": "opening Docker volume files in VS Code",
       "anchor": "accessing-files-in-the-volume-using-vscode"
+    },
+    {
+      "question": "Which volume should I use for a local dev site database so restarts don't wipe it?",
+      "anchor": "conclusion"
     }
   ]
 }

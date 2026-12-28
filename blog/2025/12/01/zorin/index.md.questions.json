@@ -1,59 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:32:39.323Z",
+  "generated": "2026-12-28T14:39:30.903Z",
+  "durationMs": 54246,
   "source": "index.md",
   "sourceHash": "bc878962fdc01776dcf4889cfc968a43ea864d91",
-  "durationMs": 26076,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:28:55.324Z",
-    "articleHash": "a5a542c4cf65e3b1213759d14809b01b132a96c0",
-    "questionsHash": "d2552f9d9c820970",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "switch from Windows 10 to Linux old PC",
+      "question": "Zorin OS 18 for old PC when Windows 10 support ends",
       "anchor": ""
     },
     {
-      "question": "Zorin OS 18 install USB F12 boot sequence",
+      "question": "How do I boot from a Zorin OS 18 USB stick and start the installer instead of Windows?",
       "anchor": ""
     },
     {
-      "question": "Is Zorin OS free or do I need to pay for the Pro edition?",
+      "question": "How to make a bootable Zorin OS 18 USB drive?",
       "anchor": ""
     },
     {
-      "question": "Zorin OS 18 Windows-like desktop taskbar file manager",
+      "question": "Zorin OS 18 Core vs Pro free download price",
       "anchor": ""
     },
     {
-      "question": "run Windows applications on Zorin OS WINE",
+      "question": "Can I try using a Linux desktop from inside Windows without installing a new OS on my machine?",
+      "anchor": ""
+    },
+    {
+      "question": "Does Zorin OS 18 look and work like Windows, with taskbar and file manager?",
+      "anchor": ""
+    },
+    {
+      "question": "Does Zorin OS 18 come with Microsoft OneDrive integration built in?",
       "anchor": "what-can-make-the-differences"
     },
     {
-      "question": "Zorin OS gaming support",
+      "question": "Can I run Windows applications and games on Zorin OS 18?",
       "anchor": "what-can-make-the-differences"
     },
     {
-      "question": "OneDrive built into Zorin OS",
+      "question": "Zorin OS 18 gaming support",
       "anchor": "what-can-make-the-differences"
     },
     {
-      "question": "USB stick unreadable in Windows after formatting it in Zorin Linux",
+      "question": "What office and other software is preinstalled on Zorin OS 18?",
       "anchor": "what-can-make-the-differences"
     },
     {
-      "question": "Zorin OS 18 Ubuntu based what do I get out of the box",
+      "question": "Will Zorin OS 18 recognize my graphics card and internet connection straight after install?",
       "anchor": "what-can-make-the-differences"
     },
     {
-      "question": "Zorin OS preinstalled apps LibreOffice",
+      "question": "I formatted my Zorin USB stick in Zorin and Windows no longer sees it - how can I reuse it?",
       "anchor": "what-can-make-the-differences"
     }
   ]

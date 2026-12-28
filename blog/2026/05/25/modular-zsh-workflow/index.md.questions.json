@@ -1,49 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T10:29:21.931Z",
-  "durationMs": 41713,
+  "generated": "2026-12-28T14:12:15.841Z",
+  "durationMs": 51100,
   "source": "index.md",
   "sourceHash": "0848c6f2c851120dc29881ed2e200b0e123a6d25",
   "questions": [
     {
-      "question": "My .zshrc grew to 1,500 lines and my terminal feels sluggish — how do I modularize my zsh functions into standalone files?",
+      "question": "how to organize a bloated .zshrc into standalone zsh function files for faster startup",
       "anchor": ""
     },
     {
-      "question": "When only one project matches my search, why does repo skip the picker and jump straight in?",
+      "question": "jump to a project by typing a fragment of its name instead of cd-ing to the full path",
       "anchor": "teleporting-to-a-project"
     },
     {
-      "question": "Why does putting helper functions directly in .zshrc slow down every new tab?",
+      "question": "why does putting helper functions for Docker, Git and Kubernetes directly in .zshrc slow down every new terminal tab?",
       "anchor": "the-problem-with-the-monolith"
     },
     {
-      "question": "zsh fpath autoload lazy-load functions on first use?",
+      "question": "what does zsh fpath and autoload do for custom functions?",
       "anchor": "the-secret-sauce-fpath-and-autoload"
     },
     {
-      "question": "How can I fuzzy-find all my git repositories with fzf and open the pick in VS Code?",
+      "question": "how to fuzzy-find any git repository and open it in VS Code, Cursor or Neovim from zsh?",
       "anchor": "-the-super-function-repo-universal-project-navigator"
     },
     {
-      "question": "Why move the repo function's directory-depth and editor-launching logic out of .zshrc into its own file?",
+      "question": "why is a complex function handling directory depth and editor launching easier to maintain as its own file than buried in .zshrc?",
       "anchor": "why-this-is-better-in-a-standalone-file"
     },
     {
-      "question": "What lines do I add to ~/.zshrc so zsh looks for autoloadable functions in my functions folder?",
+      "question": "where to create the folder for standalone zsh functions?",
+      "anchor": "1-create-the-structure"
+    },
+    {
+      "question": "what do I add to ~/.zshrc after creating a functions folder so zsh can find them?",
       "anchor": "2-configure-your-zshrc"
     },
     {
-      "question": "Why does the repo function file have to be named exactly \"repo\" with no .sh or .zsh extension?",
+      "question": "should zsh autoload function files have a .sh or .zsh extension?",
       "anchor": "3-create-the-repo-function-file"
     },
     {
-      "question": "After setting up repo, do I need a new terminal or a reload before I can run it?",
+      "question": "how to apply .zshrc changes and try the new repo function in the current terminal?",
       "anchor": "4-use-it"
     },
     {
-      "question": "How do I measure my zsh startup time to see if my shell is slow?",
+      "question": "how to measure zsh startup time to check if my shell is slow?",
       "anchor": "is-your-shell-slow-measure-it"
     }
   ]

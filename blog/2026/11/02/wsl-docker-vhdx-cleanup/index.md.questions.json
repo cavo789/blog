@@ -1,53 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:02:47.010Z",
-  "durationMs": 46154,
+  "generated": "2026-12-28T13:36:59.615Z",
+  "durationMs": 48525,
   "source": "index.md",
   "sourceHash": "047fe369073928a3b7e04ade54f2fb2148cd1ae0",
   "questions": [
     {
-      "question": "find Docker Desktop VHDX file size and path on Windows when the Disk image location folder is empty",
+      "question": "docker build cache filling up Windows disk WSL2 VHDX",
       "anchor": ""
     },
     {
-      "question": "Why doesn't docker builder prune shrink the VHDX file on Windows even after freeing 180 GB?",
+      "question": "Why does my Windows disk stay full after pruning the Docker build cache on WSL2?",
       "anchor": "why-pruning-alone-is-not-enough"
     },
     {
-      "question": "docker builder prune -a -f — what does -a remove that a normal prune doesn't?",
+      "question": "How do I clear the Docker build cache on Windows without wiping named volumes that hold important data?",
       "anchor": "step-1--clear-the-build-cache"
     },
     {
-      "question": "How do I run fstrim on the Docker Desktop WSL2 VM from PowerShell so the VHDX knows which blocks are free?",
+      "question": "After pruning, how do I tell the WSL2 virtual disk which blocks are now free so it can actually shrink?",
       "anchor": "step-2--tell-the-vhdx-which-blocks-are-free-fstrim"
     },
     {
-      "question": "shut down Docker Desktop and WSL completely before compacting the VHDX",
+      "question": "Do I need to shut down Docker Desktop and WSL completely before compacting the VHDX file?",
       "anchor": "step-3--shut-down-docker-and-wsl"
     },
     {
-      "question": "With local admin rights, how do I compact the existing Docker Desktop VHDX file in place instead of recreating it?",
+      "question": "How do I shrink a Docker Desktop VHDX file on Windows, and does the method depend on whether I have admin rights?",
+      "anchor": "compact-the-vhdx--choose-your-path"
+    },
+    {
+      "question": "How can I compact the existing Docker VHDX file in place if I do have local admin rights on Windows?",
       "anchor": "compact-admin"
     },
     {
-      "question": "no admin rights: Docker Desktop Reset to factory defaults for a fresh VHDX without an IT ticket?",
+      "question": "shrink Docker VHDX without admin rights on Windows work PC",
       "anchor": "compact-non-admin"
     },
     {
-      "question": "How do I enable sparseVhd on WSL 3.0.2 or newer to stop the Docker VHDX from only growing?",
+      "question": "How do I stop the WSL2 VHDX file from growing forever in WSL 3.0.2 or newer?",
       "anchor": "1-enable-sparsevhd"
     },
     {
-      "question": "weekly automatic docker builder prune via Windows Task Scheduler setup",
+      "question": "How do I set up a weekly automatic Docker prune on Windows so the build cache doesn't build up again?",
       "anchor": "3-weekly-automatic-prune-via-windows-task-scheduler"
     },
     {
-      "question": "Wsl/Service/E_UNEXPECTED — WSL service is stuck, how do I recover it?",
+      "question": "How do I fix Wsl/Service/E_UNEXPECTED when the WSL service gets stuck after shutting down Docker and WSL?",
       "anchor": "wslservicee_unexpected--the-wsl-service-is-stuck"
     },
     {
-      "question": "verify VHDX file size after a reboot to confirm compaction actually shrank it",
+      "question": "verify VHDX file size after reboot Docker Desktop Windows",
       "anchor": "verify-your-vhdx-files-after-a-reboot"
     }
   ]

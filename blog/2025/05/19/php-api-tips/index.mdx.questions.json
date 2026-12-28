@@ -1,59 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:54:24.800Z",
+  "generated": "2026-12-28T15:17:30.544Z",
+  "durationMs": 109238,
   "source": "index.mdx",
   "sourceHash": "a1048995997dfe9d18ea3330c40480f0f879f114",
-  "durationMs": 35538,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:58:59.357Z",
-    "articleHash": "1692ce16c98a83db22b9b9971bc2cfd5fe1a334b",
-    "questionsHash": "9502a9c171edb91c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "why do my REST API endpoints look semantically wrong",
-      "anchor": "uniform-resource-identifier"
+      "question": "Should I learn REST API standards first before building an API from scratch, or just start coding?",
+      "anchor": ""
     },
     {
-      "question": "REST API core design principles",
+      "question": "REST API best practices do's and don'ts for clean and scalable design",
       "anchor": "main-concepts"
     },
     {
-      "question": "should REST API URLs use plural nouns or singular",
+      "question": "what casing should path segments and query parameters use in REST URIs?",
       "anchor": "uniform-resource-identifier"
     },
     {
-      "question": "nested resource URI hierarchy REST API",
+      "question": "singular or plural nouns for REST API collection URIs?",
       "anchor": "uniform-resource-identifier"
     },
     {
-      "question": "camelCase vs kebab-case in REST path segments",
+      "question": "How should I structure a nested REST URI for a sub-collection belonging to a specific parent, such as tasks for one employee?",
       "anchor": "uniform-resource-identifier"
     },
     {
-      "question": "which HTTP method to use for partial update in REST",
+      "question": "Should verbs go in REST endpoint URLs, or should I use HTTP methods instead?",
+      "anchor": "uniform-resource-identifier"
+    },
+    {
+      "question": "How do I filter a REST collection endpoint, including when I need multiple values for the same filter?",
+      "anchor": "uniform-resource-identifier"
+    },
+    {
+      "question": "Which HTTP verb should I use to retrieve, create, update, and delete a resource?",
       "anchor": "verbs"
     },
     {
-      "question": "how to structure JSON error response with pagination in REST API",
+      "question": "Which HTTP status codes should I return for different success and error scenarios?",
       "anchor": "responses"
     },
     {
-      "question": "what HTTP status codes to return for different REST API scenarios",
+      "question": "How should JSON responses be structured for data, errors, and pagination?",
       "anchor": "responses"
     },
     {
-      "question": "what endpoints should a standard CRUD REST API expose",
-      "anchor": "verbs"
+      "question": "What are the expected endpoints for an employees REST API collection?",
+      "anchor": "expected-endpoints"
     },
     {
-      "question": "REST API design best practices references and tutorials",
+      "question": "recommended lectures for learning REST API design",
       "anchor": "some-lectures"
     }
   ]

@@ -1,63 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:15:14.622Z",
+  "generated": "2026-12-28T18:08:48.424Z",
+  "durationMs": 67577,
   "source": "index.md",
   "sourceHash": "e54a6f1189f28b09ebd1c4ea74e2c687f8d7d7d1",
-  "durationMs": 27466,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:44:11.542Z",
-    "articleHash": "ae8a80d85fb8ab3d7b2af689a53bd37c0748c723",
-    "questionsHash": "094dc66bcb7fc646",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "run java docker no jdk install",
-      "anchor": "two-commands-and-java-runs"
-    },
-    {
-      "question": "docker run javac compile then java execute same folder",
-      "anchor": "two-commands-and-java-runs"
-    },
-    {
-      "question": "why does volume mount let container write .class file back to host directory",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "eclipse-temurin:21 docker image compile single Main.java",
-      "anchor": "two-commands-and-java-runs"
-    },
-    {
-      "question": "java rest api call in docker container print json response",
-      "anchor": "a-slightly-more-difficult-example-calling-a-rest-api"
-    },
-    {
-      "question": "docker run -it --rm -v -w -u what each flag does",
-      "anchor": "under-the-hood-the-docker-run-flags-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "docker --rm flag remove exited container after script finishes",
-      "anchor": "under-the-hood-the-docker-run-flags-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "zero install java dev environment docker only",
+      "question": "compile and run Java with Docker without installing a JDK locally",
       "anchor": ""
     },
     {
-      "question": "docker container file ownership -u 1000:1000 java compilation",
+      "question": "What do I actually need installed on my machine to try Java with Docker if I'm new to both?",
+      "anchor": ""
+    },
+    {
+      "question": "How to compile a Java file in Docker and then run it in a separate Docker command?",
+      "anchor": "two-commands-and-java-runs"
+    },
+    {
+      "question": "run Hello World Java program in Docker container",
+      "anchor": "two-commands-and-java-runs"
+    },
+    {
+      "question": "How does the container get my .java file and return the compiled file to my own folder?",
       "anchor": "why-it-works"
     },
     {
-      "question": "call jsonplaceholder from java in docker no local setup",
+      "question": "Why would compiled files created in a Docker container end up owned by root, and how to avoid that?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "How to set up a temporary working folder and create the first Java source file for the Docker example?",
+      "anchor": "the-source"
+    },
+    {
+      "question": "How to make a Java program call a REST API and display the JSON response in Docker?",
       "anchor": "a-slightly-more-difficult-example-calling-a-rest-api"
     },
     {
-      "question": "docker java coding without touching host system at all",
+      "question": "compile and run Java example fetching a fake TODO from a sample API",
+      "anchor": "a-slightly-more-difficult-example-calling-a-rest-api"
+    },
+    {
+      "question": "What does the --rm flag do when running a Docker container for Java?",
+      "anchor": "under-the-hood-the-docker-run-flags-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "What is the difference between the -v and -w flags in a docker run command?",
+      "anchor": "under-the-hood-the-docker-run-flags-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "Does this same zero-install Docker approach work for other languages besides Java?",
       "anchor": "conclusion"
     }
   ]

@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:49:57.975Z",
-  "durationMs": 50891,
+  "generated": "2026-12-28T17:43:45.718Z",
+  "durationMs": 42016,
   "source": "index.md",
   "sourceHash": "f1efb2b14d656821ad75f206f086dc3b90ed01ea",
   "questions": [
     {
-      "question": "How do I attach a web UI like Adminer or phpMyAdmin to an existing Dockerized WordPress or Joomla database container to browse its tables?",
+      "question": "How can I access a MySQL, MariaDB or PostgreSQL container running in Docker from a web interface?",
       "anchor": ""
     },
     {
-      "question": "docker run -d --rm --name adminer --network <network> --link <db_container>:db -p 8088:8080 adminer",
+      "question": "One-command browser UI for a Docker database container without installing anything on the host",
       "anchor": "one-command-your-database-in-a-browser"
     },
     {
-      "question": "Which two values in the one-command Adminer example are specific to my setup?",
-      "anchor": "one-command-your-database-in-a-browser"
-    },
-    {
-      "question": "How do I list my Docker containers to find the name and image of my MySQL database container?",
+      "question": "How do I find the name of my database container among all running Docker containers?",
       "anchor": "find-your-container-and-its-network"
     },
     {
-      "question": "docker inspect <container> | jq -r '.[0].NetworkSettings.Networks' to find container network name",
+      "question": "find docker network name for my mysql container",
       "anchor": "find-your-container-and-its-network"
     },
     {
-      "question": "What should I enter in the Server field on Adminer's login screen when the database container is linked as `db`?",
+      "question": "How do I run Adminer in Docker to connect to an existing MySQL container?",
       "anchor": "run-adminer"
     },
     {
-      "question": "Can I pre-fill the Adminer login server, username and password in a link instead of entering them manually?",
+      "question": "What should I enter as the server when logging into Adminer for a Dockerized database?",
       "anchor": "run-adminer"
     },
     {
-      "question": "How do I run pgAdmin in Docker to access an existing database container on the same network?",
+      "question": "How can I pre-fill the Adminer login screen with a link instead of typing the details manually?",
+      "anchor": "run-adminer"
+    },
+    {
+      "question": "How do I run pgAdmin in Docker to access my PostgreSQL container?",
       "anchor": "run-pgadmin"
     },
     {
-      "question": "phpMyAdmin docker run --network --link <db_container>:db -p 8089:80 for existing MySQL/MariaDB container",
+      "question": "How do I run phpMyAdmin in Docker against an existing MySQL container?",
       "anchor": "run-phpmyadmin"
     },
     {
-      "question": "Do I need to add an admin service to my docker-compose.yml just in case, or can I attach Adminer/phpMyAdmin later with a single docker run?",
+      "question": "Do I need to add Adminer, pgAdmin or phpMyAdmin to my compose file upfront, or can I attach one later only when I need to inspect the data?",
       "anchor": "conclusion"
     }
   ]

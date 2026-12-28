@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-12T10:39:14.857Z",
-  "durationMs": 37835,
+  "generated": "2026-12-28T13:44:06.348Z",
+  "durationMs": 59308,
   "source": "index.md",
   "sourceHash": "3236cab7b20e92d8a58c533f3b093975c76905b0",
   "questions": [
     {
-      "question": "docusaurus blog corpus graph map all articles",
+      "question": "docusaurus blog map: find hub posts and orphan posts",
       "anchor": ""
     },
     {
-      "question": "filter graph by tag find orphaned posts docusaurus",
+      "question": "filter blog graph by tag, keep orphan posts visible",
       "anchor": "what-the-map-page-shows-you"
     },
     {
-      "question": "force-directed layout build time node no d3-force shipped to browser",
+      "question": "How can a force-directed blog map work with JavaScript disabled and not animate on its own?",
       "anchor": "why-computing-the-layout-at-build-time-changes-everything"
     },
     {
-      "question": "docusaurus plugin react canvas component interactive blog map",
+      "question": "How do I get the exact same force-directed layout on every rebuild when nothing has changed?",
+      "anchor": "why-computing-the-layout-at-build-time-changes-everything"
+    },
+    {
+      "question": "How should I split a Docusaurus site map into a plugin that computes the graph and a component that draws it?",
       "anchor": "building-it"
     },
     {
-      "question": "docusaurus plugin read frontmatter compute in-degree edges 300 ticks",
+      "question": "How do I color Docusaurus map nodes so posts in a series match the accent color used on their series page?",
       "anchor": "the-plugin"
     },
     {
-      "question": "react canvas draw force graph hover dim non-neighbors",
+      "question": "How do I render a force-directed blog map in a React canvas component without shipping a physics engine to the browser?",
       "anchor": "the-component"
     },
     {
-      "question": "blog graph three edge types inline links series neighbors shared tags",
+      "question": "How do I show relationships between posts that aren't direct inline links in a blog graph?",
       "anchor": "the-three-kinds-of-connection"
     },
     {
-      "question": "d3-force deterministic layout sorted node order index not random",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-the-map"
-    },
-    {
-      "question": "canvas renders giant empty space when tag filter leaves only two nodes",
+      "question": "Why does filtering the blog map down to just two posts leave a giant empty canvas?",
       "anchor": "a-two-node-filter-got-a-giant-empty-canvas"
     },
     {
-      "question": "force graph labels stacking overlapping on top of each other",
+      "question": "node labels stacking on top of each other in a dense blog graph",
       "anchor": "labels-stacking-on-top-of-each-other"
     },
     {
-      "question": "canvas not updating when docusaurus switches to dark theme",
+      "question": "canvas blog map doesn't redraw when switching Docusaurus theme",
       "anchor": "canvas-cannot-hear-a-theme-change"
     },
     {
-      "question": "site mascot as node icon on blog graph docusaurus",
+      "question": "How do I put the site mascot on every article bubble in the map?",
       "anchor": "the-meerkats"
     }
   ]

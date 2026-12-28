@@ -1,56 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T22:10:49.498Z",
+  "generated": "2026-12-28T13:59:56.429Z",
+  "durationMs": 63196,
   "source": "index.md",
   "sourceHash": "3167d13ef717dfdf4f8f5c7a44b27900162c248a",
-  "durationMs": 30041,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T09:03:10.467Z",
-    "articleHash": "e02ecfa66d272a5bafd0fcda4752bdd60e3bc456",
-    "questionsHash": "cc9522441fdb843d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "my docusaurus blog is unreadable to AI assistants what to do",
+      "question": "Docusaurus blog unreadable to AI assistants",
       "anchor": ""
     },
     {
-      "question": "llms.txt index plus per-article markdown mirror plus per-series full-text bundle docusaurus",
+      "question": "Is llms.txt worth implementing if ChatGPT, Claude, and Perplexity don't publicly confirm reading it?",
+      "anchor": ""
+    },
+    {
+      "question": "What should a llms.txt file list for each article on the site?",
       "anchor": "what-gets-generated"
     },
     {
-      "question": "why converting rendered HTML to markdown loses accordion and lazy-loaded content vs degrading MDX source",
+      "question": "How do you combine every article in a series into a single full-text markdown bundle?",
+      "anchor": "what-gets-generated"
+    },
+    {
+      "question": "Why degrade the MDX source instead of converting the rendered HTML to markdown?",
       "anchor": "why-the-source-and-never-the-html"
     },
     {
-      "question": "docusaurus build-time plugin generate plain markdown mirror from MDX source",
+      "question": "Can a markdown mirror actually be more complete than the published HTML page?",
+      "anchor": "why-the-source-and-never-the-html"
+    },
+    {
+      "question": "build-time plugin generate markdown mirrors Docusaurus",
       "anchor": "building-it"
     },
     {
-      "question": "degradation table map CodeBlock Callout custom MDX components to plain markdown",
+      "question": "How should custom MDX components like callouts and collapsible code blocks be turned into plain markdown?",
       "anchor": "the-degradation-table"
     },
     {
-      "question": "orchestrator iterate all MDX files batch export markdown docusaurus plugin",
+      "question": "orchestrator generate llms.txt mirrors series bundles",
       "anchor": "the-orchestrator"
     },
     {
-      "question": "unknown MDX component fallback rule never break markdown export build",
+      "question": "How do you stop one unknown MDX component from breaking the entire markdown export?",
       "anchor": "the-one-rule-that-makes-this-safe"
     },
     {
-      "question": "how to make llms.txt discoverable by ChatGPT Claude Perplexity retrieval pipeline",
+      "question": "How do you make generated markdown mirrors discoverable once they're built?",
       "anchor": "making-it-discoverable"
-    },
-    {
-      "question": "docusaurus MDX to markdown static export plugin build step",
-      "anchor": "building-it"
     }
   ]
 }

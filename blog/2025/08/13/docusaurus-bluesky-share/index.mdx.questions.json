@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:08:56.490Z",
+  "generated": "2026-12-28T15:01:54.327Z",
+  "durationMs": 41847,
   "source": "index.mdx",
   "sourceHash": "b2fdccbd1a18f5f9eebfd34d6844bc058f9eb5ed",
-  "durationMs": 38338,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:10:02.845Z",
-    "articleHash": "dacc9c5cab02a24a5c052259b17597351c05658d",
-    "questionsHash": "ff7c67d5ea3a0a2d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "add bluesky share button to docusaurus blog post",
+      "question": "how to add a \"Share on Bluesky\" button below every Docusaurus blog post",
       "anchor": ""
     },
     {
-      "question": "how to override docusaurus blog post layout",
+      "question": "How can I customize the layout of every individual blog post in Docusaurus?",
       "anchor": "we-need-to-override-how-the-article-is-rendered-by-docusaurus"
     },
     {
-      "question": "docusaurus swizzle BlogPost page extract",
+      "question": "How do I extract a local copy of Docusaurus's original blog post template so I can modify it?",
       "anchor": "extract-the-original-file"
     },
     {
-      "question": "docusaurus swizzle keep only BlogPost remove subfolders",
+      "question": "After extracting Docusaurus theme components, which ones should I delete so I don't break future Docusaurus upgrades?",
       "anchor": "keep-things-under-control"
     },
     {
-      "question": "verify docusaurus blog post override is working simple test",
+      "question": "How can I quickly test that I've found the right file to modify by showing a test message on all posts?",
       "anchor": "playing-and-adding-a-stupid-message-to-every-blog-post"
     },
     {
-      "question": "docusaurus custom component layout for blog share button",
-      "anchor": "time-to-create-our-bluesky-docusaurus-component"
+      "question": "generic bluesky component layout structure react docusaurus",
+      "anchor": "15-the-layout-of-our-bluesky-generic-component"
     },
     {
-      "question": "bluesky share intent url in react",
+      "question": "How do I create the clickable Share on Bluesky button inside a custom React component?",
       "anchor": "25-our-share-on-bluesky-button"
     },
     {
-      "question": "bluesky logo svg for share button component",
+      "question": "bluesky logo svg in react component docusaurus",
       "anchor": "35-the-bluesky-logo"
     },
     {
-      "question": "import custom component into docusaurus BlogPost page",
+      "question": "How do I style the Bluesky share button and its container with CSS?",
+      "anchor": "45-and-finally-our-css"
+    },
+    {
+      "question": "How do I import and render my custom Bluesky share component inside a Docusaurus blog post?",
       "anchor": "55-last-thing-we-need-to-implement-our-component-in-docusaurus"
     },
     {
-      "question": "docusaurus swizzle command break on version upgrade",
+      "question": "What pitfalls should I watch out for when using swizzle to customize Docusaurus?",
       "anchor": "final-remarks---take-care-about-the-swizzle-command"
     }
   ]

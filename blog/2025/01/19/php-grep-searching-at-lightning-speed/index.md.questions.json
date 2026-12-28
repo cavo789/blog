@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:33:51.014Z",
+  "generated": "2026-12-28T15:37:35.605Z",
+  "durationMs": 37892,
   "source": "index.md",
   "sourceHash": "432d283fe4766c1d77356dd1d875d193babf5333",
-  "durationMs": 78158,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:43:27.837Z",
-    "articleHash": "c4e6717a496bb3f625d81f262a9dbc893755a2e9",
-    "questionsHash": "ec0f08452cf631a8",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "fast regex search FTP server files",
-      "anchor": "php_grep"
-    },
-    {
-      "question": "why is WinSCP file search so slow and what's faster",
+      "question": "FTP file content search is painfully slow — is there a faster alternative to WinSCP's built-in search?",
       "anchor": ""
     },
     {
-      "question": "search text content across remote FTP files without downloading",
-      "anchor": "php_grep"
+      "question": "how to search inside files on an FTP server without transferring them over the wire",
+      "anchor": ""
     },
     {
-      "question": "WinSCP search files by text content",
+      "question": "WinSCP search for text inside remote files",
       "anchor": "winscp---search-for-text"
     },
     {
-      "question": "WinSCP Tools Commands Search PowerShell",
+      "question": "Why does WinSCP's text search return a huge list of all scanned files instead of only the matches?",
       "anchor": "winscp---search-for-text"
     },
     {
-      "question": "WinSCP search returns all files not just matches",
+      "question": "What happens when WinSCP starts a PowerShell prompt to search for text?",
       "anchor": "winscp---search-for-text"
     },
     {
-      "question": "php_grep upload FTP server",
+      "question": "What script does WinSCP use behind its built-in text search?",
+      "anchor": "winscp---search-for-text"
+    },
+    {
+      "question": "Can WinSCP's built-in search script be edited to match my needs?",
+      "anchor": "winscp---search-for-text"
+    },
+    {
+      "question": "php_grep install on FTP server",
       "anchor": "php_grep"
     },
     {
-      "question": "PHP script regex search remote files by extension",
+      "question": "How does php_grep use regular expressions to find matching files and show their location?",
       "anchor": "php_grep"
     },
     {
-      "question": "single PHP file search FTP server via URL",
+      "question": "Can php_grep limit a search to only certain file types?",
       "anchor": "php_grep"
     },
     {
-      "question": "php_grep filter results file type",
+      "question": "What's the server-side equivalent of ripgrep for files still on an FTP server?",
       "anchor": "php_grep"
     }
   ]

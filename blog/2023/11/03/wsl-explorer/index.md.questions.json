@@ -1,59 +1,45 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:07:36.100Z",
+  "generated": "2026-12-28T18:18:55.703Z",
+  "durationMs": 67169,
   "source": "index.md",
   "sourceHash": "9c9a3b3370e702c76fc9b0ede38e38c759d96607",
-  "durationMs": 14541,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:37:35.035Z",
-    "articleHash": "e74001665261af7fed8978f2eada1d50e0020b6b",
-    "questionsHash": "61a76612114eb5bd",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "open current WSL folder in Windows Explorer",
+      "question": "How do I open my current WSL folder in Windows Explorer from the Linux terminal?",
       "anchor": ""
     },
     {
-      "question": "how to access Linux files from Windows Explorer WSL",
+      "question": "WSL browse Linux filesystem in Windows Explorer",
       "anchor": ""
     },
     {
-      "question": "explorer.exe . WSL terminal",
+      "question": "How can I launch Windows programs like Calculator from inside WSL?",
       "anchor": ""
     },
     {
-      "question": "WSL UNC path \\wsl.localhost vs \\wsl$ Windows 10 11",
+      "question": "How can Windows pick the default program for a file opened from WSL?",
       "anchor": ""
     },
     {
-      "question": "open Linux directory in file manager from WSL console",
+      "question": "Windows 10 vs Windows 11 WSL UNC path difference",
       "anchor": ""
     },
     {
-      "question": "wsl.localhost is not accessible fix",
+      "question": "How does a Linux path turn into a UNC path when opening a WSL folder in Explorer?",
+      "anchor": ""
+    },
+    {
+      "question": "wsl.localhost is not accessible error on Windows 11",
       "anchor": "wsl-localhost-is-not-accessible"
     },
     {
-      "question": "\\wsl.localhost is not accessible you might not have permission to use this network resource",
+      "question": "Why do I get \"You might not have permission to use this network resource\" when opening a WSL folder in Explorer?",
       "anchor": "wsl-localhost-is-not-accessible"
     },
     {
-      "question": "fix WSL UNC path registry provider Windows 11",
-      "anchor": "wsl-localhost-is-not-accessible"
-    },
-    {
-      "question": "WSL network resource permission error not a permission issue registry",
-      "anchor": "wsl-localhost-is-not-accessible"
-    },
-    {
-      "question": "wsl.localhost not accessible add provider registry keys reboot",
+      "question": "Does fixing wsl.localhost accessibility require rebooting Windows?",
       "anchor": "wsl-localhost-is-not-accessible"
     }
   ]

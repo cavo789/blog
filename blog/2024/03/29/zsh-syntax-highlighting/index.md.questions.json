@@ -1,67 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:18:08.022Z",
+  "generated": "2026-12-28T16:53:58.878Z",
+  "durationMs": 66019,
   "source": "index.md",
   "sourceHash": "d57386bf21e75a8ae46438c88999445c21bca2b7",
-  "durationMs": 30386,
-  "rejected": [
-    {
-      "question": "wsl zsh real-time command validation before enter",
-      "anchor": "",
-      "reason": "not answered: Article never mentions WSL; only covers the Zsh plugin generally.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:40:31.359Z",
-    "articleHash": "45a94c266fe3256d265a991fa2b5fb1754c0ccf5",
-    "questionsHash": "70fa78cef438a027",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "zsh color commands green red as you type",
+      "question": "zsh plugin that colors commands green or red as you type",
       "anchor": ""
     },
     {
-      "question": "terminal highlights typo in red before you press enter",
+      "question": "Does zsh-syntax-highlighting require Oh My Zsh to be installed first?",
+      "anchor": ""
+    },
+    {
+      "question": "What color does Zsh show for a command that exists and is correctly typed when syntax highlighting is on?",
       "anchor": "what-syntax-highlighting-looks-like"
     },
     {
-      "question": "zsh show invalid command red while typing not after failure",
+      "question": "How can I spot a typo in Zsh before pressing Enter instead of after the command fails?",
       "anchor": "what-syntax-highlighting-looks-like"
     },
     {
-      "question": "zsh-syntax-highlighting does it need a config file",
+      "question": "Do I need to write any configuration for zsh-syntax-highlighting after installing it?",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "zsh-syntax-highlighting no alias no option just works",
+      "question": "activate zsh-syntax-highlighting after installing the plugin",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "dockerfile oh-my-zsh zsh-syntax-highlighting demo",
+      "question": "test zsh-syntax-highlighting in Docker without changing my own machine",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "docker build run zsh syntax highlighting test container",
-      "anchor": "seeing-it-in-action-with-docker"
-    },
-    {
-      "question": "clone zsh-syntax-highlighting add to oh-my-zsh plugins zshrc",
+      "question": "Where should I clone the zsh-syntax-highlighting repository so Oh My Zsh can find it?",
       "anchor": "installation"
     },
     {
-      "question": "zsh syntax highlighting vs autosuggestions plugin",
-      "anchor": "conclusion"
+      "question": "How do I enable zsh-syntax-highlighting in my Zsh configuration after cloning it?",
+      "anchor": "installation"
     },
     {
-      "question": "zsh plugin green means valid red means fix before you run",
+      "question": "What Zsh plugin pairs with syntax highlighting to suggest commands instead of just checking whether they're valid?",
       "anchor": "conclusion"
     }
   ]

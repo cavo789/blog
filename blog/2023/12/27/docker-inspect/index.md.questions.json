@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:35:50.987Z",
+  "generated": "2026-12-28T17:42:52.040Z",
+  "durationMs": 55180,
   "source": "index.md",
   "sourceHash": "ad2ea1b93ecd33718e219cdb90e1bc81a732fe52",
-  "durationMs": 31355,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:02:27.354Z",
-    "articleHash": "769061ed2e8635414df997522429716c09396055",
-    "questionsHash": "a045da004d7bbf10",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "docker inspect retrieve network configuration json",
+      "question": "Which Docker objects besides containers can docker inspect retrieve information for?",
+      "anchor": ""
+    },
+    {
+      "question": "docker inspect output format",
+      "anchor": ""
+    },
+    {
+      "question": "How do I get the network name of a running container in a single command?",
       "anchor": "get-the-network-name-in-one-line"
     },
     {
-      "question": "how to check which network a docker container is on",
+      "question": "How can I see a container's IP address and gateway along with its network name?",
       "anchor": "get-the-network-name-in-one-line"
     },
     {
-      "question": "docker inspect jq -r '.[0].NetworkSettings.Networks'",
+      "question": "I don't have jq installed — can I still pull network details from docker inspect output?",
       "anchor": "get-the-network-name-in-one-line"
     },
     {
-      "question": "get container network name IP gateway one command docker",
-      "anchor": "get-the-network-name-in-one-line"
-    },
-    {
-      "question": "extract network details from docker inspect with jq filter",
-      "anchor": "get-the-network-name-in-one-line"
-    },
-    {
-      "question": "docker inspect full json output all fields",
+      "question": "What does docker inspect show when you run it without filtering the output?",
       "anchor": "the-full-inspect-output"
     },
     {
-      "question": "what does docker inspect show mounts environment entrypoint state",
+      "question": "How do I look up a container's mounts, environment variables, entrypoint, or health status?",
       "anchor": "the-full-inspect-output"
     },
     {
-      "question": "docker inspect container detailed configuration json",
+      "question": "How do I set up a simple test container to practice inspecting it on Linux?",
       "anchor": "the-full-inspect-output"
     },
     {
-      "question": "docker inspect output too large how to get one specific value",
-      "anchor": "get-the-network-name-in-one-line"
+      "question": "Why does docker inspect feel overwhelming at first, and how do I get just one specific detail from it?",
+      "anchor": "conclusion"
     },
     {
-      "question": "docker inspect jq property path fastest way",
+      "question": "Two containers can't talk to each other — how do I check whether they're on different networks?",
       "anchor": "conclusion"
     }
   ]

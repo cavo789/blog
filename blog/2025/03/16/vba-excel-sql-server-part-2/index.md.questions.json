@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:44:31.809Z",
+  "generated": "2026-12-28T15:28:10.587Z",
+  "durationMs": 85864,
   "source": "index.md",
   "sourceHash": "9acfcf1247e2c6d6020428b80e3c169450d76f96",
-  "durationMs": 40353,
-  "rejected": [
-    {
-      "question": "excel vba sql server large dataset limitations pandas alternative",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a passing mention with a link to another article; no detail given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:49:57.431Z",
-    "articleHash": "4a2c90307417da84dcbe30c12caa33db939bd10b",
-    "questionsHash": "c65862bdc8560ab3",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "excel vba connect sql server run query output to worksheet",
-      "anchor": "lets-play-with-copytosheet"
+      "question": "How do I connect Excel VBA to SQL Server, run a SELECT query, and put the results into a worksheet?",
+      "anchor": ""
     },
     {
-      "question": "vba sql server one-time data copy vs live query table refresh",
+      "question": "When should I copy SQL Server data into Excel once instead of keeping it refreshable with VBA?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker run sql server 2022 container local dev",
+      "question": "sql server 2022 in docker + ssms dummy database setup",
       "anchor": "download-sql-server-and-create-a-dummy-database"
     },
     {
-      "question": "vba class module adodb sql server connection string setup excel",
+      "question": "How do I insert the SQL Server VBA class and module into a new workbook and update the connection settings to match my server?",
       "anchor": "the-excel-part"
     },
     {
-      "question": "how to dump adodb recordset rows into excel cells with vba",
-      "anchor": "copytosheet-subroutine"
+      "question": "vba editor add ADO reference for sql server class",
+      "anchor": "the-excel-part"
     },
     {
-      "question": "excel vba sql server three export methods comparison",
+      "question": "How do I try out CopyToSheet first to load the list of customers into Excel?",
+      "anchor": "lets-play-with-copytosheet"
+    },
+    {
+      "question": "Is there a full code listing for each subroutine, beyond just the initial class and module setup?",
       "anchor": "the-list-of-features-optional-deep-dive--full-code-for-each-subroutine"
     },
     {
-      "question": "vba copyto sheet sql query results no live connection",
+      "question": "CopyToSheet subroutine full code breakdown",
       "anchor": "copytosheet-subroutine"
     },
     {
-      "question": "excel vba addquerytable sql server data refresh",
+      "question": "How does AddQueryTable keep the connection alive so the data can be refreshed later?",
       "anchor": "addquerytable-subroutine"
     },
     {
-      "question": "vba run select query export to separate new workbook sql server",
+      "question": "RunSQLAndExportNewWorkbook — how do I send query results to a brand new workbook?",
       "anchor": "runsqlandexportnewworkbook-subroutine"
     }
   ]

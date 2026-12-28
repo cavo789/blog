@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:24:21.410Z",
-  "durationMs": 112030,
+  "generated": "2026-12-28T15:36:46.303Z",
+  "durationMs": 63418,
   "source": "index.md",
   "sourceHash": "4b75824625e395f4267def1fa76228445b32f690",
   "questions": [
     {
-      "question": "How can I run `git commit` and `git push` from inside my devcontainer without exiting to my host?",
+      "question": "git inside devcontainer using host config and SSH key — without leaving container for git work",
       "anchor": ""
     },
     {
-      "question": "ssh key with running container vs during docker build — same problem?",
-      "anchor": ""
-    },
-    {
-      "question": "Why does git inside the container commit and authenticate exactly like on my host when I mount my .gitconfig and SSH key?",
+      "question": "Why does git inside the container use my host's identity and authentication instead of needing its own setup in the image?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Should I mount or copy my .gitconfig and SSH key into the container, and why mount the key read-only?",
+      "question": "sharing host git config and SSH key vs baking copies into image — which keeps things in sync?",
       "anchor": "why-it-works"
     },
     {
-      "question": "What Dockerfile and docker-compose.yml files do I need for a demo container with git installed?",
+      "question": "How do I create a small demo container to test git with my host's settings before using it for real work?",
       "anchor": "creating-a-demo-container"
     },
     {
-      "question": "check host ssh private key: id_rsa or id_ed25519?",
-      "anchor": "creating-a-demo-container"
-    },
-    {
-      "question": "How do I build and start the container with `docker compose up --detach --build`, jump inside it, and verify git with `git --version`?",
+      "question": "build and start demo container, open shell inside it",
       "anchor": "running-it"
     },
     {
-      "question": "How do I mount my host ~/.gitconfig into a container running as root in docker-compose.yml?",
+      "question": "How can I quickly check git was actually installed once I'm inside the container's shell?",
+      "anchor": "running-it"
+    },
+    {
+      "question": "How do I share my host's git configuration file with a container so the same settings appear inside?",
       "anchor": "sharing-your-configuration"
     },
     {
-      "question": "docker-compose .gitconfig mount target when container runs as non-root user?",
+      "question": "container running as non-root user — where should host git config be shared into?",
       "anchor": "sharing-your-configuration"
     },
     {
-      "question": "How do I mount my host SSH private key read-only into the container so `git push` works from inside?",
+      "question": "How do I share my host SSH private key with a running container so SSH-based git operations work from inside?",
       "anchor": "share-your-credentials"
     },
     {
-      "question": "replace id_rsa with id_ed25519 in compose file and adjust ssh key target to container user's home?",
+      "question": "using a different SSH key file than the default when sharing credentials with container",
       "anchor": "share-your-credentials"
     },
     {
-      "question": "After sharing my .gitconfig and SSH key, do I still need to use git on my host at all?",
+      "question": "Once set up, can I run any git command inside the container, or just pull and push?",
       "anchor": "conclusion"
     }
   ]

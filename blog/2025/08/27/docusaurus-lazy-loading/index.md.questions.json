@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:13:37.317Z",
+  "generated": "2026-12-28T14:59:07.347Z",
+  "durationMs": 41905,
   "source": "index.md",
   "sourceHash": "aa00dadc3fac732891f8a52bbac3bb3b044b1eac",
-  "durationMs": 34378,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:12:43.993Z",
-    "articleHash": "b8aafd81d3c59a972b703ee9ddb2cb6ccc4a25d8",
-    "questionsHash": "7517b7d4c5b52877",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "docusaurus lazy load images",
+      "question": "docusaurus lazy load images in blog posts",
       "anchor": ""
     },
     {
-      "question": "how to add loading=lazy to all img tags in docusaurus",
+      "question": "How can I stop Docusaurus from loading all images at once when a blog post first opens?",
       "anchor": ""
     },
     {
-      "question": "docusaurus MDXComponents.js override img rendering",
+      "question": "customize img tags generated from Markdown in Docusaurus",
       "anchor": ""
     },
     {
-      "question": "docusaurus blog images loading eagerly performance fix",
+      "question": "Is there a way to change how Docusaurus renders images without creating a custom component or plugin?",
       "anchor": ""
     },
     {
-      "question": "docusaurus customize img tag without creating a component",
+      "question": "How do I apply the same custom CSS to every image on a Docusaurus site?",
       "anchor": ""
     },
     {
-      "question": "docusaurus markdown images lazy load static site generation",
+      "question": "How does Docusaurus turn Markdown images into HTML, and where can I intercept that?",
       "anchor": ""
     },
     {
-      "question": "docusaurus img tag extra attributes css style",
+      "question": "Will an img rendering override work both in local browsing and in the generated static site?",
       "anchor": ""
     },
     {
-      "question": "docusaurus many articles slow page load images",
+      "question": "When is a full custom React img component worth it in Docusaurus instead of a simple override — e.g. for a wrapper or zoom effect?",
       "anchor": ""
     },
     {
-      "question": "override docusaurus image generation mdx",
+      "question": "How can I verify images are lazy-loaded after I change Docusaurus image rendering?",
       "anchor": ""
     },
     {
-      "question": "docusaurus MDXComponents img mapping lazy",
+      "question": "How to ensure lazy loading applies to hundreds of existing Docusaurus articles without editing each one?",
       "anchor": ""
     }
   ]

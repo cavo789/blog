@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:10:33.267Z",
+  "generated": "2026-12-28T15:01:01.055Z",
+  "durationMs": 37737,
   "source": "index.mdx",
   "sourceHash": "89c774ee2c851afd1c869dd681b71e96e1113b43",
-  "durationMs": 67686,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:11:02.168Z",
-    "articleHash": "c622b02adcbe527e2f0ff92c6d387a6e21624221",
-    "questionsHash": "744409da167b2ba0",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "bluesky comments likes reposts docusaurus blog",
+      "question": "How can I show Bluesky comments, likes and repost counts directly on my Docusaurus blog posts?",
       "anchor": ""
     },
     {
-      "question": "bluesky engagement facepile merged avatars blog post",
+      "question": "bluesky comments under a docusaurus article with no separate comment system to host",
       "anchor": "what-youll-get"
     },
     {
-      "question": "bluesky react component layout docusaurus blog",
+      "question": "updating the existing Bluesky component layout in Docusaurus to show more than just a share link",
       "anchor": "16-the-layout-of-our-bluesky-generic-component"
     },
     {
-      "question": "custom hook fetch bluesky likes reposts comments single pass",
+      "question": "How to fetch Bluesky likes, reposts and comments once and reuse that data in multiple React components?",
       "anchor": "26-the-shared-data-fetching-hook"
     },
     {
-      "question": "bluesky like share comment button react component",
+      "question": "\"Like, share or comment on Bluesky\" button for Docusaurus blog posts",
       "anchor": "36-our-like-share-or-comment-button"
     },
     {
-      "question": "deduplicate bluesky likers reposters commenters into one avatar list",
+      "question": "How to show the number of likes and reposts with avatars that don't duplicate people who liked and commented?",
       "anchor": "46-our-component-for-getting-the-number-of-likes-and-reposts"
     },
     {
-      "question": "show bluesky comments below blog post react",
+      "question": "How to retrieve and display all comments from the linked Bluesky post on a Docusaurus article page?",
       "anchor": "56-retrieving-all-comments"
     },
     {
-      "question": "bluesky component css docusaurus styling",
+      "question": "CSS for the Bluesky comments and engagement block in Docusaurus",
       "anchor": "66-our-new-css"
     },
     {
-      "question": "docusaurus.config.js add bluesky handle",
+      "question": "How do I add my Bluesky handle to the Docusaurus configuration for this component?",
       "anchor": "update-the-docusaurus-configuration-file"
     },
     {
-      "question": "bluesky docusaurus component all files zip download",
+      "question": "All updated and new files for the Bluesky Docusaurus comments component in one place",
       "anchor": "all-files-at-a-glance"
     }
   ]

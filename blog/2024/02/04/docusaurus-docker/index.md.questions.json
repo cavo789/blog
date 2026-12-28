@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:19:08.282Z",
-  "durationMs": 37616,
+  "generated": "2026-12-28T17:14:42.855Z",
+  "durationMs": 40863,
   "source": "index.md",
   "sourceHash": "02639e187a2090805027875aea7ee8ad3dab56bc",
   "questions": [
     {
-      "question": "How can I run Docusaurus with Docker instead of installing Node.js, npm, and yarn on my machine?",
+      "question": "Docusaurus in Docker without local Node.js, npm or yarn",
       "anchor": ""
     },
     {
-      "question": "docker compose up --detach --build with Dockerfile, .dockerignore and compose.yaml for Docusaurus",
+      "question": "How to get a Docusaurus site running in Docker from an empty folder?",
       "anchor": "three-files-one-command"
     },
     {
-      "question": "Why does saving a Markdown file in my editor refresh the Docusaurus page when it's running in Docker?",
+      "question": "Why does saving a Markdown file refresh my Docusaurus page when it's running in Docker?",
       "anchor": "why-it-works"
     },
     {
-      "question": "What does a minimal seven-line Dockerfile for a Docusaurus image need to contain?",
+      "question": "Docusaurus Dockerfile to create my own image",
       "anchor": "create-a-dockerfile-file"
     },
     {
-      "question": "Which folders like node_modules should be excluded in the .dockerignore file for a Docusaurus Docker build?",
+      "question": "What belongs in a .dockerignore for a Docusaurus Docker build?",
       "anchor": "create-a-dockerignore-file"
     },
     {
-      "question": "compose.yaml volume: mount local blog folder inside Docusaurus container",
+      "question": "How to mount my local blog folder into the Docusaurus container with compose?",
       "anchor": "create-a-composeyaml-file"
     },
     {
-      "question": "How do I automatically create three sample Markdown blog posts in the blog folder to test the setup?",
+      "question": "quickly create sample blog posts for a new Docusaurus site",
       "anchor": "create-simple-blog-items"
     },
     {
-      "question": "How do I change the Docusaurus site port from 3000 to another port in compose.yaml?",
+      "question": "How to change the port Docusaurus runs on in docker compose?",
       "anchor": "run-docusaurus"
     },
     {
-      "question": "Can you explain the Docusaurus Dockerfile line by line, what is each line for?",
+      "question": "What does each line of the Docusaurus Dockerfile do?",
       "anchor": "under-the-hood--the-dockerfile-line-by-line-skip-this-if-you-just-want-it-running"
     },
     {
-      "question": "How do I stop and restart the Docusaurus container started with docker compose?",
+      "question": "stop and restart Docusaurus with docker compose",
       "anchor": "stop-and-restart"
     }
   ]

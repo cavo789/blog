@@ -1,49 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-21T19:53:25.427Z",
-  "durationMs": 52781,
+  "generated": "2026-12-28T18:01:17.549Z",
+  "durationMs": 57085,
   "source": "index.md",
   "sourceHash": "1ff881bf61ea5a9e350e037aa3a2a90f404d3f83",
   "questions": [
     {
-      "question": "free self-hosted website uptime monitoring docker",
+      "question": "How can I self-host Uptime Kuma with Docker to monitor my client websites for free?",
       "anchor": ""
     },
     {
-      "question": "monitor client websites for free without SaaS",
+      "question": "uptime kuma demo try before installing",
       "anchor": ""
     },
     {
-      "question": "uptime kuma docker single command setup",
+      "question": "How do I add my first websites to Uptime Kuma after creating an admin account?",
       "anchor": ""
     },
     {
-      "question": "how to persist monitored sites in uptime kuma across container restarts",
+      "question": "How to keep Uptime Kuma's monitored sites after restarting it?",
       "anchor": ""
     },
     {
-      "question": "self-hosted monitoring tool notify mattermost when site down",
+      "question": "Can I run Uptime Kuma just once to test the interface without saving anything to disk?",
       "anchor": ""
     },
     {
-      "question": "how to configure email alerts in uptime kuma",
+      "question": "How do I configure Uptime Kuma to notify me when a monitored site goes down?",
       "anchor": ""
     },
     {
-      "question": "uptime kuma global settings language interface",
+      "question": "uptime kuma Mattermost alert when site is down",
       "anchor": ""
     },
     {
-      "question": "docker run uptime kuma volume flag explained",
+      "question": "How to switch the Uptime Kuma interface language to French?",
       "anchor": ""
     },
     {
-      "question": "track multiple websites uptime locally free tool",
+      "question": "Does Uptime Kuma monitor websites from the outside?",
       "anchor": ""
     },
     {
-      "question": "self-hosted uptime monitor watch sites from outside",
+      "question": "How to trigger more than just a notification when an Uptime Kuma check fails?",
+      "anchor": ""
+    },
+    {
+      "question": "How to monitor the health of my running containers instead of external websites?",
+      "anchor": ""
+    },
+    {
+      "question": "How to gather all my self-hosted tools on a single homepage?",
       "anchor": ""
     }
   ]

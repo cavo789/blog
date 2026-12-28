@@ -1,52 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:11:42.561Z",
+  "generated": "2026-12-28T15:55:55.234Z",
+  "durationMs": 42604,
   "source": "index.md",
   "sourceHash": "76fdaf185a5b778776cb0e4938da0c04153902c2",
-  "durationMs": 36805,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:28:57.522Z",
-    "articleHash": "7017e87c7e380746f369d35f81225de7ae65235e",
-    "questionsHash": "4011c64c1a6adc5d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "visualize database schema from sql dump",
+      "question": "drawdb-app create database model from scratch or import SQL and export as PNG, Markdown, Mermaid",
       "anchor": ""
     },
     {
-      "question": "how to import a postgresql .sql file into an ER diagram tool",
+      "question": "How can I see the relations of my existing PostgreSQL database in a picture without building the model table by table?",
+      "anchor": ""
+    },
+    {
+      "question": "Where can I get a dummy PostgreSQL SQL file to try importing into drawdb-app?",
       "anchor": "create-and-import-a-dummy-sql-file"
     },
     {
-      "question": "drawdb-app docker self-hosted",
+      "question": "How do I import a .sql file from my hard drive into drawdb-app after choosing my target database format?",
+      "anchor": "create-and-import-a-dummy-sql-file"
+    },
+    {
+      "question": "How can I self-host drawdb-app with Docker instead of using the website?",
       "anchor": "you-can-self-host-the-application-thanks-to-docker-if-you-want"
     },
     {
-      "question": "export database model as mermaid for docs pipeline",
+      "question": "drawdb-app Docker images where to find them",
+      "anchor": "you-can-self-host-the-application-thanks-to-docker-if-you-want"
+    },
+    {
+      "question": "How do I export a database model from drawdb-app as Markdown documentation?",
       "anchor": "playing-with-exportation-feature"
     },
     {
-      "question": "how does drawdb auto-generate markdown from tables",
+      "question": "Can drawdb-app export a database model to Mermaid for documentation as code?",
+      "anchor": "playing-with-exportation-feature"
+    },
+    {
+      "question": "What does the auto-generated Markdown from drawdb-app include when documenting a database?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "see all column types and foreign key references in one table view",
+      "question": "How does drawdb-app document a table's structure with column types, primary keys and foreign key references?",
       "anchor": "table-structure"
     },
     {
-      "question": "many-to-one relationships between tables visualized",
+      "question": "How are relationships such as countries to regions and locations to countries represented in the drawdb-app export?",
       "anchor": "relationships"
-    },
-    {
-      "question": "database schema doc as code",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     }
   ]
 }

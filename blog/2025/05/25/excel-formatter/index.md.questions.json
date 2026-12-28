@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:55:25.051Z",
+  "generated": "2026-12-28T15:15:29.964Z",
+  "durationMs": 55551,
   "source": "index.md",
   "sourceHash": "136993811fcf984353bf5ba619b70a1defc3aef9",
-  "durationMs": 31184,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:59:44.023Z",
-    "articleHash": "79c97e18c98f759fdb45343619e92bf984fd58ce",
-    "questionsHash": "5cfcf100ae8cb598",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "excel formula beautifier self-hosted",
+      "question": "How to make a long, complex Excel formula easy to read?",
       "anchor": ""
     },
     {
-      "question": "how to make a long excel formula readable",
+      "question": "Excel formula beautifier with indented output",
       "anchor": ""
     },
     {
-      "question": "self-hosted tool to indent spreadsheet formulas",
+      "question": "Tool to debug long Excel formulas by seeing the logic laid out",
       "anchor": ""
     },
     {
-      "question": "tool to clarify nested IF logic in excel",
-      "anchor": "how-to-use"
-    },
-    {
-      "question": "format complex excel formula for debugging",
+      "question": "self-hosted Excel formula formatter",
       "anchor": ""
     },
     {
-      "question": "paste excel formula get indented output",
+      "question": "Is there a web tool to format Excel formulas like a SQL formatter does for queries?",
+      "anchor": ""
+    },
+    {
+      "question": "How to use the Excel Formula Beautifier?",
       "anchor": "how-to-use"
     },
     {
-      "question": "excel formula beautifier how to use",
+      "question": "Where do I paste my long Excel formula to format it?",
       "anchor": "how-to-use"
     },
     {
-      "question": "auto-detect semicolon vs comma separator excel formula",
+      "question": "Formula separator not detected by beautifier",
       "anchor": "how-to-use"
     },
     {
-      "question": "beautify excel formula step by step",
+      "question": "How to manually specify the separator when auto-detection fails?",
       "anchor": "how-to-use"
     },
     {
-      "question": "excel formula formatter specify separator manually",
+      "question": "Does the output show IF conditions in a readable If / Then / Else format?",
       "anchor": "how-to-use"
     }
   ]

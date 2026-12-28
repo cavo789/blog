@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T08:56:11.474Z",
-  "durationMs": 45250,
+  "generated": "2026-12-28T13:54:06.062Z",
+  "durationMs": 79585,
   "source": "index.md",
   "sourceHash": "5b4d904dcccd219768af39cff3c10ee587e64729",
   "questions": [
     {
-      "question": "My script needs to fetch from an SFTP server and POST to a secured API that are only reachable from an internal Linux server — how do I develop it from my laptop without manually SSHing through a Windows VM?",
+      "question": "How can I edit and run scripts from my laptop when the SFTP server and secured API they need are only reachable from a remote Linux server?",
       "anchor": ""
     },
     {
-      "question": "If I chain VSCode Remote SSH with Dev Containers, do I get a full local-like editor and terminal on the remote server with internal SFTP/API access?",
+      "question": "remote Linux devcontainer, Windows VM as invisible SSH relay, one-click from laptop",
       "anchor": "what-you-get-at-the-end"
     },
     {
-      "question": "ssh -J vm-user@windows-vm dev-user@linux-host \"whoami && hostname\" times out or gets connection refused on port 22 — how do I tell which approach to use?",
+      "question": "How do I check if my laptop can reach the Linux server through the Windows VM jump host?",
       "anchor": "which-approach-works-for-you"
     },
     {
-      "question": "Why does a devcontainer running on the remote server inherit network access to private services that a local devcontainer on my laptop can't reach?",
+      "question": "Windows VM is reachable but SSH is refused on port 22 — how do I get the SSH server working on the VM?",
+      "anchor": "which-approach-works-for-you"
+    },
+    {
+      "question": "why devcontainer on remote server can reach internal-only SFTP and API",
       "anchor": "why-it-works"
     },
     {
-      "question": "SSH config ProxyJump through Windows VM to Linux host",
+      "question": "How do I configure SSH so VSCode Remote SSH reaches the Linux server via the Windows VM?",
       "anchor": "configure-ssh"
     },
     {
-      "question": "How do I skip the Windows VM desktop entirely and ProxyJump straight from my laptop to the Linux server in VSCode, if the VM already has an SSH server?",
+      "question": "How do I use ProxyJump from my laptop instead of opening VSCode on the Windows VM?",
       "anchor": "recommended-approach--proxyjump-from-your-laptop"
     },
     {
-      "question": "Laptop can't reach the Windows VM directly — can I install VSCode on the VM itself and SSH onward to the Linux server from there?",
+      "question": "If I can't SSH directly from my laptop, how do I use VSCode on the Windows VM to reach the Linux server?",
       "anchor": "fallback-approach--vscode-on-the-windows-vm"
     },
     {
-      "question": "Connect VSCode Remote SSH using ProxyJump host",
+      "question": "Once SSH is configured, how do I connect to the Linux server from VSCode?",
       "anchor": "connect-with-vscode"
     },
     {
-      "question": "How do I verify VSCode Remote SSH actually landed on the Linux server (not the Windows jump host) before I open anything?",
+      "question": "How do I verify the Remote SSH connection to the Linux server is working before opening the devcontainer?",
       "anchor": "verify-the-connection"
     },
     {
-      "question": "Reopen folder in container when connected via Remote SSH — how to run the devcontainer on the remote server instead of locally?",
+      "question": "Once VSCode is connected to the remote Linux server, how do I open the project inside a devcontainer running on that server?",
       "anchor": "open-the-devcontainer"
     },
     {
-      "question": "Under the hood, what happens when VSCode Remote SSH chains into Dev Containers to start a container on the remote host?",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "ssh -J one-liners to run a quick command on the Linux server through the Windows jump host",
+      "question": "ssh -J one-liners via jump host to run commands on remote Linux server",
       "anchor": "bonus---ssh--j-one-liners"
     }
   ]

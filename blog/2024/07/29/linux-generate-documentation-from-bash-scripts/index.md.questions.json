@@ -1,66 +1,46 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:48:11.269Z",
+  "generated": "2026-12-28T16:21:02.154Z",
+  "durationMs": 60216,
   "source": "index.md",
   "sourceHash": "eda0da6564636fa5c408ab29bb42aed0b4e012bd",
-  "durationMs": 20931,
-  "rejected": [
-    {
-      "question": "sort bash functions alphabetically so generated docs stay readable",
-      "anchor": "going-further",
-      "reason": "not answered: Only links to another article; no sorting script or method provided here.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "publish generated bash markdown documentation as a website with Quarto",
-      "anchor": "going-further",
-      "reason": "not answered: Only links to another article; no Quarto publishing steps provided here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:08:25.407Z",
-    "articleHash": "ea7dbd88ebac541874ef1651acb2b3bd45a38124",
-    "questionsHash": "980ac138764aea80",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "bash equivalent of phpDocumentor",
+      "question": "Is there a phpDocumentor equivalent for Bash scripts?",
       "anchor": ""
     },
     {
-      "question": "auto-generate markdown docs from bash function comment blocks",
+      "question": "How to turn PHP-Docblock-style comments above Bash functions into Markdown documentation?",
       "anchor": ""
     },
     {
-      "question": "extract PHP-style docblocks from shell scripts and output structured markdown",
-      "anchor": "how-to-reproduce-it"
-    },
-    {
-      "question": "what does the generated bash documentation output look like per file",
+      "question": "What does the generated Markdown file for a single Bash script look like?",
       "anchor": "result"
     },
     {
-      "question": "one markdown file per .sh script with table of contents and summary readme",
+      "question": "Does the generator append a table of contents to each script's documentation?",
       "anchor": "result"
     },
     {
-      "question": "how to parse docblock comments above bash functions and convert to markdown",
+      "question": "bash scripts documentation summary index listing all generated markdown files",
+      "anchor": "result"
+    },
+    {
+      "question": "How do I set up the custom script to scan a folder and generate docs from it?",
       "anchor": "how-to-reproduce-it"
     },
     {
-      "question": "run a bash script that scans a folder of .sh files and generates docs",
+      "question": "example bash script with function doc blocks",
       "anchor": "how-to-reproduce-it"
     },
     {
-      "question": "bash doc generator script chmod +x and execute",
-      "anchor": "how-to-reproduce-it"
+      "question": "How to reorder Bash functions alphabetically so the generated documentation stays readable?",
+      "anchor": "going-further"
+    },
+    {
+      "question": "How to turn a folder of generated Bash Markdown files into a published documentation site with Quarto?",
+      "anchor": "going-further"
     }
   ]
 }

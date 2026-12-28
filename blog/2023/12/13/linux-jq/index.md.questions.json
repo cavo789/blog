@@ -1,49 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-22T07:14:38.929Z",
-  "durationMs": 37796,
+  "generated": "2026-12-28T17:57:06.553Z",
+  "durationMs": 62128,
   "source": "index.md",
   "sourceHash": "54a8fc51fbbb29e15ae1ebcd5af4a710370b0e51",
   "questions": [
     {
-      "question": "command line tool to manipulate JSON without python",
+      "question": "jq for bash scripts: prettify API JSON and extract a single node",
       "anchor": ""
     },
     {
-      "question": "jq linux JSON processor overview",
-      "anchor": ""
-    },
-    {
-      "question": "make curl JSON output pretty printed in terminal",
+      "question": "How to make the randomuser.me API response readable in the terminal instead of one long line of JSON?",
       "anchor": "the-same-answer-twice"
     },
     {
-      "question": "jq filter extract name from results array",
+      "question": "How to extract just the name from a nested JSON array with jq?",
       "anchor": "filtering-the-output"
     },
     {
-      "question": "jq dot notation access nested array property",
+      "question": "How do I inspect a JSON structure first so I know which node to filter for with jq?",
       "anchor": "filtering-the-output"
     },
     {
-      "question": "docker container with jq preinstalled for testing",
+      "question": "How to try jq in a throwaway Docker container before installing it on my host?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "how to check if jq is already installed on linux",
+      "question": "How to run the jq demo offline from a saved API response inside Docker?",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "check if jq is already installed on Linux",
       "anchor": "installing-jq"
     },
     {
-      "question": "jq random-user API example pipe",
+      "question": "Where can I find other free JSON APIs to practice jq with?",
       "anchor": "lets-play"
     },
     {
-      "question": "use jq in bash script to parse API JSON response",
+      "question": "Why does the randomuser.me example return a different person every time I run it?",
+      "anchor": "lets-play"
+    },
+    {
+      "question": "How to read docker inspect output with jq when troubleshooting a container?",
       "anchor": "conclusion"
     },
     {
-      "question": "format LLM JSON output with jq in shell",
+      "question": "How to format JSON output from a local Ollama model using jq?",
       "anchor": "conclusion"
     }
   ]

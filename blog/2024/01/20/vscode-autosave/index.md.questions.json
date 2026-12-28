@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:47:43.729Z",
+  "generated": "2026-12-28T17:28:23.003Z",
+  "durationMs": 61485,
   "source": "index.md",
   "sourceHash": "21feda47eb269aed0f4c548e1ee189ffd398a02b",
-  "durationMs": 13167,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:13:38.764Z",
-    "articleHash": "1c1623a3edd6c7da5688f3317465977ff2a54056",
-    "questionsHash": "a80d71fa547f63c5",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "vscode autosave",
+      "question": "Why doesn't my edited file take effect when I refresh the page or run the script, until I manually save it in VS Code?",
       "anchor": ""
     },
     {
-      "question": "how to enable autosave in vscode",
+      "question": "vscode autosave enable in settings",
       "anchor": ""
     },
     {
-      "question": "vscode save on focus change setting",
+      "question": "How do I turn on autosave in VS Code by editing its configuration file instead of using the settings screen?",
       "anchor": ""
     },
     {
-      "question": "vscode settings.json autosave onFocusChange",
+      "question": "How can I make VS Code save automatically only when I leave the editor, rather than while I'm still typing?",
       "anchor": ""
     },
     {
-      "question": "forgetting to save files in vscode",
+      "question": "search and replace multiple files vscode some unsaved",
       "anchor": ""
     },
     {
-      "question": "vscode auto save when switching tabs",
+      "question": "What can I do about unsaved changes piling up when I'm editing with multiple cursors across many tabs?",
       "anchor": ""
     },
     {
-      "question": "vscode search replace multiple files unsaved",
+      "question": "I'm worried autosave means I won't notice when VS Code saves my work — is it risky if I make a mistake?",
       "anchor": ""
     },
     {
-      "question": "enable autosave vscode settings ui",
+      "question": "If autosave saves a bad change in VS Code, how do I undo it using Git?",
       "anchor": ""
     },
     {
-      "question": "vscode auto save markdown files",
+      "question": "vscode sticky scroll enable once and forget",
       "anchor": ""
     },
     {
-      "question": "stop losing unsaved changes vscode",
+      "question": "Should I try VS Code autosave for a few days even if I prefer knowing exactly when I save?",
       "anchor": ""
     }
   ]

@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:03:55.265Z",
+  "generated": "2026-12-28T17:09:05.248Z",
+  "durationMs": 55385,
   "source": "index.md",
   "sourceHash": "7ae3fd74b404c3b1a55ff73ed51e03ce9ee06c37",
-  "durationMs": 16096,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:27:57.092Z",
-    "articleHash": "e97d6f05af6d65412a9ec0cf6fc2c8d48c3c494f",
-    "questionsHash": "4279c1bd577ef7db",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "how to contact a github user whose email is hidden",
+      "question": "How do I find a GitHub user's email address when it's not public on their profile?",
       "anchor": ""
     },
     {
-      "question": "github user email not public find contact",
+      "question": "contacting a GitHub user without opening an issue",
       "anchor": ""
     },
     {
-      "question": "reach out to github contributor without opening an issue",
+      "question": "Why can't I see some GitHub users' email addresses on their profiles?",
       "anchor": ""
     },
     {
-      "question": "github email lookup tool paste username",
+      "question": "Is there a website to find a GitHub user's email by username?",
       "anchor": "using-web-interface"
     },
     {
-      "question": "website to find email from a github account",
+      "question": "github username lookup showing all previously used emails",
       "anchor": "using-web-interface"
     },
     {
-      "question": "github events api extract email jq",
+      "question": "How can I retrieve a GitHub user's email using GitHub's public API?",
       "anchor": "using-parametrized-url"
     },
     {
-      "question": "api.github.com/users/{username}/events email field",
+      "question": "filter email fields from GitHub API JSON response",
       "anchor": "using-parametrized-url"
     },
     {
-      "question": "github commit .patch suffix show email",
+      "question": "How do I see the email address attached to a GitHub commit?",
       "anchor": "based-on-a-last-commit"
     },
     {
-      "question": "how to see committer email in a github commit",
+      "question": "Where is the last commit ID shown on a GitHub repository's main page?",
       "anchor": "based-on-a-last-commit"
     },
     {
-      "question": "append .patch to github commit url reveal address",
+      "question": "my own github commits expose my email address",
       "anchor": "based-on-a-last-commit"
     }
   ]

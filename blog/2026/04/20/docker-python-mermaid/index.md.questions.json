@@ -1,50 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:05:53.686Z",
-  "durationMs": 41859,
+  "generated": "2026-12-28T14:17:20.306Z",
+  "durationMs": 36700,
   "source": "index.md",
-  "sourceHash": "f37b05151dba84c3c42c8ce051b4887395d75cd2",
+  "sourceHash": "18b0551b5e5278879085b78eb492f8a624c7254a",
   "questions": [
     {
-      "question": "auto-generate architecture diagrams from your codebase with Docker, Python and Mermaid CLI",
+      "question": "How do I stop manual documentation from going out of date when I add a service or change a port?",
       "anchor": ""
     },
     {
-      "question": "If I change a service or port number in the YAML, does the generated diagram update itself when I run the command again?",
+      "question": "Can a diagram be generated from a compose file with just one command, without drawing it manually?",
       "anchor": "the-result"
     },
     {
-      "question": "How can a Python script generate Mermaid pseudocode from a compose.yaml or folder tree and have the Mermaid CLI render it to a transparent PNG?",
+      "question": "How does Mermaid turn a small block of text pseudocode into a rendered diagram?",
       "anchor": "why-mermaid"
     },
     {
-      "question": "docker-python-mermaid Dockerfile build command",
+      "question": "docker image with python and mermaid cli - how to build it",
       "anchor": "installation--lets-create-the-docker-image"
     },
     {
-      "question": "What two external files do I need to configure Puppeteer and custom fonts/colors for Mermaid rendering?",
+      "question": "How large will a Docker image containing Python and the Mermaid CLI end up being?",
+      "anchor": "installation--lets-create-the-docker-image"
+    },
+    {
+      "question": "What do I need to configure so the Mermaid CLI can render headlessly inside Docker?",
       "anchor": "prepare-mermaid-rendering"
     },
     {
-      "question": "Can I ask an AI engine to write the Python script that generates Mermaid pseudocode and renders it as an image?",
+      "question": "How do I customize fonts and colors when rendering Mermaid diagrams to PNG?",
+      "anchor": "prepare-mermaid-rendering"
+    },
+    {
+      "question": "How can a Python script generate Mermaid pseudocode from data I already have and render it to an image?",
       "anchor": "finally-we-need-a-python-script"
     },
     {
-      "question": "Python script to read a Docker compose.yaml and create a mindmap",
+      "question": "How to parse a Docker compose.yaml in Python to automatically create a mindmap of its services, volumes and ports?",
       "anchor": "well-read-a-docker-composeyaml-and-create-a-mindmap"
     },
     {
-      "question": "Are there more examples of generating Mermaid diagrams from existing data besides a compose.yaml?",
-      "anchor": "more-examples"
-    },
-    {
-      "question": "How to make a mindmap from my project file structure that groups files into categories?",
+      "question": "project folder structure mindmap grouped by file categories",
       "anchor": "another-example"
-    },
-    {
-      "question": "Where are all the needed files collected for the complete Docker, Python and Mermaid setup?",
-      "anchor": "all-needed-files"
     }
   ]
 }

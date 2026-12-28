@@ -1,59 +1,45 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:14:15.585Z",
+  "generated": "2026-12-28T16:57:48.344Z",
+  "durationMs": 53725,
   "source": "index.md",
   "sourceHash": "b86f290677b066be269640b3d5fa4ee64fe7f710",
-  "durationMs": 32730,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:36:56.473Z",
-    "articleHash": "bc79171c0bfbbba35028053dc888fed9f5c10291",
-    "questionsHash": "044640a2fe987967",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "VBS self update script github",
+      "question": "How do I make a VBS script self-update from GitHub?",
       "anchor": ""
     },
     {
-      "question": "how to make a vbscript download and overwrite itself from github",
+      "question": "VBS auto-update check on startup",
       "anchor": ""
     },
     {
-      "question": "vbscript compare local copy with github raw url",
+      "question": "How can a VBS script download its own source from a public GitHub URL?",
       "anchor": ""
     },
     {
-      "question": "auto update vbs dos utility without manual redistribution",
+      "question": "VBS compare downloaded version to local copy",
       "anchor": ""
     },
     {
-      "question": "vbscript auto update dos command prompt",
+      "question": "Can a VBS script overwrite itself with a newer version?",
       "anchor": ""
     },
     {
-      "question": "vbs script pull updated source from github raw link",
+      "question": "How do I keep distributed VBS utilities current without manually redistributing new versions?",
       "anchor": ""
     },
     {
-      "question": "how to add auto-update to a vbs dos script",
+      "question": "Can VBS utilities for MS Access field lists, object exports, and CSV file lists update themselves?",
       "anchor": ""
     },
     {
-      "question": "vba vbs self-overwrite update mechanism",
+      "question": "self-updating VBS script for DOS console",
       "anchor": ""
     },
     {
-      "question": "vbscript check for new version on github before running",
-      "anchor": ""
-    },
-    {
-      "question": "vbs utility that updates itself on each run",
+      "question": "What happens to a VBS script someone downloaded from GitHub when I publish a newer version?",
       "anchor": ""
     }
   ]

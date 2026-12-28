@@ -1,63 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:22:52.012Z",
+  "generated": "2026-12-28T14:50:58.369Z",
+  "durationMs": 57033,
   "source": "index.md",
   "sourceHash": "fece20467f3d8239c3fb05e07b94ef512fbc80bf",
-  "durationMs": 21598,
-  "rejected": [
-    {
-      "question": "Gemini TL;DR summaries Docusaurus AI-assisted content flagging",
-      "anchor": "",
-      "reason": "not answered: Only links to other articles; no explanation of the process given here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:19:47.340Z",
-    "articleHash": "f2dfec83769916cad04dcc86967ed80db672afce",
-    "questionsHash": "07657ce1fd68e58e",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "Gemini Nano Banana blog images meerkat",
+      "question": "How can I use Google Gemini Nano Banana to generate all the custom images for my blog?",
       "anchor": ""
     },
     {
-      "question": "how to use Gemini image-to-image to generate consistent character poses from one clipart",
+      "question": "create clipart-style mascot character with Gemini",
       "anchor": ""
     },
     {
-      "question": "Gemini free plan blog banner generation 16:9 aspect ratio prompt",
+      "question": "How do I make a pose sheet with multiple poses from one uploaded mascot image in Gemini?",
       "anchor": ""
     },
     {
-      "question": "AI meerkat mascot pose sheet from single illustration",
+      "question": "How do I keep Gemini reusing the same mascot and logos I upload for new banners?",
       "anchor": ""
     },
     {
-      "question": "Gemini image generation keeps misspelling text workaround",
+      "question": "How to make new Gemini banners match the style of banners it already created?",
       "anchor": ""
     },
     {
-      "question": "upload reference images to Gemini for style consistency across blog banners",
+      "question": "Gemini keeps making square images, how to get a horizontal blog banner?",
       "anchor": ""
     },
     {
-      "question": "Docusaurus blog custom AI generated images Gemini workflow",
+      "question": "Why does Gemini Nano Banana keep misspelling text on images even when I ask it to correct itself?",
       "anchor": ""
     },
     {
-      "question": "Gemini prompt iteration meerkat dinosaur BlueSky wings",
+      "question": "Gemini free plan daily image limit",
       "anchor": ""
     },
     {
-      "question": "recraft.ai alternative Gemini for blog images",
+      "question": "compress Gemini-generated banner images to WebP before publishing",
+      "anchor": ""
+    },
+    {
+      "question": "How do I prompt Gemini to put my mascot in a specific scene, and refine it if the first result isn't right?",
+      "anchor": ""
+    },
+    {
+      "question": "How do I use Gemini to draft automated TL;DR summaries and flag AI-assisted posts on Docusaurus?",
       "anchor": ""
     }
   ]

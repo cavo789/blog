@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:54:38.303Z",
-  "durationMs": 41435,
+  "generated": "2026-12-28T16:39:42.960Z",
+  "durationMs": 39420,
   "source": "index.md",
   "sourceHash": "80a6b2f5b95cc4f6b79752a15b44127642f23545",
   "questions": [
     {
-      "question": "How can I ship an entire Docusaurus site as a single Docker image that runs offline with one command on Linux, Mac or Windows?",
+      "question": "How to package an entire Docusaurus site into a single self-contained Docker image for production?",
       "anchor": ""
     },
     {
-      "question": "Why is the final multi-stage Docusaurus image only ~87MB when a Node-based build starts around ~740MB?",
+      "question": "Can a Docusaurus documentation site run entirely offline from a Docker image?",
       "anchor": "result"
     },
     {
-      "question": "create dummy Docusaurus blog with three sample markdown posts to test Docker packaging",
+      "question": "How to create a dummy Docusaurus blog with a few sample posts when you don't have an installation yet?",
       "anchor": "create-a-dummy-blog-if-needed"
     },
     {
-      "question": "What do I need to prepare in an existing Docusaurus install before adding the Docker files?",
+      "question": "preparing an existing Docusaurus installation for Docker",
       "anchor": "prepare-our-docusaurus-installation-for-docker"
     },
     {
-      "question": "How should a three-stage Docusaurus Dockerfile be organized — Node base stage, yarn dependency install and build, then a final stage serving only the static HTML?",
+      "question": "Docusaurus multi-stage Dockerfile for static production build",
       "anchor": "create-a-dockerfile-file"
     },
     {
-      "question": "docusaurus .dockerignore — what files to exclude from the Docker build context?",
+      "question": "What should go in a .dockerignore file for a Docusaurus Docker build?",
       "anchor": "create-a-dockerignore-file"
     },
     {
-      "question": "build Docusaurus production image with docker build",
+      "question": "build Docker image from Docusaurus Dockerfile",
       "anchor": "build-our-docker-image"
     },
     {
-      "question": "Once built, how do I create a container and run the Docusaurus site from the image?",
+      "question": "How to run a container from the built Docusaurus image and view the site locally?",
       "anchor": "run-the-image-ie-create-a-container-and-run-the-site"
     },
     {
-      "question": "How do I open an interactive shell session in the running Docusaurus container to inspect it?",
+      "question": "How to open an interactive shell inside a running Docusaurus Docker container?",
       "anchor": "start-an-interactive-shell-session"
     },
     {
-      "question": "How do I push my finished Docusaurus image up to Docker Hub?",
+      "question": "How to push a Docusaurus Docker image to Docker Hub?",
       "anchor": "push-it-on-docker"
     },
     {
-      "question": "pull Docusaurus image from Docker Hub and run it",
+      "question": "How to retrieve a Docusaurus image from Docker Hub and run it on another machine?",
       "anchor": "retrieve-it-from-docker-hub"
     }
   ]

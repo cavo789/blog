@@ -1,58 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-02T07:51:17.136Z",
-  "durationMs": 32444,
+  "generated": "2026-12-28T14:24:04.852Z",
+  "durationMs": 53276,
   "source": "index.md",
   "sourceHash": "91d483ceee6bb11cb60b9b451fb85b8d9021897a",
   "questions": [
     {
-      "question": "zsh fzf docker interactive management",
+      "question": "zsh functions for interactive docker management without remembering container IDs",
       "anchor": ""
     },
     {
-      "question": "how to exec into a running docker container without knowing its name or ID",
+      "question": "How to quickly open a shell in a running docker container without knowing its name or ID?",
       "anchor": "start-a-new-terminal-session-in-a-running-docker-container"
     },
     {
-      "question": "fzf multi-select stop docker containers",
+      "question": "How to get a root shell inside a running docker container interactively?",
+      "anchor": "start-a-new-terminal-session-in-a-running-docker-container"
+    },
+    {
+      "question": "How to filter running docker containers by name pattern when picking one to shell into?",
+      "anchor": "start-a-new-terminal-session-in-a-running-docker-container"
+    },
+    {
+      "question": "stop multiple docker containers at once interactively",
       "anchor": "stop-one-or-more-running-docker-containers"
     },
     {
-      "question": "view docker container logs interactively from terminal",
+      "question": "How to check a container's live CPU and memory usage before deciding to stop it?",
+      "anchor": "stop-one-or-more-running-docker-containers"
+    },
+    {
+      "question": "How to view a docker container's logs in real time by picking it from a list?",
       "anchor": "access-logs-of-a-running-docker-container"
     },
     {
-      "question": "docker cleanup wizard fzf prune containers images volumes",
+      "question": "How to interactively clean up unused docker containers, images, volumes, and networks to reclaim disk space?",
       "anchor": "clean-up-unused-docker-containers-images-volumes-and-networks"
     },
     {
-      "question": "zsh function create new docker container interactively",
+      "question": "zsh function to create a new docker container",
       "anchor": "creating-a-new-container"
     },
     {
-      "question": "single command manage all docker containers zsh",
-      "anchor": "one-to-rule-them-all"
-    },
-    {
-      "question": "install zsh docker fzf functions .zshrc",
+      "question": "How to install these zsh docker functions?",
       "anchor": "how-to-install"
     },
     {
-      "question": "docker exec fzf select container terminal session",
-      "anchor": "start-a-new-terminal-session-in-a-running-docker-container"
-    },
-    {
-      "question": "stop docker containers see resource usage first",
-      "anchor": "stop-one-or-more-running-docker-containers"
-    },
-    {
-      "question": "reclaim disk space docker unused resources fzf",
-      "anchor": "clean-up-unused-docker-containers-images-volumes-and-networks"
-    },
-    {
-      "question": "tail docker logs real time fzf",
-      "anchor": "access-logs-of-a-running-docker-container"
+      "question": "Do these zsh docker helpers need fzf installed first?",
+      "anchor": "how-to-install"
     }
   ]
 }

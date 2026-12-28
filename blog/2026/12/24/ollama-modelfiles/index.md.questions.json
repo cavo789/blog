@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:34:41.646Z",
-  "durationMs": 47778,
+  "generated": "2026-12-28T13:19:39.684Z",
+  "durationMs": 57506,
   "source": "index.md",
   "sourceHash": "b227bc3b22dc3376bfcb314b674ffdac8d7feb64",
   "questions": [
     {
-      "question": "How do I stop hunting down a specific model name in my zsh functions, VS Code extensions, and Open WebUI every time a better LLM comes out?",
+      "question": "How do I stop repeating the same Ollama instructions and settings in every script, extension, and UI?",
       "anchor": ""
     },
     {
-      "question": "code-fast vs code-quality vs task-tiny: which one for commit messages, hard code reviews, and background conversation titles?",
+      "question": "code-fast vs code-quality vs task-tiny — when to use which?",
       "anchor": "three-names-three-roles"
     },
     {
-      "question": "Does creating a model from a Modelfile train the LLM or duplicate its weights on disk?",
+      "question": "What is an Ollama Modelfile, and does creating one train or duplicate the model?",
       "anchor": "what-a-modelfile-is"
     },
     {
-      "question": "Why does Ollama swap models instead of keeping all three roles loaded on a 24 GB GPU?",
+      "question": "Why run three Ollama models instead of one, and what happens when they don't all fit in GPU memory?",
       "anchor": "why-three-models"
     },
     {
-      "question": "ollama code-fast low temperature, no preamble, commit message only",
+      "question": "How to get short, consistent Ollama answers for commit messages and quick questions?",
       "anchor": "code-fast-stable-short-answers"
     },
     {
-      "question": "How do I control code-quality's reasoning level per API call instead of putting it in the Modelfile?",
+      "question": "How to make Ollama code reviews list only real issues, ordered by severity, with no summary?",
       "anchor": "code-quality-the-reviewer"
     },
     {
-      "question": "task-tiny 4096 context instead of 32768 to save memory for background jobs",
+      "question": "tiny Ollama model for background jobs like Open WebUI titles and tags?",
       "anchor": "task-tiny-small-on-purpose"
     },
     {
-      "question": "How do I create Ollama Modelfiles with Docker, pulling each FROM model before registering the names?",
+      "question": "How to create Ollama Modelfiles when Ollama is running in Docker?",
       "anchor": "creating-them"
     },
     {
-      "question": "How do I pipe a git diff into code-quality through Docker without Docker refusing on stdin?",
+      "question": "How to pipe a diff into Ollama in Docker and get a code review back?",
       "anchor": "using-them"
     },
     {
-      "question": "Can a Modelfile turn off reasoning for a model that reasons by default?",
+      "question": "Can a Modelfile turn off reasoning on a thinking model?",
       "anchor": "two-traps"
     },
     {
-      "question": "Why review Modelfiles every quarter if my scripts only ever call the stable role names?",
+      "question": "Why should I review my Ollama Modelfiles every quarter?",
       "anchor": "why-review-them-every-quarter"
     },
     {
-      "question": "How do I switch a role to a newer LLM by changing only its FROM line and re-creating it?",
+      "question": "How to update a Modelfile to a newer base model without changing the scripts that call it?",
       "anchor": "how-to-update-them"
     }
   ]

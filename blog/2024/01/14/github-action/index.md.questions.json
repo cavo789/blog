@@ -1,53 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-29T08:58:58.375Z",
-  "durationMs": 42689,
+  "generated": "2026-12-28T17:30:46.551Z",
+  "durationMs": 42099,
   "source": "index.md",
   "sourceHash": "1c0b36ce2964fc72164f67f3e7e22690248486cc",
   "questions": [
     {
-      "question": "github actions deploy blog automatically on push",
+      "question": "I edited an article in GitHub's web editor and nothing deployed — how do I fix that?",
       "anchor": ""
     },
     {
-      "question": "replace manual WinSCP deployment with CI",
+      "question": "automate docusaurus deployment on push with github actions instead of manual ftp",
       "anchor": ""
     },
     {
-      "question": "how does the github actions deployment look when I push a commit",
+      "question": "How do I follow the details of each step while a GitHub Actions deployment is running?",
       "anchor": "what-a-deployment-looks-like-now"
     },
     {
-      "question": "what three things do I need for github actions ftp deploy",
+      "question": "How long does it take for the blog to be up to date after I push a commit?",
+      "anchor": "what-a-deployment-looks-like-now"
+    },
+    {
+      "question": "What do I actually need in place before GitHub Actions can deploy my blog via FTP?",
       "anchor": "three-ingredients"
     },
     {
-      "question": "create restricted ftp user only for blog output folder",
+      "question": "Do I need to host my own runner or subscribe to a service for this setup?",
       "anchor": "three-ingredients"
     },
     {
-      "question": "github actions workflow file ftp docusaurus deploy",
+      "question": "Where in my repository do I create the workflow file for the deployment?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "how to add ftp username password host as github repository secrets",
+      "question": "How do I add FTP credentials as repository secrets in my repo Settings?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "ftp sends password in clear text github actions",
+      "question": "How do I create an FTP user that can only access the blog's deployment output folder?",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "Why is plain FTP risky for automated blog deployments, and what encryption option fixes the clear-text problem?",
       "anchor": "why-i-moved-to-ssh"
     },
     {
-      "question": "rsync over ssh vs ftp for deploying large website",
+      "question": "Why does an FTP deployment take so long on a site with a few thousand files?",
       "anchor": "why-i-moved-to-ssh"
     },
     {
-      "question": "why ftp is slow with thousands of files one connection per file",
-      "anchor": "why-i-moved-to-ssh"
-    },
-    {
-      "question": "publishing blog as side effect of git push",
+      "question": "What manual deployment habit disappears when publishing becomes a side effect of pushing?",
       "anchor": "conclusion"
     }
   ]

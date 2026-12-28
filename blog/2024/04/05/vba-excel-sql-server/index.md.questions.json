@@ -1,58 +1,45 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:21:51.655Z",
+  "generated": "2026-12-28T16:49:14.885Z",
+  "durationMs": 81867,
   "source": "index.md",
   "sourceHash": "a55c3432dffee09aeb12d5ee1fbb1efd95d08f7d",
-  "durationMs": 19426,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:44:10.165Z",
-    "articleHash": "e1d27a69dc11f4f6ad2524658a621ddf27d157f0",
-    "questionsHash": "2ad450c9beb928cb",
-    "status": "held",
-    "wouldReject": 8
-  },
   "questions": [
     {
-      "question": "excel vba run sql server query insert results into sheet",
+      "question": "How do I connect Excel to a Microsoft SQL Server database with VBA and run a query from my spreadsheet?",
       "anchor": ""
     },
     {
-      "question": "how to connect excel to sql server and pull query results without losing existing formatting",
+      "question": "excel VBA SQL Server import keep sheet formatting colors titles filters",
       "anchor": ""
     },
     {
-      "question": "vba code sql server requery refresh excel sheet",
+      "question": "How can I inject SQL Server query results into Excel as a query table that stays connected?",
       "anchor": ""
     },
     {
-      "question": "excel query table sql server one click refresh data",
+      "question": "How do I re-run a previous SQL Server query in Excel to refresh the sheet with updated data?",
       "anchor": ""
     },
     {
-      "question": "how to share an excel sheet with sql server data without exposing database credentials",
+      "question": "How do I bring SQL Server results into Excel without keeping the connection or credentials, so I can safely share the file?",
       "anchor": ""
     },
     {
-      "question": "vba inject sql query results into existing excel layout keep colors and filters",
+      "question": "How do I extend an existing formatted, named Excel table with new SQL Server data without losing its layout?",
       "anchor": ""
     },
     {
-      "question": "vba excel sql server drop connection after query safe to send to colleague",
+      "question": "Where can I get the VBA code and explanations to add to my Excel file for querying SQL Server?",
       "anchor": ""
     },
     {
-      "question": "run t-sql from excel sheet get results in table format",
+      "question": "Excel SQL Server VBA step by step tutorial connect run query get results",
       "anchor": ""
     },
     {
-      "question": "how to set up excel so right-click requery pulls fresh data from sql server",
-      "anchor": ""
-    },
-    {
-      "question": "excel vba sql server named range extend with new rows preserve name",
+      "question": "What is the difference between keeping a live connection in Excel and disconnecting after importing SQL Server results?",
       "anchor": ""
     }
   ]

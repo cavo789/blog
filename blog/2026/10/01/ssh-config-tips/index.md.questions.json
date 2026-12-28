@@ -1,50 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T08:58:51.082Z",
-  "durationMs": 38798,
+  "generated": "2026-12-28T13:46:05.755Z",
+  "durationMs": 45304,
   "source": "index.md",
   "sourceHash": "0255c66d437b87c2a464959d9e21bf69700ea88f",
   "questions": [
     {
-      "question": "ssh config for 10 servers behind one Windows VM bastion without repeating ProxyJump and IdentityFile",
+      "question": "ssh through one bastion for 10 servers, config repeats the same jump and key everywhere — how to deduplicate?",
       "anchor": ""
     },
     {
-      "question": "Can I ssh with just a short alias or FQDN and no -i flag or explicit key?",
+      "question": "short alias and full FQDN both connect with no extra flags — how is that configured?",
       "anchor": "the-config"
     },
     {
-      "question": "Why does the first matching Host stanza win in ~/.ssh/config instead of the last one?",
+      "question": "ssh config first match wins or last match wins?",
       "anchor": "how-ssh-reads-a-config-file"
     },
     {
-      "question": "Where do explicit exceptions like Git hosting and CI runners go in the five-section ssh config?",
+      "question": "If I type a short alias, does ssh match Host patterns against what I typed or against the resolved FQDN?",
+      "anchor": "how-ssh-reads-a-config-file"
+    },
+    {
+      "question": "adding a new short server alias through the bastion — what lines does its stanza need?",
       "anchor": "the-five-sections"
     },
     {
-      "question": "optional hardening directives for ssh config Section 5 global defaults",
+      "question": "Git hosting and CI hosts must not go through the bastion — where should those exception stanzas sit?",
+      "anchor": "the-five-sections"
+    },
+    {
+      "question": "optional hardening for the global ssh defaults that won't break the bastion setup — what can be safely added?",
       "anchor": "hardening-section-5-optional"
     },
     {
-      "question": "Why does a short ssh alias need its own User line if a domain stanza already sets User for the FQDN?",
+      "question": "domain stanza sets the right username for the FQDN, but the short alias still uses the wrong user — why?",
       "anchor": "why-each-alias-needs-its-own-user-line-skip-if-the-config-just-works-for-you"
     },
     {
-      "question": "Does the !bastion wildcard in ssh config also catch my personal non-corporate hosts?",
+      "question": "catch-all ssh defaults are also catching my personal GitHub/SSH hosts on the same laptop — how to split corporate vs personal?",
       "anchor": "one-caveat-the-wildcard-is-truly-universal-skip-if-this-machine-is-corporate-only"
     },
     {
-      "question": "How to use RemoteCommand so ssh lands directly as the application user with one alias?",
+      "question": "how to ssh straight into the application user instead of logging in then switching users manually?",
       "anchor": "bonus-log-in-directly-as-another-user"
-    },
-    {
-      "question": "generate complete ssh config for multiple servers through one jump host",
-      "anchor": "generate-your-complete-config"
-    },
-    {
-      "question": "Is the wildcard ProxyJump / IdentityFile ssh config safe for production?",
-      "anchor": "production-environment-warning"
     }
   ]
 }

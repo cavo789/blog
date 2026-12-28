@@ -1,68 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:59:51.143Z",
+  "generated": "2026-12-28T14:10:12.696Z",
+  "durationMs": 43848,
   "source": "index.md",
   "sourceHash": "930e1339316a3ae23dc2dd9687514cecb06fc27b",
-  "durationMs": 27395,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:52:41.641Z",
-    "articleHash": "829fa12b023527b30972a709bbbb1782e3b4abfd",
-    "questionsHash": "6dd265d905401e52",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "fzf ripgrep bat interactive code search terminal preview",
+      "question": "How can I search my codebase from the terminal and open the match directly in VSCode at the exact line?",
       "anchor": ""
     },
     {
-      "question": "fzf preview panel updates live with syntax highlighting as you scroll",
+      "question": "fzf preview panel that updates live with syntax highlighting as you navigate",
       "anchor": "seeing-the-preview-panel"
     },
     {
-      "question": "ripgrep vs grep why faster and ignores node_modules automatically",
+      "question": "Why does ripgrep skip node_modules and build folders that grep searches?",
       "anchor": "why-ripgrep-instead-of-grep"
     },
     {
-      "question": "bat syntax highlighting terminal preview panel",
-      "anchor": "bat"
+      "question": "Try the ripgrep + fzf + bat interactive search in Docker without installing it locally",
+      "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "pipe rg output into fzf interactive filter",
+      "question": "How to make ripgrep results filterable and navigable instead of a flat list in fzf?",
       "anchor": "step-1--connect-ripgrep-to-fzf"
     },
     {
-      "question": "fzf --preview bat highlight matching line yellow",
+      "question": "How to add a bat preview panel to an fzf ripgrep search?",
       "anchor": "step-2--add-a-bat-preview-panel"
     },
     {
-      "question": "zsh function rgf open vscode at exact matching line number",
+      "question": "How to turn a one-off ripgrep + fzf search into a reusable zsh function?",
       "anchor": "step-3--the-rgf-function"
     },
     {
-      "question": "find all TODO FIXME markers in project from terminal",
+      "question": "How to find all TODOs in a project interactively?",
       "anchor": "find-all-todos-in-the-project"
     },
     {
-      "question": "where is this function called ripgrep",
+      "question": "find every place a function is called in the codebase",
       "anchor": "track-down-where-a-function-is-called"
     },
     {
-      "question": "search hardcoded port value in codebase fzf",
-      "anchor": "locate-a-hardcoded-value"
+      "question": "How to limit the interactive search to one specific folder?",
+      "anchor": "search-within-a-specific-folder"
     },
     {
-      "question": "bind rgf to keyboard shortcut zsh",
+      "question": "How to bind the interactive code search function to a keyboard shortcut?",
       "anchor": "bind-rgf-to-a-keyboard-shortcut"
     },
     {
-      "question": "ripgrep search only within a specific folder",
-      "anchor": "search-within-a-specific-folder"
+      "question": "When should I just use ripgrep on its own instead of the fzf version?",
+      "anchor": "use-ripgrep-standalone"
     }
   ]
 }

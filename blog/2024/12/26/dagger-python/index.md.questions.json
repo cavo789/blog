@@ -1,53 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:59:57.390Z",
-  "durationMs": 44184,
+  "generated": "2026-12-28T15:43:01.015Z",
+  "durationMs": 67963,
   "source": "index.md",
   "sourceHash": "387c84df425ec86baa139fe99060a325aa77cbfa",
   "questions": [
     {
-      "question": "how to test your whole CI pipeline locally with Dagger and Python before pushing",
+      "question": "automate Python CI/CD with Dagger — run Pylint, Black and Ruff from one pipeline",
       "anchor": ""
     },
     {
-      "question": "What sample functions does Dagger scaffold out of the box when you start a pipeline?",
+      "question": "How do I run a Dagger pipeline locally right after setup, without a CI server or a push?",
       "anchor": "the-result-a-working-pipeline-no-yaml-no-push"
     },
     {
-      "question": "run pylint, black, mypy and ruff concurrently in Dagger and stop at first failure",
+      "question": "Why define CI steps as Python functions instead of YAML?",
       "anchor": "why-it-works"
     },
     {
-      "question": "What Dagger version (0.21.12) should I install since dagger init was removed in Dagger 1.0?",
+      "question": "Dagger 1.0 changed how projects are initialized — how do I install the version this workflow was tested with?",
       "anchor": "installation"
     },
     {
-      "question": "How do I daggerize a Python project from zero, including its Dagger Docker image?",
+      "question": "How do I daggerize a Python application so Dagger handles its container?",
       "anchor": "daggerize-our-application"
     },
     {
-      "question": "How do I create a Pylint linting function in Dagger Python?",
+      "question": "pylint linting function in Dagger Python pipeline",
       "anchor": "create-our-linting-function"
     },
     {
-      "question": "makefile targets to run the Dagger pipeline locally via its Dockerized CLI",
+      "question": "How do I expose Dagger pipeline functions through a Makefile for local runs?",
       "anchor": "create-a-makefile"
     },
     {
-      "question": "How do I format Python code using Black inside a Dagger function?",
+      "question": "How to add Black code formatting to a Dagger pipeline?",
       "anchor": "formatting-the-code-using-black"
     },
     {
-      "question": "Under the hood, how does Dagger run pipeline steps inside containers it controls?",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+      "question": "How do I run linting, formatting, type checking and Ruff concurrently and stop on the first failure?",
+      "anchor": "why-it-works"
     },
     {
-      "question": "What configuration files does a Dagger Python project need?",
+      "question": "what config files does a daggerized Python project need",
       "anchor": "configuration-files"
     },
     {
-      "question": "How do I configure a GitLab runner to share its Docker socket with Dagger CI?",
+      "question": "How do I implement GitLab CI using Dagger instead of maintaining a GitLab CI config by hand?",
+      "anchor": "implementing-a-gitlab-ci-using-dagger"
+    },
+    {
+      "question": "How do I configure the GitLab runner so Dagger can use the Docker socket?",
       "anchor": "implementing-a-gitlab-ci-using-dagger"
     }
   ]

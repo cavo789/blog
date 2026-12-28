@@ -1,50 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:23:35.418Z",
-  "durationMs": 36033,
+  "generated": "2026-12-28T13:24:47.116Z",
+  "durationMs": 65497,
   "source": "index.md",
   "sourceHash": "feda4e634d38e89e265822dc7409f8d7aa9a6f67",
   "questions": [
     {
-      "question": "I have several dozen blog tags and keep forgetting relevant ones by hand — how can a local Ollama model double-check my post tags?",
+      "question": "forgetting blog tags from memory when the catalogue gets to dozens",
       "anchor": ""
     },
     {
-      "question": "how to get a second opinion on blog post tags without anything being written back to the frontmatter automatically?",
-      "anchor": ""
-    },
-    {
-      "question": "tags:suggest confirm existing tags suggest up to five missing",
+      "question": "What does tags:suggest actually check in a post's frontmatter?",
       "anchor": "what-tagssuggest-does-for-you"
     },
     {
-      "question": "What does tags:suggest read to decide which tags hold up — just the frontmatter, or the blog's tag catalogue too?",
+      "question": "Will it invent brand-new tags, or stick to tags I already have?",
       "anchor": "what-tagssuggest-does-for-you"
     },
     {
-      "question": "Why do the tag suggestions use the catalogue's own tag descriptions instead of model-generated explanations?",
+      "question": "How can I trust tag suggestions from a local model if it just makes up reasons?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Does this need a new Ollama install or authentication, or does it reuse the same local instance as the rest of the series?",
+      "question": "How do I know a bad suggestion won't silently land in a published post?",
       "anchor": "why-it-works"
     },
     {
-      "question": "How do I add a VS Code task that runs tag suggestions on the article I currently have open?",
+      "question": "How to set this up on my own blog if I already have a local Ollama running?",
       "anchor": "add-it-to-your-own-blog"
     },
     {
-      "question": "How to wire the Node.js tag suggestion script up as a package script?",
+      "question": "How to run tag suggestions for whatever article I'm editing in VS Code right now?",
       "anchor": "add-it-to-your-own-blog"
     },
     {
-      "question": "Can this catch a tag I set by habit, like docusaurus, that the article no longer earns?",
+      "question": "Example where it catches a tag set out of habit that a rewritten post no longer earns?",
       "anchor": "more-demos"
     },
     {
-      "question": "Why do small local Ollama models return an empty array when asked for tag objects with reasons?",
+      "question": "What happens when you run it on a post that's already tagged correctly?",
+      "anchor": "more-demos"
+    },
+    {
+      "question": "Why do small local Ollama models come back with no tag suggestions at all?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "Which local model should I use so it scans the whole article instead of just echoing the tags already set?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "Is this a replacement for manual tagging or just a pre-publish sanity check?",
+      "anchor": "conclusion"
     }
   ]
 }

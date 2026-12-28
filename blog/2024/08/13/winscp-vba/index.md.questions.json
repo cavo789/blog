@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:51:51.174Z",
+  "generated": "2026-12-28T16:16:29.724Z",
+  "durationMs": 32167,
   "source": "index.md",
   "sourceHash": "495313d9b207a81f36bb820dd18ce8f1c23705f4",
-  "durationMs": 17900,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:11:43.560Z",
-    "articleHash": "41984691274c0925089ef2f59d0027440284c888",
-    "questionsHash": "b61e26f53e589226",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "WinSCP VBA upload file Excel",
+      "question": "WinSCP VBA Excel upload example",
       "anchor": ""
     },
     {
-      "question": "how to call WinSCP DLL from VBA code",
+      "question": "How do I call the WinSCP DLLs from Visual Basic for Applications?",
       "anchor": ""
     },
     {
-      "question": "SFTP transfer from Excel VBA",
+      "question": "WinSCP .NET/COM library in VBA",
       "anchor": ""
     },
     {
-      "question": "WinSCP COM object VBA connect SSH",
+      "question": "How to connect to an SFTP server from VBA with WinSCP using host and credentials?",
       "anchor": ""
     },
     {
-      "question": "automate FTP upload from MS Excel using WinSCP",
+      "question": "How do I handle the SSH host key fingerprint when connecting from VBA?",
       "anchor": ""
     },
     {
-      "question": "VBA WinSCP SSH host key fingerprint",
+      "question": "download file from FTP server using VBA and WinSCP",
       "anchor": ""
     },
     {
-      "question": "how to upload file to remote server from Excel VBA",
+      "question": "How to handle errors when uploading a file with WinSCP from a VBA macro?",
       "anchor": ""
     },
     {
-      "question": "WinSCP .NET library VBA error handling",
+      "question": "How can I confirm each transfer succeeded after an upload in WinSCP VBA code?",
       "anchor": ""
     },
     {
-      "question": "call WinSCP from Excel macro SFTP",
+      "question": "Can WinSCP automate secure SFTP and FTP transfers directly from MS Office?",
       "anchor": ""
     },
     {
-      "question": "VBA code transfer file SFTP WinSCP credentials",
+      "question": "If I don't need VBA, can WinSCP do file transfers with its own scripting language instead?",
       "anchor": ""
     }
   ]

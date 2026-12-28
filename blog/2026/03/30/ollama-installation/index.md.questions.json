@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-26T09:53:40.181Z",
-  "durationMs": 30897,
+  "generated": "2026-12-28T14:20:15.668Z",
+  "durationMs": 37334,
   "source": "index.md",
   "sourceHash": "c4e9f7d1c0639c003114a2b08199b7e8b5e90081",
   "questions": [
     {
-      "question": "run LLM locally free no API quota",
+      "question": "How can I run free, private LLMs locally without API quota limits?",
       "anchor": ""
     },
     {
-      "question": "docker exec ollama run llama3.1 terminal",
+      "question": "Why is the first Ollama prompt slow but the next one loads instantly?",
       "anchor": "try-it-in-your-terminal"
     },
     {
-      "question": "ollama model respond in French not just English",
+      "question": "Can I use Ollama with my own language instead of only English?",
       "anchor": "should-i-speak-english-with-the-model"
     },
     {
-      "question": "local LLM privacy codebase not sent to cloud",
+      "question": "Is a local LLM worth it for privacy and avoiding cloud AI billing?",
       "anchor": "do-you-need-a-local-llm"
     },
     {
-      "question": "install ollama docker-compose.yml",
+      "question": "How to run Ollama in a Docker container instead of a native install?",
       "anchor": "installing-and-running-ollama"
     },
     {
-      "question": "ollama pull model how much RAM needed",
+      "question": "How do I download an LLM model into Ollama when it's running in Docker?",
       "anchor": "download-an-llm-model"
     },
     {
-      "question": "ollama 70b parameters RAM requirement",
-      "anchor": "more-power-needed"
+      "question": "ollama models already downloaded list",
+      "anchor": "getting-the-list-of-models"
     },
     {
-      "question": "open webui ollama docker setup",
-      "anchor": "using-a-web-interface"
-    },
-    {
-      "question": "continue extension vscode ollama local model",
+      "question": "How to use the Continue VSCode extension with a local Ollama model?",
       "anchor": "using-a-vscode-extension"
     },
     {
-      "question": "free local AI code autocompletion vscode",
+      "question": "local LLM code autocompletion in VSCode, which setup is fast enough?",
       "anchor": "using-autocompletion"
     },
     {
-      "question": "ollama stop command free up RAM",
+      "question": "How to manually unload an Ollama model and free up RAM?",
       "anchor": "freeing-up-ram-with-ollama-stop"
     },
     {
-      "question": "wslconfig ollama docker memory limit",
+      "question": "How to remove a downloaded Ollama model I no longer need?",
+      "anchor": "remove-a-model"
+    },
+    {
+      "question": "How to give WSL / Docker more RAM so Ollama can run bigger models?",
       "anchor": "wslconfig-file"
     }
   ]

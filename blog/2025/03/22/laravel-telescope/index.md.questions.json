@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:45:17.213Z",
+  "generated": "2026-12-28T15:26:34.681Z",
+  "durationMs": 34738,
   "source": "index.md",
   "sourceHash": "1747cd9d8f2f999a94c32a18df477fb5f7598e5f",
-  "durationMs": 16369,
-  "rejected": [
-    {
-      "question": "laravel telescope install",
-      "anchor": "",
-      "reason": "not answered: No install command given; points to external docs.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:50:46.170Z",
-    "articleHash": "52b8d5051b2402766e061a495de657c52d16ea13",
-    "questionsHash": "581a1c5c528a74e6",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "how to see raw SQL from eloquent queries in Laravel",
+      "question": "Laravel Telescope real-time overview of queries, exceptions, cache and logs",
       "anchor": ""
     },
     {
-      "question": "laravel debug redis cache keys read vs write",
+      "question": "How do I see all the database queries my Laravel app actually executed?",
       "anchor": ""
     },
     {
-      "question": "monitor laravel exceptions with full request context user URL post data",
+      "question": "install Laravel Telescope as a dev dependency",
       "anchor": ""
     },
     {
-      "question": "laravel telescope on test server real time",
+      "question": "How do I see which Redis cache keys were retrieved or created in Telescope?",
       "anchor": ""
     },
     {
-      "question": "how to inspect what a user is doing in a laravel app live",
+      "question": "Can I install Telescope on a test server to watch what real users do and catch exceptions before they report them?",
       "anchor": ""
     },
     {
-      "question": "laravel debugging tool queries logs cache exceptions",
+      "question": "Telescope Eloquent raw SQL copy and run elsewhere",
       "anchor": ""
     },
     {
-      "question": "laravel telescope view events fired",
+      "question": "When an exception fires, what request details does Telescope capture?",
       "anchor": ""
     },
     {
-      "question": "debug laravel app before user reports the bug",
+      "question": "Laravel Telescope list of every event fired",
       "anchor": ""
     },
     {
-      "question": "laravel telescope dev dependency",
+      "question": "How to view Laravel logs in Telescope?",
+      "anchor": ""
+    },
+    {
+      "question": "What is the default URL to open the Telescope dashboard?",
       "anchor": ""
     }
   ]

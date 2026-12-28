@@ -1,67 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:06:09.509Z",
+  "generated": "2026-12-28T16:01:58.023Z",
+  "durationMs": 37595,
   "source": "index.mdx",
   "sourceHash": "6e83e776320dbf15e403c503075cc4ae7d007d89",
-  "durationMs": 34149,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:23:54.450Z",
-    "articleHash": "da93163f4438d2986b12282431fc7787a11cbecb",
-    "questionsHash": "159d92ef41159e86",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "joomla docker compose makefile .env automation local dev",
+      "question": "docker joomla persistent local site in one command",
+      "anchor": ""
+    },
+    {
+      "question": "Why does my Joomla Docker container crash on startup before the database is ready?",
       "anchor": "why-it-works"
     },
     {
-      "question": "deploy joomla with docker in one command no manual database setup",
-      "anchor": "result"
-    },
-    {
-      "question": "joomla docker container crashes on boot database not ready depends_on healthcheck",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "docker compose joomla persistent mounted volumes keep site files on disk",
+      "question": "How do I make a Joomla Docker site and its database survive removing the containers?",
       "anchor": "our-orchestration-file-composeyaml"
     },
     {
-      "question": "joomla docker .env file DB_HOST DB_PORT project_name configuration",
+      "question": "How can I change the Joomla version, PHP version and website port from a single configuration file?",
       "anchor": "well-use-a-configuration-file-called-env"
     },
     {
-      "question": "makefile targets docker joomla up down clean",
+      "question": "makefile shortcuts for Joomla docker compose commands",
       "anchor": "lets-make-our-lives-simpler-and-lazier-using-a-makefile"
     },
     {
-      "question": "docker joomla remove containers but keep database data free memory",
+      "question": "check joomla docker configuration before starting",
+      "anchor": "check-our-configuration"
+    },
+    {
+      "question": "How do I stop a Joomla Docker site to free memory without deleting its files?",
       "anchor": "-or-lets-ask-him-to-remove-containers-free-more-memory"
     },
     {
-      "question": "docker joomla full teardown remove containers and all files",
+      "question": "How do I completely delete a Joomla Docker project, including containers, files and database?",
       "anchor": "-or-lets-ask-him-to-suicide-remove-containers-and-files"
     },
     {
-      "question": "skip joomla installation wizard docker preconfigure with environment variables",
+      "question": "How do I start Joomla with Docker and skip the installation wizard?",
       "anchor": "running-the-website-and-skip-the-installation-process"
     },
     {
-      "question": "run joomla 5.2 4.0 3.5 simultaneously same machine docker different ports",
-      "anchor": "starting-three-different-projects"
-    },
-    {
-      "question": "start all joomla docker projects single makefile command",
+      "question": "How do I start three different Joomla versions on the same machine with just one command?",
       "anchor": "start-all-three-projects-in-just-one-command"
     },
     {
-      "question": "docker logs joomla apache mysql php debug errors",
+      "question": "How do I check Docker logs to troubleshoot a Joomla container that won't start?",
       "anchor": "under-the-hood-docker-logs"
     }
   ]

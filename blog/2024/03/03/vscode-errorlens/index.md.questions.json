@@ -1,67 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:10:34.596Z",
+  "generated": "2026-12-28T17:01:38.371Z",
+  "durationMs": 38915,
   "source": "index.md",
   "sourceHash": "7e912e276841ec58ce0e46f05572fdf9cfa96dce",
-  "durationMs": 21469,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:33:40.384Z",
-    "articleHash": "ffd0dd53894a8b26aa8997d94417a080726144bb",
-    "questionsHash": "fccb68276921da13",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "vscode show warnings inline in editor",
+      "question": "VSCode extension that shows errors inline instead of in the Problems panel",
       "anchor": ""
     },
     {
-      "question": "how to catch CSS class typos while coding in VSCode",
+      "question": "Why do I keep missing VSCode warnings hidden in the status bar?",
       "anchor": ""
     },
     {
-      "question": "Error Lens extension what does it do",
+      "question": "How can I make VSCode diagnostics visible on large files where underlines get lost?",
       "anchor": ""
     },
     {
-      "question": "vscode problems panel too easy to miss alternative",
+      "question": "How to spot a typo in a CSS class name before it breaks styling silently?",
       "anchor": ""
     },
     {
-      "question": "show linter errors directly in code area not status bar vscode",
+      "question": "VSCode PHP linter warning for a misspelled variable is easy to miss — how to catch it on the line?",
       "anchor": ""
     },
     {
-      "question": "catch misspelled PHP variable names in editor",
+      "question": "What does Error Lens show in the minimap for each problem?",
       "anchor": ""
     },
     {
-      "question": "vscode extension highlight entire line background for diagnostics",
+      "question": "VSCode extension to highlight spelling and grammar errors inline in text files",
       "anchor": ""
     },
     {
-      "question": "why do I keep missing warnings in vscode",
+      "question": "How to catch silent bugs from typos that VSCode only reports as notices or warnings?",
       "anchor": ""
     },
     {
-      "question": "inline diagnostics vscode extension",
+      "question": "Does Error Lens work when diagnostics come from linters in a PHP devcontainer?",
       "anchor": ""
     },
     {
-      "question": "vscode show notices in minimap",
-      "anchor": ""
-    },
-    {
-      "question": "error lens php devcontainer default",
-      "anchor": ""
-    },
-    {
-      "question": "silent bugs from forgotten css classes vscode",
+      "question": "Is there a VSCode extension like Error Lens for TODO comments?",
       "anchor": ""
     }
   ]

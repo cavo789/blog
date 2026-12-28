@@ -1,71 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T22:00:52.160Z",
+  "generated": "2026-12-28T14:09:18.807Z",
+  "durationMs": 31688,
   "source": "index.md",
   "sourceHash": "0853d71b5ea441474f27e61988c8d3456f15f403",
-  "durationMs": 31306,
-  "rejected": [
-    {
-      "question": "install delta apt brew",
-      "anchor": "install",
-      "reason": "not answered: Article covers apt only; no brew install command provided.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:53:35.030Z",
-    "articleHash": "f4816f9d3d1424980e828880d533b8fdc8cc84a8",
-    "questionsHash": "225397cccb8a01f6",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "git diff hard to read no syntax highlighting",
+      "question": "git diff output hard to read, no syntax highlighting",
       "anchor": ""
     },
     {
-      "question": "why does git diff show everything as one big red green block",
-      "anchor": "before-and-after"
-    },
-    {
-      "question": "git diff highlights whole line when only one variable renamed",
-      "anchor": "before-and-after"
-    },
-    {
-      "question": "word-level diff git highlight exact changed characters",
+      "question": "how to highlight only the changed word in a git diff line instead of the whole line?",
       "anchor": "the-same-line-with-delta"
     },
     {
-      "question": "what is delta git pager",
+      "question": "does delta work without changing my git diff commands?",
       "anchor": "what-is-delta"
     },
     {
-      "question": "delta docker build run demo",
+      "question": "try delta in Docker without installing it on my machine",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "configure git to use delta as pager",
+      "question": "delta package not found when installing on Linux",
+      "anchor": "install"
+    },
+    {
+      "question": "how to configure git to use delta as its pager?",
       "anchor": "configure-git-to-use-delta"
     },
     {
-      "question": "git diff side by side two columns",
+      "question": "how to disable side-by-side mode for a single git diff?",
       "anchor": "side-by-side-mode"
     },
     {
-      "question": "delta color theme",
+      "question": "how to pick a different theme in delta?",
       "anchor": "themes"
     },
     {
-      "question": "git diff next hunk previous hunk key binding",
+      "question": "how to jump between hunks in the delta pager?",
       "anchor": "navigation-between-hunks"
     },
     {
-      "question": "delta works with git log and git show",
+      "question": "does delta work with git log and git show as well as git diff?",
       "anchor": "delta-works-everywhere-git-does"
     }
   ]

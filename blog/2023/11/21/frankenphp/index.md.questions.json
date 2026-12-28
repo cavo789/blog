@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:47:00.701Z",
-  "durationMs": 40597,
+  "generated": "2026-12-28T18:17:38.492Z",
+  "durationMs": 80588,
   "source": "index.md",
   "sourceHash": "efc0a8d8ac129450aeb1ad2294c76ebe4fc7741d",
   "questions": [
     {
-      "question": "Is FrankenPHP really 3.5x faster than PHP-FPM when running a full Joomla site?",
+      "question": "Is the prebuilt FrankenPHP + Joomla Docker image still available on Docker Hub?",
       "anchor": ""
     },
     {
-      "question": "FrankenPHP Joomla Docker image removed from Docker Hub — current alternative?",
-      "anchor": ""
-    },
-    {
-      "question": "How do you get a complete HTTPS Joomla site on FrankenPHP with just two commands?",
+      "question": "FrankenPHP + Joomla Docker — HTTPS site locally?",
       "anchor": "what-frankenphp-gives-you"
     },
     {
-      "question": "Will FrankenPHP feel faster for local Joomla if I'm the only visitor?",
+      "question": "Will I actually notice a speed difference using FrankenPHP locally when I'm the only visitor?",
       "anchor": "what-frankenphp-gives-you"
     },
     {
-      "question": "FrankenPHP Caddy vs web server + PHP-FPM architecture",
+      "question": "FrankenPHP faster than PHP-FPM — why?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Why does keeping the PHP runtime alive between requests speed up FrankenPHP?",
+      "question": "How does FrankenPHP differ architecturally from a traditional web server plus PHP-FPM setup?",
       "anchor": "why-it-works"
     },
     {
-      "question": "How to run Alexandre Elisé's ready-made FrankenPHP + Joomla image with compose.yaml without building it?",
+      "question": "Set up FrankenPHP and Joomla with a simple Docker Compose file",
       "anchor": "getting-it-running"
     },
     {
-      "question": "docker compose pull vs up for FrankenPHP Joomla and MySQL images",
+      "question": "Can I use FrankenPHP on shared hosting, or is it only for a local development machine?",
       "anchor": "getting-it-running"
     },
     {
-      "question": "Why do I see repeated MySQL connection errors for minutes on first FrankenPHP Joomla start?",
+      "question": "Why does my first FrankenPHP Joomla start show lots of MySQL connection errors?",
       "anchor": "what-happens-during-those-long-minutes"
     },
     {
-      "question": "docker ps — find dynamically assigned port for local FrankenPHP Joomla HTTPS site",
+      "question": "How do I find the port for my local FrankenPHP Joomla site if it isn't fixed?",
       "anchor": "what-happens-during-those-long-minutes"
     },
     {
-      "question": "Where do I get the Joomla admin credentials from the FrankenPHP Docker logs?",
+      "question": "Where do I get the Joomla administrator username and password after starting the FrankenPHP Docker setup?",
       "anchor": "what-happens-during-those-long-minutes"
     },
     {
-      "question": "Can I use FrankenPHP on shared hosting, or only for local development?",
+      "question": "Is FrankenPHP worth trying for local development, or should I stick with PHP-FPM?",
       "anchor": "conclusion"
     }
   ]

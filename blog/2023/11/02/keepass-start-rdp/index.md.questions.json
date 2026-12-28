@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T17:59:07.534Z",
+  "generated": "2026-12-28T18:27:41.729Z",
+  "durationMs": 52122,
   "source": "index.md",
   "sourceHash": "1f2c363ebe76c44331c43c1682e2dea97d34acf8",
-  "durationMs": 18546,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:30:07.002Z",
-    "articleHash": "706556102381640c5924a2e1a23dc5c634afda58",
-    "questionsHash": "19fd750dfa58835c",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "KeePass URL field launch program instead of browser",
+      "question": "KeePass URL field launch external program instead of browser",
       "anchor": ""
     },
     {
-      "question": "how to use KeePass entry to start an external application with cmd://",
+      "question": "How do I reuse the credentials stored in a KeePass entry when launching another program from its URL?",
       "anchor": ""
     },
     {
-      "question": "KeePass PuTTY auto-fill credentials cmd://",
+      "question": "How do I launch PuTTY from a KeePass entry with my saved login?",
       "anchor": "start-putty-from-keepass"
     },
     {
-      "question": "start putty session from keepass with saved username and password",
+      "question": "Where can I put PuTTY so I can run it from anywhere without administrator rights?",
       "anchor": "start-putty-from-keepass"
     },
     {
-      "question": "KeePass WinSCP SFTP connection from entry",
+      "question": "PuTTY authentication error after saving a session launched from KeePass",
+      "anchor": "start-putty-from-keepass"
+    },
+    {
+      "question": "Open WinSCP to a specific SFTP folder from a KeePass entry",
       "anchor": "start-winscp-from-keepass"
     },
     {
-      "question": "how to open winscp directly from a keepass entry with sftp path",
+      "question": "How do I launch WinSCP from KeePass using the login details saved in the entry?",
       "anchor": "start-winscp-from-keepass"
     },
     {
-      "question": "KeePass RDP mstsc from entry",
+      "question": "Which KeePass entry properties are optional when starting WinSCP from an entry?",
+      "anchor": "start-winscp-from-keepass"
+    },
+    {
+      "question": "Start Remote Desktop connection from KeePass entry",
       "anchor": "start-an-rdpts-connection-from-keepass"
     },
     {
-      "question": "launch remote desktop connection from keepass saved host",
-      "anchor": "start-an-rdpts-connection-from-keepass"
-    },
-    {
-      "question": "KeePass cmd:// entry placeholders {USERNAME} {PASSWORD} windows",
-      "anchor": ""
-    },
-    {
-      "question": "KeePass terminal server connection URL field",
+      "question": "What KeePass field must be filled in before an RDP/TS launch from an entry will work?",
       "anchor": "start-an-rdpts-connection-from-keepass"
     }
   ]

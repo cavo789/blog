@@ -1,64 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:06:56.125Z",
+  "generated": "2026-12-28T17:05:31.272Z",
+  "durationMs": 45822,
   "source": "index.md",
   "sourceHash": "9870a69d07970f15fce9fd93ed8dc1fded224ec5",
-  "durationMs": 33001,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:30:23.581Z",
-    "articleHash": "58c2d2274942caa78d145a42c9f3146e0e7c9a9c",
-    "questionsHash": "12fd3976ce83f24a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "php docker devcontainer quick setup vscode",
+      "question": "How can I set up a PHP Docker dev container in VSCode without installing PHP, Composer or extensions on my host machine?",
       "anchor": ""
     },
     {
-      "question": "what tools are preinstalled in php devcontainer",
+      "question": "php dev container with PHP-CS-Fixer, Rector, SonarLint and PHPCS preinstalled",
       "anchor": "what-the-environment-gives-you"
     },
     {
-      "question": "start new php project in docker container without local php",
+      "question": "Are the code quality tools already configured in the skeleton, or do I have to set them up myself?",
+      "anchor": "what-the-environment-gives-you"
+    },
+    {
+      "question": "start new PHP project from scratch with dev container skeleton",
       "anchor": "you-have-nothing-and-wish-to-create-a-fully-new-project"
     },
     {
-      "question": "curl download php_devcontainer skeleton tar extract",
+      "question": "How do I download and unpack the php_devcontainer skeleton into a new folder?",
       "anchor": "1-install-the-php_devcontainer-skeleton"
     },
     {
-      "question": "open php project folder in vscode code .",
+      "question": "install specific version of php_devcontainer skeleton, not latest",
+      "anchor": "1-install-the-php_devcontainer-skeleton"
+    },
+    {
+      "question": "How do I open the downloaded skeleton folder in VSCode?",
       "anchor": "2-open-vscode"
     },
     {
-      "question": "vscode reopen in container command palette",
+      "question": "How do I switch to the Dev Container manually when VSCode doesn't suggest it?",
       "anchor": "3-switch-to-the-dev-container"
     },
     {
-      "question": "run php-cs-fixer rector phpcbf terminal devcontainer",
+      "question": "run PHP-CS-Fixer inside PHP dev container",
       "anchor": "you-are-ready-to-use-tools"
     },
     {
-      "question": "rector auto-fix php code inside docker container",
+      "question": "How do I run Rector and PHPCS/PHPCBF from the terminal inside the container?",
       "anchor": "you-are-ready-to-use-tools"
     },
     {
-      "question": "dockerize existing laravel project with devcontainer",
+      "question": "How do I add this PHP dev container setup to an existing Laravel project?",
       "anchor": "you-already-have-an-existing-project"
-    },
-    {
-      "question": "existing php codebase add docker devcontainer tools",
-      "anchor": "you-already-have-an-existing-project"
-    },
-    {
-      "question": "php devcontainer no host php composer needed",
-      "anchor": "what-the-environment-gives-you"
     }
   ]
 }

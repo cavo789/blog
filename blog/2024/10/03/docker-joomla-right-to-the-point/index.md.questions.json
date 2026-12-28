@@ -1,69 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:01:26.285Z",
+  "generated": "2026-12-28T16:07:35.058Z",
+  "durationMs": 48590,
   "source": "index.md",
   "sourceHash": "3f76e0f68fa418211cdbb2dc0df802c53578a47c",
-  "durationMs": 19111,
-  "rejected": [
-    {
-      "question": "joomla docker volume persistence after container restart",
-      "anchor": "",
-      "reason": "not answered: Only a passing mention with a link to another article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "joomla docker file upload too large php.ini fix",
-      "anchor": "",
-      "reason": "not answered: Only a passing mention with a link to another article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "adminer joomla docker database access",
-      "anchor": "",
-      "reason": "not answered: Only a passing mention with a link to another article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "joomla docker makefile",
-      "anchor": "",
-      "reason": "not answered: No Makefile content or instructions appear anywhere in the article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:19:10.692Z",
-    "articleHash": "b393df4f571787416fa92cd79bab96578f0404db",
-    "questionsHash": "83b136892c614413",
-    "status": "applied",
-    "rejected": 4,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "joomla docker compose quick start",
+      "question": "easiest way to start a Joomla project with Docker",
       "anchor": ""
     },
     {
-      "question": "how to launch joomla with docker in a couple of minutes",
+      "question": "Where is the official Joomla Docker Compose example I should copy from?",
       "anchor": ""
     },
     {
-      "question": "docker compose joomla default admin credentials",
+      "question": "I can't see a copy button for the Compose snippet on Docker Hub — how do I copy it?",
       "anchor": ""
     },
     {
-      "question": "docker compose joomla localhost 8080",
+      "question": "How do I save the copied Joomla Compose snippet on my own computer?",
       "anchor": ""
     },
     {
-      "question": "joomla docker hub compose snippet copy paste",
+      "question": "After creating the Compose file, how do I start Joomla from the terminal in that folder?",
       "anchor": ""
     },
     {
-      "question": "joomla docker mysql php apache containers stack",
+      "question": "what does Docker download the first time the Joomla setup runs",
+      "anchor": ""
+    },
+    {
+      "question": "Where do I open the Joomla site in my browser once the containers are running?",
+      "anchor": ""
+    },
+    {
+      "question": "What default admin login should I use for a fresh Joomla Docker install?",
+      "anchor": ""
+    },
+    {
+      "question": "How do I stop my Joomla site data from disappearing when the Docker containers are removed?",
+      "anchor": ""
+    },
+    {
+      "question": "How can I inspect the database behind my Docker-based Joomla site?",
+      "anchor": ""
+    },
+    {
+      "question": "Joomla in Docker keeps rejecting my file upload as too large — how do I raise the upload limit?",
       "anchor": ""
     }
   ]

@@ -1,65 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:28:07.145Z",
+  "generated": "2026-12-28T16:41:44.084Z",
+  "durationMs": 55936,
   "source": "index.md",
   "sourceHash": "216a27f4d3f11c78f90ad17c5da3d1d27072c39a",
-  "durationMs": 21679,
-  "rejected": [
-    {
-      "question": "share vscode extension setup with team",
-      "anchor": "",
-      "reason": "not answered: Only mentions devcontainer.json, details are in a linked article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "devcontainer preinstall vscode extensions from list",
-      "anchor": "",
-      "reason": "not answered: Points to another article for devcontainer details; no instructions here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:49:54.119Z",
-    "articleHash": "7e24d5003a8e2943943a63ae69f79110af1a5898",
-    "questionsHash": "08fc45e588f4c950",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "code --list-extensions",
+      "question": "How do I list all the VS Code extensions I have installed from the console?",
       "anchor": ""
     },
     {
-      "question": "how to export vscode extensions list to a file",
+      "question": "How do I generate install commands for my installed extensions in PowerShell?",
       "anchor": ""
     },
     {
-      "question": "vscode extensions install commands from list",
+      "question": "linux vscode extension list to install commands",
       "anchor": ""
     },
     {
-      "question": "generate code install commands from extension list powershell",
+      "question": "How do I reinstall my whole VS Code setup on a new machine from an exported extension list?",
       "anchor": ""
     },
     {
-      "question": "copy all vscode extensions to another machine",
+      "question": "How can I share my VS Code extension list with a friend so they can install the same ones?",
       "anchor": ""
     },
     {
-      "question": "vscode list extensions linux command",
+      "question": "How do I put my VS Code extension list in a devcontainer so a whole team gets the same extensions automatically?",
       "anchor": ""
     },
     {
-      "question": "convert code --list-extensions output to install script",
+      "question": "What does `code --list-extensions` actually output?",
       "anchor": ""
     },
     {
-      "question": "vscode extensions backup and restore command line",
+      "question": "Does listing installed VS Code extensions from the console work on DOS/Windows as well as Linux?",
+      "anchor": ""
+    },
+    {
+      "question": "Which VS Code extension shows errors inline instead of hiding them in the Problems panel?",
+      "anchor": ""
+    },
+    {
+      "question": "vscode extension to see all TODOs in one view",
       "anchor": ""
     }
   ]

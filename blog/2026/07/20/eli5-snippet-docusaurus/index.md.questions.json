@@ -1,58 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-12T07:11:16.995Z",
-  "durationMs": 25074,
+  "generated": "2026-12-28T14:04:46.279Z",
+  "durationMs": 53495,
   "source": "index.md",
   "sourceHash": "f0fc6a6b37a7788126699425a3408f74e4c4132b",
   "questions": [
     {
-      "question": "docusaurus code tooltips AI build time zero latency",
+      "question": "docusaurus hover tooltips on tricky code lines, generated before publish, zero browser latency",
       "anchor": ""
     },
     {
-      "question": "how to show hover explanations on specific code lines in docusaurus",
+      "question": "How can I show a hover explanation only on non-trivial code lines, skipping blank lines, closing braces, and self-evident assignments?",
       "anchor": "what-it-looks-like"
     },
     {
-      "question": "AI code annotations stored as JSON committed to git no browser API call",
+      "question": "Should Claude explanations be generated when I author a post or when a reader opens the page, to keep the site fast and my API key private?",
       "anchor": "architecture"
     },
     {
-      "question": "node script call claude API generate line-by-line code explanations json",
+      "question": "How do I generate a plain-English explanation for each line of a single code file with Claude?",
       "anchor": "step-1--the-annotation-script"
     },
     {
-      "question": "batch annotate all code snippets in docusaurus blog with claude",
+      "question": "saved line explanations format for Docusaurus code badges",
+      "anchor": "the-output-format"
+    },
+    {
+      "question": "How do I annotate code snippets across my whole Docusaurus blog in one pass instead of one file at a time?",
       "anchor": "step-2--the-batch-script"
     },
     {
-      "question": "how does the script find which code files to annotate across multiple posts",
+      "question": "how does the bulk annotator find which source files my MDX posts reference?",
       "anchor": "how-it-finds-files-to-annotate"
     },
     {
-      "question": "annotation script skip already annotated files idempotent",
+      "question": "How do I regenerate explanations for a file that already has saved explanations and would otherwise be skipped?",
       "anchor": "the-skip-rule--idempotent-by-design"
     },
     {
-      "question": "dry run AI code annotations before making API calls",
+      "question": "How do I preview what a bulk annotation run would process before it makes any API calls?",
       "anchor": "phase-1--audit-with-dry-run"
     },
     {
-      "question": "extend docusaurus remark plugin to inject code annotations",
+      "question": "How do I extend my existing remark plugin so it automatically injects line annotations into code blocks?",
       "anchor": "step-3--extend-the-remark-plugin"
     },
     {
-      "question": "custom react renderer docusaurus Snippet component overlay badge",
-      "anchor": "step-4--update-the-snippet-component"
+      "question": "How does the custom React Snippet component turn saved line explanations into hover tooltips?",
+      "anchor": "how-the-renderer-works"
     },
     {
-      "question": "end to end workflow adding AI explanations to docusaurus code blocks",
-      "anchor": "author-workflow-end-to-end"
-    },
-    {
-      "question": "known limitations claude code annotation docusaurus",
-      "anchor": "known-limitations"
+      "question": "which Claude model to use for Docusaurus code line tooltips",
+      "anchor": "what-claude-model-to-use"
     }
   ]
 }

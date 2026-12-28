@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:51:14.086Z",
+  "generated": "2026-12-28T17:24:42.098Z",
+  "durationMs": 71289,
   "source": "index.md",
   "sourceHash": "2b89a5c1fcb1d2e6db96bb8dd26903f2f9f4a821",
-  "durationMs": 61905,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:16:07.974Z",
-    "articleHash": "0be89c75c23454222eb08d60a4c609fda0281939",
-    "questionsHash": "04b9885f38897b52",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "how to make sed idempotent update or insert config variable",
+      "question": "how to update a config setting from a script when you can't check first whether it's already there?",
+      "anchor": ""
+    },
+    {
+      "question": "one command that replaces a value if the key exists and appends it if it doesn't, safe to rerun without duplicating",
       "anchor": "the-one-liner"
     },
     {
-      "question": "sed one-liner replace or append line if key missing",
-      "anchor": "the-one-liner"
-    },
-    {
-      "question": "grep -q && sed -i || sed -i how does the conditional work",
+      "question": "which part runs when the key is found, and which part runs when it's missing?",
       "anchor": "why-it-works"
     },
     {
-      "question": "sed -i s/KEY =.*/KEY = newvalue/ in place edit",
+      "question": "is there a sed-only way to do replace-or-insert, and why prefer the grep version for readability?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "how to change a variable's value in place in a config file with sed?",
       "anchor": "search-and-replace"
     },
     {
-      "question": "sed -i '$a' append new line to file bash",
+      "question": "how to make sed rewrite a file directly instead of just printing the edited output?",
+      "anchor": "search-and-replace"
+    },
+    {
+      "question": "how to tell if a key is present in a file without printing anything, before deciding to edit it?",
       "anchor": "dont-replace-but-add-if-not-found"
     },
     {
-      "question": "bash script sed replace if exists else append both in one",
+      "question": "sed append a line to the end of a file when a key isn't found",
+      "anchor": "dont-replace-but-add-if-not-found"
+    },
+    {
+      "question": "starting from a found / not found test, how do I replace the not-found report with code that actually adds the missing line?",
       "anchor": "combine-both"
     },
     {
-      "question": "sed idempotent command docker compose env file",
-      "anchor": "the-one-liner"
-    },
-    {
-      "question": "sed replace only the value after equals sign keep key",
-      "anchor": "search-and-replace"
-    },
-    {
-      "question": "how to check if variable exists before sed replace or append",
-      "anchor": "dont-replace-but-add-if-not-found"
-    },
-    {
-      "question": "sed update .env file before docker compose up",
-      "anchor": "the-one-liner"
+      "question": "which three actions make up the whole replace-or-append pattern?",
+      "anchor": "conclusion"
     }
   ]
 }

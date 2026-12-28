@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:37:00.549Z",
+  "generated": "2026-12-28T17:41:45.103Z",
+  "durationMs": 45886,
   "source": "index.md",
   "sourceHash": "1683f67a3fe70b9f605a47f2e40777f1d057dd34",
-  "durationMs": 40807,
-  "rejected": [
-    {
-      "question": "wsln2 open phpdoc generated docs folder in windows explorer",
-      "anchor": "the-configuration-file",
-      "reason": "not answered: Opening folder in Explorer requires linked article, not this one",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:03:15.494Z",
-    "articleHash": "1339b44cc56b47ae4f3eb108c9d9db05605d279b",
-    "questionsHash": "2c0087d0a35511eb",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "phpdoc docker image generate docs single command no install",
+      "question": "How to turn a PHP codebase into a browsable HTML documentation site?",
+      "anchor": ""
+    },
+    {
+      "question": "phpDocumentor Docker image single command no local install",
+      "anchor": ""
+    },
+    {
+      "question": "How do I run phpDocumentor through Docker from the root of my PHP project?",
       "anchor": "one-command-a-full-documentation-website"
     },
     {
-      "question": "generate browsable php documentation site from codebase zero setup",
+      "question": "What appears in the generated phpDocumentor site from my classes, methods and docblocks?",
       "anchor": "one-command-a-full-documentation-website"
     },
     {
-      "question": "docker run phpdoc/phpdoc:3 scan folder output html",
+      "question": "How to generate documentation for the WordPress codebase as an example?",
       "anchor": "one-command-a-full-documentation-website"
     },
     {
-      "question": "phpdocumentor container no local php dependency",
-      "anchor": "one-command-a-full-documentation-website"
-    },
-    {
-      "question": "generate php api docs with namespaces classes methods from source",
-      "anchor": "one-command-a-full-documentation-website"
-    },
-    {
-      "question": "phpdocumentor.xml config file structure",
+      "question": "Why does phpDocumentor need a configuration file to know what to scan and where to write?",
       "anchor": "the-configuration-file"
     },
     {
-      "question": "where to put phpdocumentor config file in project",
+      "question": "How do I open the generated documentation in a browser when running under WSL2?",
       "anchor": "the-configuration-file"
     },
     {
-      "question": "php docblocks determine documentation site quality",
+      "question": "How do I set up the WordPress example project to try this workflow?",
+      "anchor": "the-configuration-file"
+    },
+    {
+      "question": "Why does the quality of the generated documentation depend on my docblocks?",
       "anchor": "conclusion"
     },
     {
-      "question": "inherited php project see where docs actually went",
+      "question": "Can I use this to document an inherited PHP codebase I didn't write?",
       "anchor": "conclusion"
     }
   ]

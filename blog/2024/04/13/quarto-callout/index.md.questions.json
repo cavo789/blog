@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:24:44.813Z",
+  "generated": "2026-12-28T16:46:01.144Z",
+  "durationMs": 32462,
   "source": "index.md",
   "sourceHash": "d269d4536c61453d5e57987447cb6412152645fa",
-  "durationMs": 25317,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:46:31.741Z",
-    "articleHash": "cfb4042fd2e0e85f6e2b646e62abc08f919ebd08",
-    "questionsHash": "d57f18d54d0badc6",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "quarto callout block admonition",
-      "anchor": "syntax"
-    },
-    {
-      "question": "quarto equivalent of docusaurus admonition tip warning",
+      "question": "Quarto equivalent of Docusaurus admonitions",
       "anchor": ""
     },
     {
-      "question": "quarto tip caution warning box markdown",
+      "question": "How do I highlight a tip or warning paragraph in a Quarto report?",
+      "anchor": ""
+    },
+    {
+      "question": "quarto warning callout syntax",
       "anchor": "syntax"
     },
     {
-      "question": "quarto callout syntax tip caution",
+      "question": "How do I create a tip callout in Quarto Markdown?",
       "anchor": "syntax"
     },
     {
-      "question": "how to add a highlighted tip box in quarto markdown",
+      "question": "How to add a caution callout with a custom title in Quarto?",
       "anchor": "syntax"
     },
     {
-      "question": "quarto admonition pdf html revealjs output",
+      "question": "Do Quarto callouts work in PDF, HTML and revealJS?",
       "anchor": "syntax"
     },
     {
-      "question": "quarto callout not standard markdown syntax",
-      "anchor": "syntax"
-    },
-    {
-      "question": "quarto callout vscode snippet",
+      "question": "vscode snippet for quarto callouts",
       "anchor": "vscode-snippet"
     },
     {
-      "question": "vscode interactive prompt quarto admonition type title body",
+      "question": "How do I add a custom snippet for Quarto callout blocks in VSCode?",
       "anchor": "vscode-snippet"
     },
     {
-      "question": "quarto callout vscode ctrl space snippet markdown",
+      "question": "How to make a VSCode snippet appear only when editing Markdown files?",
+      "anchor": "vscode-snippet"
+    },
+    {
+      "question": "How does the interactive Quarto callout snippet prompt for type, title and body?",
       "anchor": "vscode-snippet"
     }
   ]

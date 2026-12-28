@@ -1,60 +1,46 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:20:49.858Z",
+  "generated": "2026-12-28T15:47:30.018Z",
+  "durationMs": 45653,
   "source": "index.md",
   "sourceHash": "85c4095b55b647f43a6c64ee4dddc9c2e89f6b98",
-  "durationMs": 58429,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:35:28.104Z",
-    "articleHash": "fea2f9848574d6d8a079147c2492009258b2e827",
-    "questionsHash": "edd4d137a8caef58",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "csv to markdown table",
+      "question": "How do I convert pasted CSV content into a clean, formatted Markdown table?",
       "anchor": ""
     },
     {
-      "question": "paste csv content get formatted markdown table online",
+      "question": "CSV2MD free online converter",
       "anchor": ""
     },
     {
-      "question": "convert csv with custom delimiter to markdown table",
+      "question": "csv2md custom delimiter for semicolon-separated data",
+      "anchor": ""
+    },
+    {
+      "question": "How to transpose a CSV table when converting it to Markdown?",
+      "anchor": ""
+    },
+    {
+      "question": "Do I upload a CSV file to CSV2MD or paste the content directly?",
+      "anchor": ""
+    },
+    {
+      "question": "How does the CSV2MD demo show the conversion?",
+      "anchor": ""
+    },
+    {
+      "question": "XLS2MD vs CSV2MD for Excel ranges to Markdown tables",
+      "anchor": ""
+    },
+    {
+      "question": "What should I use to convert full Word, PDF or PowerPoint documents to Markdown instead of a single CSV table?",
+      "anchor": ""
+    },
+    {
+      "question": "Where can I find the CSV2MD source code?",
       "anchor": "source-code"
-    },
-    {
-      "question": "transpose csv into markdown table",
-      "anchor": "source-code"
-    },
-    {
-      "question": "csv2md",
-      "anchor": ""
-    },
-    {
-      "question": "free csv to markdown converter no install",
-      "anchor": ""
-    },
-    {
-      "question": "excel csv copy paste markdown table",
-      "anchor": ""
-    },
-    {
-      "question": "csv2md github source code",
-      "anchor": "source-code"
-    },
-    {
-      "question": "where is csv2md repository hosted",
-      "anchor": "source-code"
-    },
-    {
-      "question": "csv to md table tool avonture",
-      "anchor": ""
     }
   ]
 }

@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:40:53.004Z",
+  "generated": "2026-12-28T15:31:54.765Z",
+  "durationMs": 55703,
   "source": "index.md",
   "sourceHash": "bc4e2d6f9b44cc11dbed2482c3100ac2eb06a082",
-  "durationMs": 63901,
-  "rejected": [
-    {
-      "question": "why excel ribbon dropdown doesn't update when I change the range",
-      "anchor": "why-it-works",
-      "reason": "not answered: Article states it updates; no troubleshooting for failure case.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:47:34.719Z",
-    "articleHash": "f7016eed7be4e760fb13d37655e4bab14e3f1bbd",
-    "questionsHash": "c4a93e28c4ad12bc",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "excel ribbon dropdown from named range vba",
+      "question": "Excel ribbon dropdown populated from worksheet range",
       "anchor": ""
     },
     {
-      "question": "name excel range and target cell for ribbon dropdown",
-      "anchor": "lets-play"
-    },
-    {
-      "question": "custom ui editor add dropdown ribbon xlsx xml",
-      "anchor": "adding-a-ribbon"
-    },
-    {
-      "question": "vba GetItems OnAction ribbon dropdown load from range",
-      "anchor": "time-to-add-our-vba-code"
-    },
-    {
-      "question": "excel ribbon dropdown write selected value back to cell",
-      "anchor": "time-to-add-our-vba-code"
-    },
-    {
-      "question": "populate excel ribbon dropdown dynamically from worksheet list",
+      "question": "How can I let users pick a YYYYMM period from a ribbon dropdown instead of typing it manually?",
       "anchor": ""
     },
     {
-      "question": "excel ribbon dropdown named range vs hardcoded xml values",
+      "question": "Why use a named range for dropdown items instead of hardcoding values in the ribbon XML?",
       "anchor": "why-it-works"
     },
     {
-      "question": "how to insert custom ribbon dropdown into xlsx file",
+      "question": "Will the ribbon dropdown reflect changes if I edit the values in its source range?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "How do I create a period list on a new sheet and name that range for the ribbon dropdown?",
+      "anchor": "lets-play"
+    },
+    {
+      "question": "How do I designate a specific cell to receive the value selected from the ribbon dropdown?",
+      "anchor": "lets-play"
+    },
+    {
+      "question": "add dropdown control to custom Excel ribbon with Custom UI Editor",
       "anchor": "adding-a-ribbon"
     },
     {
-      "question": "excel ribbon vba function not found error after adding xml",
+      "question": "I added ribbon XML and now Excel reports a missing callback function — how do I fix that?",
+      "anchor": "time-to-add-our-vba-code"
+    },
+    {
+      "question": "How to write VBA that loads a named range into a ribbon dropdown?",
+      "anchor": "time-to-add-our-vba-code"
+    },
+    {
+      "question": "How to write VBA so a dropdown selection is written back to a named cell?",
       "anchor": "time-to-add-our-vba-code"
     }
   ]

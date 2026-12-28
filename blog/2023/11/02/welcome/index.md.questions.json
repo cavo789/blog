@@ -1,67 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:00:35.427Z",
+  "generated": "2026-12-28T18:26:39.573Z",
+  "durationMs": 41449,
   "source": "index.md",
   "sourceHash": "7f4f8ec0308cf0ab95918d7b07bf477ef0c7b63c",
-  "durationMs": 59222,
-  "rejected": [
-    {
-      "question": "how to run Docusaurus with Docker without installing Node.js",
-      "anchor": "",
-      "reason": "not answered: Only a link to another article; no steps given here.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "devops developer notes blog markdown docker PHP",
-      "anchor": "",
-      "reason": "not answered: PHP is never mentioned in the article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "Docusaurus site creation from scratch with docker",
-      "anchor": "",
-      "reason": "not answered: Only a link to another article; no steps given here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:30:54.729Z",
-    "articleHash": "7efc9d1715b56302a60bec40fe86e6c4a5f0896a",
-    "questionsHash": "e3dadcf7494573d8",
-    "status": "applied",
-    "rejected": 3,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "Docusaurus blog markdown github instant publish",
+      "question": "Docusaurus blog collecting Markdown, Docker, PHP and DevOps notes",
       "anchor": ""
     },
     {
-      "question": "static site generator keep writing .md push github auto publish",
+      "question": "How can I publish Markdown documents instantly by pushing them to GitHub with Docusaurus?",
       "anchor": ""
     },
     {
-      "question": "Docusaurus React SSG Facebook open source",
+      "question": "What framework is Docusaurus built on?",
       "anchor": ""
     },
     {
-      "question": "publish markdown docs to internet without changing my workflow",
+      "question": "run my own Docusaurus site with Docker without installing Node.js",
       "anchor": ""
     },
     {
-      "question": "blog for technical notes markdown github docker devops",
+      "question": "Where is the step-by-step guide that retraces how this site was created?",
       "anchor": ""
     },
     {
-      "question": "Docusaurus web programmer ict devops specialist notes",
+      "question": "What kind of personal notes does Christophe Avonture collect from his work as an ICT developer, web programmer and DevOps specialist?",
       "anchor": ""
     },
     {
-      "question": "Docusaurus personal blog launch markdown docker notes collection",
+      "question": "Why did Christophe Avonture finally start this blog in November 2023?",
+      "anchor": ""
+    },
+    {
+      "question": "Is Docusaurus open-source and free to use?",
+      "anchor": ""
+    },
+    {
+      "question": "Which team developed Docusaurus?",
+      "anchor": ""
+    },
+    {
+      "question": "Storm Ciaran November 2 2023 Belgium Docusaurus launch post",
       "anchor": ""
     }
   ]

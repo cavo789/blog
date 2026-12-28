@@ -1,64 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T22:02:53.316Z",
+  "generated": "2026-12-28T14:07:27.407Z",
+  "durationMs": 41077,
   "source": "index.md",
   "sourceHash": "ad73ab4ac4376c4e9847028afffaa51a19c1fa93",
-  "durationMs": 27949,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:55:22.116Z",
-    "articleHash": "6322bcf1f24b2b3da095107b7674cbdf9ac78515",
-    "questionsHash": "408ef1b7b5a9b9d8",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "git worktree parallel branches docker running",
-      "anchor": "docker--worktrees-each-branch-gets-its-own-stack"
+      "question": "work on two branches at the same time without stashing or losing uncommitted changes",
+      "anchor": ""
     },
     {
-      "question": "why git stash is fragile when docker containers and editor tabs are open",
+      "question": "why does stashing my feature work to hotfix main mess up my Docker containers and open editor files?",
       "anchor": "the-stash-workflow-and-its-pain"
     },
     {
-      "question": "git worktree add -b new branch from main",
+      "question": "how does a git worktree let separate folders share the same git history while checking out different branches?",
+      "anchor": "what-git-worktree-does"
+    },
+    {
+      "question": "how to create a worktree and a brand-new branch in one go?",
       "anchor": "add-a-worktree"
     },
     {
-      "question": "git worktree list",
+      "question": "list all git worktrees and see which branch is checked out in each one",
       "anchor": "list-all-worktrees"
     },
     {
-      "question": "git worktree remove without deleting the branch",
+      "question": "how to remove a worktree folder without deleting the branch itself?",
       "anchor": "remove-a-worktree"
     },
     {
-      "question": "git worktree branch already checked out error",
+      "question": "can the same branch be checked out in two worktrees at once?",
       "anchor": "one-constraint-a-branch-can-only-be-in-one-worktree-at-a-time"
     },
     {
-      "question": "separate docker compose stack per git worktree",
+      "question": "how to keep a Docker stack running for my feature branch while running a separate stack for a hotfix?",
       "anchor": "docker--worktrees-each-branch-gets-its-own-stack"
     },
     {
-      "question": "zsh fzf function jump between git worktrees",
+      "question": "zsh fzf switcher to jump between git worktrees",
       "anchor": "a-zsh-function-to-navigate-between-worktrees"
     },
     {
-      "question": "git worktree open folder in vscode",
+      "question": "open a git worktree folder in VS Code",
       "anchor": "worktrees-work-with-vs-code"
     },
     {
-      "question": "git worktree prune stale",
+      "question": "how to clean up stale worktree entries after a worktree folder is gone?",
       "anchor": "prune-stale-worktrees"
-    },
-    {
-      "question": "hotfix on main without losing uncommitted feature work",
-      "anchor": "the-hotfix-scenario-step-by-step"
     }
   ]
 }

@@ -1,65 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:59:33.780Z",
+  "generated": "2026-12-28T16:09:23.592Z",
+  "durationMs": 43746,
   "source": "index.md",
   "sourceHash": "d2ef21e181617c8afd648241512c20f36874dc25",
-  "durationMs": 23071,
-  "rejected": [
-    {
-      "question": "jetbrains mono nerd font variant powerlevel10k eza terminal icons",
-      "anchor": "",
-      "reason": "not answered: Only mentions Nerd Font variant in passing; links to other articles for details.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "code font screenshot sharing after setup",
-      "anchor": "conclusion",
-      "reason": "not answered: Only mentions CodeSnap with a link to another article; no instructions given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:17:33.020Z",
-    "articleHash": "582182b6b384392b812bc6f4e6214030aa6d7d7b",
-    "questionsHash": "4c8ec89949313e87",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "jetbrains mono vscode setup guide",
+      "question": "Powerlevel10k and eza icons not showing in terminal",
       "anchor": ""
     },
     {
-      "question": "monospace font that clearly distinguishes O from 0 and I from l",
+      "question": "font that clearly distinguishes O from 0 and I from l in code",
       "anchor": "why-this-font"
     },
     {
-      "question": "free coding font with ligatures",
+      "question": "is JetBrains Mono free to use in commercial projects?",
       "anchor": "why-this-font"
     },
     {
-      "question": "install jetbrains mono font windows right-click install from zip",
+      "question": "why does JetBrains Mono render multi-character operators as single glyphs?",
+      "anchor": "why-this-font"
+    },
+    {
+      "question": "where to download JetBrains Mono?",
       "anchor": "install-jetbrains-mono-font"
     },
     {
-      "question": "vscode settings.json fontFamily fontLigatures",
+      "question": "how to install JetBrains Mono font on Windows?",
+      "anchor": "install-jetbrains-mono-font"
+    },
+    {
+      "question": "how to set JetBrains Mono as the font in VSCode?",
       "anchor": "configure-vscode-to-use-jetbrains-mono-font"
     },
     {
-      "question": "how to enable font ligatures in vscode",
+      "question": "how to enable font ligatures in VSCode for JetBrains Mono?",
       "anchor": "configure-vscode-to-use-jetbrains-mono-font"
     },
     {
-      "question": "change default font to jetbrains mono in vscode",
+      "question": "JetBrains Mono installed but VSCode still using old font",
       "anchor": "configure-vscode-to-use-jetbrains-mono-font"
     },
     {
-      "question": "install font once at OS level so every editor tab benefits",
+      "question": "how to take a shareable screenshot of code in VSCode with CodeSnap?",
       "anchor": "conclusion"
     }
   ]

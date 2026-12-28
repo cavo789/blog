@@ -1,63 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:02:47.418Z",
+  "generated": "2026-12-28T18:24:51.438Z",
+  "durationMs": 54675,
   "source": "index.md",
   "sourceHash": "cc2cb928639614b3cccfb1614b726542e9aa7c36",
-  "durationMs": 44428,
-  "rejected": [
-    {
-      "question": "docker bind mount vs managed volume when to use which",
-      "anchor": "the-same-container-before-the-file-existed",
-      "reason": "not answered: Detailed comparison deferred to a linked article, not answered here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:32:45.873Z",
-    "articleHash": "b1b4db31c010288090fcf80d60f215dc135f20b3",
-    "questionsHash": "40204d1d7403a206",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "docker share files between host and running container",
+      "question": "docker container files disappear when I remove it - why?",
       "anchor": ""
     },
     {
-      "question": "docker -v live sync no rebuild no copy",
+      "question": "how do I share files between my computer and a running Docker container?",
+      "anchor": ""
+    },
+    {
+      "question": "what does -v do in docker run?",
       "anchor": "what--v-does-for-you"
     },
     {
-      "question": "docker volume bi-directional host save container sees it immediately",
+      "question": "how to serve a PHP file I just edited in my editor from a php:8.3-apache container without rebuilding it?",
+      "anchor": "what--v-does-for-you"
+    },
+    {
+      "question": "is a Docker volume a one-way copy or a live two-way sync between host and container?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker run php:8.3-apache -v $(pwd):/var/www/html -p 81:80",
-      "anchor": "what--v-does-for-you"
+      "question": "why does a file my PHP script creates inside the container show up on my host disk?",
+      "anchor": "why-it-works"
     },
     {
-      "question": "apache 403 forbidden in docker before index.php exists",
-      "anchor": "the-same-container-before-the-file-existed"
-    },
-    {
-      "question": "docker container creates root-owned files on host volume",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "docker no volume run untrusted script safely in memory",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "docker volume windows path syntax vs linux",
+      "question": "how to run the php:8.3-apache volume example on Linux using a temporary folder?",
       "anchor": "doing-it-yourself"
     },
     {
-      "question": "docker container writes stay in RAM gone after removal",
+      "question": "how to share the current folder with Docker on Windows?",
+      "anchor": "doing-it-yourself"
+    },
+    {
+      "question": "why does my Docker Apache container show Forbidden before I create a file in the web root?",
+      "anchor": "the-same-container-before-the-file-existed"
+    },
+    {
+      "question": "bind mount vs managed Docker volume - what's the difference?",
+      "anchor": "the-same-container-before-the-file-existed"
+    },
+    {
+      "question": "how can I safely run an untrusted PHP script in Docker without it writing files on my computer?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "why are files created by a container in my project owned by root?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     }
   ]

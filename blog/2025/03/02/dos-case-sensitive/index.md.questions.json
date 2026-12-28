@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:42:07.604Z",
+  "generated": "2026-12-28T15:30:49.025Z",
+  "durationMs": 58775,
   "source": "index.md",
   "sourceHash": "2659e639e1995b619b56953fb58f6c0d2ab226d4",
-  "durationMs": 45588,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:48:16.042Z",
-    "articleHash": "79f81313ad1f49ddb67ff21f0de4b6e613ca6645",
-    "questionsHash": "996ad72e7dd9022f",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "fsutil.exe case sensitivity windows folder",
+      "question": "How can I make a Windows folder case-sensitive, like on Linux?",
       "anchor": ""
     },
     {
-      "question": "how to make a specific Windows directory case sensitive like Linux",
+      "question": "Can two files that differ only in capitalization exist in the same folder on Windows?",
       "anchor": ""
     },
     {
-      "question": "can I have file.txt and File.txt in the same folder on Windows",
+      "question": "DOS vs Linux filename case sensitivity by default",
       "anchor": ""
     },
     {
-      "question": "powershell admin enable case sensitivity per folder",
+      "question": "Why does saving a Notepad file with different capitalization overwrite the previous file on Windows?",
       "anchor": ""
     },
     {
-      "question": "windows dos case insensitive filenames workaround",
+      "question": "Do I need to run PowerShell as administrator to enable case sensitivity for a folder?",
       "anchor": ""
     },
     {
-      "question": "fsutil.exe case sensitivity command syntax",
+      "question": "Do I have to navigate into the target folder in PowerShell before enabling case sensitivity?",
       "anchor": ""
     },
     {
-      "question": "how to revert case sensitivity on a windows folder",
+      "question": "enable case sensitivity for one directory only, not the whole system",
       "anchor": ""
     },
     {
-      "question": "windows per-directory case sensitivity",
+      "question": "How do I revert a case-sensitive Windows folder back to normal?",
       "anchor": ""
     },
     {
-      "question": "fsutil case sensitivity requires removing conflicting files to disable",
+      "question": "Why won't Windows let me disable case sensitivity if I have conflicting files in the folder?",
       "anchor": ""
     },
     {
-      "question": "make windows stop overwriting differently-cased filenames",
+      "question": "What does fsutil.exe do when used to enable case-sensitive filenames?",
       "anchor": ""
     }
   ]

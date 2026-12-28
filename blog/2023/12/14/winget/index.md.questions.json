@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:25:34.289Z",
+  "generated": "2026-12-28T17:54:51.370Z",
+  "durationMs": 33570,
   "source": "index.md",
   "sourceHash": "a1dc5a08df4f9e50d1baa31e1f0a2076194ed43e",
-  "durationMs": 20859,
-  "rejected": [
-    {
-      "question": "winget upgrade all --accept-source-agreements --accept-package-agreements",
-      "anchor": "",
-      "reason": "not answered: Article never mentions --accept-source-agreements or --accept-package-agreements flags.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:53:29.569Z",
-    "articleHash": "bfc7610bee44165f98ab89f0ab3da1a640746b78",
-    "questionsHash": "09c908fbc993f7ab",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "batch update all windows programs command line",
+      "question": "update all Windows programs at once",
       "anchor": ""
     },
     {
-      "question": "windows equivalent of apt-get upgrade",
+      "question": "What's the Windows equivalent of apt upgrade for updating all installed programs?",
       "anchor": ""
     },
     {
-      "question": "winget --include-unknown find more updates",
+      "question": "How to upgrade all apps with winget without being asked for confirmation each time?",
       "anchor": ""
     },
     {
-      "question": "winget list installed software",
+      "question": "How to make winget catch more outdated programs than a basic upgrade finds?",
+      "anchor": ""
+    },
+    {
+      "question": "Do I need an admin console to run a winget batch upgrade?",
+      "anchor": ""
+    },
+    {
+      "question": "How to get a list of all software installed on my Windows machine with winget?",
       "anchor": "getting-the-list-of-software"
     },
     {
-      "question": "how to see which windows apps have updates available",
+      "question": "How to show only the installed programs that have a newer version available?",
       "anchor": "getting-the-list-of-software"
     },
     {
-      "question": "winget list sorted powershell",
+      "question": "How to get the winget software list sorted by application name in PowerShell?",
       "anchor": "getting-the-list-of-software"
     },
     {
-      "question": "list all installed programs windows command line",
-      "anchor": "getting-the-list-of-software"
-    },
-    {
-      "question": "winget upgrade single application by name",
+      "question": "How to upgrade just one specific application with winget?",
       "anchor": "upgrade-just-one-application"
     },
     {
-      "question": "how to update just one program with winget",
+      "question": "Upgrade a single program by name instead of upgrading everything",
       "anchor": "upgrade-just-one-application"
     }
   ]

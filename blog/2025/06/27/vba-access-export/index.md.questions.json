@@ -1,64 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:01:06.364Z",
+  "generated": "2026-12-28T15:09:49.256Z",
+  "durationMs": 67232,
   "source": "index.md",
   "sourceHash": "e4c7117702c4d4918a950c448874dee5708083c8",
-  "durationMs": 30679,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:04:01.163Z",
-    "articleHash": "af50185a1037a5996eb479ccf268185b5a343534",
-    "questionsHash": "124cd9207eb97d11",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "export ms access vba code to text files for git",
+      "question": "Why is versioning MS Access code in GitHub difficult when everything is stored inside the database file?",
       "anchor": ""
     },
     {
-      "question": "what does the exported access objects folder structure look like after running the script",
+      "question": "extract Access code objects from the database file for source control",
+      "anchor": ""
+    },
+    {
+      "question": "finished export folder structure for Access objects",
       "anchor": "sample"
     },
     {
-      "question": "vbs script export all access forms modules queries reports macros to disk",
+      "question": "Does the script also export macros, not just forms, modules, queries and reports?",
       "anchor": "description"
     },
     {
-      "question": "how to export access database objects with access running in hidden mode",
+      "question": "Will Access pop up on screen while the export is running?",
       "anchor": "description"
     },
     {
-      "question": "where to save the vbs export script relative to the access database file",
+      "question": "Can several different databases be exported into the same folder without overwriting each other?",
+      "anchor": "description"
+    },
+    {
+      "question": "Where do I save the VBS export script relative to my Access database?",
       "anchor": "install"
     },
     {
-      "question": "command line run access export vbs with database name parameter",
-      "anchor": "sample"
+      "question": "Do I need a second helper file besides the main VBS script?",
+      "anchor": "install"
     },
     {
-      "question": "edit config file before running access object export script",
+      "question": "How do I run the export script for a specific database from the command line?",
       "anchor": "usage"
     },
     {
-      "question": "diff and track ms access database code changes in github",
+      "question": "Can exported Access forms and VBA code be diffed and committed in Git like ordinary text files?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "ms access .accdb internal objects to flat files version control",
-      "anchor": "description"
-    },
-    {
-      "question": "access export script output one file per object subfolder backup",
-      "anchor": "sample"
-    },
-    {
-      "question": "do i need to install anything extra for the access vbs export script",
-      "anchor": "install"
     }
   ]
 }

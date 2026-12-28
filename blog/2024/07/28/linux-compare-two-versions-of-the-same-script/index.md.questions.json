@@ -1,60 +1,46 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:46:18.771Z",
+  "generated": "2026-12-28T16:23:15.527Z",
+  "durationMs": 70612,
   "source": "index.md",
   "sourceHash": "5d39182866c54fe363278526c487f10923ea2d19",
-  "durationMs": 36798,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:06:41.376Z",
-    "articleHash": "63b04160c7dc81868a7f751e2a17f5ed47c2f148",
-    "questionsHash": "d13e6690eb2e4824",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "compare two versions of same bash script functions",
-      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
+      "question": "compare two versions of the same bash script",
+      "anchor": ""
     },
     {
-      "question": "side by side sorted function list showing what's new or missing in each bash file",
+      "question": "what does a side-by-side function list show when a function is only in one version?",
       "anchor": "result"
     },
     {
-      "question": "example bash scripts with different function sets for testing",
+      "question": "sample bash scripts where the second file adds two new functions",
       "anchor": "create-some-files-for-this-blog-post"
     },
     {
-      "question": "grep awk extract all function declarations from a bash file",
+      "question": "list function names in a bash script",
       "anchor": "get-the-list-of-functions-in-a-bash-script"
     },
     {
-      "question": "which functions exist in one bash script but not the other",
-      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
-    },
-    {
-      "question": "batch diff bash functions across two directories",
-      "anchor": "compare-bash-scripts-in-two-folders"
-    },
-    {
-      "question": "order independent comparison of bash script functions",
-      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
-    },
-    {
-      "question": "bash function diff showing < and > indicators for additions and removals",
-      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
-    },
-    {
-      "question": "compare all .sh files in two folders find missing functions",
-      "anchor": "compare-bash-scripts-in-two-folders"
-    },
-    {
-      "question": "list functions declared in a bash script without executing it",
+      "question": "how to find functions declared using the function keyword in a bash script?",
       "anchor": "get-the-list-of-functions-in-a-bash-script"
+    },
+    {
+      "question": "how to compare two versions of a bash script regardless of function declaration order?",
+      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
+    },
+    {
+      "question": "how to see which functions were added in one version and which are missing from the other?",
+      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
+    },
+    {
+      "question": "what do the markers in the middle of a function-list comparison mean?",
+      "anchor": "compare-the-two-versions-of-the-same-bash-script-and-shows-which-functions-are-in-one-and-not-the-other"
+    },
+    {
+      "question": "how to compare bash scripts in two folders function by function?",
+      "anchor": "compare-bash-scripts-in-two-folders"
     }
   ]
 }

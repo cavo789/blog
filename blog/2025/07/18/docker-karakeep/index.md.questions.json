@@ -1,58 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:03:57.324Z",
-  "durationMs": 62808,
+  "generated": "2026-12-28T15:06:09.547Z",
+  "durationMs": 62766,
   "source": "index.md",
   "sourceHash": "125910ab75837a433da1696fd4787bd09735961e",
   "questions": [
     {
-      "question": "self-hosted Heimdall alternative with global search for bookmarks, notes and images",
+      "question": "self-hosted Heimdall alternative with global search for links",
       "anchor": ""
     },
     {
-      "question": "How do I add a bookmark in karakeep so it automatically grabs a preview picture of the page?",
+      "question": "Is there a self-hosted app that combines bookmarks, notes and images in one place?",
+      "anchor": ""
+    },
+    {
+      "question": "How do you add a website URL or a plain text reminder note in karakeep?",
       "anchor": "add-a-bookmark"
     },
     {
-      "question": "Can I save a plain-text reminder note, not a URL, as a new item in karakeep?",
+      "question": "Does karakeep automatically grab a preview image when you save a link, or do you have to add a thumbnail manually?",
       "anchor": "add-a-bookmark"
     },
     {
-      "question": "Why put notes, images and links in the same hierarchical lists instead of using separate self-hosted apps?",
+      "question": "Can bookmarks, notes and images all go into the same hierarchical lists in karakeep?",
       "anchor": "why-it-works"
     },
     {
-      "question": "How do I install karakeep with Docker Compose, access it on port 2000, and create the first user?",
+      "question": "install karakeep with Docker Compose",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "karakeep docker-compose.yml bind mount data to host folder instead of Docker volume",
+      "question": "How do you configure karakeep to store its data directly on the host disk instead of in a Docker volume?",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "My Linux user isn't 1000:1000 — how do I set the correct uid:gid in karakeep's compose file so files aren't created as root?",
+      "question": "How do you make Docker create karakeep files as your own Linux user instead of root?",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "Meilisearch won't open karakeep's old database after an upgrade — what do I do before switching images?",
+      "question": "How to generate the random secrets needed for karakeep's Docker Compose setup?",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "How do I generate the two random secrets for karakeep's .env file?",
+      "question": "What do you need to do before upgrading karakeep's Meilisearch image if the database was created by an older version?",
       "anchor": "lets-install-karakeep"
     },
     {
-      "question": "How do I create a new list in karakeep and fill in its name and icon from the dashboard?",
+      "question": "How do you create a new list in karakeep and add an existing item to it?",
       "anchor": "adding-to-a-list"
     },
     {
-      "question": "Should I select a list before adding a new item in karakeep?",
+      "question": "Why should you select a list before adding a new item in karakeep?",
       "anchor": "tips---select-a-list-before-adding-an-item"
-    },
-    {
-      "question": "karakeep import / export",
-      "anchor": "import--export"
     }
   ]
 }

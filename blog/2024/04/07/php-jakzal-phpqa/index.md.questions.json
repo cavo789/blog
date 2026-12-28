@@ -1,63 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:22:56.727Z",
+  "generated": "2026-12-28T16:47:42.980Z",
+  "durationMs": 47093,
   "source": "index.md",
   "sourceHash": "c168fc26decbd7e887b22409ebd8d3bdea95ebe2",
-  "durationMs": 36252,
-  "rejected": [
-    {
-      "question": "what other tools does jakzal/phpqa include",
-      "anchor": "a-whole-host-of-other-tools-await-you",
-      "reason": "not answered: Article only links to external page; does not list the tools itself.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:45:00.754Z",
-    "articleHash": "3ae17ac03cb6d284c941f4a8c06bd38b19d56d62",
-    "questionsHash": "931f56b587d28b29",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "docker run PHP linters and fixers without installing anything",
+      "question": "run php static analysis tools without installing anything locally",
       "anchor": ""
     },
     {
-      "question": "jakzal/phpqa zero install PHP code quality",
+      "question": "how to run phpqa from docker with my current folder mounted inside the container?",
       "anchor": ""
     },
     {
-      "question": "how to detect unused composer dependencies in PHP project",
+      "question": "how to find composer packages declared in composer.json but never used in the codebase?",
       "anchor": "composer-unused"
     },
     {
-      "question": "composer-unused false positive check before removing dependency",
+      "question": "can unused dependency detection give false positives before I remove a package?",
       "anchor": "composer-unused"
     },
     {
-      "question": "reorder composer.json properties to standard order",
+      "question": "how to sort composer.json properties into the conventional order?",
       "anchor": "composer-normalize"
     },
     {
-      "question": "PHP-Parallel-lint check syntax errors all files",
+      "question": "preview composer.json normalization changes without modifying the file",
+      "anchor": "composer-normalize"
+    },
+    {
+      "question": "fast syntax check for all php files in a large codebase",
       "anchor": "php-parallel-lint"
     },
     {
-      "question": "auto-format entire PHP codebase with CS Fixer docker",
+      "question": "exclude third-party code from php parallel lint scans",
+      "anchor": "php-parallel-lint"
+    },
+    {
+      "question": "auto-format php code to follow coding standards with php-cs-fixer?",
       "anchor": "php-cs-fixer"
     },
     {
-      "question": "PHP_CodeSniffer find coding standard violations",
+      "question": "check php files for coding standard violations with PHP_CodeSniffer without fixing them?",
       "anchor": "php_codesniffer"
     },
     {
-      "question": "run static analysis with specific PHP version tag legacy project",
+      "question": "what other php analysis tools are bundled in jakzal/phpqa?",
+      "anchor": "a-whole-host-of-other-tools-await-you"
+    },
+    {
+      "question": "run phpqa tools with a specific older php version for legacy code?",
       "anchor": "change-php-versions"
     }
   ]

@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:48:42.411Z",
+  "generated": "2026-12-28T17:27:11.476Z",
+  "durationMs": 71149,
   "source": "index.md",
   "sourceHash": "bcea6aa54f35da3e056da3f896ffdf47bb585fa1",
-  "durationMs": 29909,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:14:20.853Z",
-    "articleHash": "30e4b62d4fed1042e4e214ae7c67e54638f9f2ee",
-    "questionsHash": "a6a35378751d2a13",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "winscp retrieve saved password",
+      "question": "forgotten WinSCP saved password recovery",
       "anchor": ""
     },
     {
-      "question": "how to see a forgotten winscp password in plain text",
+      "question": "Can WinSCP show a stored password in plain text?",
       "anchor": ""
     },
     {
-      "question": "winscp log passwords and sensitive information setting",
+      "question": "Where do I turn on password logging in WinSCP?",
       "anchor": ""
     },
     {
-      "question": "forgot winscp password where to find it in log",
+      "question": "Do I need to reconnect to the site after enabling password logging in WinSCP?",
       "anchor": ""
     },
     {
-      "question": "winscp session .log file directory",
+      "question": "WinSCP session log file location after connecting",
       "anchor": ""
     },
     {
-      "question": "enable winscp logging to expose stored credential",
+      "question": "How do I identify the log file for my session when there are several log files?",
       "anchor": ""
     },
     {
-      "question": "winscp password in plain text from session log",
+      "question": "How do I read my saved password from the WinSCP session log?",
       "anchor": ""
     },
     {
-      "question": "winscp recover password without resetting account",
+      "question": "How do I turn password logging off again in WinSCP after retrieving a password?",
       "anchor": ""
     },
     {
-      "question": "winscp logging preferences show password checkbox",
+      "question": "Should I delete the WinSCP log file after I have read the password from it?",
       "anchor": ""
     },
     {
-      "question": "winscp double-click site to trigger log password",
+      "question": "How can I avoid saving passwords in WinSCP by using SSH key-based authentication instead?",
+      "anchor": ""
+    },
+    {
+      "question": "Can KeePass open WinSCP directly with credentials from my vault instead of a saved WinSCP password?",
       "anchor": ""
     }
   ]

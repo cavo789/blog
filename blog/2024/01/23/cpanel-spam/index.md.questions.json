@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:49:43.403Z",
+  "generated": "2026-12-28T17:25:50.291Z",
+  "durationMs": 58155,
   "source": "index.md",
   "sourceHash": "0fbd8d77bc923450b2d3b150fb787c303fe12747",
-  "durationMs": 32216,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:15:06.858Z",
-    "articleHash": "e56a65cb55da61c2697cafde69a805565c74eef3",
-    "questionsHash": "62d7a1f24cdf19d0",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "cPanel SpamAssassin user_prefs file location",
+      "question": "cPanel SpamAssassin blacklist domain",
       "anchor": ""
     },
     {
-      "question": "how to blacklist a domain in cPanel spam filter",
+      "question": "How do I whitelist a trusted domain in cPanel SpamAssassin?",
       "anchor": ""
     },
     {
-      "question": "edit SpamAssassin rules via FTP instead of web interface",
+      "question": "find SpamAssassin tool in cPanel",
       "anchor": ""
     },
     {
-      "question": "whitelist trusted domain cPanel spam",
+      "question": "How do I edit my SpamAssassin rules in bulk over FTP instead of adding them one by one in the web interface?",
       "anchor": ""
     },
     {
-      "question": "stop spam at server level so all devices are protected",
+      "question": "where is the SpamAssassin config file in my home directory via FTP",
       "anchor": ""
     },
     {
-      "question": "SpamAssassin user_prefs sort and remove duplicates",
+      "question": "How can I sort a long SpamAssassin rules list alphabetically and remove duplicate entries?",
       "anchor": ""
     },
     {
-      "question": "cPanel spam filter kill pattern domain syntax",
+      "question": "Why block spam at the web host instead of marking it as spam on my smartphone?",
       "anchor": ""
     },
     {
-      "question": "bulk manage spam blacklist rules self-hosted",
+      "question": "Does the PlanetHoster N0C setup handle SpamAssassin differently from regular cPanel?",
       "anchor": ""
     },
     {
-      "question": "cPanel spam filter vs white list difference",
+      "question": "How do I get a direct shortcut to the cPanel SpamAssassin filter page?",
       "anchor": ""
     },
     {
-      "question": "self-hosted email spam blocking server-side",
+      "question": "What happens to an email that matches a blacklist rule in cPanel SpamAssassin?",
       "anchor": ""
     }
   ]

@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:39:20.075Z",
+  "generated": "2026-12-28T15:33:03.563Z",
+  "durationMs": 58755,
   "source": "index.md",
   "sourceHash": "2723d6d7f582802eef5f627d32239f2dab638251",
-  "durationMs": 49553,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:46:44.278Z",
-    "articleHash": "7c65a05eb7e3ddbb083ac7b3e1f923861d119e03",
-    "questionsHash": "0d977442962a41ea",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "zsh ssh autosuggest server aliases from config file",
+      "question": "zsh plugin to autocomplete ssh hosts from my ssh config file",
       "anchor": ""
     },
     {
-      "question": "stop typing ssh server ip every time zsh",
+      "question": "how can I connect to a server by alias instead of memorizing its IP or hostname in zsh?",
       "anchor": ""
     },
     {
-      "question": "does zsh-ssh-config-suggestions need a separate host list to maintain",
+      "question": "where does zsh-ssh-config-suggestions get its host suggestions from?",
       "anchor": "why-it-works"
     },
     {
-      "question": "zsh plugin reads ~/.ssh/config aliases into completion system",
+      "question": "how does this plugin wire ssh config aliases into zsh's completion system?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker demo zsh ssh plugin without connecting to real server",
+      "question": "test ssh autosuggestions in Docker without a real server",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "dockerfile oh-my-zsh ssh config suggestions pre-baked aliases",
+      "question": "can I try zsh ssh tab completion in a disposable container before installing it on my own machine?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "install zsh-ssh-config-suggestions oh-my-zsh clone repo",
+      "question": "how to install zsh-ssh-config-suggestions with Oh-My-Zsh?",
       "anchor": "installation-of-the-zsh-ssh-config-suggestions-plugin"
     },
     {
-      "question": "add zsh plugin to .zshrc plugins array for ssh suggestions",
+      "question": "enable zsh-ssh-config-suggestions in Oh-My-Zsh",
       "anchor": "installation-of-the-zsh-ssh-config-suggestions-plugin"
     },
     {
-      "question": "ssh + tab show all configured aliases zsh",
+      "question": "why isn't tab completion showing my ssh config hosts in zsh?",
       "anchor": "use-it"
     },
     {
-      "question": "how to list all ssh config aliases by pressing tab after typing ssh",
+      "question": "will a new host added to my ssh config show up in the zsh suggestions automatically?",
       "anchor": "use-it"
     }
   ]

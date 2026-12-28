@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:17:26.209Z",
+  "generated": "2026-12-28T18:05:41.088Z",
+  "durationMs": 70952,
   "source": "index.md",
   "sourceHash": "7f8bdf8fae8a634ccf39b2b5c3e09e3226530c76",
-  "durationMs": 38791,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:45:50.014Z",
-    "articleHash": "cd2332cc4d9fc99a2b74cf55ef887dabdd355afa",
-    "questionsHash": "6c34eece1a669d92",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
   "questions": [
     {
-      "question": "docker image x86 assembly nasm",
+      "question": "How can I assemble and run an x86 assembly \"Hello, World!\" with Docker and zero local install?",
       "anchor": ""
     },
     {
-      "question": "how to run .asm file without installing NASM locally",
-      "anchor": "lets-play-in-ms-dos"
-    },
-    {
-      "question": "x86 assembly hello world docker container",
-      "anchor": "lets-play-in-ms-dos"
-    },
-    {
-      "question": "esolang/x86asm-nasm how to use",
-      "anchor": "lets-play-in-ms-dos"
-    },
-    {
-      "question": "docker container for x86 assembly language programming",
+      "question": "x86 assembly Hello World in Docker on a modern computer",
       "anchor": ""
     },
     {
-      "question": "docker x86 assembly from DOS console",
+      "question": "Where do I find a Docker image that can assemble x86 assembly code?",
+      "anchor": ""
+    },
+    {
+      "question": "run Docker x86 assembly example from PowerShell console",
+      "anchor": ""
+    },
+    {
+      "question": "Can the same zero-install Docker approach be used for Pascal, Python and Java too?",
+      "anchor": ""
+    },
+    {
+      "question": "DOS console folder setup for the Docker assembly test",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "docker run .asm windows cmd volume mount %CD%",
+      "question": "What source file do I need to create for the DOS Docker Hello World test?",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "docker hello.asm powershell x86 nasm",
+      "question": "How do I run Docker from a DOS console to execute the assembly example?",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "x86asm-nasm docker dos mkdir code folder",
+      "question": "adapt the DOS Docker invocation for Linux",
       "anchor": "lets-play-in-ms-dos"
     },
     {
-      "question": "nasm docker run --rm -v /code assembly",
+      "question": "What output should appear after running the assembly Hello World inside Docker?",
       "anchor": "lets-play-in-ms-dos"
     }
   ]

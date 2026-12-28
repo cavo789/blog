@@ -1,59 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:34:53.236Z",
+  "generated": "2026-12-28T16:35:15.525Z",
+  "durationMs": 48282,
   "source": "index.md",
   "sourceHash": "2f723a1419095c674f8b5601783833fc03e59d34",
-  "durationMs": 32849,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:56:17.506Z",
-    "articleHash": "6a22a29a55a6df8628b7562fb1452e4b94629896",
-    "questionsHash": "ed52883fd9719bf0",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "install ubuntu 24.04 desktop from scratch replace windows",
+      "question": "How to install Ubuntu Desktop 24.04 from scratch and replace Windows?",
       "anchor": ""
     },
     {
-      "question": "ubuntu 24.04 secure boot key not valid nvidia driver",
+      "question": "Why does the Ubuntu 24.04 installer fail with \"The Secure Boot key is not valid\"?",
       "anchor": "result"
     },
     {
-      "question": "skip install recommended proprietary software ubuntu 24.04",
+      "question": "install recommended proprietary software Ubuntu 24.04 NVIDIA driver bug",
       "anchor": "result"
     },
     {
-      "question": "how to disable bitlocker before installing linux on same disk",
+      "question": "How do I turn off Bitlocker before installing Ubuntu?",
       "anchor": "turn-off-bitlocker-first"
     },
     {
-      "question": "bitlocker decryption stuck no progress tray icon",
+      "question": "Bitlocker decryption shows no progress on screen — where to check status?",
       "anchor": "turn-off-bitlocker-first"
     },
     {
-      "question": "balenaetcher ubuntu 24.04 iso to usb",
+      "question": "download Ubuntu 24.04 Desktop ISO",
       "anchor": "download-ubuntu-and-create-your-bootable-usb-stick"
     },
     {
-      "question": "why do i need ethernet cable during ubuntu installation",
+      "question": "How to create a bootable USB stick for Ubuntu 24.04 with balenaEtcher?",
+      "anchor": "download-ubuntu-and-create-your-bootable-usb-stick"
+    },
+    {
+      "question": "Do I need to plug in an Ethernet cable before installing Ubuntu?",
       "anchor": "think-to-plug-an-ethernet-cable-before-installing-ubuntu"
     },
     {
-      "question": "ubuntu 24.04 erase disk lvm encryption interactive mode",
+      "question": "boot from USB stick to start Ubuntu installer",
       "anchor": "start-the-installation-wizard"
     },
     {
-      "question": "enable ubuntu pro after fresh install 24.04",
+      "question": "How to install Ubuntu alone and delete Windows from the disk?",
+      "anchor": "start-the-installation-wizard"
+    },
+    {
+      "question": "How to enable Ubuntu Pro after the first reboot into Ubuntu 24.04?",
       "anchor": "reboot-and-enable-ubuntu-pro"
     },
     {
-      "question": "ubuntu 24.04 snap install firefox thunderbird libreoffice vscode docker",
+      "question": "essential snap packages to install after a fresh Ubuntu 24.04 install",
       "anchor": "time-to-add-software"
     }
   ]

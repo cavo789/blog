@@ -1,72 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:16:41.184Z",
+  "generated": "2026-12-28T15:50:57.688Z",
+  "durationMs": 33748,
   "source": "index.md",
   "sourceHash": "1682e45b4688c9c0a35e2867f9e862872df72366",
-  "durationMs": 42059,
-  "rejected": [
-    {
-      "question": "PHP CS Fixer pre-commit hook git",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Only links to another article; no setup instructions given.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "VSCode extension auto-format PHP on save",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Mentions VSCode extensions exist but names none or gives no setup.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "PHP_CodeSniffer CI pipeline setup",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Only says 'add these steps to a remote pipeline'; no setup.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "jakzal/phpqa docker",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: Links to another article for Docker details; no command given.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "GitHub Actions PHP formatting workflow",
-      "anchor": "if-youre-a-php-developer",
-      "reason": "not answered: No GitHub Actions workflow or YAML provided in article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:33:06.356Z",
-    "articleHash": "d25b9708a0cbb3d87568cdfbbdbfcfb9714f2fc1",
-    "questionsHash": "0ac43d964bdda19c",
-    "status": "applied",
-    "rejected": 5,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "format messy PHP code online no install",
+      "question": "online PHP code formatter no install, paste and beautify",
       "anchor": ""
     },
     {
-      "question": "pint-express laravel pint browser",
+      "question": "how to quickly reformat messy PHP code from a forum post before answering it",
       "anchor": ""
     },
     {
-      "question": "PHP code formatter no CLI needed",
+      "question": "how to clean up poorly formatted old PHP code I'm recovering",
       "anchor": ""
     },
     {
-      "question": "paste ugly PHP and get clean output instantly",
+      "question": "does a Laravel Pint-based formatter work for plain PHP code outside Laravel?",
       "anchor": ""
     },
     {
-      "question": "online PHP linter for one-off code cleanup",
+      "question": "how do I paste PHP code into Pint-express to get it reformatted",
       "anchor": ""
+    },
+    {
+      "question": "should I use PHP-CS-Fixer or PHP_CodeSniffer for ongoing PHP projects?",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "how to run PHP-CS-Fixer and PHP_CodeSniffer without installing anything locally",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "VSCode extensions for PHP-CS-Fixer and PHP_CodeSniffer formatting",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "how to run PHP code style tools before every git commit",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "Docker image providing static analysis tools for PHP",
+      "anchor": "if-youre-a-php-developer"
+    },
+    {
+      "question": "how to add PHP formatting and analysis to a local workflow or remote CI pipeline",
+      "anchor": "if-youre-a-php-developer"
     }
   ]
 }

@@ -1,65 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:05:06.416Z",
+  "generated": "2026-12-28T16:02:53.087Z",
+  "durationMs": 45018,
   "source": "index.md",
   "sourceHash": "c81ff579a4f057c9cae93adafbbe9e13c3433423",
-  "durationMs": 34109,
-  "rejected": [
-    {
-      "question": "docker joomla mysql port config",
-      "anchor": "-and-to-an-example-such-as-joomla",
-      "reason": "not answered: Mentions port need but gives no actual port configuration details.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "docker devcontainer python",
-      "anchor": "some-more-information",
-      "reason": "not answered: No mention of DevContainers; only links to a Python image.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:22:50.666Z",
-    "articleHash": "e6c7eb469ba13665873a016ce7feeeb09d0862f8",
-    "questionsHash": "9b5dcb97992a8467",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "explain docker like im five",
+      "question": "explain Docker like I'm five with a simple analogy",
       "anchor": ""
     },
     {
-      "question": "what is docker actually for",
+      "question": "why do I get a different result when I follow the same setup instructions as the developer?",
       "anchor": ""
     },
     {
-      "question": "why does following exact setup instructions still give a different result",
+      "question": "why would 95% of people fail to bake the exact same cake from a perfect written recipe?",
       "anchor": "culinary-analogy"
     },
     {
-      "question": "reproducing exact dependency versions and file permissions across machines",
+      "question": "sending a recipe vs sending the finished cake",
+      "anchor": "culinary-analogy"
+    },
+    {
+      "question": "why can't I just copy Linux, Joomla and MySQL onto a USB stick and press start?",
       "anchor": "lets-go-back-to-the-it-world"
     },
     {
-      "question": "docker vs virtual machine difference",
+      "question": "why do dependency versions, ports and file permissions make software setups so fragile?",
+      "anchor": "lets-go-back-to-the-it-world"
+    },
+    {
+      "question": "is Docker just a virtual machine, or is it something different?",
       "anchor": "-and-docker"
     },
     {
-      "question": "how docker runs a full linux environment on my mac",
+      "question": "can Docker let me run a Linux distro on a Windows or macOS computer?",
       "anchor": "-and-docker"
     },
     {
-      "question": "run joomla and mysql locally without installing everything separately",
+      "question": "how does Docker keep an app isolated from other software already installed on my machine?",
+      "anchor": "-and-docker"
+    },
+    {
+      "question": "how does Docker make a Joomla + MySQL setup give everyone exactly the same result?",
       "anchor": "-and-to-an-example-such-as-joomla"
     },
     {
-      "question": "docker beyond the basics what else should i know",
+      "question": "what extra beginner Docker info comes after the main image and container explanation?",
       "anchor": "some-more-information"
     }
   ]

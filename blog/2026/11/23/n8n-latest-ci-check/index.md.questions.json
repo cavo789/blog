@@ -1,29 +1,25 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:43:50.186Z",
-  "durationMs": 90575,
+  "generated": "2026-12-28T13:30:13.146Z",
+  "durationMs": 57428,
   "source": "index.md",
   "sourceHash": "9152d29834d5bc0c11228a67bee44dd4a4ed12ff",
   "questions": [
     {
-      "question": "How can a self-hosted automation check my latest CI run on its own, instead of waiting for me to type a command?",
+      "question": "how to check the latest CI run automatically without writing code",
       "anchor": ""
     },
     {
-      "question": "n8n workflow nodes explained: start, fetch, transform and deliver",
+      "question": "What kinds of fetch, transform and deliver steps can I chain in an n8n workflow?",
       "anchor": "what-n8n-does-for-you"
     },
     {
-      "question": "When is n8n worth it over a cron job and a few lines of Bash?",
+      "question": "When is n8n worth it compared with a cron job and a few lines of Bash?",
       "anchor": "why-not-just-a-script"
     },
     {
-      "question": "n8n Docker install with named volume so workflows and account persist across restarts",
-      "anchor": "install-n8n"
-    },
-    {
-      "question": "What should I check in Settings > Migration Report in n8n 2.x before changing the Docker image to v3?",
+      "question": "n8n Docker install self-hosted — keep workflows and account after restart",
       "anchor": "install-n8n"
     },
     {
@@ -31,27 +27,31 @@
       "anchor": "1-create-the-workflow-and-its-trigger"
     },
     {
-      "question": "fetch latest GitHub CI run status with n8n node",
+      "question": "How to fetch the latest CI run for a repository in n8n?",
       "anchor": "2-fetch-the-latest-run"
     },
     {
-      "question": "How do I keep only three fields out of a hundred from the latest CI run in n8n?",
+      "question": "How do I trim a huge n8n output down to just the fields I need?",
       "anchor": "3-keep-only-what-matters"
     },
     {
-      "question": "How do I split an n8n workflow into separate success and failure paths for a CI run?",
+      "question": "How do I route CI failures and successes down different paths in n8n?",
       "anchor": "4-split-success-and-failure"
     },
     {
-      "question": "schedule n8n workflow to check latest CI run automatically",
+      "question": "How do I make my n8n workflow run on a schedule instead of manually?",
       "anchor": "run-it-on-a-schedule"
     },
     {
-      "question": "How do I find the ID of an n8n workflow I want to run from the terminal?",
+      "question": "Can I run an n8n workflow from the terminal instead of clicking in the editor?",
+      "anchor": "run-it-from-the-terminal"
+    },
+    {
+      "question": "Where is a workflow's ID shown in n8n?",
       "anchor": "1-find-the-workflow-id"
     },
     {
-      "question": "export n8n workflow as a file from the terminal",
+      "question": "How do I export an n8n workflow to a file?",
       "anchor": "3-export-it-as-a-file"
     }
   ]

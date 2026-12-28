@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:27:16.607Z",
+  "generated": "2026-12-28T16:42:39.501Z",
+  "durationMs": 45382,
   "source": "index.md",
   "sourceHash": "08babe8659185e46088ebc451cfa2e4aca60cc32",
-  "durationMs": 19737,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:48:57.354Z",
-    "articleHash": "1ceddd84f7a234d6ac0c6f6d8c281777e8b4440c",
-    "questionsHash": "3ede1a21e6d8b55f",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "take screenshot of code in vscode",
+      "question": "how to take screenshots of code snippets inside VS Code",
       "anchor": ""
     },
     {
-      "question": "codesnap extension step by step guide",
+      "question": "how does CodeSnap turn selected code into a styled screenshot",
       "anchor": ""
     },
     {
-      "question": "code snippet to shareable image for twitter from editor",
+      "question": "CodeSnap screenshots for social media vs blog articles",
       "anchor": ""
     },
     {
-      "question": "select lines save as styled png in vscode",
+      "question": "why can't code in a screenshot be copied, searched or indexed",
+      "anchor": ""
+    },
+    {
+      "question": "what does a CodeSnap screenshot of PHP code look like",
       "anchor": "result"
     },
     {
-      "question": "vscode code to image not a code block",
-      "anchor": ""
-    },
-    {
-      "question": "vscode command palette run codesnap",
-      "anchor": ""
-    },
-    {
-      "question": "codesnap vertical preview window how it works",
+      "question": "where does the CodeSnap preview appear",
       "anchor": "result"
     },
     {
-      "question": "codesnap output font jetbrains mono",
+      "question": "does the preview update when I select different lines",
       "anchor": "result"
     },
     {
-      "question": "php source code screenshot codesnap result",
+      "question": "can I include multiple lines in one CodeSnap screenshot",
       "anchor": "result"
     },
     {
-      "question": "codesnap save button location above preview",
+      "question": "how do I save the screenshot from the preview",
+      "anchor": "result"
+    },
+    {
+      "question": "does my editor font show up in CodeSnap screenshots",
       "anchor": "result"
     }
   ]

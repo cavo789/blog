@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:56:30.003Z",
+  "generated": "2026-12-28T16:12:35.796Z",
+  "durationMs": 62685,
   "source": "index.md",
   "sourceHash": "21349dd2314bcf7bc5ce212338cbab12b0dead68",
-  "durationMs": 24420,
-  "rejected": [
-    {
-      "question": "docker gui app browser tab vs real window",
-      "anchor": "conclusion",
-      "reason": "not answered: Real-window variant only linked to another article, not explained here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:15:16.470Z",
-    "articleHash": "3f7edefcb7a480b1e6ebe49454ff54f77e224be3",
-    "questionsHash": "b9a9080a144bb2d4",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "run linux GUI app in docker browser tab",
+      "question": "How can I run Linux GUI applications in Docker and access their interface through a web browser?",
       "anchor": ""
     },
     {
-      "question": "how to access a linux desktop application through a web browser with docker",
+      "question": "Which Docker images are used to run Firefox and GIMP in a browser?",
       "anchor": ""
     },
     {
-      "question": "test website specific firefox version docker without installing",
+      "question": "test a website in a specific browser version without installing it",
+      "anchor": ""
+    },
+    {
+      "question": "How to start Firefox in Docker and view it in Chrome?",
       "anchor": "start-firefox-in-your-browser"
     },
     {
-      "question": "docker run firefox port 3000 browser",
+      "question": "start Firefox in Docker from an MS-DOS prompt and view it in Edge",
       "anchor": "start-firefox-in-your-browser"
     },
     {
-      "question": "can I open firefox in a docker container and browse from chrome?",
-      "anchor": "start-firefox-in-your-browser"
-    },
-    {
-      "question": "gimp docker container web interface",
+      "question": "run GIMP in Docker and open it in a web browser",
       "anchor": "start-gimp-in-your-browser"
     },
     {
-      "question": "how to run gimp in docker and access it from a browser",
+      "question": "How do I load my own image files into GIMP running in Docker through a browser?",
       "anchor": "start-gimp-in-your-browser"
     },
     {
-      "question": "docker gimp no X server",
+      "question": "How to start GIMP in Docker from an MS-DOS prompt?",
       "anchor": "start-gimp-in-your-browser"
     },
     {
-      "question": "docker run desktop app no install no cleanup",
+      "question": "Do I need to install or clean up anything after using Firefox and GIMP in Docker browser tabs?",
+      "anchor": "conclusion"
+    },
+    {
+      "question": "docker GUI apps as real desktop windows instead of browser tab",
       "anchor": "conclusion"
     }
   ]

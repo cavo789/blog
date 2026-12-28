@@ -1,63 +1,45 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:39:00.052Z",
+  "generated": "2026-12-28T17:39:48.499Z",
+  "durationMs": 70136,
   "source": "index.md",
   "sourceHash": "bc883af8ff8d51b8a3b5e8ae530335b9d4bc004d",
-  "durationMs": 42776,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:04:49.834Z",
-    "articleHash": "632e3c1a43d42e620017e3c37ac1530feb50d435",
-    "questionsHash": "25a2d0fbaf429914",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "open pdf from wsl terminal",
+      "question": "open PDF from WSL terminal in Windows",
       "anchor": ""
     },
     {
-      "question": "how to launch windows default app from wsl console",
+      "question": "How do I open an HTML file from my WSL Linux console?",
       "anchor": ""
     },
     {
-      "question": "wsl open html file in browser without explorer",
+      "question": "WSL open file with program associated with its extension",
       "anchor": ""
     },
     {
-      "question": "powershell.exe open file from linux terminal",
+      "question": "How do I preview a PDF generated with Quarto in Docker without leaving the console?",
       "anchor": ""
     },
     {
-      "question": "wsl generated pdf open in windows",
+      "question": "open file in default Windows browser from WSL",
       "anchor": ""
     },
     {
-      "question": "wsl start command open default browser",
+      "question": "Why doesn't opening a file this way work inside a Bash script in WSL?",
       "anchor": ""
     },
     {
-      "question": "wsl terminal open pdf without switching to windows",
+      "question": "launch Windows Explorer from WSL console",
       "anchor": ""
     },
     {
-      "question": "quarto docker pdf open from wsl console",
+      "question": "Is there a way to open files from WSL without browsing to them in Windows Explorer and double-clicking them?",
       "anchor": ""
     },
     {
-      "question": "wsl powershell.exe not recognized in bash script",
-      "anchor": ""
-    },
-    {
-      "question": "wsl open file windows explorer alternative",
-      "anchor": ""
-    },
-    {
-      "question": "wsl2 open file in windows from linux shell",
+      "question": "Does this work for file types other than PDFs and HTML in WSL?",
       "anchor": ""
     }
   ]

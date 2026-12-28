@@ -1,59 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:03:10.381Z",
+  "generated": "2026-12-28T17:10:20.341Z",
+  "durationMs": 63491,
   "source": "index.md",
   "sourceHash": "8af7672c222f877ee61cab8e02e91a39b67351b0",
-  "durationMs": 28199,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:27:03.363Z",
-    "articleHash": "185a47e2567d4d50b405ce75fc4c2a445dfd8e43",
-    "questionsHash": "debcb070dadaf770",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "free PHP codebase upgrade tool automatic refactoring",
+      "question": "PHP code works but still uses old PHP 5 habits — is there a free tool to automatically modernize and refactor it?",
       "anchor": ""
     },
     {
-      "question": "Rector show colored diff of suggested changes before and after",
+      "question": "Rector example diff output for a simple PHP function",
       "anchor": "here-is-what-rector-says-about-it"
     },
     {
-      "question": "Rector AST parsing how it detects a variable is only there to be returned",
+      "question": "why can Rector tell a variable is useless when a simple search-and-replace couldn't?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Rector install composer require as dev dependency",
+      "question": "how to install Rector in a Composer-based PHP project and set up its config?",
       "anchor": "install-rector"
     },
     {
-      "question": "Rector dry-run command scan single file with config",
+      "question": "run Rector on a single file or whole project",
       "anchor": "run-rector"
     },
     {
-      "question": "Rector simplify if else to ternary expression",
+      "question": "applied Rector rules for the example file",
+      "anchor": "applied-rules"
+    },
+    {
+      "question": "if/else that only returns one of two values — when can it be turned into a ternary?",
       "anchor": "simplifyifelsetoternaryrector"
     },
     {
-      "question": "Rector remove useless intermediate variable that just holds a return value",
+      "question": "remove variable that only stores a value to return it immediately",
       "anchor": "simplifyuselessvariablerector"
     },
     {
-      "question": "Rector add strict return type hint to function prototype",
+      "question": "when does Rector add a return type hint to a function that always returns a string?",
       "anchor": "returntypefromstrictscalarreturnexprrector"
     },
     {
-      "question": "Rector StrictStringParamConcatRector what does it do",
+      "question": "what does StrictStringParamConcatRector do with string concatenation involving a parameter?",
       "anchor": "strictstringparamconcatrector"
     },
     {
-      "question": "Rector actually apply changes to file instead of just showing diff",
+      "question": "what does the final version of the example function look like after all the suggested changes?",
+      "anchor": "final-code"
+    },
+    {
+      "question": "how to make Rector actually change my files instead of just showing suggestions?",
       "anchor": "last-thing-make-the-change"
     }
   ]

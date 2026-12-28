@@ -1,52 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:37:02.920Z",
+  "generated": "2026-12-28T15:35:32.852Z",
+  "durationMs": 45888,
   "source": "index.md",
   "sourceHash": "4a72f57385189766daa5381fec1bc1f3a3335683",
-  "durationMs": 49160,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:45:01.283Z",
-    "articleHash": "baf15106d0fcd202c26c9f561420fa1bdd1ea418",
-    "questionsHash": "6092268cb4e4e829",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "self-hosted web dashboard docker replace browser bookmarks",
+      "question": "Heimdall self-hosted dashboard alternative to browser bookmarks",
       "anchor": ""
     },
     {
-      "question": "heimdall docker-compose UID GID variables",
+      "question": "How does Heimdall organize favorite applications and links for quick access?",
+      "anchor": ""
+    },
+    {
+      "question": "Heimdall Docker Compose file setup - how to create it",
       "anchor": "creating-your-dashboard"
     },
     {
-      "question": "how to start heimdall container docker compose up",
+      "question": "How to avoid hardcoding user and group IDs in the Heimdall Compose setup?",
+      "anchor": "creating-your-dashboard"
+    },
+    {
+      "question": "how to start Heimdall container from Compose file",
       "anchor": "running-the-dashboard"
     },
     {
-      "question": "heimdall change background image first run",
+      "question": "How to start Heimdall when user and group IDs are already hardcoded in the Compose file?",
+      "anchor": "running-the-dashboard"
+    },
+    {
+      "question": "How to access Heimdall in the browser after starting the container for the first time?",
       "anchor": "first-run"
     },
     {
-      "question": "heimdall config not saved after removing docker container",
+      "question": "How to change the background image on first run in Heimdall?",
+      "anchor": "first-run"
+    },
+    {
+      "question": "How to make Heimdall configuration persist after removing the Docker container?",
       "anchor": "saving-the-configuration-on-disk"
     },
     {
-      "question": "heimdall create tags add applications favicon",
+      "question": "How to create tags in Heimdall before adding your first links?",
       "anchor": "adding-some-links"
     },
     {
-      "question": "heimdall further customization options",
-      "anchor": "more-customizations"
-    },
-    {
-      "question": "what to do next after heimdall basic setup",
-      "anchor": "continue-your-journey"
+      "question": "How to add a new application in Heimdall and pick a favicon for it?",
+      "anchor": "adding-some-links"
     }
   ]
 }

@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:19:58.518Z",
+  "generated": "2026-12-28T16:51:40.745Z",
+  "durationMs": 80337,
   "source": "index.md",
   "sourceHash": "7d64f257a4f1f3040ea36aec87ac5113453bd9bb",
-  "durationMs": 17071,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:42:04.460Z",
-    "articleHash": "ce7be1ae92cd727b1810815cb9823e529136c7ae",
-    "questionsHash": "879057cb9b689ee7",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "putty no supported authentication methods available",
+      "question": "PuTTY \"No supported authentication methods available\" after saving default settings",
       "anchor": ""
     },
     {
-      "question": "putty fatal error after saving font size settings",
+      "question": "Why does PuTTY connect to a different server than the one I selected?",
       "anchor": ""
     },
     {
-      "question": "putty registry delete entry fix authentication methods",
+      "question": "How do I reset PuTTY settings to their defaults?",
       "anchor": ""
     },
     {
-      "question": "putty connecting to wrong server after config change",
+      "question": "What does \"(server sent: publickey, gssapi-keyex, gssapi-with-mic, keyboard-interactive)\" mean in PuTTY?",
       "anchor": ""
     },
     {
-      "question": "putty no supported authentication methods publickey gssapi-keyex keyboard-interactive",
+      "question": "PuTTY stopped authenticating after I changed the default font size",
       "anchor": ""
     },
     {
-      "question": "how to reset putty default settings via regedit",
+      "question": "Why does PuTTY keep defaulting to the last server I edited settings on?",
       "anchor": ""
     },
     {
-      "question": "putty saved settings broke ssh can't connect any host anymore",
+      "question": "How do I clear the saved default session that PuTTY keeps loading instead of my chosen host?",
       "anchor": ""
     },
     {
-      "question": "putty gssapi-with-mic keyboard-interactive fatal error fix",
+      "question": "No supported authentication methods available on every PuTTY host, not just one",
       "anchor": ""
     },
     {
-      "question": "putty settings changed now authentication fails all servers",
+      "question": "How can I reset PuTTY's defaults by editing the Windows registry?",
       "anchor": ""
     },
     {
-      "question": "regedit putty authentication methods fix",
+      "question": "What does saving PuTTY settings as the default do to the host it connects to next time?",
       "anchor": ""
     }
   ]

@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:57:15.918Z",
+  "generated": "2026-12-28T17:17:17.589Z",
+  "durationMs": 57927,
   "source": "index.md",
   "sourceHash": "a5e22b15daf601387d245e6be4dd393fdc46c0d6",
-  "durationMs": 30795,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:21:23.690Z",
-    "articleHash": "4574b6452f953423467356b60ccbfea9c69466ef",
-    "questionsHash": "b55f1abcc2622c61",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "self-hosted survey tool docker quick start",
-      "anchor": "limesurvey-running-in-two-minutes"
-    },
-    {
-      "question": "LimeSurvey docker compose minimal setup port 8080",
-      "anchor": "lets-play"
-    },
-    {
-      "question": "why does LimeSurvey container fail to connect to MySQL in docker compose",
-      "anchor": "lets-play"
-    },
-    {
-      "question": "LimeSurvey default admin credentials docker",
-      "anchor": "first-login"
-    },
-    {
-      "question": "LimeSurvey docker volumes persist surveys across restarts",
-      "anchor": "using-volumes"
-    },
-    {
-      "question": "pin LimeSurvey old version MySQL 5.7 docker compose",
-      "anchor": "download-an-old-version"
-    },
-    {
-      "question": "LimeSurvey docker compose complete guide setup persistence versions",
+      "question": "Docker LimeSurvey sandbox to test features without a real installation",
       "anchor": ""
     },
     {
-      "question": "docker compose limesurvey mysql condition service_healthy",
+      "question": "Can I run a full LimeSurvey installation with nothing installed except Docker?",
+      "anchor": "limesurvey-running-in-two-minutes"
+    },
+    {
+      "question": "How to start LimeSurvey and MySQL together with Docker Compose?",
       "anchor": "lets-play"
     },
     {
-      "question": "how to keep LimeSurvey surveys from being wiped when I stop docker containers",
+      "question": "LimeSurvey container failing to connect to MySQL on first Docker Compose startup",
+      "anchor": "lets-play"
+    },
+    {
+      "question": "How to check the container logs to know if LimeSurvey finished initializing?",
+      "anchor": "lets-play"
+    },
+    {
+      "question": "How to verify both containers started after launching LimeSurvey with Docker Compose?",
+      "anchor": "lets-play"
+    },
+    {
+      "question": "What are the default admin login credentials for a fresh Docker Compose LimeSurvey install?",
+      "anchor": "first-login"
+    },
+    {
+      "question": "How to persist LimeSurvey surveys and configuration across container restarts with Docker volumes?",
       "anchor": "using-volumes"
     },
     {
-      "question": "how to reproduce an old LimeSurvey production setup locally with docker",
+      "question": "pin an older LimeSurvey version in Docker Compose",
+      "anchor": "download-an-old-version"
+    },
+    {
+      "question": "How to pin MySQL to a specific version to reproduce a legacy LimeSurvey production environment locally?",
+      "anchor": "download-an-old-version"
+    },
+    {
+      "question": "Is an end-of-life MySQL version safe to use with LimeSurvey in production, or only for local reproduction?",
       "anchor": "download-an-old-version"
     }
   ]

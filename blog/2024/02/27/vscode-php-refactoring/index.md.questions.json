@@ -1,64 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:07:55.660Z",
+  "generated": "2026-12-28T17:04:33.851Z",
+  "durationMs": 57283,
   "source": "index.md",
   "sourceHash": "6c3789dbf698e1d3e962cc6d5ac2f90f0b16e470",
-  "durationMs": 30711,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:31:12.569Z",
-    "articleHash": "43b070a5c9b21045ae45be660a1fa29ec72f3858",
-    "questionsHash": "11b0052a63fc98df",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "free PHP refactoring extension VSCode",
+      "question": "free PHP refactoring extensions for VSCode",
       "anchor": ""
     },
     {
-      "question": "PHP refactoring sample project two files setup",
+      "question": "How do I create the sample PHP files for the refactoring demo on Linux?",
       "anchor": "create-sample-files"
     },
     {
-      "question": "docker run php:8.2 volume mount local project",
+      "question": "run the sample PHP example with Docker from the console",
       "anchor": "run-the-example"
     },
     {
-      "question": "PHP Refactor Tool extension install VSCode",
+      "question": "How do I install the PHP Refactor Tool extension in VSCode?",
       "anchor": "refactoring"
     },
     {
-      "question": "F2 rename PHP method updates all usages across files",
+      "question": "How to rename a PHP symbol so every usage in other files updates automatically?",
       "anchor": "rename-a-symbol"
     },
     {
-      "question": "rename PHP class in VSCode file name changes too",
+      "question": "Does renaming a PHP class in VSCode also rename its file and update usages elsewhere?",
       "anchor": "rename-a-class"
     },
     {
-      "question": "why renaming PHP file from VSCode Explorer doesn't update code",
+      "question": "Why doesn't renaming a PHP file in the Explorer update the class name in the code?",
       "anchor": "rename-a-class"
     },
     {
-      "question": "extract PHP code block into new method VSCode",
+      "question": "How to extract a block of code from a long PHP function into a new method?",
       "anchor": "extract-to-a-new-method"
     },
     {
-      "question": "PHP extract method automatic parameter detection local variables",
+      "question": "extract method VSCode local variables become parameters",
       "anchor": "extract-to-a-new-method"
     },
     {
-      "question": "other PHP refactoring tools for VSCode",
+      "question": "Automatic whole-codebase PHP refactoring with Rector",
       "anchor": "other-extensions"
-    },
-    {
-      "question": "how to refactor PHP code in VSCode without breaking cross-file references",
-      "anchor": "rename-a-symbol"
     }
   ]
 }

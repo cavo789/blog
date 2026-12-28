@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:41:38.901Z",
+  "generated": "2026-12-28T16:28:29.764Z",
+  "durationMs": 40207,
   "source": "index.md",
   "sourceHash": "f815b2d32803c738ef5e5bd1e7b330e6729e612e",
-  "durationMs": 19470,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:02:07.635Z",
-    "articleHash": "43dc26a8fa365be9ebe21cfb570850610f08051e",
-    "questionsHash": "23c90cbdd62dc789",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
   "questions": [
     {
-      "question": "outlook vba save selected emails as pdf",
+      "question": "save multiple Outlook emails as PDF files on hard drive",
       "anchor": ""
     },
     {
-      "question": "macro to export multiple outlook emails to pdf archive",
+      "question": "how to archive Outlook emails as PDFs in case my mail server fails?",
+      "anchor": ""
+    },
+    {
+      "question": "what happens step by step when I run the macro to save selected emails as PDF?",
       "anchor": "result"
     },
     {
-      "question": "one-click vba button save outlook email as pdf",
-      "anchor": "installation-steps"
+      "question": "does the macro ask for confirmation before exporting the selected emails?",
+      "anchor": "result"
     },
     {
-      "question": "outlook vba pdf macro requires word installed",
+      "question": "does this Outlook PDF macro work with Office online?",
       "anchor": "prerequisites"
     },
     {
-      "question": "does outlook vba save pdf work with office online",
+      "question": "do I need both Outlook and Word installed to use the VBA PDF macro?",
       "anchor": "prerequisites"
     },
     {
-      "question": "add vba macro to outlook ribbon custom button",
+      "question": "how to install the VBA macro to save Outlook emails as PDF?",
       "anchor": "installation-steps"
     },
     {
-      "question": "how to paste vba code into outlook editor and add to toolbar",
+      "question": "add VBA macro to Outlook Ribbon as a custom button in a new group",
       "anchor": "installation-steps"
     },
     {
-      "question": "outlook vba save pdf folder picker dialog",
+      "question": "how do I choose the folder where the exported PDFs are saved?",
       "anchor": "the-folder-and-naming-dialogs"
     },
     {
-      "question": "name pdf file from email subject outlook macro",
-      "anchor": "result"
-    },
-    {
-      "question": "outlook vba delete email after saving as pdf",
-      "anchor": "result"
+      "question": "can I name each PDF manually or use the email subject instead?",
+      "anchor": "the-folder-and-naming-dialogs"
     }
   ]
 }

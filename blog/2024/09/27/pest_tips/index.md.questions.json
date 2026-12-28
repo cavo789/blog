@@ -1,68 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:00:38.241Z",
+  "generated": "2026-12-28T16:08:29.793Z",
+  "durationMs": 44687,
   "source": "index.md",
   "sourceHash": "1b8f43eaf36302edd09da3307659d326dc22337f",
-  "durationMs": 35524,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:18:27.502Z",
-    "articleHash": "b4faf705f3668f72ae298d22a54814e3907f61b6",
-    "questionsHash": "fad4c95fa8d59b94",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "pest php expect syntax unit testing",
-      "anchor": "expectations"
+      "question": "Is Pest a PHPUnit replacement or just a wrapper around it?",
+      "anchor": ""
     },
     {
-      "question": "how to add pest to an existing php project with composer",
+      "question": "install Pest in a PHP project and run tests",
       "anchor": "installation"
     },
     {
-      "question": "pest assertions $this assertSame phpunit",
-      "anchor": "assertions"
-    },
-    {
-      "question": "pest expect toBe vs toEqual strict type check",
+      "question": "Pest toBe vs toEqual — which one also checks the data type?",
       "anchor": "our-first-tests"
     },
     {
-      "question": "pest php shared dataset multiple parameters",
+      "question": "how to write Pest expectations in a natural, sentence-like style",
+      "anchor": "expectations"
+    },
+    {
+      "question": "run the same Pest test with multiple data sets and share a dataset between test files",
       "anchor": "using-datasets"
     },
     {
-      "question": "can I run my existing phpunit test class inside pest without rewriting it",
+      "question": "Can I reuse my existing PHPUnit test cases in Pest without changing them?",
       "anchor": "reuse-phpunit-tests-cases-without-changes"
     },
     {
-      "question": "pest architectural test enforce no validation in controller",
+      "question": "enforce architecture rules in Pest, like keeping validation out of controllers",
       "anchor": "architectural-tests"
     },
     {
-      "question": "pest php snapshot testing",
+      "question": "how to use snapshot testing in Pest",
       "anchor": "taking-snapshots"
     },
     {
-      "question": "pest dump variable in test like dd",
-      "anchor": "dump-and-die"
-    },
-    {
-      "question": "pest laravel plugin install",
-      "anchor": "laravel-plugin"
-    },
-    {
-      "question": "better pest vscode autocomplete extension",
+      "question": "get Pest autocomplete working in VS Code",
       "anchor": "visual-studio-code-add-on"
     },
     {
-      "question": "migrate phpunit tests to pest",
-      "anchor": "convert-from-phpunit"
+      "question": "convert existing PHPUnit tests to Pest",
+      "anchor": "convert-from-phpunit-to-pest"
     }
   ]
 }

@@ -1,64 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:57:33.265Z",
+  "generated": "2026-12-28T16:11:23.066Z",
+  "durationMs": 59029,
   "source": "index.md",
   "sourceHash": "431baffa04765a49095082b2e46ef4fdd6ca829b",
-  "durationMs": 34339,
-  "rejected": [
-    {
-      "question": "docker full desktop environment lubuntu",
-      "anchor": "conclusion",
-      "reason": "not answered: Only links to another blog post; no lubuntu instructions here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:16:00.674Z",
-    "articleHash": "3337e8abde1abc71356725d4d175c8a72bc355ca",
-    "questionsHash": "8ad2345d7871b9d3",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "docker run GUI app as native window on host",
+      "question": "can you run Firefox, Chrome and GIMP inside Docker containers as native windows on the host?",
       "anchor": ""
     },
     {
-      "question": "xeyes docker container demo",
-      "anchor": "creating-our-own-xeyes-docker-image"
+      "question": "build my own Docker images for Linux GUI apps from scratch",
+      "anchor": ""
     },
     {
-      "question": "xhost +local:docker X11 socket mount",
+      "question": "is xeyes the simplest example of a GUI running entirely inside a Docker container?",
+      "anchor": "a-first-look"
+    },
+    {
+      "question": "what has to be shared between the host and the container for an X11 app to draw on the host display?",
       "anchor": "why-it-works"
     },
     {
-      "question": "dockerfile xeyes build DISPLAY environment variable",
+      "question": "how to create a Dockerfile for xeyes and build it into a Docker image?",
       "anchor": "creating-our-own-xeyes-docker-image"
     },
     {
-      "question": "docker firefox debian windowed application",
+      "question": "how to grant Docker containers permission to connect to the host X server?",
+      "anchor": "creating-our-own-xeyes-docker-image"
+    },
+    {
+      "question": "how to build a custom Firefox Docker image for Linux?",
       "anchor": "creating-our-own-firefox-docker-image"
     },
     {
-      "question": "run google chrome in docker container gui",
+      "question": "run Linux Firefox in Docker as a window on Windows 11 with WSL2",
+      "anchor": "creating-our-own-firefox-docker-image"
+    },
+    {
+      "question": "chrome docker image that opens as a GUI window",
       "anchor": "creating-our-own-chrome-docker-image"
     },
     {
-      "question": "docker gimp linux build image run",
+      "question": "how to create my own GIMP Docker image?",
       "anchor": "creating-our-own-gimp-docker-image"
     },
     {
-      "question": "docker container X server connection refused fix",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "docker gui app windows host WSL2",
-      "anchor": "creating-our-own-firefox-docker-image"
+      "question": "if a single GUI app in Docker isn't enough, how do I run a whole lubuntu desktop instead?",
+      "anchor": "conclusion"
     }
   ]
 }

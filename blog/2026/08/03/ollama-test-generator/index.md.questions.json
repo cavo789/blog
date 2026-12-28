@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T08:54:21.523Z",
-  "durationMs": 47507,
+  "generated": "2026-12-28T14:03:00.755Z",
+  "durationMs": 50275,
   "source": "index.md",
   "sourceHash": "067566de542fea8654b47672a55f2a5f58fca28f",
   "questions": [
     {
-      "question": "How can I turn a local Ollama model into an on-demand unit test generator without leaving my terminal?",
+      "question": "local Ollama unit test generator for Bash, PHP and Python files in the terminal",
       "anchor": ""
     },
     {
-      "question": "What full Bats suite does ai-test generate for the example script that asks for a name and a language?",
+      "question": "Can I review a generated Bats, Pest, or Pytest suite and confirm before ai-test saves it and runs it?",
       "anchor": "what-ai-test-does-for-you"
     },
     {
-      "question": "Why does ai-test compute the test file destination before prompting Ollama instead of letting the model guess the path?",
+      "question": "How does ai-test know whether a file needs Bats, Pest, or Pytest?",
       "anchor": "why-it-works"
     },
     {
-      "question": "ai-test zsh install jq bat batcat Docker",
+      "question": "What do I need set up in zsh for ai-test besides a reachable Ollama server?",
       "anchor": "installing-it"
     },
     {
-      "question": "Which Ollama model role answers ai-test by default, and how does the reasoning setting change how hard it thinks?",
+      "question": "ai-test quick answers vs reasoning model, how to pick which one responds",
       "anchor": "model-and-reasoning"
     },
     {
-      "question": "What does the single `ai` entry point do in the Ollama daily use series, and where does ai-test fit in it?",
+      "question": "How do I call ai-test through the shared `ai` entry point?",
       "anchor": "one-entry-point-ai"
     },
     {
-      "question": "When I point ai-test at a real script with partial coverage, how does it detect existing tests and print only the missing cases?",
+      "question": "If my script already has some tests, will ai-test duplicate them or only generate the missing cases?",
       "anchor": "a-real-script-and-the-gaps-it-fills"
     },
     {
-      "question": "same ai-test command PHP Pest Python Pytest Bash Bats",
+      "question": "Does the same ai-test command generate Pest tests for PHP and Pytest tests for Python?",
       "anchor": "the-same-command-in-php-and-in-python"
     },
     {
-      "question": "Where does ai-test offer to save the generated test file so each framework expects it there?",
+      "question": "Where does ai-test put the generated test file so the framework picks it up?",
       "anchor": "where-the-file-gets-saved"
     },
     {
-      "question": "How does ai-test run the generated suite in a throw-away Docker container without installing Bats, Pest, or Pytest?",
+      "question": "How can I run a generated test suite without installing Bats, Pest, or Pytest on my machine?",
       "anchor": "running-the-suite-without-installing-a-test-runner"
     }
   ]

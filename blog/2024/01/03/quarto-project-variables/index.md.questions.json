@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:41:49.786Z",
+  "generated": "2026-12-28T17:36:16.511Z",
+  "durationMs": 45020,
   "source": "index.md",
   "sourceHash": "0cba5eb406d5651c081ce39da4037d0d84b2fad5",
-  "durationMs": 20995,
-  "rejected": [
-    {
-      "question": "quarto variables not enough when repeating whole page structure",
-      "anchor": "conclusion",
-      "reason": "not answered: Mustache solution is in a linked article, not here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:07:34.740Z",
-    "articleHash": "cdda9f0c85f77258e98e5ca7f04e9a49ecc5422c",
-    "questionsHash": "ec22bf8d696f842e",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "quarto avoid hardcoding IP addresses and paths in documentation",
+      "question": "How to avoid hardcoding server IPs, paths and emails in long Quarto documentation?",
       "anchor": ""
     },
     {
-      "question": "how to reference the same server config value across multiple quarto markdown pages",
+      "question": "How does changing one variable update every Quarto page after re-rendering?",
       "anchor": "what-quarto-variables-do-for-you"
     },
     {
-      "question": "quarto variables short code syntax {{< >}}",
+      "question": "Quarto variables for version number and support email in one place",
       "anchor": "what-quarto-variables-do-for-you"
     },
     {
-      "question": "quarto replace hardcoded email address with a variable in rendered output",
-      "anchor": "what-quarto-variables-do-for-you"
-    },
-    {
-      "question": "quarto.yml _variables.yml external yaml file setup",
+      "question": "How to set up Quarto to pull values from an external YAML file into markdown?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "how to configure a quarto project to load key-value variables from a separate yaml file",
+      "question": "How to reference an external variable in Quarto text versus in document metadata?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "quarto read environment variables docker --env-file",
+      "question": "Does a Quarto project config file need content to use variables?",
+      "anchor": "setting-it-up"
+    },
+    {
+      "question": "How to use environment variables in Quarto instead of a YAML variables file?",
       "anchor": "environment-variables"
     },
     {
-      "question": "pass .env file into quarto container so docs can use the same values as my app",
+      "question": "Loading environment variables into Quarto running in Docker",
       "anchor": "environment-variables"
     },
     {
-      "question": "quarto variables vs mustache templating which one to use",
+      "question": "Can Quarto docs reuse the same environment values as a Laravel application?",
+      "anchor": "environment-variables"
+    },
+    {
+      "question": "When are Quarto variables not enough and Mustache templating needed instead?",
       "anchor": "conclusion"
     }
   ]

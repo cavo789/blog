@@ -1,67 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:31:57.581Z",
+  "generated": "2026-12-28T16:38:17.279Z",
+  "durationMs": 53972,
   "source": "index.md",
   "sourceHash": "32551b11d06886c65312a076d7ca7272354d636a",
-  "durationMs": 32263,
-  "rejected": [
-    {
-      "question": "bash tee vs while read for live logging",
-      "anchor": "result",
-      "reason": "not answered: Article never mentions tee or compares it to while read.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:53:44.188Z",
-    "articleHash": "60ba356f744ccbc24cf79389200e15fb30331178",
-    "questionsHash": "608e5784b2503799",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 6
-  },
   "questions": [
     {
-      "question": "bash command output to console and log file at same time",
+      "question": "bash command output to both console and log file at the same time",
+      "anchor": ""
+    },
+    {
+      "question": "How can I keep a long-running Bash script from looking stuck by showing its progress on screen while it runs?",
+      "anchor": ""
+    },
+    {
+      "question": "How to log Bash output to a file for debugging a cron job without losing the live console output?",
+      "anchor": ""
+    },
+    {
+      "question": "bash print output line by line to screen and append to log file in real time",
+      "anchor": ""
+    },
+    {
+      "question": "What should the result look like when the same Bash output appears live on the console and in the log file?",
+      "anchor": "result"
+    },
+    {
+      "question": "How can I tell the console and log file outputs happen at the same time rather than one after the other?",
+      "anchor": "result"
+    },
+    {
+      "question": "Can this Bash console-and-log approach be used for any long-running command, not just the demo file listing?",
+      "anchor": "result"
+    },
+    {
+      "question": "Why does handling output line by line avoid buffering everything and dumping it on the console at the end?",
       "anchor": "why-it-works"
     },
     {
-      "question": "bash long running command show progress on screen and log",
+      "question": "What happens to each line of output immediately, before the next line comes out?",
       "anchor": "why-it-works"
     },
     {
-      "question": "bash script cron log file and console output together",
+      "question": "Why is redirecting all output to a file first and then displaying the whole log on screen a bad idea for long commands?",
       "anchor": "why-it-works"
     },
     {
-      "question": "echo bash output to both terminal and logfile simultaneously",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "bash script shows output only after command finishes how to fix",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "real-time line by line bash output to screen and file",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "while read loop bash echo and append file each line",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "why does my bash redirect buffer output until end",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "bash pipe to while loop line by line no buffering",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "bash while read -r line echo append logfile",
+      "question": "When is a progress bar better than a wall of scrolling output for showing a Bash script is still working?",
       "anchor": "why-it-works"
     }
   ]

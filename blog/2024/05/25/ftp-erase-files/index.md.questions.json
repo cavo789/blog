@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:35:46.166Z",
+  "generated": "2026-12-28T16:34:17.197Z",
+  "durationMs": 60427,
   "source": "index.md",
   "sourceHash": "c84c47a5b4e0509ae7abf0bc79aa689e671f6a93",
-  "durationMs": 24071,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:57:00.633Z",
-    "articleHash": "ba73b4434190ba356323e75c63a613a7bfbec744",
-    "questionsHash": "8efedbaab733ac1b",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "delete all files via ftp slow alternative",
+      "question": "FTP deleting a whole website folder takes dozens of minutes — faster way?",
       "anchor": ""
     },
     {
-      "question": "php script delete entire folder from browser",
+      "question": "How quickly can I delete a large folder with SSH compared to using an FTP client?",
       "anchor": ""
     },
     {
-      "question": "how to wipe a website directory without ssh",
+      "question": "no SSH access — how to remove an entire website folder fast?",
       "anchor": ""
     },
     {
-      "question": "upload php file then run in browser to delete folder",
+      "question": "Afraid of making mistakes with SSH commands, how else can I wipe a website folder?",
       "anchor": ""
     },
     {
-      "question": "delete folder in seconds instead of minutes ftp",
+      "question": "How do I upload a script file into the target website folder using only an FTP client?",
       "anchor": ""
     },
     {
-      "question": "self executing php script delete directory",
+      "question": "How to run a folder wipe just by opening it in a browser after uploading via FTP?",
       "anchor": ""
     },
     {
-      "question": "how to empty a web root folder quickly",
+      "question": "Does the wipe script ask for confirmation before deleting everything?",
       "anchor": ""
     },
     {
-      "question": "php script delete everything in folder no confirmation",
+      "question": "Does it back up the files first before removing the whole folder?",
       "anchor": ""
     },
     {
-      "question": "alternative to rm -rf without ssh access",
+      "question": "How long until the folder is completely empty after the script starts?",
       "anchor": ""
     },
     {
-      "question": "how to run a php script via url to clean up server files",
+      "question": "Do I need to delete the wipe script from the server after it's finished?",
+      "anchor": ""
+    },
+    {
+      "question": "Is the script self-deleting once it has wiped the folder?",
       "anchor": ""
     }
   ]

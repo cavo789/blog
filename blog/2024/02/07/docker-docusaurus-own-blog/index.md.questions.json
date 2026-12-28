@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:00:07.071Z",
+  "generated": "2026-12-28T17:13:51.954Z",
+  "durationMs": 76727,
   "source": "index.md",
   "sourceHash": "9e2a6c2b22b9b8b92c9231ae6973e65778318b54",
-  "durationMs": 38848,
-  "rejected": [
-    {
-      "question": "where to put favicon logo in docusaurus docker static folder",
-      "anchor": "the-static-folder",
-      "reason": "not answered: Article shows favicon as URL in config, never says put it in static/",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:24:37.123Z",
-    "articleHash": "6d57aca5be77c4fc78b1beb2cd6701ce8b2d1b93",
-    "questionsHash": "aa792670e94a7ef8",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "docusaurus docker customize blog files without rebuild",
+      "question": "How do I customize a Docusaurus blog that's already running in Docker?",
       "anchor": ""
     },
     {
-      "question": "how to edit docusaurus config from host when running in docker container",
+      "question": "How do I change the \"My Site\" text shown in the top-left of my blog?",
       "anchor": "customize-the-name-title-icons-and-url-of-your-site"
     },
     {
-      "question": "change docusaurus site title favicon navbar docker",
+      "question": "docusaurus docker change favicon and logo icon",
       "anchor": "customize-the-name-title-icons-and-url-of-your-site"
     },
     {
-      "question": "docusaurus.config.js docker cp volume mount site branding",
+      "question": "How do I change the URL my self-hosted Docusaurus blog is served from?",
       "anchor": "customize-the-name-title-icons-and-url-of-your-site"
     },
     {
-      "question": "docusaurus src/pages folder structure custom routes",
+      "question": "How do I get the main Docusaurus config file onto my disk and mount it back into the container so edits sync both ways?",
+      "anchor": "customize-the-name-title-icons-and-url-of-your-site"
+    },
+    {
+      "question": "How do I edit the homepage of my Dockerized Docusaurus blog?",
       "anchor": "the-srcpages-folder"
     },
     {
-      "question": "how to create a custom about page in docusaurus with docker",
+      "question": "How to create a new page and add a link to it in the navigation bar?",
       "anchor": "the-srcpages-folder"
     },
     {
-      "question": "docusaurus static folder docker volume mount assets",
+      "question": "Where do I put images and other static files for a Docusaurus blog running in Docker?",
       "anchor": "the-static-folder"
     },
     {
-      "question": "docusaurus docker copy file from container mount volume edit",
-      "anchor": "customize-the-name-title-icons-and-url-of-your-site"
+      "question": "How do I bring the static folder onto my host so I can add new files to my Dockerized Docusaurus blog?",
+      "anchor": "the-static-folder"
     },
     {
-      "question": "docusaurus docker blog customization complete workflow",
+      "question": "I've customized the config, pages and static files — what are the next steps for packaging or deploying my Docusaurus Docker blog?",
       "anchor": "you-now-have-the-basics"
     }
   ]

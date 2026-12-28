@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T10:27:30.550Z",
-  "durationMs": 40755,
+  "generated": "2026-12-28T17:37:11.139Z",
+  "durationMs": 44593,
   "source": "index.md",
   "sourceHash": "1316a12866e18326fa811c0edad29c7515f7ff4c",
   "questions": [
     {
-      "question": "try Powerlevel10k safely in Docker before installing it on my Linux or WSL machine",
+      "question": "How can I test Powerlevel10k on Linux or WSL without installing it on my real machine?",
       "anchor": ""
     },
     {
-      "question": "What does the Powerlevel10k prompt display on the left and right after the wizard runs?",
+      "question": "Powerlevel10k prompt left side: current folder, git branch, modified files",
       "anchor": "what-powerlevel10k-looks-like"
     },
     {
-      "question": "How does Powerlevel10k show the current git branch and a modified uncommitted file?",
+      "question": "How do I see the previous command's success, my user, and the finish time on the right side of the prompt?",
       "anchor": "what-powerlevel10k-looks-like"
     },
     {
-      "question": "Alpine Docker one-liner for Powerlevel10k from the official README",
+      "question": "How do I start the Powerlevel10k config wizard inside an Alpine Docker container?",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "What does the single test command install and download inside the container before starting the wizard?",
+      "question": "Will exiting the test container leave any installed binaries or files on my disk?",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "Why does nothing remain on disk after I exit the Powerlevel10k sandbox container?",
+      "question": "Alpine Docker image size for testing Powerlevel10k",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "Does Powerlevel10k display how long a command took and flag failures with a red exit code?",
+      "question": "Does Powerlevel10k show how long the last command took and the error code when it fails?",
       "anchor": "why-i-kept-it"
     },
     {
-      "question": "How does Powerlevel10k help me tell at a glance whether I'm working locally or inside a Docker container?",
+      "question": "Is Powerlevel10k still under active development, or should I look at an actively developed alternative?",
       "anchor": "why-i-kept-it"
     },
     {
-      "question": "Is Powerlevel10k still getting updates, or should I switch to Starship instead?",
+      "question": "Powerlevel10k with Windows Terminal on WSL",
       "anchor": "why-i-kept-it"
     },
     {
-      "question": "How do I do a real on-disk Powerlevel10k install after testing it, starting with Oh-My-Zsh?",
+      "question": "What should I install first for a real on-disk Powerlevel10k setup after testing it?",
       "anchor": "conclusion"
     }
   ]

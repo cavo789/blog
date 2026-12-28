@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:53:02.186Z",
+  "generated": "2026-12-28T17:22:12.156Z",
+  "durationMs": 86064,
   "source": "index.md",
   "sourceHash": "9ae62c4cb00a77ef51330ee16b25511556cb659a",
-  "durationMs": 26371,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:17:54.381Z",
-    "articleHash": "37cffdab76e3f53bdaf53ee8e168cfe94e481f9b",
-    "questionsHash": "432ee32e428eb023",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "batch update .env file multiple servers bash",
+      "question": "How do I make sure I don't forget a .env setting when deploying to several servers?",
       "anchor": ""
     },
     {
-      "question": "stop manually editing env files for deployment",
+      "question": "debug on test but off in production, different DB credentials per server — how to handle .env differences?",
+      "anchor": ""
+    },
+    {
+      "question": "What does updateEnv do for me that opening an editor doesn't?",
       "anchor": "what-updateenv-does-for-you"
     },
     {
-      "question": "bash function set multiple env vars at once show UPDATED ADDED status",
+      "question": "updated vs added — how to tell from the output what changed?",
       "anchor": "what-updateenv-does-for-you"
     },
     {
-      "question": "sed anchor variable name start of line so it doesn't match a longer name",
+      "question": "Why might updating one .env variable accidentally change a different variable with a similar name?",
       "anchor": "why-it-works"
     },
     {
-      "question": "sed in-place replace or append line if missing env file",
+      "question": "How do I verify a .env update actually took effect in the file?",
       "anchor": "why-it-works"
     },
     {
-      "question": "bash subshell sed update or append env variable value",
+      "question": "Can I paste a reusable bash function into my console to update .env variables and have it clean up after itself?",
       "anchor": "the-function"
     },
     {
-      "question": "env file function skip adding variable if not already present",
+      "question": "sample .env file to test the update function before real servers",
+      "anchor": "the-function"
+    },
+    {
+      "question": "How do I stop a batch update from adding variables that aren't already in the .env file?",
       "anchor": "adding-a-skip-boolean"
     },
     {
-      "question": "updateEnv skip boolean fourth argument bash",
+      "question": "How do I tell from the output that a variable was deliberately skipped?",
       "anchor": "adding-a-skip-boolean"
     },
     {
-      "question": "git clone then batch set environment variables per server bash",
-      "anchor": "conclusion"
-    },
-    {
-      "question": "one list of env calls per environment after clone deployment",
+      "question": "How do I reuse one saved list of .env updates per environment right after cloning for a fresh deployment?",
       "anchor": "conclusion"
     }
   ]

@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:02:20.692Z",
+  "generated": "2026-12-28T16:06:35.078Z",
+  "durationMs": 85971,
   "source": "index.md",
   "sourceHash": "0986d92b943b95b535a688d28fa7be7d7f6dcd0a",
-  "durationMs": 25480,
-  "rejected": [
-    {
-      "question": "how long will 1000 parallel bash jobs take with 32 cores",
-      "anchor": "how-many-seconds-would-i-have-waited",
-      "reason": "not answered: Article shows 10 and 50 jobs only; no 1000-job calculation given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:20:02.722Z",
-    "articleHash": "c021acd9b131ffd2aa5cb3a82f03c4619a13081d",
-    "questionsHash": "b82db89c1d8af78a",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 6
-  },
   "questions": [
     {
-      "question": "bash run multiple functions concurrently in a loop",
+      "question": "How do I parallelize a Bash script that reads a CSV and makes one POST API call per line to upload a PDF?",
+      "anchor": ""
+    },
+    {
+      "question": "bash loop calling a sleep function one after another, too slow — parallel alternative?",
+      "anchor": ""
+    },
+    {
+      "question": "How can I start the same Bash function again before the previous run has finished?",
       "anchor": "now-the-optimized-version"
     },
     {
-      "question": "parallelize sequential API calls in bash script",
+      "question": "how many concurrent bash jobs based on CPU count",
       "anchor": "now-the-optimized-version"
     },
     {
-      "question": "reduce execution time bash loop calling external API",
+      "question": "How do I cap concurrent API uploads in Bash so I don't exceed a rate limit and get blocked?",
       "anchor": "now-the-optimized-version"
     },
     {
-      "question": "how to limit concurrent jobs in bash using nproc",
-      "anchor": "now-the-optimized-version"
+      "question": "launching 1000 bash background jobs at once freezing the machine — how to avoid?",
+      "anchor": "in-depth"
     },
     {
-      "question": "bash background process with & and cap at CPU core count",
-      "anchor": "now-the-optimized-version"
+      "question": "How do I track background jobs in Bash and stop launching new ones once I've hit my concurrency limit?",
+      "anchor": "in-depth"
     },
     {
-      "question": "bash store $! in array and wait on all pids",
-      "anchor": "now-the-optimized-version"
+      "question": "How do I make sure every background job started in a loop has finished before the script exits?",
+      "anchor": "in-depth"
     },
     {
-      "question": "how to throttle concurrent bash processes with pid array",
-      "anchor": "now-the-optimized-version"
+      "question": "How do I measure elapsed time in seconds to compare sequential vs parallel bash loop?",
+      "anchor": "how-many-seconds-would-i-have-waited"
     },
     {
-      "question": "bash check how many background jobs still running before starting next",
-      "anchor": "now-the-optimized-version"
-    },
-    {
-      "question": "calculate expected time savings running N jobs in parallel bash",
+      "question": "how many pauses needed in a throttled bash loop before starting the next batch?",
       "anchor": "how-many-seconds-would-i-have-waited"
     }
   ]

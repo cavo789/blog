@@ -1,67 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:48:04.932Z",
+  "generated": "2026-12-28T15:23:50.066Z",
+  "durationMs": 39984,
   "source": "index.md",
   "sourceHash": "e9afd986a4ff27a082e849b0d23c69dc5cd14153",
-  "durationMs": 24373,
-  "rejected": [
-    {
-      "question": "Oracle REST Data Services vs PostgREST",
-      "anchor": "further-reading",
-      "reason": "not answered: Only a passing mention linking to a separate PostgREST article; no comparison provided.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:53:45.187Z",
-    "articleHash": "ad399efbc29bd9571a2823a5f74fdcabbf99e74f",
-    "questionsHash": "522556dd337d704a",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "expose Oracle database tables as REST JSON API",
+      "question": "ords docker expose oracle hr tables as json api",
       "anchor": ""
     },
     {
-      "question": "what prerequisites before deploying ORDS Docker container",
+      "question": "What Oracle Database Docker container setup is required before setting up ORDS?",
       "anchor": "some-prerequisites"
     },
     {
-      "question": "docker pull container-registry.oracle.com ords-developer",
+      "question": "How to download the official ORDS Docker image without credentials?",
       "anchor": "download-a-docker-image-for-oracle-rest-data-services"
     },
     {
-      "question": "ORDS container setup step by step",
+      "question": "ords container setup steps after pulling the image",
       "anchor": "create-an-oracle-ords-container"
     },
     {
-      "question": "ORDS docker volume secrets configuration",
+      "question": "How to create a Docker volume for ORDS configuration files?",
       "anchor": "create-a-volume-for-the-ords-configuration"
     },
     {
-      "question": "ORDS CONN_STRING connection string PDB format",
+      "question": "How to configure the ORDS connection string file so it connects to the Oracle database container?",
       "anchor": "configure-the-connection-string"
     },
     {
-      "question": "docker run ORDS without APEX port 8181",
+      "question": "How to run the ORDS container without APEX on the same Docker network as the database?",
       "anchor": "create-the-container"
     },
     {
-      "question": "create Oracle user for ORDS REST schema access",
+      "question": "How to create a database user and REST-enable tables or views in SQL Developer for ORDS?",
       "anchor": "we-need-to-create-our-user-in-our-database"
     },
     {
-      "question": "ORDS REST API filter sort paginate query parameters",
+      "question": "How to filter and order ORDS endpoint results using querystring parameters?",
       "anchor": "using-paging-filtering-and-ordering-options-on-the-querystring-optional--skip-if-the-default-endpoint-is-enough"
     },
     {
-      "question": "ORDS Swagger OpenAPI documentation endpoint",
+      "question": "ords api pagination with url parameters",
+      "anchor": "using-paging-filtering-and-ordering-options-on-the-querystring-optional--skip-if-the-default-endpoint-is-enough"
+    },
+    {
+      "question": "How to open Swagger UI to explore the auto-generated ORDS OpenAPI endpoints?",
       "anchor": "swagger"
     }
   ]

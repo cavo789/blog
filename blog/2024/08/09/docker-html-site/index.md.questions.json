@@ -1,63 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:51:04.359Z",
+  "generated": "2026-12-28T16:17:10.618Z",
+  "durationMs": 30857,
   "source": "index.md",
   "sourceHash": "42372e27fc6895cdc5a7e83618bb7210a4ee53ab",
-  "durationMs": 22137,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:10:59.852Z",
-    "articleHash": "b57c63e34614821474ac848206d6e013282028d6",
-    "questionsHash": "b80a98ffeab95947",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "serve static html site locally docker one command no apache install",
+      "question": "how to serve a static HTML site locally without installing Apache or Nginx",
+      "anchor": ""
+    },
+    {
+      "question": "Docker alternative to WAMP and EasyPHP for previewing local HTML on Windows",
+      "anchor": ""
+    },
+    {
+      "question": "run static HTML site with one Docker command from its folder",
       "anchor": "result"
     },
     {
-      "question": "run html website from a folder without wamp or easyphp",
+      "question": "what URL do I browse to after starting the Docker container for my HTML site?",
       "anchor": "result"
     },
     {
-      "question": "docker run -v current folder localhost:80",
-      "anchor": "result"
-    },
-    {
-      "question": "how to browse to the local docker-served site after running the command",
-      "anchor": "result"
-    },
-    {
-      "question": "docker httpd image mount current directory as docroot",
+      "question": "how does Docker mount my current folder so Apache serves it immediately?",
       "anchor": "why-it-works"
     },
     {
-      "question": "does docker apache container respect .htaccess directives",
+      "question": "will my Apache .htaccess directives work with this Docker setup?",
       "anchor": "why-it-works"
     },
     {
-      "question": "why does docker apache serve files from a mounted folder immediately without config",
+      "question": "can this Docker Apache image serve PHP pages or only static HTML?",
       "anchor": "why-it-works"
     },
     {
-      "question": "download sample static website with curl in powershell",
+      "question": "where can I get a free demo static website to try this Docker setup?",
       "anchor": "dont-have-a-site-to-try-this-on-yet"
     },
     {
-      "question": "unzip file from command line powershell",
+      "question": "how to download a sample site zip and unzip it in PowerShell?",
       "anchor": "dont-have-a-site-to-try-this-on-yet"
     },
     {
-      "question": "docker remove container after serving static site cleanup",
+      "question": "how to clean up and remove the container when I'm done with the local site?",
       "anchor": "conclusion"
     },
     {
-      "question": "docker serve html folder no config no install throw away when done",
+      "question": "do I need to edit any config files to serve a different folder with Docker?",
       "anchor": "conclusion"
     }
   ]

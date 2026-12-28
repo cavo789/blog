@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-05T07:54:47.447Z",
-  "durationMs": 34793,
+  "generated": "2026-12-28T13:36:01.045Z",
+  "durationMs": 64921,
   "source": "index.md",
   "sourceHash": "d216901086081740fac85416df2952dffefe6ff8",
   "questions": [
     {
-      "question": "vscode devcontainer random name like serene_ganguly fix",
+      "question": "Why does VS Code give my devcontainer a random name like serene_ganguly instead of a project name?",
       "anchor": ""
     },
     {
-      "question": "why is my devcontainer alone in docker desktop with no group",
+      "question": "ungrouped devcontainer containers in Docker Desktop list",
       "anchor": ""
     },
     {
-      "question": "devcontainer.json runArgs pass docker create flags",
+      "question": "Can I pass extra Docker options when VS Code creates a devcontainer container?",
       "anchor": "the-two-lines"
     },
     {
-      "question": "devcontainer name conflict already in use second clone",
+      "question": "How do I give a devcontainer a stable name that stays the same after a rebuild?",
       "anchor": "--name-a-stable-container-name"
     },
     {
-      "question": "set fixed container name in devcontainer.json",
+      "question": "\"container name already in use\" when opening the same devcontainer project in two folders",
       "anchor": "--name-a-stable-container-name"
     },
     {
-      "question": "group devcontainer in docker desktop compose project label",
+      "question": "How do I group devcontainers by project in Docker Desktop?",
       "anchor": "--label-grouping-in-docker-desktop"
     },
     {
-      "question": "docker ps filter by compose project label",
+      "question": "How to stop all devcontainers of one project together from Docker Desktop?",
       "anchor": "--label-grouping-in-docker-desktop"
     },
     {
-      "question": "devcontainer -devcontainer suffix convention separate from services",
+      "question": "docker ps flat list vs grouped containers in Docker Desktop",
       "anchor": "--label-grouping-in-docker-desktop"
     },
     {
-      "question": "devcontainer uses compose.yaml set name and group",
+      "question": "If my devcontainer uses compose.yaml, how do I name and group its container?",
       "anchor": "and-if-my-devcontainer-uses-composeyaml"
     },
     {
-      "question": "devcontainer best practices name and label every new project",
+      "question": "What should I add by default to every new devcontainer for predictable names and grouping?",
       "anchor": "conclusion"
     }
   ]

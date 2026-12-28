@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:51:24.971Z",
+  "generated": "2026-12-28T14:18:21.273Z",
+  "durationMs": 50925,
   "source": "index.md",
   "sourceHash": "d4e9b47ec1f5b202dce983c2d86fe325a16f5c51",
-  "durationMs": 35838,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:45:26.611Z",
-    "articleHash": "c342c1f2a1d082683f321633b384b3c05a45b8a8",
-    "questionsHash": "ee814bf110321af6",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "minify css js without node docker bash",
+      "question": "How can I concatenate and minify CSS and JS files without a heavy Node.js toolchain or a bundler?",
       "anchor": ""
     },
     {
-      "question": "one command asset minification pipeline docker",
+      "question": "first run time including Docker image download for an asset minification pipeline",
       "anchor": "running-it"
     },
     {
-      "question": "why not use webpack for simple css minification no node",
+      "question": "Why run the minifier inside Docker instead of installing minification tools on the host machine?",
       "anchor": "why-this-approach"
     },
     {
-      "question": "bash concatenate files then docker minify workflow",
+      "question": "What steps does the pipeline take from reading the manifest to producing the minified files?",
       "anchor": "the-architecture"
     },
     {
-      "question": "yaml manifest define css js bundles target input files",
+      "question": "How do I define separate CSS and JS bundles, with an output name and a list of input files, in a YAML manifest?",
       "anchor": "1-the-configuration-manifestyaml"
     },
     {
-      "question": "build.sh yq parse yaml docker minifier",
+      "question": "reading a YAML manifest in Bash to gather files for each bundle",
       "anchor": "2-the-orchestrator-script-buildsh"
     },
     {
-      "question": "install yq docker minify assets prerequisites setup",
+      "question": "How can Bash hand off concatenated files to a Docker container for the actual minification?",
+      "anchor": "2-the-orchestrator-script-buildsh"
+    },
+    {
+      "question": "prerequisites for a Docker and Bash asset minification pipeline",
       "anchor": "3-how-to-run-it"
     },
     {
-      "question": "lightweight asset minification static site legacy php",
+      "question": "How do I create the example files, manifest and script and get the script ready to run?",
+      "anchor": "3-how-to-run-it"
+    },
+    {
+      "question": "Is a lightweight Bash, Docker and YAML pipeline a good fit for static sites or legacy PHP projects?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "reproducible css minification docker same output local ci",
-      "anchor": "why-this-approach"
-    },
-    {
-      "question": "go-based minifier docker faster than javascript tools",
-      "anchor": "why-this-approach"
     }
   ]
 }

@@ -1,65 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:26:23.226Z",
+  "generated": "2026-12-28T17:54:06.133Z",
+  "durationMs": 46358,
   "source": "index.md",
   "sourceHash": "1cc35680069f45971ed11e279b5796cdeb927e94",
-  "durationMs": 20209,
-  "rejected": [
-    {
-      "question": "markmap json configuration options inside the markdown document",
-      "anchor": "go-further",
-      "reason": "not answered: Only links to external docs; no options listed in article.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "markmap quarto more attractive rendering",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article; no Quarto instructions here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:54:23.267Z",
-    "articleHash": "32604c4a501c408944a04a7099719223c6a7675d",
-    "questionsHash": "2a8add5c16ddea37",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "convert markdown outline to interactive mind map docker no install",
+      "question": "How can I turn a plain text Markdown outline into an interactive mind map instead of drawing one manually?",
       "anchor": ""
     },
     {
-      "question": "turn plain text into zoomable SVG mind map zero dependencies",
+      "question": "Can branches in a Markmap mind map be folded and unfolded, and can I zoom in and out?",
       "anchor": "what-comes-out"
     },
     {
-      "question": "what does markmap output look like — svg in html with fold and zoom?",
+      "question": "markmap markdown to HTML output format",
       "anchor": "what-comes-out"
     },
     {
-      "question": "markmap syntax: do headings become branches and bullet lists become leaves?",
+      "question": "How do Markdown headings and bullet lists become mind map branches and leaves?",
       "anchor": "and-here-is-the-text-that-produced-it"
     },
     {
-      "question": "docker run markmap single command .md to html mind map",
-      "anchor": "what-comes-out"
+      "question": "Social Media Uses markdown outline example",
+      "anchor": "and-here-is-the-text-that-produced-it"
     },
     {
-      "question": "open markmap generated html file from WSL2 in Windows Explorer",
+      "question": "How do I convert a local Markdown file to an HTML mind map with Docker on Linux, without installing Markmap?",
       "anchor": "doing-it-on-your-machine"
     },
     {
-      "question": "markmap online editor paste markdown no files no install",
+      "question": "open generated mind map HTML from WSL2 in Windows",
+      "anchor": "doing-it-on-your-machine"
+    },
+    {
+      "question": "Is there a browser version of Markmap where I can paste Markdown and preview it without Docker?",
       "anchor": "without-docker-in-your-browser"
     },
     {
-      "question": "mind map as code — version, diff, edit in any text editor",
+      "question": "How do I add configuration options to a Markmap Markdown document?",
+      "anchor": "go-further"
+    },
+    {
+      "question": "Can I version and diff a mind map by keeping the source as Markdown?",
       "anchor": "conclusion"
     }
   ]

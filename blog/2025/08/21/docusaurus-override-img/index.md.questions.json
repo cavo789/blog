@@ -1,63 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:12:33.835Z",
+  "generated": "2026-12-28T15:00:13.284Z",
+  "durationMs": 55902,
   "source": "index.md",
   "sourceHash": "2c208c451835294f8eaf43c182f4c385334d40cc",
-  "durationMs": 91462,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:11:59.666Z",
-    "articleHash": "a823a46db827b8d9322df32f5d620a8db7cbd57b",
-    "questionsHash": "7da615942a846449",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "docusaurus customize img tag generation markdown",
+      "question": "How can I make Docusaurus use a custom React component instead of plain <img> tags when rendering Markdown images?",
       "anchor": ""
     },
     {
-      "question": "create docusaurus Image component lazy loading CSS",
+      "question": "Docusaurus custom image styling — lazy loading, centered and rounded images for blog posts, except the first introduction image",
+      "anchor": ""
+    },
+    {
+      "question": "How do I create a custom Image component for Docusaurus that wraps an <img> in a styled parent element?",
       "anchor": "1-creation-of-our-image-component"
     },
     {
-      "question": "how to tell docusaurus to use a custom component in markdown posts",
+      "question": "What parameters should a custom Docusaurus Image component support, and which one is required?",
+      "anchor": "1-creation-of-our-image-component"
+    },
+    {
+      "question": "How do I make my custom Image component available globally in Docusaurus without importing it in every post?",
       "anchor": "2-tell-docusaurus-about-our-component"
     },
     {
-      "question": "docusaurus Image component relative path subfolder syntax",
+      "question": "How do I use the custom Image component manually in a blog post instead of standard Markdown image syntax?",
       "anchor": "3-using-the-image-component"
     },
     {
-      "question": "docusaurus remark plugin intercept markdown image to img conversion",
-      "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
-    },
-    {
-      "question": "docusaurus plugin skip first image keep intro unchanged",
-      "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
-    },
-    {
-      "question": "docusaurus image hover effect rounded corners custom component",
-      "anchor": "1-creation-of-our-image-component"
-    },
-    {
-      "question": "use custom Image tag instead of standard image in docusaurus blog post",
+      "question": "How does using the custom Image component change when the image is stored in a subfolder of the blog post?",
       "anchor": "3-using-the-image-component"
     },
     {
-      "question": "docusaurus remark plugin handle relative absolute external image paths",
+      "question": "How do I write and register a plugin in Docusaurus to automatically replace Markdown images with my custom component in existing posts?",
       "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
     },
     {
-      "question": "docusaurus react component replace default image rendering",
-      "anchor": ""
+      "question": "How do I configure that image-replacement plugin to skip the first image in each post and only change the rest?",
+      "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
     },
     {
-      "question": "docusaurus writing components series image",
+      "question": "Docusaurus image plugin handling relative, absolute, and external image paths correctly",
+      "anchor": "4-writing-and-registering-a-plugin-optional--only-if-you-have-hundreds-of-articles-like-me"
+    },
+    {
+      "question": "If I only have a few Docusaurus posts, should I edit them by hand or write a plugin to keep them in vanilla Markdown?",
       "anchor": "conclusion"
     }
   ]

@@ -1,25 +1,25 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:55:20.867Z",
-  "durationMs": 42529,
+  "generated": "2026-12-28T16:32:11.010Z",
+  "durationMs": 40892,
   "source": "index.md",
   "sourceHash": "40f885b0d85f80faeef82bc53ee7c6068b41d401",
   "questions": [
     {
-      "question": "Why use a graph instead of reading a large compose.yaml to understand service dependencies and ports?",
+      "question": "How to visualize a compose.yaml file as a dependency graph?",
       "anchor": ""
     },
     {
-      "question": "compose-viz Docker image to generate a PNG diagram from compose.yaml",
+      "question": "compose-viz services dependencies exposed ports diagram",
       "anchor": ""
     },
     {
-      "question": "What does the Joomla example graph show about its exposed port and service dependency?",
+      "question": "Is there a way to see a large multi-service Docker Compose architecture at a glance?",
       "anchor": ""
     },
     {
-      "question": "How do I reproduce the compose-viz demo in a Linux shell using a temporary folder and a simplified compose file?",
+      "question": "How to reproduce the compose-viz demo with a simple compose file?",
       "anchor": "reproduce-it-yourself"
     },
     {
@@ -27,23 +27,23 @@
       "anchor": "reproduce-it-yourself"
     },
     {
-      "question": "What output formats can compose-viz generate besides PNG and SVG?",
+      "question": "What output formats does compose-viz support besides PNG?",
       "anchor": "reproduce-it-yourself"
     },
     {
-      "question": "How does a compose-viz graph represent volumes and a Postgres service in a complex multi-service example?",
+      "question": "How does compose-viz show exposed ports mapped to specific services in a multi-service stack?",
       "anchor": "a-more-complex-example"
     },
     {
-      "question": "How to identify web interface ports from internal port mapping in a compose-viz diagram?",
+      "question": "How to spot a Postgres dependency and persistent volume in a compose-viz graph?",
       "anchor": "a-more-complex-example"
     },
     {
-      "question": "What does docker compose config do to resolve variables and merge multiple compose files before visualization?",
+      "question": "How to generate a graph when my setup uses environment variables in compose files?",
       "anchor": "docker-config"
     },
     {
-      "question": "How do I feed the rendered docker compose config output into compose-viz by saving it to a temporary file?",
+      "question": "How to merge multiple compose files into one file before visualizing it with compose-viz?",
       "anchor": "docker-config"
     }
   ]

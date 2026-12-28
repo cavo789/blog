@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:19:09.216Z",
-  "durationMs": 47266,
+  "generated": "2026-12-28T13:49:38.707Z",
+  "durationMs": 58358,
   "source": "index.md",
   "sourceHash": "ddb22faa205cf0141f6d2db881e084daabc84487",
   "questions": [
     {
-      "question": "locally translate or summarize Word, PDF, PowerPoint and Excel with Ollama and Docling — no cloud upload",
+      "question": "How can I translate a confidential contract locally without uploading it to a cloud translation service?",
       "anchor": ""
     },
     {
-      "question": "Does the ai-translate demo keep every heading and bold term intact when the fictional service agreement is translated into French and then Dutch?",
+      "question": "Can I try ai-translate on the same fictional service agreement used in the demo before adapting it to my own files?",
       "anchor": "demo--ai-translate"
     },
     {
-      "question": "ai-summarize demo contract condensed to four bullet points: deadlines, payment terms, termination clause",
+      "question": "ai-summarize demo condensing a contract into bullet points on deadlines, payment terms and the termination clause",
       "anchor": "demo--ai-summarize"
     },
     {
-      "question": "Why does the shared Docling extraction helper run from the document's own folder in a subshell instead of accepting an absolute path?",
+      "question": "Docling extraction failing with an absolute path outside the current directory?",
       "anchor": "reusing-docling-for-extraction"
     },
     {
-      "question": "Do plain .txt and .md files skip the Docling conversion step in ai-translate and ai-summarize?",
+      "question": "Do plain .txt and .md files skip Docling extraction and go straight to the local Ollama model?",
       "anchor": "reusing-docling-for-extraction"
     },
     {
-      "question": "ai-translate default French, second argument language, preserve Markdown headings lists tables",
+      "question": "How do I choose the target language for ai-translate and keep Markdown headings, lists and tables intact during translation?",
       "anchor": "ai-translate"
     },
     {
-      "question": "How many bullet points does ai-summarize produce by default, what does it prioritize over generic description, and does it answer in the source document's language?",
+      "question": "How does ai-summarize decide what goes into its bullet points, and does it stay in the source document's language?",
       "anchor": "ai-summarize"
     },
     {
-      "question": "How do ai-translate and ai-summarize get registered in the ai menu alongside the other functions in the Ollama daily use series?",
+      "question": "How are ai-translate and ai-summarize registered in the ai menu so I can run them from there or directly?",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "Can the Ollama model and reasoning effort be set once for the whole series instead of separately for each function?",
+      "question": "How do I set the Ollama model and reasoning effort used across the whole Ollama daily use series?",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "How do I install ai-translate and ai-summarize so every required file is created for me instead of copying them manually?",
+      "question": "install ai-translate and ai-summarize zsh functions from scratch, creating all supporting files",
       "anchor": "installing-it"
     }
   ]

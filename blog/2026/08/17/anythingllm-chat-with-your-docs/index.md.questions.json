@@ -1,54 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:18:21.871Z",
-  "durationMs": 36388,
+  "generated": "2026-12-28T14:01:00.903Z",
+  "durationMs": 54434,
   "source": "index.md",
   "sourceHash": "eeb88afe18fb9c6ef27bf379e2595498cb1e35ed",
   "questions": [
     {
-      "question": "how to chat with a pile of PDFs, Excel sheets and Markdown files on my own machine using Ollama?",
+      "question": "chat with scattered Markdown, PDF, DOCX, Excel and PowerPoint files using a local Ollama model",
       "anchor": ""
     },
     {
-      "question": "find a document I wrote two years ago when I don't remember its filename or any keywords from it",
+      "question": "can AnythingLLM find a document from a vague memory of what it said, without me remembering its exact title, filename, or keywords?",
       "anchor": "seeing-it-work"
     },
     {
-      "question": "does AnythingLLM show which file and chunk each answer came from?",
+      "question": "does AnythingLLM keep workspaces separate so one project's documents never leak into another project's answers?",
       "anchor": "why-it-works"
     },
     {
-      "question": "AnythingLLM docker compose.yaml with Ollama",
+      "question": "AnythingLLM docker compose setup running it with a local Ollama server",
       "anchor": "the-composeyaml-file"
     },
     {
-      "question": "how do I check my embedding model actually discriminates instead of silently returning noise?",
+      "question": "how can I tell if my embedder is silently returning noise instead of actually distinguishing between documents?",
       "anchor": "check-that-your-embedder-actually-discriminates"
     },
     {
-      "question": "why can't I just give AnythingLLM a folder path to index?",
+      "question": "why is there no option to just point AnythingLLM at a folder path and have it index that folder?",
       "anchor": "you-dont-give-it-a-path--and-that-surprises-everyone"
     },
     {
-      "question": "index an entire folder tree of mixed docs in AnythingLLM with a single command",
+      "question": "how do I index an entire folder tree of hundreds of Markdown articles into one workspace in one go?",
       "anchor": "indexing-a-whole-folder-tree-with-one-command"
     },
     {
-      "question": "what do I have to set manually in the workspace system prompt after creating a workspace?",
+      "question": "what system prompt should I set manually for an AnythingLLM workspace after indexing?",
       "anchor": "one-manual-step-the-workspace-system-prompt"
     },
     {
-      "question": "how to query an AnythingLLM workspace from the terminal with the ai-blog-search script?",
+      "question": "portable script to search an AnythingLLM workspace from the terminal instead of the chat UI",
       "anchor": "ai-blog-search-the-portable-script"
     },
     {
-      "question": "zsh function to search AnythingLLM from the terminal with clickable results",
-      "anchor": "the-same-thing-as-a-zsh-function"
+      "question": "how can I chat with documents that are not allowed to leave my work PC by using the GPU and Ollama server at home?",
+      "anchor": "two-machines"
     },
     {
-      "question": "how to change the compose file so documents stay on my work PC but Ollama runs on the GPU at home?",
+      "question": "what actually changes in the compose file when Ollama is on a different machine from AnythingLLM?",
       "anchor": "what-actually-changes-in-the-compose-file"
+    },
+    {
+      "question": "what happens when my home GPU machine with Ollama is offline and I need to use AnythingLLM on my work PC?",
+      "anchor": "and-when-it-isnt-home"
     }
   ]
 }

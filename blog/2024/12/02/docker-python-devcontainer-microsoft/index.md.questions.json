@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:17:37.879Z",
+  "generated": "2026-12-28T15:50:12.500Z",
+  "durationMs": 53371,
   "source": "index.md",
   "sourceHash": "375f7739eb96b0b3095ab4f9c5c4ce202505e4c1",
-  "durationMs": 27724,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:33:52.220Z",
-    "articleHash": "5cc7f3fa5d45d65fc085dc048a976d98539ed7bf",
-    "questionsHash": "45a34828462b5829",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "devcontainer python wizard vscode",
+      "question": "Easiest Python devcontainer setup with VS Code and Docker",
       "anchor": ""
     },
     {
-      "question": "how to set up python devcontainer without writing dockerfile manually",
+      "question": "How to set up a Python devcontainer the same way on Windows, Linux and Mac?",
       "anchor": ""
     },
     {
-      "question": "vscode dev containers add configuration files python",
+      "question": "What needs to be installed before creating a Python devcontainer in VS Code?",
       "anchor": ""
     },
     {
-      "question": "docker python environment reproducible cross platform",
+      "question": "How to start the devcontainer setup wizard from the VS Code Command Palette?",
       "anchor": ""
     },
     {
-      "question": "reopen in container python devcontainer",
+      "question": "How to select the Python definition and version in the devcontainer wizard?",
       "anchor": ""
     },
     {
-      "question": "easiest way to get python docker dev environment",
+      "question": "Can I skip additional features and optional files when creating a Python devcontainer?",
       "anchor": ""
     },
     {
-      "question": "devcontainer.json auto generate python",
+      "question": "How to open the project in the container once VS Code has generated the configuration?",
       "anchor": ""
     },
     {
-      "question": "vscode docker extension python setup",
+      "question": "How to test that the Python interpreter and terminal are ready inside a new devcontainer?",
       "anchor": ""
     },
     {
-      "question": "python devcontainer terminal interpreter ready instantly",
+      "question": "When is writing devcontainer files manually better than using the wizard?",
       "anchor": ""
     },
     {
-      "question": "docker python dev setup windows linux mac",
+      "question": "reproducible Python environment with Docker devcontainers",
+      "anchor": ""
+    },
+    {
+      "question": "How to tell when a Python devcontainer has finished building and the terminal is ready?",
       "anchor": ""
     }
   ]

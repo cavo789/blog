@@ -1,49 +1,45 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:38:24.553Z",
-  "durationMs": 34298,
+  "generated": "2026-12-28T14:16:33.570Z",
+  "durationMs": 49392,
   "source": "index.md",
   "sourceHash": "e54fa3179c4e3031ecd14980093b57b9a11492bb",
   "questions": [
     {
-      "question": "fzf searchable ssh host list terminal",
+      "question": "How can I view and pick from dozens of SSH hosts in a terminal UI instead of memorizing hostnames?",
       "anchor": ""
     },
     {
-      "question": "can't remember 50 ssh hostnames need a searchable list in my terminal",
-      "anchor": ""
-    },
-    {
-      "question": "docker container test fzf ssh selector without connecting to real servers",
+      "question": "Test an SSH host picker in a disposable Docker container first",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "fzf install git clone depth 1 ~/.fzf/install",
+      "question": "How do I install fzf to build a searchable SSH host menu?",
       "anchor": "install-fzf"
     },
     {
-      "question": "split monolithic ssh_config into per-project files",
+      "question": "How to fuzzy-search my terminal history after installing fzf?",
+      "anchor": "install-fzf"
+    },
+    {
+      "question": "Split my SSH config into separate files per project",
       "anchor": "ssh-configuration"
     },
     {
-      "question": "organize ssh config by project subdirectory instead of one giant file",
-      "anchor": "ssh-configuration"
-    },
-    {
-      "question": "fzf preview pane show host metadata and documentation alongside the list",
+      "question": "How to document SSH hosts with URLs, database and PHP version info above each entry?",
       "anchor": "look-at-the-amazingconf-file"
     },
     {
-      "question": "bash function fzf select ssh host press enter connect",
+      "question": "How to make a shell function that lists SSH hosts in fzf and connects when I press Enter?",
       "anchor": "add-the-sshf-function"
     },
     {
-      "question": "fzf filter ssh hosts by project name pattern",
+      "question": "Filter SSH hosts by project and metadata in fzf, not just by name",
       "anchor": "using-filtering-options"
     },
     {
-      "question": "fzf ssh menu custom keybinding trigger ping or system inventory",
+      "question": "How to ping a server or edit its SSH config without leaving the host picker?",
       "anchor": "my-real-use-case"
     }
   ]

@@ -1,58 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:19:41.019Z",
-  "durationMs": 32647,
+  "generated": "2026-12-28T16:15:47.521Z",
+  "durationMs": 38740,
   "source": "index.md",
   "sourceHash": "41ace4ba20b0406aecf47d57d93e0b1df4ad3a0e",
   "questions": [
     {
-      "question": "How do I get https://localhost to work in Docker without browser security warnings?",
+      "question": "docker localhost https without browser warnings mkcert",
       "anchor": ""
     },
     {
-      "question": "docker run httpd:2.4 Sedna static site port 80 volume mount",
+      "question": "run sample static site in Docker over http only",
       "anchor": "create-a-temporary-folder-and-download-a-sample-static-site"
     },
     {
-      "question": "What Dockerfile, compose.yaml and Apache config files do I need to replace a one-line docker run for HTTPS?",
-      "anchor": "creation-of-some-files-we-will-need"
-    },
-    {
-      "question": "How to generate a locally trusted SSL certificate with mkcert for localhost?",
+      "question": "How do I create a locally trusted mkcert certificate for localhost for my Docker Apache site?",
       "anchor": "create-the-ssl-certificate"
     },
     {
-      "question": "Apache VirtualHost 443 SSLCertificateFile / SSLCertificateKeyFile for mkcert cert",
+      "question": "How do I update the Apache configuration file so it uses the mkcert SSL certificate?",
       "anchor": "updating-our-apache-configuration-file"
     },
     {
-      "question": "How to update compose.yaml to add port 443 and mount the mkcert certificate directory?",
+      "question": "How do I update compose.yaml so the Apache container can use the new certificate for https?",
       "anchor": "updating-our-composeyaml-file"
     },
     {
-      "question": "Dockerfile changes to enable mod_ssl and copy the SSL Apache config?",
+      "question": "What needs to change in the Dockerfile to add https support to a custom Apache image?",
       "anchor": "and-finally-updating-our-dockerfile-file"
     },
     {
-      "question": "How to test the HTTPS site with curl after enabling SSL in Docker?",
+      "question": "How do I verify the Docker https setup with curl from the terminal?",
       "anchor": "using-curl"
     },
     {
-      "question": "nginx Docker mkcert SSL configuration",
+      "question": "nginx docker container mkcert ssl localhost",
       "anchor": "bonus---configure-nginx-to-use-ssl"
     },
     {
-      "question": "How to configure a PHP Docker container to serve over HTTPS with mkcert?",
+      "question": "How do I configure a PHP Docker container to use SSL with mkcert?",
       "anchor": "bonus---configure-php-to-use-ssl"
     },
     {
-      "question": "Where does mkcert store the root CA file - mkcert -CAROOT?",
-      "anchor": "find-the-root-ca-file"
+      "question": "How do I import the mkcert root CA into Windows from WSL2 so my browser trusts https://localhost?",
+      "anchor": "import-into-windows-from-wsl2-or-powershell"
     },
     {
-      "question": "How to import the mkcert root CA from WSL2 into Windows so Chrome/Edge trusts localhost?",
-      "anchor": "import-into-windows-from-wsl2-or-powershell"
+      "question": "How do I add the mkcert root CA to the Linux system trust store only?",
+      "anchor": "linux-system-trust-store-only"
     }
   ]
 }

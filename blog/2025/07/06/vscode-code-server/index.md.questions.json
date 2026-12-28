@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:02:16.266Z",
+  "generated": "2026-12-28T15:08:31.977Z",
+  "durationMs": 66758,
   "source": "index.md",
   "sourceHash": "fe0f546099ed09a551bcc0ab96ff7f8dc393de69",
-  "durationMs": 40811,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:04:46.268Z",
-    "articleHash": "2234f7d03a7cc6378a427036bb5e523f04be6518",
-    "questionsHash": "a94193eba9cd28e8",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "run vscode in browser without installing",
+      "question": "How can I use VSCode on a borrowed or travel computer without installing it there?",
       "anchor": ""
     },
     {
-      "question": "use vscode on a machine without installing it",
+      "question": "How to edit a few files in a GitHub repository without Docker or a local VSCode install?",
       "anchor": ""
     },
     {
-      "question": "code-server docker why no permission issues with mounted files",
+      "question": "I have VSCode locally but the code lives elsewhere — what remote option should I use instead of code-server?",
+      "anchor": ""
+    },
+    {
+      "question": "Why don't files edited in code-server end up owned by root?",
       "anchor": "why-it-works"
     },
     {
-      "question": "code-server config persistence docker volume home directory",
+      "question": "code-server config persist across different projects and containers",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker run code-server mount current directory port 8080",
+      "question": "Does code-server run the editor inside the container and use the browser only as the display?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "How to start code-server with Docker and open it in the browser?",
       "anchor": "installation"
     },
     {
-      "question": "code-server docker user mapping avoid root owned files",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "code-server docker run flags explained",
+      "question": "mount current directory code-server container",
       "anchor": "installation"
     },
     {
-      "question": "code-server auto generated password where to find",
+      "question": "How to run the code-server container in the background and reach it from localhost?",
+      "anchor": "installation"
+    },
+    {
+      "question": "Where do I find the auto-generated password for the code-server browser login?",
       "anchor": "getting-the-password"
     },
     {
-      "question": "code-server first login password docker container",
-      "anchor": "getting-the-password"
-    },
-    {
-      "question": "single docker command full vscode browser setup",
-      "anchor": "installation"
+      "question": "Where can I find official documentation to learn more after setting up code-server?",
+      "anchor": "conclusion"
     }
   ]
 }

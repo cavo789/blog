@@ -1,65 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:03:10.546Z",
+  "generated": "2026-12-28T16:04:59.068Z",
+  "durationMs": 35778,
   "source": "index.md",
   "sourceHash": "5e6714f51b72ada10c0dd544d31980f506fcc455",
-  "durationMs": 20921,
-  "rejected": [
-    {
-      "question": "bash progress bar for parallel jobs",
-      "anchor": "",
-      "reason": "not answered: Article shows sequential loop, not parallel jobs with progress bar",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "bash progress bar CSV batch REST API upload",
-      "anchor": "time-to-run-the-code",
-      "reason": "not answered: Only mentions the use case in passing, no CSV/API code provided",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:20:55.325Z",
-    "articleHash": "4e2da18e1de22a825ff0dc262f950545340b7aee",
-    "questionsHash": "4b29fc6deba1e9f5",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "add visual progress indicator to bash loop linux",
-      "anchor": "why-it-works"
+      "question": "How to add a visual progress bar to a Bash script on Linux without using external tools?",
+      "anchor": ""
     },
     {
-      "question": "plain bash loop with live progress bar no external tools",
+      "question": "bash progress bar for tracking concurrent jobs in the terminal",
+      "anchor": ""
+    },
+    {
+      "question": "Should I use a progress bar or a live counter in Bash when I don't know how many items there will be in advance?",
+      "anchor": ""
+    },
+    {
+      "question": "What does a plain Bash loop look like when it's driving a live progress bar in the console?",
       "anchor": "result"
     },
     {
-      "question": "how does bash progress bar work with echo signal from inside loop",
+      "question": "How does the progress bar helper know how far through the loop the script has got?",
       "anchor": "why-it-works"
     },
     {
-      "question": "source progress bar helper script bash total count parameter",
+      "question": "What are the three steps needed to get a Bash progress bar working from a loop?",
       "anchor": "why-it-works"
     },
     {
-      "question": "demo.sh bash progress bar example script",
+      "question": "How to set up a demo Bash script that shows a progress bar?",
       "anchor": "create-demosh"
     },
     {
-      "question": "reusable bash progress_bar.sh helper to source",
+      "question": "reusable Bash progress bar helper script for other scripts",
       "anchor": "create-progress_barsh"
     },
     {
-      "question": "how to write a bash progress bar helper that reads echo signals",
-      "anchor": "create-progress_barsh"
+      "question": "How to run the demo script and see the progress bar appear?",
+      "anchor": "time-to-run-the-code"
     },
     {
-      "question": "run bash script with progress bar in terminal",
+      "question": "How can a progress bar help when looping through a CSV file to upload a PDF for each record with a REST API POST?",
       "anchor": "time-to-run-the-code"
     }
   ]

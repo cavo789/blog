@@ -1,67 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:03:35.475Z",
+  "generated": "2026-12-28T18:23:46.725Z",
+  "durationMs": 30528,
   "source": "index.md",
   "sourceHash": "7c2e2250d04aec9920528d358980671d4c29427b",
-  "durationMs": 19380,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:33:35.181Z",
-    "articleHash": "70e74005c7f1cf66018ce3805ce71533020b849f",
-    "questionsHash": "769528834b2fe9e5",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "htaccess tips and tricks apache",
+      "question": ".htaccess snippets for security, redirects and performance",
       "anchor": ""
     },
     {
-      "question": "how to set content security policy header in htaccess",
+      "question": "How to add a Content Security Policy header in .htaccess?",
       "anchor": "csp---content-security-policy"
     },
     {
-      "question": "htaccess block access to specific file names",
+      "question": "Block specific files by filename in .htaccess",
       "anchor": "block-access-to-some-files-based-on-their-names"
     },
     {
-      "question": "prevent downloading certain file extensions apache htaccess",
-      "anchor": "block-access-to-some-files-based-on-their-extensions"
-    },
-    {
-      "question": "block dotfiles and hidden directories htaccess",
+      "question": "How to prevent visitors from accessing hidden dotfiles and folders in Apache?",
       "anchor": "block-access-to-hidden-files--directories"
     },
     {
-      "question": "force browser to download pdf instead of displaying htaccess",
-      "anchor": "force-display"
+      "question": "Force HTTPS and www with HSTS preload in .htaccess",
+      "anchor": "force"
     },
     {
-      "question": "htaccess disable error messages like production mode",
+      "question": "How to hide Apache error messages with .htaccess?",
       "anchor": "disable-error-reporting"
     },
     {
-      "question": "gzip compress css and js files htaccess",
+      "question": "Enable gzip compression for specific file types in .htaccess",
       "anchor": "compress-files-based-on-their-type-or-extensions"
     },
     {
-      "question": "htaccess deny all access to folder",
-      "anchor": "deny-all-access"
+      "question": "How to allow only my IP address and deny all other visitors in .htaccess?",
+      "anchor": "deny-all-access-except-you"
     },
     {
-      "question": "prevent clickjacking and enable xss protection header htaccess",
+      "question": "Add clickjacking and XSS protection headers in .htaccess",
       "anchor": "avoid-clickjacking-and-enable-xss-protection-for-browsers"
     },
     {
-      "question": "redirect whole website to new domain htaccess permanent",
+      "question": "How to password protect a folder using htpasswd and .htaccess?",
+      "anchor": "htpasswd"
+    },
+    {
+      "question": "Redirect an entire site to a new domain with .htaccess",
       "anchor": "redirect-an-entire-site"
     },
     {
-      "question": "stop google from indexing a folder htaccess",
+      "question": "How to stop search engines from indexing a specific folder?",
       "anchor": "disallow-indexing"
     }
   ]

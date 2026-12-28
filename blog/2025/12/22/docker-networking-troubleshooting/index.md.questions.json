@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:35:24.207Z",
+  "generated": "2026-12-28T14:36:21.447Z",
+  "durationMs": 66352,
   "source": "index.md",
   "sourceHash": "08653fcebb18064ea2f4683b101b8ba49b8a83ff",
-  "durationMs": 23920,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:31:45.358Z",
-    "articleHash": "9512aae2b581d0f7bc623c6d6bfac92897fd7e22",
-    "questionsHash": "a0ad8ca9c802a238",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "docker container can't reach another container api same network",
+      "question": "Why does one Docker container get connection errors when trying to call another container's API, even though both containers are running?",
       "anchor": ""
     },
     {
-      "question": "how to debug docker container-to-container connection refused",
+      "question": "docker service reachable from host but not from another container",
       "anchor": ""
     },
     {
-      "question": "verify two docker containers are on the same network",
+      "question": "How can I verify both containers are on the same Docker network before checking ports or DNS?",
       "anchor": "first-they-should-be-on-the-same-network"
     },
     {
-      "question": "docker ps show internal port vs exposed port",
+      "question": "same docker network different subnet container-to-container communication",
+      "anchor": "first-they-should-be-on-the-same-network"
+    },
+    {
+      "question": "How do I test whether a container's internal port is listening using the container's own IP address?",
       "anchor": "then-testing-the-internal-port-for-both-containers"
     },
     {
-      "question": "test docker exposed port from host with curl localhost",
+      "question": "test exposed host port of docker container from host",
       "anchor": "third-testing-the-external-port-for-both-containers"
     },
     {
-      "question": "docker exec ping container name dns resolution failing",
+      "question": "From inside one container, how do I check whether I can reach the other container by its name?",
       "anchor": "fourthly-testing-connectivity-between-the-two-containers"
     },
     {
-      "question": "telnet docker container name internal port not connecting",
+      "question": "When testing between containers by name, should I use the internal port or the host-mapped port?",
       "anchor": "testing-the-port"
     },
     {
-      "question": "docker container api works on telnet but application returns error",
+      "question": "Port connectivity works between containers, but the API call fails — how do I verify the application itself is responding correctly?",
       "anchor": "testing-the-application"
     },
     {
-      "question": "docker NO_PROXY fix proxy blocking internal container requests",
+      "question": "Network, DNS, and port checks all pass, but calls still fail from the consumer — what setting in that container could be routing internal Docker traffic through a proxy?",
       "anchor": "fifthly-finding-the-solution"
-    },
-    {
-      "question": "http_proxy env var preventing docker container from calling sibling service",
-      "anchor": "testing-the-application"
     }
   ]
 }

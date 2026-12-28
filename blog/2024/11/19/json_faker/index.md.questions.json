@@ -1,68 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:12:35.215Z",
+  "generated": "2026-12-28T15:55:02.581Z",
+  "durationMs": 49473,
   "source": "index.md",
   "sourceHash": "bf1f29e89c28f0f0445e5ed55e144b05f2de25f8",
-  "durationMs": 23690,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:29:50.822Z",
-    "articleHash": "92e469def146e0622d354f07681b6ea2b3063b7e",
-    "questionsHash": "aa0e17a511ff173a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "generate fake json test data validate schema python",
+      "question": "How do I test a Python ETL script that processes JSON files dropped into a folder, using fake data instead of real user files?",
       "anchor": ""
     },
     {
-      "question": "how to create fake json records with faker python library",
+      "question": "Linux command line tool to inspect and filter a generated JSON file",
+      "anchor": ""
+    },
+    {
+      "question": "How do I change the number of fake records generated into a JSON file with Python Faker?",
       "anchor": "generate-faker-json-file"
     },
     {
-      "question": "mockaroo generate 1000 fake rows free",
-      "anchor": "creating-a-fake-data-using-a-schema"
-    },
-    {
-      "question": "paste existing json into mockaroo schema builder",
-      "anchor": "creating-a-fake-data-using-a-schema"
-    },
-    {
-      "question": "mockaroo api python requests generate different data each call",
-      "anchor": "using-api"
-    },
-    {
-      "question": "convert json to jsonschema online validate python",
-      "anchor": "online-json-to-schema-converter"
-    },
-    {
-      "question": "fake json files for testing ETL script without real data",
-      "anchor": ""
-    },
-    {
-      "question": "faker python generate french fake names addresses json",
+      "question": "Python Faker generate fake JSON data in French",
       "anchor": "generate-faker-json-file"
     },
     {
-      "question": "mockaroo api key 200 requests python script",
-      "anchor": "using-api"
+      "question": "How to generate fake test data online with Mockaroo.com?",
+      "anchor": "using-mockaroocom"
     },
     {
-      "question": "jsonschema python validate file missing field error",
-      "anchor": "online-json-to-schema-converter"
-    },
-    {
-      "question": "mockaroo create schema from existing json string",
+      "question": "How to create a Mockaroo schema by pasting an existing JSON string and generate a large dataset from it?",
       "anchor": "creating-a-fake-data-using-a-schema"
     },
     {
-      "question": "python faker vs mockaroo which one for json test data",
-      "anchor": ""
+      "question": "How to get a free API key for Mockaroo?",
+      "anchor": "using-api"
+    },
+    {
+      "question": "How do I fetch fake data from a saved Mockaroo schema using the API in Python?",
+      "anchor": "using-api"
+    },
+    {
+      "question": "How to convert an existing JSON file into a JSON schema skeleton using an online converter?",
+      "anchor": "online-json-to-schema-converter"
+    },
+    {
+      "question": "How to validate a JSON file against a schema in Python and find where a missing record breaks it?",
+      "anchor": "online-json-to-schema-converter"
     }
   ]
 }

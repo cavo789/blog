@@ -1,63 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:08:42.415Z",
+  "generated": "2026-12-28T17:03:24.818Z",
+  "durationMs": 55618,
   "source": "index.md",
   "sourceHash": "957475c6b0289ac64debd7086cdfc2d2658a5911",
-  "durationMs": 17964,
-  "rejected": [
-    {
-      "question": "view contents of joomla tables before dropping them read-only sql",
-      "anchor": "conclusion",
-      "reason": "not answered: links to another article for the read-only SQL view",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:32:04.345Z",
-    "articleHash": "979546d8562523cadf15002afebe96c34fa9d61c",
-    "questionsHash": "8885701a22e00c76",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "delete joomla database tables by prefix php script",
+      "question": "What does this PHP utility do for Joomla databases with unwanted prefixed tables?",
       "anchor": ""
     },
     {
-      "question": "how to clean up leftover tables from a removed joomla component",
+      "question": "Joomla leftover tables from removed component cleanup",
       "anchor": ""
     },
     {
-      "question": "single page php tool to list and drop joomla tables matching a prefix",
+      "question": "Should I back up my Joomla database before deleting tables by prefix?",
+      "anchor": ""
+    },
+    {
+      "question": "How does typing a prefix show the matching Joomla tables in the utility?",
       "anchor": "what-the-utility-looks-like"
     },
     {
-      "question": "joomla table deletion utility no config file just type the prefix",
+      "question": "Does the Joomla prefix table deleter need any setup or configuration file?",
       "anchor": "what-the-utility-looks-like"
     },
     {
-      "question": "upload php script next to configuration.php to delete joomla tables from browser",
+      "question": "Can I select only some matching tables to delete, or does it delete them all?",
+      "anchor": "what-the-utility-looks-like"
+    },
+    {
+      "question": "download PHP utility to delete Joomla tables by prefix",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "joomla database cleanup script ftp upload steps winSCP",
+      "question": "Where should I upload the script on my Joomla site to run it from the browser?",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "how to run a php utility in browser to remove joomla tables by prefix",
+      "question": "How do I make sure the utility script is removed from my server after use?",
       "anchor": "how-to-use-it"
     },
     {
-      "question": "joomla leftover prefix tables clutter cleanup once a year",
+      "question": "Why is deleting leftover Joomla tables by hand in phpMyAdmin tedious and risky?",
       "anchor": "conclusion"
     },
     {
-      "question": "alternative to phpMyAdmin for deleting joomla tables by prefix",
+      "question": "How can I inspect what's inside leftover Joomla tables before dropping them by prefix?",
       "anchor": "conclusion"
     }
   ]

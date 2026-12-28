@@ -1,63 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:36:52.293Z",
+  "generated": "2026-12-28T16:33:06.731Z",
+  "durationMs": 45680,
   "source": "index.md",
   "sourceHash": "a81a2a3b42d8e6a2381e8479b4546ebc7bd4b503",
-  "durationMs": 37243,
-  "rejected": [
-    {
-      "question": "joomla docker setup add php script root folder query database",
-      "anchor": "lets-create-an-example",
-      "reason": "not answered: Docker setup is only a link to another article, not explained here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:57:56.257Z",
-    "articleHash": "8ccb64a0aeae42c12c665ced1fa35ba6c7ed33ea",
-    "questionsHash": "786a0464675d9bee",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "export live joomla data to excel refreshable html table",
+      "question": "How to run a SQL statement outside Joomla and display the results as an HTML table?",
       "anchor": ""
     },
     {
-      "question": "standalone php script query joomla database outside admin panel",
+      "question": "Joomla buyers' names and billing addresses in Excel for Word mail merge",
+      "anchor": ""
+    },
+    {
+      "question": "How do I set up the example on a new Joomla site and see the default user list?",
       "anchor": "lets-create-an-example"
     },
     {
-      "question": "joomla list all articles sql query html output",
+      "question": "What password is asked for when I first open the script in the browser?",
+      "anchor": "lets-create-an-example"
+    },
+    {
+      "question": "How do I switch the predefined query from users to articles?",
       "anchor": "show-the-list-of-articles"
     },
     {
-      "question": "how to link excel to a php script that queries joomla database",
+      "question": "Export the articles list from the script page to Excel",
+      "anchor": "show-the-list-of-articles"
+    },
+    {
+      "question": "How do I import the Joomla table into Excel with Get Data From Web and refresh it later?",
       "anchor": "from-within-excel-retrieve-our-joomla-data"
     },
     {
-      "question": "change md5 password on joomla db export script",
+      "question": "How do I stop Excel adding filtering and sorting when it imports the Joomla page?",
+      "anchor": "from-within-excel-retrieve-our-joomla-data"
+    },
+    {
+      "question": "How do I pass the password so Excel can open the protected Joomla table?",
+      "anchor": "from-within-excel-retrieve-our-joomla-data"
+    },
+    {
+      "question": "How do I change the default password protecting the Joomla SQL export script?",
       "anchor": "using-another-password"
     },
     {
-      "question": "write custom select against joomla db render results as html",
-      "anchor": "creating-your-own-sql"
-    },
-    {
-      "question": "joomla mail merge data source excel refresh",
-      "anchor": ""
-    },
-    {
-      "question": "excel get data from web raw html table joomla refresh",
-      "anchor": "from-within-excel-retrieve-our-joomla-data"
-    },
-    {
-      "question": "modify sql query in joomla export script show different tables",
+      "question": "How do I write my own custom SQL query for the script instead of using the predefined examples?",
       "anchor": "creating-your-own-sql"
     }
   ]

@@ -1,68 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:51:15.922Z",
+  "generated": "2026-12-28T15:20:44.732Z",
+  "durationMs": 53814,
   "source": "index.md",
   "sourceHash": "4cecaa170b84877591c1d7e694610aab4bc5c3c8",
-  "durationMs": 25185,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:56:17.675Z",
-    "articleHash": "8e8bc07fd0b8c4020628f6500888f1780fc873d6",
-    "questionsHash": "a588bc24a59dc427",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "quarto extensions documentation workflow markdown to pdf html revealjs",
+      "question": "best Quarto extensions for turning Markdown docs into Word, PDF, HTML sites and revealjs slides",
       "anchor": ""
     },
     {
-      "question": "quarto partials template inject content multiple pages same layout",
+      "question": "How can I document 60+ features in Quarto with the same Description, How to run?, How to configure? and Remarks sections, changing only placeholders like feature and config file names?",
       "anchor": "gadenbuiequarto-partials"
     },
     {
-      "question": "how to pass variables into a quarto partial template from yaml front matter",
+      "question": "Quarto partials central template editable in one place with Mustache-style templating",
       "anchor": "gadenbuiequarto-partials"
     },
     {
-      "question": "font awesome icons quarto markdown github icon",
+      "question": "quarto-partials example: passing variables into a partial file",
+      "anchor": "example"
+    },
+    {
+      "question": "add Font Awesome GitHub icon to Quarto HTML and PDF",
       "anchor": "quarto-extfontawesome"
     },
     {
-      "question": "quarto include external code file snippet in document",
+      "question": "How do I include an external code file in Quarto instead of pasting the code snippet directly?",
       "anchor": "quarto-extinclude-code-files"
     },
     {
-      "question": "quarto search replace macro define constant",
+      "question": "Quarto search-replace macros defined in front matter or global file for render-time replacement",
       "anchor": "quarto-extsearch-replace"
     },
     {
-      "question": "quarto filter replace placeholder text with value at render time global _quarto.yml",
-      "anchor": "quarto-extsearch-replace"
+      "question": "How do I write a search-replace constant in the document body and have it replaced during rendering?",
+      "anchor": "example-1"
     },
     {
-      "question": "quarto revealjs code block truncated only 25 lines fullscreen button",
+      "question": "revealjs code block truncated to first 25 lines in Quarto presentation",
       "anchor": "shafayetshafeecode-fullscreen"
     },
     {
-      "question": "quarto template 60 pages same structure centralize one text change",
-      "anchor": "gadenbuiequarto-partials"
-    },
-    {
-      "question": "quarto-ext fontawesome yaml front matter setup",
-      "anchor": "quarto-extfontawesome"
-    },
-    {
-      "question": "revealjs long code not displaying all lines quarto fix",
+      "question": "How do I add a fullscreen button to long code blocks in Quarto revealjs slides?",
       "anchor": "shafayetshafeecode-fullscreen"
-    },
-    {
-      "question": "quarto partials mustache-like templating doc-as-code",
-      "anchor": "gadenbuiequarto-partials"
     }
   ]
 }

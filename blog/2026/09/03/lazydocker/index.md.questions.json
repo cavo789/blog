@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T08:55:26.150Z",
-  "durationMs": 25843,
+  "generated": "2026-12-28T13:55:18.880Z",
+  "durationMs": 61669,
   "source": "index.md",
   "sourceHash": "2cbc1fdb06a95fd80659bfd379ff75b457ec9aad",
   "questions": [
     {
-      "question": "terminal dashboard for Docker containers, images, volumes and networks without installing lazydocker on the host",
+      "question": "terminal UI to see all Docker containers, images, volumes and networks at once with live stats and logs",
       "anchor": ""
     },
     {
-      "question": "What does the lazydocker dashboard look like with live CPU/memory stats and streaming logs?",
+      "question": "five-pane lazydocker dashboard updating live as you browse",
       "anchor": "the-dashboard-running"
     },
     {
-      "question": "how to view a container's logs in lazydocker just by selecting it",
+      "question": "how to restart, stop or remove a container in lazydocker without remembering the exact docker flags",
       "anchor": "what-lazydocker-actually-shows"
     },
     {
-      "question": "lazydocker containers grouped by compose service name when compose.yaml is present",
+      "question": "how to get lazydocker to group containers by compose service name instead of a flat list",
       "anchor": "what-lazydocker-actually-shows"
     },
     {
-      "question": "How do I run lazydocker inside a Docker container using Docker-out-of-Docker with the host socket?",
+      "question": "how to run lazydocker in a container instead of installing the binary on the host",
       "anchor": "containerizing-it"
     },
     {
-      "question": "why does the lazydocker image need the Docker CLI and docker compose installed inside it?",
+      "question": "why does containerized lazydocker exit immediately instead of opening the full-screen interface",
       "anchor": "containerizing-it"
     },
     {
-      "question": "lazydocker container exits immediately without -it / tty",
+      "question": "how to pin a specific lazydocker version when building its container image",
       "anchor": "containerizing-it"
     },
     {
-      "question": "How do I create a lazydocker shell function for zsh/bash that shows the containers for the project I'm in?",
+      "question": "how to make lazydocker detect the compose project from the folder I'm currently in",
       "anchor": "the-global-wrapper"
     },
     {
-      "question": "lazydocker wrapper mount current directory so it finds the right compose.yaml",
+      "question": "lazydocker shell function for zsh and bash",
       "anchor": "the-global-wrapper"
     },
     {
-      "question": "When should I use my dex functions to jump into a container vs opening lazydocker?",
+      "question": "when should I use quick dex helpers instead of opening lazydocker to look at everything",
       "anchor": "my-dex-function-vs-lazydocker"
     },
     {
-      "question": "Does lazydocker make Docker Desktop unnecessary?",
+      "question": "do I still need Docker Desktop if I use lazydocker in the terminal",
       "anchor": "does-docker-desktop-still-earn-its-place"
     }
   ]

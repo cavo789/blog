@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:40:42.621Z",
-  "durationMs": 123273,
+  "generated": "2026-12-28T13:47:14.520Z",
+  "durationMs": 58723,
   "source": "index.md",
   "sourceHash": "981de67d76654ce0455b8b27df5a69129ee4f3d3",
   "questions": [
     {
-      "question": "My blog search only finds the exact words I wrote — how do I make it match what readers actually type?",
+      "question": "readers type \"my docker image is huge\" but my articles say \"multi-stage builds\" — why does search miss it?",
       "anchor": ""
     },
     {
-      "question": "topic hub cards per tag with question counts, search results as questions not page titles",
+      "question": "browse questions by tag — Docker, AI, Bash, WSL — with counts",
       "anchor": "what-you-get"
     },
     {
-      "question": "Can I get search that understands reader wording without embeddings, a vector database, or a model in the browser?",
+      "question": "Why doesn't this need a model in the browser or an API call per keystroke?",
       "anchor": "why-this-works-without-a-model-in-the-browser"
     },
     {
-      "question": "local Ollama generate 8-12 questions per article mapped to headings with JSON schema",
+      "question": "How do I get a local Ollama model to write 8 to 12 specific questions for one article and map each question to the heading that answers it?",
       "anchor": "generating-the-questions"
     },
     {
-      "question": "How are 2,160 generated questions served in three different ways?",
+      "question": "three ways to browse the question index",
       "anchor": "serving-2160-questions-three-different-ways"
     },
     {
-      "question": "Where does the Docusaurus plugin and React component fit in the build-time question index pipeline?",
+      "question": "How do I add the question index plugin and component to my Docusaurus site?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-the-questions"
     },
     {
-      "question": "search the generated questions from the terminal instead of the browser",
+      "question": "search the question index from the terminal",
       "anchor": "querying-the-index-from-the-command-line"
     },
     {
-      "question": "How do I implement BM25 in the browser in about forty lines?",
+      "question": "How do I implement BM25 search myself without relying on a search library?",
       "anchor": "bm25-in-forty-lines"
     },
     {
-      "question": "How do I stop the generator producing duplicate questions that only differ by word order?",
+      "question": "LLM keeps generating duplicate questions",
       "anchor": "the-duplicate-problem"
     },
     {
-      "question": "hand-edit generated question sidecar JSON next to the article",
+      "question": "Can I hand-edit the generated question sidecars after they're created?",
       "anchor": "sidecars-are-meant-to-be-hand-edited"
     },
     {
-      "question": "How do I detect drift between an edited article and its generated questions?",
+      "question": "How do I know when an article has changed enough that its generated questions are out of date?",
       "anchor": "detecting-drift"
     },
     {
-      "question": "add FAQ structured data to topic pages listing their questions",
+      "question": "FAQ structured data on topic question pages",
       "anchor": "the-topic-pages-carry-faq-structured-data"
     }
   ]

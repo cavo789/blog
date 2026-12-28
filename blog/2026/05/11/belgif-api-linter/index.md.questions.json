@@ -1,63 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:55:45.940Z",
+  "generated": "2026-12-28T14:14:28.135Z",
+  "durationMs": 55892,
   "source": "index.md",
   "sourceHash": "3c0bc70b1e96b5f34804b0087853649b33251de0",
-  "durationMs": 17411,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:48:57.435Z",
-    "articleHash": "d18b900f189d6cadf5a707d7c70d0adfd9d06a2b",
-    "questionsHash": "16f4ac34f35415fa",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "FastAPI OpenAPI schema failing Belgif linter how to fix",
-      "anchor": "fastapi-tips"
+      "question": "How do I fix the most common Belgif linting errors caused by FastAPI's default OpenAPI schema generation?",
+      "anchor": ""
     },
     {
-      "question": "filter spectral warnings out of Belgif linter docker compose output",
+      "question": "How do I run the Belgif linter in Docker against my FastAPI OpenAPI file once the container is set up?",
       "anchor": "seeing-the-linter-run"
     },
     {
-      "question": "what are Belgif REST standards Belgian government API guidelines",
+      "question": "Belgif linter output is flooded with warnings that aren't from my code — how do I hide them?",
+      "anchor": "seeing-the-linter-run"
+    },
+    {
+      "question": "Where are the Belgif REST standards defined, and what are they meant to ensure for government APIs?",
       "anchor": "belgif-standards"
     },
     {
-      "question": "create minimal FastAPI dummy app docker compose for Belgif compliance testing",
+      "question": "dummy FastAPI app setup to try out the Belgif linter",
       "anchor": "installation--create-a-dummy-application"
     },
     {
-      "question": "add Belgif OpenAPI linter to existing FastAPI project via docker compose",
+      "question": "How do I add the official Belgif OpenAPI linter to a Docker-based FastAPI project?",
       "anchor": "adding-the-belgif-linter"
     },
     {
-      "question": "oas-tags error Belgif linter FastAPI tag management",
+      "question": "oas-tags FastAPI Belgif validation failing on tags",
       "anchor": "oas-tags---managing-tags"
     },
     {
-      "question": "FastAPI generates OpenAPI 3.1 but Belgif requires 3.0 downgrade fix",
+      "question": "FastAPI generating OpenAPI 3.1 triggers an oas-contra Belgif lint error — how do I resolve it?",
       "anchor": "oas-contra---dont-use-openapi-31-yet"
     },
     {
-      "question": "oas-descr title property must be removed FastAPI schema",
+      "question": "Why does Belgif flag title properties in my FastAPI-generated OpenAPI schema (oas-descr)?",
       "anchor": "oas-descr---title-property-has-to-be-removed"
     },
     {
-      "question": "Belgif linter oas-comp component names UpperCamelCase FastAPI",
+      "question": "Why does the Belgif linter reject my FastAPI component names (oas-comp)?",
       "anchor": "oas-comp---component-names-should-use-uppercamelcase-notation"
     },
     {
-      "question": "openapi-opid lowerCamelCase operationId Belgif requirement",
+      "question": "My FastAPI operationIds keep failing the Belgif openapi-opid check — what am I missing?",
       "anchor": "openapi-opid---lowercamelcase-for-operationid"
     },
     {
-      "question": "custom openapi.py helper override FastAPI default schema generation for Belgif",
+      "question": "Is there a reusable Python helper to patch FastAPI's generated OpenAPI schema and fix Belgif lint errors?",
       "anchor": "the-openapipy-helper"
     }
   ]

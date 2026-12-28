@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:04:13.979Z",
-  "durationMs": 32014,
+  "generated": "2026-12-28T13:23:30.540Z",
+  "durationMs": 59030,
   "source": "index.md",
   "sourceHash": "736884954a86a0a0724fb67ca69d45e623e241ff",
   "questions": [
     {
-      "question": "Portainer CE vs lazydocker — terminal UI or browser URL for checking containers?",
+      "question": "How can I check if my Docker containers are still healthy from my phone without opening a terminal on the host?",
       "anchor": ""
     },
     {
-      "question": "What does Portainer's REST API return for the Containers page, and how do I get the login token to call it?",
+      "question": "Portainer Containers page — where does that list of containers come from?",
       "anchor": "seeing-what-portainer-sees"
     },
     {
-      "question": "Portainer 3 Kubernetes Business Edition vs CE 2.45 LTS — when does LTS support end?",
+      "question": "Is Portainer CE still getting updates after Portainer 3 moved to Business Edition?",
       "anchor": "what-portainer-actually-is"
     },
     {
-      "question": "How do I run the official Portainer image from a compose file with the Docker socket mounted and a persistent data volume?",
+      "question": "How do I set up Portainer CE from the official image without building anything myself?",
       "anchor": "setting-it-up"
     },
     {
-      "question": "Portainer first run: setup token from docker logs, admin account at localhost:9443, self-signed certificate warning",
+      "question": "Portainer first run — where do I find the setup token?",
       "anchor": "first-run"
     },
     {
-      "question": "Can I view live logs, stats, and open a shell in a container from Portainer instead of using docker logs / docker exec?",
+      "question": "How do I view logs, stats, and open a shell for a running container in Portainer?",
       "anchor": "containers-logs-stats-and-a-shell"
     },
     {
-      "question": "deploy a stack by pasting compose.yaml into Portainer browser UI",
+      "question": "Can I deploy a Docker Compose stack by pasting the compose file into Portainer?",
       "anchor": "stacks-deploy-a-composeyaml-from-the-browser"
     },
     {
-      "question": "When should I pick Portainer over Docker Desktop or lazydocker for a single self-hosted Docker host?",
+      "question": "Portainer vs lazydocker vs Docker Desktop — which fits a single self-hosted Docker host?",
       "anchor": "docker-desktop-lazydocker-portainer-who-does-what"
     },
     {
-      "question": "Is it safe to expose Portainer on port 9443 beyond my LAN?",
+      "question": "Should Portainer only be reachable on my LAN, or can I safely expose it further?",
       "anchor": "a-word-on-exposure"
     },
     {
-      "question": "How do I add and manage another Docker machine from Portainer?",
+      "question": "How do I manage a second Docker machine from one Portainer install?",
       "anchor": "managing-another-machine"
     }
   ]

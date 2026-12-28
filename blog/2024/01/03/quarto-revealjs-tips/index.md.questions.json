@@ -1,67 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:42:35.589Z",
+  "generated": "2026-12-28T17:35:21.453Z",
+  "durationMs": 57136,
   "source": "index.md",
   "sourceHash": "8d4bca9c952c25df31b09e76e335329d8accac1e",
-  "durationMs": 17029,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:08:23.903Z",
-    "articleHash": "c56633857a7ad380174058812b75c25ff86d8ca8",
-    "questionsHash": "f0f035d9161b57a1",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "quarto reveal.js presentation tips tricks",
+      "question": "Quarto reveal.js tips for title slides, logos, backgrounds, columns and CSS",
       "anchor": ""
     },
     {
-      "question": "quarto yaml front matter title slide reveal.js",
+      "question": "How do I create a title slide as the first slide in a Quarto reveal.js presentation?",
       "anchor": "create-a-title-slide"
     },
     {
-      "question": "how to reposition logo top-left on first slide then bottom-right in quarto reveal.js",
+      "question": "logo large top-left on first slide, small bottom-right on the rest — Quarto reveal.js",
       "anchor": "display-a-logo-top-left-on-the-first-slide-then-bottom-right"
     },
     {
-      "question": "quarto reveal.js background image contain vs cover sizing",
+      "question": "My background image is cropped and too large on a narrow Quarto reveal.js slide, how do I fit the whole image?",
       "anchor": "adding-a-background-image-to-a-slide"
     },
     {
-      "question": "quarto slide-level heading 3 not creating separate slide",
+      "question": "Why isn't my level 3 heading starting a new slide in Quarto reveal.js?",
       "anchor": "slide-level"
     },
     {
-      "question": "enable emoji quarto markdown reveal.js yaml",
+      "question": "enable emoji in Quarto reveal.js slides",
       "anchor": "using-emoji"
     },
     {
-      "question": "quarto reveal.js stretch class auto-resize image height",
+      "question": "How can I make text as big as possible on a Quarto reveal.js slide?",
+      "anchor": "big-text"
+    },
+    {
+      "question": "stretch an image to fill the slide and resize it automatically as I add more text — Quarto reveal.js",
       "anchor": "stretch"
     },
     {
-      "question": "two column layout quarto reveal.js slide",
+      "question": "How do I create a two-column layout in a Quarto reveal.js slide?",
       "anchor": "creating-columns"
     },
     {
-      "question": "quarto vertical slides grid navigation reveal.js",
-      "anchor": "vertical-slides"
-    },
-    {
-      "question": "how to add external custom css file to quarto reveal.js deck",
+      "question": "load my own external CSS stylesheet in a Quarto reveal.js presentation",
       "anchor": "use-a-custom-css"
     },
     {
-      "question": "hide image caption quarto reveal.js",
+      "question": "How do I hide the caption under an image in Quarto reveal.js?",
       "anchor": "hide-image-caption"
     },
     {
-      "question": "speaker notes quarto reveal.js presentation",
+      "question": "add speaker notes to Quarto reveal.js slides",
       "anchor": "using-speaker-notes"
     }
   ]

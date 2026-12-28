@@ -1,50 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:22:59.311Z",
-  "durationMs": 42351,
+  "generated": "2026-12-28T13:27:13.553Z",
+  "durationMs": 63348,
   "source": "index.md",
   "sourceHash": "86a6628619aa3dc8489cad9b6ef8afa11a86dcb4",
   "questions": [
     {
-      "question": "dockerized ollama agent to auto-document and test python scripts locally",
+      "question": "locally generate docstrings and pytest tests for python scripts with Ollama, no cloud API",
       "anchor": ""
     },
     {
-      "question": "How does ai-agent turn a script's functions into a pytest file with one test per function?",
+      "question": "What does ai-agent do to a script that has neither a docstring nor a test?",
       "anchor": "what-ai-agent-does-for-you"
     },
     {
-      "question": "Why is the docstring inserted through a syntax tree instead of letting the LLM rewrite the script?",
+      "question": "How does ai-agent add a docstring without changing my existing python code?",
       "anchor": "why-it-works"
     },
     {
-      "question": "How do I pull the default Ollama model and build the ai-agent image locally?",
+      "question": "build ai-agent docker image locally when it's not published",
       "anchor": "build-the-image"
     },
     {
-      "question": "How do I run ai-agent on a single Python file instead of a whole project folder?",
+      "question": "Can I point ai-agent at just one python file instead of a whole folder?",
       "anchor": "run-it-on-your-own-project"
     },
     {
-      "question": "What happens when I run ai-agent a second time on a folder that already has docstrings and tests?",
+      "question": "What happens when I run ai-agent a second time on files it already processed?",
       "anchor": "running-it-again"
     },
     {
-      "question": "python scripts with third-party imports ai-agent",
+      "question": "How does ai-agent deal with scripts that import third-party libraries?",
       "anchor": "scripts-with-third-party-imports"
     },
     {
-      "question": "run ai-agent without make",
+      "question": "ai-agent without make - how to build and run it manually",
       "anchor": "without-make"
     },
     {
-      "question": "What is the order of steps in the ai-agent pipeline from reading a file to running pytest?",
+      "question": "What internal steps does the pipeline take between reading a script and running its generated test?",
       "anchor": "the-pipeline"
     },
     {
-      "question": "Which docker run flags make the ai-agent container read-only and keep files owned by me?",
+      "question": "docker run flags needed to mount a project into ai-agent",
       "anchor": "the-docker-run-flags"
+    },
+    {
+      "question": "How do I configure a run with agent.yaml and compose-run?",
+      "anchor": "agentyaml-and-make-compose-run"
     }
   ]
 }

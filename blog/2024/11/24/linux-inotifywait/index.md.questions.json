@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:58:29.993Z",
-  "durationMs": 48263,
+  "generated": "2026-12-28T15:54:03.072Z",
+  "durationMs": 42787,
   "source": "index.md",
   "sourceHash": "12df73cd7cfeadd03adb756018667228425cad51",
   "questions": [
     {
-      "question": "inotifywait live counter for newly created files in a directory",
+      "question": "How to keep counting newly created files in a folder in real time with inotifywait instead of a one-shot count?",
       "anchor": ""
     },
     {
-      "question": "My file count command works once but exits immediately — how do I keep it running and incrementing as new files appear?",
-      "anchor": ""
-    },
-    {
-      "question": "How do I start monitor.sh in one console and the Python script in a second console to watch the count update live?",
+      "question": "How to run the file counter and the Python generator in two separate terminals side by side?",
       "anchor": "running-the-scripts"
     },
     {
-      "question": "What does the live counter display in the monitor terminal while the Python script is creating files in the other window?",
+      "question": "In what order should the monitoring script and the Python script be started to watch the live count?",
       "anchor": "running-the-scripts"
     },
     {
-      "question": "How do I set up a Docker container that stays running and shares a host folder for the Python file-generation demo?",
+      "question": "How to set up a Docker image and container that stays running for a Python file-generation demo?",
       "anchor": "setting-up-the-demo-environment-optional--skip-if-you-already-have-python-and-a-folder-to-watch"
     },
     {
-      "question": "Dockerfile for a Python environment to generate files for testing the inotifywait counter",
+      "question": "docker container sharing a host folder so files created inside can be watched outside",
       "anchor": "setting-up-the-demo-environment-optional--skip-if-you-already-have-python-and-a-folder-to-watch"
     },
     {
-      "question": "Simple Python script to generate 70,000 PDF files for testing a directory file counter",
+      "question": "python script to generate tens of thousands of PDF files one by one",
       "anchor": "create-a-sample-python-script"
     },
     {
-      "question": "How do I write monitor.sh with inotifywait so it prints an increasing count for each new file?",
+      "question": "How to write a Bash script with inotifywait that increments a counter for each new file?",
       "anchor": "creating-the-monitorsh-script"
     },
     {
-      "question": "inotifywait not installed check — what does an empty response mean and how do I install it?",
+      "question": "check if inotify is already installed on Linux",
       "anchor": "creating-the-monitorsh-script"
     },
     {
-      "question": "Can the running file count act as a progress gauge when I already know how many files will be produced?",
+      "question": "How to install inotify and make the monitor script executable?",
+      "anchor": "creating-the-monitorsh-script"
+    },
+    {
+      "question": "How to turn a running file-creation counter into a progress bar when the total number of files is known in advance?",
       "anchor": "conclusion"
     }
   ]

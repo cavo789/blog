@@ -1,37 +1,37 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T08:59:35.862Z",
-  "durationMs": 44707,
+  "generated": "2026-12-28T13:42:55.897Z",
+  "durationMs": 58516,
   "source": "index.md",
   "sourceHash": "ea1432db582c861319a21ba991ca145132f55922",
   "questions": [
     {
-      "question": "how to definitively tell which command is faster instead of guessing from one run?",
+      "question": "command-line tool to run a command many times and compare mean time, memory and outliers instead of timing it once",
       "anchor": ""
     },
     {
-      "question": "install hyperfine 2.0 on Debian 13 / Ubuntu 24.04 when apt only has 1.18/1.19",
+      "question": "install hyperfine 2.0 on Ubuntu 24.04 or Debian 13 when the package manager version is older",
       "anchor": "install"
     },
     {
-      "question": "hyperfine --warmup 3 — how to ignore the first slow cold-cache run?",
+      "question": "how to skip the slow first run so cold disk cache doesn't skew hyperfine results?",
       "anchor": "warmup-runs"
     },
     {
-      "question": "hyperfine --runs 3 vs --min-runs 20 for slow Docker builds and fast commands",
+      "question": "how to control the number of runs hyperfine does for slow commands?",
       "anchor": "controlling-run-count"
     },
     {
-      "question": "hyperfine 'seq 100 | sort' error: contains unquoted shell syntax '|' — how to fix?",
+      "question": "hyperfine refuses commands with pipes and shell syntax — how to benchmark a piped command?",
       "anchor": "no-shell-by-default"
     },
     {
-      "question": "benchmark the same hyperfine command at sizes 100, 1000, 10000 with --parameter-list",
+      "question": "benchmark the same command with different input sizes to see how performance scales",
       "anchor": "benchmarking-with-variable-inputs"
     },
     {
-      "question": "how to run a setup step before a hyperfine benchmark without it being timed?",
+      "question": "how to set up prepare and cleanup steps that aren't timed in hyperfine?",
       "anchor": "prepare-and-cleanup"
     },
     {
@@ -39,20 +39,20 @@
       "anchor": "exporting-results"
     },
     {
-      "question": "is ripgrep actually faster than grep -r, or is the hype justified?",
+      "question": "is ripgrep actually faster than grep, or is the hype justified?",
       "anchor": "grep-vs-ripgrep--is-the-hype-justified"
     },
     {
-      "question": "how to compare two Docker build strategies with hyperfine?",
+      "question": "which of two Docker build strategies is actually faster on my machine?",
       "anchor": "two-docker-build-strategies"
     },
     {
-      "question": "measure shell startup time with hyperfine",
+      "question": "how to measure shell startup time with hyperfine?",
       "anchor": "shell-startup-time"
     },
     {
-      "question": "what do hyperfine's mean, standard deviation, min/max and relative time results mean?",
-      "anchor": "interpreting-the-output"
+      "question": "hyperfine vs time — why does time only give one unreliable data point?",
+      "anchor": "hyperfine-vs-time"
     }
   ]
 }

@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:44:34.617Z",
+  "generated": "2026-12-28T14:25:15.856Z",
+  "durationMs": 59789,
   "source": "index.md",
   "sourceHash": "b2c439c297007b5263f02ae9c11aba55b7d89408",
-  "durationMs": 18902,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:39:30.765Z",
-    "articleHash": "beb74cbd53d0e57e8355233ace13e2474ca63ec2",
-    "questionsHash": "711963b6bcc76b47",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "docusaurus component share project file structure blog post",
+      "question": "Docusaurus ProjectSetup share project structures in blog posts",
       "anchor": ""
     },
     {
-      "question": "ProjectSetup component markdown code example docusaurus",
+      "question": "How do I embed ProjectSetup in a Docusaurus post so it renders the file tree automatically?",
       "anchor": "seeing-it-work"
     },
     {
-      "question": "react component display file tree with collapsible code snippets docusaurus",
+      "question": "Does ProjectSetup show the contents inside each file, not just the file names?",
       "anchor": "what-is-projectsetup"
     },
     {
-      "question": "docusaurus auto generate bash install script from project files",
+      "question": "Do the file snippets in ProjectSetup collapse and include syntax highlighting?",
       "anchor": "core-features"
     },
     {
-      "question": "ProjectSetup docusaurus dependencies Snippet LogoIcon components",
+      "question": "ProjectSetup download complete project as ZIP",
+      "anchor": "core-features"
+    },
+    {
+      "question": "How does ProjectSetup generate a script that recreates the entire folder and file structure?",
+      "anchor": "core-features"
+    },
+    {
+      "question": "What other components does ProjectSetup depend on, and what does each one do?",
       "anchor": "dependencies"
     },
     {
-      "question": "install ProjectSetup Snippet LogoIcon docusaurus setup",
+      "question": "In what order should I install ProjectSetup and the remaining components it needs?",
       "anchor": "installing-the-rest"
     },
     {
-      "question": "docusaurus Snippet component install file type icon",
-      "anchor": "installing-the-rest"
+      "question": "How do I install the Snippet component that displays individual files?",
+      "anchor": "1-installing-snippet"
     },
     {
-      "question": "how to add ProjectSetup component docusaurus",
-      "anchor": "seeing-it-work"
-    },
-    {
-      "question": "docusaurus project_setup help page",
-      "anchor": "3-the-project_setup-help-page"
-    },
-    {
-      "question": "docusaurus blog download project as zip share code",
-      "anchor": "core-features"
+      "question": "How do I install the ProjectSetup component itself in my Docusaurus project?",
+      "anchor": "2-installing-projectsetup"
     }
   ]
 }

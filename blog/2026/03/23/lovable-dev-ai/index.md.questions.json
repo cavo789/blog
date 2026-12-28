@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:48:27.697Z",
+  "generated": "2026-12-28T14:21:09.530Z",
+  "durationMs": 42595,
   "source": "index.md",
   "sourceHash": "d4993cbc27ea1cd095f6752e02068ba10967b2ff",
-  "durationMs": 22763,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:43:01.836Z",
-    "articleHash": "29d83b8309ee386773ae537f7be5e7e68d5e10ae",
-    "questionsHash": "3fcf5aa221937eca",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "Lovable.dev build full-stack app from a single prompt",
+      "question": "Can Lovable.dev rebuild a full-stack Markdown note-taking app from just one prompt?",
       "anchor": ""
     },
     {
-      "question": "AI code generator recreate legacy note-taking app FastAPI React Docker",
+      "question": "What strict Docker-first stack was mandated for the Lovable.dev Marknotes rebuild?",
       "anchor": ""
     },
     {
-      "question": "AI generated markdown viewer with Redis cache and Meilisearch search working result",
+      "question": "How does the rebuilt Marknotes handle YAML front matter and titles when rendering Markdown?",
       "anchor": "the-result-after-one-hour-and-a-half"
     },
     {
-      "question": "Lovable.dev one hour and a half dockerized app browsing disk files",
+      "question": "Search Markdown files by text in Lovable-built Marknotes without browsing folders",
       "anchor": "the-result-after-one-hour-and-a-half"
     },
     {
-      "question": "prompt to generate dockerized FastAPI React Redis Meilisearch markdown note app",
+      "question": "Does the Lovable-generated API work out of the box for listing files and fetching file content?",
+      "anchor": "the-result-after-one-hour-and-a-half"
+    },
+    {
+      "question": "What should I specify in a prompt for a dockerized Markdown viewer that renders to HTML only once and caches the result?",
       "anchor": "the-objective"
     },
     {
-      "question": "how to specify strict tech stack constraints in a Lovable.dev prompt",
+      "question": "FastAPI React app browse disk folder recursively list files and folders",
       "anchor": "the-objective"
     },
     {
-      "question": "fix AI-generated frontend Dockerfile error by pasting back into prompt",
+      "question": "Why did the first Lovable version fail to build, and how many successive versions were needed to fix it?",
       "anchor": "the-actual-path-there-successive-versions-and-errors"
     },
     {
-      "question": "Lovable.dev successive versions debugging Python backend error iterative",
+      "question": "Sample Markdown files not displaying after successful build — Python error",
       "anchor": "the-actual-path-there-successive-versions-and-errors"
     },
     {
-      "question": "continue improving AI-generated full-stack code after initial successful build",
+      "question": "How long did it actually take before the Lovable Marknotes app was fully working?",
       "anchor": "conclusion"
     },
     {
-      "question": "Lovable.dev source code handoff to another AI platform for further development",
+      "question": "Can I keep improving a Lovable-generated app myself or hand the source code to another AI tool?",
       "anchor": "conclusion"
     }
   ]

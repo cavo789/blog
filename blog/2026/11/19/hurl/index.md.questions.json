@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-19T14:32:21.021Z",
-  "durationMs": 35513,
+  "generated": "2026-12-28T13:30:57.714Z",
+  "durationMs": 33348,
   "source": "index.md",
   "sourceHash": "7aba9ae909d5f510c5e96a74c2430416119ae94a",
   "questions": [
     {
-      "question": "chain HTTP calls token passing without shell variables curl jq",
+      "question": "chain http calls in a plain text file that non-developers can read",
       "anchor": ""
     },
     {
-      "question": "hurl log in get token then call protected endpoint in one file",
+      "question": "how does hurl handle a wrong password login before the next request",
       "anchor": "what-hurl-does-for-you"
     },
     {
-      "question": "install hurl on ubuntu no apt package",
+      "question": "install hurl on Ubuntu",
       "anchor": "installing-hurl"
     },
     {
-      "question": "hurl file structure method url headers query string sections",
+      "question": "what does a hurl entry look like - request, headers, body and expected response",
       "anchor": "anatomy-of-a-hurl-file"
     },
     {
-      "question": "hurl capture variable from JSON response and reuse it in the next request",
-      "anchor": "the---blanks"
-    },
-    {
-      "question": "pass an API key to hurl at runtime without writing it in the file",
+      "question": "how to fill hurl variables at runtime without leaking secrets into the file",
       "anchor": "filling-the-blanks-without-leaking-secrets"
     },
     {
-      "question": "hurl assertions check status code and a json field value",
+      "question": "how to add assertions to every hurl response",
       "anchor": "assertions-the-checklist-on-every-answer"
     },
     {
-      "question": "hurl test an endpoint that returns a non-JSON response",
-      "anchor": "beyond-json"
+      "question": "check that a json field exists and has a specific value in hurl",
+      "anchor": "the-predicates-you-will-use-most"
     },
     {
-      "question": "run hurl as a CI test suite for a REST API",
+      "question": "download a file with hurl and check its status before saving it",
+      "anchor": "downloading-a-file-and-checking-it-first"
+    },
+    {
+      "question": "use hurl files as a test suite in CI",
       "anchor": "for-the-api-developer-hurl-files-as-tests"
     },
     {
-      "question": "give a non-developer a readable script to call my API every night",
-      "anchor": "for-the-api-consumer-a-recipe-you-can-hand-over"
-    },
-    {
-      "question": "convert an existing curl+jq pipeline to a hurl file",
+      "question": "convert an existing curl command into a hurl file",
       "anchor": "already-have-a-curl-command"
     },
     {
-      "question": "hurl vs curl vs GUI clients — when to use which",
+      "question": "hurl vs curl vs GUI clients for api testing",
       "anchor": "hurl-curl-and-the-gui-clients"
     }
   ]

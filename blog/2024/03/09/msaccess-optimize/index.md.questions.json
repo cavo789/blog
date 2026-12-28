@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:12:16.801Z",
+  "generated": "2026-12-28T16:59:51.180Z",
+  "durationMs": 54687,
   "source": "index.md",
   "sourceHash": "d9c00485ef581547c27978c7300d10427450cabb",
-  "durationMs": 24353,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:35:29.425Z",
-    "articleHash": "0f9d522ff8332d797ac80cc2fda91a809b562b8d",
-    "questionsHash": "f52a2bf746eb40fb",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "speed up slow MS Access database without redesigning",
+      "question": "Step-by-step checklist to optimize an existing MS Access database",
       "anchor": ""
     },
     {
-      "question": "how to run the performance analysis tool in MS Access 2016",
+      "question": "MS Access 2016 performance analysis for queries only",
       "anchor": "ms-access---analyze-performance"
     },
     {
-      "question": "MS Access optimization checklist for existing database",
+      "question": "Can I improve Access performance myself without migrating to SQL Server or re-engineering the design?",
       "anchor": "do-it-yourself"
     },
     {
-      "question": "add primary key and index to existing Access table",
+      "question": "Which field makes a good primary key in Access, and why is a customer name a bad choice?",
       "anchor": "tables"
     },
     {
-      "question": "Access text field declared 255 chars slowing query performance",
+      "question": "When does adding indexes in Access hurt performance on inserts and updates?",
       "anchor": "tables"
     },
     {
-      "question": "why do VBA functions in an Access query bypass the index",
+      "question": "How to tell which Access text fields are declared larger than the data they actually store?",
+      "anchor": "tables"
+    },
+    {
+      "question": "Why are Access queries slower when criteria use VBA functions instead of native SQL?",
       "anchor": "queries"
     },
     {
-      "question": "Access SQL filter WHERE before JOIN speed",
-      "anchor": "queries"
-    },
-    {
-      "question": "convert Access macro to VBA module for speed",
+      "question": "Should Access macros be converted to VBA modules for speed?",
       "anchor": "macros"
     },
     {
-      "question": "compile VBA modules in Access database performance",
+      "question": "Compiling VBA modules in MS Access to improve performance",
       "anchor": "modules"
     },
     {
-      "question": "compact MS Access .accdb file reduce size",
+      "question": "How to compact an MS Access database to improve its performance?",
       "anchor": "database"
     }
   ]

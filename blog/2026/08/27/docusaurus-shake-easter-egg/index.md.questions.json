@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-15T09:19:28.870Z",
-  "durationMs": 41385,
+  "generated": "2026-12-28T13:58:43.189Z",
+  "durationMs": 66304,
   "source": "index.md",
   "sourceHash": "b7f997e2ac51b7e5946370987086d5426c9825c5",
   "questions": [
     {
-      "question": "phone shake easter egg docusaurus react",
+      "question": "How do you make an easter egg for phone readers when all the previous ones need a keyboard or DevTools?",
       "anchor": ""
     },
     {
-      "question": "how to show a full-screen overlay when the phone is shaken in Chrome for Android",
+      "question": "shake mascot in installed PWA on Android — supported or Chrome only?",
       "anchor": "shake-your-phone-see-what-happens"
     },
     {
-      "question": "why use jerk instead of raw acceleration for shake detection",
+      "question": "why thresholding devicemotion x, y, z separately fails for shake detection",
       "anchor": "why-it-works"
     },
     {
-      "question": "ios safari devicemotion permission requires a user tap",
+      "question": "How to stop one shake gesture from retriggering the full-screen overlay right after it appears?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "Why leave iOS Safari out of shake detection instead of adding a tap-to-enable permission prompt?",
       "anchor": "why-ios-is-left-out-on-purpose"
     },
     {
-      "question": "add shake detection component to docusaurus site",
+      "question": "How to add shake detection to a Docusaurus site so it works on every page?",
       "anchor": "installation"
     },
     {
-      "question": "simulate devicemotion shake event in devtools console without an accelerometer",
+      "question": "test shake detection in desktop DevTools console with no phone or accelerometer",
       "anchor": "testing-it-without-shaking-anything"
     },
     {
-      "question": "devicemotion event not firing on Android — how to debug",
-      "anchor": "how-to-debug-if-the-shake-does-nothing"
-    },
-    {
-      "question": "Chrome for Android silently blocks motion sensor permission per site",
+      "question": "Chrome for Android shake does nothing — how to check if Motion sensors are blocked for this site only?",
       "anchor": "1-allow-motion-sensors-for-the-site"
     },
     {
-      "question": "log raw accelerometer x y z values from devicemotion in the browser console",
+      "question": "how to watch raw motion sensor readings in console while handling phone",
       "anchor": "2-watch-the-raw-sensor-data"
     },
     {
-      "question": "how to compute jerk from consecutive devicemotion samples normalized by delta-time",
+      "question": "How to animate a shake-triggered full-screen overlay that pops in, trembles, then fades out?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "AI image generator rendered transparency checkerboard as opaque PNG pixels",
+      "question": "AI-generated PNG looks transparent but checkerboard is baked in as opaque pixels — how to tell real alpha from a fake?",
       "anchor": "the-image-was-the-hard-part-not-the-code"
     },
     {
-      "question": "shake detection triggers too easily — how to tune the jerk threshold on a real phone",
+      "question": "How to tune shake sensitivity on a real phone so normal handling doesn't trigger it?",
       "anchor": "tuning-the-jerk-threshold-on-a-real-phone"
     }
   ]

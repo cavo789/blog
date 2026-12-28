@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:33:51.507Z",
+  "generated": "2026-12-28T16:36:10.335Z",
+  "durationMs": 43232,
   "source": "index.md",
   "sourceHash": "d3523d77e2c7cdddce13f5098b1179a9893f5596",
-  "durationMs": 29343,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:55:27.700Z",
-    "articleHash": "a93b3a97e4f5ef0d50631864bc62e5c617996dde",
-    "questionsHash": "5c30f4c01a4a38da",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "winscp script synchronize local folder remote ftp",
-      "anchor": "the-script"
-    },
-    {
-      "question": "automated backup windows folder to synology nas",
+      "question": "WinSCP script to sync a local folder with a remote FTP/SFTP server when a file is newer on one side",
       "anchor": ""
     },
     {
-      "question": "winscp synchronize command script example ftp sftp",
+      "question": "Can WinSCP be used with a script for automated backups of Windows folders to a Synology NAS?",
+      "anchor": ""
+    },
+    {
+      "question": "Example WinSCP synchronize script to copy files between host and remote server",
       "anchor": "the-script"
     },
     {
-      "question": "run winscp script from dos command line",
+      "question": "How do I run a WinSCP synchronization script from a DOS session?",
       "anchor": "how-to-use"
     },
     {
-      "question": "winscp script configure ftp host port credentials",
+      "question": "How do I configure the FTP/SFTP connection details in a WinSCP sync script before using it?",
       "anchor": "how-to-use"
     },
     {
-      "question": "winscp synchronize what happens to deleted files on remote server",
+      "question": "Which local folder and remote folder should I set in the WinSCP script, and can the remote one be a subfolder?",
+      "anchor": "how-to-use"
+    },
+    {
+      "question": "Does WinSCP synchronize remove files from the remote server when they are deleted locally?",
       "anchor": "more-info"
     },
     {
-      "question": "winscp sync copy new files but leave existing unchanged",
+      "question": "What does WinSCP synchronize do if a file or folder already exists on both the local and remote sides?",
       "anchor": "more-info"
     },
     {
-      "question": "winscp synchronize local remote both direction parameter",
+      "question": "How to sync only from local to remote with WinSCP and ignore changes made on the remote server?",
       "anchor": "local--remote--both"
     },
     {
-      "question": "winscp bidirectional sync apply changes both ways",
+      "question": "WinSCP synchronize both mode — how does bi-directional sync work when both local and remote can change?",
       "anchor": "local--remote--both"
-    },
-    {
-      "question": "winscp command line file sync sftp port 22",
-      "anchor": "how-to-use"
     }
   ]
 }

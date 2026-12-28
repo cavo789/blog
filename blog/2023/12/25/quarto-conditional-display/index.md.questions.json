@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:32:40.842Z",
+  "generated": "2026-12-28T17:46:06.854Z",
+  "durationMs": 39279,
   "source": "index.md",
   "sourceHash": "23e85d5de3e5f2d985b84cd50ad30912fab64ee7",
-  "durationMs": 21664,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:00:11.484Z",
-    "articleHash": "83658f48b38551fcc193b0ca5812399fa40afea2",
-    "questionsHash": "edf704c67c22f1d8",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
   "questions": [
     {
-      "question": "quarto show different content for pdf vs html output",
-      "anchor": "content-visible-when"
-    },
-    {
-      "question": "hide wide table quarto pdf",
-      "anchor": "content-visible-when"
-    },
-    {
-      "question": "one markdown file quarto html pdf word slides conditional",
+      "question": "How can I use one Quarto Markdown file to generate HTML, PDF, Word and slides with different content in each?",
       "anchor": ""
     },
     {
-      "question": "quarto reveal.js only closing slide",
+      "question": "quarto hide wide tables from PDF but keep in HTML",
+      "anchor": ""
+    },
+    {
+      "question": "How to keep a long code example in HTML docs but leave it out of slides?",
+      "anchor": ""
+    },
+    {
+      "question": "How to add a closing Thank you / Questions section only to slides and not to HTML, PDF or Word?",
+      "anchor": ""
+    },
+    {
+      "question": "What is the difference between content-visible and content-hidden in Quarto for multi-format output?",
+      "anchor": ""
+    },
+    {
+      "question": "How does the content-visible when block decide what to show for a given output format?",
       "anchor": "content-visible-when"
     },
     {
-      "question": "quarto hide code listing in slideshow",
+      "question": "What do I need to wrap conditional content in, and what filter enables it in Quarto?",
       "anchor": "content-visible-when"
     },
     {
-      "question": "quarto content-visible when syntax",
+      "question": "How to check content-visible when with a sample file rendered to Word, HTML, revealjs and PDF?",
       "anchor": "content-visible-when"
     },
     {
-      "question": "quarto conditional block output-format filter",
+      "question": "Why would a Quarto file with only conditional paragraphs render just the title when converted to PDF?",
       "anchor": "content-visible-when"
     },
     {
-      "question": "quarto show paragraph only in word not pdf",
-      "anchor": "content-visible-when"
-    },
-    {
-      "question": "quarto content-visible when pdf",
-      "anchor": "content-visible-when"
-    },
-    {
-      "question": "quarto conditional display markdown",
+      "question": "content-visible when example showing a paragraph in some formats but leaving it out of PDF",
       "anchor": "content-visible-when"
     }
   ]

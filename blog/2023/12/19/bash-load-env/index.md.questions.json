@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-27T07:08:33.477Z",
-  "durationMs": 37090,
+  "generated": "2026-12-28T17:51:49.248Z",
+  "durationMs": 67630,
   "source": "index.md",
   "sourceHash": "a29a013b1cffdb146e6f71deefc4629e6024e8bb",
   "questions": [
     {
-      "question": "source .env bash",
+      "question": "How do I load a .env file into a Bash script?",
       "anchor": ""
     },
     {
-      "question": "how to make .env variables accessible inside a bash script",
+      "question": "bash .env values with spaces not loading correctly",
       "anchor": ""
     },
     {
-      "question": "bash .env value with spaces not loading correctly",
+      "question": "Why does loading a .env file with export and cat give unpredictable results?",
       "anchor": ""
     },
     {
-      "question": "export $(cat .env) breaks on spaces",
+      "question": "Reuse Laravel .env variables in a Bash script",
       "anchor": ""
     },
     {
-      "question": "reuse laravel .env variables in a bash script",
+      "question": "How can I externalize constants from a Bash script into a separate configuration file?",
       "anchor": ""
     },
     {
-      "question": "externalize bash script config to .env file",
+      "question": "Do variables loaded from a .env file disappear when the Bash script exits?",
       "anchor": ""
     },
     {
-      "question": "bash source .env subshell variables disappear after script exits",
+      "question": "direnv load .env automatically when cd into a project",
       "anchor": ""
     },
     {
-      "question": "direnv auto load .env on cd into project",
+      "question": "How does direnv unload environment variables when you leave a project directory?",
       "anchor": ""
     },
     {
-      "question": "bash read all key=value pairs from file into environment",
+      "question": "How to compare two environment files in the Linux console to spot a missing key?",
       "anchor": ""
     },
     {
-      "question": "source vs . command bash load env file",
+      "question": "batch edit same variable in .env files across many projects at once",
       "anchor": ""
     }
   ]

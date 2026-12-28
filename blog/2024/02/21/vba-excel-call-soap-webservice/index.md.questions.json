@@ -1,68 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:05:54.298Z",
+  "generated": "2026-12-28T17:06:30.981Z",
+  "durationMs": 49666,
   "source": "index.md",
   "sourceHash": "521aa2abb1e701d9bd610fd08a992770c0b2d1d6",
-  "durationMs": 23029,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:29:40.846Z",
-    "articleHash": "7af4774c922c035eed2e3a2cbb1ac0571c9eccfc",
-    "questionsHash": "c6df8a7bfbff6627",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "call SOAP web service from Excel VBA",
+      "question": "How to call a SOAP web service from Excel using VBA?",
       "anchor": ""
     },
     {
-      "question": "validate EU VAT number in Excel using VIES API",
+      "question": "Excel VBA example validating a European VAT number with VIES and opening the XML response",
       "anchor": ""
     },
     {
-      "question": "build SOAP XML request file VBA",
+      "question": "How to create the XML request file the VIES VAT validation service expects?",
       "anchor": "create-the-xml-message"
     },
     {
-      "question": "how to write SOAP envelope for VAT validation service",
-      "anchor": "create-the-xml-message"
-    },
-    {
-      "question": "VBA MSXML2 HTTP request Excel new workbook response",
+      "question": "How to set up an empty Excel workbook and a new VBA module to run a SOAP web service call?",
       "anchor": "create-the-excel-workbook"
     },
     {
-      "question": "how to send POST request from VBA and open XML answer in Excel",
+      "question": "How to add the library reference Excel VBA needs to make an HTTP request to a SOAP service?",
       "anchor": "create-the-excel-workbook"
     },
     {
-      "question": "replace XML placeholders with VBA variables",
+      "question": "How to get the SOAP web service's XML answer opened as a new workbook from VBA?",
+      "anchor": "create-the-excel-workbook"
+    },
+    {
+      "question": "What are the two placeholders in the VIES XML file?",
       "anchor": "about-placeholders"
     },
     {
-      "question": "how to inject dynamic values into SOAP XML template in VBA",
+      "question": "How to replace the placeholders in the XML file with my own values in the VBA subroutine?",
       "anchor": "about-placeholders"
     },
     {
-      "question": "curl SOAP web service Linux terminal",
+      "question": "Linux command-line VIES VAT validation without Excel VBA",
       "anchor": "a-linux-command-line-version"
     },
     {
-      "question": "xmlstarlet parse SOAP response command line",
+      "question": "How to format the XML answer returned from a command-line SOAP request on Linux?",
       "anchor": "a-linux-command-line-version"
-    },
-    {
-      "question": "VBA skeleton SOAP API call Excel tutorial",
-      "anchor": ""
-    },
-    {
-      "question": "add MSXML2 reference VBA module Excel",
-      "anchor": "create-the-excel-workbook"
     }
   ]
 }

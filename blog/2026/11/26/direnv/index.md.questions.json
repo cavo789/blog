@@ -1,54 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-27T07:26:38.776Z",
-  "durationMs": 23412,
+  "generated": "2026-12-28T13:29:04.631Z",
+  "durationMs": 42016,
   "source": "index.md",
   "sourceHash": "b4f7593aca75456259d4b7aaef76e8d31f82fdc6",
   "questions": [
     {
-      "question": "forgetting to source .env in new terminal docker compose picks up wrong credentials",
+      "question": "how do I stop one project's database password leaking into another project's shell?",
       "anchor": ""
     },
     {
-      "question": "direnv .envrc is blocked run allow",
+      "question": "Why is my .envrc blocked the first time I enter a new project directory?",
       "anchor": "seeing-direnv-in-action"
     },
     {
-      "question": "test direnv inside a docker container without touching my shell",
+      "question": "what happens to environment variables when I cd out of a project?",
+      "anchor": "seeing-direnv-in-action"
+    },
+    {
+      "question": "Can I try direnv in a Docker container first without changing my host shell config?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "how does direnv hook into cd without a background daemon",
+      "question": "does direnv use a background daemon or polling to detect when I cd?",
       "anchor": "why-it-works"
     },
     {
-      "question": "install direnv ubuntu zsh hook",
+      "question": "How do I add a path to PATH for just one project and have it cleaned up when I leave?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "how to install direnv on Ubuntu / WSL and hook it into zsh?",
       "anchor": "install"
     },
     {
-      "question": "direnv .envrc layout prepend PATH safely",
+      "question": "What should go in a minimal .envrc to load the .env file in the same directory?",
       "anchor": "what-goes-in-envrc"
     },
     {
-      "question": "auto load .env for docker-compose.yml no manual source",
+      "question": "Can .envrc run shell commands beyond just loading a .env file?",
+      "anchor": "what-goes-in-envrc"
+    },
+    {
+      "question": "Docker Compose is using the wrong database credentials from my previous project — how do I isolate variables per project?",
       "anchor": "the-docker-compose-use-case"
-    },
-    {
-      "question": "direnv switch between dev and staging .env files",
-      "anchor": "multiple-environments"
-    },
-    {
-      "question": "should I gitignore .envrc or commit it",
-      "anchor": "what-to-commit"
-    },
-    {
-      "question": "direnv not loading in VSCode integrated terminal",
-      "anchor": "direnv-and-vscode"
-    },
-    {
-      "question": "direnv vs just running source .env every time",
-      "anchor": "comparison-with-the-manual-approach"
     }
   ]
 }

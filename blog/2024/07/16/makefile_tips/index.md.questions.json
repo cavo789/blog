@@ -1,72 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:42:30.927Z",
+  "generated": "2026-12-28T16:27:39.516Z",
+  "durationMs": 41952,
   "source": "index.md",
-  "sourceHash": "11427762421c417d63806f237419f5900793f855",
-  "durationMs": 23135,
-  "rejected": [
-    {
-      "question": "makefile help target self documenting",
-      "anchor": "self-documenting-makefile",
-      "reason": "not answered: Article links to another post for the actual implementation code.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:03:22.160Z",
-    "articleHash": "546f904916f674b42a4e60bf8d5be010165345ab",
-    "questionsHash": "5c91df061a579a72",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "8ad01842a3f53c4edb68ecab01f034b77f34e94e",
   "questions": [
     {
-      "question": "makefile check if file exists before running command",
+      "question": "makefile tips and tricks for automation, file checks, conditionals and Docker",
+      "anchor": ""
+    },
+    {
+      "question": "makefile check if a file exists",
       "anchor": "how-to-check-if-a-file-exists-or-not"
     },
     {
-      "question": "make run target A then target B then target C in order",
+      "question": "how to check if a folder exists in a Makefile",
+      "anchor": "how-to-check-if-a-folder-exists-or-not"
+    },
+    {
+      "question": "how to run dependent targets in a specific order",
       "anchor": "running-dependent-targets"
     },
     {
-      "question": "makefile @ prefix suppress echoed command output",
+      "question": "make stop when a dependent target fails",
+      "anchor": "stop-the-job-if-a-target-fails"
+    },
+    {
+      "question": "stop make echoing the recipe command itself",
       "anchor": "dont-echo-the-command"
     },
     {
-      "question": "makefile if else conditional statement",
-      "anchor": "using-conditional-statements"
-    },
-    {
-      "question": "makefile - prefix ignore error and continue",
+      "question": "how to ignore an error in a make recipe and continue to the next line",
       "anchor": "ignore-error"
     },
     {
-      "question": "makefile SHELL bash instead of default sh",
+      "question": "how to force Makefile recipes to use bash instead of sh",
       "anchor": "make-sure-youre-using-bash"
     },
     {
-      "question": "makefile docker compose up as a target",
+      "question": "how to use substitution to derive an output filename from a variable",
+      "anchor": "substitution"
+    },
+    {
+      "question": "how to run Docker commands from Makefile targets",
       "anchor": "working-with-docker"
     },
     {
-      "question": "makefile missing separator error tab vs space",
-      "anchor": "tab-not-space"
-    },
-    {
-      "question": "makefile read variable from .env file",
+      "question": "how to read variables from a .env file into a Makefile",
       "anchor": "getting-information-from-the-env-file"
     },
     {
-      "question": "makefile check if variable starts with a given string",
-      "anchor": "how-to-check-if-a-variable-starts-with-a-given-value"
-    },
-    {
-      "question": "how to set default target in makefile so bare make runs it",
-      "anchor": "set-the-default-target"
+      "question": "how to check if PHP composer vendors are fresh before running a target",
+      "anchor": "working-with-php-project-and-vendors"
     }
   ]
 }

@@ -1,58 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-05T07:55:15.330Z",
-  "durationMs": 27796,
+  "generated": "2026-12-28T13:26:00.163Z",
+  "durationMs": 62995,
   "source": "index.md",
   "sourceHash": "cda7e217835d8010852e51df883fbca693c14529",
   "questions": [
     {
-      "question": "devcontainer workflow tips improve daily",
+      "question": "devcontainer daily workflow tips beyond the basics",
       "anchor": ""
     },
     {
-      "question": "how to give devcontainer a stable name based on folder",
+      "question": "How do I give a devcontainer a stable name so scripts can find it after every rebuild?",
       "anchor": "1-give-your-container-a-stable-name"
     },
     {
-      "question": "devcontainer named volume collision two users same project remote ssh",
+      "question": "Named volumes in a devcontainer shared between two people on the same Remote SSH server",
       "anchor": "2-name-volumes-after-the-project-and-the-user"
     },
     {
-      "question": "vs code extensions disappear after devcontainer rebuild how to persist",
+      "question": "How to keep my shell history after rebuilding a devcontainer?",
+      "anchor": "3-keep-your-shell-history"
+    },
+    {
+      "question": "Devcontainer rebuild reinstalls all VS Code extensions every time, how to cache them?",
       "anchor": "4-cache-the-vs-code-extensions"
     },
     {
-      "question": "devcontainer files owned by root not my user uid",
+      "question": "Devcontainer runs as a different user than my host, how do I match them?",
       "anchor": "5-match-your-uid-with-the-host"
     },
     {
-      "question": "mount ssh keys into devcontainer without copying private key",
-      "anchor": "6-use-your-ssh-keys-without-copying-them"
+      "question": "Git commits made inside a devcontainer use the wrong name and email",
+      "anchor": "7-commit-as-yourself"
     },
     {
-      "question": "keep personal vs code settings separate from team devcontainer",
-      "anchor": "9-keep-your-personal-taste-in-a-vs-code-profile"
-    },
-    {
-      "question": "which devcontainer lifecycle hook for one-time setup vs every open",
+      "question": "My devcontainer setup script runs again every time I reopen the window, how do I make it run only once?",
       "anchor": "12-use-the-right-lifecycle-hook"
     },
     {
-      "question": "devcontainer prebuilt image build once pull everywhere ci",
+      "question": "How can the team share one prebuilt devcontainer image instead of everyone building their own?",
       "anchor": "18-build-the-image-once-pull-it-everywhere"
     },
     {
-      "question": "docker-outside-of-docker devcontainer host path project folder",
+      "question": "Docker inside the devcontainer can't access the project on the host, how do I give it the host location?",
       "anchor": "20-give-docker-the-host-path-of-the-project"
-    },
-    {
-      "question": "devcontainer features replace run apt-get install",
-      "anchor": "16-use-features-instead-of-run-apt-get"
-    },
-    {
-      "question": "devcontainer auto open browser on port 3000",
-      "anchor": "13-name-your-ports-and-open-the-browser-automatically"
     }
   ]
 }

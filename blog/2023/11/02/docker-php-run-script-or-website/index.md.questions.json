@@ -1,65 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T17:58:20.295Z",
+  "generated": "2026-12-28T18:28:32.241Z",
+  "durationMs": 40474,
   "source": "index.md",
   "sourceHash": "ca8c4436948bb05ea44857f0efb81093279e7ea5",
-  "durationMs": 28745,
-  "rejected": [
-    {
-      "question": "quickest way to run php code in docker without apache",
-      "anchor": "",
-      "reason": "not answered: Article uses php:apache image; no non-apache alternative shown.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "php docker container php.ini default settings too strict",
-      "anchor": "",
-      "reason": "not answered: Only a link to another article; no fix given here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:29:22.435Z",
-    "articleHash": "11ccd29c90b4c29abcd614beada0e9309b643010",
-    "questionsHash": "5e00c2551de68d8c",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "docker run php script locally without installing php",
+      "question": "How to run a standard PHP script or website locally with Docker for quick testing?",
       "anchor": ""
     },
     {
-      "question": "how to test a single php file in a docker container",
+      "question": "run PHP locally without installing PHP or Apache",
       "anchor": ""
     },
     {
-      "question": "php:apache docker image mount local folder port 8080",
+      "question": "How to set up a temporary folder and PHP file to test with Docker?",
       "anchor": ""
     },
     {
-      "question": "docker php one-liner wsl no dependencies",
+      "question": "How to access a PHP site running in a Docker container from my browser?",
       "anchor": ""
     },
     {
-      "question": "mount current directory into php docker container so edits reflect instantly",
+      "question": "How to make local PHP file edits appear instantly in the browser when using Docker?",
       "anchor": ""
     },
     {
-      "question": "switch php version by changing docker image tag",
+      "question": "How to switch PHP versions when testing a site with Docker?",
       "anchor": ""
     },
     {
-      "question": "docker run php:apache -v .:/var/www/html -p 8080:80",
+      "question": "How to update php.ini when the default settings in a Docker PHP image are too tight?",
       "anchor": ""
     },
     {
-      "question": "serve php files from a local folder via docker container",
+      "question": "How to use Docker init to turn a one-off PHP container test into a proper project?",
+      "anchor": ""
+    },
+    {
+      "question": "How to run PHP quality tools with jakzal/phpqa without installing anything?",
+      "anchor": ""
+    },
+    {
+      "question": "Docker for plain HTML site with no PHP",
       "anchor": ""
     }
   ]

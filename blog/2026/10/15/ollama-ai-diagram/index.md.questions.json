@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:19:50.966Z",
-  "durationMs": 41677,
+  "generated": "2026-12-28T13:41:46.231Z",
+  "durationMs": 63117,
   "source": "index.md",
   "sourceHash": "cf7cb316cac1384f0aa043d8c1da4b2d183e4b39",
   "questions": [
     {
-      "question": "turn a plain-English sentence or a docker-compose.yaml into a ready-to-paste Mermaid fenced code block using Ollama in zsh",
+      "question": "turning a paragraph or one-off config file into a Mermaid diagram without a parser",
       "anchor": ""
     },
     {
-      "question": "In the plain-English demo, why does the flowchart branch on validation while saving and sending stay as plain steps?",
+      "question": "single-sentence flowchart branching only on validation",
       "anchor": "demo--plain-english-description"
     },
     {
-      "question": "How do I turn an existing docker-compose.yaml into a Mermaid diagram with dependency edges and the named volume, with image and published port in each service label?",
+      "question": "docker-compose.yaml to Mermaid service graph with dependencies, images, ports and volumes",
       "anchor": "demo--an-existing-config-file"
     },
     {
-      "question": "copy-paste sentences to try with ai-diagram and see the diagram in the Mermaid Live Editor",
+      "question": "what example sentences can I copy-paste to try ai-diagram?",
       "anchor": "more-sentences-to-try"
     },
     {
-      "question": "support ticket triage flowchart from a sentence with ai-diagram",
+      "question": "support ticket triage flowchart from plain English",
       "anchor": "support-ticket-triage"
     },
     {
-      "question": "How would ai-diagram draw a login flow with a lockout from a plain-English description?",
+      "question": "how do I show a login flow with lockout after failed attempts in Mermaid?",
       "anchor": "login-with-a-lockout"
     },
     {
-      "question": "e-commerce order flow as a Mermaid diagram from a description",
+      "question": "e-commerce order flowchart from a text description",
       "anchor": "an-e-commerce-order"
     },
     {
-      "question": "ai-diagram vs docker-python-mermaid: when is an ad-hoc LLM diagram better than a deterministic parser script for a compose file?",
+      "question": "ai-diagram vs docker-python-mermaid — which one when a diagram has to stay in sync?",
       "anchor": "where-this-actually-sits-next-to-docker-python-mermaid"
     },
     {
-      "question": "How does ai-diagram tell a file argument from free text, and infer whether to draw a service graph, a tree, or a sequence diagram?",
+      "question": "how does ai-diagram infer whether a file should become a service graph, a tree, or a sequence diagram?",
       "anchor": "the-ai-diagram-function"
     },
     {
-      "question": "How does ai-diagram clean up a chatty model reply and let me open the result in the Mermaid Live Editor with Ctrl+click?",
-      "anchor": "the-ai-diagram-function"
+      "question": "is ai-diagram available through the ai menu?",
+      "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "How do I install ai-diagram so it creates the function files for me?",
+      "question": "how do I install ai-diagram and its supporting files?",
       "anchor": "installing-it"
     }
   ]

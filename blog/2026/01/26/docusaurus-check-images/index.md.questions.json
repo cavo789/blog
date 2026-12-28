@@ -1,60 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:40:17.150Z",
+  "generated": "2026-12-28T14:30:13.148Z",
+  "durationMs": 74903,
   "source": "index.md",
   "sourceHash": "5ce9b9f298330baa62822dc4165f5de847f29f0e",
-  "durationMs": 41133,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:36:04.605Z",
-    "articleHash": "bbbcdc999be00c435d736796db7fb557ff7a3bad",
-    "questionsHash": "fd3ff3419d35f030",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "docusaurus blog enforce lazy loading all images and verify automatically",
+      "question": "What does lazy loading actually do for initial page load on image-heavy Docusaurus posts?",
       "anchor": ""
     },
     {
-      "question": "docker run playwright python check-images script docusaurus",
+      "question": "docusaurus image audit docker playwright python",
       "anchor": "running-the-check"
     },
     {
-      "question": "override docusaurus mdx image component add loading lazy attribute",
+      "question": "What does an image audit report show when a Docusaurus image is missing lazy loading and is large?",
+      "anchor": "running-the-check"
+    },
+    {
+      "question": "docusaurus markdown images not lazy loading by default",
       "anchor": "step-1-enforcing-lazy-loading-in-docusaurus"
     },
     {
-      "question": "how to automate checking every img tag has loading=lazy across hundreds of posts",
+      "question": "How do I make every Markdown-generated image in Docusaurus lazy-load and decode asynchronously?",
+      "anchor": "step-1-enforcing-lazy-loading-in-docusaurus"
+    },
+    {
+      "question": "How can I automatically verify lazy loading across hundreds of Docusaurus posts instead of inspecting DevTools manually?",
       "anchor": "step-2-trust-but-verify"
     },
     {
-      "question": "why static html download not enough to verify lazy loading need scroll",
+      "question": "Why isn't downloading the raw HTML enough to verify lazy loading on a Docusaurus page?",
       "anchor": "the-challenge-scrolling"
     },
     {
-      "question": "python beautifulsoup parse rendered page check img loading attribute",
+      "question": "How do I trigger scroll-dependent lazy loading while testing a Docusaurus page?",
+      "anchor": "the-challenge-scrolling"
+    },
+    {
+      "question": "How do I inspect every img tag in a rendered Docusaurus page after scrolling through it?",
       "anchor": "the-script"
     },
     {
-      "question": "check image file size and dimensions python pillow docusaurus blog",
+      "question": "python script to browse a list of Docusaurus post URLs and check their images",
       "anchor": "the-script"
     },
     {
-      "question": "docusaurus image lazy loading verification workflow docker python",
+      "question": "How do I check image dimensions and file size alongside lazy loading in a Docusaurus audit?",
+      "anchor": "additional-checks"
+    },
+    {
+      "question": "How do I keep lazy-loading and image-size checks consistent as my Docusaurus blog grows?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "docusaurus markdown image not lazy loading by default fix",
-      "anchor": "step-1-enforcing-lazy-loading-in-docusaurus"
-    },
-    {
-      "question": "playwright headless browser simulate user reading scroll to bottom",
-      "anchor": "the-challenge-scrolling"
     }
   ]
 }

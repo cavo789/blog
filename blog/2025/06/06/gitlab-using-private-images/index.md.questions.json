@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:57:45.970Z",
+  "generated": "2026-12-28T15:13:15.992Z",
+  "durationMs": 59688,
   "source": "index.md",
   "sourceHash": "374aa192874a3da4b9a130efd8e699acaf4c8144",
-  "durationMs": 42770,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:01:29.922Z",
-    "articleHash": "348b28b37a8b63d48186dc527a67f805203d7629",
-    "questionsHash": "f47ac4279a58d0a7",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "gitlab ci pull private docker image docker hub",
+      "question": "Why does a plain image pull fail in GitLab CI when the Docker Hub image is private?",
       "anchor": ""
     },
     {
-      "question": "docker pull authentication failed in gitlab pipeline private image",
+      "question": "gitlab ci private docker hub image — token and variables setup order?",
       "anchor": ""
     },
     {
-      "question": "why read-only docker hub token is safe for ci pipeline",
+      "question": "If a CI token for Docker Hub leaks, why can't it be used to push or modify my account?",
       "anchor": "why-it-works"
     },
     {
-      "question": "gitlab ci full debug tracing echo docker token variable",
-      "anchor": "create-two-cicd-variables-in-your-repository-page"
+      "question": "Why won't GitLab echo CI/CD credentials in job logs even when debug tracing is enabled?",
+      "anchor": "why-it-works"
     },
     {
-      "question": "docker hub access token read-only vs read/write private image access",
+      "question": "docker hub token permission to pull private images in CI?",
       "anchor": "create-a-token"
     },
     {
-      "question": "docker hub create token for gitlab ci private images",
+      "question": "Where do I create a Docker Hub token that CI can use in place of my password?",
       "anchor": "create-a-token"
     },
     {
-      "question": "gitlab ci variables docker credentials group level vs project level",
+      "question": "What two pieces of info do I need to store as GitLab CI/CD variables to log in to Docker Hub?",
       "anchor": "create-two-cicd-variables-in-your-repository-page"
     },
     {
-      "question": "gitlab ci/cd variable protected masked docker token hidden from logs",
+      "question": "set docker hub CI/CD variables at group or instance level instead of project?",
       "anchor": "create-two-cicd-variables-in-your-repository-page"
     },
     {
-      "question": "gitlab-ci.yml docker login pull private image syntax",
+      "question": "How do I wire Docker Hub authentication into gitlab-ci.yml using the CI/CD variables I just created?",
       "anchor": "your-gitlab-ciyml-file"
     },
     {
-      "question": "gitlab ci private docker image without committing credentials to repo",
-      "anchor": "why-it-works"
+      "question": "How do I pull a private Docker Hub image in GitLab CI without putting any secret in the repository?",
+      "anchor": "conclusion"
     }
   ]
 }

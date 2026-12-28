@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:50:21.717Z",
+  "generated": "2026-12-28T15:21:51.190Z",
+  "durationMs": 56422,
   "source": "index.md",
   "sourceHash": "71885ae5bdfe2970ac35a9fa3e516af90232a6b6",
-  "durationMs": 28047,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:55:18.126Z",
-    "articleHash": "072c3c5198833cf6e5a36f97fd7d45e6ceb09be6",
-    "questionsHash": "151cac4a971a7f81",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "windows terminal background image",
+      "question": "windows terminal background image instead of black screen",
       "anchor": ""
     },
     {
-      "question": "how to set a background picture in windows terminal",
+      "question": "How do I set a different background image for each Windows Terminal profile?",
       "anchor": ""
     },
     {
-      "question": "windows terminal appearance section background",
+      "question": "windows terminal background image for PowerShell CMD WSL SSH",
       "anchor": ""
     },
     {
-      "question": "change windows terminal black screen to custom image",
+      "question": "How do I open Windows Terminal settings to change its appearance?",
       "anchor": ""
     },
     {
-      "question": "windows terminal profile background image browse button",
+      "question": "where is background image setting in windows terminal",
       "anchor": ""
     },
     {
-      "question": "make windows terminal look less boring",
+      "question": "How can I preview a background image change immediately while my terminal is still open?",
       "anchor": ""
     },
     {
-      "question": "windows terminal live preview settings changes two tabs",
+      "question": "ready-made Windows Terminal background image download",
       "anchor": ""
     },
     {
-      "question": "windows terminal set background image step by step",
+      "question": "How do I generate my own background image for Windows Terminal?",
       "anchor": ""
     },
     {
-      "question": "customize windows terminal background with a picture",
+      "question": "How do I load an image file from my computer as the Windows Terminal background?",
       "anchor": ""
     },
     {
-      "question": "windows terminal background image where do I find the setting",
+      "question": "How do I customize the global prompt look and feel, not just the background image?",
       "anchor": ""
     }
   ]

@@ -1,53 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:30:49.307Z",
-  "durationMs": 45564,
+  "generated": "2026-12-28T14:42:10.486Z",
+  "durationMs": 82663,
   "source": "index.md",
   "sourceHash": "710f08c3d8afc28c28f209c0ed2d1b0f6a69a0f5",
   "questions": [
     {
-      "question": "Docusaurus blog changelog with multiple dated updates and notes",
+      "question": "Docusaurus only lets me put one updated date on a blog post with no explanation — how do I show readers what actually changed?",
       "anchor": ""
     },
     {
-      "question": "What will readers see on a post once the Updated component is wired in?",
+      "question": "docusaurus blog post changelog example on the rendered page",
       "anchor": "the-result"
     },
     {
-      "question": "Why can't Docusaurus's built-in `updated` field show multiple changes with descriptions?",
+      "question": "How can a changelog be generated from a post's frontmatter so I don't need a separate changelog file?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Does the changelog display automatically on every post with an `updated` entry, or do I have to add it manually each time?",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "Docusaurus changelog component installation — what to create and swizzle",
+      "question": "What needs to be created and customized in a Docusaurus site before a custom post changelog will work?",
       "anchor": "installation"
     },
     {
-      "question": "Updated component folder and files for Docusaurus",
+      "question": "How do I create a React component that checks a blog post's frontmatter for an update entry and parses it if present?",
       "anchor": "create-the-updated-component"
     },
     {
-      "question": "How does the Updated component parse the `updated` array's date and note from YAML frontmatter?",
-      "anchor": "create-the-updated-component"
-    },
-    {
-      "question": "How do I inject the Updated component into the swizzled BlogPostPage template?",
+      "question": "How do I swizzle BlogPostPage and inject a custom component into it so it runs automatically?",
       "anchor": "override-the-blogpostpage-template"
     },
     {
-      "question": "How do I add an `updated` array to an existing post's frontmatter and see it render?",
+      "question": "What if I already have a customized BlogPostPage from another component — how do I add the changelog component to that same file?",
+      "anchor": "override-the-blogpostpage-template"
+    },
+    {
+      "question": "Once the component is set up, how do I add update history to an existing post and verify it appears?",
       "anchor": "use-the-component"
     },
     {
-      "question": "How can I customize the styling of the rendered changelog?",
+      "question": "How do I change the styling of the rendered changelog to fit my blog's design?",
       "anchor": "use-the-component"
     },
     {
-      "question": "How does this changelog complement the 'over a year old' banner in showing what changed and when?",
+      "question": "Can a frontmatter changelog work alongside a banner that warns when a Docusaurus post is over a year old?",
       "anchor": "conclusion"
     }
   ]

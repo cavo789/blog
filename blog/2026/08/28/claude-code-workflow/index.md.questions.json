@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T08:55:00.233Z",
-  "durationMs": 38637,
+  "generated": "2026-12-28T13:57:25.709Z",
+  "durationMs": 55300,
   "source": "index.md",
   "sourceHash": "e400baaba18e1792dd6d59ac4f821b5e7d6b835a",
   "questions": [
     {
-      "question": "How do I stop re-explaining the same Bash script, Dockerfile, and TODO numbering rules to Claude Code every session?",
+      "question": "Claude Code forgets my standards for Bash scripts, Dockerfiles and file numbering in every new session — how do I stop re-explaining them?",
       "anchor": ""
     },
     {
-      "question": "In a five-layer .claude/ setup, how do a command, an agent, and a skill chain together for a pre-publish review?",
+      "question": "five layers Claude Code workflow in practice: command, agent, skill, hook, rule",
       "anchor": "what-five-layers-look-like-in-practice"
     },
     {
-      "question": "Why is the slash command the only layer Claude Code users actually discover via autocomplete, while hooks, skills, agents, and rules stay hidden?",
+      "question": "Why should most of my Claude Code setup stay invisible instead of adding more commands I have to remember to type?",
       "anchor": "why-a-layered-setup-works"
     },
     {
-      "question": "What's the right first slash command to build in a new .claude/ folder before adding any other layers?",
+      "question": "first Claude Code slash command for a new backlog entry without colliding on the next ID",
       "anchor": "start-here-your-first-slash-command"
     },
     {
-      "question": "claude code hooks that block or auto-approve tool calls deterministically, without asking the model?",
+      "question": "How do I set a hard line in Claude Code so certain tool calls are blocked or auto-approved automatically, with no AI judgment involved?",
       "anchor": "draw-a-hard-line-hooks"
     },
     {
-      "question": "How do I turn my project standards into a skill and have a separate agent judge work against it in isolation?",
+      "question": "How do I encode what 'good' looks like for my articles once, and have a separate Claude Code agent check against it?",
       "anchor": "encode-your-standards-skills-checked-by-agents"
     },
     {
-      "question": "For the time-to-value check, what counts as the first real proof — actual command output or just an install step — and when does it fail the 15% threshold?",
+      "question": "How do I check whether a blog post front-loads real proof instead of burying it under installation and explanation?",
       "anchor": "a-concrete-case-this-blogs-own-time-to-value-check"
     },
     {
-      "question": "claude code rules that load themselves the moment a matching file opens?",
+      "question": "always-on Claude Code rules that apply when a file opens, no invocation needed",
       "anchor": "always-on-no-invocation-needed-rules"
     },
     {
-      "question": "Why make Claude Code reviewer agents read-only so they can't edit the files they're reviewing?",
+      "question": "Why should Claude Code reviewer agents be read-only and not fix the issues they spot themselves?",
       "anchor": "why-the-reviewer-agents-cant-edit"
     },
     {
-      "question": "When should a slash command call a plain Bash script to count files or increment an ID instead of asking Claude to do it?",
+      "question": "Which Claude Code steps should be a plain deterministic script with zero AI involved, and which ones actually need judgment?",
       "anchor": "the-zero-token-script-one-more-time"
     }
   ]

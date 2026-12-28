@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:49:07.045Z",
-  "durationMs": 35608,
+  "generated": "2026-12-28T17:48:21.247Z",
+  "durationMs": 58476,
   "source": "index.md",
   "sourceHash": "daf960c03720c18fc4035b3c6986315ee3f340f0",
   "questions": [
     {
-      "question": "How do I edit php.ini when my Joomla site is running in a Docker container?",
+      "question": "Joomla Docker upload error - file larger than maximum upload size allowed",
       "anchor": ""
     },
     {
-      "question": "I get \"The selected file cannot be transferred because it is larger than the maximum upload size allowed\" in the Joomla admin — how do I increase the limit in Docker?",
+      "question": "How do I change php.ini settings for a PHP site running in a Docker image?",
       "anchor": ""
     },
     {
-      "question": "dockerized PHP max upload size php.ini override",
-      "anchor": ""
-    },
-    {
-      "question": "How do I add a volumes section to my compose.yaml if it's not there yet?",
+      "question": "How do I add a php.ini override to my compose.yaml file?",
       "anchor": "step-one---update-your-yaml-file"
     },
     {
-      "question": "compose.yaml volume mount overriding container php.ini",
+      "question": "Do I need a volumes section in compose.yaml before overriding php.ini?",
       "anchor": "step-one---update-your-yaml-file"
     },
     {
-      "question": "How do I create a local php.ini file to use instead of the container's default?",
+      "question": "compose.yaml which service for php.ini override Apache Docker",
+      "anchor": "step-one---update-your-yaml-file"
+    },
+    {
+      "question": "Where should I place my own php.ini file relative to my compose.yaml?",
       "anchor": "step-two---create-your-own-phpini-file"
     },
     {
-      "question": "Should my custom php.ini be placed in the same folder as compose.yaml?",
+      "question": "What settings do I define in my custom php.ini file to fix upload limits?",
       "anchor": "step-two---create-your-own-phpini-file"
     },
     {
-      "question": "What upload-related settings should I define in my custom php.ini for larger file uploads?",
+      "question": "minimal custom php.ini example for Docker",
       "anchor": "step-two---create-your-own-phpini-file"
     },
     {
-      "question": "How do I restart my container(s) after setting up the php.ini mount so the changes take effect?",
+      "question": "How do I make Docker pick up my php.ini changes after editing compose.yaml?",
       "anchor": "step-three---restart-your-container"
     },
     {
-      "question": "docker compose php.ini changes not applied until restart",
+      "question": "Rebuild or restart container after changing mounted php.ini?",
       "anchor": "step-three---restart-your-container"
     }
   ]

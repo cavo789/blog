@@ -1,59 +1,45 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:43:21.338Z",
+  "generated": "2026-12-28T16:26:45.999Z",
+  "durationMs": 64833,
   "source": "index.md",
   "sourceHash": "024213a61e1dc711065b9540e5f4cd9f2b2e9506",
-  "durationMs": 21515,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:04:08.789Z",
-    "articleHash": "9a1d60a36f2f2b057a7a7127083e3400d53be187",
-    "questionsHash": "a90437c5eb5d5567",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "sql formatter single line query",
+      "question": "How do I turn a single-line legacy SQL query into an indented, readable statement?",
       "anchor": ""
     },
     {
-      "question": "how to make unreadable legacy sql readable",
+      "question": "free SQL formatter for legacy code",
       "anchor": ""
     },
     {
-      "question": "free self-hosted sql beautifier",
+      "question": "Can I run an SQL formatter myself on my own server?",
       "anchor": ""
     },
     {
-      "question": "sql code reformat copy paste tool",
+      "question": "Where can I try an SQL formatter online without installing anything?",
       "anchor": ""
     },
     {
-      "question": "format ugly sql before code review",
+      "question": "SQL Formatter source code download",
       "anchor": ""
     },
     {
-      "question": "sql formatter github source",
+      "question": "Can I just drop a messy SQL query into a tool and get clean output back?",
       "anchor": ""
     },
     {
-      "question": "beautify old database queries all on one line",
+      "question": "Why are there far fewer reformatting tools for SQL than for JSON, PHP, or JavaScript?",
       "anchor": ""
     },
     {
-      "question": "how to indent sql query with no line breaks",
+      "question": "Are there similar self-hosted, single-purpose tools for JSON and Excel formulas?",
       "anchor": ""
     },
     {
-      "question": "self-hosted sql formatting tool like json prettier",
-      "anchor": ""
-    },
-    {
-      "question": "sql beautifier free online demo",
+      "question": "legacy SQL formatting before code review",
       "anchor": ""
     }
   ]

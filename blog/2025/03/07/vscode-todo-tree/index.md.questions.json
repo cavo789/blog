@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:43:22.414Z",
+  "generated": "2026-12-28T15:29:40.211Z",
+  "durationMs": 79585,
   "source": "index.md",
   "sourceHash": "fb17c9416b3dccd67dc89e8ab885e44d0efb6a87",
-  "durationMs": 45748,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:49:08.770Z",
-    "articleHash": "a135af447d995bf9ed8c49e043947c20a1bbccef",
-    "questionsHash": "d511046b9e7a86ac",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "vscode extension show all TODO FIXME in one list",
+      "question": "VSCode extension to list all TODO, FIXME and TEMPORARY comments in one place",
       "anchor": ""
     },
     {
-      "question": "how to see all temporary comments across my project in VSCode",
+      "question": "How do I search for TODO comments in every file of a VSCode workspace at once?",
       "anchor": ""
     },
     {
-      "question": "todo tree extension vscode sidebar",
+      "question": "How can I group TODO, FIXME and other pending-task comments by type in VSCode?",
       "anchor": ""
     },
     {
-      "question": "forgetting debugging comments in bash scripts need a reminder",
+      "question": "How do I jump directly from a listed TODO to the exact line in my codebase?",
       "anchor": ""
     },
     {
-      "question": "vscode aggregate code annotations dashboard",
+      "question": "Does Todo Tree support my own custom comment tags, not just TODO and FIXME?",
       "anchor": ""
     },
     {
-      "question": "click todo in vscode and jump to that line of code",
+      "question": "Where does Todo Tree appear after installing it in VSCode?",
       "anchor": ""
     },
     {
-      "question": "custom todo tags vscode extension beyond FIXME",
+      "question": "How can I avoid forgetting temporary commented-out blocks I add while debugging Bash scripts?",
       "anchor": ""
     },
     {
-      "question": "track all TOFIX and TEMPORARY markers in large codebase",
+      "question": "stop git commits with leftover TODO markers",
       "anchor": ""
     },
     {
-      "question": "vscode extension that lists every TODO comment in workspace",
+      "question": "VSCode extension to show errors and warnings inline while editing",
       "anchor": ""
     },
     {
-      "question": "where are all my FIXME comments in this project vscode",
+      "question": "How do I export my installed VSCode extensions to reinstall them on another machine?",
       "anchor": ""
     }
   ]

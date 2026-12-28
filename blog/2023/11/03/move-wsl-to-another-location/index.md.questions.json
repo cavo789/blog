@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:05:13.768Z",
+  "generated": "2026-12-28T18:21:56.842Z",
+  "durationMs": 57928,
   "source": "index.md",
   "sourceHash": "4a385abdfd3c5919be8a98cf260d5853a1b22443",
-  "durationMs": 14917,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:35:11.131Z",
-    "articleHash": "06800a5c99431e3297d2e3aeab8debf4e43745d5",
-    "questionsHash": "cbea5385306e6ed9",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "move WSL distribution to D drive",
+      "question": "My C: drive is almost full from WSL2 - how do I move it to a D: drive?",
       "anchor": ""
     },
     {
-      "question": "wsl --export wsl --import change drive location",
+      "question": "do I need a temporary folder on the new drive when moving WSL?",
       "anchor": ""
     },
     {
-      "question": "how to relocate WSL2 off C drive without losing data",
+      "question": "how to check which WSL distributions are installed and their names",
       "anchor": ""
     },
     {
-      "question": "Docker Desktop WSL partition move to different disk",
+      "question": "Do I need to shut down WSL completely before moving it?",
       "anchor": ""
     },
     {
-      "question": "wsl unregister import another drive PowerShell admin",
+      "question": "move WSL distribution - admin PowerShell required?",
       "anchor": ""
     },
     {
-      "question": "C drive full WSL Linux distribution free up space",
+      "question": "How do I back up a WSL distribution before removing the original copy from C:?",
       "anchor": ""
     },
     {
-      "question": "change WSL install location to second drive",
+      "question": "recreate WSL distribution on new drive from backup",
       "anchor": ""
     },
     {
-      "question": "wsl --export tar file then import new path",
+      "question": "How do I move the Docker Desktop WSL partition to a second disk?",
       "anchor": ""
     },
     {
-      "question": "move Docker data WSL2 to D drive step by step",
+      "question": "Do I have to move each WSL distribution separately, one at a time?",
       "anchor": ""
     },
     {
-      "question": "relocate WSL distro without reinstalling packages",
+      "question": "Will opening Linux folders in Windows Explorer still work after moving WSL?",
+      "anchor": ""
+    },
+    {
+      "question": "Do I need to restart my PC after moving WSL to another drive?",
       "anchor": ""
     }
   ]

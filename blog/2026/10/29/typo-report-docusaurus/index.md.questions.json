@@ -1,58 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-10-29T08:11:25.839Z",
-  "durationMs": 32866,
+  "generated": "2026-12-28T13:37:40.153Z",
+  "durationMs": 30500,
   "source": "index.md",
   "sourceHash": "55c74a28bb50fc5bae569c421f698512adabc325",
   "questions": [
     {
-      "question": "docusaurus reader feedback widget no database php",
+      "question": "Docusaurus blog feedback widget — let readers flag typos, errors and outdated content without a database",
       "anchor": ""
     },
     {
-      "question": "how to let readers select text and report a typo on my blog",
-      "anchor": "see-it-in-action"
-    },
-    {
-      "question": "static site feedback form shared hosting no node docker",
+      "question": "Why use PHP for a Docusaurus backend on shared hosting instead of Node or serverless?",
       "anchor": "why-php"
     },
     {
-      "question": "htaccess protect json files from public read",
+      "question": "How to stop visitors from opening the feedback JSON files directly on the server?",
       "anchor": "protect-the-json-files"
     },
     {
-      "question": "docusaurus ssr crash react component touches window",
+      "question": "How to generate the secrets the PHP feedback API needs to sign nonces and hash IPs?",
+      "anchor": "secrets"
+    },
+    {
+      "question": "React text-selection component crashes Docusaurus SSR when it touches window/document — how to guard it?",
       "anchor": "ssr-safety-first"
     },
     {
-      "question": "react state machine six phases feedback widget",
-      "anchor": "state-machine"
+      "question": "Feedback widget with typo / incorrect info / outdated / suggestion types for selected text",
+      "anchor": "feedback-types"
     },
     {
-      "question": "popover tooltip position below text selection overflow",
+      "question": "How to position a feedback popover under a text selection without it overflowing the viewport?",
       "anchor": "tooltip-positioning"
     },
     {
-      "question": "hmac nonce prevent replay attack php feedback api",
-      "anchor": "layer-3--hmac-nonce"
-    },
-    {
-      "question": "deduplicate feedback submissions same reader",
-      "anchor": "layer-7--deduplication"
-    },
-    {
-      "question": "shared hosting nat per-ip rate limit broken",
-      "anchor": "shared-hosting-nat"
-    },
-    {
-      "question": "admin dashboard view feedback reports by type docusaurus",
+      "question": "How to build an admin dashboard in Docusaurus to review reader feedback reports by type, newest first?",
       "anchor": "part-4--the-admin-dashboard"
     },
     {
-      "question": "honeypot type whitelist input validation php form",
-      "anchor": "layer-4--input-validation-type-whitelist-and-honeypot"
+      "question": "How to validate an HMAC nonce before accepting a feedback report in PHP?",
+      "anchor": "layer-3--hmac-nonce"
+    },
+    {
+      "question": "Per-IP rate limiting for a PHP feedback endpoint with no database — how to implement it?",
+      "anchor": "layer-6--per-ip-rate-limits"
+    },
+    {
+      "question": "How to deduplicate feedback reports for the same passage so bots can't flood the JSON file?",
+      "anchor": "layer-7--deduplication"
+    },
+    {
+      "question": "Shared hosting NAT makes per-IP limits block real readers — what are the trade-offs?",
+      "anchor": "shared-hosting-nat"
     }
   ]
 }

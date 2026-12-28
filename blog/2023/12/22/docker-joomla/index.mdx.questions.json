@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:48:31.402Z",
-  "durationMs": 30843,
+  "generated": "2026-12-28T17:49:25.570Z",
+  "durationMs": 54277,
   "source": "index.mdx",
   "sourceHash": "dfe88c923206782a66251680daac95790e78fd66",
   "questions": [
     {
-      "question": "Run Joomla on localhost with Docker without installing Joomla or MySQL on my disk",
-      "anchor": ""
-    },
-    {
-      "question": "How do I start Joomla with one docker-compose.yml file in two minutes?",
+      "question": "How can I get a Joomla site running locally with Docker using just one file?",
       "anchor": "two-minutes-one-file-your-joomla-is-running"
     },
     {
-      "question": "What network and containers does `docker compose up` create for Joomla and its database?",
+      "question": "How does the Joomla container reach the database container once both are started?",
       "anchor": "what-just-happened"
     },
     {
-      "question": "Where is the example docker-compose.yml for the official Joomla Docker image?",
+      "question": "docker compose for apache php mysql joomla - why needed",
       "anchor": "docker-compose"
     },
     {
-      "question": "Why do I see an error page on localhost:8080 right after starting, before MySQL is ready?",
+      "question": "Why do I see an error page instead of the Joomla installer right after starting the containers?",
       "anchor": "download-images"
     },
     {
-      "question": "How do I persist my Joomla Docker site on disk instead of losing it in RAM on restart?",
-      "anchor": "everything-is-done-in-ram"
+      "question": "joomla docker image php apache included?",
+      "anchor": "docker-images"
     },
     {
-      "question": "How to sync files between my Joomla Docker container and my computer?",
+      "question": "finish joomla installer after docker containers start",
+      "anchor": "install-joomla"
+    },
+    {
+      "question": "How do I synchronize Joomla files from the container to my computer so they persist?",
       "anchor": "synchronize-with-your-computer"
     },
     {
-      "question": "How can I run a CLI command inside a running Joomla Docker container?",
-      "anchor": "start-a-cli-command"
-    },
-    {
-      "question": "How to use a different port than 8080 when running multiple Joomla Docker projects?",
+      "question": "second joomla docker project different port, no conflict",
       "anchor": "using-another-port"
     },
     {
-      "question": "How to switch the Joomla Docker database to PostgreSQL or MariaDB instead of MySQL?",
+      "question": "How do I switch the Joomla Docker setup to PostgreSQL instead of MySQL?",
       "anchor": "did-you-prefer-postgresql-or-mariadb"
     },
     {
-      "question": "Can I run the same Joomla Docker Compose commands in PowerShell on Windows instead of WSL?",
+      "question": "Can I run the same Joomla Docker commands from PowerShell or WSL on Windows?",
       "anchor": "working-with-windows"
     },
     {
-      "question": "Joomla Docker one-liner CLI command to install everything in seconds",
+      "question": "Is there a one-liner CLI way to install Joomla with Docker?",
       "anchor": "bonus---install-joomla-with-a-cli-one-liner"
     }
   ]

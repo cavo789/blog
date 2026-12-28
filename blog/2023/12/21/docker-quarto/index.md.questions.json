@@ -1,72 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:29:05.867Z",
+  "generated": "2026-12-28T17:50:31.574Z",
+  "durationMs": 55963,
   "source": "index.md",
   "sourceHash": "d5904c0b8aa30ca6b657bb27ef1647925a7b429d",
-  "durationMs": 29580,
-  "rejected": [
-    {
-      "question": "quarto extensions community features beyond basic render",
-      "anchor": "going-further",
-      "reason": "not answered: Only mentions extensions exist; details are in a linked article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:56:43.334Z",
-    "articleHash": "6d594cd61de533a288ed8f31c929d7fe46d1fc88",
-    "questionsHash": "abcb7826093b89fb",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "quarto docker render markdown to pdf html reveal.js no install",
+      "question": "quarto markdown formats besides pdf",
       "anchor": ""
     },
     {
-      "question": "how to render a markdown file to pdf using quarto docker image",
-      "anchor": "render-your-first-pdf-without-installing-anything"
-    },
-    {
-      "question": "docker run -v .:/input quarto render --to pdf command",
-      "anchor": "render-your-first-pdf-without-installing-anything"
-    },
-    {
-      "question": "quarto markdown source file same content different output formats",
-      "anchor": "the-same-file-as-html-and-as-a-slideshow"
-    },
-    {
-      "question": "quarto reveal.js slide breaks ::: syntax multiple slides",
-      "anchor": "the-same-file-as-html-and-as-a-slideshow"
-    },
-    {
-      "question": "convert quarto markdown to html and slideshow from one file",
-      "anchor": "the-same-file-as-html-and-as-a-slideshow"
-    },
-    {
-      "question": "build custom quarto docker image from dockerfile",
-      "anchor": "build-your-own-image-optional--skip-it-if-the-official-one-is-enough"
-    },
-    {
-      "question": "quarto docker image official vs custom when to build your own",
-      "anchor": "build-your-own-image-optional--skip-it-if-the-official-one-is-enough"
-    },
-    {
-      "question": "doc-as-code quarto docker avoid local installation",
+      "question": "How do I run Quarto from Docker instead of installing it the old-fashioned way?",
       "anchor": ""
     },
     {
-      "question": "deploy quarto reveal.js slideshow html to ftp server",
+      "question": "How do I render my first PDF from Markdown with Quarto in Docker using the official prebuilt image?",
+      "anchor": "render-your-first-pdf-without-installing-anything"
+    },
+    {
+      "question": "What do the Docker run options do for mounting my current folder, setting the working directory, keeping generated files owned by me, and removing the container afterwards?",
+      "anchor": "render-your-first-pdf-without-installing-anything"
+    },
+    {
+      "question": "How can I make Quarto show only warnings and errors and hide the rest of the output?",
+      "anchor": "render-your-first-pdf-without-installing-anything"
+    },
+    {
+      "question": "Do I need separate source files for PDF, HTML and slides, or can the same Markdown file be reused for all of them?",
+      "anchor": "the-source-file"
+    },
+    {
+      "question": "render markdown to html with quarto docker",
       "anchor": "the-same-file-as-html-and-as-a-slideshow"
     },
     {
-      "question": "quarto render quiet flag show only warnings docker",
-      "anchor": "render-your-first-pdf-without-installing-anything"
+      "question": "How do I turn a one-slide Quarto reveal.js presentation into a multi-slide slideshow?",
+      "anchor": "the-same-file-as-html-and-as-a-slideshow"
+    },
+    {
+      "question": "What files need to be copied to a remote server to publish a Quarto reveal.js slideshow?",
+      "anchor": "the-same-file-as-html-and-as-a-slideshow"
+    },
+    {
+      "question": "build my own quarto docker image instead of using the official one",
+      "anchor": "build-your-own-image-optional--skip-it-if-the-official-one-is-enough"
     }
   ]
 }

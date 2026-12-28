@@ -1,68 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:39:49.901Z",
+  "generated": "2026-12-28T16:30:17.873Z",
+  "durationMs": 33284,
   "source": "index.md",
   "sourceHash": "c5ccbe3cda3147487a3d2bc6ca4fa91db27f9cd2",
-  "durationMs": 39722,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:00:38.168Z",
-    "articleHash": "f15a8daa75da7bc64a53b5ffa8b899645ba35e09",
-    "questionsHash": "5f67ddb6bf836807",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "Behat BDD PHP functional tests plain English",
+      "question": "how to do functional BDD testing in PHP by simulating a user logging in and clicking around a web app",
       "anchor": ""
     },
     {
-      "question": "how to write BDD scenarios before any code exists",
+      "question": "writing Behat scenarios in plain English before the website is built",
       "anchor": "introduction-to-bdd---behavior-driven-development"
     },
     {
-      "question": "what does a Behat .feature file look like",
+      "question": "what does a completed Behat scenario look like for going to a site, clicking the blog menu, and seeing a list of blog items?",
       "anchor": "result"
     },
     {
-      "question": "set up Behat testing environment with Docker",
+      "question": "how to set up a first Behat project with Docker alongside a Laravel app?",
       "anchor": "set-up-the-project"
     },
     {
-      "question": "composer require behat",
+      "question": "installing Behat in a new PHP project",
       "anchor": "lets-install-behat"
     },
     {
-      "question": "write step definitions in PHP for Behat",
+      "question": "how to map plain English Gherkin steps to PHP step definitions?",
       "anchor": "writing-your-steps-in-php"
     },
     {
-      "question": "Behat Mink browser automation",
+      "question": "how to use Mink to drive a real browser from Behat steps?",
       "anchor": "using-mink"
     },
     {
-      "question": "run headless Chrome with Behat",
+      "question": "installing the Mink extension for Behat",
+      "anchor": "installing-the-mink-extension"
+    },
+    {
+      "question": "how to get Chrome running in Docker so Behat tests can use a real browser?",
       "anchor": "time-to-run-chrome"
     },
     {
-      "question": "Behat simulate click on menu item",
+      "question": "how to implement the step definition that clicks a menu item and checks the result?",
       "anchor": "writing-our-iclickonthemenuitem-method"
     },
     {
-      "question": "docker-compose.yml for PHP Behat",
-      "anchor": "set-up-the-project"
-    },
-    {
-      "question": "FeatureContext.php example Behat",
-      "anchor": "featurecontextphp"
-    },
-    {
-      "question": "Gherkin scenario example Behat",
-      "anchor": "result"
+      "question": "where can I find all the example files for this Behat setup and how do I run them?",
+      "anchor": "appendix---list-of-files-and-their-contents-and-how-to-run-them"
     }
   ]
 }

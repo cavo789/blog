@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T10:25:09.777Z",
-  "durationMs": 50220,
+  "generated": "2026-12-28T16:55:48.123Z",
+  "durationMs": 50726,
   "source": "index.md",
   "sourceHash": "ae379172b75eb61751cfb34cd6f6a8abce955e92",
   "questions": [
     {
-      "question": "How is Zsh with Oh-My-Zsh different from Bash in terms of auto-completion, plugins and themes?",
+      "question": "What does switching to Zsh and Oh-My-ZSH actually improve over Bash?",
       "anchor": ""
     },
     {
-      "question": "What does the finished prompt show about my current folder, Git branch and untracked files without typing git status?",
+      "question": "Powerlevel10k prompt git branch and pending changes at a glance",
       "anchor": "where-were-going"
     },
     {
-      "question": "oh-my-zsh framework vs theme — what aliases and functions come out of the box?",
+      "question": "Is Oh-My-Zsh a theme or a framework, and what aliases come built in?",
       "anchor": "why-its-worth-the-ten-minutes"
     },
     {
-      "question": "How do I test Oh-My-Zsh in a throwaway Docker container before switching my login shell?",
+      "question": "How can I test Oh-My-ZSH in a throwaway Docker container without changing my login shell?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "What are the exact apt-get, chsh and curl commands to install zsh and Oh-My-Zsh on Linux?",
+      "question": "How to install Zsh and Oh-My-ZSH on Linux?",
       "anchor": "installation"
     },
     {
-      "question": "How do I install Powerlevel10k as my Oh-My-Zsh theme?",
+      "question": "How to install the Powerlevel10k theme with Oh-My-ZSH?",
       "anchor": "powerlevel10k"
     },
     {
-      "question": "powerlevel10k prompt remove default username and hostname display",
+      "question": "How to hide the username and hostname in the Powerlevel10k prompt?",
       "anchor": "powerlevel10k"
     },
     {
-      "question": "How does `take` create a folder and enter it in one command?",
+      "question": "How to make a new directory and enter it in one command in Zsh?",
       "anchor": "some-features-i-use-daily"
     },
     {
-      "question": "cd ...... go up five parent directories in one go",
+      "question": "How to go up five parent directories in a single cd?",
       "anchor": "some-features-i-use-daily"
     },
     {
-      "question": "What does the `gst` alias show, and does it work from any depth inside a Git repo?",
+      "question": "zsh tab completion for folders, flags and git branches",
       "anchor": "some-features-i-use-daily"
     },
     {
-      "question": "How do I uninstall Oh-My-Zsh?",
+      "question": "how to uninstall Oh-My-ZSH",
       "anchor": "uninstalling-oh-my-zsh"
     }
   ]

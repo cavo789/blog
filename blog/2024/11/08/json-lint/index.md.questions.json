@@ -1,55 +1,45 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:10:36.795Z",
+  "generated": "2026-12-28T15:57:16.123Z",
+  "durationMs": 69415,
   "source": "index.md",
   "sourceHash": "36e34eda072f89526995ad37860033f8383ea10b",
-  "durationMs": 29970,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:28:02.641Z",
-    "articleHash": "db1800b73a8c668ba5e4c14c9b46c62e5294b402",
-    "questionsHash": "719c9ec77b2be16d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "online json linter tree view code folding",
+      "question": "online JSON linter paste JSON as foldable tree",
       "anchor": ""
     },
     {
-      "question": "paste json string check syntax errors free tool",
+      "question": "How do I check a JSON string I'm writing for syntax errors online?",
       "anchor": ""
     },
     {
-      "question": "how to validate json in browser without installing anything",
+      "question": "How do I analyze JSON code received from an API call?",
       "anchor": ""
     },
     {
-      "question": "json linter open source github",
+      "question": "Where can I get the source code for the online JSON linter tool?",
       "anchor": ""
     },
     {
-      "question": "inspect api json response collapsible structure online",
+      "question": "How can I render a JSON file as a mind map when the structure matters more than the values?",
       "anchor": ""
     },
     {
-      "question": "chrome extension format json response page",
+      "question": "generate fake JSON data for testing",
+      "anchor": ""
+    },
+    {
+      "question": "Chrome extension that automatically formats JSON pages",
       "anchor": "chrome-addon"
     },
     {
-      "question": "json formatter chrome addon",
+      "question": "Why does Chrome display a JSON page as raw text?",
       "anchor": "chrome-addon"
     },
     {
-      "question": "make chrome display raw json as readable tree",
-      "anchor": "chrome-addon"
-    },
-    {
-      "question": "auto format json api response in browser",
+      "question": "How do I view JSON returned by a web page in Chrome in readable form without copying it elsewhere?",
       "anchor": "chrome-addon"
     }
   ]

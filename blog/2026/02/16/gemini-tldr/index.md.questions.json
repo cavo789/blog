@@ -1,55 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:43:46.528Z",
+  "generated": "2026-12-28T14:26:11.560Z",
+  "durationMs": 44492,
   "source": "index.md",
   "sourceHash": "419bddca74f37b860e5ee4b721cab2d90525d4ca",
-  "durationMs": 46436,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:38:32.900Z",
-    "articleHash": "49f37c468bead40c74d641fa2587725eaaf0067f",
-    "questionsHash": "23aa4eb844d86b06",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "automate TL;DR summaries Docusaurus blog Gemini AI",
+      "question": "How can I automatically generate TL;DR summaries for my Docusaurus blog posts with Gemini AI?",
       "anchor": ""
     },
     {
-      "question": "how to reduce a long blog post to a few sentences with AI",
+      "question": "How does a Gemini-generated TL;DR compare to reading the original opening paragraphs of a long post?",
       "anchor": "before-and-after"
     },
     {
-      "question": "python script reads markdown calls Gemini injects summary back into file",
+      "question": "How does the script find Markdown posts, summarize them, and put the summary back into the post?",
       "anchor": "the-concept"
     },
     {
-      "question": "Docusaurus custom React component for article summary box",
+      "question": "Docusaurus TL;DR display with a custom React component",
       "anchor": "the-react-component"
     },
     {
-      "question": "google-genai python package summarize blog markdown",
+      "question": "Where do I get a Gemini API key for the Python TL;DR script?",
       "anchor": "the-automation-script"
     },
     {
-      "question": "docker run python gemini api mount project directory .env",
+      "question": "How do I run the TL;DR Python script inside Docker?",
       "anchor": "running-with-docker"
     },
     {
-      "question": "run AI summary script on single file vs entire folder of posts",
+      "question": "TL;DR summary for a single blog post file",
       "anchor": "generating-summaries"
     },
     {
-      "question": "Gemini API 429 RESOURCE_EXHAUSTED error",
+      "question": "How do I generate TL;DRs for all the posts in a folder in one go?",
+      "anchor": "generating-summaries"
+    },
+    {
+      "question": "How do I fix a 429 RESOURCE_EXHAUSTED error when generating Gemini summaries?",
       "anchor": "error---429-resource_exhausted"
     },
     {
-      "question": "how to add automatic AI-generated TL;DR to Docusaurus blog workflow",
+      "question": "Is automating TL;DR summaries worth it compared to writing them manually for a technical blog?",
       "anchor": "conclusion"
     }
   ]

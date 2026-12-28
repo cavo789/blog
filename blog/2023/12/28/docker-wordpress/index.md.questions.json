@@ -1,64 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:40:02.043Z",
+  "generated": "2026-12-28T17:38:28.319Z",
+  "durationMs": 65548,
   "source": "index.md",
   "sourceHash": "58c62d38ce30dba028afe12f4dd2c5a773cbadd0",
-  "durationMs": 33222,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:05:42.664Z",
-    "articleHash": "3605ef62215d5f5d7a5f80affc5c369ccfde87a3",
-    "questionsHash": "a11ac28317b8d0fd",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "docker run wordpress without docker-compose",
+      "question": "install WordPress with Docker without docker-compose",
+      "anchor": ""
+    },
+    {
+      "question": "Can you really get a working WordPress site running with just three Docker commands?",
+      "anchor": ""
+    },
+    {
+      "question": "How to configure WordPress database settings in Docker without editing any config files?",
       "anchor": "three-commands-one-wordpress-site"
     },
     {
-      "question": "install WordPress Docker three commands only",
+      "question": "WordPress Docker gives a database connection error on first visit — should I just wait and refresh?",
       "anchor": "three-commands-one-wordpress-site"
     },
     {
-      "question": "docker network create for wordpress and mysql containers",
+      "question": "Why do I need a Docker network when running WordPress and MySQL as separate containers?",
       "anchor": "first-step-we-need-a-network"
     },
     {
-      "question": "docker run mysql 8.4 wordpress MYSQL_DATABASE MYSQL_USER env vars",
+      "question": "MySQL or MariaDB for WordPress Docker database container",
       "anchor": "second-step-we-need-a-database-container"
     },
     {
-      "question": "mariadb 11 container for wordpress docker run",
+      "question": "How do I get a MySQL container to automatically create the WordPress database and user on startup?",
       "anchor": "second-step-we-need-a-database-container"
     },
     {
-      "question": "wordpress docker WORDPRESS_DB_HOST connect to database container",
+      "question": "How does the WordPress container find and connect to its database container?",
       "anchor": "third-step-we-need-wordpress"
     },
     {
-      "question": "wordpress docker -p 8080:80 custom port",
+      "question": "My host port for the WordPress Docker site is already taken — how do I change it?",
       "anchor": "third-step-we-need-wordpress"
     },
     {
-      "question": "phpmyadmin docker container connect existing mysql network",
+      "question": "How to browse the WordPress Docker database with phpMyAdmin?",
       "anchor": "optional-start-phpmyadmin"
     },
     {
-      "question": "docker rm wordpress mysql phpmyadmin containers",
+      "question": "How to remove all the Docker containers for this WordPress setup when I'm finished?",
       "anchor": "remove-containers"
-    },
-    {
-      "question": "run WordPress site Docker no compose file no config editing",
-      "anchor": "three-commands-one-wordpress-site"
-    },
-    {
-      "question": "docker run vs docker-compose WordPress throwaway site",
-      "anchor": "three-commands-one-wordpress-site"
     }
   ]
 }

@@ -1,67 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:58:09.356Z",
+  "generated": "2026-12-28T17:16:09.619Z",
+  "durationMs": 75122,
   "source": "index.md",
   "sourceHash": "6fea303677f69ba3541a82944eb1cf474afbf5a0",
-  "durationMs": 24639,
-  "rejected": [
-    {
-      "question": "disable markdownlint rule for inline html",
-      "anchor": "ignore-some-errors",
-      "reason": "not answered: Specific rule to disable inline HTML is only in linked external page.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:22:44.005Z",
-    "articleHash": "dc9d7e222a2ff8e75bf2bb108e40e2835f626926",
-    "questionsHash": "00fff58b79983fc6",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "markdownlint docker image scan project .md files",
+      "question": "How do I scan my whole project recursively for Markdown formatting errors using markdownlint with Docker?",
       "anchor": ""
     },
     {
-      "question": "how to check and auto-fix markdown formatting with docker",
-      "anchor": "put-all-together"
+      "question": "markdownlint fix multiple blank lines, mixed * and - bullets, and H1 followed by H3",
+      "anchor": ""
     },
     {
-      "question": "markdownlint ignore node_modules vendor folder",
+      "question": "markdownlint pre-commit hook that runs on every commit",
+      "anchor": ""
+    },
+    {
+      "question": "How to exclude vendor and node_modules dependency folders from markdownlint?",
       "anchor": "ignore-some-filesfolders"
     },
     {
-      "question": "how to stop markdownlint from scanning dependency folders",
-      "anchor": "ignore-some-filesfolders"
-    },
-    {
-      "question": "how to turn off specific markdownlint errors in config",
+      "question": "How to disable the markdownlint rule that flags inline HTML?",
       "anchor": "ignore-some-errors"
     },
     {
-      "question": "markdownlint --fix auto correct trailing spaces blank lines",
+      "question": "Where can I find an example markdownlint config file to ignore specific errors?",
+      "anchor": "ignore-some-errors"
+    },
+    {
+      "question": "How to auto-fix markdownlint errors like extra blank lines and trailing spaces at the end of lines?",
       "anchor": "some-errors-can-be-fixed-automagically"
     },
     {
-      "question": "automatically fix mixed bullet types in markdown",
+      "question": "How to auto-fix Markdown files with markdownlint Docker without changing who owns the files?",
       "anchor": "some-errors-can-be-fixed-automagically"
     },
     {
-      "question": "markdownlint docker --fix --user combined command",
+      "question": "What does the complete markdownlint Docker command look like when combining ignore, config and auto-fix?",
       "anchor": "put-all-together"
     },
     {
-      "question": "makefile target run markdownlint",
-      "anchor": "make-it-easy"
-    },
-    {
-      "question": "add markdown lint step to make deploy process",
+      "question": "How to avoid remembering and typing the full markdownlint Docker command every time?",
       "anchor": "make-it-easy"
     }
   ]

@@ -1,54 +1,46 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:21:53.710Z",
-  "durationMs": 51628,
+  "generated": "2026-12-28T15:44:14.976Z",
+  "durationMs": 62557,
   "source": "index.md",
   "sourceHash": "184da0b70c10ce95c52527697a2eced988d69bd6",
   "questions": [
     {
-      "question": "run docker commands inside a container without Docker-in-Docker",
+      "question": "docker-out-of-docker in CI — run docker commands inside a container",
       "anchor": ""
     },
     {
-      "question": "How do I run docker ps and docker images inside a container and see the host's containers?",
+      "question": "how to verify docker commands inside a container list the host's containers and images?",
       "anchor": "the-result-docker-commands-run-from-inside-a-container"
     },
     {
-      "question": "Why does mounting the host Docker socket work if the container has no Docker daemon of its own?",
+      "question": "why does sharing the host socket work without a Docker daemon or privileged mode inside the container?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Do I need privileged mode to use Docker-out-of-Docker?",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "Dockerfile + docker-compose.yml example for DooD with docker compose up --detach --build",
+      "question": "build and start the DooD example container",
       "anchor": "installation"
     },
     {
-      "question": "What breaks when I comment out the Docker socket volume in docker-compose.yml and rebuild?",
+      "question": "what happens if the socket sharing is removed and the container is rebuilt?",
       "anchor": "docker-out-of-docker-dood-is-enabled-cool-but-why"
     },
     {
-      "question": "Can I stop a host container with docker stop from inside a DooD container?",
-      "anchor": "docker-out-of-docker-dood-is-enabled-cool-but-why"
-    },
-    {
-      "question": "How do I run the DooD container as an unprivileged non-root user instead of root?",
+      "question": "how to run a DooD container as an unprivileged user instead of root?",
       "anchor": "more-demos-running-the-container-as-an-unprivileged-user"
     },
     {
-      "question": "Under the hood, how does adding a user to a group in the Dockerfile make the mounted socket usable?",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "What is group 1001, and why does the container user need to be in that group?",
+      "question": "why does the unprivileged setup need the container user to be in a group matching the host's Docker group?",
       "anchor": "what-is-this-group-1001"
     },
     {
-      "question": "What are the security limits of giving a container access to the host Docker socket?",
+      "question": "what are the security limits of Docker-out-of-Docker?",
       "anchor": "doods-security-limits"
+    },
+    {
+      "question": "when should I use Docker-out-of-Docker instead of Docker-in-Docker?",
+      "anchor": "conclusion"
     }
   ]
 }

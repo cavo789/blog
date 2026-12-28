@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:27:45.298Z",
+  "generated": "2026-12-28T14:45:35.770Z",
+  "durationMs": 54940,
   "source": "index.md",
   "sourceHash": "cf7c9493a4936f91377a2867ef21f2722cab37ea",
-  "durationMs": 20807,
-  "rejected": [
-    {
-      "question": "export VBA references from Excel to text file",
-      "anchor": "",
-      "reason": "not answered: Script outputs to console only; no text-file export shown.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:24:11.538Z",
-    "articleHash": "4be7e288523aeb373926b2d7afae0bbc4f43deac",
-    "questionsHash": "c7358f95f03d6766",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "list all VBA references in Excel workbook",
+      "question": "How can I get a list of VBA references for all the .xlsm files I have instead of checking each workbook manually?",
       "anchor": ""
     },
     {
-      "question": "how to get references list from xlsm file programmatically",
+      "question": "VBA references in multiple .xlam add-ins",
       "anchor": ""
     },
     {
-      "question": "VBS script extract VBA references Excel",
+      "question": "Is there a VBS script to automatically retrieve VBA references from Excel files?",
       "anchor": ""
     },
     {
-      "question": "automate checking VBA references across folder of workbooks",
+      "question": "How do I view the references list for one workbook in the VBE editor?",
       "anchor": ""
     },
     {
-      "question": "get references list from xlam add-in without opening VBE",
+      "question": "How can I check references in a macro-enabled file without executing its macros?",
       "anchor": ""
     },
     {
-      "question": "batch retrieve VBA references from multiple Excel files",
+      "question": "How do I get a separate references list for every .xlsm and .xlam file in a folder?",
       "anchor": ""
     },
     {
-      "question": "what references does my xlsm file use",
+      "question": "Where do I put the script so it can scan the .xlsm and .xlam files in that folder?",
       "anchor": ""
     },
     {
-      "question": "script to open Excel and read references without running macros",
+      "question": "How do I run the script from a DOS or PowerShell console in the target folder?",
       "anchor": ""
     },
     {
-      "question": "find all external references in VBA modules Excel",
+      "question": "Can a script open Excel automatically just to read the references from my files?",
+      "anchor": ""
+    },
+    {
+      "question": "What references does each of my VBA modules depend on, and how do I list them all together?",
       "anchor": ""
     }
   ]

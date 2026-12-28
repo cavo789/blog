@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:49:09.231Z",
+  "generated": "2026-12-28T16:19:51.901Z",
+  "durationMs": 55532,
   "source": "index.md",
   "sourceHash": "03b90f562a605f3ab501653e4abb596724395ef3",
-  "durationMs": 29057,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:09:25.873Z",
-    "articleHash": "fb8a6c06a5286e53bae02aaa60bfb8c7723e2c83",
-    "questionsHash": "3457ba2faf17ce06",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "free Joomla malware scanner single PHP file no install",
+      "question": "free Joomla virus scanner, browser-based, no local install",
       "anchor": ""
     },
     {
-      "question": "Christophe Avonture Joomla virus scanner now maintained by AFUJ",
+      "question": "Who maintains aeSecure QuickScan now that Christophe Avonture stepped back?",
       "anchor": ""
     },
     {
-      "question": "Joomla virus scanner browser-based report suspicious files",
+      "question": "aeSecure QuickScan scan result — what does a full report of suspicious files show?",
       "anchor": "result"
     },
     {
-      "question": "Joomla scanner hash whitelist core files only scan modified",
+      "question": "Why does aeSecure QuickScan skip most files on a fresh Joomla install?",
       "anchor": "why-it-works"
     },
     {
-      "question": "aeSecure QuickScan auto-detect Joomla version matching whitelist",
+      "question": "How does aeSecure QuickScan figure out which trusted files apply to my Joomla version?",
       "anchor": "why-it-works"
     },
     {
-      "question": "aeSecure QuickScan download PHP file AFUJ repository",
+      "question": "download aeSecure QuickScan file and put it in local Joomla folder",
       "anchor": "download-the-scanner"
     },
     {
-      "question": "run aeSecure QuickScan locally Docker Joomla avoid PHP timeout",
+      "question": "Why shouldn't I run aeSecure QuickScan directly on my live site, and how do I avoid hosting timeouts locally?",
       "anchor": "download-the-scanner"
     },
     {
-      "question": "Joomla scanner clean cache temp folders before scanning",
+      "question": "How do I open aeSecure QuickScan in the browser after placing the file on my site?",
       "anchor": "run-the-scanner"
     },
     {
-      "question": "aeSecure QuickScan 45000 signatures detection mechanism",
-      "anchor": "why-it-works"
+      "question": "What should I do first in aeSecure QuickScan to clean up before it builds the file list?",
+      "anchor": "run-the-scanner"
     },
     {
-      "question": "safe to run aeSecure QuickScan on live production Joomla site",
-      "anchor": "download-the-scanner"
+      "question": "Should I delete the aeSecure QuickScan file from my server after scanning?",
+      "anchor": "conclusion"
     }
   ]
 }

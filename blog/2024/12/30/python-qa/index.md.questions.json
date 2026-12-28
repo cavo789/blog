@@ -1,71 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:28:11.584Z",
+  "generated": "2026-12-28T15:41:43.016Z",
+  "durationMs": 38520,
   "source": "index.md",
   "sourceHash": "b503437fc614e68db2ef53119faae7f20e4b83f2",
-  "durationMs": 61370,
-  "rejected": [
-    {
-      "question": "python linting pre-commit hook CI workflow",
-      "anchor": "conclusion",
-      "reason": "not answered: Only links to other articles; no actual hook or CI config provided.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:39:59.734Z",
-    "articleHash": "e6d764203fceb8b06f2d8b459001924dcc8f2d38",
-    "questionsHash": "f1704382e717d41a",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "python static analysis tools code quality",
+      "question": "9 essential Python static analysis tools for cleaner, bug-free code",
       "anchor": ""
     },
     {
-      "question": "python lint chain stop at first failure single command",
+      "question": "how to run nine Python checks with one command that stops at the first failure",
       "anchor": "the-result-one-command-nine-checks-one-clear-failure-point"
     },
     {
-      "question": "why run pylint before mypy in python pipeline",
+      "question": "how to use the same Python QA check by hand, in pre-commit, and in CI",
       "anchor": "why-it-works"
     },
     {
-      "question": "python code quality makefile setup install",
+      "question": "how to install and wire up nine Python QA tools with a makefile",
       "anchor": "installation"
     },
     {
-      "question": "pylint check python syntax errors without executing",
+      "question": "how to catch Python syntax errors, code smells, and refactoring suggestions without running the code",
       "anchor": "1-pylint"
     },
     {
-      "question": "autoflake remove unused imports and variables python",
+      "question": "remove unused Python imports and variables automatically",
       "anchor": "2-autoflake"
     },
     {
-      "question": "isort sort python imports alphabetically command line",
+      "question": "how to auto-sort Python imports alphabetically in VS Code while coding",
       "anchor": "3-isort"
     },
     {
-      "question": "find dead unused code in python project",
+      "question": "how to find dead code and untested code in a large Python codebase",
       "anchor": "4-vulture"
     },
     {
-      "question": "mypy static type checking python",
+      "question": "Python docstring style checker",
+      "anchor": "5-pydocstyle"
+    },
+    {
+      "question": "how to add mypy type checking to a Python static analysis workflow",
       "anchor": "6-mypy"
     },
     {
-      "question": "black auto format python code",
+      "question": "how to automatically format Python code consistently with Black",
       "anchor": "8-black"
     },
     {
-      "question": "ruff replace pylint isort black one tool",
+      "question": "can Ruff replace Pylint, isort, Black and other Python tools in one fast tool?",
       "anchor": "extra---ruff-a-potential-replacement-for-several-tools"
     }
   ]

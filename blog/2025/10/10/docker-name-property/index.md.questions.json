@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-05T12:51:18.045Z",
-  "durationMs": 21668,
+  "generated": "2026-12-28T14:48:43.445Z",
+  "durationMs": 50251,
   "source": "index.md",
   "sourceHash": "33c87f5775ffff90b41ebab596d68f45b6f46e9c",
   "questions": [
     {
-      "question": "docker desktop group containers together",
+      "question": "How to group related Docker containers together in Docker Desktop so the list is easier to manage?",
       "anchor": ""
     },
     {
-      "question": "how to organize a long list of docker containers in the desktop UI",
+      "question": "group multiple personal tools like Heimdall, Memos and Karakeep in Docker Desktop",
       "anchor": ""
     },
     {
-      "question": "docker desktop start stop multiple containers at once group",
+      "question": "How to start and stop several Docker containers at once from Docker Desktop instead of one by one?",
       "anchor": ""
     },
     {
-      "question": "docker compose top-level name property group containers",
+      "question": "How to group services defined in a compose file under one entry in Docker Desktop?",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "add name to compose.yaml to group services in docker desktop",
+      "question": "Does grouping work the same if I'm still using the old docker-compose.yml filename?",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "convert docker run command to compose file for docker desktop grouping",
+      "question": "I only use docker run and don't have a compose file — how can I group those containers in Docker Desktop?",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "docker desktop containers not showing in a group after adding name property",
+      "question": "I grouped one tool, how to do the same grouping for every other tool that has its own compose file?",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "docker compose name vs --name flag difference in desktop grouping",
+      "question": "Why don't grouped containers appear as a group when listing containers from the terminal?",
       "anchor": "the-name-property-in-the-composeyaml-file"
     },
     {
-      "question": "docker compose files in different folders same group name",
+      "question": "Docker Desktop grouping when each tool's compose file is in a different folder",
       "anchor": "tools-can-be-located-in-different-folders"
     },
     {
-      "question": "can docker desktop group containers from separate directories",
+      "question": "I store files and volumes for each tool in its own directory — does that affect grouping?",
       "anchor": "tools-can-be-located-in-different-folders"
     }
   ]

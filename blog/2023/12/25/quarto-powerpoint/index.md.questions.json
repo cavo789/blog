@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:33:43.988Z",
+  "generated": "2026-12-28T17:45:17.533Z",
+  "durationMs": 81773,
   "source": "index.md",
   "sourceHash": "35c4d017d76ce7b9359552e8826902994a82f888",
-  "durationMs": 34407,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:00:50.248Z",
-    "articleHash": "ae8a297f43b4ce6022e44150780bce254ccb328d",
-    "questionsHash": "2076a0c738bc5ca1",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "quarto markdown to powerpoint",
+      "question": "Quarto Markdown slideshow formats",
+      "anchor": ""
+    },
+    {
+      "question": "How do I render a Markdown file to .pptx with Quarto?",
       "anchor": "from-markdown-to-powerpoint-in-one-command"
     },
     {
-      "question": "quarto render --to pptx",
+      "question": "Which heading level becomes a slide title in a Quarto PowerPoint deck?",
       "anchor": "from-markdown-to-powerpoint-in-one-command"
     },
     {
-      "question": "quarto markdown h2 heading becomes slide title",
+      "question": "Start new slide in Quarto Markdown source",
       "anchor": "from-markdown-to-powerpoint-in-one-command"
     },
     {
-      "question": "quarto markdown --- new slide separator syntax",
-      "anchor": "from-markdown-to-powerpoint-in-one-command"
-    },
-    {
-      "question": "quarto pptx source file what structure to use",
+      "question": "Example Quarto Markdown source file for multiple PowerPoint slides",
       "anchor": "the-source-file"
     },
     {
-      "question": "quarto markdown slide deck example slides.md",
+      "question": "Does the text in the example source file matter, or only its structure?",
       "anchor": "the-source-file"
     },
     {
-      "question": "quarto render same markdown to pptx and revealjs",
+      "question": "How do I run Quarto in Docker if I don't have a Quarto Docker image yet?",
+      "anchor": "the-source-file"
+    },
+    {
+      "question": "Keep PowerPoint deck in sync with Markdown documentation",
       "anchor": "conclusion"
     },
     {
-      "question": "quarto re-render powerpoint after editing markdown",
+      "question": "How do I share a Quarto reveal.js slideshow so others can view it in a browser?",
       "anchor": "conclusion"
     },
     {
-      "question": "generate powerpoint deck from markdown without copy paste",
-      "anchor": "conclusion"
-    },
-    {
-      "question": "quarto one file docs and slides no duplication",
+      "question": "Where can I find Quarto reveal.js tips?",
       "anchor": "conclusion"
     }
   ]

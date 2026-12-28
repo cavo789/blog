@@ -1,25 +1,21 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T08:56:47.514Z",
-  "durationMs": 35965,
+  "generated": "2026-12-28T13:51:43.126Z",
+  "durationMs": 48747,
   "source": "index.md",
   "sourceHash": "7a622e08d2a31247d908749aab59aaac983de641",
   "questions": [
     {
-      "question": "I keep losing commands with CTRL+R and the default history only keeps 500 lines — is there a better shell history replacement?",
+      "question": "My CTRL+R search keeps surfacing the wrong old command — is there a better shell history replacement with timestamps and context?",
       "anchor": ""
     },
     {
-      "question": "What does Atuin store for each command in its SQLite database — timestamp, exit code, duration, directory, and hostname?",
+      "question": "What metadata does Atuin save for every command I run?",
       "anchor": "what-is-atuin"
     },
     {
-      "question": "Does Atuin sync history across machines, and is that sync opt-in and end-to-end encrypted or can it work 100% offline locally?",
-      "anchor": "what-is-atuin"
-    },
-    {
-      "question": "How can I try Atuin in a throwaway Docker container before changing my real shell config?",
+      "question": "try Atuin in a Docker container before installing it on my host",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
@@ -27,27 +23,31 @@
       "anchor": "just-use-homebrew"
     },
     {
-      "question": "How do I install Atuin on Windows using winget?",
+      "question": "How do I install Atuin on Windows?",
       "anchor": "on-windows-winget"
     },
     {
-      "question": "install Atuin with the official one-liner when there is no package manager",
-      "anchor": "last-resort-the-official-one-liner"
+      "question": "How can I install Atuin if I don't have a package manager?",
+      "anchor": "without-a-package-manager"
     },
     {
-      "question": "How do I wire Atuin into Bash so CTRL+R opens its full-screen TUI?",
+      "question": "How do I set up Atuin in Bash so CTRL+R opens its search UI?",
       "anchor": "bash"
     },
     {
-      "question": "atuin zsh setup",
+      "question": "How do I enable Atuin in ZSH?",
       "anchor": "zsh"
     },
     {
-      "question": "How do I import my existing Bash and ZSH history into Atuin without losing it?",
+      "question": "How do I import my existing shell history into Atuin instead of starting empty?",
       "anchor": "import-your-existing-history"
     },
     {
-      "question": "Atuin vs FZF for history search — what are the differences?",
+      "question": "Atuin configuration — where and how do I tweak its settings?",
+      "anchor": "configuring-atuin"
+    },
+    {
+      "question": "Atuin vs fzf history search — which one should I use to find old commands?",
       "anchor": "atuin-vs-fzf-history"
     }
   ]

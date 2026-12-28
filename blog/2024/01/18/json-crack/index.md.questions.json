@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:47:01.807Z",
+  "generated": "2026-12-28T17:29:52.964Z",
+  "durationMs": 79924,
   "source": "index.md",
   "sourceHash": "4acd0dea0ab6cf6bb376301c6db0d48c29365c11",
-  "durationMs": 26000,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:12:51.548Z",
-    "articleHash": "5cb9f13623f133d7b34b363200e52255815a3e46",
-    "questionsHash": "e63b931a57f34882",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "visualize json as mind map",
+      "question": "How do I turn a complex JSON file into an interactive mind map instead of scrolling through nested text?",
       "anchor": ""
     },
     {
-      "question": "how to see deeply nested json as a tree diagram in browser",
+      "question": "Is there a line limit on JSON in the free version of JSON Crack?",
       "anchor": ""
     },
     {
-      "question": "json crack free version line limit workaround",
+      "question": "VS Code extension for rendering JSON as a mind map",
       "anchor": ""
     },
     {
-      "question": "vscode extension render json as visual diagram",
+      "question": "What is the Markdown equivalent of JSON Crack for making mind maps from Markdown?",
       "anchor": ""
     },
     {
-      "question": "json crack vs markmap difference",
+      "question": "diagram-as-code tools similar to JSON Crack",
       "anchor": ""
     },
     {
-      "question": "diagram as code json structures",
+      "question": "How would you model a single character with nested attributes as a JSON object and view it visually?",
       "anchor": ""
     },
     {
-      "question": "free online tool convert json to interactive mind map",
+      "question": "How can I see at a glance how many members a JSON squad has and what powers each member has?",
       "anchor": ""
     },
     {
-      "question": "json too complex to read as text visual alternative",
+      "question": "tool to just read JSON without visualizing it",
       "anchor": ""
     },
     {
-      "question": "json crack no install browser",
+      "question": "how to lint and validate a JSON file",
       "anchor": ""
     },
     {
-      "question": "read json object structure at a glance without drawing diagram",
+      "question": "Where can I generate fake JSON data for testing?",
+      "anchor": ""
+    },
+    {
+      "question": "How can I generate a diagram from written JSON instead of drawing a flowchart by hand?",
       "anchor": ""
     }
   ]

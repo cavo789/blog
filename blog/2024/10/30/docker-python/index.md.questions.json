@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:57:41.694Z",
-  "durationMs": 40293,
+  "generated": "2026-12-28T15:59:25.795Z",
+  "durationMs": 52428,
   "source": "index.md",
   "sourceHash": "2320c0aa2d740086c92678b31ab3c559b6e7de35",
   "questions": [
     {
-      "question": "How can I get a free, reusable VSCode setup for Python development with Docker instead of PyCharm?",
+      "question": "reusable VSCode Python devcontainer with Docker — full setup for all my projects",
       "anchor": ""
     },
     {
-      "question": "What shows up when I run make for the first time in a fresh Python devcontainer folder?",
+      "question": "What happens if I try to start the container before I have created any of the environment files?",
       "anchor": "lets-see-it-running"
     },
     {
-      "question": "Why does the build fail until I create an empty src/requirements.txt?",
+      "question": "Why do I need an empty src/requirements.txt before the first build works?",
       "anchor": "srcrequirementstxt"
     },
     {
-      "question": "How do I run a script I created in the src folder from inside the container?",
+      "question": "run first Python script inside devcontainer, host file sync",
       "anchor": "lets-start-creating-our-first-script"
     },
     {
-      "question": "Which files do I need to create first for a Python devcontainer, and from which folder do I launch VSCode?",
+      "question": "Which four files do I need to create for a reusable Python Docker devcontainer?",
       "anchor": "lets-create-the-files-for-our-docker-environment"
     },
     {
-      "question": "Python devcontainer Dockerfile — what image does it build?",
+      "question": "Dockerfile for Python devcontainer image",
       "anchor": "dockerfile"
     },
     {
-      "question": "compose.yaml for Python devcontainer — how does it tell Docker to use the image?",
+      "question": "How do I use compose.yaml to run the image built by the Dockerfile?",
       "anchor": "composeyaml"
     },
     {
-      "question": "How do I switch the Python version in my devcontainer by changing .docker.env?",
+      "question": "How do I change the Python version for a specific project using .docker.env?",
       "anchor": "dockerenv"
     },
     {
-      "question": "makefile commands to build the image, start the container, and open a shell inside it",
+      "question": "makefile shortcuts for Python devcontainer Docker commands",
       "anchor": "makefile"
     },
     {
-      "question": "How do I add a devcontainer.json with the Python extension already installed for VSCode?",
+      "question": "How do I create a devcontainer configuration preloaded with the Python extension and settings?",
       "anchor": "now-lets-create-our-devcontainer-environment"
     },
     {
-      "question": "How do I open the project so VSCode runs inside the container while my files stay synced on the host?",
+      "question": "How do I start a Python project in a devcontainer so files stay synced with my host?",
       "anchor": "start-the-project-in-a-devcontainer"
     }
   ]

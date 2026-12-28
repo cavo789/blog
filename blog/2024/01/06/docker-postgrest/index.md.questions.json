@@ -1,67 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:44:18.865Z",
+  "generated": "2026-12-28T17:33:12.887Z",
+  "durationMs": 43736,
   "source": "index.md",
   "sourceHash": "b3590bd9b00bdceb885df800ac6fc6c19ce9c65a",
-  "durationMs": 23360,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:10:11.677Z",
-    "articleHash": "df1f903c79cfab9c9ebe29564003a6780cc328c6",
-    "questionsHash": "585d953f31cf880e",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "turn PostgreSQL into REST API without writing backend code",
+      "question": "turn PostgreSQL into a REST API without writing backend code or SQL queries",
+      "anchor": ""
+    },
+    {
+      "question": "how do I get JSON straight from a Postgres table with no controller, route, or model written?",
       "anchor": "what-postgrest-does-for-you"
     },
     {
-      "question": "PostgREST table to JSON endpoint no controller no model",
-      "anchor": "what-postgrest-does-for-you"
-    },
-    {
-      "question": "replace ORM model layer with database schema as API",
+      "question": "why does PostgREST treat the database schema as the API definition?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker run postgres container for PostgREST local dev",
+      "question": "how to spin up and populate a sample PostgreSQL database in Docker to test PostgREST",
       "anchor": "step-1---create-and-populate-our-postgresql-database"
     },
     {
-      "question": "how to configure PostgREST with a custom database and port",
+      "question": "how to install and run PostgREST against a local PostgreSQL database?",
       "anchor": "step-2---install-and-execute-postgrest"
     },
     {
-      "question": "PostgREST filter rows by column value equals",
+      "question": "PostgREST filter query example",
       "anchor": "using-a-filter"
     },
     {
-      "question": "calling PostgREST REST endpoint from React fetch",
+      "question": "how do I call PostgREST from the frontend instead of querying the database directly?",
       "anchor": "from-the-frontend"
     },
     {
-      "question": "PostgREST permissions anonymous role row level security",
+      "question": "what PostgreSQL permissions control whether PostgREST exposes a table through the API?",
       "anchor": "permissions-required"
     },
     {
-      "question": "generate OpenAPI spec from PostgREST automatically",
+      "question": "does PostgREST generate OpenAPI documentation for your database?",
       "anchor": "openapi"
     },
     {
-      "question": "PostgREST inner join nested resource query",
+      "question": "how to perform an inner join between two tables with PostgREST?",
       "anchor": "using-inner-join"
     },
     {
-      "question": "PostgREST output CSV instead of JSON",
+      "question": "how to get PostgREST responses in CSV or plain text instead of JSON?",
       "anchor": "output-format"
     },
     {
-      "question": "cast a column to a different type in PostgREST query",
+      "question": "PostgREST casting a query result to another type",
       "anchor": "casting"
     }
   ]

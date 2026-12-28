@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T09:02:00.783Z",
-  "durationMs": 54327,
+  "generated": "2026-12-28T13:38:32.507Z",
+  "durationMs": 42314,
   "source": "index.md",
   "sourceHash": "49829ac4618c55bfdb3867041813220d6d1c3e7b",
   "questions": [
     {
-      "question": "What can I do in Open WebUI beyond chatting with Ollama — like custom models, RAG, web search, Tools and API keys?",
+      "question": "Open WebUI beyond Ollama chat — what can it actually do with models, documents and scripts?",
       "anchor": ""
     },
     {
-      "question": "How do I make Open WebUI's terminal API example summarize meeting notes with the actual numbers and dates instead of a generic restatement?",
-      "anchor": "seeing-it-work"
-    },
-    {
-      "question": "Open WebUI docker compose up -d localhost:4000 volume to persist conversations and custom models",
+      "question": "how to run Open WebUI in Docker without losing chats and uploads on restart",
       "anchor": "setup-reminder"
     },
     {
-      "question": "How do I use the same Ollama model as both a strict Code Reviewer and a Brainstorm Partner with different system prompts?",
+      "question": "Can I use the same Ollama model as a strict code reviewer and as a brainstorming partner, with different prompts each time?",
       "anchor": "model-presets--same-ollama-model-different-persona"
     },
     {
-      "question": "When creating a model preset in Workspace → Models, what temperature should I pick for deterministic vs creative output?",
+      "question": "how to create a reusable model preset with its own system prompt and temperature",
       "anchor": "workspace--models---new-model"
     },
     {
-      "question": "How does Open WebUI Knowledge RAG ground answers in my local documents and cite the source passage?",
+      "question": "How do I get Open WebUI to answer from my own local documents instead of its training data, and show the source?",
       "anchor": "knowledge--rag-on-your-local-documents"
     },
     {
-      "question": "Open WebUI Knowledge upload PDF and Markdown files",
+      "question": "Open WebUI Knowledge upload — which file types work for RAG?",
       "anchor": "what-you-can-upload"
     },
     {
-      "question": "How do I turn on web search for a single message or by default for a preset so answers go beyond the training cutoff?",
+      "question": "how to enable web search for just one Open WebUI message",
       "anchor": "web-search-integration"
     },
     {
-      "question": "How do I write a Python Tool the model can call, and how is that different from an admin Function like a Pipe or Filter?",
+      "question": "How do admins turn web search on for all users in Open WebUI?",
+      "anchor": "admin-panel--settings--web-search"
+    },
+    {
+      "question": "how to extend Open WebUI with a custom Python Tool the model can call",
       "anchor": "tools-and-functions"
     },
     {
-      "question": "How do I use a personal API key to call Open WebUI's OpenAI-compatible API from a script?",
+      "question": "Can I call Open WebUI from a script or terminal instead of using the chat window?",
       "anchor": "api-keys"
     },
     {
-      "question": "Which model name or id should I use in an Open WebUI API call so the API actually knows it?",
+      "question": "Why would an API call to Open WebUI fail if I pick a model name it doesn't recognize?",
       "anchor": "4-pick-a-model-name-the-api-knows"
     },
     {
-      "question": "How do I access my local Open WebUI instance from other devices?",
+      "question": "how to access my local Open WebUI install from another device",
       "anchor": "accessing-open-webui-from-other-devices"
     }
   ]

@@ -1,53 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:39:05.855Z",
-  "durationMs": 22337,
+  "generated": "2026-12-28T14:06:36.289Z",
+  "durationMs": 53280,
   "source": "index.md",
   "sourceHash": "77d76499c41da905e3fc8f361149b6e7a2973bcc",
   "questions": [
     {
-      "question": "faster grep alternative written in rust large codebase",
+      "question": "grep replacement that is faster on large codebases",
       "anchor": ""
     },
     {
-      "question": "ripgrep vs grep which flags replace -r -n -l -I",
-      "anchor": "ripgrep-vs-grep--a-side-by-side-look"
+      "question": "Does ripgrep automatically skip binary files and files listed in ignore rules?",
+      "anchor": "what-is-ripgrep"
     },
     {
-      "question": "install ripgrep WSL2 Ubuntu apt-get",
+      "question": "How can I try ripgrep in a Docker container without installing it on my own machine?",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "install ripgrep on Ubuntu WSL2",
       "anchor": "installation-on-ubuntu--wsl2"
     },
     {
-      "question": ".ripgreprc config skip node_modules and binary files",
+      "question": "How do I set default ripgrep options once so I don't have to repeat them every search?",
       "anchor": "configuration--ripgreprc"
     },
     {
-      "question": "zsh alias rg ripgrep .zshrc setup",
-      "anchor": "shell-setup--zshrc-or-bashrc"
-    },
-    {
-      "question": "fzf interactive ripgrep search function rgf",
+      "question": "interactive ripgrep search where I can pick a result with fzf",
       "anchor": "rgf--interactive-search-with-fzf"
     },
     {
-      "question": "find all TODO and FIXME comments across entire project",
+      "question": "find all TODO and FIXME comments across a codebase at once",
       "anchor": "rgtodo--surface-all-technical-debt-at-once"
     },
     {
-      "question": "track which files reference a specific environment variable",
+      "question": "How do I track down every place a specific environment variable is used?",
       "anchor": "rgenv--track-down-environment-variable-usage"
     },
     {
-      "question": "find function definition recursively in PHP project",
+      "question": "find where a function is defined in a PHP project",
       "anchor": "finding-a-function-definition-across-a-php-project"
     },
     {
-      "question": "bulk rename files using ripgrep and sed pipeline",
+      "question": "How do I see the code around a match, not just the matching line?",
+      "anchor": "context-lines--understanding-code-around-a-match"
+    },
+    {
+      "question": "bulk rename a string across many files using ripgrep and sed",
       "anchor": "bulk-rename-with-rg--sed"
     },
     {
-      "question": "ripgrep limit search depth max-depth subdirectories",
+      "question": "limit how deep ripgrep searches into subdirectories",
       "anchor": "limiting-search-depth"
     }
   ]

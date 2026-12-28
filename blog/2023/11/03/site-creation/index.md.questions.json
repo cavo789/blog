@@ -1,69 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:06:05.911Z",
+  "generated": "2026-12-28T18:20:48.880Z",
+  "durationMs": 48986,
   "source": "index.md",
   "sourceHash": "8e9649d73b3b2078a955c979f940062f3bec3d85",
-  "durationMs": 23460,
-  "rejected": [
-    {
-      "question": "remove docusaurus tutorial keep only blog",
-      "anchor": "some-settings",
-      "reason": "not answered: Actual blog-only-mode steps are in an external Docusaurus docs link.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "how to add giscus comments to docusaurus",
-      "anchor": "adding-plugins",
-      "reason": "not answered: Steps are in an external dev.to article, not in this article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:36:06.776Z",
-    "articleHash": "5f0f7e801cabc95490834accdfb99200c4310f87",
-    "questionsHash": "bdc4c3c485eb1088",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "docusaurus blog docker no local node install",
+      "question": "How was this blog-only Docusaurus site built, from Docker setup through plugins to static deployment?",
+      "anchor": ""
+    },
+    {
+      "question": "How to create a Docusaurus blog using only Docker without installing Node.js locally?",
       "anchor": "using-docusaurus"
     },
     {
-      "question": "how to run npx create-docusaurus inside a docker container",
-      "anchor": "using-docusaurus"
-    },
-    {
-      "question": "docusaurus docker localhost:3000 connection refused",
+      "question": "docusaurus docker dev server not reachable from host browser",
       "anchor": "run-the-website"
     },
     {
-      "question": "docusaurus.config.js hide navbar on scroll down",
+      "question": "How to remove the tutorial part from a default Docusaurus install and keep only the blog?",
+      "anchor": "some-settings"
+    },
+    {
+      "question": "docusaurus navbar hide on scroll down show on scroll up",
       "anchor": "file-docusaurusconfigjs"
     },
     {
-      "question": "docusaurus blog post folder structure markdown",
+      "question": "Do I need a separate folder for a text-only Docusaurus blog post?",
       "anchor": "make-my-first-article"
     },
     {
-      "question": "docusaurus admonition callout syntax",
+      "question": "How to add admonition callout boxes in Docusaurus Markdown?",
       "anchor": "using-some-layouts"
     },
     {
-      "question": "docusaurus push to github",
+      "question": "How to add local search, sitemap, image zoom and Giscus comments to Docusaurus?",
+      "anchor": "adding-plugins"
+    },
+    {
+      "question": "How to push a Docusaurus blog project created in Docker to GitHub?",
       "anchor": "push-to-github"
     },
     {
-      "question": "docusaurus build static version docker",
+      "question": "How to build the static version of a Docusaurus blog and upload it with WinSCP over FTP?",
       "anchor": "build-static-version-of-the-blog"
     },
     {
-      "question": "withcabin GDPR compliant stats docusaurus",
+      "question": "How to add withcabin GDPR-compliant stats to a Docusaurus site?",
       "anchor": "adding-withcabin-for-gdpr-compliant-stats"
     }
   ]

@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-24T08:20:46.527Z",
-  "durationMs": 55486,
+  "generated": "2026-12-28T13:39:43.385Z",
+  "durationMs": 59674,
   "source": "index.md",
   "sourceHash": "cac2b8e8afbd084f8dc632b0164f63a0aca3d41a",
   "questions": [
     {
-      "question": "local Ollama zsh function that writes jq and awk one-liners for a specific JSON or CSV file",
+      "question": "I'm terrible at jq and awk syntax — can a local model show me commands for my own files so I learn them?",
       "anchor": ""
     },
     {
-      "question": "In the JSON demo, why are the five jq suggestions listed by what they answer instead of leading with the syntax?",
+      "question": "Ollama zsh function that suggests jq/awk commands for JSON or CSV files",
+      "anchor": ""
+    },
+    {
+      "question": "How does ai-data build jq suggestions from a JSON array's fields?",
       "anchor": "demo--json"
     },
     {
-      "question": "How does ai-data pick which CSV column is worth grouping by in its awk suggestion?",
+      "question": "awk group-by pipeline for my CSV, generated from the columns it actually has",
       "anchor": "demo--csv"
     },
     {
-      "question": "When should I switch from ai-data's awk suggestions to DuckDB for a CSV join or window function?",
+      "question": "CSV join or window function — when should I switch from awk to DuckDB?",
       "anchor": "demo--csv"
     },
     {
-      "question": "What zsh editor-buffer mechanism does ai-data use to pre-type a picked command at the prompt without running it?",
+      "question": "Why does ai-data drop the chosen command on my prompt instead of executing it automatically?",
       "anchor": "the-idea--suggestions-not-answers"
     },
     {
-      "question": "How is ai-data's suggestions-not-answers approach different from ai-diagram printing a ready-to-paste Mermaid block?",
-      "anchor": "the-idea--suggestions-not-answers"
-    },
-    {
-      "question": "ai-data sample size — how many JSON array elements and CSV rows does it send to the model?",
+      "question": "Does ai-data send my entire huge CSV to Ollama?",
       "anchor": "the-ai-data-function"
     },
     {
-      "question": "If Miller is installed, how does ai-data steer the model toward mlr for CSV group-by and aggregation instead of awk?",
+      "question": "What happens if fzf is missing when I use ai-data?",
       "anchor": "the-ai-data-function"
     },
     {
-      "question": "Why does ai-data request exactly five commands, one per line with a triple-pipe, instead of JSON output?",
+      "question": "When will ai-data suggest Miller for CSV aggregation instead of awk?",
       "anchor": "the-ai-data-function"
     },
     {
-      "question": "What happens when you run ai-data without fzf installed?",
-      "anchor": "the-ai-data-function"
-    },
-    {
-      "question": "How is ai-data registered in the ai menu so it can also be run directly alongside the other series functions?",
+      "question": "How do I launch ai-data from the ai menu?",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "Does installing ai-data create all its files automatically, or do I need to copy them manually?",
+      "question": "How do I install ai-data if I haven't followed the earlier Ollama daily use articles?",
       "anchor": "installing-it"
     }
   ]

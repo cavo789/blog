@@ -1,69 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:30:56.455Z",
+  "generated": "2026-12-28T16:38:53.499Z",
+  "durationMs": 26182,
   "source": "index.md",
   "sourceHash": "a67b3c98db51a060f3096ec5ed937f6e381b81fc",
-  "durationMs": 37225,
-  "rejected": [
-    {
-      "question": "bash log to both console and file with timestamps",
-      "anchor": "the-result",
-      "reason": "not answered: Article links to another page for console+file logging; not answered here.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "bash script logging output example parallel jobs",
-      "anchor": "the-result",
-      "reason": "not answered: Only mentions parallel jobs in passing; links to another article.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:52:50.320Z",
-    "articleHash": "10812850d9bae96f8be2e4cbcddcfe6783ca6dfd",
-    "questionsHash": "89e4e99fa34cfb6a",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "bash script add logging library source",
+      "question": "bash cron script logging to timestamped logfile for non-interactive debugging",
       "anchor": ""
     },
     {
-      "question": "how to add timestamped logfile to bash cron job",
+      "question": "How to add reusable logging to an existing Bash script without rewriting it?",
       "anchor": ""
     },
     {
-      "question": "bash log entry show caller function and line number",
+      "question": "why console output is unreadable with parallel bash jobs and a logfile helps",
+      "anchor": ""
+    },
+    {
+      "question": "What does the example script print and write to its logfile when run?",
+      "anchor": "the-result"
+    },
+    {
+      "question": "How to turn off automatic display of the log after a run?",
+      "anchor": "the-result"
+    },
+    {
+      "question": "How to include the calling function name and line number in every Bash log entry?",
       "anchor": "trace"
     },
     {
-      "question": "how to debug bash script call chain multiple nested functions in log",
+      "question": "bash log trace for nested function calls — full parent chain",
       "anchor": "trace"
     },
     {
-      "question": "bash log multiple parent functions call chain trace",
-      "anchor": "trace"
-    },
-    {
-      "question": "how to add logging to existing bash script without rewriting",
+      "question": "How to set up a test Bash script that uses the logging feature?",
       "anchor": "your-script"
     },
     {
-      "question": "bash source log helper file into script",
-      "anchor": "your-script"
-    },
-    {
-      "question": "bash log helper file implementation trace and logfile",
+      "question": "Where does the log helper file need to live for the script to find it?",
       "anchor": "the-log-helper"
     },
     {
-      "question": "create bash reusable log function that writes to file with call trace",
+      "question": "bash log helper that adds timestamps and call trace automatically",
       "anchor": "the-log-helper"
     }
   ]

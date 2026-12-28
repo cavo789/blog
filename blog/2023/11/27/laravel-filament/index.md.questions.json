@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:12:30.228Z",
+  "generated": "2026-12-28T18:11:44.375Z",
+  "durationMs": 40578,
   "source": "index.md",
   "sourceHash": "a587ff517544330ff74dfeeada9d89f4da4e37ca",
-  "durationMs": 22401,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:42:01.318Z",
-    "articleHash": "2d206575d52a0642042905af55ddd4e259a179b4",
-    "questionsHash": "499d5667af70e9cb",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "laravel filament vs nova free alternative",
+      "question": "free alternative to Laravel Nova for admin panel",
       "anchor": ""
     },
     {
-      "question": "TALL stack admin components laravel",
+      "question": "Filament admin panel demo to try before installing",
       "anchor": ""
     },
     {
-      "question": "generate CRUD screens from single Eloquent model class laravel",
+      "question": "what stack does Filament use to build admin interfaces?",
+      "anchor": ""
+    },
+    {
+      "question": "Filament CRUD screens without writing Blade views controllers routes",
       "anchor": "why-bother-with-filament-in-a-real-project"
     },
     {
-      "question": "laravel admin panel without separate React or Vue frontend",
+      "question": "Filament admin panel without separate React Vue frontend or REST API",
       "anchor": "why-bother-with-filament-in-a-real-project"
     },
     {
-      "question": "filament laravel reuse existing policies for authorization",
+      "question": "how to handle belongsTo hasMany manyToMany relations in Filament admin forms?",
       "anchor": "why-bother-with-filament-in-a-real-project"
     },
     {
-      "question": "laravel back office many-to-many pivot table form",
+      "question": "Filament plugins for import export impersonation multi-tenancy",
       "anchor": "why-bother-with-filament-in-a-real-project"
     },
     {
-      "question": "laravel admin panel spatie permissions plugin filament",
+      "question": "how to control who can view create update delete in Filament without building new permission system?",
       "anchor": "why-bother-with-filament-in-a-real-project"
     },
     {
-      "question": "laravel filament plugin import export impersonation multi-tenancy",
+      "question": "is Filament free and actively maintained for long-term Laravel projects?",
       "anchor": "why-bother-with-filament-in-a-real-project"
     },
     {
-      "question": "laravel filament internal tooling vs customer facing UI",
+      "question": "when should I not use Filament for customer-facing UI?",
       "anchor": "conclusion"
     },
     {
-      "question": "quick back office laravel filament worth it",
+      "question": "Filament for quick back-office that grows beyond simple CRUD",
       "anchor": "conclusion"
     }
   ]

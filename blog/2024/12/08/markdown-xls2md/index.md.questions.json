@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:22:17.673Z",
+  "generated": "2026-12-28T15:46:34.329Z",
+  "durationMs": 81902,
   "source": "index.md",
   "sourceHash": "58e8ac3cec81760e1fc2cf56f5dd825cfb7dae8a",
-  "durationMs": 58840,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:36:09.045Z",
-    "articleHash": "249a96cdc547b59556e7b0c4c081513d362c4faf",
-    "questionsHash": "977b1e8b84b60759",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "excel to markdown table",
+      "question": "How do I convert a selected range of cells from Excel into a Markdown table?",
       "anchor": ""
     },
     {
-      "question": "convert copied excel cells to markdown table",
+      "question": "What is XLS2MD?",
       "anchor": ""
     },
     {
-      "question": "xls2md online converter",
+      "question": "xls2md live html preview",
       "anchor": ""
     },
     {
-      "question": "paste excel range into markdown",
+      "question": "How can I use an Excel range as a Markdown table in Quarto documentation?",
       "anchor": ""
     },
     {
-      "question": "excel range to markdown without csv",
+      "question": "Can XLS2MD handle just a range, or does it need the entire Excel file?",
       "anchor": ""
     },
     {
-      "question": "free online excel to markdown table converter",
+      "question": "Why convert an Excel range to Markdown for documentation?",
       "anchor": ""
     },
     {
-      "question": "copy excel cells paste markdown table quarto",
+      "question": "What should I use to convert a full Word, PDF or PowerPoint document to Markdown instead of just an Excel range?",
       "anchor": ""
     },
     {
-      "question": "xls2md github repository",
+      "question": "csv to markdown table converter",
+      "anchor": ""
+    },
+    {
+      "question": "What framework was the XLS2MD online application built with?",
+      "anchor": ""
+    },
+    {
+      "question": "Is XLS2MD free to use?",
+      "anchor": ""
+    },
+    {
+      "question": "Where can I find the source code for XLS2MD?",
       "anchor": "source-code"
-    },
-    {
-      "question": "xls2md source code vuejs",
-      "anchor": "source-code"
-    },
-    {
-      "question": "excel to markdown table with live html preview",
-      "anchor": ""
     }
   ]
 }

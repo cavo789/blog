@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-11-08T10:38:43.438Z",
-  "durationMs": 18789,
+  "generated": "2026-12-28T14:15:34.139Z",
+  "durationMs": 55960,
   "source": "index.md",
   "sourceHash": "ca9b46e25704ef7de75dec2b7ad039b1fd55725c",
   "questions": [
     {
-      "question": "convert Word Excel PDF to markdown without installing python",
+      "question": "does Microsoft Markitdown convert more than Word, Excel and PDF to Markdown?",
       "anchor": ""
     },
     {
-      "question": "markitdown docker",
+      "question": "When is Markitdown overkill compared to a simple online Excel or CSV to Markdown table converter?",
       "anchor": ""
     },
     {
-      "question": "md-convert command",
+      "question": "convert docx, xlsx and pdf files to Markdown from any folder using Markitdown",
       "anchor": "first-conversion"
     },
     {
-      "question": "how to convert a .docx file to markdown from terminal in one step",
-      "anchor": "first-conversion"
-    },
-    {
-      "question": "why use docker for markitdown instead of just pip install",
+      "question": "why run Markitdown in Docker instead of installing Python and its dependencies globally?",
       "anchor": "why-this-approach"
     },
     {
-      "question": "avoid global python dependencies for document conversion tool",
+      "question": "can I delete the Markitdown Docker image and rebuild it later just from the Dockerfile?",
       "anchor": "why-this-approach"
     },
     {
-      "question": "markitdown installation docker step by step",
+      "question": "Markitdown Docker installation step by step without a global Python setup",
       "anchor": "installation"
     },
     {
-      "question": "dockerfile for microsoft markitdown",
+      "question": "how to build a custom Markitdown Docker image with a Dockerfile?",
       "anchor": "create-our-docker-image"
     },
     {
-      "question": "zsh function to run docker container mounting current folder read-only",
+      "question": "how to keep the Markitdown Docker image small by limiting which file extensions it supports?",
+      "anchor": "create-our-docker-image"
+    },
+    {
+      "question": "make md-convert available from any directory in zsh and bash",
       "anchor": "make-md-convert-available-everywhere"
     },
     {
-      "question": "bash md-convert shell function markitdown",
+      "question": "how should the Markitdown container be mounted so conversions only touch the current folder and run unprivileged?",
       "anchor": "make-md-convert-available-everywhere"
     }
   ]

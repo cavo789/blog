@@ -1,54 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:25:28.506Z",
-  "durationMs": 67005,
+  "generated": "2026-12-28T15:34:35.529Z",
+  "durationMs": 81927,
   "source": "index.md",
   "sourceHash": "495be72e6e72288f4fbb845a43d32fc1948ed1bd",
   "questions": [
     {
-      "question": "Is it really possible to create a FastAPI REST API with just two files and Docker in one minute?",
+      "question": "How to get a hello world JSON response from a FastAPI app in Docker as quickly as possible?",
       "anchor": ""
     },
     {
-      "question": "FastAPI Docker image size ~184MB Python bundled, no host install needed",
+      "question": "Why does FastAPI turn a plain Python function into a working HTTP endpoint without boilerplate server setup?",
       "anchor": "why-it-works"
     },
     {
-      "question": "What two files do I need for the first FastAPI Docker API, and what JSON does its GET route return?",
+      "question": "anything to install on host besides Docker for a FastAPI image?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "How many files do I need for a minimal FastAPI app in Docker?",
       "anchor": "creating-our-first-api"
     },
     {
-      "question": "How do I build the python-fastapi Docker image and run it on port 82?",
+      "question": "FastAPI route returning a JSON object — minimal example",
+      "anchor": "creating-our-first-api"
+    },
+    {
+      "question": "How to build and run a FastAPI Docker image after creating the project files?",
       "anchor": "running-our-api"
     },
     {
-      "question": "How do I open FastAPI's automatic interactive documentation at /docs on 127.0.0.1:82?",
+      "question": "How to view the auto-generated interactive API documentation for a FastAPI app?",
       "anchor": "automated-documentation-of-your-api"
     },
     {
-      "question": "FastAPI ReDoc URL /redoc alternative to Swagger /docs",
+      "question": "How to access the ReDoc documentation view in FastAPI instead of Swagger?",
       "anchor": "automated-documentation-of-your-api"
     },
     {
-      "question": "How do I mount my host folder into the container with -v .:/app to edit the joke generator script?",
+      "question": "random joke endpoint in FastAPI",
       "anchor": "lets-play---creating-a-joke-generator"
     },
     {
-      "question": "Why does editing the script with a volume mount still serve the old version, and how does Uvicorn hot reload fix it?",
+      "question": "How to request a specific joke by its position instead of a random one in FastAPI?",
+      "anchor": "lets-play---creating-a-joke-generator"
+    },
+    {
+      "question": "Why doesn't editing the FastAPI script show up on refresh, even after mounting my project folder into the container?",
+      "anchor": "lets-play---creating-a-joke-generator"
+    },
+    {
+      "question": "How to enable hot reload for Uvicorn so FastAPI changes in Docker are picked up automatically?",
       "anchor": "recreating-the-docker-image-for-hot-reload-skip-this-if-docker-run--v-app-already-refreshed-for-you"
-    },
-    {
-      "question": "How do I stop the container and remove the python-fastapi container and image before rebuilding for hot reload?",
-      "anchor": "recreating-the-docker-image-for-hot-reload-skip-this-if-docker-run--v-app-already-refreshed-for-you"
-    },
-    {
-      "question": "In the finished joke generator, how do I get a random joke versus a specific numbered joke like the third one?",
-      "anchor": "our-joke-generator"
-    },
-    {
-      "question": "Where should I go next to discover more FastAPI features after this basic Docker example?",
-      "anchor": "discover-fastapi"
     }
   ]
 }

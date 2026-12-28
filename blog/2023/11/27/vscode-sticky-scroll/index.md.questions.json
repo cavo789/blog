@@ -1,63 +1,45 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:14:18.451Z",
+  "generated": "2026-12-28T18:09:54.975Z",
+  "durationMs": 54830,
   "source": "index.md",
   "sourceHash": "a69e889b3952bf87601f23f1e15d68a156e6b3e2",
-  "durationMs": 23254,
-  "rejected": [
-    {
-      "question": "vscode sticky scroll not showing",
-      "anchor": "",
-      "reason": "not answered: No troubleshooting for when sticky scroll fails to display.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:43:25.888Z",
-    "articleHash": "7a02ba6138d2ffd58de1066fa5e783ba7bda350e",
-    "questionsHash": "e3ce3b00cd87fd9e",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "vscode sticky scroll enable",
+      "question": "How to enable sticky scroll in VS Code?",
       "anchor": ""
     },
     {
-      "question": "how to pin function names at top of editor in vscode",
+      "question": "vscode sticky scroll php class and function names at top",
       "anchor": ""
     },
     {
-      "question": "vscode show class name while scrolling php",
+      "question": "How do I keep Markdown heading 1, heading 2 and heading 3 visible at the top while scrolling a long document?",
       "anchor": ""
     },
     {
-      "question": "sticky scroll settings.json",
+      "question": "How can I see the current function name pinned at the top when scrolling through a JavaScript file in VS Code?",
       "anchor": ""
     },
     {
-      "question": "vscode keep heading visible while scrolling markdown",
+      "question": "Does sticky scroll work in Markdown, PHP and JavaScript, or only in some languages?",
       "anchor": ""
     },
     {
-      "question": "how to know where you are in a long file vscode",
+      "question": "vscode sticky scroll pin start of loop to top of editor",
       "anchor": ""
     },
     {
-      "question": "pin section headers top of editor vscode",
+      "question": "How does sticky scroll help me know where I am in a long file?",
       "anchor": ""
     },
     {
-      "question": "vscode contextual lines pinned top while scrolling",
+      "question": "How does sticky scroll work alongside code folding and regions in VS Code?",
       "anchor": ""
     },
     {
-      "question": "enable sticky scroll in vscode settings",
+      "question": "What kind of contextual lines does VS Code sticky scroll pin to the upper part of the editor?",
       "anchor": ""
     }
   ]

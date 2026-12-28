@@ -1,66 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:37:21.053Z",
+  "generated": "2026-12-28T14:33:52.483Z",
+  "durationMs": 66372,
   "source": "index.md",
   "sourceHash": "a10821594cce0a338ca90d83a42c1fe7cc24fb4c",
-  "durationMs": 28097,
-  "rejected": [
-    {
-      "question": "how does vscode remote ssh extension work under the hood",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it",
-      "reason": "not answered: Section only covers SSH key pairs, not extension internals.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "vscode remote ssh vs devcontainer which approach for network-restricted services",
-      "anchor": "conclusion",
-      "reason": "not answered: Only links to other articles, no comparison provided.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:33:28.393Z",
-    "articleHash": "751803f9139be3640fa37125717bc630a9e85deb",
-    "questionsHash": "a6f3bce35583d0ea",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "vscode remote ssh edit files on server without local copy",
+      "question": "run Python script on a remote Linux server that can reach the Oracle database when my local machine is blocked by network restrictions",
+      "anchor": ""
+    },
+    {
+      "question": "develop on the remote server with Remote - SSH vs bring the server environment to my machine with a devcontainer?",
+      "anchor": ""
+    },
+    {
+      "question": "how to edit and execute files directly on the remote host in VS Code with no local copy or upload?",
       "anchor": "the-result"
     },
     {
-      "question": "vscode remote ssh execute python script directly on remote host",
-      "anchor": "the-result"
-    },
-    {
-      "question": "does vscode integrated terminal run commands on the remote machine or locally",
+      "question": "why does Remote - SSH replace separate SSH and SFTP sessions with one tool for editing and execution?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker simulate ssh server locally practice vscode remote connection",
+      "question": "simulate a server locally with Docker to learn the Remote - SSH workflow safely before production",
       "anchor": "installation--simulate-a-server-locally-with-docker"
     },
     {
-      "question": "docker build ssh-server container port 2222 for testing",
+      "question": "how to create a Docker container that acts as an SSH server for testing?",
       "anchor": "create-the-docker-container-that-will-act-as-our-ssh-server"
     },
     {
-      "question": "vscode remote ssh extension install and connect step by step",
+      "question": "create a new Remote - SSH connection from Remote Explorer",
       "anchor": "the-remote---ssh-extension"
     },
     {
-      "question": "remote explorer vscode ssh user@localhost -p 2222",
+      "question": "Remote Explorer SSH option missing after installing the Remote - SSH extension",
       "anchor": "the-remote---ssh-extension"
     },
     {
-      "question": "vscode remote ssh production server can't reach oracle database from local machine",
+      "question": "how to connect VS Code to a real production server with Remote - SSH after practicing locally?",
       "anchor": "repeat-on-a-real-production-server"
+    },
+    {
+      "question": "what happens under the hood when VS Code connects to a remote host via Remote - SSH?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     }
   ]
 }

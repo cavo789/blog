@@ -1,59 +1,41 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:27:07.348Z",
+  "generated": "2026-12-28T17:53:09.737Z",
+  "durationMs": 68779,
   "source": "index.md",
   "sourceHash": "b280b9072a97cb29096d237e557de196f58bf28a",
-  "durationMs": 15375,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:55:05.548Z",
-    "articleHash": "7f70b7f0d1b206b23c30ed3a9dd609efee0b9627",
-    "questionsHash": "0bcb59381e2d2ebd",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "ascii art banner in bash script",
+      "question": "How to add an ASCII art banner to the top of a Bash script?",
       "anchor": ""
     },
     {
-      "question": "how to add a text art header to a shell script",
+      "question": "bash script ASCII art banner sample code",
       "anchor": ""
     },
     {
-      "question": "patorjk taag bash banner",
+      "question": "free tool to generate ASCII art banners for Bash scripts",
       "anchor": ""
     },
     {
-      "question": "make bash script look cool with ascii",
+      "question": "How to create an ASCII art banner with taag for a Bash script?",
       "anchor": ""
     },
     {
-      "question": "echo ascii art at top of bash script",
+      "question": "Bash script template with an ASCII art banner, logging function, and doc blocks above each function",
       "anchor": ""
     },
     {
-      "question": "bash script visual banner terminal",
+      "question": "What does an ASCII art banner look like when a Bash script runs in the terminal?",
       "anchor": ""
     },
     {
-      "question": "how to generate ascii art for linux shell scripts",
+      "question": "How to make Bash scripts more eye-catching with an ASCII art header?",
       "anchor": ""
     },
     {
-      "question": "taag ascii art generator bash implementation",
-      "anchor": ""
-    },
-    {
-      "question": "add geeky banner to bash script",
-      "anchor": ""
-    },
-    {
-      "question": "bash script ascii art header echo",
+      "question": "How to inject an ASCII art banner into HTML pages rendered by Docusaurus?",
       "anchor": ""
     }
   ]

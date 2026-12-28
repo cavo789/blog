@@ -1,63 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:52:07.015Z",
+  "generated": "2026-12-28T17:23:20.768Z",
+  "durationMs": 58575,
   "source": "index.md",
   "sourceHash": "09967a726b08995c8b613e50a413760bd41415a1",
-  "durationMs": 24121,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:17:06.031Z",
-    "articleHash": "b069d878a35cadb866cd4f2b5a6b82d0de90975b",
-    "questionsHash": "240a49cca71ac7b4",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
   "questions": [
     {
-      "question": "compare .env .env.example linux terminal",
+      "question": "Why does my feature work on my computer but break for a colleague who just cloned the repo?",
+      "anchor": ""
+    },
+    {
+      "question": ".env vs .env.example missing variables check",
+      "anchor": ""
+    },
+    {
+      "question": "How to read the two-column output to tell which variables are only in .env and which are only in .env.example?",
       "anchor": "the-one-liner-and-its-output"
     },
     {
-      "question": "forgot to add env variable to .env.example how to catch it",
+      "question": "What does it mean when the same variable shows up on both sides with different values?",
       "anchor": "the-one-liner-and-its-output"
     },
     {
-      "question": "diff two env files ignore comments sort order bash one-liner",
-      "anchor": "the-one-liner-and-its-output"
-    },
-    {
-      "question": "how to see which variables exist in .env but not .env.example",
-      "anchor": "the-one-liner-and-its-output"
-    },
-    {
-      "question": "plain diff env files too noisy comments blank lines",
+      "question": "Why is plain diff too noisy for comparing .env files?",
       "anchor": "why-plain-diff-isnt-enough"
     },
     {
-      "question": "exclude specific key from diff comparison env files",
+      "question": "compare env files ignoring comments and blank lines",
       "anchor": "why-plain-diff-isnt-enough"
     },
     {
-      "question": "why does diff show commented variables as different",
+      "question": "How to compare .env files when variables are declared in a different order?",
       "anchor": "why-plain-diff-isnt-enough"
     },
     {
-      "question": "test diff env files different line order same variables",
+      "question": "How to exclude a variable that is supposed to be different between .env and .env.example from the comparison?",
       "anchor": "why-plain-diff-isnt-enough"
     },
     {
-      "question": "diff output two columns same key different values env",
-      "anchor": "the-one-liner-and-its-output"
+      "question": "How to test the comparison yourself with two sample env files that differ by just one extra line?",
+      "anchor": "reproduce-it"
     },
     {
-      "question": "bash check before commit env file missing variables",
-      "anchor": "conclusion"
+      "question": "What changes in the output after adding a new feature variable to only one of the files?",
+      "anchor": "reproduce-it"
     },
     {
-      "question": "one-liner to run before git push to verify .env.example is up to date",
+      "question": "If .env and .env.example are already in sync, should the comparison show any output at all?",
       "anchor": "conclusion"
     }
   ]

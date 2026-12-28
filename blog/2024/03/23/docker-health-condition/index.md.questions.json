@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:53:56.833Z",
-  "durationMs": 33984,
+  "generated": "2026-12-28T16:56:44.582Z",
+  "durationMs": 46420,
   "source": "index.md",
   "sourceHash": "5332058ab21c991f9c5755f1d500deeb80846ccc",
   "questions": [
     {
-      "question": "Why does my Joomla container crash with \"Error when connecting to the database\" if MySQL is slow to load?",
+      "question": "docker compose app starts before database is ready — connection refused",
       "anchor": ""
     },
     {
-      "question": "docker-compose depends_on doesn't wait for database to be ready",
+      "question": "Why does my Joomla container crash with \"Error when connecting to the database\" when MySQL is slow to load?",
       "anchor": ""
     },
     {
-      "question": "How can I stop writing manual retry-loop scripts to wait for a database in Docker Compose?",
+      "question": "How can I block one Docker Compose service from starting until another service is ready?",
       "anchor": ""
     },
     {
-      "question": "What healthcheck test command do I put for MySQL in docker-compose.yml?",
+      "question": "How to write a healthcheck for a MySQL service in my Compose file?",
       "anchor": "the-healthcheck-property"
     },
     {
-      "question": "healthcheck interval retries docker-compose example",
+      "question": "What does a healthcheck command need to return for Docker to consider the container healthy?",
       "anchor": "the-healthcheck-property"
     },
     {
-      "question": "What exit code must a healthcheck command return for Docker to mark the service as healthy?",
+      "question": "How do I set how often a healthcheck runs and how many times it retries?",
       "anchor": "the-healthcheck-property"
     },
     {
-      "question": "How do I find a ready-made healthcheck command for PostgreSQL, Redis, or Apache?",
+      "question": "healthcheck examples for PostgreSQL, Redis and Apache in Docker Compose",
       "anchor": "the-healthcheck-property"
     },
     {
-      "question": "How do I use depends_on condition: service_healthy to make my app wait for the database?",
+      "question": "How to make depends_on wait for a healthy database instead of just a started container?",
       "anchor": "the-depends_on-property"
     },
     {
-      "question": "Does depends_on service_healthy pause image downloads, or just container creation?",
+      "question": "When depends_on waits for health, does Docker pause container creation or also image downloads?",
       "anchor": "the-depends_on-property"
     },
     {
-      "question": "Where should the depends_on condition: service_healthy be added — to the database service or the application service?",
+      "question": "How do I replace a manual database retry-loop script with depends_on in my Compose file?",
       "anchor": "the-depends_on-property"
     }
   ]

@@ -1,64 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:10:18.861Z",
+  "generated": "2026-12-28T18:14:45.022Z",
+  "durationMs": 66316,
   "source": "index.md",
   "sourceHash": "9fd26e52d4ac9ad0872352e2128a164ab190f4a7",
-  "durationMs": 21996,
-  "rejected": [
-    {
-      "question": "symfony event-dispatcher plain php without a framework",
-      "anchor": "the-same-idea-outside-laravel",
-      "reason": "not answered: Article mentions League\\Event, not Symfony event-dispatcher.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:40:15.579Z",
-    "articleHash": "669cbffa830efe6fe4f4a8a77142c829dc8dae12",
-    "questionsHash": "e5fc85319eae498d",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "laravel events listener decouple code",
+      "question": "Laravel event/listener example where the listener changes the object but the firing code stays the same",
+      "anchor": ""
+    },
+    {
+      "question": "How do events let other pieces of code react to actions like a user registering or an article being posted, without those actions knowing about them?",
+      "anchor": ""
+    },
+    {
+      "question": "What happens to the displayed employee name when the listener is taken out of the flow?",
       "anchor": "what-an-event-actually-buys-you"
     },
     {
-      "question": "how to add a feature to a Laravel route without touching the controller",
-      "anchor": "what-an-event-actually-buys-you"
-    },
-    {
-      "question": "laravel comment out listener and route still works",
-      "anchor": "what-an-event-actually-buys-you"
-    },
-    {
-      "question": "laravel event listener receives same object instance as the dispatcher",
+      "question": "Why doesn't the route need to check whether a listener actually changed the employee before displaying the name?",
       "anchor": "why-it-works"
     },
     {
-      "question": "laravel event listener step by step with EventServiceProvider",
+      "question": "How does a listener get access to the exact same employee object that the route created and fired with?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "How many files to set up a Laravel event and listener from scratch",
       "anchor": "building-it"
     },
     {
-      "question": "laravel listener update model property from event object",
+      "question": "How should an event class store the employee it receives so a listener can work with it?",
       "anchor": "building-it"
     },
     {
-      "question": "why are event setters public in a laravel event class",
+      "question": "What does the listener receive as its parameter, and how does that give it access to update the employee's first and last name?",
+      "anchor": "building-it"
+    },
+    {
+      "question": "Where to register which listener handles which Laravel event",
+      "anchor": "building-it"
+    },
+    {
+      "question": "Why can a listener update some fields on the event object but not others, even though it lives in a different file?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "should i write laravel events when i only have one listener right now",
+      "question": "Is there an event dispatcher and listener setup for plain PHP that works the same way without Laravel?",
+      "anchor": "the-same-idea-outside-laravel"
+    },
+    {
+      "question": "Should I use Laravel events even when I don't need a listener yet, for features I might add later?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "laravel event class design what can listener modify vs what stays private",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     }
   ]
 }

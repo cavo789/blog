@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:05:11.791Z",
-  "durationMs": 39012,
+  "generated": "2026-12-28T14:43:20.536Z",
+  "durationMs": 60007,
   "source": "index.md",
   "sourceHash": "1436677ed277815cad15aa3bdfac333d61d31c72",
   "questions": [
     {
-      "question": "How can I streamline Docusaurus blog development with a single Docker image for production and VS Code Dev Containers for isolated editing?",
+      "question": "How to keep production and development environments separate for a Docusaurus blog using Docker?",
       "anchor": ""
     },
     {
-      "question": "git clone Juniors017/docux-blog sample Docusaurus blog for Docker demo",
+      "question": "sample Docusaurus blog to try the Docker setup",
       "anchor": "retrieve-a-docusaurus-blog"
     },
     {
-      "question": "How do I create the base Docker image for Docusaurus that I run once before the production build?",
+      "question": "How to create a base Docker image for Docusaurus that you build once?",
       "anchor": "create-the-base-docker-image"
     },
     {
-      "question": "what files to create in the project root for the Docusaurus Docker setup",
+      "question": "What files go in the project root before building the Docusaurus Docker image?",
       "anchor": "create-required-files"
     },
     {
-      "question": "How to build and run the Docusaurus production image with TARGET=production make build and TARGET=production make up on nginx?",
+      "question": "Build and run Docusaurus production image in Docker and open it in browser",
       "anchor": "build-and-run-the-production-image"
     },
     {
-      "question": "Docusaurus development with VS Code Dev Containers for a consistent, isolated editing environment",
+      "question": "How to use Dev Containers for day-to-day Docusaurus editing instead of the production container?",
       "anchor": "using-devcontainers-for-development"
     },
     {
-      "question": "How do I create the .devcontainer folder for a Docusaurus Dev Container?",
+      "question": "Setting up .devcontainer folder for Docusaurus in VS Code",
       "anchor": "create-the-devcontainer-folder"
     },
     {
-      "question": "how to run a terminal from inside the Docusaurus devcontainer in VS Code",
+      "question": "How to open a terminal inside the VS Code devcontainer for a Docusaurus project?",
       "anchor": "running-the-terminal-from-the-devcontainer"
     },
     {
-      "question": "What are the advantages of the single Docker image plus Dev Containers approach for Docusaurus?",
+      "question": "What are the advantages of Dev Containers over a local Docusaurus setup?",
       "anchor": "what-are-the-advantages-of-such-approach"
     },
     {
-      "question": "How do I use LanguageTool in VS Code for Docusaurus blog writing?",
+      "question": "How to use LanguageTool in VS Code while writing a Docusaurus blog?",
       "anchor": "using-languagetool-in-vscode"
     },
     {
-      "question": "Code Spell Checker in VS Code devcontainer for Docusaurus Markdown",
+      "question": "Code Spell Checker setup for Docusaurus Markdown in VS Code",
       "anchor": "code-spell-checker"
     },
     {
-      "question": "How do I set up Markdown lint in VS Code for Docusaurus blog posts?",
+      "question": "How to lint Markdown files for a Docusaurus blog in VS Code?",
       "anchor": "markdown-lint"
     }
   ]

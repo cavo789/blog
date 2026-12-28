@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:14:36.089Z",
+  "generated": "2026-12-28T15:53:08.813Z",
+  "durationMs": 55235,
   "source": "index.md",
   "sourceHash": "841d3e2b93c23303a1f22429111020fb31c5fe41",
-  "durationMs": 32342,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:31:22.891Z",
-    "articleHash": "5ef1cdf38ec403300c47fedc6662dc14199ac126",
-    "questionsHash": "12ee9c26d44021d9",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "vbscript list all files in folder with subfolders to csv",
+      "question": "How do I recursively scan a Windows folder with VBScript and export all files, including those in subfolders, to a CSV file?",
       "anchor": ""
     },
     {
-      "question": "how to get file size, date, and owner in a csv using vbscript",
+      "question": "VBScript CSV export with file path, name, size, type, owner and dates",
       "anchor": ""
     },
     {
-      "question": "vbscript file inventory with creation and modified dates",
+      "question": "CSV file list from VBScript for sorting and filtering in Excel",
       "anchor": ""
     },
     {
-      "question": "dos console run vbscript generate file listing csv",
+      "question": "How do I use a VBScript-generated CSV file list in Python with Pandas for analysis?",
       "anchor": ""
     },
     {
-      "question": "vbscript export folder contents to csv for excel analysis",
+      "question": "How do I run the VBScript file listing script from a DOS console?",
       "anchor": ""
     },
     {
-      "question": "simple vbscript get all files path name size type owner csv",
+      "question": "How do I point the VBScript file list script at a different folder?",
       "anchor": ""
     },
     {
-      "question": "vbscript get file owner and type in csv output",
+      "question": "How can I list the owner of every file in a folder and its subfolders in a CSV using VBScript?",
       "anchor": ""
     },
     {
-      "question": "generate csv file list for pandas vbscript windows",
+      "question": "What dates does the VBScript file list include for each file — creation, access or modified?",
       "anchor": ""
     },
     {
-      "question": "vbscript file listing script windows cmd",
+      "question": "Does the VBScript file list script include files in subfolders or only the main folder?",
       "anchor": ""
     },
     {
-      "question": "how to recursively get file metadata into a spreadsheet with a vbscript",
+      "question": "VBScript alternative to a DOS script for listing all files in a folder",
       "anchor": ""
     }
   ]

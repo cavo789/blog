@@ -1,58 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-10T07:21:30.372Z",
-  "durationMs": 29422,
+  "generated": "2026-12-28T13:56:19.230Z",
+  "durationMs": 50312,
   "source": "index.md",
   "sourceHash": "13bab18dfb07c19d20e39b5ff10e5576310b178c",
   "questions": [
     {
-      "question": "auto tag markdown blog posts local LLM no API",
+      "question": "ollama auto-tag markdown blog posts locally, no cloud API",
       "anchor": ""
     },
     {
-      "question": "how do I see which of my blog articles should link to each other",
+      "question": "how to spot which blog posts belong together without manually tagging hundreds of posts?",
+      "anchor": ""
+    },
+    {
+      "question": "in the demo result, why do posts 002 and 004 get linked while 001 and 003 don't?",
       "anchor": "the-result"
     },
     {
-      "question": "why use tags as the only signal for linking blog posts",
+      "question": "does this two-script Ollama analyzer work on any Markdown folder, not just Docusaurus?",
       "anchor": "why-it-works"
     },
     {
-      "question": "devcontainer Ollama Docker Compose two containers setup",
-      "anchor": "installation"
-    },
-    {
-      "question": "VS Code devcontainer Ollama project copy directory structure",
+      "question": "how to get the tutorial directory structure into VS Code and open it in a devcontainer?",
       "anchor": "copy-the-directory-structure-and-files"
     },
     {
-      "question": "ollama pull llama3:8b docker exec container",
+      "question": "how to download the LLM model into the Ollama container from the host terminal?",
       "anchor": "download-the-llm-model"
     },
     {
-      "question": "curl localhost 11444 api/tags verify Ollama running",
+      "question": "how to test that the Ollama service and its tags endpoint are working?",
       "anchor": "test-the-ollama-service"
     },
     {
-      "question": "python script read markdown send Ollama generate tags JSON",
+      "question": "run tag generation script to create tags JSON from Markdown posts",
       "anchor": "run-the-tag-generation-script"
     },
     {
-      "question": "python compare tags across blog posts suggest interlinks",
+      "question": "why does the tag generation script use a different Ollama address than the host test command?",
+      "anchor": "run-the-tag-generation-script"
+    },
+    {
+      "question": "how to run the analyze script to suggest interlinks from the generated tags?",
       "anchor": "run-the-analyze-and-link-script"
-    },
-    {
-      "question": "Ollama port 11444 vs 11434 Docker Compose internal network",
-      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
-    },
-    {
-      "question": "best Ollama model for tagging blog post content",
-      "anchor": "choosing-the-right-model"
-    },
-    {
-      "question": "local LLM blog analyzer project no cloud dependency",
-      "anchor": "conclusion"
     }
   ]
 }

@@ -1,65 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:29:25.561Z",
+  "generated": "2026-12-28T15:40:54.462Z",
+  "durationMs": 62472,
   "source": "index.md",
   "sourceHash": "9a3128f66aed6e95ceefe6892b8ad192607344bb",
-  "durationMs": 44992,
-  "rejected": [
-    {
-      "question": "how to fine-tune AI generated image details without full regeneration",
-      "anchor": "",
-      "reason": "not answered: Mentions the feature name but gives no steps or how-to.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "AI generated image too heavy for webpage convert to webp",
-      "anchor": "",
-      "reason": "not answered: Names CaesiumCLT but links to another article for the actual command.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:40:52.013Z",
-    "articleHash": "8a26984e0496ff88665ddf63ce6592a76fd75153",
-    "questionsHash": "832486daab86abd5",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "recraft.ai generate variations from same prompt",
+      "question": "recraft.ai vs Bing for AI images with text — which one actually gets the spelling right?",
       "anchor": ""
     },
     {
-      "question": "AI image generator specify exact pixel dimensions landscape portrait",
+      "question": "How do I create multiple variations of the same image from a single prompt in recraft.ai?",
       "anchor": ""
     },
     {
-      "question": "recraft.ai text in image no typos",
+      "question": "How can I tweak small details on a generated recraft.ai image without starting over?",
       "anchor": ""
     },
     {
-      "question": "recraft.ai editor rotate add text resize",
+      "question": "recraft.ai set image size horizontal vertical",
       "anchor": ""
     },
     {
-      "question": "AI image generator realistic photo prompt trick",
+      "question": "How do I specify my own custom dimensions for a recraft.ai image?",
       "anchor": ""
     },
     {
-      "question": "recraft.ai vs bing image generation text spelling accuracy",
+      "question": "recraft.ai editor rotate and resize generated image",
       "anchor": ""
     },
     {
-      "question": "recraft.ai custom size square horizontal vertical",
+      "question": "How to get photorealistic results from recraft.ai instead of illustrated-looking images?",
       "anchor": ""
     },
     {
-      "question": "AI image tool fine-tune variations custom dimensions",
+      "question": "How do I overlay text on an image I already generated with recraft.ai?",
+      "anchor": ""
+    },
+    {
+      "question": "My AI-generated images are far too heavy for a web page — how do I make them lighter before publishing?",
+      "anchor": ""
+    },
+    {
+      "question": "What can recraft.ai do that other AI image generators can't?",
       "anchor": ""
     }
   ]

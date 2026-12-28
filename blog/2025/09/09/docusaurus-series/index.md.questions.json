@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:18:25.933Z",
+  "generated": "2026-12-28T14:54:57.251Z",
+  "durationMs": 47506,
   "source": "index.md",
   "sourceHash": "c5f698fe46c3933be470e5120870cdaed8fca4b3",
-  "durationMs": 27075,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:16:16.461Z",
-    "articleHash": "af0558f2005d263246c084f57b66871106c63250",
-    "questionsHash": "f8edca3ddefb3851",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "docusaurus group blog posts into a series",
+      "question": "docusaurus blog post series - how to group related posts",
       "anchor": ""
     },
     {
-      "question": "how to build a series posts component in docusaurus",
-      "anchor": "part-1---creation-of-the-seriesposts-component"
-    },
-    {
-      "question": "docusaurus helper function scan blog markdown front matter",
+      "question": "how to read front matter from all blog markdown files in docusaurus to get a post list",
       "anchor": "11-we-need-some-helpers"
     },
     {
-      "question": "how to show a \"this article is part of\" banner in docusaurus blog",
+      "question": "How do I display a \"part of this series\" banner with the other posts in chronological order on a Docusaurus article?",
       "anchor": "12-our-seriesposts-component"
     },
     {
-      "question": "add series property to docusaurus blog post YAML front matter",
+      "question": "marking docusaurus blog posts as belonging to the same series",
       "anchor": "13-editing-our-articles"
     },
     {
-      "question": "override BlogPostItem template docusaurus swizzling",
+      "question": "How do I override the BlogPostItem template in Docusaurus to add a custom component to every post?",
       "anchor": "14-overriding-the-blogpostitem-template"
     },
     {
-      "question": "docusaurus blog series navigation page",
-      "anchor": "part-2---adding-a-navigation-to-series"
+      "question": "docusaurus page listing all blog series",
+      "anchor": "21-adding-a-new-page-to-show-all-series"
     },
     {
-      "question": "create SeriesCards component docusaurus",
+      "question": "How do I render a grid of cards, one for each series, on a Docusaurus series index page?",
       "anchor": "22-creation-of-the-seriescards-component"
     },
     {
-      "question": "docusaurus local plugin for /series/slug dynamic route",
+      "question": "reusable post card component for docusaurus series listings",
+      "anchor": "23-creation-of-the-postcard-component"
+    },
+    {
+      "question": "How do I create a separate page for a single series that shows only its posts?",
       "anchor": "25-handling-the-seriesslug-url"
     },
     {
-      "question": "docusaurus series.js data file customize series image and description",
+      "question": "How can I set custom descriptions and cover images for Docusaurus series in one central data file?",
       "anchor": "part-3---adding-a-srcdataseriesjs-file-for-customization"
     }
   ]

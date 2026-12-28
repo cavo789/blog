@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:54:48.334Z",
+  "generated": "2026-12-28T16:14:57.323Z",
+  "durationMs": 78347,
   "source": "index.md",
   "sourceHash": "fbb7acc7716506043e30caffeebff85e53e2c0ba",
-  "durationMs": 67085,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:13:24.398Z",
-    "articleHash": "0e8eb383e67097040df50e70a952730ad0b9b555",
-    "questionsHash": "422a88cfe319bda4",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "winscp download only php files recursively",
-      "anchor": "the-script"
-    },
-    {
-      "question": "how to pull down specific file type from entire FTP site for local analysis",
+      "question": "WinSCP download only .php files recursively from FTP",
       "anchor": ""
     },
     {
-      "question": "winscp script filter files by extension recursively",
-      "anchor": "the-script"
-    },
-    {
-      "question": "winscp automation script example download specific file type",
-      "anchor": "the-script"
-    },
-    {
-      "question": "how to run winscp script from command line",
-      "anchor": "how-to-use"
-    },
-    {
-      "question": "winscp dos session execute download script",
-      "anchor": "how-to-use"
-    },
-    {
-      "question": "sftp recursive download only .php without getting whole directory",
-      "anchor": "how-to-use"
-    },
-    {
-      "question": "winscp scripting syntax for file extension matching",
-      "anchor": "the-script"
-    },
-    {
-      "question": "winscp command line set host username password folder",
-      "anchor": "how-to-use"
-    },
-    {
-      "question": "avoid downloading entire FTP site just to find one file type",
+      "question": "Can WinSCP download files by extension over SFTP as well as FTP?",
       "anchor": ""
+    },
+    {
+      "question": "Does WinSCP support scripting to automate file downloads?",
+      "anchor": ""
+    },
+    {
+      "question": "How does the WinSCP script filter files by extension while recursing through subfolders?",
+      "anchor": "the-script"
+    },
+    {
+      "question": "What does the example WinSCP script do once it connects to the remote host?",
+      "anchor": "the-script"
+    },
+    {
+      "question": "How to change the local destination folder in the WinSCP script?",
+      "anchor": "how-to-use"
+    },
+    {
+      "question": "How to enter my FTP username, password and host name in the WinSCP script?",
+      "anchor": "how-to-use"
+    },
+    {
+      "question": "How to change the remote folder in the WinSCP script?",
+      "anchor": "how-to-use"
+    },
+    {
+      "question": "How to change the file extension to download in the WinSCP script?",
+      "anchor": "how-to-use"
+    },
+    {
+      "question": "run saved WinSCP script from DOS session",
+      "anchor": "how-to-use"
     }
   ]
 }

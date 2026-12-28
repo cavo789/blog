@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:58:41.779Z",
+  "generated": "2026-12-28T16:10:13.995Z",
+  "durationMs": 39015,
   "source": "index.md",
   "sourceHash": "bf0d646716bdd5a7db8704e74396eb05f2a6cae5",
-  "durationMs": 39586,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:16:45.956Z",
-    "articleHash": "3fbff3f3f6bbdd8059e03454beeb8bed5903d11b",
-    "questionsHash": "1d53adf4a8323f29",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "practical .gitconfig settings to speed up daily git workflow",
+      "question": "Where is the global git config file on Linux and WSL?",
       "anchor": ""
     },
     {
-      "question": "how to add a git undo alias that discards the last local commit",
+      "question": "How to make VS Code the default editor git uses for commit messages?",
+      "anchor": ""
+    },
+    {
+      "question": "git alias to undo last local commit before pushing",
       "anchor": "aliases"
     },
     {
-      "question": "git push auto create remote branch without -u",
+      "question": "Why does git push fail on a new branch and how to create the remote branch automatically?",
       "anchor": "create-the-new-branch-on-the-remote-automatically"
     },
     {
-      "question": "automatically prune dead remote-tracking branches on git fetch",
+      "question": "How to automatically remove dead remote branches that no longer exist on the remote?",
       "anchor": "cleaning-dead-branches"
     },
     {
-      "question": "sort git branch list by last commit date instead of alphabetical",
+      "question": "git branch sorted by last commit date instead of alphabetically",
       "anchor": "sorting-branches-on-the-last-commit-date"
     },
     {
-      "question": "WSL2 share Windows Credential Manager with git",
+      "question": "How to share Windows Credential Manager with WSL2 so git doesn't ask for credentials again?",
       "anchor": "sharing-windows-credentials-manager-with-linux"
     },
     {
-      "question": "git use different credentials per folder work vs personal projects",
+      "question": "How to use different git credentials for work folders and personal folders on the same computer?",
       "anchor": "using-multiple-credentials-on-the-same-computer"
     },
     {
-      "question": "force git to use SSH instead of HTTPS globally in gitconfig",
+      "question": "git force SSH instead of HTTPS for all remotes",
       "anchor": "force-ssh-instead-of-https"
     },
     {
-      "question": "git stop converting LF to CRLF on Windows",
+      "question": "How to prevent git on Windows from converting LF line endings to CRLF?",
       "anchor": "prevent-auto-replacing-lf-with-crlf"
-    },
-    {
-      "question": "gitconfig tips WSL linux credential helper",
-      "anchor": "sharing-windows-credentials-manager-with-linux"
     }
   ]
 }

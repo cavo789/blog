@@ -1,56 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:17:08.803Z",
+  "generated": "2026-12-28T16:54:47.352Z",
+  "durationMs": 38436,
   "source": "index.md",
   "sourceHash": "e40e195c66a457e27e3609056530e0176599eb61",
-  "durationMs": 24002,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:39:40.812Z",
-    "articleHash": "3a22932b7a2edbf93cb7d75fe28ec4fbd068d6aa",
-    "questionsHash": "db97138e85ffd433",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "zsh autosuggestions plugin command history",
-      "anchor": "why-it-works"
+      "question": "zsh plugin that suggests commands from history as you type",
+      "anchor": ""
     },
     {
-      "question": "wsl terminal suggest previous commands as i type zsh",
-      "anchor": "installation"
+      "question": "Does zsh-autosuggestions require Oh My Zsh to be installed first?",
+      "anchor": ""
     },
     {
-      "question": "zsh gray text suggestion press tab to complete",
+      "question": "How do I accept the gray ghost suggestion shown by zsh-autosuggestions?",
       "anchor": "three-characters-and-the-command-is-already-there"
     },
     {
-      "question": "how to cycle between zsh command suggestions with arrow keys",
+      "question": "Can I cycle through different zsh-autosuggestions that match the same prefix I typed?",
       "anchor": "three-characters-and-the-command-is-already-there"
     },
     {
-      "question": "zsh-autosuggestions no configuration just reads history",
+      "question": "Why does zsh-autosuggestions work without building an index or any configuration?",
       "anchor": "why-it-works"
     },
     {
-      "question": "docker run zsh autosuggestions demo pre-seeded history",
+      "question": "Do zsh autosuggestions improve as I build up more shell history?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "How can I test zsh-autosuggestions in a Docker container without setting up Oh My Zsh locally?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "install zsh-autosuggestions clone into oh my zsh plugins folder",
+      "question": "What happens in the Docker autosuggestions demo when I type a partial command but don't press ENTER yet?",
+      "anchor": "seeing-it-in-action-with-docker"
+    },
+    {
+      "question": "install zsh-autosuggestions plugin for Oh My Zsh",
       "anchor": "installation"
     },
     {
-      "question": "how to enable zsh-autosuggestions in .zshrc plugins array",
+      "question": "How do I enable zsh-autosuggestions in my ZSH config after installing it?",
       "anchor": "installation"
     },
     {
-      "question": "zsh autosuggestions gets smarter over time from daily history",
-      "anchor": "why-it-works"
+      "question": "How useful is zsh-autosuggestions if my shell history is limited?",
+      "anchor": "conclusion"
     }
   ]
 }

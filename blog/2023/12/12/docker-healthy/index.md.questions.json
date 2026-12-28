@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:22:42.902Z",
+  "generated": "2026-12-28T17:58:15.712Z",
+  "durationMs": 59118,
   "source": "index.md",
   "sourceHash": "3cdd562eff7b2e9c63b534e4cb06fc3b8d8ce265",
-  "durationMs": 22459,
-  "rejected": [
-    {
-      "question": "docker ps --format health column script bash",
-      "anchor": "the-script-that-produces-it",
-      "reason": "not answered: Article uses docker inspect loop, not docker ps --format health column",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:51:03.258Z",
-    "articleHash": "cfbcd0c51691ac4f66473adf2df8576446c7178f",
-    "questionsHash": "7e8011492718b710",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "docker container health check bash script",
-      "anchor": "the-script-that-produces-it"
+      "question": "check health status of all Docker containers at once",
+      "anchor": ""
     },
     {
-      "question": "how to get health status of all running docker containers at once",
-      "anchor": "the-script-that-produces-it"
+      "question": "How do I tell whether a Docker container is healthy, unhealthy, or has no healthcheck configured?",
+      "anchor": ""
     },
     {
-      "question": "which docker containers are unhealthy one screen overview",
+      "question": "bash script that loops through all Docker containers and reports their health",
+      "anchor": ""
+    },
+    {
+      "question": "Docker container health overview example output",
       "anchor": "the-one-glance-overview"
     },
     {
-      "question": "docker ps health status healthy unhealthy no healthcheck",
+      "question": "What does a healthy status mean in a Docker container health overview?",
       "anchor": "the-one-glance-overview"
     },
     {
-      "question": "bash script docker inspect health field loop containers",
+      "question": "How to tell sleeping Docker containers apart from stopped ones in a health overview?",
+      "anchor": "the-one-glance-overview"
+    },
+    {
+      "question": "How to write a bash script that prints only the health status for each Docker container?",
       "anchor": "the-script-that-produces-it"
     },
     {
-      "question": "how to extract the Health field from docker inspect in a bash loop",
+      "question": "How do I make a Docker health check script executable and run it from a Linux console?",
       "anchor": "the-script-that-produces-it"
     },
     {
-      "question": "quick snapshot all docker container health instead of inspecting one by one",
+      "question": "How to extract the health field from docker inspect for every container found with docker ps?",
+      "anchor": "the-script-that-produces-it"
+    },
+    {
+      "question": "How can I fine-tune a simple Docker health check bash script for my own needs?",
       "anchor": "conclusion"
     },
     {
-      "question": "bash script docker container health at a glance",
-      "anchor": "the-script-that-produces-it"
+      "question": "on-demand Docker health snapshot vs self-hosted monitoring tool for down notifications",
+      "anchor": "conclusion"
     }
   ]
 }

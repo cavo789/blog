@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:16:18.705Z",
+  "generated": "2026-12-28T18:07:30.813Z",
+  "durationMs": 99685,
   "source": "index.md",
   "sourceHash": "0b6db78709900fcc40cc8812cc6631773e539500",
-  "durationMs": 35366,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:45:00.511Z",
-    "articleHash": "053d49f19c62202089b60ca0148a953c3a5104d1",
-    "questionsHash": "7c85328bec78fbaa",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "run python script docker without installing python locally",
+      "question": "run Python scripts without installing Python locally",
+      "anchor": ""
+    },
+    {
+      "question": "how to start learning Python without spending hours setting up my machine?",
+      "anchor": ""
+    },
+    {
+      "question": "try a new programming language with Docker containers instead of installing it",
+      "anchor": ""
+    },
+    {
+      "question": "how to run a Hello World Python script in a Docker container?",
       "anchor": "welcome-to-the-world"
     },
     {
-      "question": "how to skip python environment setup and just run a .py file in a container",
+      "question": "share local folder with Python Docker container to run script",
       "anchor": "welcome-to-the-world"
     },
     {
-      "question": "docker run python .py file volume mount -v -w flags",
+      "question": "how to let a Python script inside Docker ask me for input?",
       "anchor": "welcome-to-the-world"
     },
     {
-      "question": "how to share a local folder into a python docker container and execute a script",
+      "question": "how to automatically remove a Docker container after a Python script finishes?",
       "anchor": "welcome-to-the-world"
     },
     {
-      "question": "python:3.11 docker image run script from current directory",
+      "question": "how to pick a specific Python version from the official Docker image?",
       "anchor": "welcome-to-the-world"
     },
     {
-      "question": "run hello world python in docker one command no pip install",
-      "anchor": "welcome-to-the-world"
-    },
-    {
-      "question": "docker run --rm python container cleanup exited containers",
-      "anchor": "welcome-to-the-world"
-    },
-    {
-      "question": "run interactive python game in docker container user prompts",
+      "question": "how to run a console Hangman game written in Python with Docker?",
       "anchor": "playing-the-hangman"
     },
     {
-      "question": "docker run python script that asks for input -it flag",
-      "anchor": "welcome-to-the-world"
-    },
-    {
-      "question": "play hangman python script in docker container",
+      "question": "find a sample Python Hangman script to run in Docker",
       "anchor": "playing-the-hangman"
     }
   ]

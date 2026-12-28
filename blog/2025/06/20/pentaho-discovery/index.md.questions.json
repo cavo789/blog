@@ -1,57 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:02:54.482Z",
-  "durationMs": 41057,
+  "generated": "2026-12-28T15:10:48.296Z",
+  "durationMs": 48997,
   "source": "index.md",
   "sourceHash": "fa236cdf902691e577f4663d1215d9821716eb71",
   "questions": [
     {
-      "question": "How do I load an Excel file into a PostgreSQL database using Pentaho Data Integration (PDI/Kettle) on Linux?",
+      "question": "How do I load an Excel file into a PostgreSQL database with Pentaho Data Integration on Linux?",
       "anchor": ""
     },
     {
-      "question": "pentaho spoon drag-and-drop steps without writing code",
+      "question": "pentaho spoon preview excel rows and test database connection before running the full transformation",
       "anchor": "why-it-works"
     },
     {
-      "question": "How to install Pentaho on Linux with its Java dependencies?",
+      "question": "How to install Pentaho PDI / Kettle on Linux, including its Java prerequisite?",
       "anchor": "installation-on-linux"
     },
     {
-      "question": "How to add Pentaho to the PATH in .bashrc and apply it to the current terminal?",
+      "question": "How to add Pentaho to the PATH on Linux so I can run it from any directory?",
       "anchor": "adding-pentaho-to-the-path"
     },
     {
-      "question": "/tmp/pentaho setup for pentaho excel to postgres example",
+      "question": "How to set up a temporary project folder for the Pentaho Excel to PostgreSQL example?",
       "anchor": "lets-prepare-our-environment"
     },
     {
-      "question": "Where can I download the sample Excel file with ID, Firstname, Lastname and City columns?",
+      "question": "How to create the dummy Excel file to load into PostgreSQL in this Pentaho tutorial?",
       "anchor": "first-we-need-an-excel-file-to-load"
     },
     {
-      "question": "How to set up a PostgreSQL database with Docker for Pentaho?",
+      "question": "How to configure a PostgreSQL database with Docker for the Pentaho Excel import?",
       "anchor": "then-we-need-a-postgresql-database"
     },
     {
-      "question": "How to create a Makefile to make starting the Pentaho test environment easier?",
+      "question": "pentaho makefile shortcuts for the Docker PostgreSQL container",
       "anchor": "and-for-our-easiness-lets-create-a-makefile"
     },
     {
-      "question": "How do I run the PostgreSQL Docker container once the environment is prepared?",
-      "anchor": "lets-run-our-docker-container"
-    },
-    {
-      "question": "How to draw the data flow in Spoon from Excel Input to a PostgreSQL table output?",
+      "question": "How to build a Spoon flow from an Excel input step to a PostgreSQL output step?",
       "anchor": "the-pieces-of-the-jigsaw-are-in-place-create-our-flow"
     },
     {
-      "question": "How to create a new, empty transformation file in Spoon to start building the flow?",
+      "question": "How to create a new transformation file in Pentaho Spoon?",
       "anchor": "we-need-to-create-a-new-transformation-file"
     },
     {
-      "question": "Where to download the finished transformation file for this Pentaho tutorial?",
+      "question": "Where to download the ready-made transformation file for the Excel to PostgreSQL Pentaho example?",
       "anchor": "download-the-transformation-file"
     }
   ]

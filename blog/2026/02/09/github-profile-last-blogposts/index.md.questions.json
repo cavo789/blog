@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:42:30.933Z",
+  "generated": "2026-12-28T14:27:31.755Z",
+  "durationMs": 70159,
   "source": "index.md",
   "sourceHash": "9477824b7abda950037f32528b0cc8a30ddfe539",
-  "durationMs": 39205,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:37:43.081Z",
-    "articleHash": "6f5a6858fcf0d8d43b087d535cf832be28abf6da",
-    "questionsHash": "8da33eec76e6722e",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "automate github profile readme with docusaurus rss feed",
+      "question": "How can I automatically show my latest blog posts on my GitHub profile README from my RSS feed?",
       "anchor": ""
     },
     {
-      "question": "github readme automatically lists latest blog posts",
+      "question": "live example of a GitHub profile README with blog posts injected automatically",
       "anchor": "the-result"
     },
     {
-      "question": "how to set up a cron-triggered github action that rewrites a section of readme.md",
+      "question": "Where should I create the workflow YAML file in my profile repository?",
       "anchor": "create-the-workflow-yaml-file"
     },
     {
-      "question": "rss readme action inputs template comment_tag max_posts",
+      "question": "Do I need to clone my profile repo locally to create and edit the GitHub Actions workflow?",
+      "anchor": "create-the-workflow-yaml-file"
+    },
+    {
+      "question": "How to schedule a GitHub Actions workflow to run automatically once a week?",
       "anchor": "step-by-step-explanations"
     },
     {
-      "question": "where to place comment markers in readme for github action injection",
-      "anchor": "updating-the-readmemd-file"
-    },
-    {
-      "question": "github actions scheduled workflow fetch rss and update readme",
-      "anchor": "create-the-workflow-yaml-file"
-    },
-    {
-      "question": "github action yaml file structure for weekly readme update",
-      "anchor": "create-the-workflow-yaml-file"
-    },
-    {
-      "question": "how to configure the rss action to output an html template per entry",
+      "question": "How to make a scheduled workflow also runnable manually on demand?",
       "anchor": "step-by-step-explanations"
     },
     {
-      "question": "github action replaces content between two comment tags in readme",
+      "question": "What permission does the workflow need so it can push the updated README back to the repository?",
+      "anchor": "step-by-step-explanations"
+    },
+    {
+      "question": "What information does the blog posts action need about my RSS feed, post limit, date format, and entry template?",
+      "anchor": "step-by-step-explanations"
+    },
+    {
+      "question": "Why does the workflow need a step to check out the repo before running the blog posts action?",
+      "anchor": "step-by-step-explanations"
+    },
+    {
+      "question": "How do I mark the part of README.md where the latest blog posts should be inserted?",
       "anchor": "updating-the-readmemd-file"
     },
     {
-      "question": "github profile readme blog section updates itself without manual editing",
-      "anchor": "the-result"
+      "question": "How does the action replace the old blog list between the markers with the new posts?",
+      "anchor": "updating-the-readmemd-file"
     }
   ]
 }

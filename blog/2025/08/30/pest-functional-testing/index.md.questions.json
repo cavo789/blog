@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:28:50.091Z",
-  "durationMs": 44410,
+  "generated": "2026-12-28T14:58:14.043Z",
+  "durationMs": 62971,
   "source": "index.md",
   "sourceHash": "41224bdade208bf97ebdd3de4478eff3e99a794c",
   "questions": [
     {
-      "question": "Pest v4 built-in browser testing — how to click buttons, fill login/search forms and navigate a live website?",
+      "question": "What browser actions can Pest v4 do for functional testing beyond unit tests?",
       "anchor": ""
     },
     {
-      "question": "How do you write a Pest test that visits the homepage, fills a search field, clicks the first visible result and asserts text on the new page?",
+      "question": "pest v4 browser test example: homepage search, click first result, assert text",
       "anchor": ""
     },
     {
-      "question": "How to create a Dockerfile for Pest v4 browser tests from scratch when no ready-to-use Docker image exists?",
+      "question": "How to set up a temporary Pest v4 Docker project from scratch when there's no ready-to-use image?",
       "anchor": "lets-create-a-temporary-project"
     },
     {
-      "question": "How to use a Makefile with make build, make up and make start to run Pest functional tests?",
+      "question": "Why add a Makefile to the Pest v4 Docker setup?",
       "anchor": "lets-create-a-temporary-project"
     },
     {
-      "question": "make build fails — install make with apt-get before building the Pest Docker image?",
+      "question": "How to build the Docker image for Pest v4 browser tests?",
       "anchor": "create-the-image"
     },
     {
-      "question": "How big is the final Pest v4 Docker image and why is the build phase slow?",
+      "question": "make: command not found when building Pest test Docker image",
       "anchor": "create-the-image"
     },
     {
-      "question": "How to create the Pest container with make up, the pestphp image and a ./tests volume mount?",
+      "question": "How to create the Docker container from the built Pest image with the local tests folder mounted?",
       "anchor": "create-the-container"
     },
     {
-      "question": "How long should 10 Pest v4 functional tests take in a real browser?",
+      "question": "How to run all Pest browser tests inside the container?",
       "anchor": "run-tests"
     },
     {
-      "question": "How to re-run Pest browser tests after fixing a failing assertion without rebuilding the image or recreating the container?",
+      "question": "failed Pest browser test — automatic screenshot to fix wrong assertion",
       "anchor": "run-tests"
     },
     {
-      "question": "Pest automatically takes a screenshot on test failure — how to use it to see what the browser actually saw?",
+      "question": "After fixing a failing Pest browser test, do I need to rebuild the image or recreate the container?",
       "anchor": "run-tests"
     },
     {
-      "question": "Pest uses Playwright under the hood — why does the Dockerfile need NodeJS installed?",
+      "question": "what powers Pest v4 browser testing under the hood and why Dockerfile needs extra runtimes",
       "anchor": "in-depth-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "Do I need to manually wait for page changes after clicking in Pest, unlike Cypress and Behat?",
+      "question": "Do I need to manually wait for the page to change after a click in Pest, like with Cypress or Behat?",
       "anchor": "in-depth-skip-this-if-you-just-want-to-use-it"
     }
   ]

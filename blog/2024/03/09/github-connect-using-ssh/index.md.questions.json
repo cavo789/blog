@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:11:23.618Z",
+  "generated": "2026-12-28T17:00:49.421Z",
+  "durationMs": 48202,
   "source": "index.md",
   "sourceHash": "fcf2c1f5e5e76e254d646d3545c4feebfa5f67b5",
-  "durationMs": 20204,
-  "rejected": [
-    {
-      "question": "existing github repo switch from https to ssh",
-      "anchor": "",
-      "reason": "not answered: Answer is in a linked article, not this one.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:34:25.045Z",
-    "articleHash": "14ce60c14c799ada279fe27d6bfe6eaf1871e074",
-    "questionsHash": "374ca5b3c8670b72",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "why ssh is more secure than https for github",
+      "question": "Why is connecting to GitHub over SSH more secure than using HTTPS?",
       "anchor": ""
     },
     {
-      "question": "ssh-keygen ed25519 github key pair",
+      "question": "Can GitHub username and password sent over HTTPS be intercepted in a man-in-the-middle attack?",
       "anchor": ""
     },
     {
-      "question": "add ssh key to github settings page",
+      "question": "how to generate an SSH key pair for GitHub with my account email",
       "anchor": ""
     },
     {
-      "question": "ssh-agent -s ssh-add id_ed25519",
+      "question": "Is a passphrase required when creating an SSH key for GitHub?",
       "anchor": ""
     },
     {
-      "question": "ssh -T git@github.com test connection",
+      "question": "how to add a newly generated SSH key to the SSH agent",
       "anchor": ""
     },
     {
-      "question": "git@ protocol github instead of https",
+      "question": "Where do I add an SSH key in my GitHub account settings?",
       "anchor": ""
     },
     {
-      "question": "github ssh public key where to paste",
+      "question": "How do I display the public key I just generated so I can copy it?",
       "anchor": ""
     },
     {
-      "question": "ssh github no password after setup",
+      "question": "How to test if my GitHub SSH connection is working?",
       "anchor": ""
     },
     {
-      "question": "ssh github passphrase optional",
+      "question": "git@ protocol vs HTTPS clone URLs for GitHub",
+      "anchor": ""
+    },
+    {
+      "question": "force SSH for existing HTTPS GitHub repositories without re-cloning",
       "anchor": ""
     }
   ]

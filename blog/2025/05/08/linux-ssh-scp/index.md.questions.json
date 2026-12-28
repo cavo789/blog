@@ -1,67 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:52:06.262Z",
+  "generated": "2026-12-28T15:19:40.882Z",
+  "durationMs": 45883,
   "source": "index.md",
   "sourceHash": "177476ed1e5ecd20dcabac21ee6598eb8940169f",
-  "durationMs": 21300,
-  "rejected": [
-    {
-      "question": "ssh config multiple servers list select host",
-      "anchor": "going-further",
-      "reason": "not answered: Only links to another article; no in-article explanation of host selection.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:57:08.736Z",
-    "articleHash": "9b13b8a878d1142b755d81553c904490118373e4",
-    "questionsHash": "a3efa85808b1b6e0",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "stop typing ssh password every time linux server",
+      "question": "How do I connect to my Linux server over SSH without entering my password every time?",
       "anchor": ""
     },
     {
-      "question": "passwordless ssh setup in 3 steps",
+      "question": "Which SSH setup steps do I only have to do once?",
       "anchor": "tldr"
     },
     {
-      "question": "generate ed25519 ssh key pair named for a specific host",
+      "question": "generate SSH key pair for remote Linux server",
       "anchor": "1-creating-the-ssh-key"
     },
     {
-      "question": "ssh-copy-id appends public key to authorized_keys",
+      "question": "How do I copy my public SSH key to a remote server so future logins don't ask for a password?",
       "anchor": "2-copying-the-key"
     },
     {
-      "question": "ssh connect without password after copying key to server",
+      "question": "How do I see and clean up the list of SSH keys allowed on my server?",
       "anchor": "3-connect-to-the-server"
     },
     {
-      "question": "scp -i upload local file to remote server path",
+      "question": "copy file from my host to remote server",
       "anchor": "copying-files-from-your-host-to-the-server"
     },
     {
-      "question": "scp pull file from remote linux server to local directory",
+      "question": "How do I download a file from my Linux server to my local machine?",
       "anchor": "copy-files-from-the-server-to-your-host"
     },
     {
-      "question": "scp -r recursive copy folder from server to current directory",
+      "question": "How do I copy an entire folder from the server to my computer instead of just one file?",
       "anchor": "copying-folders"
     },
     {
-      "question": "microsoft terminal ssh better than putty background image tabs",
+      "question": "Can I run SSH sessions in Microsoft Terminal instead of PuTTY?",
       "anchor": "running-ssh-from-microsoft-terminal"
     },
     {
-      "question": "ssh config file Host alias avoid typing username server key path",
+      "question": "How do I use an SSH config file to connect with a short alias instead of typing the user, host and key location every time?",
       "anchor": "using-the-config-file"
     }
   ]

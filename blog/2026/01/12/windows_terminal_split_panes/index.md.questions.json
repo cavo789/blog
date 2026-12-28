@@ -1,63 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:38:17.745Z",
+  "generated": "2026-12-28T14:32:36.076Z",
+  "durationMs": 53691,
   "source": "index.md",
   "sourceHash": "ee3f6f5664b7688f2d1d2f3ae5e8a1553d624111",
-  "durationMs": 27520,
-  "rejected": [
-    {
-      "question": "windows terminal close move split pane context menu",
-      "anchor": "control-panel-actions",
-      "reason": "not answered: Article covers keyboard shortcuts, not context menu actions for panes.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:34:20.122Z",
-    "articleHash": "fa5314412a713cd750e9dbcd6e41269835773147",
-    "questionsHash": "59705059b387b20d",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "windows terminal split panes multiple projects one window",
+      "question": "How to keep a backend app, a consumer app, and a shared library open side by side in one Windows Terminal window?",
       "anchor": ""
     },
     {
-      "question": "how to open windows terminal settings json file",
+      "question": "How to send the same input to all split panes in Windows Terminal at the same time?",
+      "anchor": ""
+    },
+    {
+      "question": "How to open Windows Terminal settings as a JSON file in your default editor?",
       "anchor": "open-windows-terminal-settings"
     },
     {
-      "question": "windows terminal split pane command wsl directories",
+      "question": "How to create a profile that launches Windows Terminal with three split panes, each in a different WSL directory?",
       "anchor": "create-a-new-profile-and-hardcode-the-command-line"
     },
     {
-      "question": "four quadrant layout windows terminal split pane",
+      "question": "Windows Terminal 2x2 grid layout with four panes",
       "anchor": "create-a-new-profile-and-hardcode-the-command-line"
     },
     {
-      "question": "windows terminal workspace profile reuse existing profiles",
+      "question": "How to build a multi-pane workspace by reusing existing profiles instead of hardcoding a command line?",
       "anchor": "create-a-workspace-profile-and-reuse-existing-profiles"
     },
     {
-      "question": "hide windows terminal profile from list background image",
+      "question": "How to hide subproject profiles from the Windows Terminal dropdown while still using them inside a split workspace?",
       "anchor": "create-a-workspace-profile-and-reuse-existing-profiles"
     },
     {
-      "question": "zoom in on one pane windows terminal",
+      "question": "How to give each pane in a workspace its own working directory and background image?",
+      "anchor": "create-a-workspace-profile-and-reuse-existing-profiles"
+    },
+    {
+      "question": "How to zoom into one split pane and hide the others temporarily in Windows Terminal?",
       "anchor": "toggle-zoom-for-a-pane"
     },
     {
-      "question": "windows terminal keyboard shortcuts manage split panes",
+      "question": "Windows Terminal split pane keyboard shortcut",
       "anchor": "keyboard-shortcuts-to-manage-panes"
     },
     {
-      "question": "run same command all panes windows terminal broadcast",
+      "question": "How to move focus between split panes using only the keyboard in Windows Terminal?",
+      "anchor": "keyboard-shortcuts-to-manage-panes"
+    },
+    {
+      "question": "What actions can you trigger from the control panel to manage split panes in Windows Terminal?",
       "anchor": "control-panel-actions"
     }
   ]

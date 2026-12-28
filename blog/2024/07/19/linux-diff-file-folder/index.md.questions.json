@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:44:26.281Z",
+  "generated": "2026-12-28T16:25:31.128Z",
+  "durationMs": 50535,
   "source": "index.md",
   "sourceHash": "7e5591dc2ec0f2dc5420c8eb43b4bb5ba3e64d81",
-  "durationMs": 36052,
-  "rejected": [
-    {
-      "question": "delta pager readable diff output linux",
-      "anchor": "compare-two-folders",
-      "reason": "not answered: Only a link to another blog post; no delta usage shown.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T07:04:57.938Z",
-    "articleHash": "9fcd4b18e14329e7c18539ea3495240883682ab6",
-    "questionsHash": "afb7e35e9cde83f3",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "linux compare two folders command line diff",
-      "anchor": "compare-two-folders"
-    },
-    {
-      "question": "bash script repeated file comparisons industrial level",
+      "question": "diff two files and folders in Linux console with reusable bash scripts for repeated comparisons",
       "anchor": ""
     },
     {
-      "question": "diff two files same name different directories show only changes",
-      "anchor": "compare-two-files"
-    },
-    {
-      "question": "compare file in folder A vs folder B terminal snippet",
-      "anchor": "compare-two-files"
-    },
-    {
-      "question": "diff -r exclude 'Only in' output linux",
-      "anchor": "compare-two-folders"
-    },
-    {
-      "question": "bash compare two folders list only files with differences",
-      "anchor": "compare-two-folders"
-    },
-    {
-      "question": "diff source folder vs target folder hide files only in source",
-      "anchor": "compare-two-folders"
-    },
-    {
-      "question": "diff command beyond basic usage folder comparison",
+      "question": "How do I compare two versions of the same project in the terminal when I need to run a large number of comparisons?",
       "anchor": ""
+    },
+    {
+      "question": "What native Linux command-line tool compares files and folders from the console?",
+      "anchor": ""
+    },
+    {
+      "question": "How do I compare the same file in two different folders and display only the differences?",
+      "anchor": "compare-two-files"
+    },
+    {
+      "question": "adapt copy-paste bash snippet to compare a different file in different folders",
+      "anchor": "compare-two-files"
+    },
+    {
+      "question": "Does the file comparison snippet work for any file type or language?",
+      "anchor": "compare-two-files"
+    },
+    {
+      "question": "How do I compare two entire folders and list files that are only in one of them or that differ?",
+      "anchor": "compare-two-folders"
+    },
+    {
+      "question": "compare two folder trees recursively in Linux terminal",
+      "anchor": "compare-two-folders"
+    },
+    {
+      "question": "How can I hide files that are only in the first/source folder when comparing two folders?",
+      "anchor": "compare-two-folders"
+    },
+    {
+      "question": "How to make diff output easier to read when comparing files in a git repository?",
+      "anchor": "compare-two-folders"
     }
   ]
 }

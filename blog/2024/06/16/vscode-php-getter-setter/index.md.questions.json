@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:38:41.282Z",
+  "generated": "2026-12-28T16:31:18.588Z",
+  "durationMs": 50681,
   "source": "index.md",
   "sourceHash": "0323042879f2f2f69acdf6afa97140a0c5b1a271",
-  "durationMs": 26172,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:59:32.572Z",
-    "articleHash": "36b1fb81f265281806db4323af231b09a0bc7003",
-    "questionsHash": "512dfdafebd4547b",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
   "questions": [
     {
-      "question": "php getter setter vscode extension",
+      "question": "php getters and setters for validating private property values",
       "anchor": ""
     },
     {
-      "question": "how to stop writing php getters and setters by hand",
-      "anchor": "see-the-extension-in-action"
-    },
-    {
-      "question": "vscode right click property generate getter setter",
-      "anchor": "see-the-extension-in-action"
-    },
-    {
-      "question": "php extension that types out getter setter for you",
-      "anchor": "see-the-extension-in-action"
-    },
-    {
-      "question": "php public property accepts negative price no validation",
-      "anchor": "the-bad-scenario"
-    },
-    {
-      "question": "why is leaving php class property public a problem",
-      "anchor": "the-bad-scenario"
-    },
-    {
-      "question": "php private property getter setter with value validation",
-      "anchor": "the-good-way"
-    },
-    {
-      "question": "how to enforce validation when setting a php class property",
-      "anchor": "the-good-way"
-    },
-    {
-      "question": "php getter setter boilerplate generator",
-      "anchor": "see-the-extension-in-action"
-    },
-    {
-      "question": "php encapsulation vscode quick way",
+      "question": "Why should PHP class properties be private instead of public?",
       "anchor": ""
+    },
+    {
+      "question": "Will Tabnine guess a whole PHP setter as soon as I start typing it?",
+      "anchor": ""
+    },
+    {
+      "question": "VSCode extension to auto-generate PHP getters and setters",
+      "anchor": "see-the-extension-in-action"
+    },
+    {
+      "question": "Can I generate just a getter or just a setter for a PHP property in VSCode?",
+      "anchor": "see-the-extension-in-action"
+    },
+    {
+      "question": "Why does setting a public PHP property directly bypass the validation a setter would do?",
+      "anchor": "the-bad-scenario"
+    },
+    {
+      "question": "How does a public PHP price property end up storing a negative value with no validation?",
+      "anchor": "the-bad-scenario"
+    },
+    {
+      "question": "Why would a setter be better than a public property for correcting mixed upper and lower case values?",
+      "anchor": "the-bad-scenario"
+    },
+    {
+      "question": "How to build a PHP class with private properties accessed only through getters and setters?",
+      "anchor": "the-good-way"
+    },
+    {
+      "question": "How does code outside the class read and update a private PHP property using getters and setters?",
+      "anchor": "the-good-way"
     }
   ]
 }

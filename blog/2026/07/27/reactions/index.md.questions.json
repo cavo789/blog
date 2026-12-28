@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T22:06:38.485Z",
+  "generated": "2026-12-28T14:03:42.741Z",
+  "durationMs": 30855,
   "source": "index.md",
   "sourceHash": "081abfa7df0694798126cb6ac5f9cd43c4cb801c",
-  "durationMs": 34455,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:59:22.403Z",
-    "articleHash": "f8627d24759f79fc96f2a104ba3eaca39b6b9304",
-    "questionsHash": "d4aaa8a244893f54",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "docusaurus was this article helpful widget",
+      "question": "Docusaurus blog \"Was this article helpful\" widget without third-party service or cookies",
       "anchor": ""
     },
     {
-      "question": "docusaurus reader feedback php react json self-contained",
+      "question": "How do the PHP vote store, React widget, and modified blog post component work together?",
       "anchor": "the-big-picture"
     },
     {
-      "question": "cors docusaurus localhost 3000 php origin rejected",
+      "question": "PHP backend rejecting votes from Docusaurus dev server due to CORS",
       "anchor": "12--cors"
     },
     {
-      "question": "php email throttle per article prevent inbox flood",
+      "question": "How to throttle email notifications so one viral article doesn't flood my inbox?",
       "anchor": "13--email-notification-with-per-article-throttling"
     },
     {
-      "question": "docusaurus css module widget blend with theme",
-      "anchor": "step-3--the-css-module"
+      "question": "How to handle both fetching existing vote counts and submitting new votes in the same PHP endpoint?",
+      "anchor": "14--routing-get-and-post"
     },
     {
-      "question": "how to load vote count on mount react docusaurus",
+      "question": "How to load existing helpful / not helpful counts automatically when a blog post opens?",
       "anchor": "23--loading-counts-on-mount"
     },
     {
-      "question": "docusaurus swizzle inject component bottom blog post",
+      "question": "sending a vote from React component and updating the displayed counts",
+      "anchor": "24--sending-a-vote"
+    },
+    {
+      "question": "How to put a custom component at the bottom of every Docusaurus blog post?",
       "anchor": "step-4--injecting-the-widget-via-swizzling"
     },
     {
-      "question": "docusaurus admin dashboard approval rate all articles",
-      "anchor": "step-5--the-admin-dashboard"
+      "question": "How to keep the admin dashboard that lists all article votes private?",
+      "anchor": "51--authentication"
     },
     {
-      "question": "docusaurus feedback widget security cors token",
+      "question": "What security risks come with a PHP endpoint that stores votes in a JSON file?",
       "anchor": "security-considerations"
-    },
-    {
-      "question": "how to send a vote from react to php endpoint",
-      "anchor": "24--sending-a-vote"
     }
   ]
 }

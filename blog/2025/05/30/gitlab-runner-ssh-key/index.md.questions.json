@@ -1,59 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T20:56:34.128Z",
+  "generated": "2026-12-28T15:14:23.047Z",
+  "durationMs": 55710,
   "source": "index.md",
   "sourceHash": "2dce5aa93011e0575ce5f81a5a94b9310f809e83",
-  "durationMs": 40015,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:00:40.041Z",
-    "articleHash": "e9a752adb5c3773a8bd0226381782876780082e4",
-    "questionsHash": "570f0d17f8a5e172",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "gitlab ci runner cannot clone private repo ssh permission denied",
+      "question": "GitLab CI runner can't clone private repos from my self-hosted GitLab and fails with a permission error — how do I give the runner SSH access?",
       "anchor": ""
     },
     {
-      "question": "gitlab ci ssh key private repository authentication",
-      "anchor": ""
-    },
-    {
-      "question": "gitlab ci masked variable base64 ssh key security model",
+      "question": "Why shouldn't I just put the SSH private key in my repo for CI jobs to use?",
       "anchor": "why-it-works"
     },
     {
-      "question": "generate ed25519 ssh key for gitlab ci runner",
+      "question": "Can one SSH key setup for GitLab CI be reused for all repos in a group, or do I have to repeat it per project?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "generate ssh key pair for gitlab ci runner",
       "anchor": "first-i-need-to-have-an-ssh-key"
     },
     {
-      "question": "base64 encode ssh private key for gitlab ci variable",
+      "question": "How do I turn a multi-line SSH private key file into a single string I can paste into a GitLab CI/CD variable?",
       "anchor": "then-i-will-encode-it-for-better-security"
     },
     {
-      "question": "gitlab ci/cd variable ssh_private_key group level scope",
+      "question": "Where do I add a CI/CD variable in GitLab — at project level, group level, or instance level for admins?",
       "anchor": "third-i-have-to-create-a-ssh_private_key-ci-variable"
     },
     {
-      "question": "gitlab ci variable visibility masked protected ssh key",
+      "question": "How do I store an SSH key value in GitLab CI/CD variables without it being visible in plain text?",
       "anchor": "third-i-have-to-create-a-ssh_private_key-ci-variable"
     },
     {
-      "question": "gitlab-ci.yml ssh known_hosts private repo clone",
+      "question": "How do I update my .gitlab-ci.yml so a job uses the SSH key from a CI variable to clone a private repo?",
       "anchor": "finally-i-have-to-adjust-my-gitlab-ciyml-file"
     },
     {
-      "question": "load pubkey id_ed25519 invalid format gitlab ci error",
+      "question": "gitlab ci alpine image ssh key setup difference from ubuntu",
       "anchor": "finally-i-have-to-adjust-my-gitlab-ciyml-file"
     },
     {
-      "question": "gitlab runner pull private php dependency self-hosted gitlab ssh",
+      "question": "GitLab CI job fails with `load pubkey \"id_ed25519\": invalid format` or a libcrypto error when using an SSH key — what went wrong?",
+      "anchor": "finally-i-have-to-adjust-my-gitlab-ciyml-file"
+    },
+    {
+      "question": "Once this is set up, can a CI job also push generated files back to the private repo, not just clone from it?",
       "anchor": "conclusion"
     }
   ]

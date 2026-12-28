@@ -1,68 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:21:51.735Z",
+  "generated": "2026-12-28T17:59:03.314Z",
+  "durationMs": 37564,
   "source": "index.md",
   "sourceHash": "5f0dd7ba3fe7a93b659d945366c4cab4ccff1219",
-  "durationMs": 27891,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:50:11.714Z",
-    "articleHash": "6381ed79df59c939afb43d66228cc9141e7702a9",
-    "questionsHash": "fead2f2e0732c9fe",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "how to add custom ribbon tab in Excel without installing an add-in",
+      "question": "how to add my own tab and buttons to an Excel workbook so users get the ribbon without installing anything?",
+      "anchor": ""
+    },
+    {
+      "question": "simple Excel ribbon example with one button and one input field",
       "anchor": "what-were-going-to-build"
     },
     {
-      "question": "Excel ribbon with a button and text input field saved inside the workbook",
-      "anchor": "what-were-going-to-build"
-    },
-    {
-      "question": "why does customUI1.xml work when placed inside the xlsm zip archive",
+      "question": "can I add a custom ribbon by editing the files inside an xlsm zip archive?",
       "anchor": "why-it-works"
     },
     {
-      "question": "free tool to edit Excel ribbon XML manifest",
+      "question": "free external editor to write Excel ribbon XML outside of Excel",
       "anchor": "download-the-editor-for-free"
     },
     {
-      "question": "create empty macro-enabled workbook as starting point for custom ribbon",
+      "question": "what file type should I save a new empty workbook as before adding a VBA ribbon?",
       "anchor": "create-an-empty-file"
     },
     {
-      "question": "RibbonX Editor add new ribbon to existing Excel file step by step",
+      "question": "what happens if I save ribbon changes in the editor while the same workbook is open in Excel?",
       "anchor": "add-a-ribbon-in-ms-office"
     },
     {
-      "question": "customUI root element and namespace declaration in Excel ribbon XML",
+      "question": "what namespace does the root element of an Excel ribbon manifest need?",
       "anchor": "the-root-customui-node-and-the-namespace"
     },
     {
-      "question": "define tab element in Excel custom ribbon XML",
+      "question": "how to define a new custom tab in ribbon XML",
       "anchor": "define-the-tab"
     },
     {
-      "question": "add button and edit box controls to Excel custom ribbon",
+      "question": "how to add buttons and edit boxes to a custom Excel ribbon tab",
       "anchor": "add-features"
     },
     {
-      "question": "standard icon IDs for Excel ribbon buttons",
+      "question": "where can I find standard icon IDs for custom ribbon buttons?",
       "anchor": "find-images"
     },
     {
-      "question": "onAction callback VBA subroutine for Excel ribbon button click",
+      "question": "how to connect a ribbon button click to a VBA subroutine?",
       "anchor": "assign-callbacks"
-    },
-    {
-      "question": "Excel customUI manifest XML tag by tag breakdown",
-      "anchor": "under-the-hood--the-manifest-tag-by-tag-skip-this-if-you-just-want-a-ribbon"
     }
   ]
 }

@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:04:32.744Z",
-  "durationMs": 35381,
+  "generated": "2026-12-28T14:51:42.199Z",
+  "durationMs": 32506,
   "source": "index.md",
   "sourceHash": "cd2864653a01a2745b1f8f093093fd02560a0213",
   "questions": [
     {
-      "question": "Docusaurus code snippets loaded dynamically from source files so they stay up-to-date without copy-pasting",
+      "question": "How can I make code snippets in my Docusaurus blog more interactive with language icons and custom styling?",
       "anchor": ""
     },
     {
-      "question": "How to create a collapsible code block using the HTML <details> and <summary> elements?",
+      "question": "How do I use the summary element in HTML to show a code snippet with a collapsible title?",
       "anchor": "the-summary-element"
     },
     {
-      "question": "How to create the Snippets component and its stylesheet and register it with Docusaurus?",
+      "question": "How do I create a custom React Snippets component and stylesheet for Docusaurus?",
       "anchor": "creation-of-our-snippets-component"
     },
     {
-      "question": "How to display a language SVG icon, such as Python, in a snippet using Docux's LogoIcon?",
+      "question": "How can I display a file-type icon like Python next to a code snippet using LogoIcon?",
       "anchor": "logoicon-of-docux"
     },
     {
-      "question": "Snippets component usage in a Docusaurus MDX blog post",
+      "question": "Snippets component usage in a Docusaurus blog post",
       "anchor": "using-the-snippets-component"
     },
     {
-      "question": "How to reference a snippet file relative to the blog post with a dot path versus relative to the Docusaurus root folder?",
+      "question": "How do I stop copy-pasting code into blog posts and load snippets directly from source files instead?",
       "anchor": "dont-copypaste-content-anymore"
     },
     {
-      "question": "How to write a remark plugin that finds Snippets calls, reads the referenced file from disk, and injects its content and file extension?",
+      "question": "How do I build a remark plugin that reads a file from disk and injects its content into a blog post component?",
       "anchor": "to-make-this-work-we-need-a-plugin"
     },
     {
-      "question": "Snippets demo with hardcoded code content",
+      "question": "Example of Snippets component with hardcoded content",
       "anchor": "demo-hardcoded-content"
     },
     {
-      "question": "Example of the Snippets component getting its code content from a file on disk",
+      "question": "How do I reference a snippet file relative to the blog post instead of the Docusaurus root folder?",
       "anchor": "demo-get-content-from-the-disk"
     },
     {
-      "question": "How does ProjectSetup assemble several Snippets into a downloadable project tree?",
+      "question": "How does ProjectSetup combine multiple snippets into a downloadable project tree?",
       "anchor": "go-further-with-projectsetup"
     }
   ]

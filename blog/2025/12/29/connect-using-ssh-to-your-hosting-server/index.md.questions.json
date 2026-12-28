@@ -1,56 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:36:23.799Z",
+  "generated": "2026-12-28T14:35:05.051Z",
+  "durationMs": 62531,
   "source": "index.md",
   "sourceHash": "a7ff8fd90e2c5653b9d78f276d2fcc397f67100f",
-  "durationMs": 30438,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:32:32.953Z",
-    "articleHash": "6d698cdfb024d2150d8257e44898780db20d1076",
-    "questionsHash": "b33fa7924ba5f36d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 4
-  },
   "questions": [
     {
-      "question": "passwordless ssh hosting server alias config",
-      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
+      "question": "How do I set up SSH access to my PlanetHoster hosting account from my local computer?",
+      "anchor": ""
     },
     {
-      "question": "how to make ssh into server instant without re-entering password",
+      "question": "PlanetHoster SSH one-command login with no password prompt after key setup",
+      "anchor": "the-result"
+    },
+    {
+      "question": "Why can the server recognize me without a password once my public key has been copied over?",
       "anchor": "why-it-works"
     },
     {
-      "question": "ssh authorized_keys public key verification mechanism explained",
+      "question": "How does a short SSH alias let me skip remembering the host, port and username each time?",
       "anchor": "why-it-works"
     },
     {
-      "question": "planethoster dashboard web hosting account management ssh port username server name",
+      "question": "PlanetHoster dashboard find SSH username server name and port",
       "anchor": "installation"
     },
     {
-      "question": "ssh -p 5022 timeout wrong username home directory ls pwd",
+      "question": "When I first try a manual SSH login with my password, where should I end up on the server?",
       "anchor": "first-just-try-with-a-manual-ssh-connection"
     },
     {
-      "question": "ssh-keygen planethoster passwordless key pair no passphrase",
-      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
-    },
-    {
-      "question": "ssh config file alias bundle host port user identityfile example",
-      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
-    },
-    {
-      "question": "why did my ip get blocked after multiple failed ssh logins to hosting server",
+      "question": "My SSH login hangs and then times out — does that mean I used the wrong username?",
       "anchor": "first-just-try-with-a-manual-ssh-connection"
     },
     {
-      "question": "set up ssh key based auth planethoster step by step",
-      "anchor": "conclusion"
+      "question": "SSH IP blocked after repeated failed attempts how to unblock",
+      "anchor": "first-just-try-with-a-manual-ssh-connection"
+    },
+    {
+      "question": "generate SSH key pair for PlanetHoster hosting",
+      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
+    },
+    {
+      "question": "Do I need to add a passphrase when I create an SSH key for passwordless hosting access?",
+      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
+    },
+    {
+      "question": "How do I check the contents of my public SSH key before sending it to the server?",
+      "anchor": "create-an-ssh-key-to-connect-to-planethoster"
     }
   ]
 }

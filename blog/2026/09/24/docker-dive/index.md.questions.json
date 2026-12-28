@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T20:06:27.645Z",
-  "durationMs": 33913,
+  "generated": "2026-12-28T13:48:29.204Z",
+  "durationMs": 53465,
   "source": "index.md",
-  "sourceHash": "c4f5990366a820d16d2ebdd24e989ef7c91ce3af",
+  "sourceHash": "49009e39e611bfa1f38a1ee133338a5fcb043fe6",
   "questions": [
     {
-      "question": "dive X-ray Docker image layers to find wasted megabytes from deleted files",
+      "question": "Why is my one-file Flask app Docker image over 1 GB with only five dependencies?",
       "anchor": ""
     },
     {
-      "question": "In dive's file tree, what do yellow and red files indicate about modified vs wasted layers?",
+      "question": "dive wasted bytes deleted files in docker layers",
       "anchor": "what-is-dive"
     },
     {
-      "question": "Run dive without installing anything using the wagoodman/dive image and docker.sock mount",
+      "question": "How can I run dive without installing anything on my host?",
       "anchor": "running-dive--no-installation-needed"
     },
     {
-      "question": "Why does a deliberately bad Dockerfile for a one-file Flask API build to 1.06 GB?",
+      "question": "terrible Dockerfile example 1 GB Flask image",
       "anchor": "the-patient-a-deliberately-terrible-dockerfile"
     },
     {
-      "question": "If I delete apt package lists in a later layer, why does dive still show 57 MB wasted and a 0 B cleanup layer?",
+      "question": "Why does a layer that deletes apt package lists weigh 0 B instead of shrinking the image?",
       "anchor": "the-diagnosis-what-dive-reveals"
     },
     {
-      "question": "How do I remove apt cache in the same layer as apt-get install instead of a separate cleanup layer?",
+      "question": "My image still ships apt package lists after I deleted them — how do I fix that in the Dockerfile?",
       "anchor": "fix-1--clean-up-the-apt-mess-in-the-same-layer"
     },
     {
-      "question": "How does combining multiple RUN instructions into a single layer reduce Docker image overhead?",
+      "question": "Why does splitting a Dockerfile into many layers add overhead to the final image?",
       "anchor": "fix-2--fewer-layers-less-overhead"
     },
     {
-      "question": "How does switching to a multi-stage build cut this image by more than half in dive?",
+      "question": "How does a multi-stage build cut a Python Docker image by more than half?",
       "anchor": "fix-3--the-multi-stage-build"
     },
     {
-      "question": "What does a FROM scratch image look like when it contains a single binary and nothing else?",
+      "question": "How small can a Docker image get with FROM scratch, and what does it actually contain?",
       "anchor": "bonus--from-scratch-the-absolute-minimum"
     },
     {
-      "question": "Can I use dive as a CI quality gate to reject bloated Docker images?",
+      "question": "dive CI gate fail build on wasted space",
       "anchor": "dive-as-a-ci-quality-gate"
     },
     {
-      "question": "Automate the entire dive inspection and fix loop with Claude Code",
+      "question": "Can Claude Code automate the whole dive inspect-and-fix loop for a bloated Dockerfile?",
       "anchor": "claude-code--automate-the-entire-loop"
     }
   ]

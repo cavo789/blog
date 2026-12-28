@@ -1,63 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:50:19.945Z",
+  "generated": "2026-12-28T14:19:28.294Z",
+  "durationMs": 56986,
   "source": "index.md",
   "sourceHash": "641f933a26e61908bec664d06130ac3ff0320bbf",
-  "durationMs": 25793,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:44:39.955Z",
-    "articleHash": "654564d9e96eca98fca9239d83a64b8e2a19076b",
-    "questionsHash": "3f181de7dffadf1a",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 3
-  },
   "questions": [
     {
-      "question": "zsh show last 3 git branches when cd into repo",
-      "anchor": "installation"
-    },
-    {
-      "question": "forgetting which git branch I was working on after months",
+      "question": "I keep coming back to old projects and accidentally working on the wrong git branch — how do I get reminded which branch I was last on?",
       "anchor": ""
     },
     {
-      "question": "zsh automatically display recent branches on directory change",
-      "anchor": "installation"
+      "question": "show last three branches automatically when I cd into a git repo, no extra command needed",
+      "anchor": "a-real-world-example"
     },
     {
-      "question": "git status alias show last modified branches",
-      "anchor": "installation"
+      "question": "make the same recent-branches banner show up when I run my git status alias",
+      "anchor": "a-real-world-example"
     },
     {
-      "question": "docker container test zsh git branch hook",
+      "question": "try the recent-branches hook risk-free in Docker without installing it or touching my own repos",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "risk-free way to try zsh chpwd git branch script",
+      "question": "how is the Docker demo set up with three branches committed at different dates and the oldest one checked out?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "add git branch reminder block to .zshrc",
+      "question": "how to install the recent-branches display in my zsh configuration",
       "anchor": "installation"
     },
     {
-      "question": "zsh chpwd hook git for-each-ref sort commit date descending",
+      "question": "should the branch-display block go at the end of my zsh file or in its own separate file?",
+      "anchor": "installation"
+    },
+    {
+      "question": "how does the function stay silent outside a git repo or inside an empty one?",
       "anchor": "how-it-works"
     },
     {
-      "question": "how zsh triggers function on directory change to show git info",
+      "question": "what makes the branch list fire automatically when I change directory in zsh?",
       "anchor": "how-it-works"
     },
     {
-      "question": "zsh git branch display local only no network fetch",
-      "anchor": "local-branches-only"
-    },
-    {
-      "question": "why zsh git branch script skips git fetch for performance",
+      "question": "why does it only list local branches instead of fetching from the remote every time I cd in?",
       "anchor": "local-branches-only"
     }
   ]

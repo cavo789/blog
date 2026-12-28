@@ -1,64 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:21:11.346Z",
+  "generated": "2026-12-28T14:52:56.603Z",
+  "durationMs": 64360,
   "source": "index.md",
   "sourceHash": "6698c5ce0a4675cd5ada8e36af970a9b9deea972",
-  "durationMs": 56540,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:17:50.752Z",
-    "articleHash": "9519c8698eeef6b5391388fd35cf1aec8eff51cc",
-    "questionsHash": "5562a602933a5ee6",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "docusaurus auto replace text across all pages",
+      "question": "How can I replace inconsistent terms like “markdown” and “vscode” with their proper capitalization across all my Docusaurus articles without editing each file?",
       "anchor": ""
     },
     {
-      "question": "how to fix inconsistent capitalization across a docusaurus site",
+      "question": "docusaurus plugin to normalize terminology across all content at build time",
       "anchor": ""
     },
     {
-      "question": "docusaurus remark plugin walk AST replace text",
+      "question": "Why is a simple global find-and-replace risky when the same word appears in URLs, file names, and code snippets?",
+      "anchor": ""
+    },
+    {
+      "question": "How do I write a remark plugin that walks the Markdown AST before HTML is generated?",
       "anchor": "the-plugin"
     },
     {
-      "question": "docusaurus replace text only in paragraphs not code blocks or URLs",
+      "question": "remark plugin replace text in plain paragraphs only, skip code blocks and inline code",
       "anchor": "the-plugin"
     },
     {
-      "question": "remark plugin case sensitive find replace docusaurus",
+      "question": "How do I make a remark search-and-replace match only the exact, case-sensitive form of a term?",
       "anchor": "the-plugin"
     },
     {
-      "question": "docusaurus custom remark plugin normalize terminology",
+      "question": "How can I add multiple search-and-replace pairs to the same plugin?",
       "anchor": "the-plugin"
     },
     {
-      "question": "docusaurus.config.js add custom remark plugin",
+      "question": "How do I register a custom remark plugin in my Docusaurus configuration?",
       "anchor": "adding-the-plugin-in-your-configuration"
     },
     {
-      "question": "docusaurus plugin restart server see replacements in console",
+      "question": "Do I need to restart my Docusaurus server after adding the plugin to the configuration?",
       "anchor": "adding-the-plugin-in-your-configuration"
     },
     {
-      "question": "docusaurus find replace without editing markdown source files",
-      "anchor": ""
+      "question": "Where will I see which replacements were made after the plugin runs?",
+      "anchor": "adding-the-plugin-in-your-configuration"
     },
     {
-      "question": "docusaurus remark plugin search array replace pairs",
-      "anchor": "the-plugin"
-    },
-    {
-      "question": "docusaurus consistent terminology plugin react",
-      "anchor": ""
+      "question": "Will adding the plugin to my configuration change my original Markdown files, or only the rendered HTML?",
+      "anchor": "adding-the-plugin-in-your-configuration"
     }
   ]
 }

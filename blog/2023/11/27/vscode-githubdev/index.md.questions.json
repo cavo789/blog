@@ -1,60 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:13:26.503Z",
+  "generated": "2026-12-28T18:10:53.757Z",
+  "durationMs": 46869,
   "source": "index.md",
   "sourceHash": "cb75a9dbbdc7d1f2be67d98c71708e3dc2647f26",
-  "durationMs": 27577,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:42:45.179Z",
-    "articleHash": "cb29c7bb82da987d0b74d1672262b572174d0081",
-    "questionsHash": "f07985a21075686d",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "press dot on github to open vscode",
+      "question": "open any GitHub repository in VS Code online",
       "anchor": ""
     },
     {
-      "question": "github.dev url trick",
+      "question": "Is there a shortcut to launch VS Code from a github.com repo page?",
       "anchor": ""
     },
     {
-      "question": "open github repo in vscode.dev without cloning",
+      "question": "How to open a GitHub repo in VS Code by changing its URL?",
       "anchor": ""
     },
     {
-      "question": "vscode.dev open repository from github browser",
+      "question": "How to use VS Code on a phone to edit a GitHub repository?",
       "anchor": ""
     },
     {
-      "question": "change github.com to github.dev in url",
+      "question": "lightest way to code without local VS Code",
       "anchor": ""
     },
     {
-      "question": "edit github readme from phone without cloning",
+      "question": "Why open VS Code from GitHub instead of cloning the project?",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     },
     {
-      "question": "fix typo in github repo online no local setup",
+      "question": "fix typo in repo while on train or bus",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     },
     {
-      "question": "make small change to github repo without git clone",
+      "question": "Is it faster to edit a README.md online than clone, commit and push?",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     },
     {
-      "question": "open someone else github repo in vscode online suggest pr",
+      "question": "Can I edit someone else's repo online to suggest a pull request?",
       "anchor": "but-whats-the-point-why-would-i-need-it"
     },
     {
-      "question": "lightest way to code online github without local vscode",
-      "anchor": ""
+      "question": "Does this trick work only for GitHub repositories?",
+      "anchor": "but-whats-the-point-why-would-i-need-it"
     }
   ]
 }

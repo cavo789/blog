@@ -1,59 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T22:01:55.647Z",
+  "generated": "2026-12-28T14:08:35.892Z",
+  "durationMs": 57257,
   "source": "index.md",
   "sourceHash": "f736435fa52a13504d81595cf0b508f1258ce166",
-  "durationMs": 33775,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:54:32.424Z",
-    "articleHash": "c6d242dafbbec43634cfe8951f21092bf8c5f638",
-    "questionsHash": "a4217777398ee8f1",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 1
-  },
   "questions": [
     {
-      "question": "make static CLI code blocks feel alive in documentation site",
-      "anchor": "the-new-typewriter-prop"
-    },
-    {
-      "question": "animated terminal for CLI tutorials docusaurus",
+      "question": "How to show a CLI tutorial as a live typing sequence instead of a static wall of monospace text?",
       "anchor": ""
     },
     {
-      "question": "docusaurus terminal typewriter animation prop click to skip",
+      "question": "enable typewriter animation on a Docusaurus Terminal block",
       "anchor": "the-new-typewriter-prop"
     },
     {
-      "question": "type commands character by character with blinking cursor in docs",
+      "question": "What happens step by step during the typewriter animation once a command starts typing?",
       "anchor": "the-new-typewriter-prop"
     },
     {
-      "question": "terminal animation only plays when scrolled into viewport",
+      "question": "How can readers skip ahead to the full output when they don't want to wait for the animation?",
+      "anchor": "the-new-typewriter-prop"
+    },
+    {
+      "question": "docusaurus terminal typewriter animation start only when visible on scroll",
       "anchor": "animation-starts-only-when-visible"
     },
     {
-      "question": "typing animation speed auto-scales with line count",
+      "question": "How to keep animation speed sensible when a terminal session has many lines?",
       "anchor": "speed-scales-automatically-with-line-count"
     },
     {
-      "question": "detect $ prompt lines vs output in terminal component",
+      "question": "Which lines get typed character-by-character and which appear all at once?",
       "anchor": "how-the-lines-are-classified"
     },
     {
-      "question": "add animation to existing terminal blocks without breaking changes",
+      "question": "Are existing Terminal blocks safe if I don't opt into the new animation?",
       "anchor": "zero-breaking-changes"
     },
     {
-      "question": "react typewriter effect setInterval pure state no library",
+      "question": "Implement typewriter terminal animation in React with no extra dependencies",
       "anchor": "implementation-sketch"
     },
     {
-      "question": "create docusaurus custom component render terminal from markdown",
+      "question": "How to build a custom Terminal component for use in Docusaurus Markdown posts?",
       "anchor": "create-the-component"
     }
   ]

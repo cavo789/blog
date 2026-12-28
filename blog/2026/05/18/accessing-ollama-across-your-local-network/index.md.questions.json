@@ -1,60 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T21:56:45.920Z",
+  "generated": "2026-12-28T14:13:22.207Z",
+  "durationMs": 56324,
   "source": "index.md",
   "sourceHash": "b667323bdcf22a73fb7e6537d7ddadfa09161fa3",
-  "durationMs": 30364,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T08:49:51.947Z",
-    "articleHash": "7aa06440c2d687b6dbc01847d888a02b96e7ba3f",
-    "questionsHash": "7b44aa84d6cc45d9",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 0
-  },
   "questions": [
     {
-      "question": "ollama server local network private ai coding assistant",
+      "question": "How do I run Ollama on a separate, powerful computer and use it as a private AI coding assistant from my everyday laptop?",
       "anchor": ""
     },
     {
-      "question": "how to access ollama from laptop while server runs on desktop",
+      "question": "Which machine should be the Ollama server and which should be the client, given VRAM and RAM requirements?",
       "anchor": ""
     },
     {
-      "question": "wired lan vs wifi for ollama server latency",
+      "question": "Can I access Ollama from another computer on my home Wi-Fi without sending data to the internet?",
       "anchor": "using-a-local-network"
     },
     {
-      "question": "find ip address of ollama server windows powershell",
+      "question": "wired switch vs Wi-Fi for Ollama server and client computers",
+      "anchor": "using-a-local-network"
+    },
+    {
+      "question": "How to find the IP address of my Windows 11 Ollama server so I can connect from another computer?",
       "anchor": "finding-your-servers-ip-address"
     },
     {
-      "question": "ping ollama server from client computer",
+      "question": "How do I check if my client computer can reach my Ollama server over the local network?",
       "anchor": "setting-up-the-client-computer"
     },
     {
-      "question": "open webui login screen from another computer on same network",
+      "question": "How to open Open WebUI in a browser on my client computer when Ollama and Open WebUI are running on a different machine?",
       "anchor": "running-open-webui"
     },
     {
-      "question": "curl ollama /api/tags remote server test",
+      "question": "How to see which AI models are installed on my remote Ollama server from my client computer?",
       "anchor": "double-checking-the-connection"
     },
     {
-      "question": "vscode extension connect to remote ollama backend",
+      "question": "How to test that my remote Ollama server actually responds to a prompt from another computer?",
+      "anchor": "double-checking-the-connection"
+    },
+    {
+      "question": "How do I configure VS Code to use a remote Ollama server as its AI backend?",
       "anchor": "configure-your-code-editor-vscode"
     },
     {
-      "question": "configure vscode ai assistant ollama as backend not cloud",
+      "question": "What happened to the VS Code Ollama extension after it was acquired by Cursor?",
       "anchor": "configure-your-code-editor-vscode"
-    },
-    {
-      "question": "replace github copilot with local ollama network setup",
-      "anchor": "conclusion"
     }
   ]
 }

@@ -1,49 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:51:36.341Z",
-  "durationMs": 31594,
+  "generated": "2026-12-28T14:56:04.896Z",
+  "durationMs": 57603,
   "source": "index.mdx",
   "sourceHash": "ba708e8ec65732ea13361237dcf3670d3e14cd61",
   "questions": [
     {
-      "question": "How to display Docusaurus blog posts as cards instead of the default list layout?",
+      "question": "How can I display Docusaurus blog posts as customizable cards instead of the default list layout?",
       "anchor": ""
     },
     {
-      "question": "Docux reusable Card component - six files setup",
+      "question": "Docux Card component for Docusaurus — which files do I need to create to use it?",
       "anchor": "using-the-reusable-card-component-of-docux"
     },
     {
-      "question": "How to test the Docux Card component with a new .mdx blog post?",
+      "question": "How do I test that the reusable Card component works with a sample post?",
       "anchor": "using-the-reusable-card-component-of-docux"
     },
     {
-      "question": "How to show posts for a tag as cards instead of a long scrollable list on /blog/tags?",
+      "question": "Docusaurus /blog/tags page example showing tagged posts as cards",
       "anchor": "nice-it-works-lets-continue-with-a-practical-sample"
     },
     {
-      "question": "How to override the /blog/tags/[tag] page by creating a custom Docusaurus plugin?",
+      "question": "How to override the default /blog/tags/tag page by creating a custom Docusaurus plugin?",
       "anchor": "overriding-the-blogtagstag-page-by-creating-a-plugin"
     },
     {
-      "question": "How to create the TagArticlesPage component that renders cards for a specific tag?",
+      "question": "How to create a custom page component for when Docusaurus displays posts under a specific tag?",
       "anchor": "creating-the-tagarticlespage"
     },
     {
-      "question": "slug generator for blog post cards in a Docusaurus plugin",
+      "question": "slug generator for Docusaurus blog posts on a tag cards page",
       "anchor": "the-slug-generator"
     },
     {
-      "question": "How does getBlogMetaData loop through .md and .mdx files to collect title, image and slug?",
+      "question": "How to collect the title, image and slug from all my existing blog posts for rendering cards?",
       "anchor": "the-getblogmetadata-function"
     },
     {
-      "question": "How to build a customizable PostCard component using parts of Docux?",
+      "question": "How to build a component that shows one blog post as a card with customizable styling?",
       "anchor": "our-postcard-component"
     },
     {
-      "question": "How to load the local plugin in my Docusaurus configuration file?",
+      "question": "How do I load a local custom plugin in Docusaurus so it gets used?",
       "anchor": "we-need-to-load-our-plugin"
     }
   ]
