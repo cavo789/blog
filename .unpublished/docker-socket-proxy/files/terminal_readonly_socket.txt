@@ -1,0 +1,5 @@
+$ docker run --rm --user root --volume /var/run/docker.sock:/var/run/docker.sock:ro curlimages/curl --silent --write-out '%{http_code}\n' --unix-socket /var/run/docker.sock --request POST http://localhost/containers/web/stop
+204
+
+$ docker ps --all --filter name=web --format '{{.Names}}: {{.Status}}'
+web: Exited (2) Less than a second ago

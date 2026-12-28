@@ -1,0 +1,2 @@
+$ docker run --rm --network traefik_socket curlimages/curl --silent http://socket-proxy:2375/containers/web/json | grep -o 'DB_PASSWORD=[^"]*'
+DB_PASSWORD=s3cret

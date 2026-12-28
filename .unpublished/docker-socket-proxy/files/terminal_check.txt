@@ -1,0 +1,6 @@
+$ docker exec traefik ls /var/run/docker.sock
+ls: /var/run/docker.sock: No such file or directory
+
+$ docker logs socket-proxy 2>&1 | grep containers | tail -2
+::ffff:172.20.0.3:49184 [28/Dec/2026:09:50:41.333] dockerfrontend dockerbackend/dockersocket 0/0/0/0/0 200 4143 - - ---- 2/2/0/0/0 0/0 "GET /v1.56/containers/b4e1efe131168a784aa6a287015fbb4886bbbf3f1489e6550df59659ac96a019/json HTTP/1.1"
+::ffff:172.20.0.3:49184 [28/Dec/2026:09:50:41.334] dockerfrontend dockerbackend/dockersocket 0/0/0/0/0 200 5719 - - ---- 2/2/0/0/0 0/0 "GET /v1.56/containers/bfe67bf4a9dc0289577808c67da043c9167a45e5e9bed3cb1556002659ffc996/json HTTP/1.1"

@@ -1,0 +1,38 @@
+services:
+  socket-proxy:
+    image: tecnativa/docker-socket-proxy:3.4
+    restart: unless-stopped
+    environment:
+      # What Portainer reads to fill its pages; POST stays at 0, so nothing can be changed
+      - CONTAINERS=1
+      - IMAGES=1
+      - INFO=1
+      - NETWORKS=1
+      - SYSTEM=1
+      - VOLUMES=1
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - socket
+
+  portainer-viewer:
+    image: portainer/portainer-ce:lts
+    container_name: portainer-viewer
+    restart: unless-stopped
+    command: -H tcp://socket-proxy:2375
+    depends_on:
+      - socket-proxy
+    ports:
+      - "9444:9443"
+    volumes:
+      - portainer-viewer-data:/data
+    networks:
+      - default
+      - socket
+
+networks:
+  socket:
+    internal: true
+
+volumes:
+  portainer-viewer-data:

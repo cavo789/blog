@@ -1,0 +1,9 @@
+$ docker run --rm --network traefik_socket curlimages/curl --silent --write-out '%{http_code}\n' --request POST http://socket-proxy:2375/containers/web/stop
+<html><body><h1>403 Forbidden</h1>
+Request forbidden by administrative rules.
+</body></html>
+
+403
+
+$ docker ps --all --filter name=web --format '{{.Names}}: {{.Status}}'
+web: Up 3 seconds

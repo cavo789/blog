@@ -1,0 +1,58 @@
+services:
+  socket-proxy:
+    image: tecnativa/docker-socket-proxy:3.4
+    container_name: socket-proxy
+    restart: unless-stopped
+    environment:
+      # The only extra section Traefik needs; everything else stays refused
+      - CONTAINERS=1
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - socket
+
+  traefik:
+    image: traefik:v3.8
+    container_name: traefik
+    restart: unless-stopped
+    depends_on:
+      - socket-proxy
+    command:
+      - --providers.docker=true
+      # Ask the proxy instead of the socket
+      - --providers.docker.endpoint=tcp://socket-proxy:2375
+      - --providers.docker.network=proxy
+      - --providers.docker.exposedbydefault=false
+      - --providers.file.directory=/etc/traefik/dynamic
+      - --providers.file.watch=true
+      - --entrypoints.web.address=:80
+      - --entrypoints.web.http.redirections.entrypoint.to=websecure
+      - --entrypoints.web.http.redirections.entrypoint.scheme=https
+      - --entrypoints.websecure.address=:443
+      - --api.dashboard=true
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      # The docker.sock line is gone
+      - ./dynamic:/etc/traefik/dynamic:ro
+      - ./certs:/etc/traefik/certs:ro
+    networks:
+      - proxy
+      - socket
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.dashboard.rule=Host(`traefik.localhost`)
+      - traefik.http.routers.dashboard.entrypoints=websecure
+      - traefik.http.routers.dashboard.tls=true
+      - traefik.http.routers.dashboard.service=api@internal
+      - traefik.http.routers.dashboard.middlewares=dashboard-auth
+      # Keep your own hash from the Traefik article
+      - traefik.http.middlewares.dashboard-auth.basicauth.users=admin:$$2y$$05$$CHANGE.ME.WITH.YOUR.OWN.HTPASSWD.HASH
+
+networks:
+  proxy:
+    external: true
+  # Private to these two containers, with no way out to the Internet
+  socket:
+    internal: true
