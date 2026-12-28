@@ -1,0 +1,2 @@
+$ curl -H "Authorization: Bearer alice-token" http://localhost:8000/invoices/2
+{"owner":"bob","total":99}

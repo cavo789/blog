@@ -168,3 +168,26 @@ Chaque article part du workflow *Latest CI* construit dans le n°1 et y ajoute u
 - Donner une capture à un modèle de vision : extraire le message d'erreur en texte, puis proposer un texte `alt` pour les images du blog. Une fonction zsh `ai-*`, comme les autres.
 - Série « Ollama daily use » ; aucun article n'envoie d'image à Ollama. Plus proche : `ollama-installation` (0,69). À distinguer de `docling`, qui convertit des documents entiers.
 - Choisir et tester le modèle avant de rédiger, en français et en anglais ; vérifier la VRAM.
+
+### Nuclei — trouver les failles déjà connues de ses services auto-hébergés
+
+- Lancer Nuclei via Docker contre ses propres services (Traefik, n8n, Open WebUI, Portainer…) : CVE connues, panneaux d'administration exposés, mauvaises configurations. Montrer d'abord un vrai résultat sur un service volontairement ancien.
+- Suite du draft `zap-api-security-scan` : ZAP attaque le code qu'on écrit, Nuclei vérifie ce qu'on héberge. À distinguer aussi du draft `trivy-docker-image-scan`, qui lit l'image sans interroger le service en marche.
+- Aucun article sur Nuclei. Plus proches : `aesecure-quickscan` (0,69) et `docker_uptime_kuma` (0,68), sans recouvrement réel.
+- Outil nouveau pour l'auteur : à essayer avant de rédiger. Uniquement sur ses propres machines ; vérifier ce que l'outil envoie sur Internet (mise à jour des modèles, service de rappel externe).
+
+### Strix — un pentester IA 100 % local avec Ollama (à réévaluer vers juin 2027)
+
+- [Strix](https://github.com/usestrix/strix) : un agent LLM pilote ZAP, Nuclei, SQLMap… dans un conteneur Kali et cherche à prouver chaque faille par un exploit. Ollama est pris en charge officiellement.
+- **Attendre : la VRAM est le point faible.** La doc prévient que la plupart des modèles locaux, surtout sous 70B, peinent ; avec 24 Go, on tourne avec des modèles d'environ 30B. Revoir vers juin 2027 si Strix est devenu moins gourmand ou les modèles locaux plus efficaces. Rien n'a encore été testé.
+- Protocole : réutiliser la mini-API du draft `zap-api-security-scan` (3 failles connues) et comparer avec ZAP. Question clé : Strix trouve-t-il la facture de Bob, que ZAP ne voit pas ? Mesurer aussi les fausses alertes et la durée.
+- Pour rester 100 % local : `STRIX_TELEMETRY=0`, aucune clé Exa/Perplexity, puis essai avec Internet bloqué. Contexte d'au moins 16k à 32k.
+- Aucun article sur Strix. Proches par Ollama seulement : `python-ai-helper` (0,72) et `ollama-test-generator` (0,72). Pas d'article si l'agent tourne en rond.
+
+### Betterleaks — le successeur de Gitleaks, qui dit si le secret trouvé est encore actif
+
+- Le README de Gitleaks l'annonce : « feature complete », plus aucune nouveauté, uniquement des correctifs de sécurité ; son mainteneur se consacre désormais à [Betterleaks](https://github.com/betterleaks/betterleaks) (MIT, soutenu par Aikido). Gitleaks n'est donc pas abandonné : le dire sans dramatiser.
+- **Recouvrement avec le draft `gitleaks-secret-scanning`** (non publié) : même besoin, même démo du jeton effacé mais toujours dans l'historique. À trancher avant de rédiger ; piste conseillée : réécrire ce draft autour de Betterleaks, avec une courte section « vous venez de Gitleaks ? », plutôt que publier deux articles presque identiques.
+- Angle neuf : `--validate` demande au fournisseur si le secret fonctionne encore, `--analyze` montre ce qu'il permet de faire, `revoke` le révoque. Montrer aussi le scan d'une image Docker (`betterleaks container`). Avertir que la validation envoie le secret trouvé au fournisseur : désactivée par défaut, à lancer en connaissance de cause.
+- Pièges de migration vers la v2 ([guide](https://github.com/betterleaks/betterleaks/blob/main/docs/v2_migration.md)) : `-v` ne veut plus dire « verbose » mais « validate » ; `.gitleaks.toml` et `.gitleaksignore` ne sont plus chargés automatiquement et leur format change ; `dir` devient `fs` ; `--staged` disparaît au profit de `git diff` envoyé à `stdin --git-diff` ; plus de rapport SARIF. Les commentaires `gitleaks:allow` restent reconnus.
+- Aucune mention de Betterleaks dans le corpus. Plus proches : `ollama-git-precommit` (0,73) et `git-precommit` (0,69), qui cite le hook Gitleaks. Rien n'a encore été testé ; aucun chiffre de vitesse dans les README, donc à mesurer. Source de l'idée, à relire : [article de Stéphane Robert](https://www.stephane-robert.info/docs/securiser/analyser-code/betterleaks/).

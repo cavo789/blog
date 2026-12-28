@@ -1,0 +1,5 @@
+$ docker run --rm --network bookshop_default -v "$PWD/zap:/zap/wrk" ghcr.io/zaproxy/zaproxy:2.17.1 zap-api-scan.py -t http://api:8000/openapi.json -f openapi -r report.html
+
+WARN-NEW: SQL Injection [40018] x 1
+	http://api:8000/books?title=%27 (500 Internal Server Error)
+FAIL-NEW: 0	FAIL-INPROG: 0	WARN-NEW: 4	WARN-INPROG: 0	INFO: 0	IGNORE: 0	PASS: 117

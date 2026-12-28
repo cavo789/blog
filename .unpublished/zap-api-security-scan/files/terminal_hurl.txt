@@ -1,0 +1,10 @@
+$ docker run -i --rm --network bookshop_default ghcr.io/orange-opensource/hurl:8.1.0 --test < invoices.hurl
+
+error: Assert status code
+  --> -:9:6
+   |
+   | GET http://api:8000/invoices/2
+   | ...
+ 9 | HTTP 404
+   |      ^^^ actual value is <200>
+   |

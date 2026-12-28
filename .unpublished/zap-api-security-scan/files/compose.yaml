@@ -1,0 +1,8 @@
+name: bookshop
+
+services:
+  api:
+    build: .
+    ports:
+      # Vulnerable on purpose: reachable from this machine only
+      - "127.0.0.1:8000:8000"

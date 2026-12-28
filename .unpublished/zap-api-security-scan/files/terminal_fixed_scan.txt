@@ -1,0 +1,5 @@
+$ cp main_fixed.py main.py
+$ docker compose up --detach --build
+$ docker run --rm --network bookshop_default -v "$PWD/zap:/zap/wrk" -e ZAP_AUTH_HEADER_VALUE="Bearer alice-token" ghcr.io/zaproxy/zaproxy:2.17.1 zap-api-scan.py -t http://api:8000/openapi.json -f openapi -c zap.conf -r report.html
+
+FAIL-NEW: 0	FAIL-INPROG: 0	WARN-NEW: 3	WARN-INPROG: 0	INFO: 0	IGNORE: 0	PASS: 118

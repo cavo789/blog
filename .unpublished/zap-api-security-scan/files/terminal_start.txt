@@ -1,0 +1,2 @@
+$ docker compose up --detach --build
+$ mkdir -p zap && chmod 777 zap

