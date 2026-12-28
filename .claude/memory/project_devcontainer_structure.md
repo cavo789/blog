@@ -11,7 +11,7 @@ metadata:
 
 ```
 .devcontainer/
-  compose.yaml                  # service "docusaurus" + service "languagetool"
+  compose.yaml                  # service "docusaurus" + "languagetool" (profil Compose, éteint par défaut depuis le 2026-12-28 pour libérer ~1 Go)
   devcontainer.json             # config VS Code Dev Container
   devcontainer-lock.json
   docker-entrypoint.sh          # ENTRYPOINT du Dockerfile racine
@@ -39,7 +39,7 @@ seul `${BASH_SOURCE[0]}` comme avant l'éclatement, ce qui viderait le cheatshee
 
 - **`docker-entrypoint.sh`** — seul fichier de `.devcontainer/` copié dans l'image (`COPY` dans `Dockerfile`, ré-inclus dans `.dockerignore`). Ne source plus `interactive.sh` depuis le 2026-12-27.
 - **`.devcontainer/scripts/` n'est plus copié dans l'image** (2026-12-27) : le `COPY` invalidait les couches apt/gh/pip/Playwright à chaque édition d'un helper. Même raison pour `package.json`, copié seulement dans le stage `build`.
-- **`devcontainer.json` `postCreateCommand`** — ajoute `source /opt/docusaurus/.devcontainer/scripts/interactive.sh` dans `/home/node/.bashrc` (pour les sessions bash interactives VS Code).
+- **`scripts/post-create.sh`** (appelé par `postCreateCommand`) — yarn install, pre-commit, lien mémoire, taille de l'historique ; ajoute `source /opt/docusaurus/.devcontainer/scripts/interactive.sh` dans `/home/node/.bashrc` (pour les sessions bash interactives VS Code).
 - **`devcontainer.json` `initializeCommand`** — crée `.devcontainer/history/` et `.devcontainer/history/.bash_history` sur l'hôte avant le build.
 - **Bind-mount** : `.devcontainer/history/.bash_history` → `/home/node/.bash_history` (persistance de l'historique bash entre rebuilds).
 
@@ -48,8 +48,7 @@ seul `${BASH_SOURCE[0]}` comme avant l'éclatement, ce qui viderait le cheatshee
 
 ## Why: implication pour les renommages
 
-Si `scripts/interactive.sh` est renommé ou déplacé, mettre à jour le `postCreateCommand` dans
-`devcontainer.json` (et la ligne déjà écrite dans `~/.bashrc`). Test : `welcome all` liste toutes
+Si `scripts/interactive.sh` est renommé ou déplacé, mettre à jour `scripts/post-create.sh` (et la ligne déjà écrite dans `~/.bashrc`). Test : `welcome all` liste toutes
 les commandes (`bash -c 'source .devcontainer/scripts/interactive.sh; welcome all'`).
 
 Voir [[feedback-file-rename-completeness]].

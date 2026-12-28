@@ -14,7 +14,7 @@ Start a console and run `cd ~ && git clone https://github.com/cavo789/blog.git &
 
 ## Build, run and open the blog as a developer
 
-Create your settings file with `cp .env.example .env` (the container does not start without it), then open the folder in VSCode with `code .`, press <kbd>F1</kbd> and select the option **Dev Containers: Reopen in Container**. The first start builds the image and installs the dependencies. *If you don't have this command, please make sure to install the VSCode [Dev Container from Microsoft](https://marketplace.visualstudio.com/publishers/Microsoft).*
+Open the folder in VSCode with `code .`, press <kbd>F1</kbd> and select the option **Dev Containers: Reopen in Container**. The first start builds the image and installs the dependencies; it also creates your settings file, `.env`, from `.env.example`. *If you don't have this command, please make sure to install the VSCode [Dev Container from Microsoft](https://marketplace.visualstudio.com/publishers/Microsoft).*
 
 Wait until the devcontainer is fully created then go to `https://localhost:3000` to surf on the site.
 

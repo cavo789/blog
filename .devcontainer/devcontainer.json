@@ -28,20 +28,18 @@
       "requireLocalPort": true,
       "protocol": "http",
       "onAutoForward": "silent"
-    },
-    "8010": {
-      "label": "LanguageTool"
     }
   },
-  "forwardPorts": [3000, 3001, 8010],
+  "forwardPorts": [3000, 3001],
   "containerEnv": {
     "CLAUDE_CONFIG_DIR": "/home/node/.claude",
     "YARN_CACHE_FOLDER": "/home/node/.cache/yarn/v6",
     "RUMDL_CACHE_DIR": "/tmp/rumdl_cache",
     "HOST_PROJECT_DIR": "${localWorkspaceFolder}"
   },
-  "initializeCommand": "mkdir -p .docusaurus .docusaurus-dev .devcontainer/history \"$HOME/.zsh/fns\" \"$HOME/tools\" && mkdir -p -m 700 \"$HOME/.ssh\" && touch \"$HOME/.ssh/config\" \"$HOME/.ssh/known_hosts\" .devcontainer/history/.bash_history && echo '.bash_history' > .devcontainer/history/.gitignore && { docker network inspect avonture >/dev/null 2>&1 || docker network create avonture; }",
-  "postCreateCommand": "yarn install && { yarn --silent playwright install chromium || true; } && mkdir -p /home/node/.claude/projects/-opt-docusaurus && ln -sfn /opt/docusaurus/.claude/memory /home/node/.claude/projects/-opt-docusaurus/memory && pre-commit install --install-hooks --config .config/.pre-commit-config.yaml && echo 'source /opt/docusaurus/.devcontainer/scripts/interactive.sh' >> /home/node/.bashrc",
+  "initializeCommand": "{ [ -f .env ] || cp .env.example .env; } && mkdir -p .docusaurus .docusaurus-dev .devcontainer/history \"$HOME/.zsh/fns\" \"$HOME/tools\" && mkdir -p -m 700 \"$HOME/.ssh\" && touch \"$HOME/.ssh/config\" \"$HOME/.ssh/known_hosts\" .devcontainer/history/.bash_history && echo '.bash_history' > .devcontainer/history/.gitignore && { docker network inspect avonture >/dev/null 2>&1 || docker network create avonture; }",
+  "postCreateCommand": "bash .devcontainer/scripts/post-create.sh",
+  "shutdownAction": "none",
   "remoteUser": "node",
   "updateRemoteUserUID": true,
   "overrideCommand": false,
@@ -83,9 +81,6 @@
         "files.defaultLanguage": "markdown",
         "files.insertFinalNewline": true,
         "files.trimTrailingWhitespace": true,
-        "languageToolLinter.languageTool.motherTongue": "fr",
-        "languageToolLinter.languageTool.language": "en",
-        "languageToolLinter.external.url": "http://languagetool:8010",
         "markdownlint.configFile": ".config/.markdownlint.json",
         "markdownlint.fixOnSave": true,
         "sonarlint.disableTelemetry": true,
@@ -104,7 +99,6 @@
       "extensions": [
         "anthropic.claude-code",
         "DavidAnson.vscode-markdownlint",
-        "davidlday.languagetool-linter",
         "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode",
         "GitHub.copilot",

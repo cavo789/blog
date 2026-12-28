@@ -11,6 +11,8 @@ services:
         - OS_USERID=${OS_USERID:-1000}
         - OS_GROUPID=${OS_GROUPID:-1000}
     user: node
+    # PID 1 collects finished processes and passes the stop signal on
+    init: true
     env_file:
       - ../.env
     volumes:
@@ -41,12 +43,11 @@ services:
       # The dev server speaks HTTPS; blog-insecure is declared in ~/tools/traefik/dynamic/transports.yaml
       - traefik.http.services.blog.loadbalancer.server.scheme=https
       - traefik.http.services.blog.loadbalancer.serverstransport=blog-insecure@file
-    depends_on:
-      # Only the editor extension uses it: do not hold the container back until it is healthy
-      languagetool:
-        condition: service_started
 
+  # Not started by default (about 1 GB of RAM), only scripts/check-spelling.sh needs it:
+  # docker compose -p blog_devcontainer -f .devcontainer/compose.yaml up -d languagetool
   languagetool:
+    profiles: ["languagetool"]
     image: erikvl87/languagetool
     environment:
       - langtool_languageModel=/ngrams

@@ -13,6 +13,7 @@ The 25 shell commands of the startup cheatsheet (`start`, `translate`, `run_ci`,
 ```text
 .devcontainer/scripts/
   interactive.sh          # launcher: resolves helpers/ relative to itself, sources it, exports, calls welcome
+  post-create.sh          # one-time setup, called by postCreateCommand
   helpers/
     _cheatsheet.sh        # welcome() + the double awk that parses the @cat/@cmd/@desc annotations
     server.sh             # start, start_fr, static
@@ -33,7 +34,7 @@ Adding a command means adding it to the matching module with its three `# @cat` 
 own — plus one `export -f` line in the launcher, which is the deliberate single list of the public
 surface.
 
-The file is sourced from `.bashrc` through the bind mount (`postCreateCommand`), so an edit is live
+The file is sourced from `.bashrc` through the bind mount (line added by `post-create.sh`), so an edit is live
 in the next shell. Nothing under `scripts/` is copied into the image: that would invalidate the
 apt/gh/pip/Playwright layers on every edit. Fastest check after a change: `welcome all` lists every
 command.

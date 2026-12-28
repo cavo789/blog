@@ -11,7 +11,8 @@
 #   - 'curl' utility for API interaction.
 #
 # Usage:
-#   1. Ensure your Docker services are up: `docker compose up -d`
+#   1. Start LanguageTool, which is off by default:
+#      `docker compose -p blog_devcontainer -f .devcontainer/compose.yaml up -d languagetool`
 #   2. Run from the project root: `./scripts/check-spelling.sh`
 #
 # Features:

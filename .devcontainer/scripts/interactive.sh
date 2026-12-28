@@ -12,7 +12,7 @@
 
 # --- MODULE LOADING ---
 
-# Sourced from ~/.bashrc (see postCreateCommand in devcontainer.json) through the bind mount, so
+# Sourced from ~/.bashrc (see post-create.sh) through the bind mount, so
 # an edit is live without a rebuild. helpers/ is resolved relative to THIS file, so the current
 # directory of the calling shell does not matter.
 INTERACTIVE_SCRIPTS_DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
@@ -29,6 +29,12 @@ done
 unset _module
 
 alias ls='ls -alh --color=auto'
+
+# Write each command to the history file as soon as it runs: a crashed terminal loses nothing.
+# The file's size limit is set in .bashrc by post-create.sh.
+if [[ $- == *i* && "${PROMPT_COMMAND:-}" != *"history -a"* ]]; then
+    PROMPT_COMMAND="history -a${PROMPT_COMMAND:+; ${PROMPT_COMMAND}}"
+fi
 
 # --- PUBLIC SURFACE ---
 

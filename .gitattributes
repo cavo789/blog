@@ -1,0 +1,3 @@
+# LF everywhere, whatever the Git settings of the machine: a CRLF script fails in the container.
+# No CRLF exception for *.cmd, *.bat and *.ps1: here they are only examples displayed in articles.
+* text=auto eol=lf

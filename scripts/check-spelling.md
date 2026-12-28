@@ -15,13 +15,19 @@ The `check-spelling.sh` script is a localized quality assurance tool designed fo
 
 | Requirement      | Description                                                           |
 | :--------------- | :-------------------------------------------------------------------- |
-| **Docker**       | The `languagetool` service must be active in `compose.yaml`.          |
+| **Docker**       | The `languagetool` service must be running (off by default).          |
 | **Connectivity** | Accessible at `http://languagetool:8010/v2/check` (internal network). |
 | **CLI Tools**    | `curl` for requests and `jq` for JSON manipulation.                   |
 
 ## How to Use
 
-Run `make devcontainer` to start the development container with Docker Compose. Then open a terminal in the `blog` service and execute: `scripts/check-spelling.sh`
+LanguageTool is not started with the devcontainer, to save about 1 GB of RAM. From a terminal of the devcontainer, at the root of the project:
+
+```bash
+docker compose -p blog_devcontainer -f .devcontainer/compose.yaml up -d languagetool
+scripts/check-spelling.sh
+docker compose -p blog_devcontainer -f .devcontainer/compose.yaml stop languagetool
+```
 
 This will analyze all Markdown files in the `blog/` directory and output any detected spelling or grammar issues along with their line numbers and suggestions.
 
