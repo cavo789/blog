@@ -3,7 +3,7 @@ slug: openhands-laravel-upgrade
 title: "OpenHands: Upgrading a 2018 Laravel 5.6 Project to PHP 8.6"
 description: "An autonomous agent in a container takes a forgotten Laravel 5.6 / PHP 7.1 side project to Laravel 12 and PHP 8.6, one major version per commit, with Rector for the mechanical work."
 authors: [christophe, claude]
-image: /img/v2/laravel.webp
+image: /img/v2/openhands-laravel-upgrade.webp
 mainTag: ai
 tags: [ai, docker, php, laravel]
 date: 2026-11-27
@@ -16,7 +16,7 @@ language: en
 <!-- AUTHOR-CHECK(run): rien de cet article n'a encore tourné. Prérequis : PHP 8.6 GA (2026-11-19) ET une version de Laravel qui le supporte officiellement. Vérifier les deux avant de lancer la mission. -->
 <!-- AUTHOR-CHECK(decision): cet article suppose l'installation de /blog/openhands-agents (même compose.yaml + Dockerfile). Le Dockerfile n'embarque que PHP 8.4 (Debian trixie) : il faudra des images php:7.1-cli / php:8.6-cli, donc soit le socket Docker (DooD, à justifier), soit plusieurs versions de PHP dans l'image. À trancher. -->
 
-![OpenHands: Upgrading a 2018 Laravel 5.6 Project](/img/v2/laravel.webp)
+![OpenHands: Upgrading a 2018 Laravel 5.6 Project](/img/v2/openhands-laravel-upgrade.webp)
 
 <!-- cspell:ignore OpenHands openhands Rector laravelcollective fzaninotto fideloper fakerphp driftingly -->
 

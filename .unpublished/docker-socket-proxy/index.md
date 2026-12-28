@@ -2,7 +2,7 @@
 slug: docker-socket-proxy
 title: "Docker Socket Proxy: Let Traefik Read Your Containers, Not Control Them"
 authors: [christophe, claude]
-image: /img/v2/docker_secrets.webp
+image: /img/v2/docker-socket-proxy.webp
 mainTag: docker
 tags: [docker, self-hosted, security]
 date: 2026-12-28
@@ -12,7 +12,7 @@ ai_assisted: true
 draft: true
 ---
 
-![Docker Socket Proxy: Let Traefik Read Your Containers, Not Control Them](/img/v2/docker_secrets.webp)
+![Docker Socket Proxy: Let Traefik Read Your Containers, Not Control Them](/img/v2/docker-socket-proxy.webp)
 
 <!-- cspell:ignoreCase traefik haproxy tecnativa portainer curlimages websecure entrypoints lazydocker -->
 

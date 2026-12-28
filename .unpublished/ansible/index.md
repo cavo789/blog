@@ -2,7 +2,7 @@
 slug: ansible
 title: "Ansible: Automate Several Servers at Once, With a Docker Lab to Try It"
 authors: [christophe, claude]
-image: /img/v2/workflows.webp
+image: /img/v2/ansible.webp
 mainTag: linux
 tags: [docker, linux, self-hosted, ssh]
 date: 2026-12-31
@@ -12,7 +12,7 @@ ai_assisted: true
 draft: true
 ---
 
-![Ansible: Automate Several Servers at Once, With a Docker Lab to Try It](/img/v2/workflows.webp)
+![Ansible: Automate Several Servers at Once, With a Docker Lab to Try It](/img/v2/ansible.webp)
 
 <!-- cspell:ignore almalinux,olduser,dnf,sshd -->
 

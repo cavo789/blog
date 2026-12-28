@@ -3,7 +3,7 @@ slug: openhands-agents
 title: "OpenHands: Hand Your Code to an AI Agent That Runs in Docker"
 description: "OpenHands is an open-source coding agent that reads your files, runs them, fixes them and writes the tests. Three tiny lessons on a school-level Python script, then a PHP bug hunt — with a local Ollama model, nothing installed but Docker."
 authors: [christophe, claude]
-image: /img/v2/ai.webp
+image: /img/v2/openhands-agents.webp
 mainTag: ai
 tags: [ai, docker, ollama, python, php]
 date: 2026-11-20
@@ -13,9 +13,7 @@ ai_assisted: true
 language: en
 ---
 
-<!-- AUTHOR-CHECK(decision): image de bannière générique (/img/v2/ai.webp) — en créer une dédiée à OpenHands ? -->
-
-![OpenHands: Hand Your Code to an AI Agent](/img/v2/ai.webp)
+![OpenHands: Hand Your Code to an AI Agent](/img/v2/openhands-agents.webp)
 
 <!-- cspell:ignore OpenHands openhands unittest qwen -->
 

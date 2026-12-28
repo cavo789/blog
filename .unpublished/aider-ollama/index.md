@@ -3,7 +3,7 @@ slug: aider-ollama
 title: "Aider + Ollama: Let a Local LLM Write and Evolve Your Project"
 description: "Aider is a terminal coding assistant that creates and edits your files and commits every change to git. Run it in Docker against a local Ollama model, describe a PowerShell photo-library scanner in plain English, add a feature to it, and run the generated script in a sandbox where your photos are strictly read-only."
 authors: [christophe, claude]
-image: /img/v2/playing_with_ollama.webp
+image: /img/v2/aider-ollama.webp
 mainTag: ai
 tags: [ai, ollama, docker, windows, git]
 date: 2026-11-10
@@ -13,7 +13,7 @@ ai_assisted: true
 language: en
 ---
 
-![Aider + Ollama: Let a Local LLM Write and Evolve Your Project](/img/v2/playing_with_ollama.webp)
+![Aider + Ollama: Let a Local LLM Write and Evolve Your Project](/img/v2/aider-ollama.webp)
 
 <!-- cspell:ignore aider Aider qwen pwsh EXIF exiftool HEIC heic DateTimeOriginal num_ctx bashrc gitconfig tmpfs -->
 
