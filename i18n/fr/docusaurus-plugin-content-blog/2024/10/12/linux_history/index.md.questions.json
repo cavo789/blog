@@ -1,61 +1,55 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-18T00:43:42.890Z",
+  "generated": "2026-12-28T10:24:19.524Z",
+  "durationMs": 82507,
   "source": "index.md",
-  "sourceHash": "3e1568ac3587a87c87ad6cdd4e1f314cbb016ec4",
-  "durationMs": 160795,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Comment activer les suggestions automatiques dans la console avec zsh-autosuggestions ?",
-      "anchor": "autosuggestions-in-the-console-using-zsh",
-      "reason": "not answered: Activation instructions are in a linked external article, not here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:51:15.088Z",
-    "articleHash": "a5320dfa6cd5c108ee9483c86655229cb39e4ba7",
-    "questionsHash": "099e73ec4019a5e2",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 0
-  },
+  "sourceHash": "c8979ef6b80ca21d609924ec96b5f7cab3c95da8",
   "questions": [
     {
-      "question": "astuces pour gérer l'historique des commandes sous linux bash zsh",
+      "question": "historique des commandes Linux, astuces Bash et ZSH",
       "anchor": ""
     },
     {
-      "question": "Comment afficher la liste des commandes exécutées dans le terminal ?",
+      "question": "comment lancer history pour afficher la liste des commandes déjà saisies ?",
       "anchor": "getting-your-history"
     },
     {
-      "question": "où se trouve le fichier d'historique .bash_history ou .zsh_history",
+      "question": "comment afficher HISTFILE pour localiser le fichier d'historique ?",
       "anchor": "location-of-your-history"
     },
     {
-      "question": "Comment configurer HISTIGNORE ou HISTORY_IGNORE pour exclure des motifs ?",
+      "question": "comment configurer HISTIGNORE sous Bash pour ignorer les commandes contenant password ?",
       "anchor": "histignore--history_ignore-variables"
     },
     {
-      "question": "empêcher une commande précise d'être enregistrée avec une espace avant",
+      "question": "espace au début de la commande pour ne pas l'enregistrer dans l'historique sous ZSH",
       "anchor": "dont-put-a-specific-command-in-the-history"
     },
     {
-      "question": "Comment filtrer l'historique avec grep en ignorant la casse ?",
+      "question": "comment retrouver une commande passée avec history | grep -i ?",
       "anchor": "using-grep-to-filter-your-history"
     },
     {
-      "question": "recherche floue dans l'historique avec CTRL + R",
+      "question": "comment chercher rapidement une commande dans l'historique avec CTRL-R ?",
       "anchor": "ctrl-r-is-your-friend"
     },
     {
-      "question": "supprimer une instruction précise de l'historique des commandes",
+      "question": "comment utiliser zsh-autosuggestions dans la console ZSH ?",
+      "anchor": "autosuggestions-in-the-console-using-zsh"
+    },
+    {
+      "question": "comment supprimer une instruction précise de votre historique ?",
       "anchor": "delete-an-instruction-from-your-history"
+    },
+    {
+      "question": "supprimer une commande de l'historique sous Bash avec history -d",
+      "anchor": "in-bash"
+    },
+    {
+      "question": "comment supprimer une entrée de .zsh_history en éditant le fichier sous ZSH ?",
+      "anchor": "in-zsh"
     }
   ]
 }

@@ -1,57 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T22:05:59.912Z",
+  "generated": "2026-12-28T10:26:49.760Z",
+  "durationMs": 99949,
   "source": "index.md",
-  "sourceHash": "fc084012d9c415b64a3a74277eedee365de219e7",
-  "durationMs": 167214,
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "comment éviter que le fichier .zshrc devienne un monstre",
-      "anchor": "conclusion",
-      "reason": "not answered: Only a link to another article; no actual method given here.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T13:07:45.139Z",
-    "articleHash": "1ec40250c805ccdccf5897cf79209b11eb8e3609",
-    "questionsHash": "7b88cb2ffea03a6d",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 1
-  },
+  "sourceHash": "c24e59e3a64375524d7a1661cea69f0373714d0a",
   "questions": [
     {
-      "question": "comment installer Zsh et Oh-My-ZSH sur Linux",
-      "anchor": "installation"
+      "question": "Zsh remplace-t-il Bash comme shell sous Linux ?",
+      "anchor": ""
     },
     {
-      "question": "afficher branche Git et fichiers non commit dans le prompt",
+      "question": "qu'affiche le prompt Powerlevel10k quand on est dans un repo Git ?",
       "anchor": "where-were-going"
     },
     {
-      "question": "Oh-My-ZSH framework ou thème : quels gains concrets",
+      "question": "quels alias et fonctions Oh-My-ZSH apporte dès l'installation, sans configuration ?",
       "anchor": "why-its-worth-the-ten-minutes"
     },
     {
-      "question": "tester Oh-My-ZSH dans un container Docker jetable",
+      "question": "comment lancer le container zsh-demo avec docker run --rm -it zsh-demo ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "quelles sont les trois commandes pour installer Zsh et Oh-My-ZSH ?",
+      "question": "installer Oh-My-ZSH sur Linux",
       "anchor": "installation"
     },
     {
-      "question": "configurer Powerlevel10k et masquer le nom d'hôte par défaut",
+      "question": "mettre à jour les paquets avec sudo apt-get update",
+      "anchor": "installation"
+    },
+    {
+      "question": "comment passer Zsh en shell par défaut avec chsh -s /usr/bin/zsh ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "comment configurer Powerlevel10k sans affichage du nom d'utilisateur et de la machine dans le prompt ?",
       "anchor": "powerlevel10k"
     },
     {
-      "question": "utiliser take, ...... et les alias Git comme gst au quotidien",
+      "question": "comment créer un dossier avec take en une seule commande ?",
       "anchor": "some-features-i-use-daily"
+    },
+    {
+      "question": "comment remonter de cinq dossiers parents d'un coup avec cd ...... ?",
+      "anchor": "some-features-i-use-daily"
+    },
+    {
+      "question": "comment autocompléter les dossiers et les branches Git avec TAB sous Zsh ?",
+      "anchor": "some-features-i-use-daily"
+    },
+    {
+      "question": "comment supprimer Oh-My-ZSH de Linux ?",
+      "anchor": "uninstalling-oh-my-zsh"
     }
   ]
 }

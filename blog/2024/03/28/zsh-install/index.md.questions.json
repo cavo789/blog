@@ -1,72 +1,54 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T19:16:15.993Z",
+  "generated": "2026-12-28T10:25:09.777Z",
+  "durationMs": 50220,
   "source": "index.md",
-  "sourceHash": "9a87501c7bbfe531b5bcf3c334593a99cbe92bb5",
-  "durationMs": 34094,
-  "rejected": [
-    {
-      "question": "oh my zsh zshrc getting too long what next",
-      "anchor": "conclusion",
-      "reason": "not answered: Only links to another article; no in-article guidance given.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:38:45.353Z",
-    "articleHash": "754d598886b1d91f4e75ea955861968180c6c9fb",
-    "questionsHash": "489c07e8bdb28451",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "ae379172b75eb61751cfb34cd6f6a8abce955e92",
   "questions": [
     {
-      "question": "zsh oh my zsh powerlevel10k linux setup",
+      "question": "How is Zsh with Oh-My-Zsh different from Bash in terms of auto-completion, plugins and themes?",
       "anchor": ""
     },
     {
-      "question": "zsh prompt show git branch and untracked files count at a glance",
+      "question": "What does the finished prompt show about my current folder, Git branch and untracked files without typing git status?",
       "anchor": "where-were-going"
     },
     {
-      "question": "oh my zsh what do you actually get before configuring anything",
+      "question": "oh-my-zsh framework vs theme — what aliases and functions come out of the box?",
       "anchor": "why-its-worth-the-ten-minutes"
     },
     {
-      "question": "test oh my zsh in docker container without changing default shell",
+      "question": "How do I test Oh-My-Zsh in a throwaway Docker container before switching my login shell?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "install zsh oh my zsh ubuntu apt chsh",
+      "question": "What are the exact apt-get, chsh and curl commands to install zsh and Oh-My-Zsh on Linux?",
       "anchor": "installation"
     },
     {
-      "question": "powerlevel10k zsh theme install",
+      "question": "How do I install Powerlevel10k as my Oh-My-Zsh theme?",
       "anchor": "powerlevel10k"
     },
     {
-      "question": "zsh take function create folder and cd into it",
+      "question": "powerlevel10k prompt remove default username and hostname display",
+      "anchor": "powerlevel10k"
+    },
+    {
+      "question": "How does `take` create a folder and enter it in one command?",
       "anchor": "some-features-i-use-daily"
     },
     {
-      "question": "cd ...... zsh jump up multiple parent directories",
+      "question": "cd ...... go up five parent directories in one go",
       "anchor": "some-features-i-use-daily"
     },
     {
-      "question": "zsh tab completion git branches command flags",
-      "anchor": "why-its-worth-the-ten-minutes"
-    },
-    {
-      "question": "zsh autocompletion list subfolders and flags not just filenames",
+      "question": "What does the `gst` alias show, and does it work from any depth inside a Git repo?",
       "anchor": "some-features-i-use-daily"
     },
     {
-      "question": "dockerfile oh my zsh unattended install",
-      "anchor": "seeing-it-in-action-with-docker"
+      "question": "How do I uninstall Oh-My-Zsh?",
+      "anchor": "uninstalling-oh-my-zsh"
     }
   ]
 }

@@ -1,64 +1,59 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-17T17:17:48.713Z",
+  "generated": "2026-12-28T10:31:00.540Z",
+  "durationMs": 98573,
   "source": "index.md",
-  "sourceHash": "c2f3d466c80454f1c92a16a111294f8739a09159",
   "locale": "fr",
-  "rejected": [
-    {
-      "question": "Quelle est la procédure pour installer un gestionnaire de fonctions zsh externes ?",
-      "anchor": "how-to-set-it-up",
-      "reason": "not answered: Article uses built-in fpath/autoload, not a third-party function manager.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T15:24:15.425Z",
-    "articleHash": "ae3228f1aea726f2f56385cc800f03f68d1c27b3",
-    "questionsHash": "37ddaf3a206ea585",
-    "status": "applied",
-    "rejected": 1,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "15adcd4556ab53b698680118b585ccba8399bffe",
   "questions": [
     {
-      "question": "Optimiser le démarrage de zsh en externalisant ses fonctions",
+      "question": "Pourquoi déplacer mes fonctions ZSH dans des fichiers séparés plutôt que de tout garder dans ~/.zshrc ?",
       "anchor": ""
     },
     {
-      "question": "Comment changer de dossier projet en tapant juste un mot-clé ?",
+      "question": "repo : cd direct sans sélecteur fzf quand un seul projet correspond au fragment tapé",
       "anchor": "teleporting-to-a-project"
     },
     {
-      "question": "Pourquoi un .zshrc trop long ralentit-il le terminal et comment y remédier ?",
+      "question": "Comment démarrer ZSH plus vite quand ~/.zshrc parse toutes mes fonctions à chaque nouvel onglet ?",
       "anchor": "the-problem-with-the-monolith"
     },
     {
-      "question": "fpath et autoload : comment forcer le chargement paresseux dans zsh ?",
+      "question": "fpath et autoload ZSH : chargement paresseux des fonctions sans les sourcer au démarrage",
       "anchor": "the-secret-sauce-fpath-and-autoload"
     },
     {
-      "question": "Construire une fonction repo pour lister et ouvrir ses dépôts git avec fzf",
-      "anchor": "3-create-the-repo-function-file"
+      "question": "La fonction repo peut-elle chercher dans tous mes repositories Git sous un même dossier ?",
+      "anchor": "-the-super-function-repo-universal-project-navigator"
     },
     {
-      "question": "Isoler sa logique zsh dans des fichiers séparés pour plus de clarté",
-      "anchor": "the-problem-with-the-monolith"
+      "question": "Pourquoi est-il plus simple de corriger une fonction ZSH rangée dans son propre fichier que dans ~/.zshrc ?",
+      "anchor": "why-this-is-better-in-a-standalone-file"
     },
     {
-      "question": "Quelle arborescence de dossiers créer pour ranger ses scripts zsh autonomes ?",
+      "question": "Comment installer la fonction repo dans ZSH ?",
+      "anchor": "how-to-set-it-up"
+    },
+    {
+      "question": "Comment créer le dossier qui contiendra mes fonctions ZSH autonomes ?",
       "anchor": "1-create-the-structure"
     },
     {
-      "question": "Ajouter un répertoire personnalisé à fpath dans ~/.zshrc",
+      "question": "Comment configurer fpath et autoload dans ~/.zshrc ?",
       "anchor": "2-configure-your-zshrc"
     },
     {
-      "question": "Quel code écrire dans le fichier repo pour qu'il soit chargé automatiquement ?",
+      "question": "Comment créer le fichier de la fonction repo dans le dossier de fpath ?",
       "anchor": "3-create-the-repo-function-file"
+    },
+    {
+      "question": "Comment lancer repo pour ouvrir le projet choisi dans VS Code, Cursor ou Neovim ?",
+      "anchor": "4-use-it"
+    },
+    {
+      "question": "Comment mesurer le temps de démarrage de ZSH quand mon shell est lent ?",
+      "anchor": "is-your-shell-slow-measure-it"
     }
   ]
 }

@@ -1,66 +1,50 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:41:00.029Z",
+  "generated": "2026-12-28T10:27:30.550Z",
+  "durationMs": 40755,
   "source": "index.md",
-  "sourceHash": "a845c0fa289bdb8fb05ed1b271503272d6cef2bd",
-  "durationMs": 29202,
-  "rejected": [
-    {
-      "question": "powerlevel10k wsl windows terminal integration",
-      "anchor": "why-i-kept-it",
-      "reason": "not answered: Only a passing mention with a link to another page, no setup details.",
-      "date": "2026-09-24"
-    },
-    {
-      "question": "install powerlevel10k oh-my-zsh after testing in container",
-      "anchor": "conclusion",
-      "reason": "not answered: Only links to another article for actual installation steps.",
-      "date": "2026-09-24"
-    }
-  ],
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T06:06:35.330Z",
-    "articleHash": "cbe4a69f02492eee0afa857993375662d7dcfd73",
-    "questionsHash": "6cfa2b42542708fa",
-    "status": "applied",
-    "rejected": 2,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "1316a12866e18326fa811c0edad29c7515f7ff4c",
   "questions": [
     {
-      "question": "test powerlevel10k risk-free docker before committing to install",
-      "anchor": "try-it-without-installing-anything"
+      "question": "try Powerlevel10k safely in Docker before installing it on my Linux or WSL machine",
+      "anchor": ""
     },
     {
-      "question": "zsh prompt showing git branch modified files command time and user",
+      "question": "What does the Powerlevel10k prompt display on the left and right after the wizard runs?",
       "anchor": "what-powerlevel10k-looks-like"
     },
     {
-      "question": "docker alpine one-liner test zsh theme wizard",
+      "question": "How does Powerlevel10k show the current git branch and a modified uncommitted file?",
+      "anchor": "what-powerlevel10k-looks-like"
+    },
+    {
+      "question": "Alpine Docker one-liner for Powerlevel10k from the official README",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "run powerlevel10k config wizard in disposable container",
+      "question": "What does the single test command install and download inside the container before starting the wizard?",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "zsh theme test container nothing stays on disk after exit",
+      "question": "Why does nothing remain on disk after I exit the Powerlevel10k sandbox container?",
       "anchor": "try-it-without-installing-anything"
     },
     {
-      "question": "zsh prompt display command execution time and red error code",
+      "question": "Does Powerlevel10k display how long a command took and flag failures with a red exit code?",
       "anchor": "why-i-kept-it"
     },
     {
-      "question": "powerlevel10k visual indicator am I in docker or local shell",
+      "question": "How does Powerlevel10k help me tell at a glance whether I'm working locally or inside a Docker container?",
       "anchor": "why-i-kept-it"
     },
     {
-      "question": "linux prompt theme sandbox test alpine container",
-      "anchor": "try-it-without-installing-anything"
+      "question": "Is Powerlevel10k still getting updates, or should I switch to Starship instead?",
+      "anchor": "why-i-kept-it"
+    },
+    {
+      "question": "How do I do a real on-disk Powerlevel10k install after testing it, starting with Oh-My-Zsh?",
+      "anchor": "conclusion"
     }
   ]
 }
