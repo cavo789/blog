@@ -63,3 +63,4 @@
 - [Commit On Main](feedback_commit_on_main.md) — committer sur `main` ; ne stager que ses propres fichiers
 - [Updates Entry](feedback_updates_entry.md) — modifier un article publié (même `files/`) = ajouter une entrée `updates:`
 - [No Cost On Drafts](feedback_no_cost_on_drafts.md) — `.unpublished/` : ni traduction FR, ni ELI5, ni aucun appel payant avant publication
+- [GitLab VPN, No Ollama](project_gitlab_vpn_no_ollama.md) — GitLab au bureau via VPN = pas d'Ollama ; partir de GitHub Actions

@@ -125,7 +125,7 @@ Christophe hasn't retested it yet.
 ## Notable gaps (updated 2026-08-07)
 
 - `direnv` (auto-load `.env` per project on `cd`) — **draft written**: `.unpublished/direnv/`
-- ZSH startup profiling & optimization (`zprof`, lazy-load) — still not covered
+- ZSH startup profiling (`zprof`) — covered 2026-12-28 in `/blog/modular-zsh-workflow`
 - SSH `ProxyJump` / bastion hosts / port forwarding tunnels — **draft written**: `.unpublished/ssh-proxyjump/`
 - `tmux` (session persistence, different from Windows Terminal split panes) — still not covered
 - `asdf` / `mise` for version management — still not covered
@@ -147,9 +147,8 @@ Christophe hasn't retested it yet.
 - `ollama-ai-fix` — `ai-fix` zsh function: re-runs the last failed command (`fc -ln -1`) to capture
   its error, then asks the model to explain + fix it. Confirms before re-running anything matching a
   risky-verb list (`rm`, `git push`, `docker rm`, `kubectl delete`, ...) — same trick as `thefuck`
-- `ollama-ai-ci` — `ai-ci [ref]` zsh function: parses the `origin` remote to find the GitLab
-  host/project, pulls the latest pipeline's failed job traces (tail only, 6000 chars) via the GitLab
-  API (`$GITLAB_TOKEN`, `read_api` scope), asks the model what broke
+- `ollama-ai-ci` — `ai-ci [branch|run-id]`: rewritten 2026-12-28 for **GitHub Actions** (`gh` CLI, no token); the
+  GitLab version is kept as an optional `ai-ci-gitlab`. Banner still to redo. See [[project-gitlab-vpn-no-ollama]]
 - `ollama-ai-ask` — `ai-ask <question>` zsh function: plain-English question in, exact shell command
   out. Simplest function in the series, no file/repo dependency
 - `ollama-ai-docs` — `ai-translate <file> [lang]` and `ai-summarize <file> [points]`: office documents

@@ -39,8 +39,9 @@ Proposals generated 2026-06-08 after full blog analysis, statuses refreshed 2026
 - Use case: different Docker Compose vars per project
 - **Draft written: `/opt/docusaurus/.unpublished/direnv/index.md`** (2026-08-11)
 
-### [ ] ZSH startup optimization: profile and speed up your shell
+### [x] ZSH startup optimization: profile and speed up your shell
 
+- **Covered 2026-12-28**: `zprof` section added to the published `/blog/modular-zsh-workflow` — don't re-propose
 - `zsh --startuptime`, `zprof`, identify slow plugins
 - Lazy-loading strategy with `autoload`
 - Complements existing `modular-zsh-workflow` article
@@ -90,7 +91,7 @@ reviewer) — this series is lighter-weight, multi-language, on-demand.
 - `$AI_STANDUP_REPOS` array + `$AI_STANDUP_DAYS` (Christophe's own cadence is weekly, so 7, not 1)
 - Draft written: `/opt/docusaurus/.unpublished/ollama-ai-standup/index.md`
 
-### [x] ai-ci [ref]: summarize the last failed GitLab pipeline
+### [x] ai-ci [branch|run-id]: explain the last failed GitHub Actions run (GitLab as a variant since 2026-12-28)
 
 - Parses `origin` remote for host/project, GitLab API for pipeline jobs + failed job trace tail
 - Draft written: `/opt/docusaurus/.unpublished/ollama-ai-ci/index.md`
