@@ -2,55 +2,47 @@
   "version": 1,
   "model": "code-quality:latest",
   "think": "medium",
-  "generated": "2026-12-28T12:51:12.766Z",
-  "durationMs": 16476,
+  "generated": "2026-12-28T20:30:03.179Z",
+  "durationMs": 18605,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "ffa5c0aa54ca2af21cbd3dce6ef7cc298a392763",
+  "sourceHash": "a4acf63f1319b3ab9b6f511f2909c738a90a40d4",
   "questions": [
     {
-      "question": "comment ajouter un écran d'aide auto-documenté à un Makefile Linux ?",
+      "question": "comment générer automatiquement un écran d'aide depuis un Makefile ?",
       "anchor": ""
     },
     {
-      "question": "comment lancer make sans argument pour voir la liste des commandes disponibles ?",
+      "question": "que doit afficher make quand on le lance sans argument ?",
       "anchor": "what-you-will-get"
     },
     {
-      "question": "comment installer make sur Linux ?",
+      "question": "installer make sur Linux",
       "anchor": "the-starting-point"
     },
     {
-      "question": "comment créer un fichier makefile de départ avec quelques targets ?",
-      "anchor": "the-starting-point"
-    },
-    {
-      "question": "comment définir une action par défaut dans un Makefile ?",
+      "question": "comment créer un Makefile de départ avec plusieurs targets ?",
       "anchor": "adding-the-default-action"
     },
     {
-      "question": "que se passe-t-il si je lance make sans définir d'action par défaut ?",
+      "question": "comment définir une action par défaut dans un Makefile ?",
       "anchor": "step-1---adding-the-default-action"
     },
     {
-      "question": "comment créer une target help qui affiche toutes les targets ?",
+      "question": "comment créer une target help qui liste toutes les commandes disponibles ?",
       "anchor": "step-2---adding-the-help-target"
     },
     {
-      "question": "comment ajouter une courte description à chaque target d'un Makefile ?",
+      "question": "comment ajouter une description lisible à chaque target ?",
       "anchor": "step-3---add-a-description-for-each-target"
     },
     {
-      "question": "comment organiser les targets d'un Makefile en sections avec des sous-titres ?",
+      "question": "comment ajouter un sous-titre pour séparer les sections d'un Makefile ?",
       "anchor": "step-4---add-a-subtitle-between-each-main-section"
     },
     {
-      "question": "exemple de Makefile avec aide groupée par sections pour un projet de blog ?",
+      "question": "exemple concret d'un Makefile avec écran d'aide pour gérer un blog ?",
       "anchor": "take-a-look-at-the-one-i-used-for-this-blog"
-    },
-    {
-      "question": "comment éviter que la documentation d'un Makefile ne soit plus à jour ?",
-      "anchor": "conclusion"
     }
   ]
 }

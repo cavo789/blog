@@ -1,53 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T17:47:12.731Z",
-  "durationMs": 55831,
+  "generated": "2026-12-28T20:28:37.355Z",
+  "durationMs": 81991,
   "source": "index.md",
-  "sourceHash": "dd660a93e17d14e5d818e1cae234dd1bd7f89054",
+  "sourceHash": "cca8e82d9227f44cc987e5b7fc51b98e922dc09b",
   "questions": [
     {
-      "question": "self-documenting Makefile help screen",
+      "question": "self-documenting makefile help screen",
       "anchor": ""
     },
     {
-      "question": "How to show every Makefile target with a one-line description grouped under section headers?",
+      "question": "finished make help screen - every target, one-line description, grouped under section headers",
       "anchor": "what-you-will-get"
     },
     {
-      "question": "Why does my Makefile fail when I indent recipes - what indentation does make require?",
+      "question": "why does my makefile fail when recipes are indented with spaces instead of tabs?",
       "anchor": "the-starting-point"
     },
     {
-      "question": "What do I need to check is installed before creating a help target that parses my Makefile?",
+      "question": "check if make is installed on Linux",
       "anchor": "the-starting-point"
     },
     {
-      "question": "What changes are needed to add a default help action to an existing Makefile?",
+      "question": "what three additions turn a plain makefile into one with a default help screen?",
       "anchor": "adding-the-default-action"
     },
     {
-      "question": "Why does running make with no arguments run the first target in the file?",
+      "question": "why does plain make run the first target in the file when no default action is defined?",
       "anchor": "step-1---adding-the-default-action"
     },
     {
-      "question": "How to add a help target that prints a Usage list of available make commands?",
+      "question": "how to add a help target that parses the makefile and prints the list of targets?",
       "anchor": "step-2---adding-the-help-target"
     },
     {
-      "question": "How to attach a short description to each Makefile target so it shows up in help?",
+      "question": "how to add a one-line description to each make target so it appears in the help screen?",
       "anchor": "step-3---add-a-description-for-each-target"
     },
     {
-      "question": "help output order: file order or alphabetical?",
+      "question": "does make help list targets in the order they appear in the file?",
       "anchor": "step-3---add-a-description-for-each-target"
     },
     {
-      "question": "How to group related Makefile targets under section subtitles in the help screen?",
+      "question": "how to group make targets under section subtitles in the help output?",
       "anchor": "step-4---add-a-subtitle-between-each-main-section"
     },
     {
-      "question": "real-world example Makefile help screen for a blog project",
+      "question": "real makefile help screen example with grouped sections used on a blog",
       "anchor": "take-a-look-at-the-one-i-used-for-this-blog"
     }
   ]

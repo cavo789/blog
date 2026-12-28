@@ -2,50 +2,46 @@
   "version": 1,
   "model": "code-quality:latest",
   "think": "medium",
-  "generated": "2026-12-28T12:38:24.869Z",
-  "durationMs": 16419,
+  "generated": "2026-12-28T20:30:53.880Z",
+  "durationMs": 18568,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "413d400dbff2d44c49bf9d5f42cfd9cca25f493d",
+  "sourceHash": "5a4b9c4a8cb8be366851a9e5789f41c006272673",
   "questions": [
     {
-      "question": "installer markdownlint",
+      "question": "comment installer markdownlint avec Docker ?",
       "anchor": ""
     },
     {
-      "question": "comment vérifier les erreurs de formatage dans tous mes fichiers Markdown d'un projet avec Docker",
+      "question": "comment vérifier les erreurs de formatage dans mes fichiers Markdown ?",
       "anchor": ""
     },
     {
-      "question": "comment ignorer les dossiers node_modules et vendor lors du scan de mes fichiers .md",
+      "question": "comment ignorer certains dossiers comme node_modules quand je lance markdownlint ?",
       "anchor": "ignore-some-filesfolders"
     },
     {
-      "question": "créer un fichier pour exclure certains dossiers du lint Markdown",
-      "anchor": "ignore-some-filesfolders"
-    },
-    {
-      "question": "comment désactiver la règle contre le HTML inline dans markdownlint",
+      "question": "comment configurer markdownlint pour désactiver certaines règles ?",
       "anchor": "ignore-some-errors"
     },
     {
-      "question": "configurer markdownlint pour ignorer certaines erreurs de formatage",
-      "anchor": "ignore-some-errors"
-    },
-    {
-      "question": "comment corriger automatiquement les lignes vides multiples et les espaces en fin de ligne dans mes fichiers Markdown",
+      "question": "comment corriger automatiquement les problèmes de formatage Markdown ?",
       "anchor": "some-errors-can-be-fixed-automagically"
     },
     {
-      "question": "mettre à jour mes fichiers .md après une correction automatique avec markdownlint",
+      "question": "comment supprimer les lignes vides multiples et les espaces superflus en fin de ligne ?",
       "anchor": "some-errors-can-be-fixed-automagically"
     },
     {
-      "question": "quelle commande lancer pour scanner, ignorer et corriger mes fichiers Markdown en une seule fois",
+      "question": "comment assembler la commande markdownlint complète pour scanner, ignorer et corriger un projet ?",
       "anchor": "put-all-together"
     },
     {
-      "question": "comment créer un target Makefile pour lancer markdownlint sans retenir la commande complète",
+      "question": "comment créer un target Makefile pour lancer markdownlint ?",
+      "anchor": "make-it-easy"
+    },
+    {
+      "question": "comment automatiser la vérification Markdown à chaque commit ?",
       "anchor": "make-it-easy"
     }
   ]

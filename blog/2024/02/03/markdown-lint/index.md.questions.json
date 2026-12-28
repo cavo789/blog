@@ -1,49 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T17:16:09.619Z",
-  "durationMs": 75122,
+  "generated": "2026-12-28T20:29:44.481Z",
+  "durationMs": 67091,
   "source": "index.md",
-  "sourceHash": "6fea303677f69ba3541a82944eb1cf474afbf5a0",
+  "sourceHash": "b101c7b760b3afb68bb1d8a8f6335ac119106fd9",
   "questions": [
     {
-      "question": "How do I scan my whole project recursively for Markdown formatting errors using markdownlint with Docker?",
+      "question": "markdownlint Docker scan all .md files in project recursively",
       "anchor": ""
     },
     {
-      "question": "markdownlint fix multiple blank lines, mixed * and - bullets, and H1 followed by H3",
+      "question": "how to catch markdown heading hierarchy mistakes like jumping from H1 straight to H3?",
       "anchor": ""
     },
     {
-      "question": "markdownlint pre-commit hook that runs on every commit",
-      "anchor": ""
-    },
-    {
-      "question": "How to exclude vendor and node_modules dependency folders from markdownlint?",
+      "question": "exclude vendor and node_modules from markdownlint results",
       "anchor": "ignore-some-filesfolders"
     },
     {
-      "question": "How to disable the markdownlint rule that flags inline HTML?",
+      "question": "how to tell markdownlint to ignore specific files and folders in a project?",
+      "anchor": "ignore-some-filesfolders"
+    },
+    {
+      "question": "how to disable the markdownlint rule that flags inline HTML?",
       "anchor": "ignore-some-errors"
     },
     {
-      "question": "Where can I find an example markdownlint config file to ignore specific errors?",
+      "question": "how to configure markdownlint to ignore certain errors project-wide instead of fixing them all?",
       "anchor": "ignore-some-errors"
     },
     {
-      "question": "How to auto-fix markdownlint errors like extra blank lines and trailing spaces at the end of lines?",
+      "question": "how to automatically fix markdownlint errors like multiple blank lines and trailing spaces?",
       "anchor": "some-errors-can-be-fixed-automagically"
     },
     {
-      "question": "How to auto-fix Markdown files with markdownlint Docker without changing who owns the files?",
+      "question": "markdownlint autofix via Docker changes file ownership, how to keep files owned by me?",
       "anchor": "some-errors-can-be-fixed-automagically"
     },
     {
-      "question": "What does the complete markdownlint Docker command look like when combining ignore, config and auto-fix?",
+      "question": "how to combine markdownlint scanning, ignores, custom rules and autofix into a single Docker command?",
       "anchor": "put-all-together"
     },
     {
-      "question": "How to avoid remembering and typing the full markdownlint Docker command every time?",
+      "question": "how to add markdownlint to a Makefile target so I don't have to remember the full command?",
+      "anchor": "make-it-easy"
+    },
+    {
+      "question": "how to run markdownlint automatically on every git commit with a pre-commit hook?",
       "anchor": "make-it-easy"
     }
   ]
