@@ -56,7 +56,6 @@ CLAUDE.md
 AGENTS.md
 README.md
 LICENSE
-makefile
 compose.yaml
 compose*.yaml
 Dockerfile

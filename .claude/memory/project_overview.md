@@ -21,18 +21,18 @@ metadata:
 - JavaScript ES6+, no inline styles, CSS Modules / Infima CSS variables
 - Node ≥ 18, Yarn 1.22
 
-## Key Commands (via makefile or yarn)
+## Key Commands (yarn and the devcontainer cheatsheet)
 
 - `yarn start` — dev server
 - `yarn build` — production build
-- `make up` / `make build` / `make devcontainer`
+- `welcome` — list of the devcontainer shell functions; the author no longer uses `make` on this blog (stated 2026-12-28), never suggest a `make` command
 
 ## Infrastructure
 
 - Docker-first: multi-stage Dockerfile (base → deps → dev → build → prod)
 - `compose.yaml` (no version key, read-only containers where possible, tmpfs)
 - VSCode DevContainers (`.devcontainer/devcontainer.json`)
-- CI/CD: GitHub Actions (`.github/workflows/deploy.yml`)
+- CI/CD: GitHub Actions (`.github/workflows/deploy.yml`) builds the site and pushes the files over SSH; the host does not support Docker. The `production` Dockerfile stage only illustrates the `docker-docusaurus-prod` article (stated 2026-12-28)
 - Analytics: Matomo + Cabin
 
 **Why:** Docker-first ensures reproducible builds across machines. [[project-blog-conventions]]

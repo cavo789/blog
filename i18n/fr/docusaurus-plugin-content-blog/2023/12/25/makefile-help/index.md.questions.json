@@ -46,7 +46,7 @@
     },
     {
       "question": "exemple de Makefile avec aide groupée par sections pour un projet de blog ?",
-      "anchor": "take-a-look-on-mine-for-this-blog"
+      "anchor": "take-a-look-at-the-one-i-used-for-this-blog"
     },
     {
       "question": "comment éviter que la documentation d'un Makefile ne soit plus à jour ?",

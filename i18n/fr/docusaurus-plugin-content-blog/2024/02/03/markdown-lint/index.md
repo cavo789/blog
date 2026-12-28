@@ -13,6 +13,9 @@ tags:
   - markdown
   - vscode
 language: fr
+updates:
+  - date: 2026-12-28
+    note: "This blog no longer uses a makefile: the example now links to the archived version."
 review_date: 2026-07-30
 ---
 ![Markdown linter - corriger les problèmes de formatage dans les fichiers md](/img/v2/clean_code.webp)
@@ -59,10 +62,10 @@ Le flag ici est `--fix` mais attention : puisque les corrections modifient les f
 
 ## On assemble le tout {#put-all-together}
 
-L'instruction finale devient : `docker run --rm --user $(id -u):$(id -g) -v .:/md peterdavehello/markdownlint markdownlint --fix --config .markdownlint.json --ignore-path .markdownlint_ignore .` et c'est celle que je lance chaque fois que je publie sur ce blog.
+L'instruction finale devient : `docker run --rm --user $(id -u):$(id -g) -v .:/md peterdavehello/markdownlint markdownlint --fix --config .markdownlint.json --ignore-path .markdownlint_ignore .` et c'est celle que je lançais chaque fois que je publiais sur ce blog.
 
 ## Se simplifier la vie {#make-it-easy}
 
 Vous n'avez évidemment pas besoin de retenir la commande entière. Avec un <Link to="/blog/tags/makefile">Makefile</Link> dans votre projet, vous pouvez créer un nouveau `target` qui contient la commande.
 
-Pour ce blog par exemple, je lance `make lint` dans mon processus de déploiement. Vous pouvez le voir [ici](https://github.com/cavo789/blog/blob/main/makefile#L42-L45).
+Voici [le target `make lint`](https://github.com/cavo789/blog/blob/e44dcbad2c43c95bdfa67f74e5fc09eab0f1215c/makefile#L38-L41) utilisé par ce blog au moment où cet article a été écrit. Aujourd'hui, un <Link to="/blog/git-precommit">hook pre-commit</Link> fait le même travail à chaque commit.

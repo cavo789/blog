@@ -85,7 +85,7 @@ A **Docker-first** methodology is mandatory. All development, testing, and deplo
 ### Infrastructure
 
 - **Docker:** The project uses a multi-stage `Dockerfile` (base, dependencies, development, build, production) and `compose.yaml` for orchestration.
-- **Automation:** A `makefile` is used to simplify common commands (`make build`, `make up`, `make devcontainer`).
+- **Automation:** Common commands are shell functions of the devcontainer (`.devcontainer/scripts/helpers/`); `welcome all` lists them. There is no `makefile`.
 - **Development Environment:** VSCode DevContainers are supported for a consistent development experience.
 - **Deployment:** GitHub Actions are used for CI/CD, deployment is coded in file .github/workflows/deploy.yml.
 

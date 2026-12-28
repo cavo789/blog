@@ -10,6 +10,9 @@ tags:
   - linux
   - makefile
 language: fr
+updates:
+  - date: 2026-12-28
+    note: "This blog no longer uses a makefile: the links now point to its last version."
 review_date: 2026-07-30
 ---
 ![Linux Makefile - Ajouter un écran d'aide](/img/v2/makefile.webp)
@@ -18,7 +21,7 @@ review_date: 2026-07-30
 Cet article montre comment ajouter un écran d'aide auto-documenté à un Makefile : ajoutez une target `default: help` pour que `make` seul l'affiche, définissez une target `help:` qui analyse les commentaires préfixés par `##` après chaque nom de target pour en afficher la description, et groupez les targets liées sous des en-têtes `##@ Section Name` pour obtenir une liste de commandes propre et catégorisée.
 </TLDR>
 
-Avec un makefile, comme vous le savez déjà, vous pouvez rassembler au même endroit une foule d'*actions* comme `make bash`, `make build`, `make deploy`, ... exactement comme je le fais pour ce blog (voyez mon makefile sur https://github.com/cavo789/blog/blob/main/makefile). *Pas encore convaincu qu'il vous en faut un ? Lisez d'abord <Link to="/blog/makefile-using-make">Linux Makefile - When to use a makefile</Link>.*
+Avec un makefile, comme vous le savez déjà, vous pouvez rassembler au même endroit une foule d'*actions* comme `make bash`, `make build`, `make deploy`, ... exactement comme je l'ai fait pendant des années sur ce blog (voyez [la dernière version de mon makefile](https://github.com/cavo789/blog/blob/de5e26f692f84869df2f58ccc2a4b5de6837d7d5/makefile)). *Pas encore convaincu qu'il vous en faut un ? Lisez d'abord <Link to="/blog/makefile-using-make">Linux Makefile - When to use a makefile</Link>.*
 
 Ce qui est vraiment sympa, c'est de pouvoir taper `make` en ligne de commande, sans aucune autre option, et d'obtenir un écran avec la liste des commandes existantes et une courte explication d'une ligne.
 
@@ -127,12 +130,12 @@ Pour cela, il suffit d'ajouter une ligne avec cette syntaxe : `##@ My project` c
 
 Et voici le résultat final — l'écran d'aide groupé montré au début de cet article.
 
-## Jetez un œil au mien, celui de ce blog {#take-a-look-on-mine-for-this-blog}
+## Jetez un œil à celui que j'utilisais pour ce blog {#take-a-look-at-the-one-i-used-for-this-blog}
 
-Ce blog est maintenu avec un makefile de ce genre ; vous pouvez en récupérer une copie ici : https://github.com/cavo789/blog/blob/main/makefile
+Ce blog a été maintenu pendant des années avec un makefile de ce genre ; vous pouvez encore en lire [la dernière version](https://github.com/cavo789/blog/blob/de5e26f692f84869df2f58ccc2a4b5de6837d7d5/makefile). Aujourd'hui, ses commandes sont des fonctions Bash listées à l'ouverture du terminal : voyez <Link to="/blog/devcontainer-tips#15-greet-newcomers-with-a-cheatsheet">Greet newcomers with a cheatsheet</Link>.
 
 ## Conclusion {#conclusion}
 
 L'écran d'aide n'est pas un gadget, c'est ce qui rend le makefile fiable : une target sans description `##` n'apparaît tout simplement pas, donc documenter une commande fait partie de son écriture. Personne n'a à maintenir une section de README séparée qui finit lentement par ne plus correspondre à la réalité.
 
-Envie d'aller plus loin avec Make ? <Link to="/blog/makefile_tips">Makefile - Tutorial and Tips & Tricks</Link> couvre les variables, `.PHONY`, le passage d'arguments aux targets et quelques autres choses que j'utilise au quotidien.
+Envie d'aller plus loin avec Make ? <Link to="/blog/makefile_tips">Makefile - Tutorial and Tips & Tricks</Link> couvre les variables, `.PHONY`, le passage d'arguments aux targets et quelques autres techniques bien pratiques.

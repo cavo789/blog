@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.9
 
 # By default, 1000:1000 but can be different like 1002:1002.
-# There parameters are initialized using the "make build" command.
+# These parameters are set by the compose files (OS_USERID / OS_GROUPID build args).
 ARG OS_USERID=1000
 ARG OS_GROUPID=1000
 
@@ -152,7 +152,7 @@ ENTRYPOINT ["/usr/local/bin/docker-entrypoint.sh"]
 # 🔧 Stage 3: Devcontainer (extends development)
 #
 # Single self-contained build target for VSCode devcontainers.
-# "code . → Reopen in Container" works without any prior make build.
+# "code . → Reopen in Container" works without any prior build.
 # ─────────────────────────────────────────────────────────────
 FROM development AS devcontainer
 
@@ -237,8 +237,8 @@ RUN --mount=type=cache,target=/var/lib/apt/lists \
 # ─────────────────────────────────────────────────────────────
 # 🏗️ Stage 4: Static Site Build
 #
-# This stage is used to build the static site; when
-# "TARGET=production make build" is fired.
+# This stage builds the static site; it runs as part of
+# "docker build --target production .".
 # ─────────────────────────────────────────────────────────────
 FROM development AS build
 
