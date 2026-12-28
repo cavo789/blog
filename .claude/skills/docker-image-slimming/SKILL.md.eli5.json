@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-28T20:09:27.521Z",
+  "source": "SKILL.md",
+  "sourceHash": "9d04b51eaad13c7e8032270a494948eb6a3e7610",
+  "lang": "markdown",
+  "textLang": "en",
+  "summary": "This document describes a methodology for shrinking Docker images using the `dive` tool. It explains how to obtain and run dive without installing it system-wide, how to parse its JSON output to find wasted bytes, and how to classify findings into three buckets: mechanical fixes that can be applied immediately (like merging cache-cleanup commands into the same layer), judgment calls that need team review (like swapping to a lighter base image), and everything else that becomes a TODO.",
+  "explanations": {
+    "22": "The `uname -m` command tells you your CPU architecture (like x86_64 or aarch64), but dive's releases use different names for those same architectures, so you need to map between them.",
+    "32": "The `-j` flag tells dive to output JSON instead of opening its interactive text interface; the `--ci` flag mentioned here is a separate feature for pass/fail checks and isn't needed just to get the JSON.",
+    "35": "dive looks at Docker images that are already built and sitting in your local Docker daemon, not ones you specify by registry URL — the image has to exist locally first.",
+    "53": "The `...` here means there are other fields in the actual output (like modification time, permissions, etc.) that this documentation is abbreviating for clarity.",
+    "69": "The `command` field contains the exact Dockerfile instruction that created this layer, with the shell wrapper around it; you strip off the shell boilerplate (`/bin/sh -c` at the start and `# buildkit` at the end) to get back to the original Dockerfile line.",
+    "73": "The `fileReference` list shows files that exist in multiple layers — meaning they were created in one layer, then modified or deleted in a later layer, which wastes space because earlier layers are immutable.",
+    "88": "These are known directories where package managers (like apt, apk, npm) store temporary files and metadata that should be deleted immediately after installation instead of being left in the image.",
+    "103": "You locate the problem Dockerfile line using the `command` field from dive's output, then use your editor to merge multiple RUN instructions into one."
+  }
+}

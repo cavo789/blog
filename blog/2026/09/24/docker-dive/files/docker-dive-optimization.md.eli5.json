@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-28T20:09:20.710Z",
+  "source": "docker-dive-optimization.md",
+  "sourceHash": "5e7aa4effa5a950d9dcd19993724334b7865a14e",
+  "lang": "markdown",
+  "textLang": "en",
+  "summary": "This document describes a workflow for analyzing and optimizing Docker images using the `dive` tool. It walks through discovering which Dockerfile to analyze, building the image, running dive to categorize findings into three buckets (auto-fix, propose-for-review, and document-for-later), and then executing each category's corresponding action with rebuild verification.",
+  "explanations": {
+    "9": "This references a separate 'skill' — a reusable template or library — that contains the core logic for downloading and running dive; this document only adds the discovery and reporting steps on top of that shared foundation.",
+    "19": "An image tag is a Docker reference like 'myapp:v1.0' that already exists and doesn't need to be built; we can analyze it directly by telling dive which tag to inspect.",
+    "26": "A docker-compose file is a configuration that can define multiple services and their build instructions; we look for it first because it's often the canonical way to build a project's main image.",
+    "30": "Files in directories like 'examples/' or 'docs/' are tutorial/documentation Dockerfiles, not production ones, so we skip them unless the user explicitly asked for them to avoid wasting time on non-essential images.",
+    "47": "The `-q` flag suppresses verbose output, `-f` specifies which Dockerfile to use, `-t` names the resulting image for dive to analyze, and the context directory is where the build command runs (usually the project root).",
+    "55": "The 'scratch directory' is a temporary working folder where we store dive's JSON output file; '-j' tells dive to output machine-readable JSON instead of an interactive terminal display.",
+    "56": "Efficiency score is dive's calculated metric (from 0 to 1 in the JSON, so 0.95 means 95%) for how much of the image is actually useful versus wasted space; we report it before and after changes to prove the optimization worked.",
+    "65": "We rebuild and re-run dive after each fix to confirm the change actually reduced image size, not just to trust that the edit was correct — sometimes fixes have unintended side effects.",
+    "74": "Even if a Bucket B change looks obviously good, we wait for explicit user approval before editing because the trade-offs (like slower startup or less flexibility) may not be acceptable for that project.",
+    "83": "We record the unfixable issues somewhere the team already uses — their existing task tracker or project documentation — so they don't get forgotten and can be revisited later."
+  }
+}
