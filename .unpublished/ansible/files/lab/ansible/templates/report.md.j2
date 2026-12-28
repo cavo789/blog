@@ -1,0 +1,14 @@
+| Server | System |{% for tool in tools %} {{ tool.name }} |{% endfor %} Users |
+| --- | --- |{% for tool in tools %} --- |{% endfor %} --- |
+{% for host in ansible_play_hosts %}
+{% set h = hostvars[host] %}
+| {{ host }} | {{ h.ansible_facts.distribution }} {{ h.ansible_facts.distribution_version }} |
+{%- for result in h.versions.results %}
+ {{ result.stdout | default('') | regex_search('[0-9]+[.][0-9.]+') or '-' }} |
+{%- endfor %}
+{% set users = [] %}
+{% for name, entry in h.ansible_facts.getent_passwd.items() if 1000 <= entry[1] | int < 60000 %}
+{% set _ = users.append(name) %}
+{% endfor %}
+ {{ users | sort | join(', ') }} |
+{% endfor %}

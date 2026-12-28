@@ -1,0 +1,12 @@
+- name: Same user on every server
+  hosts: all
+  become: true
+  vars:
+    username: deploy
+
+  tasks:
+    - name: "Make sure that {{ username }} exists"
+      ansible.builtin.user:
+        name: "{{ username }}"
+        shell: /bin/sh
+        state: present

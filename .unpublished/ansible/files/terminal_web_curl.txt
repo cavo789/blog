@@ -1,0 +1,18 @@
+$ curl --include http://localhost:8081
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 28 Dec 2026 09:54:27 GMT
+Content-Type: text/html
+Content-Length: 57
+Last-Modified: Mon, 28 Dec 2026 09:54:25 GMT
+Connection: keep-alive
+ETag: "6b3231d1-39"
+X-Managed-By: Ansible
+Accept-Ranges: bytes
+
+<h1>Hello from Ansible</h1>
+<p>web1 runs Debian 13.8</p>
+
+$ curl http://localhost:8082
+<h1>Hello from Ansible</h1>
+<p>web2 runs Ubuntu 24.04</p>

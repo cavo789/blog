@@ -1,0 +1,13 @@
+$ ansible-playbook 04-secret.yml --ask-vault-pass
+Vault password:
+
+PLAY [Configure the database servers] ******************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [db1]
+
+TASK [Write the application settings] ******************************************
+changed: [db1]
+
+PLAY RECAP *********************************************************************
+db1                        : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0

@@ -1,0 +1,42 @@
+$ ansible-playbook 01-audit.yml
+
+PLAY [Audit every server] ******************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [web1]
+ok: [db1]
+ok: [web2]
+ok: [cache1]
+
+TASK [Ask each tool for its version] *******************************************
+ok: [web1] => (item=python3)
+ok: [db1] => (item=python3)
+ok: [web2] => (item=python3)
+ok: [cache1] => (item=python3)
+ok: [web1] => (item=sudo)
+ok: [db1] => (item=sudo)
+ok: [web2] => (item=sudo)
+ok: [cache1] => (item=sudo)
+ok: [web1] => (item=git)
+ok: [db1] => (item=git)
+ok: [web2] => (item=git)
+ok: [cache1] => (item=git)
+ok: [web1] => (item=curl)
+ok: [db1] => (item=curl)
+ok: [web2] => (item=curl)
+ok: [cache1] => (item=curl)
+
+TASK [Read the list of users] **************************************************
+ok: [web1]
+ok: [db1]
+ok: [web2]
+ok: [cache1]
+
+TASK [Write the report on the controller] **************************************
+changed: [web1 -> localhost]
+
+PLAY RECAP *********************************************************************
+cache1                     : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+db1                        : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=4    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web2                       : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0

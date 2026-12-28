@@ -1,0 +1,31 @@
+$ ansible-playbook 03-web.yml
+
+PLAY [Configure the web servers] ***********************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [web1]
+ok: [web2]
+
+TASK [Install nginx] ***********************************************************
+changed: [web1]
+changed: [web2]
+
+TASK [Publish the home page] ***************************************************
+changed: [web1]
+changed: [web2]
+
+TASK [Sign every HTTP response] ************************************************
+changed: [web1]
+changed: [web2]
+
+TASK [Start nginx] *************************************************************
+changed: [web1]
+changed: [web2]
+
+RUNNING HANDLER [Restart nginx] ************************************************
+changed: [web1]
+changed: [web2]
+
+PLAY RECAP *********************************************************************
+web1                       : ok=6    changed=5    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web2                       : ok=6    changed=5    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0

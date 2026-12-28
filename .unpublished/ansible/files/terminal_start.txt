@@ -1,0 +1,2 @@
+$ APP_UID=$(id -u) docker compose up --detach --build
+$ docker compose exec controller bash

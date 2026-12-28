@@ -1,0 +1,21 @@
+$ ansible-playbook 02-users.yml --check
+
+PLAY [Same user on every server] ***********************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [web1]
+ok: [db1]
+ok: [web2]
+ok: [cache1]
+
+TASK [Make sure that deploy exists] ********************************************
+changed: [web1]
+changed: [db1]
+changed: [cache1]
+ok: [web2]
+
+PLAY RECAP *********************************************************************
+cache1                     : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+db1                        : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web2                       : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0

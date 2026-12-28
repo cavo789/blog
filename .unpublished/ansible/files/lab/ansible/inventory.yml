@@ -1,0 +1,14 @@
+all:
+  vars:
+    ansible_user: ansible
+  children:
+    web:
+      hosts:
+        web1:
+        web2:
+    db:
+      hosts:
+        db1:
+    cache:
+      hosts:
+        cache1:

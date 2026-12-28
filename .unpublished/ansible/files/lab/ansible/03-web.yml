@@ -1,0 +1,34 @@
+- name: Configure the web servers
+  hosts: web
+  become: true
+
+  tasks:
+    - name: Install nginx
+      ansible.builtin.package:
+        name: nginx
+        state: present
+        update_cache: true
+
+    - name: Publish the home page
+      ansible.builtin.template:
+        src: index.html.j2
+        dest: /var/www/html/index.html
+        mode: "0644"
+
+    - name: Sign every HTTP response
+      ansible.builtin.copy:
+        content: "add_header X-Managed-By Ansible always;\n"
+        dest: /etc/nginx/conf.d/signature.conf
+        mode: "0644"
+      notify: Restart nginx
+
+    - name: Start nginx
+      ansible.builtin.service:
+        name: nginx
+        state: started
+
+  handlers:
+    - name: Restart nginx
+      ansible.builtin.service:
+        name: nginx
+        state: restarted

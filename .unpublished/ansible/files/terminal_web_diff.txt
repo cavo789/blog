@@ -1,0 +1,28 @@
+$ ansible-playbook 03-web.yml --check --diff --limit web1
+
+PLAY [Configure the web servers] ***********************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [web1]
+
+TASK [Install nginx] ***********************************************************
+ok: [web1]
+
+TASK [Publish the home page] ***************************************************
+--- before: /var/www/html/index.html
++++ after: /home/ansible/.ansible/tmp/ansible-local-628cqti_mv6/tmpopf22ydw/index.html.j2
+@@ -1,2 +1,2 @@
+-<h1>Hello from Ansible</h1>
++<h1>Managed by Ansible</h1>
+ <p>web1 runs Debian 13.8</p>
+
+changed: [web1]
+
+TASK [Sign every HTTP response] ************************************************
+ok: [web1]
+
+TASK [Start nginx] *************************************************************
+ok: [web1]
+
+PLAY RECAP *********************************************************************
+web1                       : ok=5    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0

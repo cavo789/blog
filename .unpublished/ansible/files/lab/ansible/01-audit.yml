@@ -1,0 +1,31 @@
+- name: Audit every server
+  hosts: all
+  vars:
+    tools:
+      - { name: python3, command: python3 --version }
+      - { name: sudo, command: sudo --version }
+      - { name: git, command: git --version }
+      - { name: curl, command: curl --version }
+
+  tasks:
+    - name: Ask each tool for its version
+      ansible.builtin.command: "{{ item.command }}"
+      loop: "{{ tools }}"
+      loop_control:
+        label: "{{ item.name }}"
+      register: versions
+      # Reading a version changes nothing, and a missing tool is not an error
+      changed_when: false
+      failed_when: false
+
+    - name: Read the list of users
+      ansible.builtin.getent:
+        database: passwd
+
+    - name: Write the report on the controller
+      ansible.builtin.template:
+        src: report.md.j2
+        dest: report.md
+        mode: "0644"
+      delegate_to: localhost
+      run_once: true

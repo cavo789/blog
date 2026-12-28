@@ -1,0 +1,69 @@
+name: ansible-lab
+
+# What the four servers have in common
+x-server: &server
+  init: true
+  volumes:
+    # Only the controller's PUBLIC key is shared with the servers
+    - public-key:/ssh-keys:ro
+
+services:
+  # The machine you work from: the only one where Ansible is installed
+  controller:
+    build:
+      context: ./controller
+      args:
+        # Your own user id, so that Ansible can write in ./ansible (see `id -u`)
+        APP_UID: ${APP_UID:-1000}
+    init: true
+    volumes:
+      - ./ansible:/ansible
+      - public-key:/ssh-keys
+
+  # The "servers": an SSH daemon and Python, no Ansible
+  web1:
+    <<: *server
+    hostname: web1
+    ports:
+      - "8081:80"
+    build:
+      context: ./server
+      target: debian
+      args:
+        BASE_IMAGE: debian:13-slim
+        EXTRA_PACKAGES: git
+
+  web2:
+    <<: *server
+    hostname: web2
+    ports:
+      - "8082:80"
+    build:
+      context: ./server
+      target: debian
+      args:
+        BASE_IMAGE: ubuntu:24.04
+        EXTRA_PACKAGES: curl
+        # This server already has the user we'll create everywhere
+        EXTRA_USER: deploy
+
+  db1:
+    <<: *server
+    hostname: db1
+    build:
+      context: ./server
+      target: almalinux
+      args:
+        EXTRA_PACKAGES: git
+
+  cache1:
+    <<: *server
+    hostname: cache1
+    build:
+      context: ./server
+      target: alpine
+      args:
+        EXTRA_USER: olduser
+
+volumes:
+  public-key:

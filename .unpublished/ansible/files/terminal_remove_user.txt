@@ -1,0 +1,13 @@
+$ ansible all --become -m ansible.builtin.user -a "name=olduser state=absent remove=true"
+[...]
+cache1 | CHANGED => {
+    "ansible_facts": {
+        "discovered_interpreter_python": "/usr/bin/python3.14"
+    },
+    "changed": true,
+    "force": false,
+    "name": "olduser",
+    "remove": true,
+    "state": "absent",
+    [...]
+}
