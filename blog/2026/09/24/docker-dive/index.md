@@ -18,7 +18,7 @@ updates:
   - date: 2026-12-27
     note: "Updated the Python packages (Flask 3.1, requests 2.34, NumPy 2.5, pandas 3.1, scikit-learn 1.10) and measured the multi-stage image again."
   - date: 2026-12-28
-    note: "Added the source of the `/docker-dive-optimization` command."
+    note: "Added the source of the `/docker-dive-optimization` command and of the skill it loads."
 ---
 
 <!-- cspell:ignore wagoodman pyc scikit -->
@@ -282,14 +282,22 @@ The command defaults to the project's own Dockerfile, but it accepts a path or a
 /docker-dive-optimization ./services/api/Dockerfile
 ```
 
-You can copy the command file into any project's `.claude/commands/` directory — it auto-discovers whether to use `docker compose build` or a plain `docker build`, so no project-specific wiring is needed.
+You can copy the two files below into the `.claude/` directory of any project — the command auto-discovers whether to use `docker compose build` or a plain `docker build`, so no project-specific wiring is needed.
 </AlertBox>
 
-Here is the command file, to save as `.claude/commands/docker-dive-optimization.md`:
+The first file is the command itself, to save as `.claude/commands/docker-dive-optimization.md`:
 
 <Snippet
   filename=".claude/commands/docker-dive-optimization.md"
   source="./files/docker-dive-optimization.md"
+  defaultOpen={false}
+/>
+
+The command starts by loading a skill, which explains how to run dive and how to sort its findings into the three buckets. Save it as `.claude/skills/docker-image-slimming/SKILL.md`:
+
+<Snippet
+  filename=".claude/skills/docker-image-slimming/SKILL.md"
+  source=".claude/skills/docker-image-slimming/SKILL.md"
   defaultOpen={false}
 />
 

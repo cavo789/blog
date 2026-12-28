@@ -17,6 +17,8 @@ updates:
     note: "Rebuilt every image and replaced all sizes and dive scores with measured ones; the starting Dockerfile now contains real waste, and the CI thresholds match the final image."
   - date: 2026-12-27
     note: "Updated the Python packages (Flask 3.1, requests 2.34, NumPy 2.5, pandas 3.1, scikit-learn 1.10) and measured the multi-stage image again."
+  - date: 2026-12-28
+    note: "Added the source of the `/docker-dive-optimization` command and of the skill it loads."
 ---
 
 <!-- cspell:ignore wagoodman pyc scikit -->
@@ -280,8 +282,24 @@ Par défaut, la commande vise le Dockerfile du projet, mais elle accepte directe
 /docker-dive-optimization ./services/api/Dockerfile
 ```
 
-Vous pouvez copier le fichier de commande dans le répertoire `.claude/commands/` de n'importe quel projet — il détecte automatiquement s'il faut utiliser `docker compose build` ou un simple `docker build`, donc aucun câblage spécifique au projet n'est nécessaire.
+Vous pouvez copier les deux fichiers ci-dessous dans le répertoire `.claude/` de n'importe quel projet — la commande détecte automatiquement s'il faut utiliser `docker compose build` ou un simple `docker build`, donc aucun câblage spécifique au projet n'est nécessaire.
 </AlertBox>
+
+Le premier fichier est la commande elle-même, à enregistrer sous `.claude/commands/docker-dive-optimization.md` :
+
+<Snippet
+  filename=".claude/commands/docker-dive-optimization.md"
+  source="./files/docker-dive-optimization.md"
+  defaultOpen={false}
+/>
+
+La commande commence par charger un skill, qui explique comment lancer dive et comment classer ses constats dans les trois catégories. À enregistrer sous `.claude/skills/docker-image-slimming/SKILL.md` :
+
+<Snippet
+  filename=".claude/skills/docker-image-slimming/SKILL.md"
+  source=".claude/skills/docker-image-slimming/SKILL.md"
+  defaultOpen={false}
+/>
 
 Le découpage en trois catégories reflète les arbitrages de cet article. Nettoyer le cache apt dans le même layer, c'est la catégorie A — aucune discussion, on merge et on vérifie. Passer à un build multi-stage, c'est la catégorie B — de vrais compromis à examiner d'abord. Remplacer un binaire de niche que vous n'avez jamais audité, c'est la catégorie C — recherche avant de toucher. La même analyse qu'on a faite manuellement, automatisée.
 
