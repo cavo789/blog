@@ -1,0 +1,1 @@
+$ docker run --rm -v "$PWD":/repo ghcr.io/betterleaks/betterleaks:v2.0.3 git --no-banner --redact --config /repo/.betterleaks.toml /repo

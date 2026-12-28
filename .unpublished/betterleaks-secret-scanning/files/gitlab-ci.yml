@@ -1,0 +1,8 @@
+betterleaks:
+  image:
+    name: ghcr.io/betterleaks/betterleaks:v2.0.3
+    entrypoint: [""]
+  variables:
+    GIT_DEPTH: "0"
+  script:
+    - betterleaks git --no-banner --redact .

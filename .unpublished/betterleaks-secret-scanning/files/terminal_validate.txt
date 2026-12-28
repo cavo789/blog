@@ -1,0 +1,10 @@
+/demo # betterleaks git . --no-banner --redact --validate
+[...]
+│ analysis:
+│   status ............. INVALID
+│   status_reason ...... Unauthorized
+└○
+
+4:18PM INF validation complete errors=0 invalid=1 needs_validation=0 revoked=0 unchecked=0 unknown=0 valid=0
+4:18PM INF scanned ~73 bytes (73 bytes) in 454ms
+4:18PM WRN leaks found: 1

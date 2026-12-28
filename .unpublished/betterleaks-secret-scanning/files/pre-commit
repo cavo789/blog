@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -o pipefail
+
+git diff --cached --no-ext-diff --no-textconv --no-color --src-prefix=a/ --dst-prefix=b/ |
+  docker run --rm -i ghcr.io/betterleaks/betterleaks:v2.0.3 \
+    stdin --git-diff --no-banner --redact

@@ -1,0 +1,8 @@
+# Files matching this expression are skipped
+prefilter = '''
+matchesAny(attributes["path"], [`^tests/fixtures/`])
+'''
+
+# Keep all the built-in detection rules
+[extend]
+useDefault = true

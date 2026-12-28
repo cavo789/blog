@@ -1,0 +1,33 @@
+$ ls
+app.py
+
+$ git log --oneline
+78e2da7 Oops, remove the token
+468e1e2 Add API configuration
+dd6f97e Initial commit
+
+$ betterleaks git . --no-banner --redact
+4:17PM INF starting scan config_hash=ffcfc54b042bbad8dd2e9022697c6432825590d72229a76c4c337235cd3c7b9e
+┌─github-pat──○
+│
+│ 1 │ GITHUB_TOKEN = "REDACTED"
+│   │                 ^^^^^^^^
+│
+│   path ............ config.py
+│   confidence ...... HIGH
+│ attributes:
+│   git.author_email ......... demo@example.com
+│   git.author_name .......... Demo
+│   git.blob_sha ............. 28be18696d28e9d472b6856646e91d713ea8a182
+│   git.committer_date ....... 2026-12-28T16:17:20Z
+│   git.committer_email ...... demo@example.com
+│   git.committer_name ....... Demo
+│   git.date ................. 2026-12-28T16:17:20Z
+│   git.message .............. Add API configuration
+│   git.sha .................. 468e1e2a507ad8f4f5e9b9a3b257ca83b623c8b6
+│   resource ................. git.patch_content
+│   url ...................... local only
+└○
+
+4:17PM INF scanned ~73 bytes (73 bytes) in 42.7ms
+4:17PM WRN leaks found: 1

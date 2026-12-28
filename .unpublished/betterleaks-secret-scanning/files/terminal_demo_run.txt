@@ -1,0 +1,3 @@
+$ docker build -t betterleaks-demo .
+$ docker run --rm -it betterleaks-demo
+/demo # betterleaks git . --no-banner --redact

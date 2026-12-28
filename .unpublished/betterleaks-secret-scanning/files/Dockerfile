@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 
-# Gitleaks, plus a small Git repository with a token buried in its history.
+# Betterleaks, plus a small Git repository with a token buried in its history.
 # The tokens are fake. Bump the tag during a /freshness pass.
-FROM zricethezav/gitleaks:v8.30.1
+FROM ghcr.io/betterleaks/betterleaks:v2.0.3
 
 USER root
 WORKDIR /demo

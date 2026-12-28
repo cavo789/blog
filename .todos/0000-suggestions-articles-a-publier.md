@@ -148,7 +148,7 @@ Chaque article part du workflow *Latest CI* construit dans le n°1 et y ajoute u
 ### SOPS + age — versionner ses `.env` chiffrés dans Git
 
 - Chiffrer les valeurs et laisser les noms de variables lisibles, pour que `git diff` reste utile ; déchiffrer au lancement de `docker compose`.
-- Zéro mention de SOPS dans le corpus. Suite du draft `gitleaks-secret-scanning` : l'un détecte la fuite, l'autre l'évite. Plus proche : `docker_ssl_encrypt` (0,72), qui chiffre avec OpenSSL sans traiter Git.
+- Zéro mention de SOPS dans le corpus. Suite du draft `betterleaks-secret-scanning` : l'un détecte la fuite, l'autre l'évite. Plus proche : `docker_ssl_encrypt` (0,72), qui chiffre avec OpenSSL sans traiter Git.
 - Liens avec `direnv` et `bash-load-env`. Insister sur la sauvegarde de la clé privée : sans elle, tout est perdu.
 
 ### Pest — des tests d'architecture pour son code PHP
@@ -184,10 +184,11 @@ Chaque article part du workflow *Latest CI* construit dans le n°1 et y ajoute u
 - Pour rester 100 % local : `STRIX_TELEMETRY=0`, aucune clé Exa/Perplexity, puis essai avec Internet bloqué. Contexte d'au moins 16k à 32k.
 - Aucun article sur Strix. Proches par Ollama seulement : `python-ai-helper` (0,72) et `ollama-test-generator` (0,72). Pas d'article si l'agent tourne en rond.
 
-### Betterleaks — le successeur de Gitleaks, qui dit si le secret trouvé est encore actif
+### Opengrep — trouver les failles dans son propre code, avec les règles de Semgrep
 
-- Le README de Gitleaks l'annonce : « feature complete », plus aucune nouveauté, uniquement des correctifs de sécurité ; son mainteneur se consacre désormais à [Betterleaks](https://github.com/betterleaks/betterleaks) (MIT, soutenu par Aikido). Gitleaks n'est donc pas abandonné : le dire sans dramatiser.
-- **Recouvrement avec le draft `gitleaks-secret-scanning`** (non publié) : même besoin, même démo du jeton effacé mais toujours dans l'historique. À trancher avant de rédiger ; piste conseillée : réécrire ce draft autour de Betterleaks, avec une courte section « vous venez de Gitleaks ? », plutôt que publier deux articles presque identiques.
-- Angle neuf : `--validate` demande au fournisseur si le secret fonctionne encore, `--analyze` montre ce qu'il permet de faire, `revoke` le révoque. Montrer aussi le scan d'une image Docker (`betterleaks container`). Avertir que la validation envoie le secret trouvé au fournisseur : désactivée par défaut, à lancer en connaissance de cause.
-- Pièges de migration vers la v2 ([guide](https://github.com/betterleaks/betterleaks/blob/main/docs/v2_migration.md)) : `-v` ne veut plus dire « verbose » mais « validate » ; `.gitleaks.toml` et `.gitleaksignore` ne sont plus chargés automatiquement et leur format change ; `dir` devient `fs` ; `--staged` disparaît au profit de `git diff` envoyé à `stdin --git-diff` ; plus de rapport SARIF. Les commentaires `gitleaks:allow` restent reconnus.
-- Aucune mention de Betterleaks dans le corpus. Plus proches : `ollama-git-precommit` (0,73) et `git-precommit` (0,69), qui cite le hook Gitleaks. Rien n'a encore été testé ; aucun chiffre de vitesse dans les README, donc à mesurer. Source de l'idée, à relire : [article de Stéphane Robert](https://www.stephane-robert.info/docs/securiser/analyser-code/betterleaks/).
+- Analyse statique de sécurité : suivre une donnée saisie par l'utilisateur jusqu'à une requête SQL ou une commande shell. Montrer d'abord une vraie faille PHP ou Python qui traverse deux fichiers, avec le chemin affiché par l'outil.
+- [Opengrep](https://github.com/opengrep/opengrep) est un fork de Semgrep 1.100.0 (LGPL-2.1, consortium dont Aikido fait partie), lancé en janvier 2025 et actif (v2.2.0 du 2026-12-16). Il annonce le suivi entre fonctions et entre fichiers ; le README de Semgrep dit que son édition gratuite s'arrête à une seule fonction ou un seul fichier et renvoie vers sa plateforme pour le reste.
+- **À prouver, pas à recopier** : lancer les deux outils sur le même petit projet avec les mêmes règles, et comparer failles trouvées, fausses alertes et durée. L'auteur utilise l'édition gratuite de Semgrep au bureau : c'est elle, et non la plateforme payante, qui sert de référence. Prévoir une section « vous venez de Semgrep ? » (règles annoncées compatibles, à vérifier sur ses propres règles). Vérifier aussi la licence des règles de Semgrep, distincte de celle du moteur.
+- **Le lecteur doit voir la différence d'un coup d'œil** : tôt dans l'article, les deux sorties côte à côte sur le même code, puis un tableau Semgrep gratuit / Opengrep, fonctionnalité par fonctionnalité (suivi entre fonctions, entre fichiers, langages, formats de rapport, vitesse). N'y mettre que des lignes testées, y compris celles où Semgrep fait jeu égal ou mieux.
+- Installation : le README propose `curl | bash` en premier ; préférer les binaires signés (Cosign), dans une image Docker.
+- Aucune mention de Semgrep ni d'Opengrep dans le corpus. Plus proches, sans recouvrement réel : `python-qa` (0,65) et `php-jakzal-phpqa` (0,65), centrés sur la qualité. Complète les drafts `betterleaks-secret-scanning` (secrets), `trivy-docker-image-scan` (image) et `zap-api-security-scan` (application en marche) : ici, on lit le code source.
