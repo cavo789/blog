@@ -1,0 +1,7 @@
+🐳 root ~ # z ngin
+
+🐳 root /var/log/nginx # z ..
+
+🐳 root /var/log # z blog
+
+🐳 root ~/repositories/personal/blog #

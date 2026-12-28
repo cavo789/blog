@@ -1,0 +1,6 @@
+~ $ z api
+
+~/repositories/customers/acme/api $ z cust web
+
+~/repositories/customers/acme/website $ z -
+~/repositories/customers/acme/api

@@ -1,0 +1,6 @@
+🐳 root ~ # z globex
+zoxide: no match found
+
+🐳 root ~ # z globex api
+
+🐳 root ~/repositories/customers/globex/api #

@@ -1,0 +1,10 @@
+🐳 root /tmp # zi
+
+>   < 7/7 ──────────────────────────────────────────────
+▌   24.0 /root/repositories/customers/acme/api
+▌    8.0 /root/repositories/customers/acme/website
+▌    8.0 /var/log/nginx
+▌    4.0 /var/log
+▌    4.0 /root/repositories/personal/blog
+▌    4.0 /root/repositories/customers/globex/api
+▌    4.0 /root/repositories/customers/acme/api/src/controllers
