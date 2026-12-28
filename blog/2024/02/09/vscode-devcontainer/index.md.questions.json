@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T19:52:18.536Z",
-  "durationMs": 74550,
+  "generated": "2026-12-28T18:07:01.321Z",
+  "durationMs": 130822,
   "source": "index.md",
-  "sourceHash": "af0557b54e65ce1eca9a00285be6c543f5ab461f",
+  "sourceHash": "34a5d41ad9c76bbcecedfbb73df412e404366c73",
   "questions": [
     {
-      "question": "How can a PHP team enforce the same indentation, brace placement and no-trailing-spaces style for everyone without each developer installing the tools locally?",
+      "question": "PHP devcontainer with preinstalled code quality tools for a team",
       "anchor": ""
     },
     {
-      "question": "Why does pressing Ctrl+S fix random indentation, trailing spaces and misplaced braces in a PHP file inside a devcontainer when it doesn't outside one?",
+      "question": "How do I make every colleague who clones my PHP project get the exact same formatting behaviour without setting anything up themselves?",
       "anchor": "what-a-devcontainer-does-for-you"
     },
     {
-      "question": "Why are PHP-CS-Fixer, PHPCS/PHPCBF and Composer available only inside the container if VSCode itself is still running on my host machine?",
+      "question": "Why does PHP formatting work inside a devcontainer when PHP and the formatter tools aren't installed on my own machine?",
       "anchor": "why-it-works"
     },
     {
-      "question": "ms-azuretools.vscode-docker extension — install this first before opening a PHP devcontainer?",
+      "question": "Which VSCode extension do I need to install first before I can open a devcontainer?",
       "anchor": "2-install-first-the-ms-azuretoolsvscode-docker-vscode-extension"
     },
     {
-      "question": "How do I create a devcontainer.json file that tells VSCode which Docker image to use and which extensions and settings to apply?",
+      "question": "How do I configure the extensions and editor settings a PHP devcontainer should apply when VSCode opens it?",
       "anchor": "3-create-the-devcontainerjson-file"
     },
     {
-      "question": "Dockerfile for PHP devcontainer — how to bake PHP-CS-Fixer, PHPCS/PHPCBF and Composer into the image at build time?",
+      "question": "How do I build a PHP devcontainer image with Composer and code quality tools already installed?",
       "anchor": "4-create-the-dockerfile-file"
     },
     {
-      "question": "How do I reopen my PHP project in VSCode inside the container after creating the Dockerfile and devcontainer.json?",
+      "question": "How do I reopen my project inside the container in VSCode?",
       "anchor": "5-reopen-in-the-container"
     },
     {
-      "question": "How do I configure PHP-CS-Fixer so VSCode auto-formats PHP files on save in the devcontainer?",
+      "question": "PHP-CS-Fixer auto-format on save in VSCode",
       "anchor": "the-first-tool-weve-used-here-is-php-cs-fixer"
     },
     {
-      "question": "How do PHPCS and PHPCBF work together for PHP code style enforcement in the devcontainer?",
+      "question": "How do I use PHPCS to check PHP coding standards and PHPCBF to fix violations automatically?",
       "anchor": "the-second-set-of-tools-is-phpcbf-and-phpcs"
     },
     {
-      "question": "SonarLint real-time PHP bug detection inside a VSCode devcontainer?",
+      "question": "SonarLint real-time PHP bug detection in VSCode",
       "anchor": "the-third-tool-is-sonarlint"
     },
     {
-      "question": "How do I add Intelephense to a PHP devcontainer for live code analysis while I type?",
+      "question": "How do I set up Intelephense for PHP analysis inside a devcontainer?",
       "anchor": "the-fourth-tool-is-intelephense"
     },
     {
-      "question": "How can Rector automatically upgrade and refactor an existing PHP codebase inside the devcontainer?",
+      "question": "Rector automated PHP upgrades and refactoring suggestions in VSCode",
       "anchor": "the-best-for-last-the-fifth-tool-is-rector"
     }
   ]

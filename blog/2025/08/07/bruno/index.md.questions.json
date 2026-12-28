@@ -1,25 +1,21 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T15:02:48.807Z",
-  "durationMs": 44439,
+  "generated": "2026-12-28T18:02:00.164Z",
+  "durationMs": 97354,
   "source": "index.md",
-  "sourceHash": "f319f90ee4a0d19f567d693ee74c6715a8971599",
+  "sourceHash": "1ff1db9f946e6d13b15428c03a692eff6d0e1059",
   "questions": [
     {
-      "question": "Postman alternative with GUI and CLI that stores requests as files in your repo",
+      "question": "free Postman alternative with GUI and CLI for API testing",
       "anchor": ""
     },
     {
-      "question": "How do I start Bruno and create my first collection and request in the GUI?",
+      "question": "How do I create a collection and an environment for my base URL, then send a first request in Bruno?",
       "anchor": "run-bruno"
     },
     {
-      "question": "How do I set up a Bruno environment so I only define the base URL once?",
-      "anchor": "run-bruno"
-    },
-    {
-      "question": "Why does storing Bruno collections as plain text files make them easier to review in version control than Postman?",
+      "question": "How do plain-text Bruno collections help with git diffs and code reviews?",
       "anchor": "why-it-works"
     },
     {
@@ -27,24 +23,32 @@
       "anchor": "installation"
     },
     {
-      "question": "How do I set up a quick sample FastAPI API just to test with Bruno?",
+      "question": "How do I set up a simple FastAPI test API to try Bruno against?",
       "anchor": "installation"
     },
     {
-      "question": "Bruno collection folder structure when opening the project in VSCode",
+      "question": "Bruno collection folder structure when opened in VS Code",
       "anchor": "opening-the-project-with-vscode"
     },
     {
-      "question": "How do I run a Bruno collection from the command line with the official Docker image?",
+      "question": "How can I run all Bruno requests from the command line with Docker?",
       "anchor": "running-requests-from-the-command-line"
     },
     {
-      "question": "Why can't Bruno running in Docker reach an API on localhost on the host?",
+      "question": "Why does Bruno CLI in a Docker container fail to reach an API running on localhost?",
       "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "How do I add assertions to a Bruno request to validate the response?",
+      "question": "Why won't the Docker-specific Bruno environment work back in the Bruno GUI?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
+    },
+    {
+      "question": "How do I add assertions to a Bruno request so the CLI fails when the API response is wrong?",
       "anchor": "adding-some-assertions"
+    },
+    {
+      "question": "Can I use the same Bruno collection for manual GUI testing and automated CLI runs in CI?",
+      "anchor": "conclusion"
     }
   ]
 }

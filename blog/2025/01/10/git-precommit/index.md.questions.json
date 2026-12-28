@@ -1,53 +1,49 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-27T16:22:29.297Z",
-  "durationMs": 35513,
+  "generated": "2026-12-28T18:04:50.462Z",
+  "durationMs": 72731,
   "source": "index.md",
-  "sourceHash": "fd73d3596aa98690826ba20139f08b3020e180ed",
+  "sourceHash": "db6e776c2c379cce1f6de61b34b2316c0782b3c7",
   "questions": [
     {
-      "question": "CI failing on formatting two hours after push — catch errors locally before commit",
+      "question": "How to catch formatting mistakes locally before pushing so CI doesn't fail hours later?",
       "anchor": ""
     },
     {
-      "question": "pre-commit run --all-files reformatted main.py — how does it auto-fix single vs double quotes?",
+      "question": "pre-commit hook reformats file and fixes quotes before commit",
       "anchor": "the-result-a-commit-reformatted-before-it-even-happens"
     },
     {
-      "question": "Why use pre-commit instead of manually running linters before every commit?",
+      "question": "Why run the same checks as CI locally with a pre-commit hook instead of waiting for the pipeline?",
       "anchor": "why-it-works"
     },
     {
-      "question": "Set up /tmp/hooks demo: git init + docker compose up --detach --build",
-      "anchor": "installation"
-    },
-    {
-      "question": "How do I install pre-commit for a Python project?",
+      "question": "How to install pre-commit in a Python project?",
       "anchor": "installing-pre-commit"
     },
     {
-      "question": ".pre-commit-config.yaml example for Python formatting checks",
+      "question": "pre-commit configuration for Python code quality hooks",
       "anchor": "adding-a-configuration-file"
     },
     {
-      "question": "How to manually fire pre-commit on staged files before committing?",
+      "question": "How to manually run all pre-commit hooks on demand to test them?",
       "anchor": "manually-fire-the-hook"
     },
     {
-      "question": "pre-commit install — make hooks run automatically on every git commit",
+      "question": "How to enable pre-commit hooks so they check automatically on every commit?",
       "anchor": "install-hooks"
     },
     {
-      "question": "Where can I get a ready-made .pre-commit-config.yaml for Python 3.13?",
+      "question": "Is there a ready-made pre-commit config I can copy for Python 3.13?",
       "anchor": "a-ready-made-python-313-config"
     },
     {
-      "question": "How to search for existing pre-commit hooks and write my own custom hook?",
+      "question": "Where can I search for existing pre-commit hooks to add to my config?",
       "anchor": "search-for-hooks-and-write-your-own"
     },
     {
-      "question": "When is it okay to use --no-verify to bypass pre-commit hooks?",
+      "question": "When is it acceptable to skip pre-commit checks and commit anyway?",
       "anchor": "tip---no-verify"
     }
   ]

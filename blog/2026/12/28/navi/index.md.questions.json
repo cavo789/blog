@@ -1,57 +1,57 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-26T21:40:40.195Z",
-  "durationMs": 48959,
+  "generated": "2026-12-28T18:03:37.698Z",
+  "durationMs": 97494,
   "source": "index.md",
-  "sourceHash": "f0995bd97c29bd7dd30153575cf672563180cc55",
+  "sourceHash": "4c19ba53e446da0d78048af8d4d71052b2bb3f56",
   "questions": [
     {
-      "question": "I keep losing shell commands in Notepad files and emails to myself — how can I store them in one searchable, runnable place?",
+      "question": "I keep losing useful shell commands in random notes — how can I save them somewhere searchable and run them again?",
       "anchor": ""
     },
     {
-      "question": "How can I test navi safely in a disposable Docker container before putting it on my real system?",
+      "question": "try navi in a Docker container without installing it first",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "navi Docker demo: how do I use the generated install script to set up the sample project?",
-      "anchor": "1-create-the-project"
-    },
-    {
-      "question": "navi Docker demo — build the image and start navi inside the container",
-      "anchor": "2-build-the-image-and-start-navi"
-    },
-    {
-      "question": "In the navi fzf list, what do the left-hand tags, the description, and the command mean — and what does <file> indicate?",
+      "question": "navi opened a list — how do I tell the description apart from the actual command?",
       "anchor": "3-read-the-screen"
     },
     {
-      "question": "How do I search for \"first lines\", let navi ask me which file to use, and run head without remembering its flag?",
+      "question": "how do I run a navi entry when it asks me to pick a file first?",
       "anchor": "4-run-your-first-command"
     },
     {
-      "question": "How do I import the author's shared cheatsheets to expand navi from the 4 demo commands to about 600?",
+      "question": "how to expand the Docker demo from 4 commands to the full collection",
       "anchor": "5-go-from-4-to-600-commands"
     },
     {
-      "question": "How do I import only the navi cheatsheets I actually need, and remove the ones I imported by mistake later?",
+      "question": "how to import only the navi cheatsheets I need and skip the rest?",
       "anchor": "6-keep-only-the-cheatsheets-you-need"
     },
     {
-      "question": ".cheat file format — description above the command and <variable> placeholders",
+      "question": "how to install navi on Linux",
+      "anchor": "install"
+    },
+    {
+      "question": "where can I download community cheatsheets for navi?",
+      "anchor": "download-community-cheatsheets"
+    },
+    {
+      "question": ".cheat file format — how are tags and variable placeholders written?",
       "anchor": "the-cheat-file-format"
     },
     {
-      "question": "How do I wire navi into ZSH so pressing CTRL+G opens the cheatsheet picker?",
+      "question": "how do I write my own navi cheatsheet for a command I use all the time?",
+      "anchor": "writing-your-own-cheatsheet"
+    },
+    {
+      "question": "how to make navi show the command on my prompt instead of running it immediately?",
       "anchor": "zsh-integration-with-ctrlg"
     },
     {
-      "question": "How can I make navi drop the finished command on my prompt for me to check first, instead of executing it right away?",
-      "anchor": "optional-tip-show-the-command-navi-runs"
-    },
-    {
-      "question": "When is a navi cheatsheet better than just adding another shell alias?",
+      "question": "navi vs aliases — which is better for commands whose inputs change each time?",
       "anchor": "navi-vs-aliases"
     }
   ]

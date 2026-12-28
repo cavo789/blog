@@ -1,60 +1,58 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-09-23T18:11:39.122Z",
+  "generated": "2026-12-28T18:13:28.671Z",
+  "durationMs": 92701,
   "source": "index.md",
-  "sourceHash": "88a8107049c0735d971015d8ebef117e34de73d2",
-  "durationMs": 51556,
-  "triage": {
-    "version": 1,
-    "model": "code-quality:latest",
-    "date": "2026-09-24T05:41:09.621Z",
-    "articleHash": "88103a6d963c8d5709f8e32647ebda850ffaee33",
-    "questionsHash": "4dae3a2fdfca5b79",
-    "status": "applied",
-    "rejected": 0,
-    "anchorsMoved": 2
-  },
+  "sourceHash": "7900074766c931f6d0142e220ecd752e58986a42",
   "questions": [
     {
-      "question": "diagrams python library docker image gtramontina",
+      "question": "How can I generate AWS, Azure and GCP architecture diagrams from Python code without installing Python or Graphviz locally?",
       "anchor": ""
     },
     {
-      "question": "how to render a system diagram from a Python script using Docker without installing anything",
+      "question": "diagrams docker image — what does it produce from a text file?",
       "anchor": "what-comes-out"
     },
     {
-      "question": "cat file pipe docker run generate png diagram single line",
-      "anchor": "what-comes-out"
-    },
-    {
-      "question": "why does the diagrams docker command need a volume mount and user flag",
+      "question": "Why doesn't the diagrams Python file run on my host machine when I use Docker?",
       "anchor": "why-it-works"
     },
     {
-      "question": "diagrams python source code write render team chart",
+      "question": "What does the diagrams Docker image already include so I don't have to install Graphviz or the cloud icon sets myself?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "How do I get the rendered diagram out of the Docker container into my folder instead of losing it when the container exits?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "Why would a diagram rendered with Docker end up owned by root, and how do I make it belong to my own user instead?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "diagrams docker image on Windows instead of Linux — what needs to change?",
+      "anchor": "why-it-works"
+    },
+    {
+      "question": "How do I set up a demo folder and source file to try the diagrams Docker example?",
       "anchor": "the-source"
     },
     {
-      "question": "python diagrams library real infrastructure architecture code example",
+      "question": "latest diagrams docker image version — where do I check?",
+      "anchor": "the-source"
+    },
+    {
+      "question": "Can the diagrams library handle a real infrastructure architecture, not just a simple team chart?",
       "anchor": "a-real-architecture"
     },
     {
-      "question": "text to diagram tools alternatives diagrams library Mermaid PlantUML",
-      "anchor": "icons-and-other-tools-reference-skip-this-for-now"
+      "question": "Where can I find more diagrams library samples and real-world examples beyond this demo?",
+      "anchor": "a-real-architecture"
     },
     {
-      "question": "architecture diagram in git repo diff review no local tools",
+      "question": "Why keep architecture diagrams as editable Python text in a repository instead of redrawing them in a diagram editor each time the infrastructure changes?",
       "anchor": "conclusion"
-    },
-    {
-      "question": "diagrams docker -v pwd /out output file permission",
-      "anchor": "why-it-works"
-    },
-    {
-      "question": "diagrams library AWS Azure GCP K8S icons docker",
-      "anchor": "why-it-works"
     }
   ]
 }

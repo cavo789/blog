@@ -2,59 +2,59 @@
   "version": 1,
   "model": "code-quality:latest",
   "think": "medium",
-  "generated": "2026-12-28T10:54:27.318Z",
-  "durationMs": 22008,
+  "generated": "2026-12-28T18:09:09.552Z",
+  "durationMs": 85013,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "7162934ea9d7b2d0d988266ce7baf55e86d287e6",
+  "sourceHash": "b0b804431f78a55d8777435e7bb935b1fb9dac8b",
   "questions": [
     {
-      "question": "retrouver une commande oubliée avec navi et fzf",
+      "question": "comment retrouver une commande sans retenir sa syntaxe grâce à une cheatsheet cherchable ?",
       "anchor": ""
     },
     {
-      "question": "essayer navi dans un container Docker jetable",
+      "question": "comment tester navi dans un container Docker jetable ?",
       "anchor": "seeing-it-in-action-with-docker"
     },
     {
-      "question": "comment créer le projet de démonstration navi",
+      "question": "comment créer le projet de démonstration avec ses fichiers de test ?",
       "anchor": "1-create-the-project"
     },
     {
-      "question": "démarrer navi dans le container Docker",
+      "question": "comment démarrer navi dans le container après avoir buildé l'image ?",
       "anchor": "2-build-the-image-and-start-navi"
     },
     {
-      "question": "lancer ma première commande avec navi",
+      "question": "comment lire l'écran de recherche de navi : tags, description et commande ?",
+      "anchor": "3-read-the-screen"
+    },
+    {
+      "question": "comment lancer une commande depuis navi en choisissant les valeurs des variables ?",
       "anchor": "4-run-your-first-command"
     },
     {
-      "question": "supprimer les cheatsheets navi dont je n'ai pas besoin",
-      "anchor": "6-keep-only-the-cheatsheets-you-need"
+      "question": "comment importer les cheatsheets partagées pour passer de quelques commandes à plusieurs centaines ?",
+      "anchor": "5-go-from-4-to-600-commands"
     },
     {
-      "question": "comment installer navi",
+      "question": "comment installer navi ?",
       "anchor": "install"
     },
     {
-      "question": "télécharger les cheatsheets de la communauté pour navi",
+      "question": "comment télécharger les cheatsheets de la communauté ?",
       "anchor": "download-community-cheatsheets"
     },
     {
-      "question": "quel est le format d'un fichier .cheat",
+      "question": "quel est le format d'un fichier .cheat avec des variables interactives ?",
       "anchor": "the-cheat-file-format"
     },
     {
-      "question": "comment écrire ma propre cheatsheet navi",
+      "question": "comment créer ma propre cheatsheet pour mes commandes fréquentes ?",
       "anchor": "writing-your-own-cheatsheet"
     },
     {
-      "question": "configurer l'intégration ZSH de navi avec CTRL+G",
+      "question": "comment intégrer navi dans ZSH ?",
       "anchor": "zsh-integration-with-ctrlg"
-    },
-    {
-      "question": "afficher la commande que navi va lancer avant son exécution",
-      "anchor": "optional-tip-show-the-command-navi-runs"
     }
   ]
 }

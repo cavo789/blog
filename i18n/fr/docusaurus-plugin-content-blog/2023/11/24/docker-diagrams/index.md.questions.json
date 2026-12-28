@@ -2,30 +2,34 @@
   "version": 1,
   "model": "code-quality:latest",
   "think": "medium",
-  "generated": "2026-12-28T13:01:22.786Z",
-  "durationMs": 17077,
+  "generated": "2026-12-28T18:12:04.626Z",
+  "durationMs": 49968,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "b76e94b4948f4ae74855483723bfc2b6e2afb717",
+  "sourceHash": "855783ffb304265bafa1fc1b26bd2c1c55ebffb4",
   "questions": [
+    {
+      "question": "comment générer des diagrammes d'infrastructure depuis du code Python ?",
+      "anchor": ""
+    },
     {
       "question": "installer diagrams avec Docker",
       "anchor": ""
     },
     {
-      "question": "comment générer un diagramme d'architecture depuis un simple fichier Python ?",
+      "question": "comment transformer un script Python en image de diagramme avec Docker ?",
       "anchor": "what-comes-out"
     },
     {
-      "question": "le diagramme généré par le container Docker se retrouve où ?",
+      "question": "où se retrouve le diagramme généré une fois la commande terminée ?",
       "anchor": "what-comes-out"
     },
     {
-      "question": "pourquoi exécuter diagrams dans un container Docker plutôt que sur ma machine ?",
+      "question": "à quoi sert le volume Docker pour récupérer le diagramme généré ?",
       "anchor": "why-it-works"
     },
     {
-      "question": "comment faire pour que l'image générée appartienne à mon utilisateur et pas à root ?",
+      "question": "pourquoi le fichier produit n'appartient-il pas à root ?",
       "anchor": "why-it-works"
     },
     {
@@ -33,23 +37,23 @@
       "anchor": "the-source"
     },
     {
-      "question": "comment lancer la conversion d'un fichier Python en diagramme avec Docker ?",
+      "question": "comment lancer la conversion d'un script diagrams en diagramme ?",
       "anchor": "the-source"
     },
     {
-      "question": "comment représenter une vraie infrastructure AWS avec diagrams ?",
+      "question": "comment dessiner une vraie architecture AWS, Azure ou GCP en Python ?",
       "anchor": "a-real-architecture"
     },
     {
-      "question": "quelles icônes AWS, Azure et GCP sont disponibles avec diagrams ?",
+      "question": "quelles icônes AWS, Azure, GCP et Kubernetes sont disponibles dans diagrams ?",
       "anchor": "icons-and-other-tools-reference-skip-this-for-now"
     },
     {
-      "question": "quels autres outils diagram-as-code existent en plus de diagrams, comme Mermaid ou PlantUML ?",
+      "question": "quels outils texte vers image existent en plus de diagrams, comme Mermaid ou PlantUML ?",
       "anchor": "icons-and-other-tools-reference-skip-this-for-now"
     },
     {
-      "question": "comment mettre à jour la version de l'image Docker diagrams pour avoir la plus récente ?",
+      "question": "comment choisir entre diagrams, Mermaid et PlantUML pour documenter une architecture ?",
       "anchor": "conclusion"
     }
   ]

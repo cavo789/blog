@@ -2,22 +2,22 @@
   "version": 1,
   "model": "code-quality:latest",
   "think": "medium",
-  "generated": "2026-12-28T11:55:41.557Z",
-  "durationMs": 16317,
+  "generated": "2026-12-28T18:10:12.402Z",
+  "durationMs": 62809,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "04cc79862314db977b628914f2d167cd80d8478b",
+  "sourceHash": "eb7e968c034a6ca7983e798a3b55acd99f8800dd",
   "questions": [
     {
-      "question": "comment éviter qu'un pipeline CI/CD échoue à cause du formatage du code ?",
+      "question": "pipeline CI/CD qui échoue à cause du formatage, comment attraper les erreurs avant de pusher ?",
       "anchor": ""
     },
     {
-      "question": "comment corriger automatiquement une incohérence de quotes avant le commit ?",
+      "question": "comment un hook pre-commit corrige une incohérence de formatage avant même le commit ?",
       "anchor": "the-result-a-commit-reformatted-before-it-even-happens"
     },
     {
-      "question": "à quoi sert un hook pre-commit dans Git ?",
+      "question": "pourquoi un hook pre-commit s'exécute-t-il avant la création du commit ?",
       "anchor": "why-it-works"
     },
     {
@@ -25,27 +25,27 @@
       "anchor": "installing-pre-commit"
     },
     {
-      "question": "comment créer le fichier de configuration des hooks pre-commit ?",
+      "question": "créer un fichier de configuration pour pre-commit",
       "anchor": "adding-a-configuration-file"
     },
     {
-      "question": "comment lancer pre-commit manuellement ?",
+      "question": "lancer pre-commit manuellement",
       "anchor": "manually-fire-the-hook"
     },
     {
-      "question": "comment installer les hooks définis dans la configuration ?",
+      "question": "installer les hooks pre-commit dans un dépôt git",
       "anchor": "install-hooks"
     },
     {
-      "question": "quelle configuration pre-commit prête à l'emploi utiliser pour un projet Python 3.13 ?",
+      "question": "configurer pre-commit pour un projet Python 3.13",
       "anchor": "a-ready-made-python-313-config"
     },
     {
-      "question": "où trouver des hooks pre-commit pour d'autres langages ?",
+      "question": "écrire ses propres hooks pre-commit",
       "anchor": "search-for-hooks-and-write-your-own"
     },
     {
-      "question": "comment contourner un hook pre-commit en cas de blocage ?",
+      "question": "quand utiliser --no-verify pour contourner un hook pre-commit ?",
       "anchor": "tip---no-verify"
     }
   ]

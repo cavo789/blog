@@ -2,18 +2,18 @@
   "version": 1,
   "model": "code-quality:latest",
   "think": "medium",
-  "generated": "2026-12-28T11:41:14.931Z",
-  "durationMs": 12241,
+  "generated": "2026-12-28T18:07:44.503Z",
+  "durationMs": 43145,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "f7b861a397e149d27cb957c6b2225f45fdf06cf1",
+  "sourceHash": "73f31b0faeda86c07104b07a7bd75582682108a6",
   "questions": [
     {
-      "question": "comment installer Bruno sur Ubuntu ?",
-      "anchor": "installation"
+      "question": "Bruno est-il une alternative gratuite et open source à Postman pour tester des API ?",
+      "anchor": ""
     },
     {
-      "question": "lancer Bruno depuis le terminal",
+      "question": "comment lancer Bruno en ligne de commande pour afficher l'interface ?",
       "anchor": "run-bruno"
     },
     {
@@ -21,36 +21,36 @@
       "anchor": "run-bruno"
     },
     {
-      "question": "comment créer un environnement Bruno pour définir l'URL racine une seule fois ?",
+      "question": "comment créer un environnement Bruno pour définir l'URL racine une bonne fois pour toutes ?",
       "anchor": "run-bruno"
     },
     {
-      "question": "comment créer une API FastAPI de test à interroger avec Bruno ?",
+      "question": "comment créer une nouvelle requête dans Bruno ?",
+      "anchor": "run-bruno"
+    },
+    {
+      "question": "comment installer Bruno sur Ubuntu ?",
       "anchor": "installation"
     },
     {
-      "question": "ouvrir une collection Bruno dans VSCode, comment voir ses fichiers ?",
+      "question": "comment mettre en place une API FastAPI d'exemple à tester avec Bruno ?",
+      "anchor": "installation"
+    },
+    {
+      "question": "comment ouvrir un projet Bruno dans VSCode pour voir la structure de sa collection ?",
       "anchor": "opening-the-project-with-vscode"
     },
     {
-      "question": "comment exécuter des requêtes Bruno depuis la ligne de commande avec Docker ?",
+      "question": "comment lancer une collection Bruno en ligne de commande avec Docker ?",
       "anchor": "running-requests-from-the-command-line"
     },
     {
-      "question": "pourquoi mon container Bruno ne peut pas joindre l'API sur mon host ?",
-      "anchor": "running-requests-from-the-command-line"
+      "question": "pourquoi localhost ne fonctionne pas depuis la CLI Bruno dans Docker ?",
+      "anchor": "under-the-hood-skip-this-if-you-just-want-to-use-it"
     },
     {
-      "question": "quelle est l'image Docker officielle de Bruno CLI ?",
-      "anchor": "running-requests-from-the-command-line"
-    },
-    {
-      "question": "comment ajouter des assertions dans Bruno pour valider mes tests ?",
+      "question": "comment ajouter des assertions pour valider mes tests dans Bruno ?",
       "anchor": "adding-some-assertions"
-    },
-    {
-      "question": "Bruno stocke-t-il les collections en fichiers texte dans le repo, contrairement à Postman ?",
-      "anchor": "why-it-works"
     }
   ]
 }
