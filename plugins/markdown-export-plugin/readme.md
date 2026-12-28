@@ -71,6 +71,9 @@ also converts Docusaurus's `:::tip Free text title` shorthand into
   page and on the flat `.md` mirror.
 - **`DownloadButton`/`Image` via `require("./x").default`**: same
   fingerprinting problem — the file name is named in the output, not linked.
+- **`ConfigGenerator`** is exported as the config it generates with the form's
+  default values. The template must be an inline string or imported from a
+  relative path; otherwise the block is left out and the build prints a warning.
 - **`remark-directive`'s bare `:word` syntax is a known false-positive trap**
   on ordinary prose (`user_id:group_id`, `image:latest`, `github.com:user`).
   `degrade.cjs` reconstructs the exact original characters from the source

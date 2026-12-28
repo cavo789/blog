@@ -13,46 +13,6 @@ import {
 import Handlebars from "handlebars/dist/cjs/handlebars";
 import clsx from "clsx";
 
-// Generic utility helpers — not domain-specific.
-Handlebars.registerHelper("lower", (str: unknown) =>
-  typeof str === "string" ? str.toLowerCase() : "",
-);
-
-// globLookup value list patternKey valueKey fallback
-// Scans `list` for the first entry whose `patternKey` field (a glob: * = any chars, ? = one char)
-// matches `value`. Returns that entry's `valueKey` field, or `fallback` if nothing matches.
-Handlebars.registerHelper(
-  "globLookup",
-  (
-    value: unknown,
-    list: unknown,
-    patternKey: unknown,
-    valueKey: unknown,
-    fallback: unknown,
-  ) => {
-    const fb = typeof fallback === "string" ? fallback : "";
-    if (typeof value !== "string" || !Array.isArray(list)) return fb;
-    const pk = typeof patternKey === "string" ? patternKey : "pattern";
-    const vk = typeof valueKey === "string" ? valueKey : "value";
-    for (const entry of list) {
-      if (typeof entry !== "object" || entry === null) continue;
-      const row = entry as Record<string, string>;
-      const pattern = row[pk];
-      if (!pattern) continue;
-      const re = new RegExp(
-        "^" +
-          pattern
-            .replace(/[.+^${}()|[\]\\]/g, "\\$&")
-            .replace(/\*/g, ".*")
-            .replace(/\?/g, ".") +
-          "$",
-        "i",
-      );
-      if (re.test(value)) return row[vk] ?? fb;
-    }
-    return fb;
-  },
-);
 import IconCopy from "@theme/Icon/Copy";
 import IconSuccess from "@theme/Icon/Success";
 import Translate, { translate } from "@docusaurus/Translate";
@@ -62,7 +22,10 @@ import {
   getSnapshot,
   getServerSnapshot,
 } from "@site/src/components/Vars/store";
+import { registerHelpers } from "./helpers.mjs";
 import styles from "./styles.module.css";
+
+registerHelpers(Handlebars);
 
 // --- Public types ---
 

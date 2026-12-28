@@ -65,6 +65,11 @@ const {
   admonitionTitleToDirectiveLabel,
 } = require("@docusaurus/utils");
 const { resolveSourcePath } = require("../remark-snippet-loader/index.cjs");
+// Same build and same helpers as the live <ConfigGenerator>, see renderConfigTemplate().
+const Handlebars = require("handlebars/dist/cjs/handlebars").default;
+const { registerHelpers } = require("../../src/components/ConfigGenerator/helpers.mjs");
+
+registerHelpers(Handlebars);
 
 // `:::tip Title text` (Docusaurus's own admonition syntax — 7 articles use it)
 // needs one more thing standard remark-directive doesn't provide on its own: an AST
@@ -285,6 +290,68 @@ function getAttrs(node) {
 }
 
 // ---------------------------------------------------------------------------
+// <ConfigGenerator> — the page shows a form and the config it generates. The mirror
+// keeps the config, rendered with the form's default values, as every
+// `%%name=default%%` marker is.
+// ---------------------------------------------------------------------------
+
+// `import { a as b } from "./x.js"` → Map { b → { source: "./x.js", exportName: "a" } }
+function collectImports(tree) {
+  const imports = new Map();
+  for (const node of tree.children || []) {
+    if (node.type !== "mdxjsEsm") continue;
+    for (const statement of node.data?.estree?.body || []) {
+      if (statement.type !== "ImportDeclaration") continue;
+      for (const specifier of statement.specifiers) {
+        imports.set(specifier.local.name, {
+          source: statement.source.value,
+          exportName: specifier.imported?.name ?? "default",
+        });
+      }
+    }
+  }
+  return imports;
+}
+
+// A template is either an inline string or, in practice, an identifier imported from a
+// file next to the article (precompiled, for CSP reasons).
+function resolveTemplate(node, ctx) {
+  const attr = (node.attributes || []).find((a) => a.name === "template");
+  const expression = attr?.value?.data?.estree?.body?.[0]?.expression;
+  if (expression?.type !== "Identifier") return attr && degradeAttrValue(attr);
+
+  const imported = ctx.imports.get(expression.name);
+  if (!imported?.source.startsWith(".")) return undefined;
+  const file = resolveSourcePath(imported.source, ctx.currentFileDir, ctx.projectRoot);
+  return require(file)[imported.exportName];
+}
+
+// Mirrors buildLocalInitial() in src/components/ConfigGenerator/index.tsx.
+function defaultConfigValues(attrs) {
+  const values = {};
+  for (const field of attrs.globalFields || []) values[field.name] = field.default;
+  for (const field of attrs.fields || []) {
+    values[field.name] =
+      field.type === "list"
+        ? (field.defaultRows ?? [
+            Object.fromEntries(field.fields.map((f) => [f.name, f.default ?? ""])),
+          ])
+        : (field.default ?? "");
+  }
+  return values;
+}
+
+function renderConfigTemplate(node, ctx) {
+  const template = resolveTemplate(node, ctx);
+  if (!template) throw new Error("its template cannot be resolved");
+  const render =
+    typeof template === "string"
+      ? Handlebars.compile(template, { noEscape: true })
+      : Handlebars.template(template);
+  return render(defaultConfigValues(getAttrs(node)));
+}
+
+// ---------------------------------------------------------------------------
 // mdast → plain text (used only where a component needs flat text: Terminal's
 // children, Prerequisite already gets its text from attrs). Block siblings
 // (paragraphs) join on "\n"; a node's own children concatenate directly —
@@ -482,7 +549,40 @@ const COMPONENT_RULES = {
     return [{ type: "inlineCode", value: mdastToText(node.children) }];
   },
 
+  ConfigGenerator(node, ctx) {
+    const attrs = getAttrs(node);
+    const title = typeof attrs.title === "string" ? attrs.title : "Generated config";
+    let config;
+    try {
+      config = renderConfigTemplate(node, ctx);
+    } catch (err) {
+      // Never fail the export, but never lose the config silently either.
+      console.warn(
+        `[markdown-export] <ConfigGenerator> left out of the mirror (${ctx.currentFileDir}): ${err.message}`,
+      );
+      return [];
+    }
+    return [
+      paragraph([strongParsed(title), textNode(" (output with the default values):")]),
+      codeBlock(config, ""),
+    ];
+  },
+
   // --- Wrappers whose children already carry the content ------------------
+  // Tabs are flattened one after the other, so each one needs its label: without it
+  // the zsh and bash variants read as the same steps repeated twice.
+  Tabs(node) {
+    return node.children || [];
+  },
+  TabItem(node) {
+    const attrs = getAttrs(node);
+    const label = attrs.label || attrs.value;
+    return [
+      ...(typeof label === "string" ? [paragraph([strongText(`Option: ${label}`)])] : []),
+      ...(node.children || []),
+    ];
+  },
+
   TLDR(node) {
     return [paragraph([strongText("TL;DR")]), ...(node.children || [])];
   },
@@ -962,6 +1062,7 @@ async function mdxToMarkdown(rawSource, { currentFileDir, projectRoot = process.
     projectRoot,
     rawSource: preprocessed,
     unknownComponents: new Set(),
+    imports: collectImports(tree),
   };
   tree.children = transformChildren(tree.children, ctx);
 
