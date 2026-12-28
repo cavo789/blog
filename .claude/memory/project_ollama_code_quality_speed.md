@@ -39,5 +39,13 @@ FR — new A 4.23 vs the **old** code-quality sidecars (qwen3.5-moe 36B, 140-180
 whose translation hash was unchanged: same quality, 5× faster. Only 1 EN sidecar was ever reviewed.
 Caveat: `pastDurations()` keys on the model *tag*, so the old 150 s timings still skew the FR ETA.
 
+**Update 2026-12-28 (muse-glimmer, blind, 8 FR + 6 EN posts, one run per level):** FR xhigh 81 s
+3.94/5, medium 16 s 3.88, low 6 s 3.69 (drifts to bare keywords); EN xhigh 68 s, headings covered
+82 %, medium 13 s 73 %, low 6 s 73 %. Decision: FR = `think: "medium"`, EN = default (xhigh). New prompt
+rule "never put the answer in the question": questions containing a command or value went from
+13-14 % to 0 %, same heading coverage. The author's criterion: natural wording for the visitor
+first; faster is refused if quality drops. The sidecars generated before that date keep the old
+wording until regenerated.
+
 **Why:** avoids re-benching; records that speed modes cost real quality in French.
-**How to apply:** budget ~45 s × article count (~30 s was the previous model). Raw outputs were in a session scratchpad (gone). Related: [[project-anythingllm-instance]], [[feedback-quality-over-speed]]
+**How to apply:** budget ~20 s × article count in FR, ~55-70 s in EN. Raw outputs were in a session scratchpad (gone). Related: [[project-anythingllm-instance]], [[feedback-quality-over-speed]]

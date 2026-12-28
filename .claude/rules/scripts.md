@@ -91,7 +91,9 @@ paths:
   `code-quality` (muse-glimmer-1.5:30b since 2026-12-23, thinking, ≈ 45 s/article) for both
   locales — the tier was chosen, on the previous model (qwen3.8:27b, ≈ 30-36 s), by a blind
   bench on 2026-09-23 over `code-fast`, `think: false` and `task-tiny` (which collapses on long
-  articles).
+  articles). Since 2026-12-28 French sends `think: "medium"` (≈ 15-25 s, same quality), English
+  keeps the model's default level (`medium` covered fewer headings). The prompt forbids giving the
+  answer in the question ("change the default shell", never "… with chsh -s /usr/bin/zsh").
 - `lib/cheatsheet-hint.mjs` — every "fix it with…" line a script prints goes through its `cmd()`,
   so the hint names the cheatsheet function (`questions --force <file>`) rather than the yarn
   script underneath it. It falls back to `yarn <script>` when no **exactly equivalent** function

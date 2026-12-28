@@ -75,13 +75,20 @@ const MIN_VALID_QUESTIONS = 5;
 // otherwise drifts back to English whenever the article quotes English commands or titles.
 //
 // `model` stays per locale so one language can diverge again; today both use the default.
+// `think` is the reasoning level sent to Ollama; `undefined` leaves the model its default (xhigh on
+// muse-glimmer). French uses "medium": blind comparison of 2026-12-28 on 8 articles, 16 s against
+// 81 s, same grade (3.88 and 3.94 /5) and same heading coverage (77 % and 79 %). "low" graded worse
+// (3.69). English keeps the default: there, "medium" covered fewer headings (73 % against 82 %).
+// Compare again whenever the `code-quality` model changes.
+//
 // French was on code-quality first: on the Docling pilot (2026-09-17), task-tiny shifted the
 // heading index by one on 5 of 12 questions, while code-quality mapped all 10 correctly.
 const LANGUAGES = {
-  en: { name: "English", extra: "", model: OLLAMA_MODEL },
+  en: { name: "English", extra: "", model: OLLAMA_MODEL, think: undefined },
   fr: {
     name: "French",
     model: OLLAMA_MODEL,
+    think: "medium",
     extra: `
 - Write every question in natural French, the way a French-speaking developer would type it
   (tutoiement or impersonal phrasing, never a word-for-word translation of English).
@@ -96,7 +103,9 @@ const LANGUAGES = {
   for the product the article is about, never for a tool it merely uses or assumes is already
   there (no "installer Docker" in an article about Docker volumes).
 - One action per question: never chain several verbs, and never add a question about an action
-  the article does not cover just to place a verb.`,
+  the article does not cover just to place a verb.
+- Same rule in French: "changer de shell par défaut", not "changer de shell par défaut avec
+  chsh -s /usr/bin/zsh".`,
   },
 };
 
@@ -121,7 +130,12 @@ Rules:
 - Every question must be meaningfully different from every other one — no two questions may
   ask the same thing with swapped words (e.g. "convert CSV to Markdown" and "convert Markdown
   to CSV" are different; "how to convert CSV to Markdown" and "convert CSV to Markdown" are
-  NOT — pick one).`;
+  NOT — pick one).
+- Write what the reader types BEFORE knowing the answer. Never put in the question the command,
+  flag, path, variable or value that the article gives as the solution: "change the default
+  shell", not "change the default shell with chsh -s /usr/bin/zsh". Naming the product is fine,
+  and so is a command when the question is about that command itself ("what does docker compose
+  up -d do").`;
 
 const RESPONSE_SCHEMA = {
   type: "object",
@@ -217,7 +231,7 @@ ${boundedProse}
 Write the search questions now.`;
 }
 
-async function callOllama(userPrompt, locale, model) {
+async function callOllama(userPrompt, locale, { model, think }) {
   let res;
   try {
     res = await fetch(`${OLLAMA_URL}/api/chat`, {
@@ -226,6 +240,8 @@ async function callOllama(userPrompt, locale, model) {
       body: JSON.stringify({
         model,
         stream: false,
+        // Dropped by JSON.stringify when undefined, so the model's own default applies.
+        think,
         format: RESPONSE_SCHEMA,
         options: { temperature: 0.4 },
         messages: [
@@ -366,15 +382,16 @@ export async function generateQuestions(
     prose,
   });
 
-  const model = LANGUAGES[locale].model;
+  const { model, think } = LANGUAGES[locale];
   const startedAt = Date.now();
-  const modelRaw = await callOllama(userPrompt, locale, model);
+  const modelRaw = await callOllama(userPrompt, locale, { model, think });
   const questions = toValidatedQuestions(modelRaw, headings);
   const durationMs = Date.now() - startedAt;
 
   const result = {
     version: 1,
     model,
+    ...(think ? { think } : {}),
     generated: new Date().toISOString(),
     // Read back by pastDurations() to estimate how long the next bulk run will take.
     durationMs,
@@ -422,10 +439,11 @@ function resolveTranslated(articleFile, locale) {
 // ── Timing ───────────────────────────────────────────────────────────────────
 
 /**
- * Past generation times for `model`, read back from the `durationMs` each sidecar records.
+ * Past generation times for `model` at the `think` level, read back from the `durationMs` each
+ * sidecar records: the level changes the time by a factor of 5, so the two never mix.
  * Sidecars written before that field existed, or before TIMINGS_VALID_SINCE, simply don't count.
  */
-function pastDurations(model) {
+function pastDurations(model, think) {
   const durations = [];
   for (const root of ["blog", "i18n"]) {
     const dir = path.join(projectRoot, root);
@@ -436,6 +454,7 @@ function pastDurations(model) {
         const sidecar = JSON.parse(fs.readFileSync(path.join(dir, rel), "utf-8"));
         if (
           sidecar.model === model &&
+          sidecar.think === think &&
           Number.isFinite(sidecar.durationMs) &&
           sidecar.generated >= TIMINGS_VALID_SINCE
         ) {
@@ -489,8 +508,8 @@ async function runLocalizedBulk({ locale, force, limit, dryRun, pause }) {
   );
 
   // A full run on code-quality takes hours — say so before it starts, not after.
-  const model = LANGUAGES[locale]?.model;
-  const history = model ? pastDurations(model) : [];
+  const { model, think } = LANGUAGES[locale] ?? {};
+  const history = model ? pastDurations(model, think) : [];
   if (model && targets.length > 0) {
     console.log(
       history.length > 0
