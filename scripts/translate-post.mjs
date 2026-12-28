@@ -3,7 +3,10 @@
  * Translate one blog article from English to French.
  *
  * Usage:
- *   node scripts/translate-post.mjs <blog/YYYY/MM/DD/slug/index.md> [--force] [--model <id>]
+ *   node scripts/translate-post.mjs <blog/YYYY/MM/DD/slug[/index.md]> [--force] [--model <id>]
+ *
+ * The article's folder works as well as its index file. A folder holding several articles is
+ * refused: that is the job of the `translate` shell function, which quotes the cost first.
  *
  * Writes i18n/fr/docusaurus-plugin-content-blog/<rel>/index.md plus a
  * <file>.translation.json sidecar carrying the translatable-content hash and the English source
@@ -67,6 +70,22 @@ function parseArgs(argv) {
     else positional.push(argv[i]);
   }
   return { sourcePath: positional[0], force, model, locale, thinking, repair };
+}
+
+/**
+ * The article file behind `sourcePath`: itself, or the index.md/index.mdx directly inside it when
+ * it is a folder. Never searches deeper — a month folder must not start a paid batch from here.
+ *
+ * @returns {string|null} null when the folder is not an article folder.
+ */
+function resolveArticleFile(sourcePath) {
+  if (!fs.statSync(path.resolve(projectRoot, sourcePath)).isDirectory())
+    return sourcePath;
+
+  const name = ["index.md", "index.mdx"].find((candidate) =>
+    fs.existsSync(path.resolve(projectRoot, sourcePath, candidate)),
+  );
+  return name ? path.join(sourcePath, name) : null;
 }
 
 /** blog/2026/09/14/slug/index.md -> i18n/fr/docusaurus-plugin-content-blog/2026/09/14/slug/index.md */
@@ -157,22 +176,36 @@ failure than the problem you are fixing.`
 }
 
 async function main() {
-  const { sourcePath, force, model, locale, thinking, repair } = parseArgs(
-    process.argv.slice(2),
-  );
+  const {
+    sourcePath: requestedPath,
+    force,
+    model,
+    locale,
+    thinking,
+    repair,
+  } = parseArgs(process.argv.slice(2));
 
-  if (!sourcePath) {
+  if (!requestedPath) {
     console.error(
-      "Usage: node scripts/translate-post.mjs <blog/.../index.md> [--force] [--model <id>]",
+      "Usage: node scripts/translate-post.mjs <blog/.../slug[/index.md]> [--force] [--model <id>]",
     );
     process.exit(1);
   }
 
-  const absoluteSource = path.resolve(projectRoot, sourcePath);
-  if (!fs.existsSync(absoluteSource)) {
-    console.error(`Source not found: ${sourcePath}`);
+  if (!fs.existsSync(path.resolve(projectRoot, requestedPath))) {
+    console.error(`Source not found: ${requestedPath}`);
     process.exit(1);
   }
+
+  const sourcePath = resolveArticleFile(requestedPath);
+  if (!sourcePath) {
+    console.error(
+      `No index.md or index.mdx directly in ${requestedPath}. This script translates one ` +
+        `article; for a whole folder, use the shell function: translate ${requestedPath}`,
+    );
+    process.exit(1);
+  }
+  const absoluteSource = path.resolve(projectRoot, sourcePath);
 
   const target = targetPathFor(sourcePath, locale);
   const sidecar = `${target}.translation.json`;
