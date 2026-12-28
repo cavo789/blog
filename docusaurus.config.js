@@ -1,6 +1,8 @@
 // @ts-check
 // `@type` JSDoc annotations allow editor autocompletion and type checking
-// (when paired with `@ts-check`).
+// (when paired with `@ts-check`). The nested blocks use `@satisfies` instead: an inline `@type`
+// on a parenthesized object is a cast, which lets a misspelled key through. This gives the same
+// checks as a `docusaurus.config.ts`, in a file that readers can still copy into a JS project.
 // There are various equivalent ways to declare your Docusaurus config.
 // See: https://docusaurus.io/docs/api/docusaurus-config
 
@@ -103,6 +105,19 @@ function localizedAlternates({ path, type, title }) {
 }
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+
+/**
+ * The preset's `ThemeConfig` accepts any top-level key (`[key: string]: unknown`), so a typo such
+ * as `colorModee` type-checks even in a `.ts` config. This keeps only the declared keys and adds
+ * those of our plugins: a new plugin that reads `themeConfig` needs its key declared here.
+ *
+ * @typedef {import('@docusaurus/preset-classic').ThemeConfig} PresetThemeConfig
+ * @typedef {{ [K in keyof PresetThemeConfig as string extends K ? never : K]: PresetThemeConfig[K] }} KnownThemeConfig
+ * @typedef {{ selector?: string, background?: { light?: string, dark?: string }, config?: object }} ZoomConfig
+ *   docusaurus-plugin-image-zoom
+ * @typedef {import('@docusaurus/theme-mermaid').UserThemeConfig} MermaidThemeConfig
+ * @typedef {KnownThemeConfig & MermaidThemeConfig & { zoom?: ZoomConfig }} StrictThemeConfig
+ */
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -232,7 +247,7 @@ const config = {
   presets: [
     [
       "classic",
-      /** @type {import('@docusaurus/preset-classic').Options} */
+      /** @satisfies {import('@docusaurus/preset-classic').Options} */
       ({
         docs: false,
         blog: {
@@ -698,7 +713,7 @@ const config = {
     },
   ],
   themeConfig:
-    /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
+    /** @satisfies {StrictThemeConfig} */
     ({
       // Replace with your project's social card
       image: "img/social-card.jpg",
@@ -728,7 +743,16 @@ const config = {
         items: [
           // Dev-only: visible only when NODE_ENV !== "production" (i.e. on yarn start).
           // Never renders in the production build — no navbar entry, no /drafts/ route.
-          ...(isProd ? [] : [{ to: "/drafts", label: "Drafts", position: "left" }]),
+          // `@type {const}`: without it `position` widens to `string` and fails the check.
+          ...(isProd
+            ? []
+            : [
+                {
+                  to: "/drafts",
+                  label: "Drafts",
+                  position: /** @type {const} */ ("left"),
+                },
+              ]),
           // `to` rather than `href`: Docusaurus only marks an item active
           // (.navbar__link--active) when it is declared with `to`.
           //

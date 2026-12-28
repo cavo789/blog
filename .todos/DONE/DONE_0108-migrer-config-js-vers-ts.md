@@ -166,3 +166,13 @@ entamer avant que la migration TSX des composants (`0106`) ait stabilisé la sta
   lecteur resté en `.js`.
 - `yarn start` et `yarn build` produisent un site identique à l'actuel (diff `build/` vide
   hors horodatages).
+
+## Conclusion (2026-12-28)
+
+**JSDoc `@satisfies` suffit : pas de renommage, aucun article touché.** Dix configs contenant une
+faute volontaire ont été vérifiées en trois variantes : `@satisfies` détecte exactement les mêmes
+fautes que `.ts`, alors que l'ancien `@type` laissait passer toute clé inconnue des blocs imbriqués.
+
+Ni l'un ni l'autre ne détecte une clé inconnue au premier niveau de `themeConfig` : le type de
+Docusaurus y accepte n'importe quelle clé. D'où le type fermé `StrictThemeConfig` dans la config ;
+un nouveau plugin qui lit `themeConfig` doit y déclarer sa clé.
