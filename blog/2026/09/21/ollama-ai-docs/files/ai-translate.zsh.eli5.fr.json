@@ -1,25 +1,22 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-23T21:48:23.288Z",
+  "generated": "2026-12-30T18:38:14.597Z",
   "source": "ai-translate.zsh",
-  "sourceHash": "992d44d10b58da0de755d0d0cf1ed72b6b60d371",
+  "sourceHash": "a3269c78a50696820c958df138aac935055b66ef",
   "lang": "bash",
   "textLang": "fr",
-  "summary": "Cette fonction traduit un document dans une langue spécifiée (français par défaut) en utilisant un modèle IA local. Elle extrait d'abord le texte du fichier (supportant PDF, DOCX, PPTX, XLSX, HTML ou fichiers texte brut), puis envoie ce contenu à Ollama avec une invite structurée pour préserver la mise en forme Markdown.",
+  "summary": "Ce script définit la commande ai-translate qui traduit des documents, des fichiers ou du texte saisi dans une langue donnée (français par défaut) en utilisant un modèle IA local via Ollama. Le script gère plusieurs formats de fichiers, préserve la structure Markdown, et peut traiter l'entrée standard ou des arguments en ligne de commande.",
   "explanations": {
-    "58": "La syntaxe ${2:-French} signifie : utilise le deuxième argument si fourni, sinon utilise \"French\" comme valeur par défaut.",
-    "71": "La fonction _ai_extract_text convertit le document dans son format original (PDF, DOCX, etc.) en texte brut qu'on peut envoyer au modèle IA.",
-    "77": "_ollama_query envoie le texte d'invite au modèle IA local installé sur la machine et retourne la traduction."
-  },
-  "judge": {
-    "promptVersion": 1,
-    "model": "code-quality:latest",
-    "judged": "2026-12-27T22:44:45.164Z",
-    "hash": "26a701a3ac89f2be5d23395758a19cfdcb7248d6",
-    "summary": {
-      "verdict": "ok"
-    },
-    "explanations": {}
+    "5": "AI_COMMANDS[translate] stocke la description courte de la commande pour l'affichage dans l'aide générale du système.",
+    "6": "AI_PARAMS[translate] énumère les paramètres attendus de la commande pour validation ou documentation automatique.",
+    "20": "Le test [[ \"$1\" == short ]] vérifie si l'appelant a passé l'argument \"short\" pour afficher une aide brève au lieu du texte complet.",
+    "67": "Cette ligne utilise l'expansion de paramètre ${2:-${OLLAMA_TRANSLATE_LANG:-French}} pour construire la langue de destination : prioriser l'argument 2, puis la variable OLLAMA_TRANSLATE_LANG, sinon par défaut French.",
+    "71": "Le test [[ -f \"$1\" ]] vérifie que $1 est un fichier régulier existant. Ce test passe en premier : dans un script, l'entrée standard n'est pas un terminal, même quand rien n'est transmis par un pipe.",
+    "73": "Cette condition combine deux tests : vérifier qu'il n'y a pas d'espace (ce qui indiquerait du texte brut) ET que la chaîne en minuscules finit par une extension de fichier reconnue, pour détecter les noms de fichier mal orthographiés.",
+    "77": "[[ ! -t 0 ]] teste si l'entrée standard n'est pas un terminal, c'est-à-dire si du texte est en train d'être piped depuis une autre commande.",
+    "78": "Quand du texte est piped, le premier argument devient la langue plutôt que le texte à traduire, puisque le texte vient de l'entrée standard.",
+    "79": "cat lit l'intégralité de l'entrée standard et l'assigne à text.",
+    "95": "Cette ligne remplace OLLAMA_MODEL avant d'appeler _ollama_query : d'abord utiliser OLLAMA_TRANSLATE_MODEL s'il est défini, sinon OLLAMA_MODEL, sinon par défaut code-quality qui est un modèle polyvalent plutôt que orienté code."
   }
 }

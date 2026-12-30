@@ -1,26 +1,23 @@
 {
   "version": 1,
   "model": "claude-haiku-4-5-20251001",
-  "generated": "2026-12-23T21:48:19.334Z",
+  "generated": "2026-12-30T18:38:06.963Z",
   "source": "ai-translate.zsh",
-  "sourceHash": "992d44d10b58da0de755d0d0cf1ed72b6b60d371",
+  "sourceHash": "a3269c78a50696820c958df138aac935055b66ef",
   "lang": "bash",
   "textLang": "en",
-  "summary": "This function translates documents into a specified language (French by default) by extracting the text content and sending it to a local AI model with instructions to preserve formatting. It supports multiple file formats like PDFs and Word documents through a helper function, and handles errors if the file doesn't exist.",
+  "summary": "This is a translation command that takes a file or text input and translates it into a specified language (defaulting to French) using a local AI model called Ollama. It handles multiple file formats like PDFs and Word documents by converting them to text first, preserves Markdown formatting, and can also translate piped input from other commands.",
   "explanations": {
-    "58": "The ${2:-French} syntax means 'use the second argument if provided, otherwise default to French'.",
-    "71": "This calls a helper function to extract plain text from the file (whether it's a PDF, Word doc, or plain text), and returns early if extraction fails.",
-    "73": "This builds the instruction string that will be sent to the AI model; it includes the target language and specific directions to keep formatting intact.",
-    "77": "_ollama_query sends the prompt to the local AI model and prints the translated result."
-  },
-  "judge": {
-    "promptVersion": 1,
-    "model": "code-quality:latest",
-    "judged": "2026-12-27T22:44:47.872Z",
-    "hash": "1a7b6c23e170518a31264017af185397b62e0638",
-    "summary": {
-      "verdict": "ok"
-    },
-    "explanations": {}
+    "5": "This registers the translate command in a global array so the AI system knows it exists and can show it in help text.",
+    "6": "This registers the expected parameter names for this command so the system can parse arguments correctly.",
+    "20": "The [[ ]] is a bash test operator; this checks if the first argument equals the string 'short' to decide whether to print just the basic help or the full help text.",
+    "67": "This sets the language variable with a fallback chain: use the second argument if provided, otherwise use the OLLAMA_TRANSLATE_LANG environment variable, otherwise default to 'French'. The :- syntax means 'use this if the previous one is empty'.",
+    "71": "The -f test checks if the first argument is an actual file that exists on the filesystem.",
+    "73": "This checks if the input looks like a filename with an extension but isn't actually a file; it prevents someone from accidentally translating a typo like 'reprot.pdf' as if it were English text.",
+    "77": "[[ ! -t 0 ]] checks if standard input is NOT a terminal—meaning data is being piped in from another command.",
+    "78": "When input is piped in, the first argument becomes the language instead of the text, and we read the actual text from the pipe using cat.",
+    "84": "This safety check ensures we have something to translate; if text is empty, we show the help message and exit with an error code.",
+    "89": "This builds the actual instruction string we'll send to the AI model, including the target language and the text to translate, with specific instructions to preserve formatting.",
+    "95": "This temporarily sets the OLLAMA_MODEL variable before calling the query function, allowing this command to use a different AI model than other commands if the user set OLLAMA_TRANSLATE_MODEL."
   }
 }

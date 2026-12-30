@@ -1,4 +1,4 @@
-% ai-translate "Le déploiement en production a échoué à 14h32. Toutes les instances ont été restaurées automatiquement vers la version précédente. L'équipe SRE analyse les journaux."
+$ ai-translate "Le déploiement en production a échoué à 14h32. Toutes les instances ont été restaurées automatiquement vers la version précédente. L'équipe SRE analyse les journaux." English
 
 💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
      false, low   fast, for everyday use (default: false)

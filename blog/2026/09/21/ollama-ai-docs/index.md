@@ -10,6 +10,9 @@ description: "Two zsh functions that translate or summarize a Word, PDF, PowerPo
 language: en
 ai_assisted: true
 series: "Ollama daily use"
+updates:
+  - date: 2026-12-30
+    note: "ai-translate now also translates a quoted sentence or piped output. It uses code-quality by default instead of code-fast; OLLAMA_TRANSLATE_MODEL and OLLAMA_TRANSLATE_LANG change its model and default language."
 ---
 
 ![ai-translate & ai-summarize: Confidential Documents, Handled 100% Locally](/img/v2/ai_doc.webp)
@@ -17,7 +20,7 @@ series: "Ollama daily use"
 <!-- cspell:ignoreCase ai-test ai-commit ai-translate ai-summarize qwen ollama docling zshrc -->
 
 <TLDR>
-This article adds `ai-translate` and `ai-summarize` to the "Ollama daily use" series. Both accept a `.pdf`, `.docx`, `.pptx`, `.xlsx` or `.html` file — extracted to Markdown by [Docling](/blog/docling) — or a plain `.md`/`.txt` file directly, then hand the text to the local Ollama model to translate or condense into bullet points. The entire round trip stays on your machine: no cloud translation API, no document upload anywhere, which is precisely the point for a contract, an HR document, or anything else you'd think twice about pasting into Google Translate.
+This article adds `ai-translate` and `ai-summarize` to the "Ollama daily use" series. Both accept a `.pdf`, `.docx`, `.pptx`, `.xlsx` or `.html` file — extracted to Markdown by [Docling](/blog/docling) — or a plain `.md`/`.txt` file directly (`ai-translate` also takes a quoted sentence or piped output), then hand the text to the local Ollama model to translate or condense into bullet points. The entire round trip stays on your machine: no cloud translation API, no document upload anywhere, which is precisely the point for a contract, an HR document, or anything else you'd think twice about pasting into Google Translate.
 </TLDR>
 
 I work in an office where a `.docx` lands in my inbox in Dutch, English or French. For a lot of good reasons, I sometimes need to translate from one language to another.
@@ -41,6 +44,16 @@ That's a fictional service agreement, converted from `.docx` and translated into
 Same document, so you can try it yourself before adapting either function to your own files:
 
 <DownloadButton file={require("./files/contract.docx").default} label="contract.docx — the source document" title="Download the fictional service agreement used in this demo" />
+
+## Demo — a Sentence or Piped Output
+
+Not everything worth translating is a document. A quoted sentence works too, with the target language after it:
+
+<Terminal source="./files/terminal_translate_text.txt" typewriter />
+
+So does the output of any other command. Here, a French commit history made readable for an English-speaking reviewer:
+
+<Terminal source="./files/terminal_translate_pipe.txt" typewriter />
 
 ## Demo — ai-summarize
 
@@ -70,7 +83,15 @@ If you already have a `.md` or `.txt` file, `_ai_extract_text` just `cat`s it �
 
 <Snippet filename="~/.zsh/fns/ai-translate.zsh" source="./files/ai-translate.zsh" defaultOpen={true} />
 
-Extract, then ask the model to translate into whatever language you pass as the second argument (French by default — the language I need most often), with an explicit instruction to preserve the Markdown structure so headings, lists, and tables survive the round trip instead of collapsing into a wall of text.
+The function accepts three kinds of input: a file, which goes through the extraction above, the output of another command, or a quoted sentence. A name that looks like a file but doesn't exist stops with `file not found` instead of being translated.
+
+It then asks the model to translate into whatever language you pass last (French by default — the language I need most often), with an explicit instruction to preserve the Markdown structure so headings, lists, and tables survive the round trip instead of collapsing into a wall of text.
+
+Write the language in full, `Dutch` rather than `nl`. If French isn't your usual target, change the default in `~/.zshrc`:
+
+```zsh title="~/.zshrc"
+export OLLAMA_TRANSLATE_LANG=English
+```
 
 ## ai-summarize
 
@@ -88,6 +109,12 @@ The model and its reasoning effort are set once for the whole series. `OLLAMA_MO
 
 ```bash
 OLLAMA_THINK=xhigh ai-summarize contract.docx
+```
+
+`ai-translate` is the exception: it uses `code-quality` when `OLLAMA_MODEL` is unset, because `code-fast` is trained for code and makes more mistakes on prose. `OLLAMA_TRANSLATE_MODEL` changes the model for translations only, and wins over `OLLAMA_MODEL`. If you have only created `code-fast` so far, set it to that name — otherwise Ollama answers `model 'code-quality' not found`:
+
+```bash
+OLLAMA_TRANSLATE_MODEL=code-fast ai-translate contract.docx Dutch
 ```
 
 <AlertBox variant="tip" title="Docling and Ollama don't have to be on the same machine">
@@ -123,6 +150,7 @@ flowchart TD
     { content: "**Shared extraction** — `_ai_extract_text` in `_ai-docs.zsh`, reused by both functions" },
     { content: "**Docling for office formats** — `.pdf`/`.docx`/`.pptx`/`.xlsx`/`.html` go through `docling-convert` first" },
     { content: "**Markdown/text skip conversion** — `.md`/`.txt` files are read directly" },
+    { content: "**Sentences and pipes too** — `ai-translate \"some text\" English`, or `git log -3 | ai-translate English`" },
     { content: "**Nothing leaves the machine** — extraction and translation/summary both run locally, end to end" },
     { content: "**Registers into `ai`** — reachable as `ai translate` and `ai summarize`" }
   ]}

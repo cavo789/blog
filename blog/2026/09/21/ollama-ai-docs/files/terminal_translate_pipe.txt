@@ -1,11 +1,11 @@
-% git log --oneline -5
+$ git log --oneline -5
 a4f2b31 (HEAD -> main) fix: ne pas relancer la conversion si .md existe déjà
 7c9e1d8 feat: ajouter la détection de la langue source
 2d8a0f5 chore: mettre à jour les dépendances docling
 b1c3e90 fix: corriger l'encodage UTF-8 dans les titres générés
 f0d2a18 docs: documenter les variables d'env OLLAMA_*
 
-% git log --oneline -5 | ai-translate
+$ git log --oneline -5 | ai-translate English
 
 💡 Reasoning: false (model: code-quality). Set it with OLLAMA_THINK:
      false, low   fast, for everyday use (default: false)
