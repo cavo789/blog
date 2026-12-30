@@ -1,49 +1,53 @@
 {
   "version": 1,
   "model": "code-quality:latest",
-  "generated": "2026-12-28T13:49:38.707Z",
-  "durationMs": 58358,
+  "generated": "2026-12-30T18:43:16.474Z",
+  "durationMs": 55808,
   "source": "index.md",
-  "sourceHash": "ddb22faa205cf0141f6d2db881e084daabc84487",
+  "sourceHash": "b6cf52325c3d928d97ef2dc8f80106623bb361cc",
   "questions": [
     {
-      "question": "How can I translate a confidential contract locally without uploading it to a cloud translation service?",
+      "question": "locally translate and summarize confidential Word, PDF, PowerPoint and Excel documents with Ollama without uploading them anywhere",
       "anchor": ""
     },
     {
-      "question": "Can I try ai-translate on the same fictional service agreement used in the demo before adapting it to my own files?",
+      "question": "How do I translate a Word service agreement into Dutch while keeping all headings and bold terms intact?",
       "anchor": "demo--ai-translate"
     },
     {
-      "question": "ai-summarize demo condensing a contract into bullet points on deadlines, payment terms and the termination clause",
+      "question": "translate a single quoted sentence with ai-translate",
+      "anchor": "demo--a-sentence-or-piped-output"
+    },
+    {
+      "question": "Can ai-translate translate git log output instead of a file, so French commit messages are readable for an English-speaking reviewer?",
+      "anchor": "demo--a-sentence-or-piped-output"
+    },
+    {
+      "question": "How can I use ai-summarize to condense a long contract into a few bullet points covering deadlines, payment terms and the termination clause?",
       "anchor": "demo--ai-summarize"
     },
     {
-      "question": "Docling extraction failing with an absolute path outside the current directory?",
+      "question": "How to extract text from PDF, Word, PowerPoint and Excel files locally into Markdown using Docling?",
       "anchor": "reusing-docling-for-extraction"
     },
     {
-      "question": "Do plain .txt and .md files skip Docling extraction and go straight to the local Ollama model?",
+      "question": "The Docling Docker helper expects a filename relative to the current directory — how do I extract a document from a different folder without my working directory changing?",
       "anchor": "reusing-docling-for-extraction"
     },
     {
-      "question": "How do I choose the target language for ai-translate and keep Markdown headings, lists and tables intact during translation?",
+      "question": "How do I change the default target language for ai-translate when French isn't the language I need most often?",
       "anchor": "ai-translate"
     },
     {
-      "question": "How does ai-summarize decide what goes into its bullet points, and does it stay in the source document's language?",
+      "question": "Will ai-summarize keep the summary in the source document's language, or does it switch to English?",
       "anchor": "ai-summarize"
     },
     {
-      "question": "How are ai-translate and ai-summarize registered in the ai menu so I can run them from there or directly?",
+      "question": "How do I register ai-translate and ai-summarize in the ai menu?",
       "anchor": "registered-in-the-ai-menu"
     },
     {
-      "question": "How do I set the Ollama model and reasoning effort used across the whole Ollama daily use series?",
-      "anchor": "registered-in-the-ai-menu"
-    },
-    {
-      "question": "install ai-translate and ai-summarize zsh functions from scratch, creating all supporting files",
+      "question": "How do I install ai-translate and ai-summarize so all the required files are created for me?",
       "anchor": "installing-it"
     }
   ]
