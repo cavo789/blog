@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "think": "medium",
+  "generated": "2026-12-31T10:10:36.033Z",
+  "durationMs": 17486,
+  "source": "index.md",
+  "locale": "fr",
+  "sourceHash": "db630a1f0ab70e849a5df4b109089d3a90f51ad5",
+  "questions": [
+    {
+      "question": "docker_data.vhdx remplit mon disque Windows, comment l'empêcher sans droits admin ?",
+      "anchor": ""
+    },
+    {
+      "question": "quelles tâches planifiées mettre en place pour empêcher Docker de saturer le disque ?",
+      "anchor": "what-the-two-tasks-do"
+    },
+    {
+      "question": "pourquoi un prune seul ne libère pas d'espace sur le disque Windows avec Docker Desktop ?",
+      "anchor": "why-a-prune-alone-is-not-enough"
+    },
+    {
+      "question": "comment installer un nettoyage Docker quotidien qui supprime les images inutilisées ?",
+      "anchor": "script-1-the-daily-cleanup"
+    },
+    {
+      "question": "comment lancer un test du script de nettoyage Docker avant de le planifier ?",
+      "anchor": "test-it"
+    },
+    {
+      "question": "que se passe-t-il si mon PC est éteint à 8h00, le nettoyage Docker est-il rattrapé ?",
+      "anchor": "what-if-the-pc-is-off-at-800"
+    },
+    {
+      "question": "comment créer un garde-fou qui arrête Docker avant que Windows ne bloque ?",
+      "anchor": "script-2-the-guard"
+    },
+    {
+      "question": "quand le garde-fou arrête-t-il Docker quand le disque se remplit ?",
+      "anchor": "when-the-guard-stops-docker"
+    },
+    {
+      "question": "docker_data.vhdx est déjà trop gros, comment récupérer de l'espace sans droits admin ?",
+      "anchor": "if-the-file-is-already-too-big"
+    },
+    {
+      "question": "comment supprimer les tâches planifiées de nettoyage Docker ?",
+      "anchor": "remove-the-tasks"
+    }
+  ]
+}
