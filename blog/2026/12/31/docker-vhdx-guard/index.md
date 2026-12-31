@@ -9,6 +9,9 @@ tags: [docker, windows, wsl]
 date: 2026-12-31
 description: "Two PowerShell scripts, no admin rights: a daily Docker cleanup, and a guard that stops Docker before docker_data.vhdx blocks Windows."
 ai_assisted: true
+updates:
+  - date: 2026-12-31
+    note: "Added a screenshot of the warning shown by docker-guard.ps1."
 ---
 
 ![Docker Keeps Filling My Disk: Two Scheduled Tasks to Stop It](/img/v2/docker-vhdx-guard.webp)
@@ -40,6 +43,10 @@ There won't be a sixth time. Here are the two scheduled tasks that now keep my `
 | Less than 15 GB free on `C:` | Docker is stopped and a question appears on screen | `docker-guard.ps1` |
 
 Containers and volumes are never removed.
+
+When the `.vhdx` exceeds 80 GB, `docker-guard.ps1` shows this warning:
+
+![The Docker guard warning: docker_data.vhdx is 106.2 GB, 142.5 GB free on C:, unused images and build cache were pruned](./images/docker-guard-warning.webp)
 
 ## Why a Prune Alone Is Not Enough
 

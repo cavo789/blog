@@ -9,6 +9,9 @@ tags: [docker, windows, wsl]
 date: 2026-12-31
 description: "Deux scripts PowerShell, sans droits admin : un nettoyage Docker quotidien, et un garde-fou qui arrête Docker avant que docker_data.vhdx ne bloque Windows."
 ai_assisted: true
+updates:
+  - date: 2026-12-31
+    note: "Ajout d'une capture de l'avertissement affiché par docker-guard.ps1."
 ---
 
 ![Docker remplit mon disque sans arrêt : deux tâches planifiées pour l'en empêcher](/img/v2/docker-vhdx-guard.webp)
@@ -40,6 +43,10 @@ Il n'y aura pas de sixième fois. Voici les deux tâches planifiées qui gardent
 | Moins de 15 Go libres sur `C:` | Docker est arrêté et une question apparaît à l'écran | `docker-guard.ps1` |
 
 Les containers et les volumes ne sont jamais supprimés.
+
+Quand le `.vhdx` dépasse 80 Go, `docker-guard.ps1` affiche cet avertissement :
+
+![L'avertissement de Docker guard : docker_data.vhdx fait 106,2 Go, 142,5 Go libres sur C:, les images inutilisées et le cache de build ont été nettoyés](./images/docker-guard-warning.webp)
 
 ## Pourquoi un prune seul ne suffit pas {#why-a-prune-alone-is-not-enough}
 
