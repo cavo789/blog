@@ -80,6 +80,13 @@ const SERIES_DATA = [
     color: "#0284c7",
   },
   {
+    name: "Docker Desktop - Keep your disk under control",
+    description:
+      "Shrink docker_data.vhdx when Docker has filled your Windows drive, then keep it from happening again.",
+    image: "/img/series/docker-vhdx-under-control.webp",
+    color: "#0f766e",
+  },
+  {
     name: "Functional testing",
     description: "Master functional testing concepts and automate UI flows effectively.",
     image: "/img/series/functional-testing.webp",

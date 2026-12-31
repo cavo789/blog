@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-31T10:10:13.117Z",
+  "source": "docker-backup.sh",
+  "sourceHash": "e751d52b0da0dc38d2f842e86f0b3291652b8fda",
+  "lang": "bash",
+  "textLang": "fr",
+  "summary": "Cette fonction sauvegarde tous les volumes Docker en tant qu'archives .tar.gz compressées dans un dossier spécifié. Elle vérifie que Docker est accessible, arrête les conteneurs en cours d'exécution pour éviter les incohérences, puis crée une archive pour chaque volume en utilisant un fichier temporaire pour garantir que seules les sauvegardes réussies sont conservées.",
+  "explanations": {
+    "4": "local déclare des variables locales à cette fonction. Les ${1:-/mnt/c/docker-backup} remplace 1 par sa valeur si elle existe, sinon utilise /mnt/c/docker-backup par défaut.",
+    "6": "docker info >/dev/null 2>&1 exécute une commande Docker et rejette à la fois la sortie standard et les erreurs ; le ! inverse le résultat pour vérifier que Docker n'est pas accessible.",
+    "12": "realpath convertit le chemin en chemin absolu (sans points . ou ..), ce qui est obligatoire pour que Docker monte correctement le volume avec -v.",
+    "15": "docker ps -q liste seulement les identifiants des conteneurs actifs ; xargs -r les passe à docker stop pour arrêter chacun (le -r signifie ne pas exécuter si l'entrée est vide).",
+    "19": "Le && en fin de ligne signifie que les lignes suivantes ne s'exécutent que si cette commande réussit.",
+    "24": "Le ${dir:?} et ${v:?} forcent une erreur si ces variables sont vides, empêchant une suppression accidentelle de fichiers à partir de mauvais chemins."
+  }
+}

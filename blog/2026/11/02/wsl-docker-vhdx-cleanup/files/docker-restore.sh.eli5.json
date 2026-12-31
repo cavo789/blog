@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-31T10:05:42.499Z",
+  "source": "docker-restore.sh",
+  "sourceHash": "3a6e1370b8230ef81ab9c2f8f49d5653dd0b7a33",
+  "lang": "bash",
+  "textLang": "en",
+  "summary": "This function restores Docker volumes from backup archives stored as tar.gz files. It checks that Docker is running, converts the backup folder path to an absolute path, then loops through each archive file and uses a temporary Docker container to extract it into a new or existing volume with the same name.",
+  "explanations": {
+    "4": "This declares local variables: dir gets the first argument or defaults to /mnt/c/docker-backup, f and v are for filenames and volume names, and errors tracks whether any restore failed.",
+    "6": "The command docker info is run with output discarded (>/dev/null 2>&1) just to check if Docker is accessible—if it fails, we bail out early.",
+    "12": "realpath converts the user's input (which might be relative or contain symlinks) into a true absolute path, which Docker needs to properly mount volumes.",
+    "14": "This reads each line from the find command output into variable f, with IFS= preventing whitespace from being trimmed.",
+    "16": "basename extracts just the filename without the directory path, then removes the .tar.gz extension to get the volume name.",
+    "18": "Docker creates the volume automatically if it doesn't exist, then mounts both that new volume (at /data inside the container) and the read-only backup folder (at /backup).",
+    "25": "The < <(...) syntax feeds the output of find directly into the while loop—it lists all .tar.gz files sorted alphabetically.",
+    "31": "The function returns 0 if all restores succeeded (errors stays 0), or 1 if any restore failed."
+  }
+}

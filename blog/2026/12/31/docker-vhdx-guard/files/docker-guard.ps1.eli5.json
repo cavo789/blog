@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-31T10:05:57.876Z",
+  "source": "docker-guard.ps1",
+  "sourceHash": "9a66845f6fe2134da7c7e7f1b0002b49ac879eb1",
+  "lang": "powershell",
+  "textLang": "en",
+  "summary": "This script monitors Docker Desktop's disk usage and takes action to prevent it from filling the C: drive. It runs every 15 minutes as a scheduled task and operates at two levels: when disk space gets tight, it cleans up unused Docker images and build cache (Level 1), and if the drive becomes critically full, it stops Docker entirely as a last resort (Level 2). The script can be installed as a task, temporarily paused, and logs all its actions.",
+  "explanations": {
+    "42": "This constructs the command line arguments that PowerShell will use to run this script again each time the scheduled task triggers — it needs to know the full path to this file and use Bypass mode so the task can execute without user intervention.",
+    "46": "Get-Date without arguments gives the current moment, and the backtick at the end continues the command to the next line; this creates a trigger that fires immediately and then repeats.",
+    "49": "These settings tell Windows to run the task even if the computer is on battery or comes back from sleep, and to ignore any new trigger signals if the previous run is still happening.",
+    "66": "AddHours() adds the specified number of hours to the current time, and ToString('s') formats it in a standard sortable format so it's easy to compare with the current time later.",
+    "76": "This reads the first line of the pause file and converts it to a datetime object so we can compare it with the current time to see if the pause period has expired.",
+    "77": "If the resume time is still in the future, the script exits early and does nothing, effectively pausing the guard.",
+    "98": "This divides the free space (returned by Get-PSDrive in bytes) by 1GB to convert it to gigabytes, then rounds to one decimal place for readability.",
+    "106": "docker info is a lightweight command that only succeeds if Docker is actually running; if it fails, there's no point checking anything else.",
+    "107": "$LASTEXITCODE is a built-in variable that holds the exit code of the last command, so this checks whether the docker info command succeeded.",
+    "116": "ForEach-Object runs Write-Log on each line of output from docker, so each line of Docker's response gets logged separately with timestamps.",
+    "128": "The backtick at the end of the first line continues the string to the next line, allowing a multi-line message to be built as a single variable.",
+    "132": "The Popup method returns a numeric code representing which button the user clicked; this is stored so the script can respond accordingly.",
+    "150": "This checks if we've already cleaned once today by comparing the stored date in the stamp file with today's date; if they match, we skip cleaning to avoid running it repeatedly."
+  }
+}

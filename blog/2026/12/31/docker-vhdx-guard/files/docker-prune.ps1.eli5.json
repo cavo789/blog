@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-31T10:05:49.488Z",
+  "source": "docker-prune.ps1",
+  "sourceHash": "951dfab87f93357675c90c3dc4779e68f0294c08",
+  "lang": "powershell",
+  "textLang": "en",
+  "summary": "This PowerShell script automates Docker Desktop cleanup on Windows with a WSL 2 backend. It can either install itself as a scheduled daily task or run immediately to remove old build cache, dangling images, and unused images older than a week, while logging results and warning if the Docker virtual disk grows too large.",
+  "explanations": {
+    "26": "This creates a switch parameter that acts like a flag — if you run the script with -Install, this variable becomes true and triggers the task scheduler setup instead of cleanup.",
+    "29": "RetentionHours is how many hours old something needs to be before Docker considers it unused; 168 hours equals 7 days.",
+    "37": "This builds the command-line arguments that will be passed to PowerShell when the scheduled task runs — it needs to escape the script path with backticks because it's inside a string.",
+    "47": "IgnoreNew means if the cleanup task is somehow already running, don't start another copy of it; this prevents multiple overlapping cleanup jobs.",
+    "59": "This constructs the full file path to the log file by joining the user's home directory with the filename.",
+    "70": "This converts the file size from bytes to gigabytes by dividing by 1GB, then rounds it to one decimal place for readability.",
+    "75": "The @DockerArgs syntax unpacks the array of docker command arguments into separate parameters, like spreading them out as individual words.",
+    "76": "The 2>&1 combines both normal output and error messages into one stream, then each line is logged separately with indentation.",
+    "87": "Get-Content with -Tail 2000 reads only the last 2000 lines from the log file, which keeps it from growing infinitely.",
+    "100": "The *> $null redirects all output to nowhere, so we only care about whether the docker command succeeds or fails, not what it prints.",
+    "117": "This gets the C: drive object and checks its Free property, which is in bytes, then converts to gigabytes like the vhdx size calculation.",
+    "124": "This calls Windows' built-in popup dialog; 600 is 10 minutes in tenths of a second, and 4144 is a bitmask for the warning icon and 'always on top' behavior."
+  }
+}

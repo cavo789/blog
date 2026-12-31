@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-31T10:05:37.130Z",
+  "source": "docker-backup.sh",
+  "sourceHash": "e751d52b0da0dc38d2f842e86f0b3291652b8fda",
+  "lang": "bash",
+  "textLang": "en",
+  "summary": "This function backs up every Docker volume by creating compressed tar archives. It first checks that Docker is running, stops all containers to avoid inconsistent data, then loops through each volume and creates a compressed backup file, only renaming it to the final name if the backup succeeds—this prevents partially-failed backups from looking valid.",
+  "explanations": {
+    "4": "This declares three local variables: 'dir' gets the first argument or defaults to /mnt/c/docker-backup, and 'v' and 'errors' are initialized for use later in the loop.",
+    "6": "This checks if Docker is accessible by running 'docker info'; the redirects send all output to nowhere, so we only care if the command succeeded or failed.",
+    "12": "It creates the directory if needed, then uses 'realpath' to convert it to an absolute path (which is required so Docker mounts the actual directory, not create a new volume).",
+    "15": "This stops all running containers by getting their IDs and passing them to docker stop, ensuring databases aren't actively writing during backup.",
+    "19": "It runs a temporary Alpine Linux container with the volume mounted read-only at /data and the backup directory mounted at /backup, then compresses everything.",
+    "24": "If the backup failed, this safely deletes the incomplete .tmp file using the :? syntax, which prevents accidental deletion if the variables are somehow empty."
+  }
+}

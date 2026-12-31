@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-31T10:10:18.437Z",
+  "source": "docker-restore.sh",
+  "sourceHash": "3a6e1370b8230ef81ab9c2f8f49d5653dd0b7a33",
+  "lang": "bash",
+  "textLang": "fr",
+  "summary": "Cette fonction restaure les volumes Docker à partir d'archives tar.gz stockées dans un dossier. Elle vérifie d'abord que Docker est accessible, puis boucle sur chaque archive trouvée, crée le volume Docker correspondant et extrait l'archive dedans en utilisant un conteneur Alpine temporaire.",
+  "explanations": {
+    "4": "La variable dir reçoit le premier argument ou utilise le chemin par défaut /mnt/c/docker-backup ; les autres variables locales comptent les erreurs et détectent si au moins une archive a été trouvée.",
+    "6": "docker info >/dev/null 2>&1 teste si Docker répond sans afficher de sortie ; si ça échoue, la fonction retourne une erreur.",
+    "12": "realpath convertit le chemin en chemin absolu (élimine les points et les liens symboliques) car Docker a besoin d'un chemin complet pour le montage de volume.",
+    "14": "IFS= read -r f lit chaque ligne sans interpréter les caractères spéciaux ; le while boucle sur toutes les lignes retournées par find.",
+    "16": "basename extrait le nom du fichier sans son chemin et supprime l'extension .tar.gz pour obtenir le nom du volume Docker.",
+    "18": "docker run crée un conteneur temporaire (--rm) qui monte deux volumes : le volume cible vide et le dossier de sauvegarde en lecture seule.",
+    "19": "tar xzf décompresse l'archive dans le chemin /data du conteneur, qui correspond au volume Docker créé.",
+    "25": "< <(...) est une substitution de processus qui connecte la sortie de find à l'entrée du while en contournant les limites du pipe.",
+    "31": "La fonction retourne errors (0 si succès, 1 si erreur) pour signaler le statut global de l'opération."
+  }
+}

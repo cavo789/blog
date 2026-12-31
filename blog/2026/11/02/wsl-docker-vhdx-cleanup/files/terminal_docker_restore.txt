@@ -1,0 +1,3 @@
+$ docker-restore
+OK     blog_db_data
+OK     blog_uploads

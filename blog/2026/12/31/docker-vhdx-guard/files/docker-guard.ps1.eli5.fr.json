@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-31T10:07:33.992Z",
+  "source": "docker-guard.ps1",
+  "sourceHash": "9a66845f6fe2134da7c7e7f1b0002b49ac879eb1",
+  "lang": "powershell",
+  "textLang": "fr",
+  "summary": "Ce script PowerShell protège le lecteur C: en empêchant Docker Desktop (avec backend WSL 2) de le remplir complètement. Il s'installe comme tâche planifiée qui s'exécute toutes les 15 minutes, et intervient à deux niveaux : d'abord en nettoyant le cache et les images inutilisées si l'espace libre devient faible, puis en arrêtant Docker en dernier recours si l'espace critique est presque atteint.",
+  "explanations": {
+    "42": "Construit la ligne de commande pour exécuter ce script sans interface, avec les droits d'exécution nécessaires, et en passant le chemin du fichier en cours.",
+    "46": "Crée un déclencheur qui commence maintenant et se répète automatiquement toutes les 15 minutes.",
+    "49": "Configure les paramètres pour que la tâche s'exécute même si l'ordinateur est sur batterie ou si plusieurs instances tentent de démarrer simultanément.",
+    "66": "Stocke la date et l'heure auxquelles le garde doit reprendre (maintenant plus le nombre d'heures en pause) au format texte ISO pour pouvoir la relire plus tard.",
+    "76": "Lit la date de reprise stockée et la convertit en objet datetime PowerShell pour la comparer avec l'heure actuelle.",
+    "77": "Si la date de reprise est dans le futur, le script s'arrête sans rien faire, le garde reste en pause.",
+    "98": "Récupère l'espace libre du lecteur C: en gigaoctets et l'arrondit à une décimale pour l'affichage.",
+    "106": "Exécute `docker info` pour vérifier que Docker est en train de fonctionner ; `*> $null` supprime toute sortie.",
+    "107": "Si Docker n'était pas en cours d'exécution (code de sortie différent de 0), le script s'arrête car il n'y a rien à nettoyer.",
+    "109": "Récupère la taille du fichier docker_data.vhdx en gigaoctets.",
+    "116": "Exécute la commande pour arrêter Docker et envoie chaque ligne de sortie dans le journal ; `2>&1` redirige les erreurs vers la sortie standard.",
+    "128": "Construit le message de dialogue en combinant plusieurs chaînes de caractères avec des sauts de ligne (`n) pour demander à l'utilisateur s'il veut sauvegarder ses volumes.",
+    "132": "Affiche une boîte de dialogue avec boutons Oui/Non (4148) qui se ferme automatiquement après 10 minutes (600 secondes).",
+    "134": "Si l'utilisateur a cliqué sur Oui (code 6), met le garde en pause et redémarre Docker pour permettre la sauvegarde.",
+    "150": "Vérifie si le fichier stamp existe et si la date dedans correspond à aujourd'hui ; si oui, le nettoyage a déjà eu lieu aujourd'hui, donc on ne réitère pas."
+  }
+}

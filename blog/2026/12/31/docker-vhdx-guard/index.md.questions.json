@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "model": "code-quality:latest",
+  "generated": "2026-12-31T10:09:37.485Z",
+  "durationMs": 53803,
+  "source": "index.md",
+  "sourceHash": "6d8f93d22ca7d532febe714780b26d2a98503092",
+  "questions": [
+    {
+      "question": "docker_data.vhdx keeps filling my Windows drive and I have no admin rights",
+      "anchor": ""
+    },
+    {
+      "question": "What do the daily cleanup and the guard each handle, and what do they leave alone?",
+      "anchor": "what-the-two-tasks-do"
+    },
+    {
+      "question": "docker prune not shrinking docker_data.vhdx",
+      "anchor": "why-a-prune-alone-is-not-enough"
+    },
+    {
+      "question": "Does the Docker Desktop disk usage limit work for WSL 2?",
+      "anchor": "why-a-prune-alone-is-not-enough"
+    },
+    {
+      "question": "automatic Docker cleanup every day with PowerShell and no admin rights",
+      "anchor": "script-1-the-daily-cleanup"
+    },
+    {
+      "question": "Does Docker cleanup use build date or download date to decide if an image is old?",
+      "anchor": "script-1-the-daily-cleanup"
+    },
+    {
+      "question": "How do I test the cleanup script manually and see what it removed?",
+      "anchor": "test-it"
+    },
+    {
+      "question": "What happens if my PC is off when the daily cleanup is due?",
+      "anchor": "what-if-the-pc-is-off-at-800"
+    },
+    {
+      "question": "How can a guard script watch free space and clean Docker more aggressively when the disk gets low?",
+      "anchor": "script-2-the-guard"
+    },
+    {
+      "question": "When is stopping Docker the last resort instead of just cleaning it?",
+      "anchor": "when-the-guard-stops-docker"
+    },
+    {
+      "question": "docker_data.vhdx already too big, no admin to compact it, what now?",
+      "anchor": "if-the-file-is-already-too-big"
+    },
+    {
+      "question": "How do I remove the scheduled tasks these scripts created?",
+      "anchor": "remove-the-tasks"
+    }
+  ]
+}

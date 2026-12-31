@@ -70,6 +70,11 @@ const SERIES_FR = {
     description:
       "Construire une mise en page en cartes sur mesure et soigner l'aspect visuel de vos articles.",
   },
+  "Docker Desktop - Keep your disk under control": {
+    label: "Docker Desktop - Garder son disque sous contrôle",
+    description:
+      "Réduire docker_data.vhdx quand Docker a rempli votre disque Windows, puis éviter que cela ne se reproduise.",
+  },
   "Functional testing": {
     label: "Tests fonctionnels",
     description:

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "model": "claude-haiku-4-5-20251001",
+  "generated": "2026-12-31T10:07:41.919Z",
+  "source": "docker-prune.ps1",
+  "sourceHash": "951dfab87f93357675c90c3dc4779e68f0294c08",
+  "lang": "powershell",
+  "textLang": "fr",
+  "summary": "Ce script PowerShell nettoie Docker Desktop quotidiennement en supprimant les caches de build et images inutilisés, puis enregistre les résultats. Il peut être installé comme tâche planifiée Windows pour s'exécuter automatiquement chaque jour, et affiche un avertissement si le fichier docker_data.vhdx devient trop volumineux.",
+  "explanations": {
+    "26": "Le paramètre -Install est un switch qui, lorsqu'il est présent, active le mode installation de la tâche planifiée plutôt que l'exécution du nettoyage.",
+    "27": "TaskName est le nom de la tâche planifiée Windows qui sera créée.",
+    "29": "RetentionHours définit l'âge en heures au-delà duquel les images et caches inutilisés sont supprimés (168 heures = 7 jours).",
+    "37": "PSCommandPath est une variable spéciale qui contient le chemin complet du script en cours d'exécution, utilisé pour que la tâche planifiée puisse relancer le même script.",
+    "43": "New-ScheduledTaskSettingsSet crée l'objet de configuration pour la tâche planifiée avec plusieurs options pour gérer son comportement.",
+    "50": "Register-ScheduledTask enregistre la tâche planifiée dans Windows; le flag -Force la remplace si elle existe déjà.",
+    "59": "Join-Path combine des chemins de répertoires pour construire le chemin complet du fichier journal.",
+    "61": "$script:exitCode est une variable de portée script qui persiste entre les appels de fonction pour tracker les erreurs.",
+    "70": "Le code retourne la taille du fichier VHDX en gigaoctets arrondi à une décimale, ou 0 si le fichier n'existe pas.",
+    "76": "& est l'opérateur d'appel qui exécute la commande docker en passant les arguments via le splat operator @DockerArgs.",
+    "87": "Get-Content avec -Tail 2000 récupère seulement les 2000 dernières lignes du fichier journal pour le garder petit.",
+    "100": "docker info *> $null exécute une commande docker et rejette toutes ses sorties; le code de retour est vérifié avec $LASTEXITCODE.",
+    "111": "Le filtre until=${RetentionHours}h sélectionne les caches et images plus vieux que la valeur spécifiée en heures.",
+    "117": "Get-PSDrive C récupère les informations du disque C pour connaître l'espace libre disponible.",
+    "124": "New-Object -ComObject WScript.Shell.Popup affiche une fenêtre popup système avec un icône d'avertissement (4144) qui se ferme automatiquement après 600 secondes."
+  }
+}

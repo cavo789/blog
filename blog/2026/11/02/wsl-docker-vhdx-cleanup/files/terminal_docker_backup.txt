@@ -1,0 +1,7 @@
+$ docker-backup
+2d4e1365db27
+OK     blog_db_data
+OK     blog_uploads
+total 8.0K
+-rw-r--r-- 1 root root 161 Dec 31 09:01 blog_db_data.tar.gz
+-rw-r--r-- 1 root root 161 Dec 31 09:01 blog_uploads.tar.gz
