@@ -2,51 +2,59 @@
   "version": 1,
   "model": "code-quality:latest",
   "think": "medium",
-  "generated": "2026-12-28T11:03:05.527Z",
-  "durationMs": 17035,
+  "generated": "2026-12-31T10:16:50.768Z",
+  "durationMs": 20014,
   "source": "index.md",
   "locale": "fr",
-  "sourceHash": "168734876106bd1ae22a0c2f6427dfc3b57253b5",
+  "sourceHash": "09057f08c2b60a6e5faff9e016c6b31091bbef96",
   "questions": [
     {
-      "question": "Pourquoi Windows affiche 2 Go libres alors que Docker a libéré 180 Go de build cache ?",
+      "question": "Pourquoi Windows affiche-t-il 2 Go libres alors que Docker a libéré 180 Go de cache de build ?",
       "anchor": ""
     },
     {
-      "question": "Pourquoi un prune Docker ne libère pas l'espace sur le disque Windows ?",
+      "question": "Comment vérifier que le fichier VHDX de Docker a bien rétréci après un nettoyage ?",
+      "anchor": "after-the-fix"
+    },
+    {
+      "question": "Pourquoi un prune Docker seul ne libère pas l'espace disque sous Windows ?",
       "anchor": "why-pruning-alone-is-not-enough"
     },
     {
-      "question": "comment supprimer tout le build cache Docker ?",
-      "anchor": "step-1--clear-the-build-cache"
+      "question": "Comment supprimer le cache de build Docker accumulé depuis des mois ?",
+      "anchor": "step-1--clean-up-docker"
     },
     {
-      "question": "comment signaler à WSL2 que les blocs libérés par le prune sont vides ?",
+      "question": "Comment indiquer à WSL2 que des blocs du VHDX sont libres après un nettoyage Docker ?",
       "anchor": "step-2--tell-the-vhdx-which-blocks-are-free-fstrim"
     },
     {
-      "question": "faut-il arrêter Docker Desktop et WSL avant de compacter le VHDX ?",
+      "question": "Comment arrêter Docker et WSL avant de compacter le VHDX ?",
       "anchor": "step-3--shut-down-docker-and-wsl"
     },
     {
-      "question": "comment compacter le VHDX de Docker Desktop quand on a les droits administrateur local ?",
+      "question": "Comment compacter le VHDX de Docker Desktop sous Windows ?",
+      "anchor": "compact-the-vhdx--choose-your-path"
+    },
+    {
+      "question": "Comment compacter le VHDX Docker quand on dispose des droits administrateur locaux ?",
       "anchor": "compact-admin"
     },
     {
-      "question": "comment récupérer l'espace occupé par le build cache Docker sans être administrateur local ?",
+      "question": "Comment récupérer l'espace occupé par le VHDX Docker sans droits administrateur ?",
       "anchor": "compact-non-admin"
     },
     {
-      "question": "comment configurer sparseVhd pour éviter que le VHDX de WSL ne grossisse indéfiniment ?",
-      "anchor": "1-enable-sparsevhd"
+      "question": "Comment contrôler chaque jour la taille réelle du disque virtuel de Docker ?",
+      "anchor": "1-daily-size-check-in-your-terminal"
     },
     {
-      "question": "comment créer un prune automatique hebdomadaire de Docker avec le Planificateur de tâches Windows ?",
-      "anchor": "3-weekly-automatic-prune-via-windows-task-scheduler"
+      "question": "Comment configurer un nettoyage automatique de Docker avec les tâches planifiées Windows ?",
+      "anchor": "2-automatic-prune-with-windows-scheduled-tasks"
     },
     {
-      "question": "que faire quand WSL affiche l'erreur Wsl/Service/E_UNEXPECTED ?",
-      "anchor": "wslservicee_unexpected--the-wsl-service-is-stuck"
+      "question": "Faut-il activer sparseVhd pour empêcher le VHDX de Docker de grossir indéfiniment ?",
+      "anchor": "sparsevhd"
     }
   ]
 }
