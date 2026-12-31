@@ -29,6 +29,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { translatableHash, driftRatio } from "./lib/translate-hash.mjs";
 import { parseFrontMatter } from "./lib/blog-corpus.mjs";
+import { cmd } from "./lib/cheatsheet-hint.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, "..");
@@ -120,20 +121,25 @@ const untranslated = byState("UNTRANSLATED");
 // excluded upstream (state DRAFT). Still report-only: only --strict changes the exit code.
 const actionable = stale.length + unreadable.length + untranslated.length;
 
+// `check` gathers whatever follows "run: " into its final "Please run" block, so every actionable
+// state must carry its command, at the end of the line.
+const translateHint = (item, ...flags) =>
+  `run: ${cmd("translate", `blog/${path.dirname(item.relative)}`, ...flags)}`;
+
 if (!quiet || actionable > 0) {
   for (const item of stale) {
     console.log(
-      `STALE      ${item.relative} — ${item.percent}% of translatable blocks changed`,
+      `STALE      ${item.relative} — ${item.percent}% of translatable blocks changed; ${translateHint(item)}`,
     );
   }
   for (const item of untranslated) {
     console.log(
-      `UNTRANSLATED ${item.relative} — no ${locale} translation; run: translate blog/${path.dirname(item.relative)}`,
+      `UNTRANSLATED ${item.relative} — no ${locale} translation; ${translateHint(item)}`,
     );
   }
   for (const item of unreadable) {
     console.log(
-      `UNREADABLE ${item.relative} — the .translation.json sidecar could not be parsed`,
+      `UNREADABLE ${item.relative} — the .translation.json sidecar could not be parsed; ${translateHint(item, "--force")}`,
     );
   }
 }
