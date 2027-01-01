@@ -1,0 +1,17 @@
+services:
+  tailscale:
+    image: tailscale/tailscale:stable
+    container_name: tailscale
+    environment:
+      TS_HOSTNAME: demo                   # Public: becomes the first part of the URL
+      TS_STATE_DIR: /var/lib/tailscale    # Where the identity of this node is stored
+      TS_AUTH_ONCE: "true"                # Log in once, not at every start
+      TS_NO_LOGS_NO_SUPPORT: "true"       # Do not send client logs to Tailscale
+    restart: unless-stopped               # Also renews the login link until you use it
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # Reach the sites running on this computer
+    volumes:
+      - tailscale-state:/var/lib/tailscale
+
+volumes:
+  tailscale-state:

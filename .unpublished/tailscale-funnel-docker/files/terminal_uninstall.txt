@@ -1,0 +1,4 @@
+$ cd ~/tools/tailscale
+$ docker exec tailscale tailscale logout
+$ docker compose down --volumes --rmi all
+$ rm -r ~/tools/tailscale

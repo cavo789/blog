@@ -1,0 +1,1 @@
+$ docker run --rm --detach --name demo-site --publish %%port=3000%%:80 nginx:alpine

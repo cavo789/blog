@@ -1,0 +1,5 @@
+$ docker logs tailscale 2>&1 | grep -A2 'To authenticate' | tail -3
+
+To authenticate, visit:
+
+	https://login.tailscale.com/a/xxxxxxxxxxxxxxxxx

@@ -106,7 +106,8 @@
       "activityBarTop.foreground": "#1f1f1f",
       "activityBarTop.inactiveForeground": "#57606a",
       "activityBarTop.activeBorder": "#2f7d0b"
-    }
+    },
+    "modernActivityBarItem.activeForeground": "#15202b"
   },
   "peacock.remoteColor": "#6ce32c"
 }

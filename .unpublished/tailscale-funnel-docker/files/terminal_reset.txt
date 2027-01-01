@@ -1,0 +1,2 @@
+$ docker exec tailscale tailscale funnel status
+$ docker exec tailscale tailscale funnel reset
